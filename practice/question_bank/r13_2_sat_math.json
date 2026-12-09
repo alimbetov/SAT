@@ -1,0 +1,907 @@
+{
+  "schema_version": "gaz-supplement/1",
+  "status": "candidate",
+  "notes": "Original practice. Render stem together with given. Symbolic shared givens and worked steps; full localized explanations, distractors, transfer items, independent verification and deduplication pending. Difficulty labels provisional.",
+  "questions": [
+    {
+      "id": "R13-SM-001",
+      "domain": "Algebra",
+      "skill": "linear",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеуді шешіңіз.",
+        "ru": "Решите уравнение.",
+        "en": "Solve the equation."
+      },
+      "given": "5(2x−3)=3(x+9)",
+      "answer": "6",
+      "worked_steps": "10x−15=3x+27; 7x=42"
+    },
+    {
+      "id": "R13-SM-002",
+      "domain": "Algebra",
+      "skill": "linear",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеуді шешіңіз.",
+        "ru": "Решите уравнение.",
+        "en": "Solve the equation."
+      },
+      "given": "(x−2)/3+(x+1)/2=9",
+      "answer": "11",
+      "worked_steps": "2(x−2)+3(x+1)=54; 5x=55"
+    },
+    {
+      "id": "R13-SM-003",
+      "domain": "Algebra",
+      "skill": "linear",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеуді шешіңіз.",
+        "ru": "Решите уравнение.",
+        "en": "Solve the equation."
+      },
+      "given": "7−3(2x−1)=4x",
+      "answer": "1",
+      "worked_steps": "10−6x=4x; 10=10x"
+    },
+    {
+      "id": "R13-SM-004",
+      "domain": "Algebra",
+      "skill": "linear",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеуді шешіңіз.",
+        "ru": "Решите уравнение.",
+        "en": "Solve the equation."
+      },
+      "given": "0.4x+1.2=0.7x−3",
+      "answer": "14",
+      "worked_steps": "4.2=0.3x"
+    },
+    {
+      "id": "R13-SM-005",
+      "domain": "Algebra",
+      "skill": "linear",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеуді шешіңіз.",
+        "ru": "Решите уравнение.",
+        "en": "Solve the equation."
+      },
+      "given": "(3x+5)/4=(x−1)/2",
+      "answer": "-7",
+      "worked_steps": "3x+5=2x−2"
+    },
+    {
+      "id": "R13-SM-006",
+      "domain": "Algebra",
+      "skill": "slope",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Екі нүкте арқылы өтетін түзудің көлбеулік коэффициентін табыңыз.",
+        "ru": "Найдите угловой коэффициент прямой через две точки.",
+        "en": "Find the slope through the two points."
+      },
+      "given": "(−2,7), (4,−5)",
+      "answer": "-2",
+      "worked_steps": "(−5−7)/(4+2)=−2"
+    },
+    {
+      "id": "R13-SM-007",
+      "domain": "Algebra",
+      "skill": "slope",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Екі нүкте арқылы өтетін түзудің көлбеулік коэффициентін табыңыз.",
+        "ru": "Найдите угловой коэффициент прямой через две точки.",
+        "en": "Find the slope through the two points."
+      },
+      "given": "(3,−4), (9,5)",
+      "answer": "3/2",
+      "worked_steps": "(5+4)/(9−3)=3/2"
+    },
+    {
+      "id": "R13-SM-008",
+      "domain": "Algebra",
+      "skill": "intercept",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "b мәнін табыңыз.",
+        "ru": "Найдите b.",
+        "en": "Find b."
+      },
+      "given": "y=3x+b; (4,−2)",
+      "answer": "-14",
+      "worked_steps": "−2=12+b"
+    },
+    {
+      "id": "R13-SM-009",
+      "domain": "Algebra",
+      "skill": "intercept",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "b мәнін табыңыз.",
+        "ru": "Найдите b.",
+        "en": "Find b."
+      },
+      "given": "y=−2x+b; (−3,8)",
+      "answer": "2",
+      "worked_steps": "8=6+b"
+    },
+    {
+      "id": "R13-SM-010",
+      "domain": "Algebra",
+      "skill": "parallel",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Берілген түзуге параллель түзудің көлбеулік коэффициентін табыңыз.",
+        "ru": "Найдите наклон параллельной прямой.",
+        "en": "Find the slope of a parallel line."
+      },
+      "given": "2x+5y=10",
+      "answer": "-2/5",
+      "worked_steps": "y=−2x/5+2"
+    },
+    {
+      "id": "R13-SM-011",
+      "domain": "Algebra",
+      "skill": "perpendicular",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Перпендикуляр түзудің көлбеулік коэффициентін табыңыз.",
+        "ru": "Найдите наклон перпендикулярной прямой.",
+        "en": "Find the slope of a perpendicular line."
+      },
+      "given": "y=−4x+9",
+      "answer": "1/4",
+      "worked_steps": "−4m=−1"
+    },
+    {
+      "id": "R13-SM-012",
+      "domain": "Algebra",
+      "skill": "systems_x",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Жүйедегі x мәнін табыңыз.",
+        "ru": "Найдите x в системе.",
+        "en": "Find x in the system."
+      },
+      "given": "2x+y=13; x−y=2",
+      "answer": "5",
+      "worked_steps": "3x=15"
+    },
+    {
+      "id": "R13-SM-013",
+      "domain": "Algebra",
+      "skill": "systems_y",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Жүйедегі y мәнін табыңыз.",
+        "ru": "Найдите y в системе.",
+        "en": "Find y in the system."
+      },
+      "given": "3x+2y=16; x+2y=8",
+      "answer": "2",
+      "worked_steps": "2x=8; x=4; 4+2y=8"
+    },
+    {
+      "id": "R13-SM-014",
+      "domain": "Algebra",
+      "skill": "systems_parameter",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Жүйенің шешімі болмауы үшін k неге тең?",
+        "ru": "При каком k система не имеет решений?",
+        "en": "For what k does the system have no solution?"
+      },
+      "given": "2x+3y=9; 4x+ky=20",
+      "answer": "6",
+      "worked_steps": "4x+6y=18 conflicts with 20"
+    },
+    {
+      "id": "R13-SM-015",
+      "domain": "Algebra",
+      "skill": "inequality",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңсіздікті шешіңіз.",
+        "ru": "Решите неравенство.",
+        "en": "Solve the inequality."
+      },
+      "given": "−3x+7>19",
+      "answer": "x<−4",
+      "worked_steps": "−3x>12; divide by −3 and reverse"
+    },
+    {
+      "id": "R13-SM-016",
+      "domain": "Algebra",
+      "skill": "inequality_count",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңсіздікті қанағаттандыратын бүтін x саны қанша?",
+        "ru": "Сколько целых x удовлетворяют неравенству?",
+        "en": "How many integers x satisfy the inequality?"
+      },
+      "given": "2≤3x−1<14",
+      "answer": "4",
+      "worked_steps": "1≤x<5; {1,2,3,4}"
+    },
+    {
+      "id": "R13-SM-017",
+      "domain": "Algebra",
+      "skill": "inequality_max",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Ең үлкен теріс емес бүтін n мәнін табыңыз.",
+        "ru": "Найдите наибольшее неотрицательное целое n.",
+        "en": "Find the greatest nonnegative integer n."
+      },
+      "given": "45+12n≤140",
+      "answer": "7",
+      "worked_steps": "n≤95/12; floor=7"
+    },
+    {
+      "id": "R13-SM-018",
+      "domain": "Algebra",
+      "skill": "intersection",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Графиктердің қиылысу нүктесінің ординатасын табыңыз.",
+        "ru": "Найдите ординату точки пересечения графиков.",
+        "en": "Find the common output at intersection."
+      },
+      "given": "f(x)=2x−3; g(x)=−x+12",
+      "answer": "7",
+      "worked_steps": "3x=15; x=5; f(5)=7"
+    },
+    {
+      "id": "R13-SM-019",
+      "domain": "Algebra",
+      "skill": "function_a",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "a мәнін табыңыз.",
+        "ru": "Найдите a.",
+        "en": "Find a."
+      },
+      "given": "f(x)=ax+5; f(4)=−7",
+      "answer": "-3",
+      "worked_steps": "4a=−12"
+    },
+    {
+      "id": "R13-SM-020",
+      "domain": "Algebra",
+      "skill": "function_b",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Сызықтық f функциясының f(0) мәнін табыңыз.",
+        "ru": "Для линейной f найдите f(0).",
+        "en": "For linear f, find f(0)."
+      },
+      "given": "f(2)=9; f(7)=24",
+      "answer": "3",
+      "worked_steps": "m=15/5=3; b=9−6"
+    },
+    {
+      "id": "R13-SM-021",
+      "domain": "Algebra",
+      "skill": "identity",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеудің шексіз көп шешімі болуы үшін a неге тең?",
+        "ru": "При каком a уравнение имеет бесконечно много решений?",
+        "en": "For what a does the equation have infinitely many solutions?"
+      },
+      "given": "4(x−a)=4x+12",
+      "answer": "-3",
+      "worked_steps": "−4a=12"
+    },
+    {
+      "id": "R13-SM-022",
+      "domain": "Advanced Math",
+      "skill": "larger_root",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Үлкен түбірді табыңыз.",
+        "ru": "Найдите больший корень.",
+        "en": "Find the larger root."
+      },
+      "given": "x²−7x+12=0",
+      "answer": "4",
+      "worked_steps": "(x−3)(x−4)=0"
+    },
+    {
+      "id": "R13-SM-023",
+      "domain": "Advanced Math",
+      "skill": "no_real_roots",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Нақты түбірлер болмауы үшін k қандай шартты қанағаттандырады?",
+        "ru": "При каком условии на k нет действительных корней?",
+        "en": "What condition on k gives no real roots?"
+      },
+      "given": "x²+6x+k=0",
+      "answer": "k>9",
+      "worked_steps": "D=36−4k<0"
+    },
+    {
+      "id": "R13-SM-024",
+      "domain": "Advanced Math",
+      "skill": "minimum",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Ең кіші мәнді табыңыз.",
+        "ru": "Найдите минимум.",
+        "en": "Find the minimum."
+      },
+      "given": "y=2(x−3)²−8",
+      "answer": "-8",
+      "worked_steps": "square≥0; x=3"
+    },
+    {
+      "id": "R13-SM-025",
+      "domain": "Advanced Math",
+      "skill": "maximum",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Ең үлкен мәнді табыңыз.",
+        "ru": "Найдите максимум.",
+        "en": "Find the maximum."
+      },
+      "given": "y=−x²+10x−16",
+      "answer": "9",
+      "worked_steps": "y=−(x−5)²+9"
+    },
+    {
+      "id": "R13-SM-026",
+      "domain": "Advanced Math",
+      "skill": "nonnegative_root",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теріс емес түбірді табыңыз.",
+        "ru": "Найдите неотрицательный корень.",
+        "en": "Find the nonnegative root."
+      },
+      "given": "−5t²+20t+25=0",
+      "answer": "5",
+      "worked_steps": "(t−5)(t+1)=0; t≥0"
+    },
+    {
+      "id": "R13-SM-027",
+      "domain": "Advanced Math",
+      "skill": "coefficient",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "x коэффициентін табыңыз.",
+        "ru": "Найдите коэффициент при x.",
+        "en": "Find the coefficient of x."
+      },
+      "given": "(x+4)(x−6)",
+      "answer": "-2",
+      "worked_steps": "x²−2x−24"
+    },
+    {
+      "id": "R13-SM-028",
+      "domain": "Advanced Math",
+      "skill": "polynomial_a",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "a мәнін табыңыз.",
+        "ru": "Найдите a.",
+        "en": "Find a."
+      },
+      "given": "P(x)=x³−2x²+ax−6; P(2)=0",
+      "answer": "3",
+      "worked_steps": "2a−6=0"
+    },
+    {
+      "id": "R13-SM-029",
+      "domain": "Advanced Math",
+      "skill": "simplify",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Өрнекті ықшамдаңыз.",
+        "ru": "Упростите выражение.",
+        "en": "Simplify the expression."
+      },
+      "given": "(x²−16)/(x−4), x≠4",
+      "answer": "x+4",
+      "worked_steps": "(x−4)(x+4)/(x−4)"
+    },
+    {
+      "id": "R13-SM-030",
+      "domain": "Advanced Math",
+      "skill": "simplify",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Өрнекті ықшамдаңыз.",
+        "ru": "Упростите выражение.",
+        "en": "Simplify the expression."
+      },
+      "given": "(2x³y²)²/(4xy), xy≠0",
+      "answer": "x^5y^3",
+      "worked_steps": "4x⁶y⁴/(4xy)=x⁵y³"
+    },
+    {
+      "id": "R13-SM-031",
+      "domain": "Advanced Math",
+      "skill": "growth",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "t бір бірлікке артқанда өсу пайызын табыңыз.",
+        "ru": "Найдите процент роста за единицу t.",
+        "en": "Find the percent growth per unit of t."
+      },
+      "given": "200·1.15^t",
+      "answer": "15%",
+      "worked_steps": "1.15−1=0.15"
+    },
+    {
+      "id": "R13-SM-032",
+      "domain": "Advanced Math",
+      "skill": "exponential_t",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "t мәнін табыңыз.",
+        "ru": "Найдите t.",
+        "en": "Find t."
+      },
+      "given": "800·(1/2)^(t/3)=100",
+      "answer": "9",
+      "worked_steps": "(1/2)^(t/3)=(1/2)^3"
+    },
+    {
+      "id": "R13-SM-033",
+      "domain": "Advanced Math",
+      "skill": "exponential_b",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "b мәнін табыңыз.",
+        "ru": "Найдите b.",
+        "en": "Find b."
+      },
+      "given": "f(x)=ab^x; f(0)=6; f(2)=54; b>0",
+      "answer": "3",
+      "worked_steps": "a=6; b²=9"
+    },
+    {
+      "id": "R13-SM-034",
+      "domain": "Advanced Math",
+      "skill": "rational",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеуді шешіңіз.",
+        "ru": "Решите уравнение.",
+        "en": "Solve the equation."
+      },
+      "given": "3/(x−1)=1/2",
+      "answer": "7",
+      "worked_steps": "x≠1; x−1=6"
+    },
+    {
+      "id": "R13-SM-035",
+      "domain": "Advanced Math",
+      "skill": "rational",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңдеуді шешіңіз.",
+        "ru": "Решите уравнение.",
+        "en": "Solve the equation."
+      },
+      "given": "(x+2)/(x−3)=2",
+      "answer": "8",
+      "worked_steps": "x≠3; x+2=2x−6"
+    },
+    {
+      "id": "R13-SM-036",
+      "domain": "Advanced Math",
+      "skill": "radical",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Нақты шешімді табыңыз.",
+        "ru": "Найдите действительное решение.",
+        "en": "Find the real solution."
+      },
+      "given": "√(2x+1)=7",
+      "answer": "24",
+      "worked_steps": "2x+1=49; √49=7"
+    },
+    {
+      "id": "R13-SM-037",
+      "domain": "Advanced Math",
+      "skill": "radical",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Нақты шешімді табыңыз.",
+        "ru": "Найдите действительное решение.",
+        "en": "Find the real solution."
+      },
+      "given": "√(x+6)=x",
+      "answer": "3",
+      "worked_steps": "x≥0; (x−3)(x+2)=0; reject −2"
+    },
+    {
+      "id": "R13-SM-038",
+      "domain": "Advanced Math",
+      "skill": "smaller_root",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Кіші түбірді табыңыз.",
+        "ru": "Найдите меньший корень.",
+        "en": "Find the smaller root."
+      },
+      "given": "|2x−5|=9",
+      "answer": "-2",
+      "worked_steps": "2x−5=±9; x=7 or −2"
+    },
+    {
+      "id": "R13-SM-039",
+      "domain": "Advanced Math",
+      "skill": "inequality_count",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Теңсіздікті қанағаттандыратын бүтін x саны қанша?",
+        "ru": "Сколько целых x удовлетворяют неравенству?",
+        "en": "How many integers x satisfy the inequality?"
+      },
+      "given": "|x−4|≤3",
+      "answer": "7",
+      "worked_steps": "1≤x≤7"
+    },
+    {
+      "id": "R13-SM-040",
+      "domain": "Advanced Math",
+      "skill": "sum_x",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Шешімдердің x мәндерінің қосындысын табыңыз.",
+        "ru": "Найдите сумму x-координат решений.",
+        "en": "Find the sum of x-coordinates of solutions."
+      },
+      "given": "y=x²; y=3x+4",
+      "answer": "3",
+      "worked_steps": "(x−4)(x+1)=0; 4−1=3"
+    },
+    {
+      "id": "R13-SM-041",
+      "domain": "Advanced Math",
+      "skill": "intersections",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Графиктердің қиылысу нүктелерінің саны қанша?",
+        "ru": "Сколько точек пересечения графиков?",
+        "en": "How many intersection points do the graphs have?"
+      },
+      "given": "y=x²+2; y=6x−7",
+      "answer": "1",
+      "worked_steps": "(x−3)²=0"
+    },
+    {
+      "id": "R13-SM-042",
+      "domain": "Advanced Math",
+      "skill": "parameter_a",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Берілген түбір бойынша a мәнін табыңыз.",
+        "ru": "Найдите a по заданному корню.",
+        "en": "Find a given the stated root."
+      },
+      "given": "x²−(a+2)x+2a=0; x=7",
+      "answer": "7",
+      "worked_steps": "(x−2)(x−a)=0; 7≠2"
+    },
+    {
+      "id": "R13-SM-043",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "rate",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "3,6 км жол 12 минутта жүрілді. Орташа жылдамдықты км/сағ түрінде табыңыз.",
+        "ru": "За 12 минут пройдено 3,6 км. Найдите среднюю скорость в км/ч.",
+        "en": "A traveler covers 3.6 km in 12 minutes. Find average speed in km/h."
+      },
+      "given": "3.6 km / 12 min",
+      "answer": "18",
+      "worked_steps": "12/60=0.2 h; 3.6/0.2=18"
+    },
+    {
+      "id": "R13-SM-044",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "percent",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Баға 100-ден 120-ға, содан кейін 96-ға өзгерді. Бастапқы бағадан неше пайызға төмен?",
+        "ru": "Цена изменилась со 100 до 120, затем до 96. На сколько процентов итог ниже исходной?",
+        "en": "A price changes from 100 to 120 to 96. By what percent is the final price below the original?"
+      },
+      "given": "100 → 120 → 96",
+      "answer": "4%",
+      "worked_steps": "(100−96)/100=0.04"
+    },
+    {
+      "id": "R13-SM-045",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "mean",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Бес санның орташа мәні 18, төртеуінің қосындысы 67. Бесінші санды табыңыз.",
+        "ru": "Среднее пяти чисел 18, сумма четырёх 67. Найдите пятое.",
+        "en": "Five numbers have mean 18; four sum to 67. Find the fifth."
+      },
+      "given": "mean=18; n=5; sum of first 4=67",
+      "answer": "23",
+      "worked_steps": "5·18−67=23"
+    },
+    {
+      "id": "R13-SM-046",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "range",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Әр санға 5 қосылды. Ауқым қаншаға өзгерді?",
+        "ru": "К каждому числу прибавили 5. На сколько изменился размах?",
+        "en": "Five is added to each value. By how much does the range change?"
+      },
+      "given": "2,4,6,8,10 → 7,9,11,13,15",
+      "answer": "0",
+      "worked_steps": "15−7=10−2=8"
+    },
+    {
+      "id": "R13-SM-047",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "residual",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Нақты мәннен болжамды мәнді азайтып, қалдықты табыңыз.",
+        "ru": "Найдите остаток: наблюдаемое минус прогнозируемое значение.",
+        "en": "Find the residual: observed minus predicted."
+      },
+      "given": "ŷ=1.8x+4; x=10; y=25",
+      "answer": "3",
+      "worked_steps": "25−(18+4)=3"
+    },
+    {
+      "id": "R13-SM-048",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "conditional",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "P(B|A) ықтималдығын табыңыз.",
+        "ru": "Найдите условную вероятность P(B|A).",
+        "en": "Find conditional probability P(B|A)."
+      },
+      "given": "P(A)=24/60; P(A∩B)=9/60",
+      "answer": "3/8",
+      "worked_steps": "P(B|A)=9/24"
+    },
+    {
+      "id": "R13-SM-049",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "sampling",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Кездейсоқ таңдамада 200 адамның 70-і ұсынысты қолдады. 1200 адамдық жиынтықта қолдаушылар санын бағалаңыз.",
+        "ru": "В случайной выборке 70 из 200 поддержали предложение. Оцените число сторонников среди 1200.",
+        "en": "In a random sample 70 of 200 support a proposal. Estimate supporters in a population of 1200."
+      },
+      "given": "70/200; N=1200",
+      "answer": "420",
+      "worked_steps": "70/200·1200=420"
+    },
+    {
+      "id": "R13-SM-050",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "margin",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Бағалау 48%, қателік шегі ±3 пайыздық тармақ. Жоғарғы шекті табыңыз.",
+        "ru": "Оценка 48%, погрешность ±3 процентных пункта. Найдите верхнюю границу.",
+        "en": "Estimate 48% with margin ±3 percentage points. Find the upper endpoint."
+      },
+      "given": "48% ± 3 percentage points",
+      "answer": "51%",
+      "worked_steps": "48+3=51"
+    },
+    {
+      "id": "R13-SM-051",
+      "domain": "Problem-Solving and Data Analysis",
+      "skill": "weighted_mean",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Екі топ: 12 санның орташа мәні 15, 8 санның орташа мәні 25. Жалпы орташа мәнді табыңыз.",
+        "ru": "Две группы: 12 чисел со средним 15 и 8 со средним 25. Найдите общее среднее.",
+        "en": "Two groups have 12 values with mean 15 and 8 values with mean 25. Find the combined mean."
+      },
+      "given": "n₁=12, mean₁=15; n₂=8, mean₂=25",
+      "answer": "19",
+      "worked_steps": "(12·15+8·25)/20=19"
+    },
+    {
+      "id": "R13-SM-052",
+      "domain": "Geometry and Trigonometry",
+      "skill": "angle",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Үшбұрыш бұрыштарының қатынасы 2:3:4. Ең үлкен бұрышты табыңыз.",
+        "ru": "Углы треугольника относятся как 2:3:4. Найдите наибольший.",
+        "en": "Triangle angles are in ratio 2:3:4. Find the largest."
+      },
+      "given": "2:3:4",
+      "answer": "80°",
+      "worked_steps": "180·4/9=80"
+    },
+    {
+      "id": "R13-SM-053",
+      "domain": "Geometry and Trigonometry",
+      "skill": "similarity",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Ұқсас фигуралардың аудандары 16:81 қатынасында. Сәйкес қабырғалардың қатынасын табыңыз.",
+        "ru": "Площади подобных фигур относятся как 16:81. Найдите отношение соответствующих сторон.",
+        "en": "Similar figures have area ratio 16:81. Find the corresponding side ratio."
+      },
+      "given": "area ratio 16:81",
+      "answer": "4:9",
+      "worked_steps": "√16:√81=4:9"
+    },
+    {
+      "id": "R13-SM-054",
+      "domain": "Geometry and Trigonometry",
+      "skill": "leg",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Тікбұрышты үшбұрыштың гипотенузасы 17, бір катеті 8. Екінші катетті табыңыз.",
+        "ru": "Гипотенуза прямоугольного треугольника 17, катет 8. Найдите второй катет.",
+        "en": "A right triangle has hypotenuse 17 and leg 8. Find the other leg."
+      },
+      "given": "c=17; a=8",
+      "answer": "15",
+      "worked_steps": "√(17²−8²)=15"
+    },
+    {
+      "id": "R13-SM-055",
+      "domain": "Geometry and Trigonometry",
+      "skill": "sin",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "θ бұрышына қарсы катет 5, гипотенуза 13. sin θ мәнін табыңыз.",
+        "ru": "Противолежащий катет 5, гипотенуза 13. Найдите sin θ.",
+        "en": "Opposite leg is 5, hypotenuse 13. Find sin θ."
+      },
+      "given": "opposite=5; hypotenuse=13",
+      "answer": "5/13",
+      "worked_steps": "sinθ=5/13"
+    },
+    {
+      "id": "R13-SM-056",
+      "domain": "Geometry and Trigonometry",
+      "skill": "sector",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Радиусы 6, орталық бұрышы 120° сектордың ауданын табыңыз.",
+        "ru": "Найдите площадь сектора радиуса 6 и центрального угла 120°.",
+        "en": "Find sector area with radius 6 and central angle 120°."
+      },
+      "given": "r=6; θ=120°",
+      "answer": "12π",
+      "worked_steps": "120/360·π·36=12π"
+    },
+    {
+      "id": "R13-SM-057",
+      "domain": "Geometry and Trigonometry",
+      "skill": "radius",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Шеңбердің радиусын табыңыз.",
+        "ru": "Найдите радиус окружности.",
+        "en": "Find the circle radius."
+      },
+      "given": "(x−3)²+(y+2)²=49",
+      "answer": "7",
+      "worked_steps": "r²=49"
+    },
+    {
+      "id": "R13-SM-058",
+      "domain": "Geometry and Trigonometry",
+      "skill": "cylinder",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Радиусы 3, биіктігі 10 цилиндрдің көлемін табыңыз.",
+        "ru": "Найдите объём цилиндра радиуса 3 и высоты 10.",
+        "en": "Find volume of a cylinder with radius 3 and height 10."
+      },
+      "given": "r=3; h=10",
+      "answer": "90π",
+      "worked_steps": "πr²h=90π"
+    },
+    {
+      "id": "R13-SM-059",
+      "domain": "Geometry and Trigonometry",
+      "skill": "volume_ratio",
+      "difficulty": "L4",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Куб қыры 1,5 есе ұлғайды. Жаңа көлемнің бастапқы көлемге қатынасын табыңыз.",
+        "ru": "Ребро куба увеличено в 1,5 раза. Найдите отношение нового объёма к исходному.",
+        "en": "A cube edge is multiplied by 1.5. Find the ratio of new volume to original volume."
+      },
+      "given": "edge factor=1.5",
+      "answer": "27/8",
+      "worked_steps": "(3/2)³=27/8"
+    },
+    {
+      "id": "R13-SM-060",
+      "domain": "Geometry and Trigonometry",
+      "skill": "radians",
+      "difficulty": "L3",
+      "type": "constructed_response",
+      "stem": {
+        "kk": "Градуспен берілген бұрышты радианға айналдырыңыз.",
+        "ru": "Переведите угол из градусов в радианы.",
+        "en": "Convert the angle from degrees to radians."
+      },
+      "given": "150°",
+      "answer": "5π/6",
+      "worked_steps": "150·π/180=5π/6"
+    }
+  ]
+}
