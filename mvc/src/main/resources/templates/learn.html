@@ -1,0 +1,14 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" th:lang="${lang}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knowledge Academy</title><link rel="stylesheet" th:href="@{/academy.css}"></head>
+<body><main><header><a th:href="@{/(lang=${lang})}">Knowledge Academy</a><h1 th:text="${bank.title()}"></h1><nav aria-label="Language"><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang='kk')}">Қазақша</a><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang='ru')}">Русский</a><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang='en')}">English</a></nav></header>
+<section class="panel"><p class="meta" th:text="${question.number() + ' / ' + question.total() + ' · ' + question.id()}"></p>
+<h2 th:text="${question.stem()}"></h2><p class="passage" th:unless="${question.passage().isBlank()}" th:text="${question.passage()}"></p><p class="passage" th:unless="${question.given().isBlank()}" th:text="${question.given()}"></p>
+<details th:if="${result == null and !question.hint().isBlank()}"><summary th:text="${lang == 'kk' ? 'Көмек' : lang == 'en' ? 'Hint' : 'Подсказка'}"></summary><p th:text="${question.hint()}"></p></details>
+<form th:if="${result == null}" method="post" th:action="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang=${lang})}">
+<div th:unless="${question.options().isEmpty()}"><label class="option" th:each="o : ${question.options()}"><input type="radio" name="answer" required th:value="${o.value()}"><span th:text="${o.label()}"></span></label></div>
+<label th:if="${question.options().isEmpty()}"><span th:text="${lang == 'kk' ? 'Жауап' : lang == 'en' ? 'Your answer' : 'Ваш ответ'}"></span><input name="answer" required maxlength="2000" autocomplete="off"></label>
+<button type="submit" th:text="${lang == 'kk' ? 'Тексеру' : lang == 'en' ? 'Check' : 'Проверить'}"></button></form>
+<section id="result" class="feedback" th:if="${result != null}"><strong th:text="${result.correct() ? (lang == 'kk' ? 'Дұрыс' : lang == 'en' ? 'Correct' : 'Правильно') : (lang == 'kk' ? 'Жауапты салыстыр' : lang == 'en' ? 'Compare your answer' : 'Сравни ответ с ключом')}"></strong><p th:text="${result.expected()}"></p><p th:text="${result.explanation()}"></p><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang=${lang})}" th:text="${lang == 'kk' ? 'Қайталау' : lang == 'en' ? 'Retry' : 'Повторить'}"></a></section>
+<nav class="actions"><a th:if="${question.number() > 1}" th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()-1},lang=${lang})}" th:text="${lang == 'kk' ? 'Артқа' : lang == 'en' ? 'Previous' : 'Назад'}"></a><a th:if="${question.number() < question.total()}" th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()+1},lang=${lang})}" th:text="${lang == 'kk' ? 'Келесі' : lang == 'en' ? 'Next' : 'Следующее'}"></a></nav>
+</section></main></body></html>

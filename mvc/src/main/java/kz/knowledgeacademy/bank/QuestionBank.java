@@ -1,0 +1,102 @@
+package kz.knowledgeacademy.bank;
+
+import java.io.InputStream;
+import java.util.*;
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.stereotype.Service;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+
+@Service
+public final class QuestionBank {
+    public record Bank(String id, String title, String file, int count) {}
+    public record Option(String value, String label) {}
+    // Separate presentation DTO: answer keys and solutions are not present before submission.
+    public record Question(String id, String stem, String passage, String given, List<Option> options,
+                           String hint, int number, int total) {}
+    public record Result(boolean correct, String expected, String explanation) {}
+    private static final List<Bank> BANKS = List.of(
+        new Bank("fm","Math Foundation","r13_1_math_foundation.json",40),
+        new Bank("sm","SAT Math","r13_2_sat_math.json",60),
+        new Bank("cs","Computer Science","computer_science_foundation.json",100),
+        new Bank("dm","Math Diagnostic","canonical_legacy_math_d1.json",120),
+        new Bank("da","Algebra Drills","canonical_legacy_drills_algebra.json",100),
+        new Bank("dv","Advanced Math Drills","canonical_legacy_drills_advanced.json",180),
+        new Bank("dp","Data Analysis Drills","canonical_legacy_drills_psd.json",140),
+        new Bank("dg","Geometry & Trigonometry","canonical_legacy_drills_geo.json",80),
+        new Bank("mm","Mixed Math Practice","canonical_legacy_math_mixed.json",80),
+        new Bank("tm","Timed Math Practice (learning)","canonical_legacy_timed_math.json",44),
+        new Bank("ef","English Foundation","r13_3_english_foundation.json",40),
+        new Bank("rw","SAT Reading & Writing","r13_4_sat_reading_writing.json",60),
+        new Bank("de","English Diagnostic","canonical_legacy_english_d1.json",80),
+        new Bank("pi","Diagnostic Pilot","canonical_legacy_diagnostic_pilot.json",25)
+    );
+    private final Map<String,List<JsonNode>> content;
+    public QuestionBank(ObjectMapper mapper) {
+        Map<String,List<JsonNode>> data = new LinkedHashMap<>();
+        Set<String> ids = new HashSet<>();
+        for (Bank bank : BANKS) {
+            try (InputStream in = new ClassPathResource("question-bank/" + bank.file()).getInputStream()) {
+                JsonNode questions = mapper.readTree(in).path("questions");
+                if (!questions.isArray() || questions.size() != bank.count()) throw new IllegalStateException("Bank count: " + bank.id());
+                List<JsonNode> rows = new ArrayList<>();
+                for (JsonNode q : questions) {
+                    String id = text(q,"id");
+                    if (id.isBlank() || !ids.add(id)) throw new IllegalStateException("Duplicate or empty question id: " + id);
+                    rows.add(q);
+                }
+                data.put(bank.id(), List.copyOf(rows));
+            } catch (Exception e) { throw new IllegalStateException("Cannot load " + bank.id(), e); }
+        }
+        content = Map.copyOf(data);
+    }
+    public List<Bank> banks() { return BANKS; }
+    public int total() { return BANKS.stream().mapToInt(Bank::count).sum(); }
+    public Optional<Bank> bank(String id) { return BANKS.stream().filter(b -> b.id().equals(id)).findFirst(); }
+    private JsonNode raw(String bank, int number) {
+        var rows = content.get(bank);
+        if (rows == null || number < 1 || number > rows.size()) throw new NoSuchElementException("Question not found");
+        return rows.get(number - 1);
+    }
+    private static String text(JsonNode q,String field) { return q.path(field).asText(""); }
+    private static String localized(JsonNode q,String lang) {
+        String value = q.path(lang).asText("");
+        return value.isBlank() ? q.path("en").asText("") : value;
+    }
+    public Question question(String bank,int number,String lang) {
+        var q = raw(bank,number);
+        List<Option> options = new ArrayList<>();
+        var original = q.path("options_en");
+        for (int i=0;i<original.size();i++) {
+            String value = original.get(i).asText();
+            String label = localized(q.path("options_localized").path(i),lang);
+            options.add(new Option(value,label.isBlank()?value:label));
+        }
+        String stem = localized(q.path("stem"),lang);
+        if (stem.isBlank()) stem = text(q,"stem_en");
+        if (stem.isBlank()) stem = text(q,"prompt_en");
+        return new Question(text(q,"id"),stem,text(q,"passage_en"),text(q,"given"),List.copyOf(options),
+            localized(q.path("pedagogy").path("hint"),lang),number,content.get(bank).size());
+    }
+    public Result check(String bank,int number,String lang,String answer) {
+        var q = raw(bank,number);
+        if (answer == null || answer.isBlank() || answer.length() > 2000) throw new IllegalArgumentException("Invalid answer");
+        boolean mcq = q.path("options_en").isArray();
+        String expected = text(q,mcq?"answer_en":"answer");
+        boolean correct;
+        if (mcq) {
+            boolean valid = false;
+            for (JsonNode option : q.path("options_en")) if (option.asText().equals(answer)) valid = true;
+            if (!valid) throw new IllegalArgumentException("Unknown choice");
+            correct = expected.equals(answer);
+            int index = "ABCD".indexOf(text(q,"key"));
+            if (index >= 0) {
+                String local = localized(q.path("options_localized").path(index),lang);
+                if (!local.isBlank()) expected = local;
+            }
+        } else {
+            correct = "CS-040".equals(text(q,"id")) ? expected.equals(answer.strip()) : AnswerComparator.equivalent(answer,expected);
+        }
+        return new Result(correct,expected,localized(q.path("explanation"),lang));
+    }
+}

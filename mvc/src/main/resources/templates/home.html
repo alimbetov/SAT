@@ -1,0 +1,8 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" th:lang="${lang}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knowledge Academy</title><link rel="stylesheet" th:href="@{/academy.css}"></head>
+<body><main><header><h1>Knowledge Academy</h1><p>Mathematics · SAT · Computer Science</p><nav aria-label="Language"><a th:href="@{/(lang='kk')}">Қазақша</a><a th:href="@{/(lang='ru')}">Русский</a><a th:href="@{/(lang='en')}">English</a></nav></header>
+<p class="notice" th:text="${lang == 'kk' ? 'MVC оқу нұсқасы. Жеке прогресс әзірге сақталмайды.' : lang == 'en' ? 'MVC learning preview. Personal progress is not saved yet.' : 'Учебная MVC-версия. Персональный прогресс пока не сохраняется.'}"></p>
+<h2 th:text="${total + (lang == 'kk' ? ' тапсырма' : lang == 'en' ? ' questions' : ' заданий')}"></h2>
+<div class="grid"><a class="tile" th:each="b : ${banks}" th:href="@{/learn/{bank}/1(bank=${b.id()},lang=${lang})}"><strong th:text="${b.title()}"></strong><span th:text="${b.count()}"></span></a></div>
+</main></body></html>
