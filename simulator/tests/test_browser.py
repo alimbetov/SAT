@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/424")
+        expect(self.page.locator("#summary")).to_contain_text("/504")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -171,6 +171,8 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#check").click()
         expect(self.page.locator("#explanation")).to_contain_text("English — перевод пока не готов")
         self.change_bank("de", "D1-EN-")
+        expect(self.page.locator("#options button")).to_have_count(4)
+        self.change_bank("mm", "PV2-MIX-ALG-01")
         expect(self.page.locator("#options button")).to_have_count(4)
 
     def test_mobile_layout(self):
