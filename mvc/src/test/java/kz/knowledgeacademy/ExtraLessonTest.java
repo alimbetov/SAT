@@ -667,6 +667,15 @@ class ExtraLessonTest {
             assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
         }
     }
+    @Test void percentagesIndividualHintsR73E(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"ru","kk","en"})for(int n:new int[]{41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60}){
+            var distinct=new java.util.HashSet<String>();
+            for(int h=1;h<=3;h++)assertTrue(distinct.add(bank.progressiveHint("dp",n,lang,h).orElseThrow()),"dp/"+n);
+            assertEquals(3,distinct.size());
+            assertTrue(distinct.stream().noneMatch(String::isBlank));
+        }
+    }
     @Test void transferUsesSeparateAnswer(){
         var bank=new QuestionBank(new ObjectMapper());
         assertTrue(bank.checkTransfer("fm",1,"en","5/6").orElseThrow().correct());
