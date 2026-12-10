@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original 25 pilot questions, English stems and Russian source explanations. Not an official exam or calibrated diagnostic. Independent review and KK/EN explanation localization pending. R5.1: all 25 explanations now have KK/RU/EN; five math stems and options localized. English grammar stems remain English intentionally. Source Russian explanations preserved. Independent review pending.",
+  "notes": "Original 25 pilot questions, English stems and Russian source explanations. Not an official exam or calibrated diagnostic. Independent review and KK/EN explanation localization pending. R5.1: all 25 explanations now have KK/RU/EN; five math stems and options localized. English grammar stems remain English intentionally. Source Russian explanations preserved. Independent review pending. R6.1: five original diagnostic math items migrated to structured trilingual EXTRA lessons with full option rationales, transfer and alternative strategies.",
   "questions": [
     {
       "id": "D1-ALG-01-Q1",
@@ -52,7 +52,88 @@
           "ru": "9",
           "kk": "9"
         }
-      ]
+      ],
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Уравнение — равенство двух выражений. Прибавление или вычитание одного и того же числа из обеих частей сохраняет множество решений.",
+          "kk": "Теңдеу — екі өрнектің теңдігі. Екі жаққа бірдей сан қосу немесе азайту шешімдер жиынын сақтайды.",
+          "en": "An equation equates two expressions. Adding or subtracting the same number on both sides preserves its solution set."
+        },
+        "hint": {
+          "ru": "Сначала убери +7, затем коэффициент 3.",
+          "kk": "Алдымен +7-ні, кейін 3 коэффициентін жой.",
+          "en": "Undo +7 first, then the factor 3."
+        },
+        "steps": [
+          {
+            "ru": "Вычитаем 7 из обеих частей: 3x=22−7=15.",
+            "kk": "Екі жақтан 7 азайтамыз: 3x=22−7=15.",
+            "en": "Subtract 7 from both sides: 3x=22−7=15."
+          },
+          {
+            "ru": "Делим обе части на 3: x=15/3.",
+            "kk": "Екі жақты 3-ке бөлеміз: x=15/3.",
+            "en": "Divide both sides by 3: x=15/3."
+          },
+          {
+            "ru": "Получаем x=5.",
+            "kk": "x=5 шығады.",
+            "en": "Obtain x=5."
+          }
+        ],
+        "check": {
+          "ru": "3×5+7=22.",
+          "kk": "3×5+7=22.",
+          "en": "3×5+7=22."
+        },
+        "trap": {
+          "ru": "Не принимай 7 за ответ только потому, что он явно указан в условии.",
+          "kk": "7 саны шартта көрсетілгендіктен оны жауап деп қабылдама.",
+          "en": "Do not select 7 merely because it appears in the question."
+        },
+        "alternative": {
+          "ru": "Изобрази весы: с обеих чаш убери по 7 единиц, оставшиеся 15 раздели на три равные группы.",
+          "kk": "Таразыны елестет: екі табақтан 7 бірліктен алып, қалған 15-ті үш тең топқа бөл.",
+          "en": "Imagine a balance: remove seven units from each side, then divide the remaining 15 into three equal groups."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 4x+9=33.",
+            "kk": "4x+9=33 теңдеуін шеш.",
+            "en": "Solve 4x+9=33."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "4x=24; x=6.",
+            "kk": "4x=24; x=6.",
+            "en": "4x=24; x=6."
+          }
+        },
+        "option_rationales": {
+          "4": {
+            "ru": "3×4+7=19, не 22.",
+            "kk": "3×4+7=19, 22 емес.",
+            "en": "3×4+7=19, not 22."
+          },
+          "5": {
+            "ru": "Верно: 3×5+7=22.",
+            "kk": "Дұрыс: 3×5+7=22.",
+            "en": "Correct: 3×5+7=22."
+          },
+          "7": {
+            "ru": "3×7+7=28, не 22.",
+            "kk": "3×7+7=28, 22 емес.",
+            "en": "3×7+7=28, not 22."
+          },
+          "9": {
+            "ru": "3×9+7=34, не 22.",
+            "kk": "3×9+7=34, 22 емес.",
+            "en": "3×9+7=34, not 22."
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-01-Q2",
@@ -103,7 +184,88 @@
           "ru": "10",
           "kk": "10"
         }
-      ]
+      ],
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если скобки целиком умножены на ненулевой коэффициент, удобно сначала разделить обе части на него.",
+          "kk": "Жақша толығымен нөлден өзге коэффициентке көбейтілсе, алдымен екі жақты соған бөлу ыңғайлы.",
+          "en": "When an entire parenthesis is multiplied by a nonzero coefficient, divide both sides by it first."
+        },
+        "hint": {
+          "ru": "4 умножается на всё выражение x−2. Что получится после деления на 4?",
+          "kk": "4 саны x−2 өрнегінің бәріне көбейтілген. 4-ке бөлгенде не шығады?",
+          "en": "The 4 multiplies all of x−2. What remains after division by 4?"
+        },
+        "steps": [
+          {
+            "ru": "4(x−2)=20 ⇒ x−2=5.",
+            "kk": "4(x−2)=20 ⇒ x−2=5.",
+            "en": "4(x−2)=20 ⇒ x−2=5."
+          },
+          {
+            "ru": "Прибавляем 2 к обеим частям: x=5+2.",
+            "kk": "Екі жаққа 2 қосамыз: x=5+2.",
+            "en": "Add 2 to both sides: x=5+2."
+          },
+          {
+            "ru": "x=7.",
+            "kk": "x=7.",
+            "en": "x=7."
+          }
+        ],
+        "check": {
+          "ru": "4(7−2)=4×5=20.",
+          "kk": "4(7−2)=4×5=20.",
+          "en": "4(7−2)=4×5=20."
+        },
+        "trap": {
+          "ru": "5 — промежуточное значение x−2, а не x.",
+          "kk": "5 — x−2 өрнегінің аралық мәні, x емес.",
+          "en": "5 is the intermediate value of x−2, not x."
+        },
+        "alternative": {
+          "ru": "Раскрываем скобки: 4x−8=20, 4x=28, x=7.",
+          "kk": "Жақшаны ашамыз: 4x−8=20, 4x=28, x=7.",
+          "en": "Expand: 4x−8=20, 4x=28, x=7."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 3(x−4)=18.",
+            "kk": "3(x−4)=18 теңдеуін шеш.",
+            "en": "Solve 3(x−4)=18."
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "x−4=6; x=10.",
+            "kk": "x−4=6; x=10.",
+            "en": "x−4=6; x=10."
+          }
+        },
+        "option_rationales": {
+          "5": {
+            "ru": "4(5−2)=12; остановка на промежуточном результате.",
+            "kk": "4(5−2)=12; аралық нәтижеде тоқтап қалу.",
+            "en": "4(5−2)=12; stopping at the intermediate value."
+          },
+          "7": {
+            "ru": "Верно: 4(7−2)=20.",
+            "kk": "Дұрыс: 4(7−2)=20.",
+            "en": "Correct: 4(7−2)=20."
+          },
+          "8": {
+            "ru": "4(8−2)=24.",
+            "kk": "4(8−2)=24.",
+            "en": "4(8−2)=24."
+          },
+          "10": {
+            "ru": "4(10−2)=32.",
+            "kk": "4(10−2)=32.",
+            "en": "4(10−2)=32."
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-01-Q3",
@@ -154,7 +316,88 @@
           "ru": "6",
           "kk": "6"
         }
-      ]
+      ],
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если переменная присутствует в обеих частях, собери подобные члены в одной части, сохраняя равенство.",
+          "kk": "Айнымалы екі жақта да болса, теңдікті сақтап, ұқсас мүшелерді бір жаққа жина.",
+          "en": "When the variable occurs on both sides, collect like terms on one side while preserving equality."
+        },
+        "hint": {
+          "ru": "Вычти 2x из обеих частей, затем 8.",
+          "kk": "Екі жақтан 2x, содан кейін 8 азайт.",
+          "en": "Subtract 2x from both sides, then 8."
+        },
+        "steps": [
+          {
+            "ru": "5x+8−2x=20, то есть 3x+8=20.",
+            "kk": "5x+8−2x=20, яғни 3x+8=20.",
+            "en": "5x+8−2x=20, or 3x+8=20."
+          },
+          {
+            "ru": "3x=20−8=12.",
+            "kk": "3x=20−8=12.",
+            "en": "3x=20−8=12."
+          },
+          {
+            "ru": "x=12/3=4.",
+            "kk": "x=12/3=4.",
+            "en": "x=12/3=4."
+          }
+        ],
+        "check": {
+          "ru": "При x=4 слева и справа 28.",
+          "kk": "x=4 кезінде екі жақ та 28-ге тең.",
+          "en": "At x=4, both sides equal 28."
+        },
+        "trap": {
+          "ru": "Не складывай 5x и 2x при переносе: вычитаем 2x из обеих частей.",
+          "kk": "2x-ті ауыстырғанда 5x пен 2x-ті қоспа: екі жақтан 2x азайтамыз.",
+          "en": "Do not add 5x and 2x when collecting them: subtract 2x from both sides."
+        },
+        "alternative": {
+          "ru": "Графики y=5x+8 и y=2x+20 пересекаются при x=4, y=28.",
+          "kk": "y=5x+8 және y=2x+20 графиктері x=4, y=28 нүктесінде қиылысады.",
+          "en": "The graphs y=5x+8 and y=2x+20 intersect at x=4, y=28."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 7x+3=4x+18.",
+            "kk": "7x+3=4x+18 теңдеуін шеш.",
+            "en": "Solve 7x+3=4x+18."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "3x=15; x=5.",
+            "kk": "3x=15; x=5.",
+            "en": "3x=15; x=5."
+          }
+        },
+        "option_rationales": {
+          "2": {
+            "ru": "При x=2: 18≠24.",
+            "kk": "x=2: 18≠24.",
+            "en": "At x=2: 18≠24."
+          },
+          "3": {
+            "ru": "При x=3: 23≠26.",
+            "kk": "x=3: 23≠26.",
+            "en": "At x=3: 23≠26."
+          },
+          "4": {
+            "ru": "Верно: 28=28.",
+            "kk": "Дұрыс: 28=28.",
+            "en": "Correct: 28=28."
+          },
+          "6": {
+            "ru": "При x=6: 38≠32.",
+            "kk": "x=6: 38≠32.",
+            "en": "At x=6: 38≠32."
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-01-Q4",
@@ -205,7 +448,88 @@
           "ru": "Нет решений",
           "kk": "Шешімі жоқ"
         }
-      ]
+      ],
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейное уравнение ax+b=cx+d имеет одно решение при a≠c, ни одного при a=c и b≠d, бесконечно много при a=c и b=d.",
+          "kk": "ax+b=cx+d сызықтық теңдеуінің a≠c болса бір шешімі, a=c және b≠d болса шешімі жоқ, a=c және b=d болса шексіз көп шешімі бар.",
+          "en": "The linear equation ax+b=cx+d has one solution if a≠c, none if a=c and b≠d, infinitely many if a=c and b=d."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни обе части: останется ли x?",
+          "kk": "Жақшаны ашып, екі жақты салыстыр: x қалады ма?",
+          "en": "Expand and compare the two sides: will x remain?"
+        },
+        "steps": [
+          {
+            "ru": "2(x+3)=2x+6.",
+            "kk": "2(x+3)=2x+6.",
+            "en": "2(x+3)=2x+6."
+          },
+          {
+            "ru": "Вычитаем 2x: 6=7.",
+            "kk": "2x-ті азайтамыз: 6=7.",
+            "en": "Subtract 2x: 6=7."
+          },
+          {
+            "ru": "6≠7 при любом x, поэтому решений нет.",
+            "kk": "Кез келген x үшін 6≠7, сондықтан шешімі жоқ.",
+            "en": "6≠7 for every x, so there is no solution."
+          }
+        ],
+        "check": {
+          "ru": "Разность левой и правой частей всегда −1, а для решения она должна быть нулём.",
+          "kk": "Сол және оң жақтардың айырмасы әрқашан −1, ал шешім үшін нөл болуы керек.",
+          "en": "The difference between the two sides is always −1; a solution would require zero."
+        },
+        "trap": {
+          "ru": "Исчезновение x не означает автоматически бесконечно много решений: проверь оставшееся равенство.",
+          "kk": "x жойылса, шешімдер автоматты түрде шексіз көп болмайды: қалған теңдікті тексер.",
+          "en": "Cancellation of x does not automatically mean infinitely many solutions: inspect the remaining equality."
+        },
+        "alternative": {
+          "ru": "Прямые y=2x+6 и y=2x+7 имеют одинаковый наклон и разные свободные члены, поэтому не пересекаются.",
+          "kk": "y=2x+6 және y=2x+7 түзулерінің көлбеулік коэффициенттері тең, бос мүшелері әртүрлі, сондықтан қиылыспайды.",
+          "en": "The lines y=2x+6 and y=2x+7 have equal slopes and different intercepts, so they never intersect."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько решений имеет 3(x+2)=3x+6? Введи «infinitely many».",
+            "kk": "3(x+2)=3x+6 теңдеуінің неше шешімі бар? «infinitely many» деп жаз.",
+            "en": "How many solutions does 3(x+2)=3x+6 have? Enter 'infinitely many'."
+          },
+          "answer": "infinitely many",
+          "solution": {
+            "ru": "Обе части равны 3x+6 для любого действительного x.",
+            "kk": "Кез келген нақты x үшін екі жақ та 3x+6-ға тең.",
+            "en": "Both sides equal 3x+6 for every real x."
+          }
+        },
+        "option_rationales": {
+          "Exactly one: x = 1": {
+            "ru": "При x=1: 8≠9.",
+            "kk": "x=1: 8≠9.",
+            "en": "At x=1: 8≠9."
+          },
+          "Exactly one: x = 7": {
+            "ru": "При x=7: 20≠21.",
+            "kk": "x=7: 20≠21.",
+            "en": "At x=7: 20≠21."
+          },
+          "Infinitely many solutions": {
+            "ru": "Бесконечно много было бы при совпадении обеих частей; здесь 6≠7.",
+            "kk": "Екі жақ бірдей болса, шешімдер шексіз көп болар еді; мұнда 6≠7.",
+            "en": "Infinitely many would require identical sides; here 6≠7."
+          },
+          "No solution": {
+            "ru": "Верно: равенство 6=7 невозможно.",
+            "kk": "Дұрыс: 6=7 теңдігі мүмкін емес.",
+            "en": "Correct: 6=7 is impossible."
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-01-Q5",
@@ -256,7 +580,88 @@
           "ru": "13",
           "kk": "13"
         }
-      ]
+      ],
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Стоимость с фиксированной платой моделируется формулой C=b+rm, где b — начальная плата, r — цена за единицу, m — количество единиц.",
+          "kk": "Тұрақты ақысы бар құн C=b+rm формуласымен модельденеді: b — бастапқы ақы, r — бірлік бағасы, m — бірлік саны.",
+          "en": "A fixed-fee cost is modeled by C=b+rm, where b is the initial fee, r the price per unit, and m the number of units."
+        },
+        "hint": {
+          "ru": "Из общей стоимости сначала вычти фиксированную плату.",
+          "kk": "Жалпы құннан алдымен тұрақты ақыны азайт.",
+          "en": "Subtract the fixed fee from the total first."
+        },
+        "steps": [
+          {
+            "ru": "Обозначим число миль m. Уравнение 12+3m=39.",
+            "kk": "Миль санын m деп белгілейміз. Теңдеу: 12+3m=39.",
+            "en": "Let m be miles. Equation: 12+3m=39."
+          },
+          {
+            "ru": "39−12=27 долларов — плата за расстояние.",
+            "kk": "39−12=27 доллар — қашықтық үшін ақы.",
+            "en": "39−12=27 dollars is the distance charge."
+          },
+          {
+            "ru": "27 долларов ÷ 3 доллара за милю = 9 миль.",
+            "kk": "27 доллар ÷ миліне 3 доллар = 9 миль.",
+            "en": "27 dollars divided by 3 dollars per mile equals 9 miles."
+          }
+        ],
+        "check": {
+          "ru": "12+3×9=39; единицы ответа — мили.",
+          "kk": "12+3×9=39; жауап бірлігі — миль.",
+          "en": "12+3×9=39; the answer unit is miles."
+        },
+        "trap": {
+          "ru": "39/3=13 игнорирует фиксированную плату.",
+          "kk": "39/3=13 тұрақты ақыны ескермейді.",
+          "en": "39/3=13 ignores the fixed fee."
+        },
+        "alternative": {
+          "ru": "На графике C=12+3m начальная высота 12; поднимаемся до C=39 на 27 единиц, что соответствует 9 шагам по оси m.",
+          "kk": "C=12+3m графигінің бастапқы биіктігі 12; C=39-ға 27 бірлік көтерілу m осіндегі 9 қадамға сәйкес.",
+          "en": "On C=12+3m the initial height is 12; rising 27 units to C=39 corresponds to nine steps along m."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Такси стоит $8 плюс $4 за милю. Поездка стоит $44. Сколько миль?",
+            "kk": "Такси ақысы $8 және әр мильге $4. Жол ақысы $44. Неше миль?",
+            "en": "A taxi charges $8 plus $4 per mile. The fare is $44. How many miles?"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "44−8=36; 36/4=9.",
+            "kk": "44−8=36; 36/4=9.",
+            "en": "44−8=36; 36/4=9."
+          }
+        },
+        "option_rationales": {
+          "7": {
+            "ru": "7 миль стоят 12+21=33.",
+            "kk": "7 миль құны 12+21=33.",
+            "en": "7 miles cost 12+21=33."
+          },
+          "8": {
+            "ru": "8 миль стоят 12+24=36.",
+            "kk": "8 миль құны 12+24=36.",
+            "en": "8 miles cost 12+24=36."
+          },
+          "9": {
+            "ru": "Верно: 9 миль стоят 39.",
+            "kk": "Дұрыс: 9 миль құны 39.",
+            "en": "Correct: 9 miles cost 39."
+          },
+          "13": {
+            "ru": "13 миль стоят 12+39=51.",
+            "kk": "13 миль құны 12+39=51.",
+            "en": "13 miles cost 12+39=51."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-01-Q1",
