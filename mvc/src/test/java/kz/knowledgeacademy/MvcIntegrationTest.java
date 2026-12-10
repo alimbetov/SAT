@@ -48,7 +48,7 @@ class MvcIntegrationTest {
         }
     }
     @Test void allBanksLoadAndRender() throws Exception {
-        var c=browser();assertEquals(14,bank.banks().size());assertEquals(1261,bank.total());
+        var c=browser();assertEquals(14,bank.banks().size());assertEquals(1277,bank.total());
         assertEquals(200,get(c,"/").statusCode());
         for(var b:bank.banks())assertEquals(200,get(c,"/learn/"+b.id()+"/1?lang=ru").statusCode(),b.id());
     }

@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1261,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1261,transfers);
+            assertEquals(1277,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1277,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -812,6 +812,20 @@ class ExtraLessonTest {
             assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
             for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("rw",n,lang,depth).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("rw",n,lang,transfer.get(n-85)).orElseThrow().correct(),"rw/"+n);
+            assertFalse(bank.checkTransfer("rw",n,lang,"wrong answer").orElseThrow().correct());
+        }
+    }
+    @Test void readingWritingReleaseR2E4B(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var primary=java.util.List.of("The clockmaker says, 'My grandfather taught me to repair it; no price can replace that memory.'","The claim is supported because (48−30)/48 = 0.375.","The shared error is consistent with a common source, though it does not establish the exact copying history.","The class adopted an efficiency measure that accounts for both strength and material use.","restrict","To connect an abstract principle to a familiar experience before presenting an experiment.","They disagree about whether the unresolved ending is a strength or a weakness.","custody","The detection rate at 10°C was seven percentage points higher than at 30°C.","Instead","Lake Atlas has a larger surface area than Lake Orin, yet Orin is deeper on average.","however","architects'",",","reach",";");
+        var transfer=java.util.List.of("A","25","A","A","restricts","A","A","custody","8","Instead","A","however","dancers'",",","work",";");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=105;n<=120;n++){
+            assertTrue(bank.check("rw",n,lang,primary.get(n-105)).correct(),"rw/"+n);
+            var e=bank.extra("rw",n,lang).orElseThrow();
+            assertEquals(4,e.options().size());
+            assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
+            for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("rw",n,lang,depth).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("rw",n,lang,transfer.get(n-105)).orElseThrow().correct(),"rw/"+n);
             assertFalse(bank.checkTransfer("rw",n,lang,"wrong answer").orElseThrow().correct());
         }
     }

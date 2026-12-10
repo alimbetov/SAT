@@ -26,3 +26,6 @@ Rebased on concurrent HEAD d002f50; preserve EF 085–088 and append EF 089–10
 
 ## RELEASE-R2E.4A — RW 085–104 evidence and synthesis
 Twenty original author candidates, five per domain, with individual localized H1–H3, EXTRA, four rationales, mnemonic, recall and transfer. Previous 84 records unchanged. RW 104/300; English 312/700; global 1261/1649. Keys balanced at 26 each and screened for triple and adjacent repeated four-key sequences. Exact context screen within RW passed. Draft a19c7135a2e69532af1d8e66c37f31ef278a400e integrated atomically; independent language/semantic review, difficulty calibration, retention and exact-SHA CI pending. Remaining 16 to RW 120.
+
+## RELEASE-R2E.4B — RW 105–120 intermediate milestone
+Sixteen original author candidates, four per domain, with localized H1–H3, EXTRA, four rationales, mnemonic, recall and transfer. Previous 104 records unchanged. RW 120/300; English 328/700; global 1277/1649. Keys balanced at 30 per letter; no triple or adjacent repeated four-letter block. Exact context screen within RW passed. Draft a5480b265383106118deab47a8e95b097c1309e3 integrated atomically. Independent language/semantic review, difficulty calibration, retention and exact-SHA CI pending.

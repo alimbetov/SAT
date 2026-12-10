@@ -12974,6 +12974,2086 @@
           }
         }
       }
+    },
+    {
+      "id": "R13-RW-105",
+      "domain": "Information and Ideas",
+      "skill": "textual_evidence",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "In an original story, a clockmaker refuses to sell a family clock even when a collector offers a large sum. A student claims that the clock's personal significance outweighs its market value for the clockmaker.",
+      "prompt_en": "Which choice best supports the claim?",
+      "options_en": [
+        "The clockmaker says, 'My grandfather taught me to repair it; no price can replace that memory.'",
+        "The collector arrives at noon.",
+        "The clock has a brass mechanism.",
+        "The shop has three other clocks."
+      ],
+      "key": "A",
+      "answer_en": "The clockmaker says, 'My grandfather taught me to repair it; no price can replace that memory.'",
+      "explanation": {
+        "en": "The quotation explicitly values memory above price.",
+        "ru": "Цитата прямо ставит память выше цены.",
+        "kk": "Дәйексөз естелікті бағадан жоғары қояды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Evidence should directly connect the character's decision to the proposed motive.",
+          "ru": "Доказательство должно связывать решение героя с предполагаемым мотивом.",
+          "kk": "Дәлел кейіпкер шешімін болжанған себеппен байланыстыруы керек."
+        },
+        "hint": {
+          "en": "Identify the claimed motive.",
+          "ru": "Найди предполагаемый мотив.",
+          "kk": "Болжанған себепті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the claimed motive.",
+            "ru": "Найди предполагаемый мотив.",
+            "kk": "Болжанған себепті тап."
+          },
+          {
+            "en": "Look for a statement linking the clock to a memory.",
+            "ru": "Найди высказывание о связи часов с памятью.",
+            "kk": "Сағатты естелікпен байланыстыратын сөзді тап."
+          },
+          {
+            "en": "Compare relevance to the refusal, not physical descriptions.",
+            "ru": "Сравни связь с отказом, а не описания предмета.",
+            "kk": "Зат сипаттамасын емес, бас тартуға қатысын салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the claimed motive.",
+            "ru": "Найди предполагаемый мотив.",
+            "kk": "Болжанған себепті тап."
+          },
+          {
+            "en": "Look for a statement linking the clock to a memory.",
+            "ru": "Найди высказывание о связи часов с памятью.",
+            "kk": "Сағатты естелікпен байланыстыратын сөзді тап."
+          },
+          {
+            "en": "The quotation explicitly values memory above price.",
+            "ru": "Цитата прямо ставит память выше цены.",
+            "kk": "Дәйексөз естелікті бағадан жоғары қояды."
+          }
+        ],
+        "check": {
+          "en": "The quotation explicitly values memory above price.",
+          "ru": "Цитата прямо ставит память выше цены.",
+          "kk": "Дәйексөз естелікті бағадан жоғары қояды."
+        },
+        "trap": {
+          "en": "Arrival time does not explain the refusal.",
+          "ru": "Время прихода не объясняет отказ.",
+          "kk": "Келу уақыты бас тартуды түсіндірмейді."
+        },
+        "alternative": {
+          "en": "Underline the words memory and price and connect them to the refusal.",
+          "ru": "Подчеркни memory и price и свяжи с отказом.",
+          "kk": "Memory және price сөздерін сызып, бас тартумен байланыстыр."
+        },
+        "mnemonic": {
+          "en": "Claim about motive → words or actions showing motive.",
+          "ru": "Тезис о мотиве → слова или поступки, показывающие мотив.",
+          "kk": "Себеп туралы тезис → себепті көрсететін сөз не әрекет."
+        },
+        "recall_prompt": {
+          "en": "Invent a quotation showing why someone values an old object.",
+          "ru": "Придумай цитату о ценности старой вещи для человека.",
+          "kk": "Адам ескі затты неге бағалайтынын көрсететін сөз ойла."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A student says a character values fairness. A: She shares the prize equally. B: She wears a green coat. Which supports the claim?",
+            "ru": "Выполни задание: A student says a character values fairness. A: She shares the prize equally. B: She wears a green coat. Which supports the claim?",
+            "kk": "Тапсырманы орында: A student says a character values fairness. A: She shares the prize equally. B: She wears a green coat. Which supports the claim?"
+          },
+          "answer": "A",
+          "solution": {
+            "en": "Sharing equally directly illustrates fairness.",
+            "ru": "Равное распределение иллюстрирует справедливость.",
+            "kk": "Тең бөлу әділдікті көрсетеді."
+          }
+        },
+        "option_rationales": {
+          "The clockmaker says, 'My grandfather taught me to repair it; no price can replace that memory.'": {
+            "en": "The quotation explicitly values memory above price.",
+            "ru": "Цитата прямо ставит память выше цены.",
+            "kk": "Дәйексөз естелікті бағадан жоғары қояды."
+          },
+          "The collector arrives at noon.": {
+            "en": "Arrival time does not explain the refusal.",
+            "ru": "Время прихода не объясняет отказ.",
+            "kk": "Келу уақыты бас тартуды түсіндірмейді."
+          },
+          "The clock has a brass mechanism.": {
+            "en": "Mechanism material does not establish personal value.",
+            "ru": "Материал механизма не доказывает личную ценность.",
+            "kk": "Механизм материалы жеке құндылықты дәлелдемейді."
+          },
+          "The shop has three other clocks.": {
+            "en": "Other clocks do not establish the motive.",
+            "ru": "Другие часы не доказывают мотив.",
+            "kk": "Басқа сағаттар себепті дәлелдемейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-106",
+      "domain": "Information and Ideas",
+      "skill": "quantitative_evidence",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "A fictional farm measured water consumption per kilogram of tomatoes: Method K, 48 liters; Method L, 36 liters; Method M, 30 liters. A student claims that M uses 37.5% less water per kilogram than K.",
+      "prompt_en": "Which choice best evaluates the claim?",
+      "options_en": [
+        "The claim is supported because (48−30)/48 = 0.375.",
+        "The claim is unsupported because the difference is 18 liters, not 37.5 liters.",
+        "The claim is unsupported because 30/48 = 0.625.",
+        "The claim is supported because 48/30 = 1.6."
+      ],
+      "key": "A",
+      "answer_en": "The claim is supported because (48−30)/48 = 0.375.",
+      "explanation": {
+        "en": "18/48 = 37.5%, exactly the stated reduction.",
+        "ru": "18/48 = 37,5%, это указанное снижение.",
+        "kk": "18/48 = 37,5%, бұл берілген азаю."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A relative reduction uses the original value as denominator.",
+          "ru": "Относительное уменьшение рассчитывают от исходной величины.",
+          "kk": "Салыстырмалы азаю бастапқы шамаға бөлінеді."
+        },
+        "hint": {
+          "en": "Identify the baseline method.",
+          "ru": "Определи исходный метод.",
+          "kk": "Бастапқы әдісті анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the baseline method.",
+            "ru": "Определи исходный метод.",
+            "kk": "Бастапқы әдісті анықта."
+          },
+          {
+            "en": "Find the absolute difference.",
+            "ru": "Найди абсолютную разность.",
+            "kk": "Абсолют айырманы тап."
+          },
+          {
+            "en": "Divide the difference by the baseline and convert to percent.",
+            "ru": "Раздели разность на базу и переведи в проценты.",
+            "kk": "Айырманы бастапқы шамаға бөліп, пайызға айналдыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the baseline method.",
+            "ru": "Определи исходный метод.",
+            "kk": "Бастапқы әдісті анықта."
+          },
+          {
+            "en": "Find the absolute difference.",
+            "ru": "Найди абсолютную разность.",
+            "kk": "Абсолют айырманы тап."
+          },
+          {
+            "en": "18/48 = 37.5%, exactly the stated reduction.",
+            "ru": "18/48 = 37,5%, это указанное снижение.",
+            "kk": "18/48 = 37,5%, бұл берілген азаю."
+          }
+        ],
+        "check": {
+          "en": "18/48 = 37.5%, exactly the stated reduction.",
+          "ru": "18/48 = 37,5%, это указанное снижение.",
+          "kk": "18/48 = 37,5%, бұл берілген азаю."
+        },
+        "trap": {
+          "en": "Liters and percent are different units.",
+          "ru": "Литры и проценты — разные единицы.",
+          "kk": "Литр мен пайыз әртүрлі өлшем."
+        },
+        "alternative": {
+          "en": "Use 1−30/48 instead of subtracting first.",
+          "ru": "Используй 1−30/48 вместо первого вычитания.",
+          "kk": "Алдымен азайтудың орнына 1−30/48 қолдан."
+        },
+        "mnemonic": {
+          "en": "Percent reduction = lost/original.",
+          "ru": "Процент снижения = потеря/исходное.",
+          "kk": "Азаю пайызы = айырма/бастапқы."
+        },
+        "recall_prompt": {
+          "en": "Explain why dividing by 30 answers a different question.",
+          "ru": "Объясни, почему деление на 30 отвечает на другой вопрос.",
+          "kk": "30-ға бөлу неге басқа сұраққа жауап екенін түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Energy use falls from 80 to 60 units. Enter the percent reduction as a number.",
+            "ru": "Выполни задание: Energy use falls from 80 to 60 units. Enter the percent reduction as a number.",
+            "kk": "Тапсырманы орында: Energy use falls from 80 to 60 units. Enter the percent reduction as a number."
+          },
+          "answer": "25",
+          "solution": {
+            "en": "(80−60)/80=0.25=25%.",
+            "ru": "(80−60)/80=0,25=25%.",
+            "kk": "(80−60)/80=0,25=25%."
+          }
+        },
+        "option_rationales": {
+          "The claim is supported because (48−30)/48 = 0.375.": {
+            "en": "18/48 = 37.5%, exactly the stated reduction.",
+            "ru": "18/48 = 37,5%, это указанное снижение.",
+            "kk": "18/48 = 37,5%, бұл берілген азаю."
+          },
+          "The claim is unsupported because the difference is 18 liters, not 37.5 liters.": {
+            "en": "Liters and percent are different units.",
+            "ru": "Литры и проценты — разные единицы.",
+            "kk": "Литр мен пайыз әртүрлі өлшем."
+          },
+          "The claim is unsupported because 30/48 = 0.625.": {
+            "en": "0.625 is the remaining fraction, not the reduction.",
+            "ru": "0,625 — оставшаяся доля, не снижение.",
+            "kk": "0,625 — қалған үлес, азаю емес."
+          },
+          "The claim is supported because 48/30 = 1.6.": {
+            "en": "1.6 is a ratio in the reverse direction.",
+            "ru": "1,6 — отношение в обратном направлении.",
+            "kk": "1,6 — кері бағыттағы қатынас."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-107",
+      "domain": "Information and Ideas",
+      "skill": "inference",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "A fictional research team examined two copies of an ancient text. Both share a rare spelling error in the same sentence, but each has other unique errors. The team suggests that the copies may derive from a shared earlier version.",
+      "prompt_en": "Which conclusion is best supported?",
+      "options_en": [
+        "One copy must have been made directly from the other.",
+        "Both copies were written by the same person.",
+        "The unique errors prove the texts are unrelated.",
+        "The shared error is consistent with a common source, though it does not establish the exact copying history."
+      ],
+      "key": "D",
+      "answer_en": "The shared error is consistent with a common source, though it does not establish the exact copying history.",
+      "explanation": {
+        "en": "It preserves the tentative common-source hypothesis.",
+        "ru": "Сохраняет предварительную гипотезу общего источника.",
+        "kk": "Ортақ дереккөз туралы алдын ала болжамды сақтайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A shared unusual feature can support a hypothesis without proving a unique explanation.",
+          "ru": "Общая необычная черта поддерживает гипотезу, но не доказывает единственное объяснение.",
+          "kk": "Ортақ ерекше белгі болжамды қолдайды, бірақ жалғыз түсіндірмені дәлелдемейді."
+        },
+        "hint": {
+          "en": "Separate shared and unique features.",
+          "ru": "Раздели общие и уникальные признаки.",
+          "kk": "Ортақ және ерекше белгіні ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Separate shared and unique features.",
+            "ru": "Раздели общие и уникальные признаки.",
+            "kk": "Ортақ және ерекше белгіні ажырат."
+          },
+          {
+            "en": "What hypothesis explains the shared error?",
+            "ru": "Какая гипотеза объясняет общую ошибку?",
+            "kk": "Ортақ қатені қай болжам түсіндіреді?"
+          },
+          {
+            "en": "Avoid claiming a precise history without further evidence.",
+            "ru": "Не утверждай точную историю без дополнительных доказательств.",
+            "kk": "Қосымша дәлелсіз нақты тарихты бекітпе."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Separate shared and unique features.",
+            "ru": "Раздели общие и уникальные признаки.",
+            "kk": "Ортақ және ерекше белгіні ажырат."
+          },
+          {
+            "en": "What hypothesis explains the shared error?",
+            "ru": "Какая гипотеза объясняет общую ошибку?",
+            "kk": "Ортақ қатені қай болжам түсіндіреді?"
+          },
+          {
+            "en": "It preserves the tentative common-source hypothesis.",
+            "ru": "Сохраняет предварительную гипотезу общего источника.",
+            "kk": "Ортақ дереккөз туралы алдын ала болжамды сақтайды."
+          }
+        ],
+        "check": {
+          "en": "It preserves the tentative common-source hypothesis.",
+          "ru": "Сохраняет предварительную гипотезу общего источника.",
+          "kk": "Ортақ дереккөз туралы алдын ала болжамды сақтайды."
+        },
+        "trap": {
+          "en": "Direct copying is only one possible explanation.",
+          "ru": "Прямое копирование — лишь одно возможное объяснение.",
+          "kk": "Тікелей көшіру бір ғана мүмкін түсіндірме."
+        },
+        "alternative": {
+          "en": "Draw two branches from a possible common ancestor.",
+          "ru": "Нарисуй две ветви от возможного общего источника.",
+          "kk": "Мүмкін ортақ түпнұсқадан екі тармақ сыз."
+        },
+        "mnemonic": {
+          "en": "Consistent with ≠ proven by.",
+          "ru": "Согласуется с ≠ доказано.",
+          "kk": "Сәйкес келеді ≠ дәлелденген."
+        },
+        "recall_prompt": {
+          "en": "Name evidence that could distinguish direct copying from a common source.",
+          "ru": "Назови данные, различающие прямое копирование и общий источник.",
+          "kk": "Тікелей көшіру мен ортақ дереккөзді ажырататын дәлел ата."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Two notebooks share an unusual typo. A: possibly a shared source. B: definitely the same writer.",
+            "ru": "Выполни задание: Two notebooks share an unusual typo. A: possibly a shared source. B: definitely the same writer.",
+            "kk": "Тапсырманы орында: Two notebooks share an unusual typo. A: possibly a shared source. B: definitely the same writer."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "A is cautious and consistent with the evidence.",
+            "ru": "A осторожно соответствует данным.",
+            "kk": "A сақ әрі дәлелге сай."
+          }
+        },
+        "option_rationales": {
+          "The shared error is consistent with a common source, though it does not establish the exact copying history.": {
+            "en": "It preserves the tentative common-source hypothesis.",
+            "ru": "Сохраняет предварительную гипотезу общего источника.",
+            "kk": "Ортақ дереккөз туралы алдын ала болжамды сақтайды."
+          },
+          "One copy must have been made directly from the other.": {
+            "en": "Direct copying is only one possible explanation.",
+            "ru": "Прямое копирование — лишь одно возможное объяснение.",
+            "kk": "Тікелей көшіру бір ғана мүмкін түсіндірме."
+          },
+          "Both copies were written by the same person.": {
+            "en": "Authorship is not established.",
+            "ru": "Авторство не установлено.",
+            "kk": "Авторлық анықталмаған."
+          },
+          "The unique errors prove the texts are unrelated.": {
+            "en": "Unique errors do not exclude a shared source.",
+            "ru": "Уникальные ошибки не исключают общий источник.",
+            "kk": "Ерекше қате ортақ дереккөзді жоққа шығармайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-108",
+      "domain": "Information and Ideas",
+      "skill": "central",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "A teacher asked students to build paper bridges. Some bridges held heavy loads but used much paper; others held lighter loads with very little paper. The class then compared load capacity per gram of material rather than judging capacity alone.",
+      "prompt_en": "Which choice best states the main idea?",
+      "options_en": [
+        "The class adopted an efficiency measure that accounts for both strength and material use.",
+        "The class decided that all heavy bridges were weak.",
+        "The teacher required every bridge to use the same paper mass.",
+        "The students stopped testing load capacity."
+      ],
+      "key": "A",
+      "answer_en": "The class adopted an efficiency measure that accounts for both strength and material use.",
+      "explanation": {
+        "en": "Capacity per gram combines load and paper mass.",
+        "ru": "Нагрузка на грамм объединяет прочность и массу бумаги.",
+        "kk": "Грамға жүктеме беріктік пен қағаз массасын біріктіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The main idea may involve a change in the criterion used to evaluate results.",
+          "ru": "Главная мысль может заключаться в изменении критерия оценки.",
+          "kk": "Негізгі ой бағалау критерийінің өзгеруінде болуы мүмкін."
+        },
+        "hint": {
+          "en": "Identify the original measurement.",
+          "ru": "Найди исходный показатель.",
+          "kk": "Бастапқы көрсеткішті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the original measurement.",
+            "ru": "Найди исходный показатель.",
+            "kk": "Бастапқы көрсеткішті тап."
+          },
+          {
+            "en": "Find what the class added to its comparison.",
+            "ru": "Найди, что добавили к сравнению.",
+            "kk": "Салыстыруға не қосылғанын тап."
+          },
+          {
+            "en": "Summarize the new evaluation method.",
+            "ru": "Обобщи новый метод оценки.",
+            "kk": "Жаңа бағалау әдісін қорытындыла."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the original measurement.",
+            "ru": "Найди исходный показатель.",
+            "kk": "Бастапқы көрсеткішті тап."
+          },
+          {
+            "en": "Find what the class added to its comparison.",
+            "ru": "Найди, что добавили к сравнению.",
+            "kk": "Салыстыруға не қосылғанын тап."
+          },
+          {
+            "en": "Capacity per gram combines load and paper mass.",
+            "ru": "Нагрузка на грамм объединяет прочность и массу бумаги.",
+            "kk": "Грамға жүктеме беріктік пен қағаз массасын біріктіреді."
+          }
+        ],
+        "check": {
+          "en": "Capacity per gram combines load and paper mass.",
+          "ru": "Нагрузка на грамм объединяет прочность и массу бумаги.",
+          "kk": "Грамға жүктеме беріктік пен қағаз массасын біріктіреді."
+        },
+        "trap": {
+          "en": "Heavy bridges were not necessarily weak.",
+          "ru": "Тяжёлые мосты не названы слабыми.",
+          "kk": "Ауыр көпірлер әлсіз деп айтылмаған."
+        },
+        "alternative": {
+          "en": "Express the new metric as load divided by mass.",
+          "ru": "Запиши новую метрику как нагрузку, делённую на массу.",
+          "kk": "Жаңа көрсеткішті жүктеме/масса деп жаз."
+        },
+        "mnemonic": {
+          "en": "Efficiency = output per resource unit.",
+          "ru": "Эффективность = результат на единицу ресурса.",
+          "kk": "Тиімділік = ресурс бірлігіне нәтиже."
+        },
+        "recall_prompt": {
+          "en": "Explain why maximum load and load per gram can rank bridges differently.",
+          "ru": "Объясни, почему максимальная нагрузка и нагрузка на грамм могут дать разные рейтинги.",
+          "kk": "Ең үлкен жүктеме мен грамға жүктеме неге әртүрлі рейтинг беретінін түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A machine is judged by output per watt rather than output alone. A: efficiency matters. B: output is ignored.",
+            "ru": "Выполни задание: A machine is judged by output per watt rather than output alone. A: efficiency matters. B: output is ignored.",
+            "kk": "Тапсырманы орында: A machine is judged by output per watt rather than output alone. A: efficiency matters. B: output is ignored."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "Output remains part of the ratio.",
+            "ru": "Результат остаётся частью отношения.",
+            "kk": "Нәтиже қатынастың бөлігі болып қалады."
+          }
+        },
+        "option_rationales": {
+          "The class adopted an efficiency measure that accounts for both strength and material use.": {
+            "en": "Capacity per gram combines load and paper mass.",
+            "ru": "Нагрузка на грамм объединяет прочность и массу бумаги.",
+            "kk": "Грамға жүктеме беріктік пен қағаз массасын біріктіреді."
+          },
+          "The class decided that all heavy bridges were weak.": {
+            "en": "Heavy bridges were not necessarily weak.",
+            "ru": "Тяжёлые мосты не названы слабыми.",
+            "kk": "Ауыр көпірлер әлсіз деп айтылмаған."
+          },
+          "The teacher required every bridge to use the same paper mass.": {
+            "en": "Equal mass was not required.",
+            "ru": "Одинаковая масса не требовалась.",
+            "kk": "Бірдей масса талап етілмеді."
+          },
+          "The students stopped testing load capacity.": {
+            "en": "Capacity remains in the new metric.",
+            "ru": "Нагрузка остаётся в новой метрике.",
+            "kk": "Жүктеме жаңа көрсеткіште қалады."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-109",
+      "domain": "Craft and Structure",
+      "skill": "words",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The scientist's initial description was broad, but later observations allowed her to ___ the species' geographic range to three valleys.",
+      "prompt_en": "Which choice completes the text with the most logical and precise word?",
+      "options_en": [
+        "restrict",
+        "expand",
+        "obscure",
+        "duplicate"
+      ],
+      "key": "A",
+      "answer_en": "restrict",
+      "explanation": {
+        "en": "Restrict means limit the range.",
+        "ru": "Restrict означает ограничить ареал.",
+        "kk": "Restrict ареалды шектеу деген сөз."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Context can require a narrowing meaning rather than a general synonym for change.",
+          "ru": "Контекст может требовать значения сужения, а не общего синонима изменения.",
+          "kk": "Контекст өзгерістің жалпы синонимін емес, тарылту мағынасын талап етуі мүмкін."
+        },
+        "hint": {
+          "en": "Contrast broad with three valleys.",
+          "ru": "Сопоставь broad и three valleys.",
+          "kk": "Broad пен three valleys сөздерін салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Contrast broad with three valleys.",
+            "ru": "Сопоставь broad и three valleys.",
+            "kk": "Broad пен three valleys сөздерін салыстыр."
+          },
+          {
+            "en": "Decide whether the range grows or shrinks.",
+            "ru": "Определи, расширяется или сужается ареал.",
+            "kk": "Ареал кеңейе ме, тарыла ма, анықта."
+          },
+          {
+            "en": "Choose the verb that sets a narrower limit.",
+            "ru": "Выбери глагол, устанавливающий более узкую границу.",
+            "kk": "Тар шек орнататын етістікті таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Contrast broad with three valleys.",
+            "ru": "Сопоставь broad и three valleys.",
+            "kk": "Broad пен three valleys сөздерін салыстыр."
+          },
+          {
+            "en": "Decide whether the range grows or shrinks.",
+            "ru": "Определи, расширяется или сужается ареал.",
+            "kk": "Ареал кеңейе ме, тарыла ма, анықта."
+          },
+          {
+            "en": "Restrict means limit the range.",
+            "ru": "Restrict означает ограничить ареал.",
+            "kk": "Restrict ареалды шектеу деген сөз."
+          }
+        ],
+        "check": {
+          "en": "Restrict means limit the range.",
+          "ru": "Restrict означает ограничить ареал.",
+          "kk": "Restrict ареалды шектеу деген сөз."
+        },
+        "trap": {
+          "en": "Expand means enlarge, the opposite direction.",
+          "ru": "Expand означает расширить, противоположное направление.",
+          "kk": "Expand кеңейту, қарсы бағыт."
+        },
+        "alternative": {
+          "en": "Substitute limit to three valleys.",
+          "ru": "Подставь limit to three valleys.",
+          "kk": "Limit to three valleys тіркесін қой."
+        },
+        "mnemonic": {
+          "en": "Broad → smaller boundary: narrowing verb.",
+          "ru": "Широкое → меньшая граница: глагол сужения.",
+          "kk": "Кең → кіші шекара: тарылту етістігі."
+        },
+        "recall_prompt": {
+          "en": "Write contrasting examples with restrict and expand.",
+          "ru": "Напиши противоположные примеры с restrict и expand.",
+          "kk": "Restrict пен expand сөздеріне қарама-қарсы мысал жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The rule limits access to staff. It ___ access. (restricts/expands)",
+            "ru": "Выполни задание: The rule limits access to staff. It ___ access. (restricts/expands)",
+            "kk": "Тапсырманы орында: The rule limits access to staff. It ___ access. (restricts/expands)"
+          },
+          "answer": "restricts",
+          "solution": {
+            "en": "Limits and restricts have the same sense here.",
+            "ru": "Limits и restricts здесь близки по смыслу.",
+            "kk": "Limits пен restricts мұнда мағыналас."
+          }
+        },
+        "option_rationales": {
+          "restrict": {
+            "en": "Restrict means limit the range.",
+            "ru": "Restrict означает ограничить ареал.",
+            "kk": "Restrict ареалды шектеу деген сөз."
+          },
+          "expand": {
+            "en": "Expand means enlarge, the opposite direction.",
+            "ru": "Expand означает расширить, противоположное направление.",
+            "kk": "Expand кеңейту, қарсы бағыт."
+          },
+          "obscure": {
+            "en": "Obscure means make unclear, not narrow.",
+            "ru": "Obscure означает затруднить понимание, не сузить.",
+            "kk": "Obscure түсініксіз ету, тарылту емес."
+          },
+          "duplicate": {
+            "en": "Duplicate means make a copy.",
+            "ru": "Duplicate означает копировать.",
+            "kk": "Duplicate көшірме жасау деген сөз."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-110",
+      "domain": "Craft and Structure",
+      "skill": "purpose",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "A report explains that sound travels through solid materials. It then asks readers to imagine listening through a closed wooden door before describing an experiment with vibration sensors.",
+      "prompt_en": "What is the primary function of the imagined scenario?",
+      "options_en": [
+        "To replace the experiment with a personal opinion.",
+        "To argue that wood blocks all sound.",
+        "To provide the final numerical results.",
+        "To connect an abstract principle to a familiar experience before presenting an experiment."
+      ],
+      "key": "D",
+      "answer_en": "To connect an abstract principle to a familiar experience before presenting an experiment.",
+      "explanation": {
+        "en": "The example gives an intuitive bridge to the experiment.",
+        "ru": "Пример создаёт интуитивный переход к опыту.",
+        "kk": "Мысал тәжірибеге түсінікті өткел береді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A familiar analogy can prepare readers to understand a technical explanation.",
+          "ru": "Знакомая аналогия помогает понять техническое объяснение.",
+          "kk": "Таныс ұқсастық техникалық түсіндірмені түсінуге көмектеседі."
+        },
+        "hint": {
+          "en": "Identify the technical principle.",
+          "ru": "Найди технический принцип.",
+          "kk": "Техникалық қағиданы тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the technical principle.",
+            "ru": "Найди технический принцип.",
+            "kk": "Техникалық қағиданы тап."
+          },
+          {
+            "en": "What does the door example make familiar?",
+            "ru": "Что делает понятным пример двери?",
+            "kk": "Есік мысалы нені таныс етеді?"
+          },
+          {
+            "en": "Connect its placement to the experiment that follows.",
+            "ru": "Свяжи его место с последующим опытом.",
+            "kk": "Оның орнын кейінгі тәжірибемен байланыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the technical principle.",
+            "ru": "Найди технический принцип.",
+            "kk": "Техникалық қағиданы тап."
+          },
+          {
+            "en": "What does the door example make familiar?",
+            "ru": "Что делает понятным пример двери?",
+            "kk": "Есік мысалы нені таныс етеді?"
+          },
+          {
+            "en": "The example gives an intuitive bridge to the experiment.",
+            "ru": "Пример создаёт интуитивный переход к опыту.",
+            "kk": "Мысал тәжірибеге түсінікті өткел береді."
+          }
+        ],
+        "check": {
+          "en": "The example gives an intuitive bridge to the experiment.",
+          "ru": "Пример создаёт интуитивный переход к опыту.",
+          "kk": "Мысал тәжірибеге түсінікті өткел береді."
+        },
+        "trap": {
+          "en": "The experiment still follows.",
+          "ru": "Эксперимент всё равно следует далее.",
+          "kk": "Тәжірибе кейін беріледі."
+        },
+        "alternative": {
+          "en": "Label the sequence principle, familiar illustration, experiment.",
+          "ru": "Пометь последовательность: принцип, знакомый пример, опыт.",
+          "kk": "Ретті белгіле: қағида, таныс мысал, тәжірибе."
+        },
+        "mnemonic": {
+          "en": "Abstract idea → everyday bridge → formal test.",
+          "ru": "Абстрактная идея → бытовой пример → формальная проверка.",
+          "kk": "Дерексіз ой → күнделікті мысал → ресми сынақ."
+        },
+        "recall_prompt": {
+          "en": "Explain a scientific concept using a familiar household example.",
+          "ru": "Объясни научное понятие бытовым примером.",
+          "kk": "Ғылыми ұғымды тұрмыстық мысалмен түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A physics text compares electric current to water flow before giving equations. A: intuitive illustration. B: final numerical proof.",
+            "ru": "Выполни задание: A physics text compares electric current to water flow before giving equations. A: intuitive illustration. B: final numerical proof.",
+            "kk": "Тапсырманы орында: A physics text compares electric current to water flow before giving equations. A: intuitive illustration. B: final numerical proof."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "The analogy prepares understanding; it is not proof.",
+            "ru": "Аналогия помогает понять, но не доказывает.",
+            "kk": "Ұқсастық түсінуге көмектеседі, дәлел емес."
+          }
+        },
+        "option_rationales": {
+          "To connect an abstract principle to a familiar experience before presenting an experiment.": {
+            "en": "The example gives an intuitive bridge to the experiment.",
+            "ru": "Пример создаёт интуитивный переход к опыту.",
+            "kk": "Мысал тәжірибеге түсінікті өткел береді."
+          },
+          "To replace the experiment with a personal opinion.": {
+            "en": "The experiment still follows.",
+            "ru": "Эксперимент всё равно следует далее.",
+            "kk": "Тәжірибе кейін беріледі."
+          },
+          "To argue that wood blocks all sound.": {
+            "en": "The example concerns sound passing through material.",
+            "ru": "Пример о прохождении звука через материал.",
+            "kk": "Мысал дыбыстың материалдан өтуі туралы."
+          },
+          "To provide the final numerical results.": {
+            "en": "No numerical results are given in the scenario.",
+            "ru": "Численные результаты не приведены.",
+            "kk": "Сандық нәтиже берілмеген."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-111",
+      "domain": "Craft and Structure",
+      "skill": "cross_text",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Text 1: A critic argues that a novel's unresolved ending invites readers to form their own interpretations. Text 2: Another critic argues that the same ending weakens the novel because earlier clues promise a clear resolution.",
+      "prompt_en": "How do the authors differ in their assessments?",
+      "options_en": [
+        "They disagree about whether the novel has an unresolved ending.",
+        "Both argue that the ending is the novel's main weakness.",
+        "Both claim that earlier clues are absent.",
+        "They disagree about whether the unresolved ending is a strength or a weakness."
+      ],
+      "key": "D",
+      "answer_en": "They disagree about whether the unresolved ending is a strength or a weakness.",
+      "explanation": {
+        "en": "Both see an unresolved ending but judge it differently.",
+        "ru": "Оба видят открытый финал, но оценивают его по-разному.",
+        "kk": "Екеуі ашық соңын көріп, әртүрлі бағалайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Distinguish shared observations from different evaluations.",
+          "ru": "Отделяй общие наблюдения от разных оценок.",
+          "kk": "Ортақ бақылауды әртүрлі бағадан ажырат."
+        },
+        "hint": {
+          "en": "Identify the feature discussed by both critics.",
+          "ru": "Найди общую черту, обсуждаемую критиками.",
+          "kk": "Екі сыншы талқылайтын ортақ белгіні тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the feature discussed by both critics.",
+            "ru": "Найди общую черту, обсуждаемую критиками.",
+            "kk": "Екі сыншы талқылайтын ортақ белгіні тап."
+          },
+          {
+            "en": "Determine whether each critic evaluates it positively or negatively.",
+            "ru": "Определи, положительно или отрицательно оценивает её каждый.",
+            "kk": "Әр сыншы оны оң не теріс бағалай ма, анықта."
+          },
+          {
+            "en": "Choose a statement preserving the disagreement in evaluation.",
+            "ru": "Выбери утверждение о различии оценок.",
+            "kk": "Бағалау айырмасын сақтайтын тұжырымды таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the feature discussed by both critics.",
+            "ru": "Найди общую черту, обсуждаемую критиками.",
+            "kk": "Екі сыншы талқылайтын ортақ белгіні тап."
+          },
+          {
+            "en": "Determine whether each critic evaluates it positively or negatively.",
+            "ru": "Определи, положительно или отрицательно оценивает её каждый.",
+            "kk": "Әр сыншы оны оң не теріс бағалай ма, анықта."
+          },
+          {
+            "en": "Both see an unresolved ending but judge it differently.",
+            "ru": "Оба видят открытый финал, но оценивают его по-разному.",
+            "kk": "Екеуі ашық соңын көріп, әртүрлі бағалайды."
+          }
+        ],
+        "check": {
+          "en": "Both see an unresolved ending but judge it differently.",
+          "ru": "Оба видят открытый финал, но оценивают его по-разному.",
+          "kk": "Екеуі ашық соңын көріп, әртүрлі бағалайды."
+        },
+        "trap": {
+          "en": "Both acknowledge the feature.",
+          "ru": "Оба признают эту черту.",
+          "kk": "Екеуі де белгіні мойындайды."
+        },
+        "alternative": {
+          "en": "Use a table with common observation and separate judgments.",
+          "ru": "Создай таблицу: общее наблюдение и отдельные оценки.",
+          "kk": "Ортақ бақылау мен бөлек бағалау кестесін құр."
+        },
+        "mnemonic": {
+          "en": "Same fact, opposite verdicts.",
+          "ru": "Один факт, противоположные оценки.",
+          "kk": "Бір факт, қарама-қарсы баға."
+        },
+        "recall_prompt": {
+          "en": "Describe one feature that two reviewers could evaluate differently.",
+          "ru": "Опиши черту, которую два рецензента могут оценить по-разному.",
+          "kk": "Екі сарапшы әртүрлі бағалайтын белгіні сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Both reviewers call a film slow; one praises the pace, the other criticizes it. A: different judgments. B: different observed pace.",
+            "ru": "Выполни задание: Both reviewers call a film slow; one praises the pace, the other criticizes it. A: different judgments. B: different observed pace.",
+            "kk": "Тапсырманы орында: Both reviewers call a film slow; one praises the pace, the other criticizes it. A: different judgments. B: different observed pace."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "They agree on pace but disagree on its value.",
+            "ru": "Они согласны о темпе, но не о его ценности.",
+            "kk": "Олар қарқынмен келіседі, бірақ бағасы әртүрлі."
+          }
+        },
+        "option_rationales": {
+          "They disagree about whether the unresolved ending is a strength or a weakness.": {
+            "en": "Both see an unresolved ending but judge it differently.",
+            "ru": "Оба видят открытый финал, но оценивают его по-разному.",
+            "kk": "Екеуі ашық соңын көріп, әртүрлі бағалайды."
+          },
+          "They disagree about whether the novel has an unresolved ending.": {
+            "en": "Both acknowledge the feature.",
+            "ru": "Оба признают эту черту.",
+            "kk": "Екеуі де белгіні мойындайды."
+          },
+          "Both argue that the ending is the novel's main weakness.": {
+            "en": "Text 1 views it as beneficial.",
+            "ru": "Первый текст видит преимущество.",
+            "kk": "Бірінші мәтін артықшылық көреді."
+          },
+          "Both claim that earlier clues are absent.": {
+            "en": "Text 2 explicitly mentions clues.",
+            "ru": "Второй текст явно упоминает подсказки.",
+            "kk": "Екінші мәтін белгілерді нақты атайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-112",
+      "domain": "Craft and Structure",
+      "skill": "words",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The museum did not own the sculpture. It held the work on loan and was responsible for its temporary ___ until the owner requested its return.",
+      "prompt_en": "Which choice completes the text with the most logical and precise word?",
+      "options_en": [
+        "authorship",
+        "custody",
+        "fabrication",
+        "ownership"
+      ],
+      "key": "B",
+      "answer_en": "custody",
+      "explanation": {
+        "en": "Custody means care or keeping of an object.",
+        "ru": "Custody означает хранение или попечение.",
+        "kk": "Custody затты сақтау не қамқорлық деген сөз."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Context distinguishes responsibility for an object from legal ownership or creation.",
+          "ru": "Контекст отличает ответственность за предмет от владения или создания.",
+          "kk": "Контекст затқа жауапкершілікті меншік пен жасаудан ажыратады."
+        },
+        "hint": {
+          "en": "Notice the phrase on loan.",
+          "ru": "Заметь on loan.",
+          "kk": "On loan тіркесін байқа."
+        },
+        "progressive_hints": [
+          {
+            "en": "Notice the phrase on loan.",
+            "ru": "Заметь on loan.",
+            "kk": "On loan тіркесін байқа."
+          },
+          {
+            "en": "Who retains ownership?",
+            "ru": "Кто сохраняет право собственности?",
+            "kk": "Меншік құқығы кімде қалады?"
+          },
+          {
+            "en": "Choose a noun meaning temporary care or control.",
+            "ru": "Выбери существительное о временном хранении или контроле.",
+            "kk": "Уақытша сақтау не бақылауды білдіретін зат есімді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Notice the phrase on loan.",
+            "ru": "Заметь on loan.",
+            "kk": "On loan тіркесін байқа."
+          },
+          {
+            "en": "Who retains ownership?",
+            "ru": "Кто сохраняет право собственности?",
+            "kk": "Меншік құқығы кімде қалады?"
+          },
+          {
+            "en": "Custody means care or keeping of an object.",
+            "ru": "Custody означает хранение или попечение.",
+            "kk": "Custody затты сақтау не қамқорлық деген сөз."
+          }
+        ],
+        "check": {
+          "en": "Custody means care or keeping of an object.",
+          "ru": "Custody означает хранение или попечение.",
+          "kk": "Custody затты сақтау не қамқорлық деген сөз."
+        },
+        "trap": {
+          "en": "Authorship concerns who created a work.",
+          "ru": "Authorship относится к автору.",
+          "kk": "Authorship туынды авторына қатысты."
+        },
+        "alternative": {
+          "en": "Paraphrase as temporary responsibility for safekeeping.",
+          "ru": "Перефразируй как временную ответственность за сохранность.",
+          "kk": "Уақытша сақтауға жауапкершілік деп басқаша айт."
+        },
+        "mnemonic": {
+          "en": "Keep safe ≠ own.",
+          "ru": "Хранить ≠ владеть.",
+          "kk": "Сақтау ≠ иелену."
+        },
+        "recall_prompt": {
+          "en": "Explain how a library can hold a borrowed manuscript without owning it.",
+          "ru": "Объясни, как библиотека хранит чужую рукопись, не владея ею.",
+          "kk": "Кітапхана қолжазбаны иеленбей қалай сақтайтынын түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The documents are in the archive's temporary ___. (custody/authorship)",
+            "ru": "Выполни задание: The documents are in the archive's temporary ___. (custody/authorship)",
+            "kk": "Тапсырманы орында: The documents are in the archive's temporary ___. (custody/authorship)"
+          },
+          "answer": "custody",
+          "solution": {
+            "en": "Temporary keeping is custody.",
+            "ru": "Временное хранение — custody.",
+            "kk": "Уақытша сақтау — custody."
+          }
+        },
+        "option_rationales": {
+          "custody": {
+            "en": "Custody means care or keeping of an object.",
+            "ru": "Custody означает хранение или попечение.",
+            "kk": "Custody затты сақтау не қамқорлық деген сөз."
+          },
+          "authorship": {
+            "en": "Authorship concerns who created a work.",
+            "ru": "Authorship относится к автору.",
+            "kk": "Authorship туынды авторына қатысты."
+          },
+          "fabrication": {
+            "en": "Fabrication refers to making something.",
+            "ru": "Fabrication относится к изготовлению.",
+            "kk": "Fabrication жасауға қатысты."
+          },
+          "ownership": {
+            "en": "Ownership remains with the lender.",
+            "ru": "Право собственности остаётся у владельца.",
+            "kk": "Меншік құқығы иесінде қалады."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-113",
+      "domain": "Expression of Ideas",
+      "skill": "synthesis",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Notes: In a fictional study, a sensor was tested at 10°C and 30°C. At 10°C it recorded 98 of 100 events; at 30°C it recorded 91 of 100. The goal is to compare detection rates in percentage points.",
+      "prompt_en": "Which choice most effectively uses the notes?",
+      "options_en": [
+        "The detection rate was 7% higher relative to the rate at 30°C.",
+        "The sensor recorded 189 events in total.",
+        "The detection rate at 30°C was 98%.",
+        "The detection rate at 10°C was seven percentage points higher than at 30°C."
+      ],
+      "key": "D",
+      "answer_en": "The detection rate at 10°C was seven percentage points higher than at 30°C.",
+      "explanation": {
+        "en": "98%−91%=7 percentage points.",
+        "ru": "98%−91%=7 процентных пунктов.",
+        "kk": "98%−91%=7 пайыздық тармақ."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Percentage-point differences subtract percentage rates directly.",
+          "ru": "Разность в процентных пунктах находят прямым вычитанием процентов.",
+          "kk": "Пайыздық тармақ айырмасы пайыздарды тікелей азайтумен табылады."
+        },
+        "hint": {
+          "en": "Convert each detection count into a percentage.",
+          "ru": "Переведи каждое число обнаружений в проценты.",
+          "kk": "Әр анықтау санын пайызға айналдыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Convert each detection count into a percentage.",
+            "ru": "Переведи каждое число обнаружений в проценты.",
+            "kk": "Әр анықтау санын пайызға айналдыр."
+          },
+          {
+            "en": "Find the requested difference unit.",
+            "ru": "Найди требуемую единицу разности.",
+            "kk": "Сұралған айырма бірлігін тап."
+          },
+          {
+            "en": "Subtract rates without computing a relative increase.",
+            "ru": "Вычти проценты без расчёта относительного роста.",
+            "kk": "Салыстырмалы өсім есептемей пайыздарды азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Convert each detection count into a percentage.",
+            "ru": "Переведи каждое число обнаружений в проценты.",
+            "kk": "Әр анықтау санын пайызға айналдыр."
+          },
+          {
+            "en": "Find the requested difference unit.",
+            "ru": "Найди требуемую единицу разности.",
+            "kk": "Сұралған айырма бірлігін тап."
+          },
+          {
+            "en": "98%−91%=7 percentage points.",
+            "ru": "98%−91%=7 процентных пунктов.",
+            "kk": "98%−91%=7 пайыздық тармақ."
+          }
+        ],
+        "check": {
+          "en": "98%−91%=7 percentage points.",
+          "ru": "98%−91%=7 процентных пунктов.",
+          "kk": "98%−91%=7 пайыздық тармақ."
+        },
+        "trap": {
+          "en": "A relative increase would divide 7 by 91, about 7.69%.",
+          "ru": "Относительный рост — 7/91, около 7,69%.",
+          "kk": "Салыстырмалы өсім 7/91, шамамен 7,69%."
+        },
+        "alternative": {
+          "en": "Place both rates on a 0–100% number line.",
+          "ru": "Помести обе доли на шкалу 0–100%.",
+          "kk": "Екі үлесті 0–100% шкаласына қой."
+        },
+        "mnemonic": {
+          "en": "Points = subtraction; relative percent = division.",
+          "ru": "Пункты = вычитание; относительный процент = деление.",
+          "kk": "Тармақ = азайту; салыстырмалы пайыз = бөлу."
+        },
+        "recall_prompt": {
+          "en": "Explain the difference between a rise from 40% to 50% in points and relative percent.",
+          "ru": "Объясни разницу роста с 40% до 50% в пунктах и относительных процентах.",
+          "kk": "40%-дан 50%-ға өсудің тармақ пен салыстырмалы пайыз айырмасын түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A rate rises from 62% to 70%. Enter the increase in percentage points.",
+            "ru": "Выполни задание: A rate rises from 62% to 70%. Enter the increase in percentage points.",
+            "kk": "Тапсырманы орында: A rate rises from 62% to 70%. Enter the increase in percentage points."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "70−62=8 percentage points.",
+            "ru": "70−62=8 процентных пунктов.",
+            "kk": "70−62=8 пайыздық тармақ."
+          }
+        },
+        "option_rationales": {
+          "The detection rate at 10°C was seven percentage points higher than at 30°C.": {
+            "en": "98%−91%=7 percentage points.",
+            "ru": "98%−91%=7 процентных пунктов.",
+            "kk": "98%−91%=7 пайыздық тармақ."
+          },
+          "The detection rate was 7% higher relative to the rate at 30°C.": {
+            "en": "A relative increase would divide 7 by 91, about 7.69%.",
+            "ru": "Относительный рост — 7/91, около 7,69%.",
+            "kk": "Салыстырмалы өсім 7/91, шамамен 7,69%."
+          },
+          "The sensor recorded 189 events in total.": {
+            "en": "The total does not compare rates.",
+            "ru": "Сумма не сравнивает доли.",
+            "kk": "Қосынды үлестерді салыстырмайды."
+          },
+          "The detection rate at 30°C was 98%.": {
+            "en": "The 30°C rate is 91%.",
+            "ru": "При 30°C доля 91%.",
+            "kk": "30°C кезінде үлес 91%."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-114",
+      "domain": "Expression of Ideas",
+      "skill": "transition",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The team initially planned to compare the two materials outdoors, but strong winds made the equipment unstable. ___, the researchers performed the comparison in a sheltered laboratory.",
+      "prompt_en": "Which choice completes the text with the most logical transition?",
+      "options_en": [
+        "Likewise",
+        "Instead",
+        "For example",
+        "Earlier"
+      ],
+      "key": "B",
+      "answer_en": "Instead",
+      "explanation": {
+        "en": "Instead presents the alternative location.",
+        "ru": "Instead вводит альтернативное место.",
+        "kk": "Instead балама орынды енгізеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A substitution transition signals that one action replaces an abandoned plan.",
+          "ru": "Переход замены показывает, что новое действие заменяет отменённый план.",
+          "kk": "Алмастыру жалғауы жаңа әрекеттің тоқтатылған жоспарды алмастырғанын көрсетеді."
+        },
+        "hint": {
+          "en": "Identify the original plan.",
+          "ru": "Найди исходный план.",
+          "kk": "Бастапқы жоспарды тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the original plan.",
+            "ru": "Найди исходный план.",
+            "kk": "Бастапқы жоспарды тап."
+          },
+          {
+            "en": "Identify the action actually taken.",
+            "ru": "Найди выполненное действие.",
+            "kk": "Нақты орындалған әрекетті тап."
+          },
+          {
+            "en": "Choose a connector emphasizing replacement.",
+            "ru": "Выбери связку, подчёркивающую замену.",
+            "kk": "Алмастыруды көрсететін байланысты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the original plan.",
+            "ru": "Найди исходный план.",
+            "kk": "Бастапқы жоспарды тап."
+          },
+          {
+            "en": "Identify the action actually taken.",
+            "ru": "Найди выполненное действие.",
+            "kk": "Нақты орындалған әрекетті тап."
+          },
+          {
+            "en": "Instead presents the alternative location.",
+            "ru": "Instead вводит альтернативное место.",
+            "kk": "Instead балама орынды енгізеді."
+          }
+        ],
+        "check": {
+          "en": "Instead presents the alternative location.",
+          "ru": "Instead вводит альтернативное место.",
+          "kk": "Instead балама орынды енгізеді."
+        },
+        "trap": {
+          "en": "Likewise suggests similar actions rather than replacement.",
+          "ru": "Likewise обозначает сходство, а не замену.",
+          "kk": "Likewise алмастыру емес, ұқсастықты білдіреді."
+        },
+        "alternative": {
+          "en": "Rewrite as rather than testing outdoors, they tested indoors.",
+          "ru": "Перепиши через rather than testing outdoors, they tested indoors.",
+          "kk": "Rather than testing outdoors, they tested indoors арқылы қайта жаз."
+        },
+        "mnemonic": {
+          "en": "Plan canceled → alternative action.",
+          "ru": "План отменён → замена.",
+          "kk": "Жоспар тоқтатылды → балама әрекет."
+        },
+        "recall_prompt": {
+          "en": "Describe a canceled plan and its replacement.",
+          "ru": "Опиши отменённый план и его замену.",
+          "kk": "Тоқтатылған жоспар мен баламасын сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The hall was unavailable. We did not hold the meeting there; ___, we met online. (Instead/Likewise)",
+            "ru": "Выполни задание: The hall was unavailable. We did not hold the meeting there; ___, we met online. (Instead/Likewise)",
+            "kk": "Тапсырманы орында: The hall was unavailable. We did not hold the meeting there; ___, we met online. (Instead/Likewise)"
+          },
+          "answer": "Instead",
+          "solution": {
+            "en": "Online meeting replaces the original venue.",
+            "ru": "Онлайн-встреча заменяет исходное место.",
+            "kk": "Онлайн кездесу бастапқы орынды алмастырады."
+          }
+        },
+        "option_rationales": {
+          "Instead": {
+            "en": "Instead presents the alternative location.",
+            "ru": "Instead вводит альтернативное место.",
+            "kk": "Instead балама орынды енгізеді."
+          },
+          "Likewise": {
+            "en": "Likewise suggests similar actions rather than replacement.",
+            "ru": "Likewise обозначает сходство, а не замену.",
+            "kk": "Likewise алмастыру емес, ұқсастықты білдіреді."
+          },
+          "For example": {
+            "en": "The laboratory is not an example of the abandoned outdoor test.",
+            "ru": "Лаборатория не пример отменённого уличного теста.",
+            "kk": "Зертхана тоқтатылған дала сынағының мысалы емес."
+          },
+          "Earlier": {
+            "en": "Earlier would reverse the stated sequence.",
+            "ru": "Earlier изменило бы указанный порядок.",
+            "kk": "Earlier берілген ретті өзгертер еді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-115",
+      "domain": "Expression of Ideas",
+      "skill": "synthesis",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Notes: The fictional Lake Atlas is 12 km². Lake Orin is 8 km². Atlas has an average depth of 4 m, Orin of 7 m. The goal is to introduce both lakes and emphasize that greater surface area does not imply greater average depth.",
+      "prompt_en": "Which choice most effectively uses the notes?",
+      "options_en": [
+        "Lake Atlas covers 12 km² and Lake Orin covers 8 km².",
+        "Lake Atlas has a larger surface area than Lake Orin, yet Orin is deeper on average.",
+        "Lake Orin has an average depth of 7 m.",
+        "Lake Atlas is both larger in area and deeper on average."
+      ],
+      "key": "B",
+      "answer_en": "Lake Atlas has a larger surface area than Lake Orin, yet Orin is deeper on average.",
+      "explanation": {
+        "en": "12>8 but 4<7, so the rankings differ.",
+        "ru": "12>8, но 4<7, поэтому порядок различается.",
+        "kk": "12>8, бірақ 4<7, сондықтан рет өзгеше."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Synthesis must select facts that establish the requested relationship.",
+          "ru": "Синтез должен отбирать факты, устанавливающие требуемую связь.",
+          "kk": "Синтез сұралған байланысты көрсететін фактілерді таңдауы тиіс."
+        },
+        "hint": {
+          "en": "Identify both comparison dimensions.",
+          "ru": "Найди оба измерения сравнения.",
+          "kk": "Екі салыстыру өлшемін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify both comparison dimensions.",
+            "ru": "Найди оба измерения сравнения.",
+            "kk": "Екі салыстыру өлшемін тап."
+          },
+          {
+            "en": "Compare area and average depth separately.",
+            "ru": "Сравни площадь и среднюю глубину отдельно.",
+            "kk": "Аудан мен орташа тереңдікті бөлек салыстыр."
+          },
+          {
+            "en": "Choose an answer expressing their opposing rankings.",
+            "ru": "Выбери ответ, показывающий противоположный порядок.",
+            "kk": "Қарама-қарсы ретті көрсететін жауапты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify both comparison dimensions.",
+            "ru": "Найди оба измерения сравнения.",
+            "kk": "Екі салыстыру өлшемін тап."
+          },
+          {
+            "en": "Compare area and average depth separately.",
+            "ru": "Сравни площадь и среднюю глубину отдельно.",
+            "kk": "Аудан мен орташа тереңдікті бөлек салыстыр."
+          },
+          {
+            "en": "12>8 but 4<7, so the rankings differ.",
+            "ru": "12>8, но 4<7, поэтому порядок различается.",
+            "kk": "12>8, бірақ 4<7, сондықтан рет өзгеше."
+          }
+        ],
+        "check": {
+          "en": "12>8 but 4<7, so the rankings differ.",
+          "ru": "12>8, но 4<7, поэтому порядок различается.",
+          "kk": "12>8, бірақ 4<7, сондықтан рет өзгеше."
+        },
+        "trap": {
+          "en": "It compares area only.",
+          "ru": "Сравнивается только площадь.",
+          "kk": "Тек аудан салыстырылады."
+        },
+        "alternative": {
+          "en": "Create two rows: area ranking and depth ranking.",
+          "ru": "Создай две строки: порядок площадей и глубин.",
+          "kk": "Екі жол құр: аудан және тереңдік реті."
+        },
+        "mnemonic": {
+          "en": "Two criteria can rank the same objects differently.",
+          "ru": "Два критерия могут по-разному ранжировать объекты.",
+          "kk": "Екі критерий бір нысандарды әртүрлі реттей алады."
+        },
+        "recall_prompt": {
+          "en": "Invent a two-criterion comparison with opposite rankings.",
+          "ru": "Придумай сравнение с противоположным порядком по двум критериям.",
+          "kk": "Екі критерийі қарама-қарсы реттелетін салыстыру ойла."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "X is wider but shorter than Y. A: different dimensions rank them differently. B: X is larger in both dimensions.",
+            "ru": "Выполни задание: X is wider but shorter than Y. A: different dimensions rank them differently. B: X is larger in both dimensions.",
+            "kk": "Тапсырманы орында: X is wider but shorter than Y. A: different dimensions rank them differently. B: X is larger in both dimensions."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "Width and length have opposing rankings.",
+            "ru": "Ширина и длина дают противоположный порядок.",
+            "kk": "Ені мен ұзындығы қарама-қарсы рет береді."
+          }
+        },
+        "option_rationales": {
+          "Lake Atlas has a larger surface area than Lake Orin, yet Orin is deeper on average.": {
+            "en": "12>8 but 4<7, so the rankings differ.",
+            "ru": "12>8, но 4<7, поэтому порядок различается.",
+            "kk": "12>8, бірақ 4<7, сондықтан рет өзгеше."
+          },
+          "Lake Atlas covers 12 km² and Lake Orin covers 8 km².": {
+            "en": "It compares area only.",
+            "ru": "Сравнивается только площадь.",
+            "kk": "Тек аудан салыстырылады."
+          },
+          "Lake Orin has an average depth of 7 m.": {
+            "en": "It gives one depth without a comparison.",
+            "ru": "Указана одна глубина без сравнения.",
+            "kk": "Салыстырусыз бір тереңдік берілген."
+          },
+          "Lake Atlas is both larger in area and deeper on average.": {
+            "en": "Atlas has a smaller average depth.",
+            "ru": "Средняя глубина Atlas меньше.",
+            "kk": "Atlas орташа тереңдігі кіші."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-116",
+      "domain": "Expression of Ideas",
+      "skill": "transition",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The two studies used different instruments to measure rainfall. Both, ___, reported their results in millimeters, allowing readers to compare the reported totals directly.",
+      "prompt_en": "Which choice completes the text with the most logical transition?",
+      "options_en": [
+        "therefore",
+        "for instance",
+        "however",
+        "previously"
+      ],
+      "key": "C",
+      "answer_en": "however",
+      "explanation": {
+        "en": "However contrasts differing instruments with common units.",
+        "ru": "However противопоставляет разные приборы общим единицам.",
+        "kk": "However әртүрлі аспапты ортақ өлшемге қарсы қояды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Contrast can mark a shared feature despite a preceding difference.",
+          "ru": "Контраст может обозначать общую черту вопреки предшествующему различию.",
+          "kk": "Қарсылық алдыңғы айырмаға қарамастан ортақ белгіні көрсете алады."
+        },
+        "hint": {
+          "en": "Find the difference between the studies.",
+          "ru": "Найди различие исследований.",
+          "kk": "Зерттеулердің айырмасын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the difference between the studies.",
+            "ru": "Найди различие исследований.",
+            "kk": "Зерттеулердің айырмасын тап."
+          },
+          {
+            "en": "Find the shared feature.",
+            "ru": "Найди общую черту.",
+            "kk": "Ортақ белгіні тап."
+          },
+          {
+            "en": "Choose a connector signaling the unexpected similarity.",
+            "ru": "Выбери связку неожиданного сходства.",
+            "kk": "Күтпеген ұқсастықты білдіретін байланысты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the difference between the studies.",
+            "ru": "Найди различие исследований.",
+            "kk": "Зерттеулердің айырмасын тап."
+          },
+          {
+            "en": "Find the shared feature.",
+            "ru": "Найди общую черту.",
+            "kk": "Ортақ белгіні тап."
+          },
+          {
+            "en": "However contrasts differing instruments with common units.",
+            "ru": "However противопоставляет разные приборы общим единицам.",
+            "kk": "However әртүрлі аспапты ортақ өлшемге қарсы қояды."
+          }
+        ],
+        "check": {
+          "en": "However contrasts differing instruments with common units.",
+          "ru": "However противопоставляет разные приборы общим единицам.",
+          "kk": "However әртүрлі аспапты ортақ өлшемге қарсы қояды."
+        },
+        "trap": {
+          "en": "Different instruments do not cause common reporting units.",
+          "ru": "Разные приборы не являются причиной общих единиц.",
+          "kk": "Әртүрлі аспап ортақ бірлікке себеп емес."
+        },
+        "alternative": {
+          "en": "Rewrite as although their instruments differed, their units were the same.",
+          "ru": "Перепиши через although their instruments differed, their units were the same.",
+          "kk": "Although their instruments differed, their units were the same арқылы қайта жаз."
+        },
+        "mnemonic": {
+          "en": "Different method; same feature → contrast.",
+          "ru": "Разный метод; общая черта → контраст.",
+          "kk": "Әртүрлі әдіс; ортақ белгі → қарсылық."
+        },
+        "recall_prompt": {
+          "en": "Write a contrast where two approaches share one feature.",
+          "ru": "Напиши контраст двух подходов с общей чертой.",
+          "kk": "Ортақ белгісі бар екі тәсілдің қарсылығын жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The books have different plots. Both, ___, address friendship. (however/therefore)",
+            "ru": "Выполни задание: The books have different plots. Both, ___, address friendship. (however/therefore)",
+            "kk": "Тапсырманы орында: The books have different plots. Both, ___, address friendship. (however/therefore)"
+          },
+          "answer": "however",
+          "solution": {
+            "en": "A shared theme contrasts with different plots.",
+            "ru": "Общая тема противопоставлена разным сюжетам.",
+            "kk": "Ортақ тақырып әртүрлі сюжетке қарсы қойылады."
+          }
+        },
+        "option_rationales": {
+          "however": {
+            "en": "However contrasts differing instruments with common units.",
+            "ru": "However противопоставляет разные приборы общим единицам.",
+            "kk": "However әртүрлі аспапты ортақ өлшемге қарсы қояды."
+          },
+          "therefore": {
+            "en": "Different instruments do not cause common reporting units.",
+            "ru": "Разные приборы не являются причиной общих единиц.",
+            "kk": "Әртүрлі аспап ортақ бірлікке себеп емес."
+          },
+          "for instance": {
+            "en": "Common units are not an example of different instruments.",
+            "ru": "Общие единицы не пример разных приборов.",
+            "kk": "Ортақ бірлік әртүрлі аспаптың мысалы емес."
+          },
+          "previously": {
+            "en": "No earlier reporting time is stated.",
+            "ru": "Прежнее время отчёта не указано.",
+            "kk": "Бұрынғы есеп уақыты айтылмаған."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-117",
+      "domain": "Standard English Conventions",
+      "skill": "form",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The two architects jointly own a workshop. The ___ shared studio contains models of their buildings.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        "architect's",
+        "architects",
+        "architects'",
+        "architects's"
+      ],
+      "key": "C",
+      "answer_en": "architects'",
+      "explanation": {
+        "en": "Architects' marks possession by multiple architects.",
+        "ru": "Architects' обозначает принадлежность нескольким архитекторам.",
+        "kk": "Architects' бірнеше сәулетшінің меншігін көрсетеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A regular plural noun ending in s forms its possessive by adding an apostrophe after s.",
+          "ru": "Притяжательная форма правильного множественного числа на s получает апостроф после s.",
+          "kk": "S әрпіне аяқталатын тұрақты көпше зат есімнің тәуелдік түрі s-тен кейін апостроф алады."
+        },
+        "hint": {
+          "en": "Count the owners.",
+          "ru": "Посчитай владельцев.",
+          "kk": "Иелер санын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Count the owners.",
+            "ru": "Посчитай владельцев.",
+            "kk": "Иелер санын анықта."
+          },
+          {
+            "en": "Identify the regular plural form.",
+            "ru": "Найди обычную форму множественного числа.",
+            "kk": "Қалыпты көпше түрін тап."
+          },
+          {
+            "en": "Choose the possessive marking ownership by both.",
+            "ru": "Выбери притяжательную форму двух владельцев.",
+            "kk": "Екі иенің тәуелдік түрін таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Count the owners.",
+            "ru": "Посчитай владельцев.",
+            "kk": "Иелер санын анықта."
+          },
+          {
+            "en": "Identify the regular plural form.",
+            "ru": "Найди обычную форму множественного числа.",
+            "kk": "Қалыпты көпше түрін тап."
+          },
+          {
+            "en": "Architects' marks possession by multiple architects.",
+            "ru": "Architects' обозначает принадлежность нескольким архитекторам.",
+            "kk": "Architects' бірнеше сәулетшінің меншігін көрсетеді."
+          }
+        ],
+        "check": {
+          "en": "Architects' marks possession by multiple architects.",
+          "ru": "Architects' обозначает принадлежность нескольким архитекторам.",
+          "kk": "Architects' бірнеше сәулетшінің меншігін көрсетеді."
+        },
+        "trap": {
+          "en": "Architect's marks one owner.",
+          "ru": "Architect's обозначает одного владельца.",
+          "kk": "Architect's бір иені білдіреді."
+        },
+        "alternative": {
+          "en": "Paraphrase as the shared studio of the two architects.",
+          "ru": "Перефразируй: the shared studio of the two architects.",
+          "kk": "The shared studio of the two architects деп басқаша айт."
+        },
+        "mnemonic": {
+          "en": "Plural s already present → apostrophe after s.",
+          "ru": "Множественное s уже есть → апостроф после s.",
+          "kk": "Көпше s бар → s-тен кейін апостроф."
+        },
+        "recall_prompt": {
+          "en": "Write singular and plural possessives of teacher.",
+          "ru": "Напиши притяжательные формы teacher в единственном и множественном числе.",
+          "kk": "Teacher сөзінің жекеше және көпше тәуелдік түрін жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Two dancers share a bag. Complete: the ___ bag. (dancers'/dancer's)",
+            "ru": "Выполни задание: Two dancers share a bag. Complete: the ___ bag. (dancers'/dancer's)",
+            "kk": "Тапсырманы орында: Two dancers share a bag. Complete: the ___ bag. (dancers'/dancer's)"
+          },
+          "answer": "dancers'",
+          "solution": {
+            "en": "The owners are plural dancers.",
+            "ru": "Владельцев несколько: dancers.",
+            "kk": "Иелері көпше dancers."
+          }
+        },
+        "option_rationales": {
+          "architects'": {
+            "en": "Architects' marks possession by multiple architects.",
+            "ru": "Architects' обозначает принадлежность нескольким архитекторам.",
+            "kk": "Architects' бірнеше сәулетшінің меншігін көрсетеді."
+          },
+          "architect's": {
+            "en": "Architect's marks one owner.",
+            "ru": "Architect's обозначает одного владельца.",
+            "kk": "Architect's бір иені білдіреді."
+          },
+          "architects": {
+            "en": "Architects is plural without the possessive marker.",
+            "ru": "Architects — множественное число без притяжательного маркера.",
+            "kk": "Architects тәуелдік белгісі жоқ көпше түр."
+          },
+          "architects's": {
+            "en": "Architects's is not the standard regular plural possessive.",
+            "ru": "Architects's — не стандартная притяжательная форма.",
+            "kk": "Architects's тұрақты көпшенің стандартты тәуелдік түрі емес."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-118",
+      "domain": "Standard English Conventions",
+      "skill": "boundaries",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The director described the revised plan as practical___ flexible, and inexpensive.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        ";",
+        ",",
+        ":",
+        "."
+      ],
+      "key": "B",
+      "answer_en": ",",
+      "explanation": {
+        "en": "A comma separates practical and flexible in the series.",
+        "ru": "Запятая разделяет practical и flexible в перечне.",
+        "kk": "Үтір тізімдегі practical және flexible сөздерін бөледі."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Commas separate items in a simple series of adjectives.",
+          "ru": "Запятые разделяют элементы простого перечня прилагательных.",
+          "kk": "Үтірлер сын есімдердің қарапайым тізіміндегі мүшелерді бөледі."
+        },
+        "hint": {
+          "en": "Identify the three descriptions of the plan.",
+          "ru": "Найди три характеристики плана.",
+          "kk": "Жоспардың үш сипаттамасын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the three descriptions of the plan.",
+            "ru": "Найди три характеристики плана.",
+            "kk": "Жоспардың үш сипаттамасын тап."
+          },
+          {
+            "en": "Check whether these are clauses or list items.",
+            "ru": "Проверь, предложения это или элементы списка.",
+            "kk": "Бұлар сөйлем бе, тізім мүшесі ме, тексер."
+          },
+          {
+            "en": "Choose the separator used between list items.",
+            "ru": "Выбери знак разделения элементов перечня.",
+            "kk": "Тізім мүшелерін бөлетін белгіні таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the three descriptions of the plan.",
+            "ru": "Найди три характеристики плана.",
+            "kk": "Жоспардың үш сипаттамасын тап."
+          },
+          {
+            "en": "Check whether these are clauses or list items.",
+            "ru": "Проверь, предложения это или элементы списка.",
+            "kk": "Бұлар сөйлем бе, тізім мүшесі ме, тексер."
+          },
+          {
+            "en": "A comma separates practical and flexible in the series.",
+            "ru": "Запятая разделяет practical и flexible в перечне.",
+            "kk": "Үтір тізімдегі practical және flexible сөздерін бөледі."
+          }
+        ],
+        "check": {
+          "en": "A comma separates practical and flexible in the series.",
+          "ru": "Запятая разделяет practical и flexible в перечне.",
+          "kk": "Үтір тізімдегі practical және flexible сөздерін бөледі."
+        },
+        "trap": {
+          "en": "A semicolon is unnecessary for this simple series.",
+          "ru": "Точка с запятой не нужна в простом перечне.",
+          "kk": "Қарапайым тізімге нүктелі үтір қажет емес."
+        },
+        "alternative": {
+          "en": "Read the list aloud with a short pause between adjectives.",
+          "ru": "Прочитай список вслух с короткими паузами между прилагательными.",
+          "kk": "Тізімді сын есімдер арасында қысқа кідіріспен дауыстап оқы."
+        },
+        "mnemonic": {
+          "en": "Simple list: item, item, and item.",
+          "ru": "Простой список: item, item, and item.",
+          "kk": "Қарапайым тізім: item, item, and item."
+        },
+        "recall_prompt": {
+          "en": "Write a three-adjective description with correct punctuation.",
+          "ru": "Напиши описание из трёх прилагательных с верной пунктуацией.",
+          "kk": "Дұрыс тыныс белгісімен үш сын есімді сипаттама жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The room was bright___ quiet, and warm. Choose ',' or ';'.",
+            "ru": "Выполни задание: The room was bright___ quiet, and warm. Choose ',' or ';'.",
+            "kk": "Тапсырманы орында: The room was bright___ quiet, and warm. Choose ',' or ';'."
+          },
+          "answer": ",",
+          "solution": {
+            "en": "The words are members of a simple series.",
+            "ru": "Слова — элементы простого перечня.",
+            "kk": "Сөздер қарапайым тізім мүшелері."
+          }
+        },
+        "option_rationales": {
+          ",": {
+            "en": "A comma separates practical and flexible in the series.",
+            "ru": "Запятая разделяет practical и flexible в перечне.",
+            "kk": "Үтір тізімдегі practical және flexible сөздерін бөледі."
+          },
+          ";": {
+            "en": "A semicolon is unnecessary for this simple series.",
+            "ru": "Точка с запятой не нужна в простом перечне.",
+            "kk": "Қарапайым тізімге нүктелі үтір қажет емес."
+          },
+          ":": {
+            "en": "A colon would interrupt the list after its first adjective.",
+            "ru": "Двоеточие разорвало бы перечень после первого прилагательного.",
+            "kk": "Қос нүкте бірінші сын есімнен кейін тізімді үзер еді."
+          },
+          ".": {
+            "en": "A period leaves an incomplete fragment.",
+            "ru": "Точка оставляет неполный фрагмент.",
+            "kk": "Нүкте толық емес бөлікті қалдырады."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-119",
+      "domain": "Standard English Conventions",
+      "skill": "form",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The two reports, each based on a separate survey, ___ the same conclusion about weekend travel patterns.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        "reaches",
+        "has reached",
+        "reach",
+        "is reaching"
+      ],
+      "key": "C",
+      "answer_en": "reach",
+      "explanation": {
+        "en": "Reach agrees with two reports.",
+        "ru": "Reach согласуется с two reports.",
+        "kk": "Reach two reports сөзімен қиысады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The main subject controls agreement even when a parenthetical phrase contains each.",
+          "ru": "Согласование определяет главное подлежащее, даже если вставной оборот содержит each.",
+          "kk": "Қыстырма тіркесте each болса да, қиысуды негізгі бастауыш анықтайды."
+        },
+        "hint": {
+          "en": "Find the subject outside the commas.",
+          "ru": "Найди подлежащее вне запятых.",
+          "kk": "Үтірден тыс бастауышты тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the subject outside the commas.",
+            "ru": "Найди подлежащее вне запятых.",
+            "kk": "Үтірден тыс бастауышты тап."
+          },
+          {
+            "en": "Temporarily remove the intervening phrase.",
+            "ru": "Временно убери вставной оборот.",
+            "kk": "Арадағы тіркесті уақытша алып таста."
+          },
+          {
+            "en": "Choose the verb agreeing with the plural subject.",
+            "ru": "Выбери глагол, согласующийся с множественным подлежащим.",
+            "kk": "Көпше бастауышпен қиысатын етістікті таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the subject outside the commas.",
+            "ru": "Найди подлежащее вне запятых.",
+            "kk": "Үтірден тыс бастауышты тап."
+          },
+          {
+            "en": "Temporarily remove the intervening phrase.",
+            "ru": "Временно убери вставной оборот.",
+            "kk": "Арадағы тіркесті уақытша алып таста."
+          },
+          {
+            "en": "Reach agrees with two reports.",
+            "ru": "Reach согласуется с two reports.",
+            "kk": "Reach two reports сөзімен қиысады."
+          }
+        ],
+        "check": {
+          "en": "Reach agrees with two reports.",
+          "ru": "Reach согласуется с two reports.",
+          "kk": "Reach two reports сөзімен қиысады."
+        },
+        "trap": {
+          "en": "Reaches requires a singular third-person subject.",
+          "ru": "Reaches требует единственного числа третьего лица.",
+          "kk": "Reaches үшінші жақ жекеше бастауышты қажет етеді."
+        },
+        "alternative": {
+          "en": "Reduce the sentence to The two reports ___ the same conclusion.",
+          "ru": "Сократи до The two reports ___ the same conclusion.",
+          "kk": "The two reports ___ the same conclusion түріне қысқарт."
+        },
+        "mnemonic": {
+          "en": "Remove the interruption; match the subject.",
+          "ru": "Убери вставку; согласуй с подлежащим.",
+          "kk": "Қыстырманы алып, бастауышпен қиыстыр."
+        },
+        "recall_prompt": {
+          "en": "Write a plural subject followed by a parenthetical phrase containing each.",
+          "ru": "Напиши множественное подлежащее со вставным each.",
+          "kk": "Each бар қыстырмасы бар көпше бастауыш жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The three devices, each tested separately, ___ correctly. (work/works)",
+            "ru": "Выполни задание: The three devices, each tested separately, ___ correctly. (work/works)",
+            "kk": "Тапсырманы орында: The three devices, each tested separately, ___ correctly. (work/works)"
+          },
+          "answer": "work",
+          "solution": {
+            "en": "Devices is the plural main subject.",
+            "ru": "Devices — главное подлежащее во множественном числе.",
+            "kk": "Devices — көпше негізгі бастауыш."
+          }
+        },
+        "option_rationales": {
+          "reach": {
+            "en": "Reach agrees with two reports.",
+            "ru": "Reach согласуется с two reports.",
+            "kk": "Reach two reports сөзімен қиысады."
+          },
+          "reaches": {
+            "en": "Reaches requires a singular third-person subject.",
+            "ru": "Reaches требует единственного числа третьего лица.",
+            "kk": "Reaches үшінші жақ жекеше бастауышты қажет етеді."
+          },
+          "has reached": {
+            "en": "Has reached uses singular agreement.",
+            "ru": "Has reached использует единственное число.",
+            "kk": "Has reached жекеше қиысуды қолданады."
+          },
+          "is reaching": {
+            "en": "Is reaching also uses singular agreement.",
+            "ru": "Is reaching также требует единственного числа.",
+            "kk": "Is reaching те жекеше қиысуды қажет етеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-120",
+      "domain": "Standard English Conventions",
+      "skill": "boundaries",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The prototype passed the strength test___ however, it failed the durability test.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        ",",
+        " and,",
+        ";",
+        " because"
+      ],
+      "key": "C",
+      "answer_en": ";",
+      "explanation": {
+        "en": "The semicolon separates independent clauses; the following comma sets off however.",
+        "ru": "Точка с запятой разделяет самостоятельные части; запятая после however выделяет его.",
+        "kk": "Нүктелі үтір дербес бөліктерді бөледі; however кейінгі үтір оны ерекшелейді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A conjunctive adverb linking independent clauses needs an appropriate boundary before it; a semicolon works here.",
+          "ru": "Связующее наречие между самостоятельными частями требует правильной границы; здесь подходит точка с запятой.",
+          "kk": "Дербес бөліктерді байланыстыратын үстеуге дұрыс шекара қажет; мұнда нүктелі үтір жарайды."
+        },
+        "hint": {
+          "en": "Check whether both clauses can stand alone.",
+          "ru": "Проверь самостоятельность обеих частей.",
+          "kk": "Екі бөліктің дербестігін тексер."
+        },
+        "progressive_hints": [
+          {
+            "en": "Check whether both clauses can stand alone.",
+            "ru": "Проверь самостоятельность обеих частей.",
+            "kk": "Екі бөліктің дербестігін тексер."
+          },
+          {
+            "en": "Identify however as a conjunctive adverb, not a coordinating conjunction.",
+            "ru": "Определи however как связующее наречие, не сочинительный союз.",
+            "kk": "However сөзін салалас жалғаулық емес, байланыстырушы үстеу ретінде анықта."
+          },
+          {
+            "en": "Choose a boundary before however that avoids a comma splice.",
+            "ru": "Выбери границу перед however без ошибочного слияния запятой.",
+            "kk": "However алдында үтірмен қате қоспайтын шекараны таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Check whether both clauses can stand alone.",
+            "ru": "Проверь самостоятельность обеих частей.",
+            "kk": "Екі бөліктің дербестігін тексер."
+          },
+          {
+            "en": "Identify however as a conjunctive adverb, not a coordinating conjunction.",
+            "ru": "Определи however как связующее наречие, не сочинительный союз.",
+            "kk": "However сөзін салалас жалғаулық емес, байланыстырушы үстеу ретінде анықта."
+          },
+          {
+            "en": "The semicolon separates independent clauses; the following comma sets off however.",
+            "ru": "Точка с запятой разделяет самостоятельные части; запятая после however выделяет его.",
+            "kk": "Нүктелі үтір дербес бөліктерді бөледі; however кейінгі үтір оны ерекшелейді."
+          }
+        ],
+        "check": {
+          "en": "The semicolon separates independent clauses; the following comma sets off however.",
+          "ru": "Точка с запятой разделяет самостоятельные части; запятая после however выделяет его.",
+          "kk": "Нүктелі үтір дербес бөліктерді бөледі; however кейінгі үтір оны ерекшелейді."
+        },
+        "trap": {
+          "en": "A comma alone creates a comma splice.",
+          "ru": "Одна запятая создаёт ошибочное слияние.",
+          "kk": "Жалғыз үтір дербес бөліктерді қате қосады."
+        },
+        "alternative": {
+          "en": "Use a period and capitalize However instead.",
+          "ru": "Можно поставить точку и написать However с заглавной буквы.",
+          "kk": "Нүкте қойып, However сөзін бас әріппен жазуға болады."
+        },
+        "mnemonic": {
+          "en": "Independent; however, independent.",
+          "ru": "Самостоятельное; however, самостоятельное.",
+          "kk": "Дербес; however, дербес."
+        },
+        "recall_prompt": {
+          "en": "Create two contrasting independent clauses joined with however.",
+          "ru": "Создай две контрастные самостоятельные части с however.",
+          "kk": "However арқылы екі қарама-қарсы дербес бөлік құр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The room was small___ however, it was comfortable. Choose ';' or ','.",
+            "ru": "Выполни задание: The room was small___ however, it was comfortable. Choose ';' or ','.",
+            "kk": "Тапсырманы орында: The room was small___ however, it was comfortable. Choose ';' or ','."
+          },
+          "answer": ";",
+          "solution": {
+            "en": "A semicolon separates the independent clauses.",
+            "ru": "Точка с запятой разделяет самостоятельные части.",
+            "kk": "Нүктелі үтір дербес бөліктерді бөледі."
+          }
+        },
+        "option_rationales": {
+          ";": {
+            "en": "The semicolon separates independent clauses; the following comma sets off however.",
+            "ru": "Точка с запятой разделяет самостоятельные части; запятая после however выделяет его.",
+            "kk": "Нүктелі үтір дербес бөліктерді бөледі; however кейінгі үтір оны ерекшелейді."
+          },
+          ",": {
+            "en": "A comma alone creates a comma splice.",
+            "ru": "Одна запятая создаёт ошибочное слияние.",
+            "kk": "Жалғыз үтір дербес бөліктерді қате қосады."
+          },
+          " and,": {
+            "en": "And followed immediately by a comma is not appropriate in this construction.",
+            "ru": "And с немедленной запятой здесь не подходит.",
+            "kk": "And сөзінен кейін бірден үтір бұл құрылымға сай емес."
+          },
+          " because": {
+            "en": "Because does not fit the contrast and punctuation here.",
+            "ru": "Because не подходит к данному контрасту и пунктуации.",
+            "kk": "Because бұл қарсылық пен тыныс белгісіне сай емес."
+          }
+        }
+      }
     }
   ]
 }
