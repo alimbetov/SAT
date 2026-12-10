@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Imported original source questions and key explanations; may contain mixed English/Russian wording. No independent content review or translation. R5.4A: 40 linear-equation and two-variable algebra drills localized; original source keys retained. EN source explanations may contain mixed-language text. R5.4B: all 100 algebra drills have KK/RU/EN stems, explanation fields, and localized MCQ choices. Original EN explanations preserved; mixed-language EN needs cleanup. Independent review pending.",
+  "notes": "Imported original source questions and key explanations; may contain mixed English/Russian wording. No independent content review or translation. R5.4A: 40 linear-equation and two-variable algebra drills localized; original source keys retained. EN source explanations may contain mixed-language text. R5.4B: all 100 algebra drills have KK/RU/EN stems, explanation fields, and localized MCQ choices. Original EN explanations preserved; mixed-language EN needs cleanup. Independent review pending. English source wording corrections: removed mixed Russian sentence and clarified division in first drill. Source blob references preserved.",
   "questions": [
     {
       "id": "PV2-DR-ALG-linear_equations-1-01",
@@ -13,7 +13,7 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: variable on both sides. Method: collect x-terms. Common error: начинать вычисления, не распознав структуру.",
+        "en": "In 5x+8=2x+29, x occurs on both sides. In every other option the right side is a constant. Identify the structure before choosing a solution method.",
         "ru": "В 5x+8=2x+29 члены с x есть слева и справа. В остальных уравнениях справа только число.",
         "kk": "5x+8=2x+29 теңдеуінде x бар мүшелер екі жақта да кездеседі. Қалған теңдеулердің оң жағында тек сан бар."
       },
@@ -117,7 +117,7 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: ax+b=c. Method: undo +3, then ×4. Check: 4(4)+3=19.",
+        "en": "Subtract 3 from both sides to get 4x=16, then divide both sides by 4 to get x=4. Check: 4(4)+3=19.",
         "ru": "Вычитаем 3: 4x=16. Делим на 4: x=4. Проверка: 16+3=19.",
         "kk": "3-ті азайтамыз: 4x=16. 4-ке бөлеміз: x=4. Тексеру: 16+3=19."
       },
