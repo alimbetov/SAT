@@ -959,6 +959,7 @@ def main():
         if bank_id in ("dm", "da", "dv"):
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "math diagnostic/algebra localization regression")
         if bank_id == "dm":
+            require(len(qs) == 120 and all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in qs), "R3C Math Diagnostic complete H1-H3 regression")
             r3c_psd = [q for q in qs if q["id"].startswith("D1-PSD-")]
             require(len(r3c_psd) == 35 and all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in r3c_psd), "R3C Diagnostic PSD H1-H3 regression")
             r3c_adv_alg = [q for q in qs if q["id"].startswith(("D1-ADV-", "D1-ALG-"))]
@@ -1027,7 +1028,8 @@ def main():
     require(metrics["choice_order_pilot"] == 124, "choice-order pilot inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
-    require(metrics["extra"] >= 271, "EXTRA coverage regression")
+    require(metrics["extra"] == len(ids), "EXTRA coverage regression")
+    require(all(len(q.get("pedagogy", {}).get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in all_items), "R3-RQ complete canonical H1-H3 coverage regression")
     require(metrics["trace"] >= 14, "trace coverage regression")
     require(metrics["graph"] >= 23, "graph coverage regression")
     require(metrics["triangle"] >= 5, "triangle coverage regression")

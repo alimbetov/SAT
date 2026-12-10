@@ -30,7 +30,7 @@ class ExtraLessonTest {
                 for(int d=1;d<=3;d++)complete &= bank.progressiveHint(b.id(),n,lang,d).isPresent();
                 if(complete)guided++;
             }
-            assertEquals(1281,guided);
+            assertEquals(1301,guided);
         }
     }
     @Test void advancedQuadraticPolynomialExponentialHints(){
@@ -131,6 +131,20 @@ class ExtraLessonTest {
                 assertFalse(hint.isBlank(),"dm/"+n);
                 assertTrue(distinct.add(hint),"dm/"+n);
             }
+        }
+    }
+    @Test void allCanonicalLessonsHaveThreeNonblankLocalizedHints(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"en","ru","kk"}){
+            int count=0;
+            for(var b:bank.banks())for(int n=1;n<=b.count();n++){
+                for(int d=1;d<=3;d++){
+                    var hint=bank.progressiveHint(b.id(),n,lang,d).orElseThrow();
+                    assertFalse(hint.isBlank(),b.id()+"/"+n+"/"+d+"/"+lang);
+                }
+                count++;
+            }
+            assertEquals(1301,count);
         }
     }
     @Test void entireCanonicalExtraBankMapsInEveryLanguage(){
