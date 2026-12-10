@@ -46,3 +46,14 @@ Server-side bank-scoped skill map across all 14 banks. Only known H0 first attem
 ## MVC-R6–R7 — review and rewards
 
 Read-only review projection from chronological known-assistance attempts across all banks. Intervals 1/3/7 elapsed days; early independent correct repeats do not postpone due dates, assisted or wrong attempts reset to 1 day. Unknown historical assistance excluded. Owner-scoped due queue at /review, no penalties. XP is derived, not mutable: +10 first correct, +5 one recovery per originally incorrect question, repeat or replay does not mint more; 50 XP per level, three achievements. Daily mission counts distinct main question IDs attempted on the server's Asia/Almaty calendar day; goal 5/10/15 persists via V4 with CSRF. XP and review do not count as independent mastery. New deterministic tests and HTTP tests, pending CI. No independent reserve assessment or full prior-simulator parity claimed.
+
+## MVC deployment candidate — local two-container stack
+
+The current catalog contains 1,301 practice IDs across 14 banks. To run the entire MVC stack without a host Java/Maven installation, use the new deployment-specific Compose file from the repository root (PowerShell):
+
+```powershell
+$env:DB_PASSWORD = "replace-with-a-strong-local-password"
+docker compose -f mvc/compose.deploy.yaml up -d --build --wait --wait-timeout 180
+```
+
+Open http://127.0.0.1:8081 (or set ACADEMY_PORT). PostgreSQL is not published to the host. This stack uses a separate named volume from the existing database-only development compose file; it does not automatically migrate existing learner records. Stop without deleting data: `docker compose -f mvc/compose.deploy.yaml down`. Do not use down -v unless deletion is intentional. Set ACADEMY_COOKIE_SECURE=true only behind a correctly configured HTTPS endpoint. This is a local/SSH-tunnel evaluation candidate, not approval for public hosting, real student data or exam security. Image tags are not immutable digests. Docker smoke CI must pass on the exact commit. The Docker build packages the application; Maven verify and browser qualification remain mandatory separate CI gates.

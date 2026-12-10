@@ -80,3 +80,24 @@ jobs:
             mvc/target/browser-server.log
             mvc/target/browser-evidence/
           if-no-files-found: warn
+  mvc-compose-smoke:
+    runs-on: ubuntu-24.04
+    env:
+      DB_PASSWORD: academy-ci-disposable
+      ACADEMY_PORT: "18081"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start complete MVC stack
+        run: docker compose -f mvc/compose.deploy.yaml up -d --build --wait --wait-timeout 180
+      - name: Verify HTTP and private database
+        run: |
+          set -euo pipefail
+          curl -fsS http://127.0.0.1:18081/labs >/dev/null
+          curl -fsS http://127.0.0.1:18081/ >/dev/null
+          test "$(docker compose -f mvc/compose.deploy.yaml exec -T academy id -u)" = "10001"
+          test -z "$(docker compose -f mvc/compose.deploy.yaml port postgres 5432 2>/dev/null || true)"
+      - name: Collect logs and stop
+        if: always()
+        run: |
+          docker compose -f mvc/compose.deploy.yaml logs --no-color
+          docker compose -f mvc/compose.deploy.yaml down -v
