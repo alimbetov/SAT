@@ -875,7 +875,23 @@
       "key": "B",
       "answer_en": "8",
       "explanation": {
-        "en": "10. **8**. Q1=(4+6)/2=5, Q3=(12+14)/2=13; 13-5=8."
+        "en": "The ordered list has five values; its middle (third) value is 8."
+      },
+      "explanation_origin": "supplemental_author_note"
+    },
+    {
+      "id": "PV2-MIX-PSD-10",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 10,
+      "skill": "IQR",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "For the data set\n2, 4, 6, 8, 10, 12, 14, 16\nwhat is the interquartile range (IQR)?",
+      "answer": "8",
+      "explanation": {
+        "en": "Q1=(4+6)/2=5, Q3=(12+14)/2=13; 13−5=8."
       }
     },
     {
@@ -964,7 +980,23 @@
       "stem_en": "A bag contains 3 red balls and 7 blue balls. One ball is selected at random. What is the probability of selecting a red ball? Enter a decimal or fraction.",
       "answer": "3/10",
       "explanation": {
-        "en": "16. **5/12**. Conditional denominator is the 24 female students: 10/24=5/12."
+        "en": "There are 3 red balls among 10 equally likely balls, so P(red)=3/10."
+      },
+      "explanation_origin": "supplemental_author_note"
+    },
+    {
+      "id": "PV2-MIX-PSD-16",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 16,
+      "skill": "Conditional probability",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "In a group of 40 students, 24 are female. Of the female students, 10 play soccer. What is P(soccer | female)?",
+      "answer": "5/12",
+      "explanation": {
+        "en": "Conditional denominator is the 24 female students: 10/24=5/12."
       }
     },
     {
@@ -1341,7 +1373,23 @@
       "key": "B",
       "answer_en": "7√2",
       "explanation": {
-        "en": "17. **10**. In 30-60-90, hypotenuse is twice the shortest side."
+        "en": "For a 45°–45°–90° triangle, the hypotenuse equals a leg times √2; 7√2."
+      },
+      "explanation_origin": "supplemental_author_note"
+    },
+    {
+      "id": "PV2-MIX-GEO-17",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 17,
+      "skill": "30-60-90 triangle",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "In a 30°-60°-90° triangle, the shortest side has length 5. What is the hypotenuse?",
+      "answer": "10",
+      "explanation": {
+        "en": "In a 30-60-90 triangle, the hypotenuse is twice the shortest side."
       }
     },
     {
