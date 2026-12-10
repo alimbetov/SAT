@@ -69,3 +69,6 @@ Three existing items PV2-MIX-ADV-01–03 receive task-specific trilingual EXTRA,
 
 ## Knowledge Academy R7.2A.4 — Mixed Data Analysis closure
 20 task-specific trilingual EXTRA and H1–H3 for PV2-MIX-PSD-01–20, including worked steps, verification, traps, alternatives, transfer and MCQ rationales. Explicit median-of-halves IQR convention, conditional probability denominator, percentage points, random sampling versus assignment and qualified causal inference. Mixed Data Analysis 20/20, Mixed Math 60/80, Mathematics EXTRA 737/849, Global EXTRA 1057/1169, individual hints 555/1169 based on prior inventory. Original question fields, IDs and keys unchanged. JVM count/transfer assertions added; browser fallback moved to GEO-01 (position 61). Author checks only; exact successor CI and independent editorial/leakage review pending.
+
+## Knowledge Academy R7.2A.5A — Mixed Geometry pilot
+10 task-specific trilingual EXTRA and H1–H3 for PV2-MIX-GEO-01–10. Original question fields, IDs and keys unchanged. Mixed Geometry 10/20, Mixed Math 70/80, Mathematics EXTRA 747/849, Global EXTRA 1067/1169 and individual hints 565/1169 based on prior inventory. Updated JVM and browser fallback assertions. Author checks only; exact SHA CI and independent editorial/leakage review pending.

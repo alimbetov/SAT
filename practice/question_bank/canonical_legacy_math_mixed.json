@@ -7296,7 +7296,83 @@
         "ru": "Прямоугольник длиной 12 и шириной 7. Найдите площадь.",
         "kk": "Ұзындығы 12, ені 7 тіктөртбұрыштың ауданын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Rectangle area counts unit squares: A=lw.",
+          "ru": "Площадь прямоугольника — число единичных квадратов: A=lw.",
+          "kk": "Тіктөртбұрыштың ауданы бірлік шаршылар санын көрсетеді: A=lw."
+        },
+        "hint": {
+          "en": "Which measurement describes the surface, not the boundary?",
+          "ru": "Какая величина описывает поверхность, а не границу?",
+          "kk": "Қай шама шекараны емес, бетті сипаттайды?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which measurement describes the surface, not the boundary?",
+            "ru": "Какая величина описывает поверхность, а не границу?",
+            "kk": "Қай шама шекараны емес, бетті сипаттайды?"
+          },
+          {
+            "en": "Imagine 7 rows with 12 unit squares in each.",
+            "ru": "Представь 7 рядов по 12 единичных квадратов.",
+            "kk": "Әрқайсысында 12 бірлік шаршы бар 7 қатарды елестет."
+          },
+          {
+            "en": "Multiply the two given side lengths.",
+            "ru": "Перемножь две данные стороны.",
+            "kk": "Берілген екі қабырғаны көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "A=lw",
+            "ru": "A=lw",
+            "kk": "A=lw"
+          },
+          {
+            "en": "A=12·7",
+            "ru": "A=12·7",
+            "kk": "A=12·7"
+          },
+          {
+            "en": "A=84",
+            "ru": "A=84",
+            "kk": "A=84"
+          }
+        ],
+        "check": {
+          "en": "84/7=12",
+          "ru": "84/7=12",
+          "kk": "84/7=12"
+        },
+        "trap": {
+          "en": "Do not add the sides; that concerns perimeter.",
+          "ru": "Не складывай стороны: это относится к периметру.",
+          "kk": "Қабырғаларды қоспа: ол периметрге қатысты."
+        },
+        "alternative": {
+          "en": "Split into rectangles of widths 5 and 2: 12·5+12·2.",
+          "ru": "Разбей на прямоугольники шириной 5 и 2: 12·5+12·2.",
+          "kk": "Ені 5 және 2 болатын тіктөртбұрыштарға бөл: 12·5+12·2."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the area of a rectangle 13 by 8.",
+            "ru": "Найди площадь прямоугольника 13 на 8.",
+            "kk": "13-ке 8 тіктөртбұрыштың ауданын тап."
+          },
+          "answer": "104",
+          "solution": {
+            "en": "13·8=104",
+            "ru": "13·8=104",
+            "kk": "13·8=104"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-02",
@@ -7319,7 +7395,83 @@
         "ru": "Стороны прямоугольника 5 и 9. Найдите периметр.",
         "kk": "Тіктөртбұрыш қабырғалары 5 және 9. Периметрін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Perimeter is the sum of all four sides; opposite rectangle sides are equal.",
+          "ru": "Периметр — сумма четырёх сторон; противоположные стороны равны.",
+          "kk": "Периметр төрт қабырғаның қосындысы; қарама-қарсы қабырғалар тең."
+        },
+        "hint": {
+          "en": "Imagine walking once around the rectangle.",
+          "ru": "Представь обход прямоугольника по границе.",
+          "kk": "Тіктөртбұрышты шекарасымен бір айналып шыққаныңды елестет."
+        },
+        "progressive_hints": [
+          {
+            "en": "Imagine walking once around the rectangle.",
+            "ru": "Представь обход прямоугольника по границе.",
+            "kk": "Тіктөртбұрышты шекарасымен бір айналып шыққаныңды елестет."
+          },
+          {
+            "en": "List both lengths and both widths.",
+            "ru": "Запиши две длины и две ширины.",
+            "kk": "Екі ұзындық пен екі енді жаз."
+          },
+          {
+            "en": "Double the sum of 5 and 9.",
+            "ru": "Удвой сумму 5 и 9.",
+            "kk": "5 пен 9 қосындысын екі еселе."
+          }
+        ],
+        "steps": [
+          {
+            "en": "P=5+9+5+9",
+            "ru": "P=5+9+5+9",
+            "kk": "P=5+9+5+9"
+          },
+          {
+            "en": "P=2(5+9)",
+            "ru": "P=2(5+9)",
+            "kk": "P=2(5+9)"
+          },
+          {
+            "en": "P=28",
+            "ru": "P=28",
+            "kk": "P=28"
+          }
+        ],
+        "check": {
+          "en": "28/2=14=5+9",
+          "ru": "28/2=14=5+9",
+          "kk": "28/2=14=5+9"
+        },
+        "trap": {
+          "en": "Multiplication 5·9 gives area, not perimeter.",
+          "ru": "5·9 даёт площадь, не периметр.",
+          "kk": "5·9 аудан береді, периметр емес."
+        },
+        "alternative": {
+          "en": "Add opposite sides first: 10+18.",
+          "ru": "Сначала сложи противоположные стороны: 10+18.",
+          "kk": "Алдымен қарама-қарсы қабырғаларды қос: 10+18."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the perimeter of a rectangle 11 by 6.",
+            "ru": "Найди периметр прямоугольника 11 на 6.",
+            "kk": "11-ге 6 тіктөртбұрыштың периметрін тап."
+          },
+          "answer": "34",
+          "solution": {
+            "en": "2(11+6)=34",
+            "ru": "2(11+6)=34",
+            "kk": "2(11+6)=34"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-03",
@@ -7342,7 +7494,83 @@
         "ru": "Основание треугольника 10, высота к нему 7. Найдите площадь.",
         "kk": "Үшбұрыш табаны 10, оған түсірілген биіктік 7. Ауданын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A triangle has half the area of a parallelogram with the same base and perpendicular height.",
+          "ru": "Площадь треугольника — половина площади параллелограмма с теми же основанием и высотой.",
+          "kk": "Үшбұрыш ауданы негізі мен перпендикуляр биіктігі бірдей параллелограмм ауданының жартысы."
+        },
+        "hint": {
+          "en": "Identify the base and its perpendicular height.",
+          "ru": "Определи основание и перпендикулярную высоту.",
+          "kk": "Негіз бен перпендикуляр биіктікті анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the base and its perpendicular height.",
+            "ru": "Определи основание и перпендикулярную высоту.",
+            "kk": "Негіз бен перпендикуляр биіктікті анықта."
+          },
+          {
+            "en": "Compute the area of the corresponding parallelogram.",
+            "ru": "Вычисли площадь соответствующего параллелограмма.",
+            "kk": "Сәйкес параллелограммның ауданын есепте."
+          },
+          {
+            "en": "Take half that product.",
+            "ru": "Произведение раздели пополам.",
+            "kk": "Көбейтіндіні екіге бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "A=bh/2",
+            "ru": "A=bh/2",
+            "kk": "A=bh/2"
+          },
+          {
+            "en": "A=10·7/2",
+            "ru": "A=10·7/2",
+            "kk": "A=10·7/2"
+          },
+          {
+            "en": "A=35",
+            "ru": "A=35",
+            "kk": "A=35"
+          }
+        ],
+        "check": {
+          "en": "2·35=10·7",
+          "ru": "2·35=10·7",
+          "kk": "2·35=10·7"
+        },
+        "trap": {
+          "en": "Do not use a slanted side as the height.",
+          "ru": "Не принимай наклонную сторону за высоту.",
+          "kk": "Көлбеу қабырғаны биіктік деп алма."
+        },
+        "alternative": {
+          "en": "Join two congruent copies to make a parallelogram.",
+          "ru": "Соедини две равные копии в параллелограмм.",
+          "kk": "Екі тең көшірмені біріктіріп параллелограмм жаса."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find triangle area with base 15 and height 8.",
+            "ru": "Найди площадь треугольника с основанием 15 и высотой 8.",
+            "kk": "Негізі 15, биіктігі 8 үшбұрыштың ауданын тап."
+          },
+          "answer": "60",
+          "solution": {
+            "en": "15·8/2=60",
+            "ru": "15·8/2=60",
+            "kk": "15·8/2=60"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-04",
@@ -7365,7 +7593,83 @@
         "ru": "Ребро куба 4. Найдите полную площадь поверхности.",
         "kk": "Текшенің қыры 4. Толық бет ауданын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A cube has six congruent square faces; surface area is 6s².",
+          "ru": "Куб имеет шесть равных квадратных граней; площадь поверхности 6s².",
+          "kk": "Текшенің алты тең шаршы жағы бар; бет ауданы 6s²."
+        },
+        "hint": {
+          "en": "Count the faces of a cube.",
+          "ru": "Посчитай грани куба.",
+          "kk": "Текшенің жақтарын сана."
+        },
+        "progressive_hints": [
+          {
+            "en": "Count the faces of a cube.",
+            "ru": "Посчитай грани куба.",
+            "kk": "Текшенің жақтарын сана."
+          },
+          {
+            "en": "Find the area of one square face of side 4.",
+            "ru": "Найди площадь одной квадратной грани со стороной 4.",
+            "kk": "Қабырғасы 4 бір шаршы жақтың ауданын тап."
+          },
+          {
+            "en": "Multiply one face area by the number of faces.",
+            "ru": "Умножь площадь одной грани на число граней.",
+            "kk": "Бір жақтың ауданын жақтар санына көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Aface=4²=16",
+            "ru": "Aface=4²=16",
+            "kk": "Aface=4²=16"
+          },
+          {
+            "en": "S=6Aface",
+            "ru": "S=6Aface",
+            "kk": "S=6Aface"
+          },
+          {
+            "en": "S=6·16=96",
+            "ru": "S=6·16=96",
+            "kk": "S=6·16=96"
+          }
+        ],
+        "check": {
+          "en": "96/6=16",
+          "ru": "96/6=16",
+          "kk": "96/6=16"
+        },
+        "trap": {
+          "en": "4³ is volume, not surface area.",
+          "ru": "4³ — объём, а не площадь поверхности.",
+          "kk": "4³ — көлем, бет ауданы емес."
+        },
+        "alternative": {
+          "en": "Unfold the cube into six squares and sum their areas.",
+          "ru": "Разверни куб в шесть квадратов и сложи площади.",
+          "kk": "Текшені алты шаршыға жайып, аудандарын қос."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find total surface area of a cube with edge 5.",
+            "ru": "Найди полную площадь поверхности куба с ребром 5.",
+            "kk": "Қыры 5 текшенің толық бет ауданын тап."
+          },
+          "answer": "150",
+          "solution": {
+            "en": "6·5²=150",
+            "ru": "6·5²=150",
+            "kk": "6·5²=150"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-05",
@@ -7417,7 +7721,105 @@
           "kk": "36π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Circumference is C=2πr=πd.",
+          "ru": "Длина окружности C=2πr=πd.",
+          "kk": "Шеңбер ұзындығы C=2πr=πd."
+        },
+        "hint": {
+          "en": "Is the given 6 a radius or a diameter?",
+          "ru": "Число 6 — радиус или диаметр?",
+          "kk": "6 саны радиус па, диаметр ме?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Is the given 6 a radius or a diameter?",
+            "ru": "Число 6 — радиус или диаметр?",
+            "kk": "6 саны радиус па, диаметр ме?"
+          },
+          {
+            "en": "Find the diameter by doubling the radius.",
+            "ru": "Найди диаметр, удвоив радиус.",
+            "kk": "Радиусты екі еселеп диаметрді тап."
+          },
+          {
+            "en": "Multiply the diameter by π.",
+            "ru": "Умножь диаметр на π.",
+            "kk": "Диаметрді π-ге көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "d=2·6",
+            "ru": "d=2·6",
+            "kk": "d=2·6"
+          },
+          {
+            "en": "C=πd",
+            "ru": "C=πd",
+            "kk": "C=πd"
+          },
+          {
+            "en": "C=12π",
+            "ru": "C=12π",
+            "kk": "C=12π"
+          }
+        ],
+        "check": {
+          "en": "C/(2π)=6",
+          "ru": "C/(2π)=6",
+          "kk": "C/(2π)=6"
+        },
+        "trap": {
+          "en": "πr² measures area, not circumference.",
+          "ru": "πr² измеряет площадь, не длину окружности.",
+          "kk": "πr² аудан береді, шеңбер ұзындығы емес."
+        },
+        "alternative": {
+          "en": "Use C=πd directly after calculating d.",
+          "ru": "После нахождения d используй C=πd.",
+          "kk": "d-ны тапқан соң C=πd қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the coefficient of π in the circumference of a circle of radius 11.",
+            "ru": "Найди коэффициент при π в длине окружности радиуса 11.",
+            "kk": "Радиусы 11 шеңбер ұзындығындағы π коэффициентін тап."
+          },
+          "answer": "22",
+          "solution": {
+            "en": "C=2·11π=22π",
+            "ru": "C=2·11π=22π",
+            "kk": "C=2·11π=22π"
+          }
+        },
+        "option_rationales": {
+          "6π": {
+            "en": "πr=6π",
+            "ru": "πr=6π",
+            "kk": "πr=6π"
+          },
+          "12π": {
+            "en": "2πr=12π",
+            "ru": "2πr=12π",
+            "kk": "2πr=12π"
+          },
+          "18π": {
+            "en": "3πr=18π",
+            "ru": "3πr=18π",
+            "kk": "3πr=18π"
+          },
+          "36π": {
+            "en": "πr²=36π",
+            "ru": "πr²=36π",
+            "kk": "πr²=36π"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-06",
@@ -7469,7 +7871,105 @@
           "kk": "100π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Circle area is πr², and radius is half the diameter.",
+          "ru": "Площадь круга πr², радиус равен половине диаметра.",
+          "kk": "Дөңгелек ауданы πr², радиус диаметрдің жартысы."
+        },
+        "hint": {
+          "en": "Identify whether 10 is the radius or diameter.",
+          "ru": "Определи, радиус или диаметр равен 10.",
+          "kk": "10 радиус па, диаметр ме?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify whether 10 is the radius or diameter.",
+            "ru": "Определи, радиус или диаметр равен 10.",
+            "kk": "10 радиус па, диаметр ме?"
+          },
+          {
+            "en": "Halve the diameter before using the area formula.",
+            "ru": "Раздели диаметр пополам перед применением формулы площади.",
+            "kk": "Аудан формуласын қолданбас бұрын диаметрді екіге бөл."
+          },
+          {
+            "en": "Square the radius, then multiply by π.",
+            "ru": "Возведи радиус в квадрат, затем умножь на π.",
+            "kk": "Радиусты квадраттап, π-ге көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "r=10/2=5",
+            "ru": "r=10/2=5",
+            "kk": "r=10/2=5"
+          },
+          {
+            "en": "A=πr²",
+            "ru": "A=πr²",
+            "kk": "A=πr²"
+          },
+          {
+            "en": "A=25π",
+            "ru": "A=25π",
+            "kk": "A=25π"
+          }
+        ],
+        "check": {
+          "en": "A/π=25=5²",
+          "ru": "A/π=25=5²",
+          "kk": "A/π=25=5²"
+        },
+        "trap": {
+          "en": "Using 10 as the radius makes the area four times too large.",
+          "ru": "Если взять 10 за радиус, площадь завышается в четыре раза.",
+          "kk": "10-ды радиус деп алсаң, аудан төрт есе артық шығады."
+        },
+        "alternative": {
+          "en": "Use A=πd²/4.",
+          "ru": "Используй A=πd²/4.",
+          "kk": "A=πd²/4 формуласын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the coefficient of π in the area of a circle with diameter 14.",
+            "ru": "Найди коэффициент при π в площади круга диаметра 14.",
+            "kk": "Диаметрі 14 дөңгелектің ауданындағы π коэффициентін тап."
+          },
+          "answer": "49",
+          "solution": {
+            "en": "r=7; A=49π",
+            "ru": "r=7; A=49π",
+            "kk": "r=7; A=49π"
+          }
+        },
+        "option_rationales": {
+          "10π": {
+            "en": "πd=10π",
+            "ru": "πd=10π",
+            "kk": "πd=10π"
+          },
+          "20π": {
+            "en": "20π≠π·5²",
+            "ru": "20π≠π·5²",
+            "kk": "20π≠π·5²"
+          },
+          "25π": {
+            "en": "π·5²=25π",
+            "ru": "π·5²=25π",
+            "kk": "π·5²=25π"
+          },
+          "100π": {
+            "en": "πd²=100π",
+            "ru": "πd²=100π",
+            "kk": "πd²=100π"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-07",
@@ -7521,7 +8021,105 @@
           "kk": "16π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Arc length equals the central-angle fraction of a full circumference.",
+          "ru": "Длина дуги равна доле длины окружности, заданной центральным углом.",
+          "kk": "Доға ұзындығы толық шеңбер ұзындығының центрлік бұрышқа сәйкес үлесі."
+        },
+        "hint": {
+          "en": "Compare 90° with a complete 360° turn.",
+          "ru": "Сравни 90° с полным оборотом 360°.",
+          "kk": "90°-ты толық 360° айналыммен салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare 90° with a complete 360° turn.",
+            "ru": "Сравни 90° с полным оборотом 360°.",
+            "kk": "90°-ты толық 360° айналыммен салыстыр."
+          },
+          {
+            "en": "Calculate the whole circumference using radius 8.",
+            "ru": "Вычисли полную длину окружности радиуса 8.",
+            "kk": "Радиусы 8 шеңбердің толық ұзындығын есепте."
+          },
+          {
+            "en": "Multiply the circumference by the fraction 90/360.",
+            "ru": "Умножь длину окружности на долю 90/360.",
+            "kk": "Шеңбер ұзындығын 90/360 үлесіне көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "90/360=1/4",
+            "ru": "90/360=1/4",
+            "kk": "90/360=1/4"
+          },
+          {
+            "en": "C=2π·8=16π",
+            "ru": "C=2π·8=16π",
+            "kk": "C=2π·8=16π"
+          },
+          {
+            "en": "s=16π/4=4π",
+            "ru": "s=16π/4=4π",
+            "kk": "s=16π/4=4π"
+          }
+        ],
+        "check": {
+          "en": "4·4π=16π",
+          "ru": "4·4π=16π",
+          "kk": "4·4π=16π"
+        },
+        "trap": {
+          "en": "Do not take a fraction of area when asked for a length.",
+          "ru": "Не бери долю площади, если требуется длина.",
+          "kk": "Ұзындық сұралса, ауданның үлесін алма."
+        },
+        "alternative": {
+          "en": "Convert 90° to π/2 radians and use s=rθ.",
+          "ru": "Переведи 90° в π/2 радиан и используй s=rθ.",
+          "kk": "90°-ты π/2 радианға айналдырып, s=rθ қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the coefficient of π in a 120° arc of radius 9.",
+            "ru": "Найди коэффициент при π в дуге 120° радиуса 9.",
+            "kk": "Радиусы 9, бұрышы 120° доға ұзындығындағы π коэффициентін тап."
+          },
+          "answer": "6",
+          "solution": {
+            "en": "(120/360)·18π=6π",
+            "ru": "(120/360)·18π=6π",
+            "kk": "(120/360)·18π=6π"
+          }
+        },
+        "option_rationales": {
+          "2π": {
+            "en": "2π=16π/8",
+            "ru": "2π=16π/8",
+            "kk": "2π=16π/8"
+          },
+          "4π": {
+            "en": "4π=16π/4",
+            "ru": "4π=16π/4",
+            "kk": "4π=16π/4"
+          },
+          "8π": {
+            "en": "8π=16π/2",
+            "ru": "8π=16π/2",
+            "kk": "8π=16π/2"
+          },
+          "16π": {
+            "en": "16π=16π·1",
+            "ru": "16π=16π·1",
+            "kk": "16π=16π·1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-08",
@@ -7573,7 +8171,105 @@
           "kk": "18π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Sector area is the central-angle fraction of the full circle area.",
+          "ru": "Площадь сектора — доля площади круга, заданная центральным углом.",
+          "kk": "Сектор ауданы — дөңгелек ауданының центрлік бұрышқа сәйкес үлесі."
+        },
+        "hint": {
+          "en": "Find what fraction of a full turn 60° represents.",
+          "ru": "Найди долю полного оборота для 60°.",
+          "kk": "60° толық айналымның қандай үлесі екенін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find what fraction of a full turn 60° represents.",
+            "ru": "Найди долю полного оборота для 60°.",
+            "kk": "60° толық айналымның қандай үлесі екенін тап."
+          },
+          {
+            "en": "Compute the full area with radius 6.",
+            "ru": "Вычисли площадь всего круга радиуса 6.",
+            "kk": "Радиусы 6 толық дөңгелектің ауданын есепте."
+          },
+          {
+            "en": "Multiply that area by the angular fraction.",
+            "ru": "Умножь площадь на угловую долю.",
+            "kk": "Ауданды бұрыш үлесіне көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "60/360=1/6",
+            "ru": "60/360=1/6",
+            "kk": "60/360=1/6"
+          },
+          {
+            "en": "A=π·6²=36π",
+            "ru": "A=π·6²=36π",
+            "kk": "A=π·6²=36π"
+          },
+          {
+            "en": "S=36π/6=6π",
+            "ru": "S=36π/6=6π",
+            "kk": "S=36π/6=6π"
+          }
+        ],
+        "check": {
+          "en": "6·6π=36π",
+          "ru": "6·6π=36π",
+          "kk": "6·6π=36π"
+        },
+        "trap": {
+          "en": "Do not use the circumference formula for sector area.",
+          "ru": "Не используй формулу длины окружности для площади сектора.",
+          "kk": "Сектор ауданы үшін шеңбер ұзындығы формуласын қолданба."
+        },
+        "alternative": {
+          "en": "Use S=r²θ/2 with θ=π/3 radians.",
+          "ru": "Используй S=r²θ/2 при θ=π/3 радиан.",
+          "kk": "θ=π/3 радиан болғанда S=r²θ/2 қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the coefficient of π in a 45° sector with radius 8.",
+            "ru": "Найди коэффициент при π в площади сектора 45° радиуса 8.",
+            "kk": "Радиусы 8, бұрышы 45° сектор ауданындағы π коэффициентін тап."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "45/360·64π=8π",
+            "ru": "45/360·64π=8π",
+            "kk": "45/360·64π=8π"
+          }
+        },
+        "option_rationales": {
+          "3π": {
+            "en": "3π=36π/12",
+            "ru": "3π=36π/12",
+            "kk": "3π=36π/12"
+          },
+          "6π": {
+            "en": "6π=36π/6",
+            "ru": "6π=36π/6",
+            "kk": "6π=36π/6"
+          },
+          "12π": {
+            "en": "12π=36π/3",
+            "ru": "12π=36π/3",
+            "kk": "12π=36π/3"
+          },
+          "18π": {
+            "en": "18π=36π/2",
+            "ru": "18π=36π/2",
+            "kk": "18π=36π/2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-09",
@@ -7625,7 +8321,105 @@
           "kk": "90°"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A tangent at a circle point is perpendicular to the radius through that point.",
+          "ru": "Касательная в точке окружности перпендикулярна радиусу, проведённому в эту точку.",
+          "kk": "Шеңбердің жанасу нүктесіндегі жанама сол нүктеге жүргізілген радиусқа перпендикуляр."
+        },
+        "hint": {
+          "en": "Locate the exact point of contact.",
+          "ru": "Найди точку касания.",
+          "kk": "Жанасу нүктесін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the exact point of contact.",
+            "ru": "Найди точку касания.",
+            "kk": "Жанасу нүктесін анықта."
+          },
+          {
+            "en": "Imagine the tangent as the boundary line that touches at only that point.",
+            "ru": "Представь касательную как прямую, касающуюся окружности в одной точке.",
+            "kk": "Жанаманы шеңберге бір нүктеде тиетін түзу ретінде елестет."
+          },
+          {
+            "en": "The radius to the contact point is normal to that line. Recall the angle between perpendicular lines.",
+            "ru": "Радиус к точке касания — нормаль к прямой. Вспомни угол между перпендикулярами.",
+            "kk": "Жанасу нүктесіне радиус — түзуге нормаль. Перпендикулярлар бұрышын еске түсір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "OT ⟂ tangent",
+            "ru": "OT ⟂ tangent",
+            "kk": "OT ⟂ tangent"
+          },
+          {
+            "en": "∠(OT,tangent)=90°",
+            "ru": "∠(OT,tangent)=90°",
+            "kk": "∠(OT,tangent)=90°"
+          },
+          {
+            "en": "90°",
+            "ru": "90°",
+            "kk": "90°"
+          }
+        ],
+        "check": {
+          "en": "A shorter distance to the line would make it cut the circle, not just touch it.",
+          "ru": "При меньшем расстоянии от центра прямая пересекала бы окружность, а не касалась её.",
+          "kk": "Центрден түзуге дейінгі қашықтық аз болса, түзу шеңберді қиып өтер еді."
+        },
+        "trap": {
+          "en": "The rule applies at the contact point, not an arbitrary radius.",
+          "ru": "Правило относится к радиусу в точке касания, а не любому радиусу.",
+          "kk": "Ереже кез келген радиусқа емес, жанасу нүктесіндегі радиусқа қатысты."
+        },
+        "alternative": {
+          "en": "Use the shortest-distance theorem: the perpendicular from the center to the tangent has length r.",
+          "ru": "Используй теорему о кратчайшем расстоянии: перпендикуляр от центра к касательной равен r.",
+          "kk": "Ең қысқа қашықтық теоремасын қолдан: центрден жанамаға перпендикуляр ұзындығы r."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "From external point P, PT is tangent at T to a circle centered at O. If angle TOP is 38°, find angle OPT in degrees (enter a number).",
+            "ru": "Из внешней точки P проведена касательная PT к окружности с центром O. Если угол TOP равен 38°, найди угол OPT в градусах (введи число).",
+            "kk": "P сыртқы нүктесінен O центрлі шеңберге T нүктесінде PT жанамасы жүргізілген. TOP бұрышы 38° болса, OPT бұрышын градуспен тап (сан енгіз)."
+          },
+          "answer": "52",
+          "solution": {
+            "en": "180−90−38=52",
+            "ru": "180−90−38=52",
+            "kk": "180−90−38=52"
+          }
+        },
+        "option_rationales": {
+          "30°": {
+            "en": "30°≠90°",
+            "ru": "30°≠90°",
+            "kk": "30°≠90°"
+          },
+          "45°": {
+            "en": "45°≠90°",
+            "ru": "45°≠90°",
+            "kk": "45°≠90°"
+          },
+          "60°": {
+            "en": "60°≠90°",
+            "ru": "60°≠90°",
+            "kk": "60°≠90°"
+          },
+          "90°": {
+            "en": "90°",
+            "ru": "90°",
+            "kk": "90°"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-10",
@@ -7677,7 +8471,105 @@
           "kk": "(x+3)^2+(y-2)^2=5"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A circle centered at (h,k) has equation (x−h)²+(y−k)²=r².",
+          "ru": "Уравнение окружности с центром (h,k): (x−h)²+(y−k)²=r².",
+          "kk": "Центрі (h,k) шеңбердің теңдеуі (x−h)²+(y−k)²=r²."
+        },
+        "hint": {
+          "en": "Read the center coordinates separately from the radius.",
+          "ru": "Координаты центра прочитай отдельно от радиуса.",
+          "kk": "Центр координаталарын радиустан бөлек оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the center coordinates separately from the radius.",
+            "ru": "Координаты центра прочитай отдельно от радиуса.",
+            "kk": "Центр координаталарын радиустан бөлек оқы."
+          },
+          {
+            "en": "Substitute h=3 and k=−2 into x−h and y−k.",
+            "ru": "Подставь h=3 и k=−2 в x−h и y−k.",
+            "kk": "x−h және y−k өрнектеріне h=3, k=−2 қой."
+          },
+          {
+            "en": "Square the radius for the right side.",
+            "ru": "Возведи радиус в квадрат для правой части.",
+            "kk": "Оң жақ үшін радиусты квадратта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "h=3; k=−2; r=5",
+            "ru": "h=3; k=−2; r=5",
+            "kk": "h=3; k=−2; r=5"
+          },
+          {
+            "en": "(x−3)²+(y−(−2))²=5²",
+            "ru": "(x−3)²+(y−(−2))²=5²",
+            "kk": "(x−3)²+(y−(−2))²=5²"
+          },
+          {
+            "en": "(x−3)²+(y+2)²=25",
+            "ru": "(x−3)²+(y+2)²=25",
+            "kk": "(x−3)²+(y+2)²=25"
+          }
+        ],
+        "check": {
+          "en": "(8,−2): (8−3)²+0²=25",
+          "ru": "(8,−2): (8−3)²+0²=25",
+          "kk": "(8,−2): (8−3)²+0²=25"
+        },
+        "trap": {
+          "en": "The signs inside parentheses oppose center coordinates; the right side is r², not r.",
+          "ru": "Знаки в скобках противоположны координатам центра; справа r², не r.",
+          "kk": "Жақшадағы таңбалар центр координаталарына қарама-қарсы; оң жақта r емес, r²."
+        },
+        "alternative": {
+          "en": "Apply the distance formula from (3,−2) to a variable point (x,y).",
+          "ru": "Примени формулу расстояния от (3,−2) до произвольной точки (x,y).",
+          "kk": "(3,−2) нүктесінен (x,y) нүктесіне дейінгі қашықтық формуласын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For (x+4)²+(y−1)²=49, find the radius.",
+            "ru": "Для (x+4)²+(y−1)²=49 найди радиус.",
+            "kk": "(x+4)²+(y−1)²=49 шеңберінің радиусын тап."
+          },
+          "answer": "7",
+          "solution": {
+            "en": "r²=49; r=7",
+            "ru": "r²=49; r=7",
+            "kk": "r²=49; r=7"
+          }
+        },
+        "option_rationales": {
+          "(x+3)^2+(y-2)^2=25": {
+            "en": "center=(−3,2); r=5",
+            "ru": "center=(−3,2); r=5",
+            "kk": "center=(−3,2); r=5"
+          },
+          "(x-3)^2+(y+2)^2=25": {
+            "en": "center=(3,−2); r=5",
+            "ru": "center=(3,−2); r=5",
+            "kk": "center=(3,−2); r=5"
+          },
+          "(x-3)^2+(y+2)^2=5": {
+            "en": "center=(3,−2); r=√5",
+            "ru": "center=(3,−2); r=√5",
+            "kk": "center=(3,−2); r=√5"
+          },
+          "(x+3)^2+(y-2)^2=5": {
+            "en": "center=(−3,2); r=√5",
+            "ru": "center=(−3,2); r=√5",
+            "kk": "center=(−3,2); r=√5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-11",
