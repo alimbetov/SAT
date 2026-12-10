@@ -995,6 +995,9 @@ def main():
         if bank_id in ("mm", "tm"):
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "Mixed/Timed localization regression")
             verify_numeric_drills(qs, REFERENCE_MM if bank_id == "mm" else REFERENCE_TM, bank_id)
+        if bank_id == "mm":
+            require(all(q.get("pedagogy", {}).get("version") == "extra/1" for q in qs), "Mixed Math EXTRA closure regression")
+            require(all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in qs), "Mixed Math progressive hints regression")
         if bank_id == "de":
             require(all(localized(q["explanation"]) for q in qs), "English diagnostic localization regression")
         if bank_id == "pi":

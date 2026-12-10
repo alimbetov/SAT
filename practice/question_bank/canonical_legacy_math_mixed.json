@@ -8592,7 +8592,83 @@
         "ru": "Уравнение x²+y²−6x+4y−12=0 задаёт окружность. Найдите радиус.",
         "kk": "x²+y²−6x+4y−12=0 теңдеуі шеңберді береді. Радиусын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Complete each square to recover the standard circle equation.",
+          "ru": "Выдели полный квадрат для каждой переменной, чтобы получить стандартное уравнение окружности.",
+          "kk": "Шеңбердің стандарт теңдеуін алу үшін әр айнымалыдан толық квадрат бөліп ал."
+        },
+        "hint": {
+          "en": "Group the x and y terms.",
+          "ru": "Сгруппируй слагаемые с x и y.",
+          "kk": "x пен y мүшелерін топтастыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Group the x and y terms.",
+            "ru": "Сгруппируй слагаемые с x и y.",
+            "kk": "x пен y мүшелерін топтастыр."
+          },
+          {
+            "en": "Use half the linear coefficients, then square them.",
+            "ru": "Сначала раздели линейные коэффициенты пополам, затем возведи в квадрат.",
+            "kk": "Сызықтық коэффициенттерді екіге бөліп, квадратта."
+          },
+          {
+            "en": "Identify r² on the right side of the standard equation.",
+            "ru": "В стандартном уравнении найди r² справа.",
+            "kk": "Стандарт теңдеудің оң жағынан r²-ті тап."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²−6x+y²+4y=12",
+            "ru": "x²−6x+y²+4y=12",
+            "kk": "x²−6x+y²+4y=12"
+          },
+          {
+            "en": "(x−3)²+(y+2)²=12+9+4=25",
+            "ru": "(x−3)²+(y+2)²=12+9+4=25",
+            "kk": "(x−3)²+(y+2)²=12+9+4=25"
+          },
+          {
+            "en": "r=√25=5",
+            "ru": "r=√25=5",
+            "kk": "r=√25=5"
+          }
+        ],
+        "check": {
+          "en": "(8−3)²+(−2+2)²=25",
+          "ru": "(8−3)²+(−2+2)²=25",
+          "kk": "(8−3)²+(−2+2)²=25"
+        },
+        "trap": {
+          "en": "The right side is the radius squared, not the radius.",
+          "ru": "Правая часть — квадрат радиуса, а не радиус.",
+          "kk": "Оң жақта радиус емес, оның квадраты."
+        },
+        "alternative": {
+          "en": "Read the center (3,−2); the point (8,−2) is five units away.",
+          "ru": "Центр (3,−2); точка (8,−2) находится в пяти единицах от него.",
+          "kk": "Центр (3,−2); (8,−2) нүктесі одан бес бірлік қашық."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the radius of x²+y²+8x−2y−19=0.",
+            "ru": "Найди радиус окружности x²+y²+8x−2y−19=0.",
+            "kk": "x²+y²+8x−2y−19=0 шеңберінің радиусын тап."
+          },
+          "answer": "6",
+          "solution": {
+            "en": "(x+4)²+(y−1)²=36; r=6",
+            "ru": "(x+4)²+(y−1)²=36; r=6",
+            "kk": "(x+4)²+(y−1)²=36; r=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-12",
@@ -8615,7 +8691,83 @@
         "ru": "Два угла треугольника 50° и 60°. Найдите третий.",
         "kk": "Үшбұрыштың екі бұрышы 50° және 60°. Үшіншісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The interior angles of a Euclidean triangle sum to 180°.",
+          "ru": "Сумма внутренних углов треугольника на плоскости равна 180°.",
+          "kk": "Жазықтықтағы үшбұрыштың ішкі бұрыштарының қосындысы 180°."
+        },
+        "hint": {
+          "en": "Recall the total angle sum.",
+          "ru": "Вспомни сумму углов.",
+          "kk": "Бұрыштар қосындысын еске түсір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Recall the total angle sum.",
+            "ru": "Вспомни сумму углов.",
+            "kk": "Бұрыштар қосындысын еске түсір."
+          },
+          {
+            "en": "Add the two known angles.",
+            "ru": "Сложи два известных угла.",
+            "kk": "Белгілі екі бұрышты қос."
+          },
+          {
+            "en": "Subtract their sum from 180°.",
+            "ru": "Вычти их сумму из 180°.",
+            "kk": "Олардың қосындысын 180°-тан азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "a+b+c=180°",
+            "ru": "a+b+c=180°",
+            "kk": "a+b+c=180°"
+          },
+          {
+            "en": "50°+60°=110°",
+            "ru": "50°+60°=110°",
+            "kk": "50°+60°=110°"
+          },
+          {
+            "en": "c=180°−110°=70°",
+            "ru": "c=180°−110°=70°",
+            "kk": "c=180°−110°=70°"
+          }
+        ],
+        "check": {
+          "en": "50°+60°+70°=180°",
+          "ru": "50°+60°+70°=180°",
+          "kk": "50°+60°+70°=180°"
+        },
+        "trap": {
+          "en": "Do not use 360°, the full turn.",
+          "ru": "Не используй 360° — полный оборот.",
+          "kk": "Толық айналым 360°-ты қолданба."
+        },
+        "alternative": {
+          "en": "Draw a parallel to one side through the opposite vertex to form a straight angle.",
+          "ru": "Проведи через вершину параллель к противоположной стороне: углы образуют развёрнутый угол.",
+          "kk": "Төбе арқылы қарсы қабырғаға параллель жүргіз: бұрыштар жазыңқы бұрыш құрайды."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Two angles are 42° and 73°. Find the third angle in degrees.",
+            "ru": "Два угла 42° и 73°. Найди третий в градусах.",
+            "kk": "Екі бұрыш 42° және 73°. Үшіншісін градуспен тап."
+          },
+          "answer": "65",
+          "solution": {
+            "en": "180−42−73=65°",
+            "ru": "180−42−73=65°",
+            "kk": "180−42−73=65°"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-13",
@@ -8638,7 +8790,83 @@
         "ru": "Два внутренних угла, не смежных с внешним углом треугольника, равны 35° и 65°. Найдите внешний угол.",
         "kk": "Үшбұрыштың сыртқы бұрышымен сыбайлас емес екі ішкі бұрышы 35° және 65°. Сыртқы бұрышты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An exterior angle equals the sum of the two nonadjacent interior angles.",
+          "ru": "Внешний угол равен сумме двух несмежных внутренних углов.",
+          "kk": "Сыртқы бұрыш онымен сыбайлас емес екі ішкі бұрыштың қосындысына тең."
+        },
+        "hint": {
+          "en": "Identify the two remote angles.",
+          "ru": "Выдели два несмежных угла.",
+          "kk": "Сыбайлас емес екі бұрышты анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the two remote angles.",
+            "ru": "Выдели два несмежных угла.",
+            "kk": "Сыбайлас емес екі бұрышты анықта."
+          },
+          {
+            "en": "Find the interior angle at the exterior vertex.",
+            "ru": "Найди внутренний угол при вершине внешнего угла.",
+            "kk": "Сыртқы бұрыш төбесіндегі ішкі бұрышты тап."
+          },
+          {
+            "en": "Interior and exterior angles at that vertex sum to 180°.",
+            "ru": "Внутренний и внешний углы при этой вершине в сумме дают 180°.",
+            "kk": "Осы төбедегі ішкі және сыртқы бұрыштардың қосындысы 180°."
+          }
+        ],
+        "steps": [
+          {
+            "en": "35°+65°=100°",
+            "ru": "35°+65°=100°",
+            "kk": "35°+65°=100°"
+          },
+          {
+            "en": "180°−100°=80°",
+            "ru": "180°−100°=80°",
+            "kk": "180°−100°=80°"
+          },
+          {
+            "en": "180°−80°=100°",
+            "ru": "180°−80°=100°",
+            "kk": "180°−80°=100°"
+          }
+        ],
+        "check": {
+          "en": "80°+100°=180°",
+          "ru": "80°+100°=180°",
+          "kk": "80°+100°=180°"
+        },
+        "trap": {
+          "en": "Do not confuse the exterior angle with the adjacent interior angle.",
+          "ru": "Не путай внешний угол со смежным внутренним.",
+          "kk": "Сыртқы бұрышты сыбайлас ішкі бұрышпен шатастырма."
+        },
+        "alternative": {
+          "en": "Add the two remote angles directly.",
+          "ru": "Сразу сложи два несмежных угла.",
+          "kk": "Сыбайлас емес екі бұрышты тікелей қос."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Remote interior angles are 48° and 57°. Find the exterior angle in degrees.",
+            "ru": "Несмежные внутренние углы 48° и 57°. Найди внешний угол в градусах.",
+            "kk": "Сыбайлас емес ішкі бұрыштар 48° және 57°. Сыртқы бұрышты градуспен тап."
+          },
+          "answer": "105",
+          "solution": {
+            "en": "48+57=105°",
+            "ru": "48+57=105°",
+            "kk": "48+57=105°"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-14",
@@ -8661,7 +8889,83 @@
         "ru": "Коэффициент подобия от меньшего треугольника к большему равен 3/2. Сторона меньшего 8. Найдите соответствующую большую сторону.",
         "kk": "Кіші үшбұрыштан үлкеніне ұқсастық коэффициенті 3/2. Кішінің қабырғасы 8. Сәйкес үлкен қабырғаны табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Corresponding side lengths of similar triangles have the same linear scale factor.",
+          "ru": "Соответственные стороны подобных треугольников имеют одинаковый линейный коэффициент подобия.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес қабырғаларының сызықтық ұқсастық коэффициенті бірдей."
+        },
+        "hint": {
+          "en": "Check the direction of scaling.",
+          "ru": "Проверь направление масштабирования.",
+          "kk": "Масштабтау бағытын тексер."
+        },
+        "progressive_hints": [
+          {
+            "en": "Check the direction of scaling.",
+            "ru": "Проверь направление масштабирования.",
+            "kk": "Масштабтау бағытын тексер."
+          },
+          {
+            "en": "Multiply the smaller side by the given ratio.",
+            "ru": "Меньшую сторону умножь на данное отношение.",
+            "kk": "Кіші қабырғаны берілген қатынасқа көбейт."
+          },
+          {
+            "en": "Divide by the denominator after multiplying by the numerator.",
+            "ru": "Сначала умножь на числитель, затем раздели на знаменатель.",
+            "kk": "Алдымен алымға көбейт, содан соң бөлімге бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "k=3/2",
+            "ru": "k=3/2",
+            "kk": "k=3/2"
+          },
+          {
+            "en": "8×3/2=24/2",
+            "ru": "8×3/2=24/2",
+            "kk": "8×3/2=24/2"
+          },
+          {
+            "en": "L=12",
+            "ru": "L=12",
+            "kk": "L=12"
+          }
+        ],
+        "check": {
+          "en": "12/8=3/2",
+          "ru": "12/8=3/2",
+          "kk": "12/8=3/2"
+        },
+        "trap": {
+          "en": "Do not square the factor; that is for areas.",
+          "ru": "Не возводи коэффициент в квадрат: это нужно для площадей.",
+          "kk": "Коэффициентті квадраттама: ол аудандар үшін қажет."
+        },
+        "alternative": {
+          "en": "Solve the proportion L/8=3/2 by cross multiplication.",
+          "ru": "Реши пропорцию L/8=3/2 перекрёстным умножением.",
+          "kk": "L/8=3/2 пропорциясын айқыш көбейтумен шеш."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Scale factor small to large is 5/3; small side is 9. Find the larger side.",
+            "ru": "Коэффициент от меньшего к большему 5/3; малая сторона 9. Найди большую.",
+            "kk": "Кішіден үлкенге коэффициент 5/3; кіші қабырға 9. Үлкенін тап."
+          },
+          "answer": "15",
+          "solution": {
+            "en": "9×5/3=15",
+            "ru": "9×5/3=15",
+            "kk": "9×5/3=15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-15",
@@ -8684,7 +8988,83 @@
         "ru": "Катеты прямоугольного треугольника 6 и 8. Найдите гипотенузу.",
         "kk": "Тікбұрышты үшбұрыштың катеттері 6 және 8. Гипотенузасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For a right triangle, the hypotenuse squared equals the sum of the squares of the legs.",
+          "ru": "В прямоугольном треугольнике квадрат гипотенузы равен сумме квадратов катетов.",
+          "kk": "Тікбұрышты үшбұрышта гипотенузаның квадраты катеттер квадраттарының қосындысына тең."
+        },
+        "hint": {
+          "en": "Identify both legs.",
+          "ru": "Определи оба катета.",
+          "kk": "Екі катетті анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify both legs.",
+            "ru": "Определи оба катета.",
+            "kk": "Екі катетті анықта."
+          },
+          {
+            "en": "Square each leg and add.",
+            "ru": "Возведи каждый катет в квадрат и сложи.",
+            "kk": "Әр катетті квадраттап, қос."
+          },
+          {
+            "en": "Take the positive square root.",
+            "ru": "Возьми положительный квадратный корень.",
+            "kk": "Оң квадрат түбірді ал."
+          }
+        ],
+        "steps": [
+          {
+            "en": "c²=6²+8²",
+            "ru": "c²=6²+8²",
+            "kk": "c²=6²+8²"
+          },
+          {
+            "en": "c²=36+64=100",
+            "ru": "c²=36+64=100",
+            "kk": "c²=36+64=100"
+          },
+          {
+            "en": "c=√100=10",
+            "ru": "c=√100=10",
+            "kk": "c=√100=10"
+          }
+        ],
+        "check": {
+          "en": "10²−8²=36=6²",
+          "ru": "10²−8²=36=6²",
+          "kk": "10²−8²=36=6²"
+        },
+        "trap": {
+          "en": "Do not add the leg lengths directly.",
+          "ru": "Не складывай длины катетов напрямую.",
+          "kk": "Катеттер ұзындықтарын тікелей қоспа."
+        },
+        "alternative": {
+          "en": "Recognize the 3:4:5 triangle scaled by 2.",
+          "ru": "Распознай треугольник 3:4:5, увеличенный вдвое.",
+          "kk": "Екі есе үлкейтілген 3:4:5 үшбұрышын таны."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Legs are 9 and 12. Find the hypotenuse.",
+            "ru": "Катеты 9 и 12. Найди гипотенузу.",
+            "kk": "Катеттері 9 және 12. Гипотенузаны тап."
+          },
+          "answer": "15",
+          "solution": {
+            "en": "√(81+144)=√225=15",
+            "ru": "√(81+144)=√225=15",
+            "kk": "√(81+144)=√225=15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-16",
@@ -8737,7 +9117,105 @@
           "kk": "14√2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A 45°–45°–90° triangle has equal legs and hypotenuse a√2.",
+          "ru": "В треугольнике 45°–45°–90° катеты равны, гипотенуза a√2.",
+          "kk": "45°–45°–90° үшбұрышында катеттер тең, гипотенуза a√2."
+        },
+        "hint": {
+          "en": "Both legs have the same length.",
+          "ru": "Оба катета одинаковой длины.",
+          "kk": "Екі катеттің ұзындығы тең."
+        },
+        "progressive_hints": [
+          {
+            "en": "Both legs have the same length.",
+            "ru": "Оба катета одинаковой длины.",
+            "kk": "Екі катеттің ұзындығы тең."
+          },
+          {
+            "en": "Apply Pythagoras with equal legs.",
+            "ru": "Примени теорему Пифагора с равными катетами.",
+            "kk": "Тең катеттерге Пифагор теоремасын қолдан."
+          },
+          {
+            "en": "Factor the sum under the square root.",
+            "ru": "Вынеси квадрат общего множителя из-под корня.",
+            "kk": "Түбір астындағы ортақ көбейткіштің квадратын шығар."
+          }
+        ],
+        "steps": [
+          {
+            "en": "c²=7²+7²",
+            "ru": "c²=7²+7²",
+            "kk": "c²=7²+7²"
+          },
+          {
+            "en": "c²=2×49",
+            "ru": "c²=2×49",
+            "kk": "c²=2×49"
+          },
+          {
+            "en": "c=7√2",
+            "ru": "c=7√2",
+            "kk": "c=7√2"
+          }
+        ],
+        "check": {
+          "en": "(7√2)²=98=49+49",
+          "ru": "(7√2)²=98=49+49",
+          "kk": "(7√2)²=98=49+49"
+        },
+        "trap": {
+          "en": "The hypotenuse is not twice a leg.",
+          "ru": "Гипотенуза не равна удвоенному катету.",
+          "kk": "Гипотенуза катеттің екі есесіне тең емес."
+        },
+        "alternative": {
+          "en": "Use the diagonal of a square of side 7.",
+          "ru": "Используй диагональ квадрата со стороной 7.",
+          "kk": "Қабырғасы 7 шаршының диагоналін қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A 45°–45°–90° triangle has legs 10. What is c²?",
+            "ru": "Катеты треугольника 45°–45°–90° равны 10. Найди c².",
+            "kk": "45°–45°–90° үшбұрышының катеттері 10. c²-ті тап."
+          },
+          "answer": "200",
+          "solution": {
+            "en": "10²+10²=200",
+            "ru": "10²+10²=200",
+            "kk": "10²+10²=200"
+          }
+        },
+        "option_rationales": {
+          "7": {
+            "en": "A leg, not the hypotenuse.",
+            "ru": "Катет, не гипотенуза.",
+            "kk": "Гипотенуза емес, катет."
+          },
+          "14": {
+            "en": "Uses twice the leg instead of √2 times.",
+            "ru": "Катет удвоен вместо умножения на √2.",
+            "kk": "Катет √2-ге емес, 2-ге көбейтілген."
+          },
+          "7√2": {
+            "en": "Correct: a√2.",
+            "ru": "Верно: a√2.",
+            "kk": "Дұрыс: a√2."
+          },
+          "14√2": {
+            "en": "Doubles the correct hypotenuse.",
+            "ru": "Удваивает правильную гипотенузу.",
+            "kk": "Дұрыс гипотенузаны екі еселейді."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-17",
@@ -8760,7 +9238,83 @@
         "ru": "В треугольнике 30°–60°–90° короткий катет 5. Найдите гипотенузу.",
         "kk": "30°–60°–90° үшбұрышының қысқа катеті 5. Гипотенузасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The shortest leg of a 30°–60°–90° triangle is half the hypotenuse.",
+          "ru": "Короткий катет треугольника 30°–60°–90° равен половине гипотенузы.",
+          "kk": "30°–60°–90° үшбұрышының қысқа катеті гипотенузаның жартысына тең."
+        },
+        "hint": {
+          "en": "Find the side opposite 30°.",
+          "ru": "Определи сторону против 30°.",
+          "kk": "30°-қа қарсы қабырғаны анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the side opposite 30°.",
+            "ru": "Определи сторону против 30°.",
+            "kk": "30°-қа қарсы қабырғаны анықта."
+          },
+          {
+            "en": "Recall the 1:√3:2 side ratio.",
+            "ru": "Вспомни отношение сторон 1:√3:2.",
+            "kk": "1:√3:2 қабырғалар қатынасын еске түсір."
+          },
+          {
+            "en": "Use the first and third terms of the ratio.",
+            "ru": "Используй первый и третий члены отношения.",
+            "kk": "Қатынастың бірінші және үшінші мүшесін қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "a:b:c=1:√3:2",
+            "ru": "a:b:c=1:√3:2",
+            "kk": "a:b:c=1:√3:2"
+          },
+          {
+            "en": "a=5",
+            "ru": "a=5",
+            "kk": "a=5"
+          },
+          {
+            "en": "c=2×5=10",
+            "ru": "c=2×5=10",
+            "kk": "c=2×5=10"
+          }
+        ],
+        "check": {
+          "en": "5/10=1/2",
+          "ru": "5/10=1/2",
+          "kk": "5/10=1/2"
+        },
+        "trap": {
+          "en": "√3 multiplies the short leg to obtain the longer leg, not the hypotenuse.",
+          "ru": "√3 даёт длинный катет, не гипотенузу.",
+          "kk": "√3 ұзын катетті береді, гипотенузаны емес."
+        },
+        "alternative": {
+          "en": "Bisect an equilateral triangle of side 10.",
+          "ru": "Раздели пополам равносторонний треугольник со стороной 10.",
+          "kk": "Қабырғасы 10 теңқабырғалы үшбұрышты екіге бөл."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The shortest leg is 8. Find the hypotenuse.",
+            "ru": "Короткий катет 8. Найди гипотенузу.",
+            "kk": "Қысқа катет 8. Гипотенузаны тап."
+          },
+          "answer": "16",
+          "solution": {
+            "en": "2×8=16",
+            "ru": "2×8=16",
+            "kk": "2×8=16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-18",
@@ -8783,7 +9337,83 @@
         "ru": "В прямоугольном треугольнике противолежащий θ катет 6, гипотенуза 10. Найдите sin θ. Введите дробь или десятичное число.",
         "kk": "Тікбұрышты үшбұрышта θ-ға қарсы катет 6, гипотенуза 10. sin θ табыңыз. Бөлшек не ондық сан енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Sine is the ratio of the opposite leg to the hypotenuse.",
+          "ru": "Синус — отношение противолежащего катета к гипотенузе.",
+          "kk": "Синус — қарсы катеттің гипотенузаға қатынасы."
+        },
+        "hint": {
+          "en": "Label the side opposite θ.",
+          "ru": "Отметь сторону против θ.",
+          "kk": "θ-ға қарсы қабырғаны белгіле."
+        },
+        "progressive_hints": [
+          {
+            "en": "Label the side opposite θ.",
+            "ru": "Отметь сторону против θ.",
+            "kk": "θ-ға қарсы қабырғаны белгіле."
+          },
+          {
+            "en": "Use the hypotenuse as the denominator.",
+            "ru": "В знаменатель поставь гипотенузу.",
+            "kk": "Бөлімге гипотенузаны қой."
+          },
+          {
+            "en": "Reduce the resulting fraction.",
+            "ru": "Сократи полученную дробь.",
+            "kk": "Алынған бөлшекті қысқарт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "sin θ=opposite/hypotenuse",
+            "ru": "sin θ=opposite/hypotenuse",
+            "kk": "sin θ=opposite/hypotenuse"
+          },
+          {
+            "en": "sin θ=6/10",
+            "ru": "sin θ=6/10",
+            "kk": "sin θ=6/10"
+          },
+          {
+            "en": "sin θ=3/5=0.6",
+            "ru": "sin θ=3/5=0.6",
+            "kk": "sin θ=3/5=0.6"
+          }
+        ],
+        "check": {
+          "en": "0<0.6<1",
+          "ru": "0<0.6<1",
+          "kk": "0<0.6<1"
+        },
+        "trap": {
+          "en": "Adjacent over hypotenuse is cosine, not sine.",
+          "ru": "Прилежащий катет к гипотенузе — косинус, не синус.",
+          "kk": "Іргелес катеттің гипотенузаға қатынасы — косинус, синус емес."
+        },
+        "alternative": {
+          "en": "Draw the triangle and mark θ before choosing the ratio.",
+          "ru": "Нарисуй треугольник и отметь θ перед выбором отношения.",
+          "kk": "Қатынасты таңдаудан бұрын үшбұрышты салып, θ-ны белгіле."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Opposite leg 8, hypotenuse 17. Find sin θ.",
+            "ru": "Противолежащий катет 8, гипотенуза 17. Найди sin θ.",
+            "kk": "Қарсы катет 8, гипотенуза 17. sin θ-ны тап."
+          },
+          "answer": "8/17",
+          "solution": {
+            "en": "sin θ=8/17",
+            "ru": "sin θ=8/17",
+            "kk": "sin θ=8/17"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-19",
@@ -8835,7 +9465,105 @@
           "kk": "tan(55°)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Sine of an acute angle equals cosine of its complementary angle.",
+          "ru": "Синус острого угла равен косинусу дополняющего его до 90° угла.",
+          "kk": "Сүйір бұрыштың синусы оны 90°-қа толықтыратын бұрыштың косинусына тең."
+        },
+        "hint": {
+          "en": "Find the complementary angle.",
+          "ru": "Найди угол, дополняющий до 90°.",
+          "kk": "90°-қа толықтыратын бұрышты тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the complementary angle.",
+            "ru": "Найди угол, дополняющий до 90°.",
+            "kk": "90°-қа толықтыратын бұрышты тап."
+          },
+          {
+            "en": "Subtract the given angle from 90°.",
+            "ru": "Вычти данный угол из 90°.",
+            "kk": "Берілген бұрышты 90°-тан азайт."
+          },
+          {
+            "en": "Switch sine to cosine for the complementary angle.",
+            "ru": "Замени синус косинусом дополняющего угла.",
+            "kk": "Толықтырушы бұрыш үшін синусты косинусқа ауыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "θ+φ=90°",
+            "ru": "θ+φ=90°",
+            "kk": "θ+φ=90°"
+          },
+          {
+            "en": "φ=90°−35°=55°",
+            "ru": "φ=90°−35°=55°",
+            "kk": "φ=90°−35°=55°"
+          },
+          {
+            "en": "sin35°=cos55°",
+            "ru": "sin35°=cos55°",
+            "kk": "sin35°=cos55°"
+          }
+        ],
+        "check": {
+          "en": "The same leg is opposite 35° and adjacent to 55°.",
+          "ru": "Один катет противолежит 35° и прилежит к 55°.",
+          "kk": "Бір катет 35°-қа қарсы және 55°-қа іргелес."
+        },
+        "trap": {
+          "en": "Do not keep the same angle when switching sine to cosine.",
+          "ru": "При замене синуса косинусом не сохраняй тот же угол.",
+          "kk": "Синусты косинусқа ауыстырғанда сол бұрышты сақтама."
+        },
+        "alternative": {
+          "en": "Draw a right triangle with acute angles 35° and 55°.",
+          "ru": "Нарисуй прямоугольный треугольник с углами 35° и 55°.",
+          "kk": "35° және 55° сүйір бұрыштары бар тікбұрышты үшбұрыш сал."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "sin(28°)=cos(k°). Find k for an acute angle.",
+            "ru": "sin(28°)=cos(k°). Найди острый угол k в градусах.",
+            "kk": "sin(28°)=cos(k°). Сүйір k бұрышын градуспен тап."
+          },
+          "answer": "62",
+          "solution": {
+            "en": "90−28=62",
+            "ru": "90−28=62",
+            "kk": "90−28=62"
+          }
+        },
+        "option_rationales": {
+          "cos(35°)": {
+            "en": "Same angle; the identity needs its complement.",
+            "ru": "Тот же угол; нужен дополняющий.",
+            "kk": "Сол бұрыш; толықтырушысы қажет."
+          },
+          "cos(55°)": {
+            "en": "Correct complementary cosine.",
+            "ru": "Верный косинус дополняющего угла.",
+            "kk": "Толықтырушы бұрыштың дұрыс косинусы."
+          },
+          "sin(55°)": {
+            "en": "Sine of the complement is cosine of 35°.",
+            "ru": "Синус дополнения равен cos35°.",
+            "kk": "Толықтырушының синусы cos35°-қа тең."
+          },
+          "tan(55°)": {
+            "en": "Tangent is a different ratio.",
+            "ru": "Тангенс — другое отношение.",
+            "kk": "Тангенс — басқа қатынас."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-20",
@@ -8887,7 +9615,105 @@
           "kk": "3π/2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "180 degrees equals π radians.",
+          "ru": "180 градусов равны π радианам.",
+          "kk": "180 градус π радианға тең."
+        },
+        "hint": {
+          "en": "Recall the half-turn conversion.",
+          "ru": "Вспомни соответствие для половины оборота.",
+          "kk": "Жарты айналымның сәйкестігін еске түсір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Recall the half-turn conversion.",
+            "ru": "Вспомни соответствие для половины оборота.",
+            "kk": "Жарты айналымның сәйкестігін еске түсір."
+          },
+          {
+            "en": "Multiply degrees by π/180.",
+            "ru": "Умножь градусы на π/180.",
+            "kk": "Градусты π/180-ге көбейт."
+          },
+          {
+            "en": "Reduce the coefficient of π.",
+            "ru": "Сократи коэффициент при π.",
+            "kk": "π алдындағы коэффициентті қысқарт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "180°=π rad",
+            "ru": "180°=π rad",
+            "kk": "180°=π rad"
+          },
+          {
+            "en": "150°×π/180°=150π/180",
+            "ru": "150°×π/180°=150π/180",
+            "kk": "150°×π/180°=150π/180"
+          },
+          {
+            "en": "150π/180=5π/6",
+            "ru": "150π/180=5π/6",
+            "kk": "150π/180=5π/6"
+          }
+        ],
+        "check": {
+          "en": "(5π/6)×180/π=150°",
+          "ru": "(5π/6)×180/π=150°",
+          "kk": "(5π/6)×180/π=150°"
+        },
+        "trap": {
+          "en": "Do not invert the conversion factor.",
+          "ru": "Не переворачивай коэффициент перевода.",
+          "kk": "Аудару коэффициентін кері айналдырма."
+        },
+        "alternative": {
+          "en": "150° is five sixths of a half turn.",
+          "ru": "150° — пять шестых половины оборота.",
+          "kk": "150° — жарты айналымның алтыдан бесі."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "An angle is 120°. Its radian measure is kπ/3. Find k.",
+            "ru": "Угол 120°. Его мера kπ/3 радиан. Найди k.",
+            "kk": "Бұрыш 120°. Радиандық өлшемі kπ/3. k-ны тап."
+          },
+          "answer": "2",
+          "solution": {
+            "en": "120π/180=2π/3",
+            "ru": "120π/180=2π/3",
+            "kk": "120π/180=2π/3"
+          }
+        },
+        "option_rationales": {
+          "π/6": {
+            "en": "π/6=30°",
+            "ru": "π/6=30°",
+            "kk": "π/6=30°"
+          },
+          "π/3": {
+            "en": "π/3=60°",
+            "ru": "π/3=60°",
+            "kk": "π/3=60°"
+          },
+          "5π/6": {
+            "en": "5π/6=150°",
+            "ru": "5π/6=150°",
+            "kk": "5π/6=150°"
+          },
+          "3π/2": {
+            "en": "3π/2=270°",
+            "ru": "3π/2=270°",
+            "kk": "3π/2=270°"
+          }
+        }
+      }
     }
   ]
 }

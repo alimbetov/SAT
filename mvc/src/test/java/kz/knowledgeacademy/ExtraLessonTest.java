@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1067,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1067,transfers);
+            assertEquals(1077,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1077,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -504,6 +504,16 @@ class ExtraLessonTest {
         for(String lang:new String[]{"ru","kk","en"})for(int n=1;n<=20;n++){
             assertTrue(bank.extra("dv",n,lang).isPresent());
             for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("dv",n,lang,depth).orElseThrow().isBlank(),"dv/"+n);
+        }
+    }
+    @Test void mixedGeometryFinalClosureR72A5(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("6","65","105","15","15","200","16","8/17","62","2");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=71;n<=80;n++){
+            assertTrue(bank.checkTransfer("mm",n,lang,keys.get(n-71)).orElseThrow().correct(),"mm/"+n);
+            assertFalse(bank.checkTransfer("mm",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("mm",n,lang,h).orElseThrow().isBlank());
+            if(n==76||n==79||n==80)assertEquals(4,bank.extra("mm",n,lang).orElseThrow().options().size());
         }
     }
     @Test void transferUsesSeparateAnswer(){
