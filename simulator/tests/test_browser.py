@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1103")
+        expect(self.page.locator("#summary")).to_contain_text("/1105")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -281,6 +281,21 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator(".graph-x").evaluate("(e) => { e.value = '2'; e.dispatchEvent(new Event('input')); }")
         expect(self.page.locator(".graph-values")).to_contain_text("y = 2x + 6: 10")
         expect(self.page.locator(".graph-values")).to_contain_text("y = 2x + 7: 11")
+
+    def test_sine_triangle_and_algebra_localization(self):
+        self.select_hero("Iron Man")
+        self.change_bank("da", "PV2-DR-ALG-linear_equations-1-01")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#stem")).to_contain_text("айнымалы екі жақта")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        for _ in range(111):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-GEO-03-Q2")
+        self.page.locator("#options button").first.click()
+        self.page.locator("#check").click()
+        expect(self.page.locator(".triangle-values")).to_contain_text("sin θ = 0.6")
+        self.page.locator(".triangle-angle").evaluate("(e) => { e.value = '30'; e.dispatchEvent(new Event('input')); }")
+        expect(self.page.locator(".triangle-values")).to_contain_text("sin θ = 0.5")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
