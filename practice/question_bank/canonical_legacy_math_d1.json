@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.2A: 40 Advanced Math diagnostic items localized (stems, options, explanations); original EN keys retained. Independent language review pending. R5.2B: 20 more localized diagnostic math items; 60/120 total, independent review pending.",
+  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.2A: 40 Advanced Math diagnostic items localized (stems, options, explanations); original EN keys retained. Independent language review pending. R5.2B: 20 more localized diagnostic math items; 60/120 total, independent review pending. R6.3A: first structured interactive polynomial graph lesson.",
   "questions": [
     {
       "id": "D1-ADV-01-Q1",
@@ -2245,7 +2245,118 @@
           "kk": "3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Пересечение удовлетворяет обоим уравнениям. Касанию параболы прямой соответствует один различный действительный корень уравнения их равенства.",
+          "kk": "Қиылысу нүктесі екі теңдеуді де қанағаттандырады. Түзудің параболаға жанасуы теңдеудің бір нақты түбіріне сәйкес.",
+          "en": "An intersection satisfies both equations. Tangency corresponds to one distinct real root of their equality."
+        },
+        "hint": {
+          "ru": "Приравняй правые части и выдели полный квадрат.",
+          "kk": "Оң жақтарды теңестіріп, толық квадратты бөліп ал.",
+          "en": "Equate the right sides and complete the square."
+        },
+        "steps": [
+          {
+            "ru": "x²=2x−1.",
+            "kk": "x²=2x−1.",
+            "en": "x²=2x−1."
+          },
+          {
+            "ru": "x²−2x+1=0, то есть (x−1)²=0.",
+            "kk": "x²−2x+1=0, яғни (x−1)²=0.",
+            "en": "x²−2x+1=0, or (x−1)²=0."
+          },
+          {
+            "ru": "Единственный корень x=1. Подстановка даёт y=1; точка (1,1).",
+            "kk": "Жалғыз түбір x=1. Орнына қойсақ y=1; нүкте (1,1).",
+            "en": "The unique root is x=1. Substitution gives y=1; point (1,1)."
+          }
+        ],
+        "check": {
+          "ru": "Разность x²−(2x−1)=(x−1)² неотрицательна и равна нулю только при x=1.",
+          "kk": "x²−(2x−1)=(x−1)² айырмасы теріс емес және тек x=1 кезінде нөлге тең.",
+          "en": "The difference x²−(2x−1)=(x−1)² is nonnegative and zero only at x=1."
+        },
+        "trap": {
+          "ru": "Двойной корень не означает две различные точки. Считай различные решения, а не кратность.",
+          "kk": "Еселі түбір екі түрлі нүктені білдірмейді. Түбірдің еселігін емес, әртүрлі шешімдерді сана.",
+          "en": "A repeated root is not two distinct points. Count distinct solutions, not multiplicity."
+        },
+        "alternative": {
+          "ru": "Дискриминант D=(−2)²−4·1·1=0: один различный действительный корень.",
+          "kk": "Дискриминант D=(−2)²−4·1·1=0: бір нақты түбір.",
+          "en": "Discriminant D=(−2)²−4·1·1=0: one distinct real root."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько точек пересечения у y=x² и y=4x−4?",
+            "kk": "y=x² және y=4x−4 графиктері неше нүктеде қиылысады?",
+            "en": "How many intersections do y=x² and y=4x−4 have?"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "(x−2)²=0; точка (2,4).",
+            "kk": "(x−2)²=0; нүкте (2,4).",
+            "en": "(x−2)²=0; point (2,4)."
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "Точка (1,1) существует.",
+            "kk": "(1,1) нүктесі бар.",
+            "en": "Point (1,1) exists."
+          },
+          "1": {
+            "ru": "Верно: квадрат равен нулю только при x=1.",
+            "kk": "Дұрыс: квадрат тек x=1 кезінде нөлге тең.",
+            "en": "Correct: the square vanishes only at x=1."
+          },
+          "2": {
+            "ru": "Повторный корень даёт одну точку, не две.",
+            "kk": "Еселі түбір екі емес, бір нүкте береді.",
+            "en": "A repeated root gives one point, not two."
+          },
+          "3": {
+            "ru": "Ненулевой квадратный многочлен не может иметь три различных корня.",
+            "kk": "Нөлдік емес квадрат көпмүшенің үш әртүрлі түбірі болмайды.",
+            "en": "A nonzero quadratic cannot have three distinct roots."
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Касание параболы и прямой",
+            "kk": "Парабола мен түзудің жанасуы",
+            "en": "Parabola and tangent line"
+          },
+          "xMin": -2,
+          "xMax": 4,
+          "yMin": -6,
+          "yMax": 16,
+          "curves": [
+            {
+              "label": "y = x²",
+              "coefficients": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "label": "y = 2x − 1",
+              "coefficients": [
+                0,
+                2,
+                -1
+              ]
+            }
+          ],
+          "initialX": 1
+        }
+      }
     },
     {
       "id": "D1-ADV-09-Q5",
