@@ -1,0 +1,1780 @@
+{
+  "schema_version": "canonical-import/1",
+  "status": "candidate",
+  "notes": "Imported original source questions and key explanations; may contain mixed English/Russian wording. No independent content review or translation.",
+  "questions": [
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-01",
+      "skill": "linear_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: variable on both sides. Method: collect x-terms. Common error: начинать вычисления, не распознав структуру."
+      },
+      "stem_en": "Which equation has the variable on both sides?",
+      "options_en": [
+        "4x+3=19",
+        "7-2x=15",
+        "5x+8=2x+29",
+        "3(x-2)=21"
+      ],
+      "key": "C",
+      "answer_en": "5x+8=2x+29"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-02",
+      "skill": "linear_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: coefficients of x cancel but constants conflict. Method: simplify → 8=9. Error code: R/T."
+      },
+      "stem_en": "After simplifying 4(x+2)=4x+9, which outcome should you expect?",
+      "options_en": [
+        "one solution",
+        "no solution",
+        "infinitely many solutions",
+        "x=1"
+      ],
+      "key": "B",
+      "answer_en": "no solution"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-03",
+      "skill": "linear_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: ax+b=c. Method: undo +3, then ×4. Check: 4(4)+3=19."
+      },
+      "stem_en": "Solve 4x+3=19.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-04",
+      "skill": "linear_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: two-step equation. Method: subtract 7, then divide by -2. Common error: sign mistake."
+      },
+      "stem_en": "Solve 7-2x=15.",
+      "answer": "-4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-05",
+      "skill": "linear_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: parentheses with common outside factor. Method: divide by 3 first. Common error: unnecessary expansion."
+      },
+      "stem_en": "Solve 3(x-2)=21.",
+      "answer": "9"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-06",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: fraction as outer operation. Method: multiply by 4 → x+3=20."
+      },
+      "stem_en": "Solve (x+3)/4=5.",
+      "answer": "17"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-07",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: parentheses + variable both sides. Method: expand → collect → solve."
+      },
+      "stem_en": "Solve 2(3x-1)=4x+10.",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-08",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: total=fixed+rate·quantity. Model: 22+6m=88."
+      },
+      "stem_en": "A service charges $22 initially plus $6 per month. The total bill is $88. How many months were charged?",
+      "answer": "11"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-09",
+      "skill": "linear_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: no solution. Method: simplify both sides; variable disappears and false statement remains."
+      },
+      "stem_en": "What is the solution set of 4(x+2)=4x+9?",
+      "options_en": [
+        "x=1/4",
+        "x=1",
+        "no solution",
+        "infinitely many solutions"
+      ],
+      "key": "C",
+      "answer_en": "no solution"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-1-10",
+      "skill": "linear_equations",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_01.md",
+      "source_blob": "3f7361fbba3447b432797faa3751a82cb681388d",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: known solution + parameter. Method: substitute x=3: 3(k+1)-5=13."
+      },
+      "stem_en": "The equation (k+1)x-5=13 has solution x=3. What is k?",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-01",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: common outside factor. Method: divide first; fewer operations means fewer errors."
+      },
+      "stem_en": "What is the most efficient first step for 3(x+4)=27?",
+      "options_en": [
+        "expand",
+        "divide both sides by 3",
+        "subtract 27",
+        "graph in Desmos"
+      ],
+      "key": "B",
+      "answer_en": "divide both sides by 3"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-02",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: identity. Method: match coefficient of x and constant term."
+      },
+      "stem_en": "To make a(x+2)=4x+8 true for infinitely many x, what must be matched first?",
+      "options_en": [
+        "only constants",
+        "coefficients and constants",
+        "x-intercepts",
+        "slope only"
+      ],
+      "key": "B",
+      "answer_en": "coefficients and constants"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-03",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: distribute + variable both sides. 10x-11=3x+31 → 7x=42."
+      },
+      "stem_en": "Solve 5(2x-3)+4=3x+31.",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-04",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: fractional multiplier. Multiply by 3/2: x-3=15."
+      },
+      "stem_en": "Solve (2/3)(x-3)=10.",
+      "answer": "18"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-05",
+      "skill": "linear_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: decimal linear equation. Subtract 1.2, divide by .4."
+      },
+      "stem_en": "Solve 0.4x+1.2=3.6.",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-06",
+      "skill": "linear_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: identity. Both sides are exactly the same. Error code: T if x=0 is invented."
+      },
+      "stem_en": "How many solutions does 6(x-2)=6x-12 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "infinitely many"
+      ],
+      "key": "D",
+      "answer_en": "infinitely many"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-07",
+      "skill": "linear_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: variable cancels → false statement -5=1. No solution."
+      },
+      "stem_en": "How many solutions does (x-5)/2=(x+1)/2 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "0"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-08",
+      "skill": "linear_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: fixed + rate × quantity. 15+4.5v=55.5."
+      },
+      "stem_en": "A club charges a $15 registration fee and $4.50 per visit. A member paid $55.50. How many visits were made?",
+      "answer": "9"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-09",
+      "skill": "linear_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: infinitely many solutions. Match: a-2=5 → a=7, b=7."
+      },
+      "stem_en": "The equation (a-2)x+7=5x+b has infinitely many solutions. Find a+b.",
+      "answer": "14"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations-2-10",
+      "skill": "linear_equations",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/algebra/linear_equations_drill_02.md",
+      "source_blob": "c90a0fd7f6707b951ba34075cbd22c7deaf98340",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: parameter with known root. Substitute x=6: 12k-6=42."
+      },
+      "stem_en": "The equation 2(kx-3)=5x+12 has solution x=6. Find k.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-01",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: x-intercept means y=0."
+      },
+      "stem_en": "To find the x-intercept of 3x+2y=18, which substitution should you make?",
+      "options_en": [
+        "x=0",
+        "y=0",
+        "x=y",
+        "y=1"
+      ],
+      "key": "B",
+      "answer_en": "y=0"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-02",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: point-on-line check. Substitute coordinates."
+      },
+      "stem_en": "Which point lies on y=2x+1?",
+      "options_en": [
+        "(1,2)",
+        "(1,3)",
+        "(2,4)",
+        "(3,8)"
+      ],
+      "key": "B",
+      "answer_en": "(1,3)"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-03",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "y=0 → 3x=18."
+      },
+      "stem_en": "Find the x-intercept of 3x+2y=18.",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-04",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x=0 → 5y=20."
+      },
+      "stem_en": "Find the y-intercept of 4x+5y=20.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-05",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: slope from two points, Δy/Δx=8/4."
+      },
+      "stem_en": "Find the slope through (2,5) and (6,13).",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-06",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: point + slope. 5=3(2)+b."
+      },
+      "stem_en": "A line has slope 3 and passes through (2,5). What is its y-intercept?",
+      "answer": "-1"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-07",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: parallel → same slope. 4=-2(1)+b."
+      },
+      "stem_en": "A line is parallel to y=-2x+5 and passes through (1,4). What is its y-intercept?",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-08",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: slope in context = output change per input unit."
+      },
+      "stem_en": "A line C(m)=4+2.5m models taxi cost. What does 2.5 represent?",
+      "options_en": [
+        "starting fee",
+        "cost per mile",
+        "total miles",
+        "total cost"
+      ],
+      "key": "B",
+      "answer_en": "cost per mile"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-09",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: perpendicular slopes are negative reciprocals."
+      },
+      "stem_en": "What is the slope of a line perpendicular to a line with slope 2/3?",
+      "answer": "-3/2"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-1-10",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_01.md",
+      "source_blob": "db10cadc15b1a806eee52c1c919ceb7d038191de",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Intercept form gives x/4+y/6=1 → 3x+2y=12; A+B=5."
+      },
+      "stem_en": "A line has x-intercept 4 and y-intercept 6. Written as Ax+By=12 with positive integer A,B, find A+B.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-01",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: standard form → slope-intercept form. Method choice matters more than extra work."
+      },
+      "stem_en": "For 2x-4y=8, what is fastest if the question asks only for slope?",
+      "options_en": [
+        "make a table",
+        "solve for y",
+        "find both intercepts",
+        "use distance formula"
+      ],
+      "key": "B",
+      "answer_en": "solve for y"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-02",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "-4y=-2x+8 → y=(1/2)x-2."
+      },
+      "stem_en": "What is the slope of 2x-4y=8?",
+      "answer": "1/2"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-03",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slope (-12)/4=-3; use (−1,4): 4=3+b → b=1."
+      },
+      "stem_en": "Find the y-intercept of the line through (-1,4) and (3,-8).",
+      "answer": "1"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-04",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slopes: -k/6=-2/3."
+      },
+      "stem_en": "The line kx+6y=12 is parallel to 2x+3y=7. Find k.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-05",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Perpendicular slope to 1/3 is -3; a-1=-3."
+      },
+      "stem_en": "The line y=(a-1)x+2 is perpendicular to a line with slope 1/3. Find a.",
+      "answer": "-2"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-06",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "First line simplifies to 2x-y=3, same slope, different intercept."
+      },
+      "stem_en": "What is the relationship between 4x-2y=6 and 2x-y=5?",
+      "options_en": [
+        "same line",
+        "parallel distinct lines",
+        "perpendicular",
+        "intersect at origin"
+      ],
+      "key": "B",
+      "answer_en": "parallel distinct lines"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-07",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: point-slope form."
+      },
+      "stem_en": "Which equation represents a line through (3,-2) with slope 4?",
+      "options_en": [
+        "y+2=4(x-3)",
+        "y-2=4(x+3)",
+        "y+3=4(x-2)",
+        "y=3x+4"
+      ],
+      "key": "A",
+      "answer_en": "y+2=4(x-3)"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-08",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Δy/Δx=(38-14)/(8-2)=24/6."
+      },
+      "stem_en": "A quantity is 14 when x=2 and 38 when x=8, and changes linearly. Find the rate of change.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-09",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "From (0,4) to (8,0)."
+      },
+      "stem_en": "A line has x-intercept 8 and y-intercept 4. Find its slope.",
+      "answer": "-1/2"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_equations_two_variables-2-10",
+      "skill": "linear_equations_two_variables",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/algebra/linear_equations_two_variables_drill_02.md",
+      "source_blob": "3e42a1df1d7202d6f0c9dffc4de75e14c4493de7",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Given line has slope 2, so perpendicular slope -1/2; x-intercept of 3x+y=12 is (4,0); new line y=-x/2+2."
+      },
+      "stem_en": "A line is perpendicular to 2x-y=7 and passes through the x-intercept of 3x+y=12. Find the y-intercept of the new line.",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-01",
+      "skill": "linear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: slope-intercept form; b is value at x=0."
+      },
+      "stem_en": "In y=3x+7, which number is the starting value?",
+      "options_en": [
+        "3",
+        "7",
+        "10",
+        "x"
+      ],
+      "key": "B",
+      "answer_en": "7"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-02",
+      "skill": "linear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Constant additive change → linear."
+      },
+      "stem_en": "Which description is linear?",
+      "options_en": [
+        "doubles every hour",
+        "increases by 5 every hour",
+        "increases by 5% every hour",
+        "squares every input"
+      ],
+      "key": "B",
+      "answer_en": "increases by 5 every hour"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-03",
+      "skill": "linear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Read m directly."
+      },
+      "stem_en": "What is the slope of y=-4x+11?",
+      "answer": "-4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-04",
+      "skill": "linear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Function evaluation: substitute x=6."
+      },
+      "stem_en": "If f(x)=4x-7, find f(6).",
+      "answer": "17"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-05",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Constant change: +6 in y for +2 in x."
+      },
+      "stem_en": "A table contains (0,5),(2,11),(4,17). Find the slope.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-06",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slope 2; 5=2(2)+b."
+      },
+      "stem_en": "Find the equation y=mx+b through (2,5) and (6,13). Enter b.",
+      "answer": "1"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-07",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slope in context = change in output per input unit."
+      },
+      "stem_en": "A(t)=120+8t models water in a tank. What does 8 mean?",
+      "options_en": [
+        "initial liters",
+        "liters added per minute",
+        "final liters",
+        "minutes"
+      ],
+      "key": "B",
+      "answer_en": "liters added per minute"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-08",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "18+6x=9x."
+      },
+      "stem_en": "Plan A costs 18+6x; Plan B costs 9x. At what x do they cost the same?",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-09",
+      "skill": "linear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Error code A/T: mixed order flips only one sign and corrupts slope."
+      },
+      "stem_en": "When using m=(y2-y1)/(x2-x1), what must stay consistent?",
+      "options_en": [
+        "only numerator order",
+        "only denominator order",
+        "the same point order in numerator and denominator",
+        "signs do not matter"
+      ],
+      "key": "C",
+      "answer_en": "the same point order in numerator and denominator"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-1-10",
+      "skill": "linear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_01.md",
+      "source_blob": "94b737cb8d608bce272a15b744f77f4c7f6fc639",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slope 3; 7=3(2)+b → b=1."
+      },
+      "stem_en": "A linear function has f(2)=7 and f(5)=16. Find f(0).",
+      "answer": "1"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-01",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Constant first difference → linear candidate."
+      },
+      "stem_en": "A table has equal x-steps and equal y-differences. Which family should you test first?",
+      "options_en": [
+        "linear",
+        "exponential",
+        "quadratic",
+        "radical"
+      ],
+      "key": "A",
+      "answer_en": "linear"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-02",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Constant ratio 2 → exponential, not linear."
+      },
+      "stem_en": "Values 5,10,20,40 occur for x=0,1,2,3. Which pattern is present?",
+      "options_en": [
+        "constant difference",
+        "constant ratio",
+        "no pattern",
+        "constant slope 5"
+      ],
+      "key": "B",
+      "answer_en": "constant ratio"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-03",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "18/6=3."
+      },
+      "stem_en": "A line passes through (3,14) and (9,32). Find its slope.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-04",
+      "skill": "linear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "2.5x=20."
+      },
+      "stem_en": "If f(x)=2.5x+4, for what x is f(x)=24?",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-05",
+      "skill": "linear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slope -12/6=-2; 9=-2(-2)+b → b=5."
+      },
+      "stem_en": "A linear function has f(-2)=9 and f(4)=-3. Find f(0).",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-06",
+      "skill": "linear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Rate is 18/6, not 18. Error code R if units are ignored."
+      },
+      "stem_en": "y increases by 18 when x increases by 6. What is the slope?",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-07",
+      "skill": "linear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Variable is in exponent."
+      },
+      "stem_en": "Which equation is **not** linear?",
+      "options_en": [
+        "y=3x-1",
+        "2x+y=8",
+        "y=4(1.2)^x",
+        "y=7"
+      ],
+      "key": "C",
+      "answer_en": "y=4(1.2)^x"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-08",
+      "skill": "linear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Intersection means equal outputs: 5x+2=2x+20."
+      },
+      "stem_en": "Find the x-coordinate where 5x+2=2x+20 as an intersection of two linear functions.",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-09",
+      "skill": "linear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "(31-7)/(8-0)=24/8 dollars per mile."
+      },
+      "stem_en": "A taxi costs $7 at 0 miles and $31 at 8 miles. Find the cost per mile.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_functions-2-10",
+      "skill": "linear_functions",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/algebra/linear_functions_drill_02.md",
+      "source_blob": "6d004d76600e55070fe7c6a239b9c4d77ceda59b",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slope 4, so f(x)=4x+3; solve 4x+3=51."
+      },
+      "stem_en": "A linear function satisfies f(2)=11 and f(8)=35. Find the value of x for which f(x)=51.",
+      "answer": "12"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-01",
+      "skill": "linear_inequalities",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Language cue: at least → ≥."
+      },
+      "stem_en": "“At least 18” translates to:",
+      "options_en": [
+        "x>18",
+        "x≥18",
+        "x<18",
+        "x≤18"
+      ],
+      "key": "B",
+      "answer_en": "x≥18"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-02",
+      "skill": "linear_inequalities",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Language cue: no more than → ≤."
+      },
+      "stem_en": "“No more than 50” translates to:",
+      "options_en": [
+        "x≥50",
+        "x>50",
+        "x≤50",
+        "x<50"
+      ],
+      "key": "C",
+      "answer_en": "x≤50"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-03",
+      "skill": "linear_inequalities",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Solution is x<5."
+      },
+      "stem_en": "Solve 3x+5<20. Enter the boundary value.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-04",
+      "skill": "linear_inequalities",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Solution is x<-4; sign reverses after division by -2."
+      },
+      "stem_en": "Solve -2x>8. Enter the boundary value.",
+      "answer": "-4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-05",
+      "skill": "linear_inequalities",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Read both inequalities at once."
+      },
+      "stem_en": "Which describes 2<x≤7?",
+      "options_en": [
+        "x is outside 2 and 7",
+        "x is greater than 2 and at most 7",
+        "x≥7",
+        "x≤2"
+      ],
+      "key": "B",
+      "answer_en": "x is greater than 2 and at most 7"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-06",
+      "skill": "linear_inequalities",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "4>3; strict boundary excludes equality."
+      },
+      "stem_en": "Which point satisfies y>2x-1?",
+      "options_en": [
+        "(2,2)",
+        "(2,3)",
+        "(2,4)",
+        "(3,4)"
+      ],
+      "key": "C",
+      "answer_en": "(2,4)"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-07",
+      "skill": "linear_inequalities",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "-3x≤12 → x≥-4."
+      },
+      "stem_en": "Solve 5-3x≤17. Enter the boundary value.",
+      "answer": "-4"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-08",
+      "skill": "linear_inequalities",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "48+9n≤120."
+      },
+      "stem_en": "A student has $120. A calculator costs $48, notebooks $9 each. What is the greatest number of notebooks that can be bought?",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-09",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: negative multiplication/division reverses order."
+      },
+      "stem_en": "Why does the sign reverse in -4x≥20?",
+      "options_en": [
+        "because 20 is positive",
+        "because we divide by a negative number",
+        "because x is unknown",
+        "it should not reverse"
+      ],
+      "key": "B",
+      "answer_en": "because we divide by a negative number"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-1-10",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_01.md",
+      "source_blob": "749376a8ba5fca2b6744ac1462421ac53adce23b",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "15+7v≤64 → v≤7."
+      },
+      "stem_en": "A club charges $15 plus $7 per visit. A member can spend at most $64. What is the greatest number of visits?",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-01",
+      "skill": "linear_inequalities",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: inequality with negative coefficient; sign flips only at division by negative."
+      },
+      "stem_en": "In -6x+3≤15, what operation creates the critical sign decision?",
+      "options_en": [
+        "adding 3",
+        "subtracting 3",
+        "dividing by -6",
+        "multiplying by 0"
+      ],
+      "key": "C",
+      "answer_en": "dividing by -6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-02",
+      "skill": "linear_inequalities",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Strict inequality excludes boundary."
+      },
+      "stem_en": "For y<3x+2, should the boundary line be solid or dashed?",
+      "options_en": [
+        "solid",
+        "dashed",
+        "invisible",
+        "vertical"
+      ],
+      "key": "B",
+      "answer_en": "dashed"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-03",
+      "skill": "linear_inequalities",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Expand: -6x+3≤15 → -6x≤12 → x≥-2."
+      },
+      "stem_en": "Solve -3(2x-1)≤15. Enter the boundary value.",
+      "answer": "-2"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-04",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 4,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Subtract 1, divide by 2 across all three parts."
+      },
+      "stem_en": "Which interval solves 5≤2x+1<13?",
+      "options_en": [
+        "2≤x<6",
+        "2<x≤6",
+        "x<2 or x≥6",
+        "x≤2"
+      ],
+      "key": "A",
+      "answer_en": "2≤x<6"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-05",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "120+35w≥500 → w≥10.857...; context requires whole weeks."
+      },
+      "stem_en": "A student has $120 saved and adds $35 per week. What is the least whole number of weeks needed to reach at least $500?",
+      "answer": "11"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-06",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "5=2(2)+1; strict > excludes equality."
+      },
+      "stem_en": "Does the point (2,5) satisfy y>2x+1?",
+      "options_en": [
+        "yes",
+        "no, it is exactly on the boundary",
+        "no, because x is positive",
+        "impossible to tell"
+      ],
+      "key": "B",
+      "answer_en": "no, it is exactly on the boundary"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-07",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "(3,3) meets both. Boundary reasoning matters."
+      },
+      "stem_en": "Which point satisfies both y≥x and y<4?",
+      "options_en": [
+        "(3,3)",
+        "(4,4)",
+        "(5,2)",
+        "(1,5)"
+      ],
+      "key": "A",
+      "answer_en": "(3,3)"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-08",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "ax>6; for positive a, x>6/a; set 6/a=2."
+      },
+      "stem_en": "For positive a, the inequality ax+4>10 has solution x>2. Find a.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-09",
+      "skill": "linear_inequalities",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "-5x>15 → x<-3."
+      },
+      "stem_en": "Solve 2-5x>17. Enter the boundary value.",
+      "answer": "-3"
+    },
+    {
+      "id": "PV2-DR-ALG-linear_inequalities-2-10",
+      "skill": "linear_inequalities",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/algebra/linear_inequalities_drill_02.md",
+      "source_blob": "caf3ab2ea08c264891560cef8d43354de3e0339b",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Revenue: 480+12a≥960 → a≥40; total constraint gives a≤40, so exactly 40."
+      },
+      "stem_en": "Student tickets cost $8, adult tickets $12. At least $960 revenue is required. If exactly 60 student tickets are sold and at most 100 total tickets may be sold, what is the minimum number of adult tickets?",
+      "answer": "40"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-01",
+      "skill": "systems_of_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Pattern: isolated variable → substitution."
+      },
+      "stem_en": "If one equation is already y=2x+1, which method is usually most natural?",
+      "options_en": [
+        "substitution",
+        "elimination",
+        "quadratic formula",
+        "unit conversion"
+      ],
+      "key": "A",
+      "answer_en": "substitution"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-02",
+      "skill": "systems_of_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Opposite coefficients → elimination."
+      },
+      "stem_en": "If one equation has +y and the other -y, which method is immediately attractive?",
+      "options_en": [
+        "substitution",
+        "elimination",
+        "factoring",
+        "percentage change"
+      ],
+      "key": "B",
+      "answer_en": "elimination"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-03",
+      "skill": "systems_of_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Add equations: 2x=10."
+      },
+      "stem_en": "For x+y=9 and x-y=1, find x.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-04",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Substitute x=5-y."
+      },
+      "stem_en": "For 2x+3y=13 and x+y=5, find y.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-05",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Same slope, different intercepts → parallel."
+      },
+      "stem_en": "How many solutions do y=2x+1 and y=2x-4 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "0"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-06",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Second equation simplifies to first."
+      },
+      "stem_en": "How many solutions do y=3x-1 and 2y=6x-2 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "infinitely many"
+      ],
+      "key": "D",
+      "answer_en": "infinitely many"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-07",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Substitute y=x+2: 3x+2=11."
+      },
+      "stem_en": "Solve y=x+2 and 2x+y=11. Find x.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-08",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Model s+a=120, 6s+10a=920."
+      },
+      "stem_en": "A school sold 120 tickets. Student tickets cost $6, adult tickets $10, and revenue was $920. How many student tickets were sold?",
+      "answer": "70"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-09",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Geometry of systems: parallel distinct lines."
+      },
+      "stem_en": "Two lines have the same slope but different y-intercepts. The system has:",
+      "options_en": [
+        "one solution",
+        "no solution",
+        "infinitely many solutions",
+        "always (0,0)"
+      ],
+      "key": "B",
+      "answer_en": "no solution"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-1-10",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_01.md",
+      "source_blob": "cc5765479126f53e214620e474c9077855d8dc01",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "No solution requires equal slopes and different intercepts."
+      },
+      "stem_en": "For what k do y=kx+2 and y=3x-4 have no solution?",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-01",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Opposite y-coefficients → elimination."
+      },
+      "stem_en": "For 3x+2y=14 and 5x-2y=10, which first move is shortest?",
+      "options_en": [
+        "add equations",
+        "solve both for y",
+        "graph by hand",
+        "divide everything by x"
+      ],
+      "key": "A",
+      "answer_en": "add equations"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-02",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "y already isolated."
+      },
+      "stem_en": "For y=4x-3 and 2x+y=15, which method is shortest?",
+      "options_en": [
+        "substitution",
+        "elimination after multiplying both by 100",
+        "distance formula",
+        "factoring"
+      ],
+      "key": "A",
+      "answer_en": "substitution"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-03",
+      "skill": "systems_of_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Add equations: 8x=24."
+      },
+      "stem_en": "Solve 3x+2y=14, 5x-2y=10. Find x.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-04",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Equations must be identical; match x-coefficients."
+      },
+      "stem_en": "For what k do kx+2y=6 and 3x+2y=6 have infinitely many solutions?",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-05",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Slopes equal when -2/k=-1/2; constants make distinct lines."
+      },
+      "stem_en": "For what k do 2x+ky=8 and x+2y=7 have no solution?",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-06",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "System solution is a pair satisfying both conditions. Error code K."
+      },
+      "stem_en": "A student solves only the first equation of a system and stops. What has not been checked?",
+      "options_en": [
+        "whether the pair satisfies both equations",
+        "whether x is positive",
+        "whether slope exists",
+        "whether units are metric"
+      ],
+      "key": "A",
+      "answer_en": "whether the pair satisfies both equations"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-07",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Identity after valid elimination indicates dependent equations."
+      },
+      "stem_en": "A system reduces to 0=0. This means:",
+      "options_en": [
+        "no solution",
+        "exactly one solution",
+        "infinitely many solutions if equations are equivalent",
+        "x=0 only"
+      ],
+      "key": "C",
+      "answer_en": "infinitely many solutions if equations are equivalent"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-08",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "a+s=30, 12a+8s=300."
+      },
+      "stem_en": "Adult tickets cost $12, student tickets $8. A group buys 30 tickets for $300. How many adult tickets were bought?",
+      "answer": "15"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-09",
+      "skill": "systems_of_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Set models equal: 25+4m=10+7m."
+      },
+      "stem_en": "Plan A costs 25+4m; Plan B costs 10+7m. At what m are costs equal?",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ALG-systems_of_equations-2-10",
+      "skill": "systems_of_equations",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/algebra/systems_of_equations_drill_02.md",
+      "source_blob": "e9c9164b752d95045b73ec7e685e5f0cabacdae5",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "Second equation gives y=2; first gives 2k+4=10."
+      },
+      "stem_en": "The system kx+2y=10 and 3x-y=4 has a solution with x=2. Find k.",
+      "answer": "3"
+    }
+  ]
+}
