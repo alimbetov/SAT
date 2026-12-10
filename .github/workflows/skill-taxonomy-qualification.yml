@@ -5,6 +5,7 @@ on:
       - 'practice/question_bank/**'
       - 'scripts/audit_skill_coverage.py'
       - 'scripts/build_skill_taxonomy.py'
+      - 'scripts/qualify_micro_skill_registry.py'
       - 'scripts/validate_canonical_bank.py'
       - 'mvc/src/main/java/kz/knowledgeacademy/learning/MasteryService.java'
       - 'mvc/src/main/java/kz/knowledgeacademy/bank/QuestionBank.java'
@@ -15,6 +16,7 @@ on:
       - 'practice/question_bank/**'
       - 'scripts/audit_skill_coverage.py'
       - 'scripts/build_skill_taxonomy.py'
+      - 'scripts/qualify_micro_skill_registry.py'
       - 'scripts/validate_canonical_bank.py'
       - 'mvc/src/main/java/kz/knowledgeacademy/learning/MasteryService.java'
       - 'mvc/src/main/java/kz/knowledgeacademy/bank/QuestionBank.java'
@@ -63,6 +65,10 @@ jobs:
           print("Canonical knowledge coverage matrix:")
           print(json.dumps(matrix["summary"], indent=2))
           PY
+      - name: Validate review admission contract without invented approvals
+        run: |
+          python3 scripts/qualify_micro_skill_registry.py --self-test --taxonomy skill-evidence/taxonomy.json --output skill-evidence/reviewed-registry.json
+          python3 -c 'import json; r=json.load(open("skill-evidence/reviewed-registry.json")); assert r["status"]=="EMPTY_PENDING_REVIEW" and r["summary"]["admittedQuestions"]==0 and not r["runtimePublicationAuthorized"]'
       - uses: actions/upload-artifact@v4
         with:
           name: skill-taxonomy-${{ github.sha }}
