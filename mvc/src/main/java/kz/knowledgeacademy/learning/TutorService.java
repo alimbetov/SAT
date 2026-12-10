@@ -45,7 +45,9 @@ public class TutorService {
         if(depth>previous+1)throw new IllegalArgumentException();
         var state=pending.orElseGet(()->new PendingHint(learner,q.id(),depth));
         state.mark(depth);hints.save(state);
-        return new Hint(depth,prompt(bankId,q.hint(),lang,profile.getTutorMode(),depth));
+        String fallback=prompt(bankId,q.hint(),lang,profile.getTutorMode(),depth);
+        String text=bank.progressiveHint(bankId,number,lang,depth).map(authored->fallback+"\n"+authored).orElse(fallback);
+        return new Hint(depth,text);
     }
     @Transactional(readOnly=true)
     public int depth(UUID learner,String questionId){return hints.findByLearnerIdAndQuestionId(learner,questionId).map(PendingHint::getDepth).orElse(0);}

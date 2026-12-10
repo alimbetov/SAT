@@ -78,6 +78,13 @@ public final class QuestionBank {
         return new Question(text(q,"id"),stem,text(q,"passage_en"),text(q,"given"),List.copyOf(options),
             localized(q.path("pedagogy").path("hint"),lang),number,content.get(bank).size());
     }
+    public Optional<String> progressiveHint(String bank,int number,String lang,int depth){
+        if(depth<1||depth>3)throw new IllegalArgumentException("Invalid hint depth");
+        var hints=raw(bank,number).path("pedagogy").path("progressive_hints");
+        if(!hints.isArray()||hints.size()!=3)return Optional.empty();
+        String value=hints.path(depth-1).path(lang).asText("");
+        return value.isBlank()?Optional.empty():Optional.of(value);
+    }
     public record SkillItem(int number,String id,String skill,String difficulty){}
     public List<SkillItem> skillItems(String bank){
         var rows=content.get(bank);if(rows==null)throw new NoSuchElementException();

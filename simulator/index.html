@@ -695,7 +695,8 @@ function tutorSteps(q,st){
  const l=tutorLabels[st.lang]||tutorLabels.ru,c=coachLabels[st.lang]||coachLabels.ru;
  const authored=q.pedagogy?.hint?.[st.lang];
  const mode=learningMode(st),style=learningLabels[st.lang]||learningLabels.ru,age=mode==="standard"?null:style[mode];
- return [age?age[0]:l.stages[0],l.stages[1]+"\n"+(authored?l.author+": "+authored:c.noHint+" "+c[academyTrack(st.bank)]),age?age[1]:l.stages[2]+"\n"+l.verify];
+ const fallback=[age?age[0]:l.stages[0],l.stages[1]+"\n"+(authored?l.author+": "+authored:c.noHint+" "+c[academyTrack(st.bank)]),age?age[1]:l.stages[2]+"\n"+l.verify];
+ const specific=q.pedagogy?.progressive_hints;return fallback.map((text,i)=>specific?.length===3&&specific[i]?.[st.lang]?text+"\n"+specific[i][st.lang]:text);
 }
 function tutorError(q,record,lang){
  const l=tutorLabels[lang]||tutorLabels.ru;

@@ -110,7 +110,24 @@
             "kk": "Many көпше түрдегі саналатын зат есімді қажет етеді: many elephants.",
             "en": "Many requires a plural countable noun: many elephants."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, сколько животных обозначает elephant и известно ли конкретное животное.",
+            "kk": "Elephant неше жануарды білдіреді және нақты жануар белгілі ме, анықта.",
+            "en": "Decide how many animals elephant refers to and whether a particular animal is known."
+          },
+          {
+            "ru": "Произнеси elephant. Начинается ли слово с гласного звука?",
+            "kk": "Elephant сөзін айт. Ол дауысты дыбыстан бастала ма?",
+            "en": "Say elephant aloud. Does it begin with a vowel sound?"
+          },
+          {
+            "ru": "Выбор между a и an определяется звуком, а не буквой. Сравни a cat и an apple.",
+            "kk": "A мен an таңдау әріпке емес, дыбысқа байланысты. A cat пен an apple мысалдарын салыстыр.",
+            "en": "Choose a or an by sound, not spelling. Compare a cat and an apple."
+          }
+        ]
       }
     },
     {
@@ -140,6 +157,104 @@
       "transfer": {
         "stem_en": "I found a key. ___ key was rusty.",
         "answer_en": "The"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определённый артикль the указывает на уже известный собеседникам предмет. При повторном упоминании одного и того же предмета a/an обычно сменяется на the.",
+          "kk": "The белгілі бір, бұрын аталған затты көрсетеді. Бір зат қайта аталғанда a/an орнына көбіне the қолданылады.",
+          "en": "The definite article the identifies an already known referent. When the same object is mentioned again, a/an normally changes to the."
+        },
+        "hint": {
+          "ru": "Первое предложение вводит одну тетрадь. Второе говорит о той же или о новой?",
+          "kk": "Бірінші сөйлем бір дәптерді таныстырады. Екіншісі сол дәптер туралы ма, әлде жаңасы туралы ма?",
+          "en": "The first sentence introduces one notebook. Is the second about that one or a new one?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди существительное, которое встречается в обоих предложениях.",
+            "kk": "Екі сөйлемде де кездесетін зат есімді тап.",
+            "en": "Find the noun that occurs in both sentences."
+          },
+          {
+            "ru": "Первое предложение вводит одну тетрадь. Второе говорит о той же или о новой?",
+            "kk": "Бірінші сөйлем бір дәптерді таныстырады. Екіншісі сол дәптер туралы ма, әлде жаңасы туралы ма?",
+            "en": "The first sentence introduces one notebook. Is the second about that one or a new one?"
+          },
+          {
+            "ru": "Выбирай артикль по известности предмета, а не по первому звуку слова.",
+            "kk": "Артикльді сөздің алғашқы дыбысына емес, заттың белгілі болуына қарай таңда.",
+            "en": "Choose the article by whether the referent is known, not by its initial sound."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "A notebook впервые вводит предмет в разговор.",
+            "kk": "A notebook затты әңгімеге алғаш енгізеді.",
+            "en": "A notebook introduces a new object into the discourse."
+          },
+          {
+            "ru": "Во втором предложении blue cover описывает именно эту тетрадь.",
+            "kk": "Екінші сөйлемдегі blue cover дәл сол дәптерді сипаттайды.",
+            "en": "Blue cover describes that same notebook in the second sentence."
+          },
+          {
+            "ru": "Поэтому нужен the: The notebook has a blue cover.",
+            "kk": "Сондықтан the қажет: The notebook has a blue cover.",
+            "en": "Therefore use the: The notebook has a blue cover."
+          }
+        ],
+        "check": {
+          "ru": "Мира купила тетрадь. У этой тетради синяя обложка.",
+          "kk": "Мира дәптер сатып алды. Сол дәптердің мұқабасы көк.",
+          "en": "Mira bought a notebook. That notebook has a blue cover."
+        },
+        "trap": {
+          "ru": "A notebook при повторе может обозначать другую неопределённую тетрадь.",
+          "kk": "A notebook қайта қолданылса, басқа белгісіз дәптерді білдіруі мүмкін.",
+          "en": "Repeating a notebook may introduce another unspecified notebook."
+        },
+        "alternative": {
+          "ru": "Замени пропуск мысленно словом that: если смысл сохраняется, проверь определённый артикль.",
+          "kk": "Бос орынға ойша that қой: мағына сақталса, белгілілік артиклін тексер.",
+          "en": "Mentally substitute that: if the reference survives, consider the definite article."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вставь артикль: I found a key. ___ key was rusty.",
+            "kk": "Артикль қой: I found a key. ___ key was rusty.",
+            "en": "Insert an article: I found a key. ___ key was rusty."
+          },
+          "answer": "The",
+          "solution": {
+            "ru": "Ключ уже упомянут: The key.",
+            "kk": "Кілт бұрын аталған: The key.",
+            "en": "The key has already been introduced."
+          }
+        },
+        "option_rationales": {
+          "A": {
+            "ru": "A вводит неопределённый предмет заново.",
+            "kk": "A белгісіз затты қайта енгізеді.",
+            "en": "A introduces a nonspecific object again."
+          },
+          "An": {
+            "ru": "An не подходит перед согласным звуком /n/.",
+            "kk": "An /n/ дауыссыз дыбысының алдында қолданылмайды.",
+            "en": "An does not fit before consonant sound /n/."
+          },
+          "The": {
+            "ru": "The обозначает уже известную тетрадь.",
+            "kk": "The бұрын белгілі дәптерді көрсетеді.",
+            "en": "The identifies the known notebook."
+          },
+          "Some": {
+            "ru": "Some не обозначает именно ранее названный предмет.",
+            "kk": "Some бұрын аталған нақты затты көрсетпейді.",
+            "en": "Some does not identify the specific previously mentioned object."
+          }
+        }
       }
     },
     {
@@ -169,6 +284,104 @@
       "transfer": {
         "stem_en": "This is my aunt. ___ lives in Almaty.",
         "answer_en": "She"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Личное местоимение в роли подлежащего выполняет действие. He — форма подлежащего для мужчины; him — объект, his — принадлежность.",
+          "kk": "Бастауыш қызметіндегі жіктеу есімдігі әрекетті орындайды. He ер адамға қатысты бастауыш, him толықтауыш, his тәуелділік білдіреді.",
+          "en": "A subject pronoun performs the action. He is the male subject form; him is object, his is possessive."
+        },
+        "hint": {
+          "ru": "Пропуск стоит перед глаголом lives. Нужен исполнитель действия.",
+          "kk": "Бос орын lives етістігінің алдында тұр. Әрекетті орындаушы қажет.",
+          "en": "The blank precedes lives. Identify the subject performing the action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, кого обозначает uncle.",
+            "kk": "Uncle кім екенін анықта.",
+            "en": "Identify the person referred to by uncle."
+          },
+          {
+            "ru": "Пропуск стоит перед глаголом lives. Нужен исполнитель действия.",
+            "kk": "Бос орын lives етістігінің алдында тұр. Әрекетті орындаушы қажет.",
+            "en": "The blank precedes lives. Identify the subject performing the action."
+          },
+          {
+            "ru": "Сравни субъектные I, he, she с объектными me, him, her.",
+            "kk": "I, he, she бастауыш формаларын me, him, her толықтауыш формаларымен салыстыр.",
+            "en": "Compare subject forms I, he, she with object forms me, him, her."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Uncle обозначает дядю, мужчину.",
+            "kk": "Uncle ер адамды, ағаны не көкені білдіреді.",
+            "en": "Uncle refers to a male relative."
+          },
+          {
+            "ru": "Lives — сказуемое; пропуск является подлежащим.",
+            "kk": "Lives баяндауыш, бос орын бастауыш қызметінде.",
+            "en": "Lives is the verb; the blank is its subject."
+          },
+          {
+            "ru": "Выбираем He: He lives in Astana.",
+            "kk": "He таңдаймыз: He lives in Astana.",
+            "en": "Choose He: He lives in Astana."
+          }
+        ],
+        "check": {
+          "ru": "Это мой дядя. Он живёт в Астане.",
+          "kk": "Бұл менің көкем. Ол Астанада тұрады.",
+          "en": "This is my uncle. He lives in Astana."
+        },
+        "trap": {
+          "ru": "Не ставь him перед глаголом в роли подлежащего.",
+          "kk": "Him сөзін етістіктің алдында бастауыш ретінде қолданба.",
+          "en": "Do not use him as the subject before the verb."
+        },
+        "alternative": {
+          "ru": "Подставь имя мужчины вместо пропуска, затем замени его субъектным местоимением.",
+          "kk": "Бос орынға ер адамның атын қойып, кейін бастауыш есімдігімен алмастыр.",
+          "en": "Insert a male name, then replace it with a subject pronoun."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: This is my aunt. ___ lives in Almaty.",
+            "kk": "Толтыр: This is my aunt. ___ lives in Almaty.",
+            "en": "Complete: This is my aunt. ___ lives in Almaty."
+          },
+          "answer": "She",
+          "solution": {
+            "ru": "Aunt обозначает женщину; требуется субъектное She.",
+            "kk": "Aunt әйел адамды білдіреді; She бастауыш формасы қажет.",
+            "en": "Aunt refers to a woman; subject form She is required."
+          }
+        },
+        "option_rationales": {
+          "Her": {
+            "ru": "Her — объектная или притяжательная форма для женщины.",
+            "kk": "Her әйелге қатысты толықтауыш не тәуелдік формасы.",
+            "en": "Her is a female object or possessive form."
+          },
+          "Him": {
+            "ru": "Him — объектная форма.",
+            "kk": "Him толықтауыш формасы.",
+            "en": "Him is an object form."
+          },
+          "His": {
+            "ru": "His обозначает принадлежность.",
+            "kk": "His тиесілілікті білдіреді.",
+            "en": "His indicates possession."
+          },
+          "He": {
+            "ru": "He — субъектная форма для мужчины.",
+            "kk": "He ер адамға қатысты бастауыш формасы.",
+            "en": "He is the male subject form."
+          }
+        }
       }
     },
     {
