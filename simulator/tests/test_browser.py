@@ -206,6 +206,21 @@ class SimulatorTests(unittest.TestCase):
             expect(self.page.locator("#extraBody")).to_contain_text(phrase)
             expect(self.page.locator("#extraBody li")).to_have_count(7)
 
+    def test_r83b1_rational_domain_lesson(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        for _ in range(21):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-ADV-05-Q2")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#extraBody li")).to_have_count(7)
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("x≠5")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#extraBody")).to_contain_text("бастапқы шектеулерді")
+
     def test_r83a_diagnostic_expansion_and_quadratic_graph(self):
         self.select_hero("Iron Man")
         self.change_bank("dm", "D1-ADV-01-Q1")

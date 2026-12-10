@@ -1476,7 +1476,93 @@
           "kk": "4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Степень — максимальный показатель при ненулевом коэффициенте.",
+          "kk": "Дәреже — коэффициенті нөл емес ең үлкен көрсеткіш.",
+          "en": "Degree is the highest exponent with nonzero coefficient."
+        },
+        "hint": {
+          "ru": "Выпиши показатели всех членов.",
+          "kk": "Барлық мүшенің көрсеткішін жаз.",
+          "en": "List all term exponents."
+        },
+        "steps": [
+          {
+            "ru": "3x⁴ → 4",
+            "kk": "3x⁴ → 4",
+            "en": "3x⁴ → 4"
+          },
+          {
+            "ru": "−2x → 1",
+            "kk": "−2x → 1",
+            "en": "−2x → 1"
+          },
+          {
+            "ru": "1 → 0",
+            "kk": "1 → 0",
+            "en": "1 → 0"
+          },
+          {
+            "ru": "max(4,1,0)=4",
+            "kk": "max(4,1,0)=4",
+            "en": "max(4,1,0)=4"
+          }
+        ],
+        "check": {
+          "ru": "Старший коэффициент 3≠0.",
+          "kk": "Бас коэффициент 3≠0.",
+          "en": "Leading coefficient 3≠0."
+        },
+        "trap": {
+          "ru": "Не путай коэффициент и показатель.",
+          "kk": "Коэффициент пен көрсеткішті шатастырма.",
+          "en": "Do not confuse coefficient and exponent."
+        },
+        "alternative": {
+          "ru": "Упорядочи члены по убыванию степени.",
+          "kk": "Мүшелерді дәрежесі кему ретімен жаз.",
+          "en": "Order terms by descending exponent."
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "1 — степень только −2x.",
+            "kk": "1 — тек −2x дәрежесі.",
+            "en": "1 is the degree of −2x only."
+          },
+          "2": {
+            "ru": "2 — такой степени нет.",
+            "kk": "2 — мұндай дәреже жоқ.",
+            "en": "There is no degree-2 term."
+          },
+          "3": {
+            "ru": "3 — коэффициент, не степень.",
+            "kk": "3 — коэффициент, дәреже емес.",
+            "en": "3 is a coefficient, not degree."
+          },
+          "4": {
+            "ru": "4=max(4,1,0)",
+            "kk": "4=max(4,1,0)",
+            "en": "4=max(4,1,0)"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди степень 7−2x⁵+x².",
+            "kk": "7−2x⁵+x² дәрежесін тап.",
+            "en": "Find the degree of 7−2x⁵+x²."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "max(0,5,2)=5",
+            "kk": "max(0,5,2)=5",
+            "en": "max(0,5,2)=5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-03-Q2",
@@ -1527,7 +1613,88 @@
           "kk": "p(2)=2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "По теореме о множителе x−a делит p(x) тогда и только тогда, когда p(a)=0.",
+          "kk": "Көбейткіш теоремасы бойынша x−a p(x)-ті қалдықсыз бөледі, сонда және тек сонда p(a)=0.",
+          "en": "By the factor theorem x−a divides p(x) exactly if p(a)=0."
+        },
+        "hint": {
+          "ru": "Какое x обнуляет x−2?",
+          "kk": "Қай x мәнінде x−2 нөл болады?",
+          "en": "Which x makes x−2 zero?"
+        },
+        "steps": [
+          {
+            "ru": "p(x)=(x−2)q(x)",
+            "kk": "p(x)=(x−2)q(x)",
+            "en": "p(x)=(x−2)q(x)"
+          },
+          {
+            "ru": "p(2)=(2−2)q(2)",
+            "kk": "p(2)=(2−2)q(2)",
+            "en": "p(2)=(2−2)q(2)"
+          },
+          {
+            "ru": "p(2)=0",
+            "kk": "p(2)=0",
+            "en": "p(2)=0"
+          }
+        ],
+        "check": {
+          "ru": "0·q(2)=0",
+          "kk": "0·q(2)=0",
+          "en": "0·q(2)=0"
+        },
+        "trap": {
+          "ru": "Не меняй знак корня на −2.",
+          "kk": "Түбір таңбасын −2-ге өзгертпе.",
+          "en": "Do not reverse the root to −2."
+        },
+        "alternative": {
+          "ru": "Остаток при делении на x−2 равен p(2).",
+          "kk": "x−2-ге бөлгендегі қалдық p(2)-ге тең.",
+          "en": "The remainder on division by x−2 is p(2)."
+        },
+        "option_rationales": {
+          "p(0)=2": {
+            "ru": "p(0) не задано.",
+            "kk": "p(0) берілмеген.",
+            "en": "p(0) is not constrained."
+          },
+          "p(2)=0": {
+            "ru": "p(2)=0",
+            "kk": "p(2)=0",
+            "en": "p(2)=0"
+          },
+          "p(−2)=0": {
+            "ru": "p(−2) относится к x+2.",
+            "kk": "p(−2) x+2-ге қатысты.",
+            "en": "p(−2) corresponds to x+2."
+          },
+          "p(2)=2": {
+            "ru": "p(2) равно 0, не 2.",
+            "kk": "p(2) 2 емес, 0.",
+            "en": "p(2) is zero, not two."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Если x+4 — множитель g(x), чему равно g(−4)?",
+            "kk": "x+4 — g(x) көбейткіші болса, g(−4) неге тең?",
+            "en": "If x+4 is a factor of g(x), find g(−4)."
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "g(−4)=(−4+4)q(−4)=0",
+            "kk": "g(−4)=(−4+4)q(−4)=0",
+            "en": "g(−4)=(−4+4)q(−4)=0"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-03-Q3",
@@ -1578,7 +1745,93 @@
           "kk": "8"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Подставь аргумент во все члены многочлена и соблюдай порядок действий.",
+          "kk": "Аргументті көпмүшенің барлық мүшесіне қойып, амалдар ретін сақта.",
+          "en": "Substitute the argument into every term and respect operation order."
+        },
+        "hint": {
+          "ru": "Вычисли куб и произведение отдельно.",
+          "kk": "Куб пен көбейтіндіні бөлек есепте.",
+          "en": "Evaluate cube and product separately."
+        },
+        "steps": [
+          {
+            "ru": "p(2)=2³−4·2",
+            "kk": "p(2)=2³−4·2",
+            "en": "p(2)=2³−4·2"
+          },
+          {
+            "ru": "2³=8",
+            "kk": "2³=8",
+            "en": "2³=8"
+          },
+          {
+            "ru": "4·2=8",
+            "kk": "4·2=8",
+            "en": "4·2=8"
+          },
+          {
+            "ru": "8−8=0",
+            "kk": "8−8=0",
+            "en": "8−8=0"
+          }
+        ],
+        "check": {
+          "ru": "p(2)=2(2²−4)=0",
+          "kk": "p(2)=2(2²−4)=0",
+          "en": "p(2)=2(2²−4)=0"
+        },
+        "trap": {
+          "ru": "Не вычисляй куб как умножение на 3.",
+          "kk": "Кубты 3-ке көбейту деп есептеме.",
+          "en": "Do not treat cubing as multiplying by three."
+        },
+        "alternative": {
+          "ru": "p(x)=x(x−2)(x+2)",
+          "kk": "p(x)=x(x−2)(x+2)",
+          "en": "p(x)=x(x−2)(x+2)"
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "8−8=0",
+            "kk": "8−8=0",
+            "en": "8−8=0"
+          },
+          "4": {
+            "ru": "4 не равно 8−8.",
+            "kk": "4 саны 8−8-ге тең емес.",
+            "en": "4 is not 8−8."
+          },
+          "8": {
+            "ru": "8 — только первый член.",
+            "kk": "8 — тек бірінші мүше.",
+            "en": "8 is the first term only."
+          },
+          "−8": {
+            "ru": "−8 — только второй член.",
+            "kk": "−8 — тек екінші мүше.",
+            "en": "−8 is the second term only."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди p(3) для того же многочлена.",
+            "kk": "Сол көпмүше үшін p(3) тап.",
+            "en": "Find p(3) for the same polynomial."
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "27−12=15",
+            "kk": "27−12=15",
+            "en": "27−12=15"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-03-Q4",
@@ -1629,7 +1882,88 @@
           "kk": "−2-ге тең болып қалады"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При больших положительных x направление роста задаёт старший член многочлена.",
+          "kk": "Үлкен оң x кезінде өсу бағытын көпмүшенің бас мүшесі анықтайды.",
+          "en": "For large positive x the leading term determines end behavior."
+        },
+        "hint": {
+          "ru": "Сравни x³ и x, учти отрицательный коэффициент.",
+          "kk": "x³ пен x-ті салыстыр, теріс коэффициентті ескер.",
+          "en": "Compare x³ with x and account for the negative coefficient."
+        },
+        "steps": [
+          {
+            "ru": "p(x)=x³(−2+1/x²)",
+            "kk": "p(x)=x³(−2+1/x²)",
+            "en": "p(x)=x³(−2+1/x²)"
+          },
+          {
+            "ru": "1/x²→0",
+            "kk": "1/x²→0",
+            "en": "1/x²→0"
+          },
+          {
+            "ru": "x³→+∞ ⇒ p(x)→−∞",
+            "kk": "x³→+∞ ⇒ p(x)→−∞",
+            "en": "x³→+∞ ⇒ p(x)→−∞"
+          }
+        ],
+        "check": {
+          "ru": "p(10)=−1990; p(100)=−1999900",
+          "kk": "p(10)=−1990; p(100)=−1999900",
+          "en": "p(10)=−1990; p(100)=−1999900"
+        },
+        "trap": {
+          "ru": "Не игнорируй знак старшего коэффициента.",
+          "kk": "Бас коэффициент таңбасын елемей қалма.",
+          "en": "Do not ignore the leading coefficient sign."
+        },
+        "alternative": {
+          "ru": "При x≥1: −2x³+x≤−x³, а −x³→−∞.",
+          "kk": "x≥1 кезінде −2x³+x≤−x³, ал −x³→−∞.",
+          "en": "For x≥1, −2x³+x≤−x³, and −x³→−∞."
+        },
+        "option_rationales": {
+          "It approaches positive infinity": {
+            "ru": "Положительный предел противоречит отрицательному старшему члену.",
+            "kk": "Оң шек теріс бас мүшеге қайшы.",
+            "en": "Positive infinity contradicts the negative leading term."
+          },
+          "It approaches negative infinity": {
+            "ru": "Отрицательный куб доминирует.",
+            "kk": "Теріс куб басым.",
+            "en": "The negative cubic dominates."
+          },
+          "It approaches 0": {
+            "ru": "Модуль p(x) неограниченно растёт.",
+            "kk": "p(x) модулі шексіз өседі.",
+            "en": "The magnitude grows without bound."
+          },
+          "It stays equal to −2": {
+            "ru": "−2 — коэффициент, не значение функции.",
+            "kk": "−2 — коэффициент, функция мәні емес.",
+            "en": "−2 is a coefficient, not a constant output."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Куда стремится 5x⁴−100x² при x→+∞?",
+            "kk": "x→+∞ кезінде 5x⁴−100x² қайда ұмтылады?",
+            "en": "What is the limit direction of 5x⁴−100x² as x→+∞?"
+          },
+          "answer": "+∞",
+          "solution": {
+            "ru": "x⁴(5−100/x²)→+∞",
+            "kk": "x⁴(5−100/x²)→+∞",
+            "en": "x⁴(5−100/x²)→+∞"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-03-Q5",
@@ -1680,7 +2014,88 @@
           "kk": "80"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выручка равна количеству, умноженному на цену за единицу; подставь x в оба множителя.",
+          "kk": "Түсім санының бірлік бағасына көбейтіндісіне тең; x-ті екі көбейткішке қой.",
+          "en": "Revenue is quantity times unit price; substitute x in both factors."
+        },
+        "hint": {
+          "ru": "Подставь 4 в оба места.",
+          "kk": "Екі орынға да 4 қой.",
+          "en": "Substitute 4 in both places."
+        },
+        "steps": [
+          {
+            "ru": "R(4)=4(20−4)",
+            "kk": "R(4)=4(20−4)",
+            "en": "R(4)=4(20−4)"
+          },
+          {
+            "ru": "20−4=16",
+            "kk": "20−4=16",
+            "en": "20−4=16"
+          },
+          {
+            "ru": "4·16=64",
+            "kk": "4·16=64",
+            "en": "4·16=64"
+          }
+        ],
+        "check": {
+          "ru": "R(4)=20·4−4²=64",
+          "kk": "R(4)=20·4−4²=64",
+          "en": "R(4)=20·4−4²=64"
+        },
+        "trap": {
+          "ru": "16 — только значение скобки, не выручка.",
+          "kk": "16 — тек жақша мәні, түсім емес.",
+          "en": "16 is only the parenthesis value, not revenue."
+        },
+        "alternative": {
+          "ru": "Раскрой скобки: R(x)=20x−x².",
+          "kk": "Жақшаны аш: R(x)=20x−x².",
+          "en": "Expand: R(x)=20x−x²."
+        },
+        "option_rationales": {
+          "16": {
+            "ru": "16=20−4",
+            "kk": "16=20−4",
+            "en": "16=20−4"
+          },
+          "40": {
+            "ru": "40≠4·16",
+            "kk": "40≠4·16",
+            "en": "40≠4·16"
+          },
+          "64": {
+            "ru": "64=4·16",
+            "kk": "64=4·16",
+            "en": "64=4·16"
+          },
+          "80": {
+            "ru": "80=20·4, но пропущено −4².",
+            "kk": "80=20·4, бірақ −4² түсіп қалған.",
+            "en": "80=20·4 but omits −4²."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли R(6) при R(x)=x(20−x).",
+            "kk": "R(x)=x(20−x) үшін R(6) есепте.",
+            "en": "Evaluate R(6) for R(x)=x(20−x)."
+          },
+          "answer": "84",
+          "solution": {
+            "ru": "6·14=84",
+            "kk": "6·14=84",
+            "en": "6·14=84"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-04-Q1",
@@ -1731,7 +2146,88 @@
           "kk": "24"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В A·bˣ степень относится к b, а A умножается после возведения в степень.",
+          "kk": "A·bˣ өрнегінде дәреже b-ге қатысты, A кейін көбейтіледі.",
+          "en": "In A·bˣ the exponent applies to b before multiplying by A."
+        },
+        "hint": {
+          "ru": "Сначала найди 2².",
+          "kk": "Алдымен 2² тап.",
+          "en": "Evaluate 2² first."
+        },
+        "steps": [
+          {
+            "ru": "f(2)=3·2²",
+            "kk": "f(2)=3·2²",
+            "en": "f(2)=3·2²"
+          },
+          {
+            "ru": "2²=4",
+            "kk": "2²=4",
+            "en": "2²=4"
+          },
+          {
+            "ru": "3·4=12",
+            "kk": "3·4=12",
+            "en": "3·4=12"
+          }
+        ],
+        "check": {
+          "ru": "f(0)=3 → 6 → 12",
+          "kk": "f(0)=3 → 6 → 12",
+          "en": "f(0)=3 → 6 → 12"
+        },
+        "trap": {
+          "ru": "Не возводи коэффициент 3 в квадрат.",
+          "kk": "3 коэффициентін квадраттама.",
+          "en": "Do not square the coefficient 3."
+        },
+        "alternative": {
+          "ru": "Два удвоения начального значения.",
+          "kk": "Бастапқы мәнді екі рет еселе.",
+          "en": "Double the initial value twice."
+        },
+        "option_rationales": {
+          "6": {
+            "ru": "6=f(1)",
+            "kk": "6=f(1)",
+            "en": "6=f(1)"
+          },
+          "9": {
+            "ru": "9=3²≠3·2²",
+            "kk": "9=3²≠3·2²",
+            "en": "9=3²≠3·2²"
+          },
+          "12": {
+            "ru": "12=3·2²",
+            "kk": "12=3·2²",
+            "en": "12=3·2²"
+          },
+          "24": {
+            "ru": "24=f(3)",
+            "kk": "24=f(3)",
+            "en": "24=f(3)"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди f(3), если f(x)=5·2ˣ.",
+            "kk": "f(x)=5·2ˣ болса, f(3) тап.",
+            "en": "Find f(3) for f(x)=5·2ˣ."
+          },
+          "answer": "40",
+          "solution": {
+            "ru": "5·8=40",
+            "kk": "5·8=40",
+            "en": "5·8=40"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-04-Q2",
@@ -1782,7 +2278,88 @@
           "kk": "5(100)ᵗ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рост на r процентов за период означает умножение текущей величины на 1+r/100.",
+          "kk": "Период сайын r пайызға өсу ағымдағы мәнді 1+r/100-ге көбейтуді білдіреді.",
+          "en": "Growth by r percent per period multiplies the current amount by 1+r/100."
+        },
+        "hint": {
+          "ru": "Преобразуй 5% в десятичную дробь.",
+          "kk": "5%-ды ондық бөлшекке айналдыр.",
+          "en": "Convert 5% to a decimal."
+        },
+        "steps": [
+          {
+            "ru": "5%=0.05",
+            "kk": "5%=0.05",
+            "en": "5%=0.05"
+          },
+          {
+            "ru": "1+0.05=1.05",
+            "kk": "1+0.05=1.05",
+            "en": "1+0.05=1.05"
+          },
+          {
+            "ru": "V(t)=100(1.05)ᵗ",
+            "kk": "V(t)=100(1.05)ᵗ",
+            "en": "V(t)=100(1.05)ᵗ"
+          }
+        ],
+        "check": {
+          "ru": "V(0)=100; V(1)=105; V(2)=110.25",
+          "kk": "V(0)=100; V(1)=105; V(2)=110.25",
+          "en": "V(0)=100; V(1)=105; V(2)=110.25"
+        },
+        "trap": {
+          "ru": "Не прибавляй фиксированные $5 ежегодно.",
+          "kk": "Жыл сайын тұрақты $5 қоспа.",
+          "en": "Do not add a fixed $5 each year."
+        },
+        "alternative": {
+          "ru": "V(t+1)=1.05V(t), V(0)=100",
+          "kk": "V(t+1)=1.05V(t), V(0)=100",
+          "en": "V(t+1)=1.05V(t), V(0)=100"
+        },
+        "option_rationales": {
+          "100 + 5t": {
+            "ru": "Это линейный рост.",
+            "kk": "Бұл сызықтық өсім.",
+            "en": "This is linear growth."
+          },
+          "100(0.95)ᵗ": {
+            "ru": "0.95 означает снижение.",
+            "kk": "0.95 кемуді білдіреді.",
+            "en": "0.95 means decay."
+          },
+          "100(1.05)ᵗ": {
+            "ru": "Верны начало и множитель.",
+            "kk": "Бастапқы мән мен көбейткіш дұрыс.",
+            "en": "Initial value and factor are correct."
+          },
+          "5(100)ᵗ": {
+            "ru": "V(0)=5≠100",
+            "kk": "V(0)=5≠100",
+            "en": "V(0)=5≠100"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Запиши модель для $200 с ростом 8% в год после t лет.",
+            "kk": "$200 жылына 8% өссе, t жылдан кейінгі моделін жаз.",
+            "en": "Write the model for $200 growing 8% yearly after t years."
+          },
+          "answer": "200(1.08)ᵗ",
+          "solution": {
+            "ru": "200(1+0.08)ᵗ",
+            "kk": "200(1+0.08)ᵗ",
+            "en": "200(1+0.08)ᵗ"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-04-Q3",
@@ -1833,7 +2410,88 @@
           "kk": "8"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для основания 2 равные степени имеют равные показатели.",
+          "kk": "2 негізінде тең дәрежелердің көрсеткіштері тең.",
+          "en": "For base 2, equal powers imply equal exponents."
+        },
+        "hint": {
+          "ru": "Запиши 16 как степень двойки.",
+          "kk": "16-ны екінің дәрежесі түрінде жаз.",
+          "en": "Express 16 as a power of two."
+        },
+        "steps": [
+          {
+            "ru": "16=2·2·2·2",
+            "kk": "16=2·2·2·2",
+            "en": "16=2·2·2·2"
+          },
+          {
+            "ru": "16=2⁴",
+            "kk": "16=2⁴",
+            "en": "16=2⁴"
+          },
+          {
+            "ru": "2ˣ=2⁴ ⇒ x=4",
+            "kk": "2ˣ=2⁴ ⇒ x=4",
+            "en": "2ˣ=2⁴ ⇒ x=4"
+          }
+        ],
+        "check": {
+          "ru": "2⁴=16",
+          "kk": "2⁴=16",
+          "en": "2⁴=16"
+        },
+        "trap": {
+          "ru": "x — показатель, а не множитель.",
+          "kk": "x — көрсеткіш, көбейткіш емес.",
+          "en": "x is an exponent, not a multiplier."
+        },
+        "alternative": {
+          "ru": "x=log₂16=4",
+          "kk": "x=log₂16=4",
+          "en": "x=log₂16=4"
+        },
+        "option_rationales": {
+          "2": {
+            "ru": "2²=4",
+            "kk": "2²=4",
+            "en": "2²=4"
+          },
+          "3": {
+            "ru": "2³=8",
+            "kk": "2³=8",
+            "en": "2³=8"
+          },
+          "4": {
+            "ru": "2⁴=16",
+            "kk": "2⁴=16",
+            "en": "2⁴=16"
+          },
+          "8": {
+            "ru": "2⁸=256",
+            "kk": "2⁸=256",
+            "en": "2⁸=256"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 3ˣ=81.",
+            "kk": "3ˣ=81 теңдеуін шеш.",
+            "en": "Solve 3ˣ=81."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "81=3⁴ ⇒ x=4",
+            "kk": "81=3⁴ ⇒ x=4",
+            "en": "81=3⁴ ⇒ x=4"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-04-Q4",
@@ -1884,7 +2542,88 @@
           "kk": "40"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Каждый час величина умножается на 1/2, поэтому уменьшение происходит последовательно.",
+          "kk": "Әр сағатта шама 1/2-ге көбейеді, сондықтан кему тізбекті болады.",
+          "en": "Each hour the amount is multiplied by 1/2, so decay compounds."
+        },
+        "hint": {
+          "ru": "Начни с 80 в момент 0.",
+          "kk": "0 сәтіндегі 80-нен баста.",
+          "en": "Start with 80 at time zero."
+        },
+        "steps": [
+          {
+            "ru": "80→40",
+            "kk": "80→40",
+            "en": "80→40"
+          },
+          {
+            "ru": "40→20",
+            "kk": "40→20",
+            "en": "40→20"
+          },
+          {
+            "ru": "20→10",
+            "kk": "20→10",
+            "en": "20→10"
+          }
+        ],
+        "check": {
+          "ru": "80/2³=10",
+          "kk": "80/2³=10",
+          "en": "80/2³=10"
+        },
+        "trap": {
+          "ru": "Не считай момент 0 первым уменьшением.",
+          "kk": "0 сәтін бірінші кему деп санама.",
+          "en": "Do not count time zero as the first halving."
+        },
+        "alternative": {
+          "ru": "Раздели сразу на 2³.",
+          "kk": "Бірден 2³-ке бөл.",
+          "en": "Divide directly by 2³."
+        },
+        "option_rationales": {
+          "5": {
+            "ru": "5=80/2⁴",
+            "kk": "5=80/2⁴",
+            "en": "5=80/2⁴"
+          },
+          "10": {
+            "ru": "10=80/2³",
+            "kk": "10=80/2³",
+            "en": "10=80/2³"
+          },
+          "20": {
+            "ru": "20=80/2²",
+            "kk": "20=80/2²",
+            "en": "20=80/2²"
+          },
+          "40": {
+            "ru": "40=80/2",
+            "kk": "40=80/2",
+            "en": "40=80/2"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько останется от 96 после четырёх уменьшений вдвое?",
+            "kk": "96 төрт рет екі есе кемігенде қанша қалады?",
+            "en": "How much of 96 remains after four halvings?"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "96/16=6",
+            "kk": "96/16=6",
+            "en": "96/16=6"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-04-Q5",
@@ -1935,7 +2674,88 @@
           "kk": "56"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При удвоении за период N(t)=N₀·2ᵗ.",
+          "kk": "Период сайын екі еселенгенде N(t)=N₀·2ᵗ.",
+          "en": "Doubling each period gives N(t)=N₀·2ᵗ."
+        },
+        "hint": {
+          "ru": "Удваивай текущее число клеток, а не начальное.",
+          "kk": "Бастапқы емес, ағымдағы жасуша санын екі еселе.",
+          "en": "Double the current cell count, not the initial count."
+        },
+        "steps": [
+          {
+            "ru": "N(0)=7, N(1)=14",
+            "kk": "N(0)=7, N(1)=14",
+            "en": "N(0)=7, N(1)=14"
+          },
+          {
+            "ru": "N(2)=28",
+            "kk": "N(2)=28",
+            "en": "N(2)=28"
+          },
+          {
+            "ru": "N(3)=56",
+            "kk": "N(3)=56",
+            "en": "N(3)=56"
+          }
+        ],
+        "check": {
+          "ru": "56/2³=7",
+          "kk": "56/2³=7",
+          "en": "56/2³=7"
+        },
+        "trap": {
+          "ru": "Не умножай 7 просто на число дней.",
+          "kk": "7-ні жай күн санына көбейтпе.",
+          "en": "Do not simply multiply 7 by the day count."
+        },
+        "alternative": {
+          "ru": "N(3)=7·2³",
+          "kk": "N(3)=7·2³",
+          "en": "N(3)=7·2³"
+        },
+        "option_rationales": {
+          "21": {
+            "ru": "21=7·3≠7·2³",
+            "kk": "21=7·3≠7·2³",
+            "en": "21=7·3≠7·2³"
+          },
+          "28": {
+            "ru": "28=N(2)",
+            "kk": "28=N(2)",
+            "en": "28=N(2)"
+          },
+          "42": {
+            "ru": "42=7·6≠7·2³",
+            "kk": "42=7·6≠7·2³",
+            "en": "42=7·6≠7·2³"
+          },
+          "56": {
+            "ru": "56=N(3)",
+            "kk": "56=N(3)",
+            "en": "56=N(3)"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Начни с 9 клеток. Сколько будет после четырёх удвоений?",
+            "kk": "9 жасушадан баста. Төрт рет екі еселенгенде қанша болады?",
+            "en": "Start with 9 cells. How many after four doublings?"
+          },
+          "answer": "144",
+          "solution": {
+            "ru": "9·2⁴=144",
+            "kk": "9·2⁴=144",
+            "en": "9·2⁴=144"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-05-Q1",
@@ -1986,7 +2806,88 @@
           "kk": "2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дробь определена только при ненулевом знаменателе.",
+          "kk": "Бөлшек бөлімі нөл емес кезде ғана анықталады.",
+          "en": "A fraction is defined only for a nonzero denominator."
+        },
+        "hint": {
+          "ru": "Приравняй знаменатель к нулю.",
+          "kk": "Бөлімді нөлге теңестір.",
+          "en": "Set the denominator equal to zero."
+        },
+        "steps": [
+          {
+            "ru": "x−2=0",
+            "kk": "x−2=0",
+            "en": "x−2=0"
+          },
+          {
+            "ru": "x=2",
+            "kk": "x=2",
+            "en": "x=2"
+          },
+          {
+            "ru": "2/(2−2)=2/0",
+            "kk": "2/(2−2)=2/0",
+            "en": "2/(2−2)=2/0"
+          }
+        ],
+        "check": {
+          "ru": "x=0: 0/(−2)=0",
+          "kk": "x=0: 0/(−2)=0",
+          "en": "x=0: 0/(−2)=0"
+        },
+        "trap": {
+          "ru": "Нулевой числитель допустим, нулевой знаменатель — нет.",
+          "kk": "Нөл алым рұқсат, нөл бөлім рұқсат емес.",
+          "en": "Zero numerator is allowed, zero denominator is not."
+        },
+        "alternative": {
+          "ru": "Область определения: все действительные x, кроме 2.",
+          "kk": "Анықталу облысы: 2-ден басқа барлық нақты x.",
+          "en": "Domain: all real x except 2."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "0−2=−2≠0",
+            "kk": "0−2=−2≠0",
+            "en": "0−2=−2≠0"
+          },
+          "1": {
+            "ru": "1−2=−1≠0",
+            "kk": "1−2=−1≠0",
+            "en": "1−2=−1≠0"
+          },
+          "2": {
+            "ru": "2−2=0",
+            "kk": "2−2=0",
+            "en": "2−2=0"
+          },
+          "−2": {
+            "ru": "−2−2=−4≠0",
+            "kk": "−2−2=−4≠0",
+            "en": "−2−2=−4≠0"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для какого x не определено (x+1)/(x+5)?",
+            "kk": "Қай x үшін (x+1)/(x+5) анықталмаған?",
+            "en": "For which x is (x+1)/(x+5) undefined?"
+          },
+          "answer": "−5",
+          "solution": {
+            "ru": "x+5=0 ⇒ x=−5",
+            "kk": "x+5=0 ⇒ x=−5",
+            "en": "x+5=0 ⇒ x=−5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-05-Q2",
@@ -2037,7 +2938,88 @@
           "kk": "1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращают общий ненулевой множитель, сохраняя ограничения исходной дроби.",
+          "kk": "Ортақ нөлдік емес көбейткішті бастапқы шектеулерді сақтай отырып қысқартады.",
+          "en": "Cancel a common nonzero factor while retaining original restrictions."
+        },
+        "hint": {
+          "ru": "Разложи разность квадратов.",
+          "kk": "Квадраттар айырмасын жікте.",
+          "en": "Factor the difference of squares."
+        },
+        "steps": [
+          {
+            "ru": "x²−9=(x−3)(x+3)",
+            "kk": "x²−9=(x−3)(x+3)",
+            "en": "x²−9=(x−3)(x+3)"
+          },
+          {
+            "ru": "(x−3)(x+3)/(x−3), x≠3",
+            "kk": "(x−3)(x+3)/(x−3), x≠3",
+            "en": "(x−3)(x+3)/(x−3), x≠3"
+          },
+          {
+            "ru": "=x+3, x≠3",
+            "kk": "=x+3, x≠3",
+            "en": "=x+3, x≠3"
+          }
+        ],
+        "check": {
+          "ru": "x=4: 7/1=7=4+3",
+          "kk": "x=4: 7/1=7=4+3",
+          "en": "x=4: 7/1=7=4+3"
+        },
+        "trap": {
+          "ru": "Не возвращай x=3 после сокращения.",
+          "kk": "Қысқартудан кейін x=3-ті қайтарма.",
+          "en": "Do not restore x=3 after cancellation."
+        },
+        "alternative": {
+          "ru": "Деление многочленов даёт частное x+3 и остаток 0.",
+          "kk": "Көпмүшелерді бөлу x+3 бөліндісін және 0 қалдық береді.",
+          "en": "Polynomial division gives quotient x+3 and remainder 0."
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "Числитель не равен знаменателю тождественно.",
+            "kk": "Алым бөлімге тепе-тең емес.",
+            "en": "Numerator is not identically the denominator."
+          },
+          "x−3": {
+            "ru": "Это сокращаемый множитель.",
+            "kk": "Бұл қысқаратын көбейткіш.",
+            "en": "This is the cancelled factor."
+          },
+          "x+3": {
+            "ru": "Остаётся x+3.",
+            "kk": "x+3 қалады.",
+            "en": "x+3 remains."
+          },
+          "x²+3": {
+            "ru": "Степень частного равна 1, не 2.",
+            "kk": "Бөлінді дәрежесі 2 емес, 1.",
+            "en": "Quotient degree is 1, not 2."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Упрости (x²−25)/(x−5), сохрани ограничение.",
+            "kk": "(x²−25)/(x−5) өрнегін шектеуімен ықшамда.",
+            "en": "Simplify (x²−25)/(x−5), retaining its restriction."
+          },
+          "answer": "x+5, x≠5",
+          "solution": {
+            "ru": "(x−5)(x+5)/(x−5)=x+5; x≠5",
+            "kk": "(x−5)(x+5)/(x−5)=x+5; x≠5",
+            "en": "(x−5)(x+5)/(x−5)=x+5; x≠5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-05-Q3",
@@ -2088,7 +3070,88 @@
           "kk": "0"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для уравнения с переменной в знаменателе исключи нулевой знаменатель до умножения.",
+          "kk": "Бөлімінде айнымалы бар теңдеуде көбейтуден бұрын нөл бөлімді алып таста.",
+          "en": "For equations with a variable denominator, exclude zero denominators before multiplying."
+        },
+        "hint": {
+          "ru": "Умножь обе части на 4x при x≠0.",
+          "kk": "x≠0 кезінде екі жақты 4x-ке көбейт.",
+          "en": "Multiply both sides by 4x with x≠0."
+        },
+        "steps": [
+          {
+            "ru": "x≠0",
+            "kk": "x≠0",
+            "en": "x≠0"
+          },
+          {
+            "ru": "4x·(1/x)=4x·(1/4)",
+            "kk": "4x·(1/x)=4x·(1/4)",
+            "en": "4x·(1/x)=4x·(1/4)"
+          },
+          {
+            "ru": "4=x",
+            "kk": "4=x",
+            "en": "4=x"
+          }
+        ],
+        "check": {
+          "ru": "1/4=1/4",
+          "kk": "1/4=1/4",
+          "en": "1/4=1/4"
+        },
+        "trap": {
+          "ru": "Не принимай ноль за решение.",
+          "kk": "Нөлді шешім деп қабылдама.",
+          "en": "Do not accept zero as a solution."
+        },
+        "alternative": {
+          "ru": "Возьми обратные величины обеих ненулевых частей.",
+          "kk": "Екі нөлдік емес жақтың кері шамасын ал.",
+          "en": "Take reciprocals of both nonzero sides."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "1/0 не определено.",
+            "kk": "1/0 анықталмаған.",
+            "en": "1/0 is undefined."
+          },
+          "4": {
+            "ru": "1/4=1/4",
+            "kk": "1/4=1/4",
+            "en": "1/4=1/4"
+          },
+          "−4": {
+            "ru": "1/(−4)=−1/4",
+            "kk": "1/(−4)=−1/4",
+            "en": "1/(−4)=−1/4"
+          },
+          "1/4": {
+            "ru": "1/(1/4)=4",
+            "kk": "1/(1/4)=4",
+            "en": "1/(1/4)=4"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 2/x=1/5.",
+            "kk": "2/x=1/5 теңдеуін шеш.",
+            "en": "Solve 2/x=1/5."
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "x≠0; 10=x; 2/10=1/5",
+            "kk": "x≠0; 10=x; 2/10=1/5",
+            "en": "x≠0; 10=x; 2/10=1/5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-05-Q4",
@@ -2139,7 +3202,88 @@
           "kk": "−3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После исключения нулевого знаменателя умножение обеих частей на него сохраняет равносильность.",
+          "kk": "Нөл бөлімді алып тастаған соң екі жақты бөлімге көбейту мәндестікті сақтайды.",
+          "en": "After excluding a zero denominator, multiplying both sides by it preserves equivalence."
+        },
+        "hint": {
+          "ru": "Исключи x=1, умножь на x−1.",
+          "kk": "x=1-ді алып тастап, x−1-ге көбейт.",
+          "en": "Exclude x=1 and multiply by x−1."
+        },
+        "steps": [
+          {
+            "ru": "x≠1, x+1=2(x−1)",
+            "kk": "x≠1, x+1=2(x−1)",
+            "en": "x≠1, x+1=2(x−1)"
+          },
+          {
+            "ru": "x+1=2x−2",
+            "kk": "x+1=2x−2",
+            "en": "x+1=2x−2"
+          },
+          {
+            "ru": "x=3",
+            "kk": "x=3",
+            "en": "x=3"
+          }
+        ],
+        "check": {
+          "ru": "(3+1)/(3−1)=2",
+          "kk": "(3+1)/(3−1)=2",
+          "en": "(3+1)/(3−1)=2"
+        },
+        "trap": {
+          "ru": "Раскрывай 2(x−1) как 2x−2.",
+          "kk": "2(x−1)-ді 2x−2 түрінде аш.",
+          "en": "Expand 2(x−1) as 2x−2."
+        },
+        "alternative": {
+          "ru": "1+2/(x−1)=2 ⇒ 2/(x−1)=1",
+          "kk": "1+2/(x−1)=2 ⇒ 2/(x−1)=1",
+          "en": "1+2/(x−1)=2 ⇒ 2/(x−1)=1"
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "x=1 запрещён.",
+            "kk": "x=1 рұқсат емес.",
+            "en": "x=1 is excluded."
+          },
+          "2": {
+            "ru": "(2+1)/(2−1)=3",
+            "kk": "(2+1)/(2−1)=3",
+            "en": "(2+1)/(2−1)=3"
+          },
+          "3": {
+            "ru": "(3+1)/(3−1)=2",
+            "kk": "(3+1)/(3−1)=2",
+            "en": "(3+1)/(3−1)=2"
+          },
+          "−3": {
+            "ru": "(−3+1)/(−3−1)=1/2",
+            "kk": "(−3+1)/(−3−1)=1/2",
+            "en": "(−3+1)/(−3−1)=1/2"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши (x+3)/(x−2)=2.",
+            "kk": "(x+3)/(x−2)=2 теңдеуін шеш.",
+            "en": "Solve (x+3)/(x−2)=2."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "x≠2; x+3=2x−4 ⇒ x=7; 10/5=2",
+            "kk": "x≠2; x+3=2x−4 ⇒ x=7; 10/5=2",
+            "en": "x≠2; x+3=2x−4 ⇒ x=7; 10/5=2"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-05-Q5",
@@ -2190,7 +3334,88 @@
           "kk": "t² сағат"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При совместной работе одинаковых независимых машин складываются производительности, не времена.",
+          "kk": "Бірдей тәуелсіз машиналар бірге істегенде уақыт емес, өнімділік қосылады.",
+          "en": "Independent identical machines add work rates, not times."
+        },
+        "hint": {
+          "ru": "Вырази скорость одной машины в задачах за час.",
+          "kk": "Бір машинаның жылдамдығын сағаттағы тапсырмамен өрнекте.",
+          "en": "Express one machine's rate in tasks per hour."
+        },
+        "steps": [
+          {
+            "ru": "r₁=1/t, t>0",
+            "kk": "r₁=1/t, t>0",
+            "en": "r₁=1/t, t>0"
+          },
+          {
+            "ru": "r_total=2/t",
+            "kk": "r_total=2/t",
+            "en": "r_total=2/t"
+          },
+          {
+            "ru": "T=1/(2/t)=t/2",
+            "kk": "T=1/(2/t)=t/2",
+            "en": "T=1/(2/t)=t/2"
+          }
+        ],
+        "check": {
+          "ru": "(2/t)(t/2)=1",
+          "kk": "(2/t)(t/2)=1",
+          "en": "(2/t)(t/2)=1"
+        },
+        "trap": {
+          "ru": "Две машины сокращают время вдвое, а не удваивают его.",
+          "kk": "Екі машина уақытты екі есе қысқартады, ұзартпайды.",
+          "en": "Two machines halve the time rather than double it."
+        },
+        "alternative": {
+          "ru": "Раздели работу на две равные части.",
+          "kk": "Жұмысты екі тең бөлікке бөл.",
+          "en": "Split the work into two equal halves."
+        },
+        "option_rationales": {
+          "2t hours": {
+            "ru": "2t означает удвоение времени.",
+            "kk": "2t уақыттың екі еселенуін білдіреді.",
+            "en": "2t doubles the time."
+          },
+          "t hours": {
+            "ru": "t — время одной машины.",
+            "kk": "t — бір машинаның уақыты.",
+            "en": "t is one machine's time."
+          },
+          "t/2 hours": {
+            "ru": "t/2 даёт одну задачу за это время.",
+            "kk": "t/2 уақытта бір тапсырма орындалады.",
+            "en": "t/2 completes one task."
+          },
+          "t² hours": {
+            "ru": "t² имеет неверную размерность.",
+            "kk": "t² өлшемі дұрыс емес.",
+            "en": "t² has the wrong units."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Одна машина выполняет задачу за 12 часов. За сколько справятся три одинаковые машины?",
+            "kk": "Бір машина тапсырманы 12 сағатта орындайды. Үш бірдей машина неше сағатта орындайды?",
+            "en": "One machine takes 12 hours. How long for three identical machines?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "3/12=1/4; T=4",
+            "kk": "3/12=1/4; T=4",
+            "en": "3/12=1/4; T=4"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-06-Q1",

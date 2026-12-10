@@ -958,7 +958,9 @@ def main():
         if bank_id == "dm":
             r83a = {f"D1-ADV-{topic:02d}-Q{n}" for topic in (1, 2) for n in range(1, 6)}
             require(r83a <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3A advanced-expression and quadratic EXTRA regression")
-            require(sum(q.get("pedagogy") is not None for q in qs) >= 12, "R8.3A diagnostic EXTRA floor")
+            require(sum(q.get("pedagogy") is not None for q in qs) >= 27, "R8.3B1 diagnostic EXTRA floor")
+            r83b1 = {f"D1-ADV-{topic:02d}-Q{n}" for topic in (3, 4, 5) for n in range(1, 6)}
+            require(r83b1 <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3B1 polynomial/exponential/rational EXTRA regression")
         if bank_id == "fm":
             require(all(q.get("pedagogy") is not None for q in qs), "Foundation EXTRA regression")
             verify_foundation(qs)
@@ -986,7 +988,7 @@ def main():
     require(len(ids) >= 1149, "inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
-    require(metrics["extra"] >= 163, "EXTRA coverage regression")
+    require(metrics["extra"] >= 178, "EXTRA coverage regression")
     require(metrics["trace"] >= 14, "trace coverage regression")
     require(metrics["graph"] >= 8, "graph coverage regression")
     require(metrics["triangle"] >= 1, "triangle coverage regression")
