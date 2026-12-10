@@ -206,6 +206,27 @@ class SimulatorTests(unittest.TestCase):
             expect(self.page.locator("#extraBody")).to_contain_text(phrase)
             expect(self.page.locator("#extraBody li")).to_have_count(7)
 
+    def test_r83d_prediction_and_conditional_probability(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        for _ in range(81):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-PSD-04-Q2")
+        self.page.locator("#options button").nth(2).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator(".graph-values")).to_contain_text("y=2x+3: 11")
+        for _ in range(7):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-PSD-05-Q4")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.page.locator("#lang").select_option("en")
+        expect(self.page.locator("#extraBody")).to_contain_text("outcomes satisfying B")
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("7/12")
+
     def test_r83c_algebra_diagnostic_closure(self):
         self.select_hero("Iron Man")
         self.change_bank("dm", "D1-ADV-01-Q1")

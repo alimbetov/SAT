@@ -11084,7 +11084,88 @@
           "kk": "Барлық нүктеге тұрақты мән"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Положительная связь означает, что при росте x значения y обычно растут.",
+          "kk": "Оң байланыс x өскенде y мәндері әдетте өсетінін білдіреді.",
+          "en": "Positive association means y generally rises as x increases."
+        },
+        "hint": {
+          "ru": "Проследи общее направление точек слева направо.",
+          "kk": "Нүктелердің солдан оңға жалпы бағытын бақыла.",
+          "en": "Follow the overall direction left to right."
+        },
+        "steps": [
+          {
+            "ru": "x₁<x₂",
+            "kk": "x₁<x₂",
+            "en": "x₁<x₂"
+          },
+          {
+            "ru": "Общий тренд y вверх.",
+            "kk": "y жалпы үрдісі жоғары.",
+            "en": "Overall y trend is upward."
+          },
+          {
+            "ru": "Связь положительная.",
+            "kk": "Байланыс оң.",
+            "en": "Positive association."
+          }
+        ],
+        "check": {
+          "ru": "Например, (1,2),(2,4),(3,5) образуют восходящий тренд.",
+          "kk": "Мысалы, (1,2),(2,4),(3,5) өсу үрдісін құрайды.",
+          "en": "For example, (1,2),(2,4),(3,5) trend upward."
+        },
+        "trap": {
+          "ru": "Не требуй роста каждой пары точек и не выводи причинность.",
+          "kk": "Әр нүкте жұбының өсуін талап етпе және себептілік шығарма.",
+          "en": "Do not require every pair to rise or infer causation."
+        },
+        "alternative": {
+          "ru": "Мысленно проведи линию тренда с положительным наклоном.",
+          "kk": "Ойша оң көлбеулі тренд сызығын жүргіз.",
+          "en": "Imagine a trend line with positive slope."
+        },
+        "option_rationales": {
+          "Positive": {
+            "ru": "y обычно растёт с x.",
+            "kk": "y әдетте x-пен өседі.",
+            "en": "y generally rises with x."
+          },
+          "Negative": {
+            "ru": "Отрицательная связь означала бы снижение.",
+            "kk": "Теріс байланыс кемуді білдірер еді.",
+            "en": "Negative association would trend downward."
+          },
+          "No association": {
+            "ru": "Направленный тренд есть.",
+            "kk": "Бағытталған үрдіс бар.",
+            "en": "A directional trend is present."
+          },
+          "A constant value for all points": {
+            "ru": "Рост исключает постоянство всех y.",
+            "kk": "Өсу барлық y тұрақтылығын жоққа шығарады.",
+            "en": "Growth rules out all y being constant."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Если точки обычно идут вниз слева направо, какой знак связи?",
+            "kk": "Нүктелер әдетте солдан оңға төмендесе, байланыс қандай?",
+            "en": "If points generally fall from left to right, what association is suggested?"
+          },
+          "answer": "Negative",
+          "solution": {
+            "ru": "При росте x значения y обычно уменьшаются.",
+            "kk": "x артқанда y мәндері әдетте кемиді.",
+            "en": "As x increases, y generally decreases."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-04-Q2",
@@ -11135,7 +11216,110 @@
           "kk": "14"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Модель даёт прогноз, не гарантированное наблюдение.",
+          "kk": "Модель міндетті бақылау емес, болжам береді.",
+          "en": "A model gives a prediction, not a guaranteed observation."
+        },
+        "hint": {
+          "ru": "Подставь x=4.",
+          "kk": "x=4 қой.",
+          "en": "Substitute x=4."
+        },
+        "steps": [
+          {
+            "ru": "ŷ=2·4+3",
+            "kk": "ŷ=2·4+3",
+            "en": "ŷ=2·4+3"
+          },
+          {
+            "ru": "2·4=8",
+            "kk": "2·4=8",
+            "en": "2·4=8"
+          },
+          {
+            "ru": "8+3=11",
+            "kk": "8+3=11",
+            "en": "8+3=11"
+          }
+        ],
+        "check": {
+          "ru": "ŷ(0)=3; ŷ(4)−ŷ(0)=8",
+          "kk": "ŷ(0)=3; ŷ(4)−ŷ(0)=8",
+          "en": "ŷ(0)=3; ŷ(4)−ŷ(0)=8"
+        },
+        "trap": {
+          "ru": "Не пропускай свободный член +3.",
+          "kk": "+3 бос мүшесін қалдырма.",
+          "en": "Do not omit the intercept +3."
+        },
+        "alternative": {
+          "ru": "Начни с 3 и прибавь 2 четыре раза.",
+          "kk": "3-тен бастап 2-ні төрт рет қос.",
+          "en": "Start at 3 and add 2 four times."
+        },
+        "option_rationales": {
+          "8": {
+            "ru": "8=2·4, пропущено +3.",
+            "kk": "8=2·4, +3 түсіп қалған.",
+            "en": "8 omits +3."
+          },
+          "9": {
+            "ru": "9≠2·4+3",
+            "kk": "9≠2·4+3",
+            "en": "9≠2·4+3"
+          },
+          "11": {
+            "ru": "11=2·4+3",
+            "kk": "11=2·4+3",
+            "en": "11=2·4+3"
+          },
+          "14": {
+            "ru": "14≠2·4+3",
+            "kk": "14≠2·4+3",
+            "en": "14≠2·4+3"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Модель ŷ=3x−2. Найди прогноз при x=5.",
+            "kk": "ŷ=3x−2 моделі. x=5 болжамын тап.",
+            "en": "Model ŷ=3x−2. Predict at x=5."
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "3·5−2=13",
+            "kk": "3·5−2=13",
+            "en": "3·5−2=13"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Линия модели",
+            "kk": "Модель сызығы",
+            "en": "Model line"
+          },
+          "xMin": 0,
+          "xMax": 8,
+          "yMin": 0,
+          "yMax": 20,
+          "initialX": 4,
+          "curves": [
+            {
+              "label": "y=2x+3",
+              "coefficients": [
+                0,
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-PSD-04-Q3",
@@ -11186,7 +11370,110 @@
           "kk": "4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Наклон линии модели — прогнозируемое изменение y за единицу x.",
+          "kk": "Модель сызығының көлбеулігі x бірлігіне болжамды y өзгерісі.",
+          "en": "Slope is predicted change in y per unit x."
+        },
+        "hint": {
+          "ru": "Возьми две точки самой линии.",
+          "kk": "Сызықтың өзінің екі нүктесін ал.",
+          "en": "Use two points on the fitted line."
+        },
+        "steps": [
+          {
+            "ru": "Δy=6−2=4",
+            "kk": "Δy=6−2=4",
+            "en": "Δy=6−2=4"
+          },
+          {
+            "ru": "Δx=3−1=2",
+            "kk": "Δx=3−1=2",
+            "en": "Δx=3−1=2"
+          },
+          {
+            "ru": "m=4/2=2",
+            "kk": "m=4/2=2",
+            "en": "m=4/2=2"
+          }
+        ],
+        "check": {
+          "ru": "y=2x; y(1)=2, y(3)=6",
+          "kk": "y=2x; y(1)=2, y(3)=6",
+          "en": "y=2x; y(1)=2, y(3)=6"
+        },
+        "trap": {
+          "ru": "Не переворачивай дробь Δy/Δx.",
+          "kk": "Δy/Δx бөлшегін аударма.",
+          "en": "Do not invert Δy/Δx."
+        },
+        "alternative": {
+          "ru": "Подъём 4 за 2 единицы означает 2 за одну.",
+          "kk": "2 бірлікке 4 көтерілу бір бірлікке 2 деген сөз.",
+          "en": "Rise 4 over 2 gives 2 per unit."
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "1≠4/2",
+            "kk": "1≠4/2",
+            "en": "1≠4/2"
+          },
+          "2": {
+            "ru": "2=4/2",
+            "kk": "2=4/2",
+            "en": "2=4/2"
+          },
+          "3": {
+            "ru": "3 — координата, не наклон.",
+            "kk": "3 — координата, көлбеулік емес.",
+            "en": "3 is a coordinate, not slope."
+          },
+          "4": {
+            "ru": "4=Δy≠m",
+            "kk": "4=Δy≠m",
+            "en": "4=Δy≠m"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди наклон через (2,8) и (6,20).",
+            "kk": "(2,8) және (6,20) арқылы өтетін түзудің көлбеулігін тап.",
+            "en": "Find slope through (2,8) and (6,20)."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "(20−8)/(6−2)=3",
+            "kk": "(20−8)/(6−2)=3",
+            "en": "(20−8)/(6−2)=3"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Линия модели",
+            "kk": "Модель сызығы",
+            "en": "Model line"
+          },
+          "xMin": 0,
+          "xMax": 6,
+          "yMin": 0,
+          "yMax": 13,
+          "initialX": 3,
+          "curves": [
+            {
+              "label": "y=2x",
+              "coefficients": [
+                0,
+                2,
+                0
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-PSD-04-Q4",
@@ -11237,7 +11524,88 @@
           "kk": "Екі айнымалы міндетті түрде тәуелсіз"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Связь может объясняться третьей переменной и не доказывает прямую причинность.",
+          "kk": "Байланысты үшінші айнымалы түсіндіруі мүмкін, ол тікелей себептілікті дәлелдемейді.",
+          "en": "Association may reflect a third variable and does not establish direct causation."
+        },
+        "hint": {
+          "ru": "Что летом может увеличивать оба показателя?",
+          "kk": "Жазда екі көрсеткішті де не арттыруы мүмкін?",
+          "en": "What summer factor might increase both measures?"
+        },
+        "steps": [
+          {
+            "ru": "Летом теплее.",
+            "kk": "Жазда жылырақ.",
+            "en": "Summer can be warmer."
+          },
+          {
+            "ru": "Тепло может увеличивать продажи и число купающихся.",
+            "kk": "Жылу сатылымды және суға түсушілерді арттыруы мүмкін.",
+            "en": "Heat may increase sales and swimming exposure."
+          },
+          {
+            "ru": "Общая причина возможна.",
+            "kk": "Ортақ себеп мүмкін.",
+            "en": "A common cause is plausible."
+          }
+        ],
+        "check": {
+          "ru": "Гипотеза совместима с наблюдением, но требует проверки.",
+          "kk": "Гипотеза бақылауға сәйкес, бірақ тексеруді қажет етеді.",
+          "en": "The hypothesis fits the observation but requires testing."
+        },
+        "trap": {
+          "ru": "Не заменяй «может» на «точно вызывает».",
+          "kk": "«Мүмкін» сөзін «міндетті түрде тудырады» деп алмастырма.",
+          "en": "Do not replace may with definitely causes."
+        },
+        "alternative": {
+          "ru": "Нарисуй две стрелки от температуры к показателям как гипотезу.",
+          "kk": "Гипотеза ретінде температурадан көрсеткіштерге екі көрсеткі сыз.",
+          "en": "Draw two arrows from temperature to the measures as a hypothesis."
+        },
+        "option_rationales": {
+          "Ice cream causes accidents": {
+            "ru": "Причина не установлена.",
+            "kk": "Себеп анықталмаған.",
+            "en": "Causation is not established."
+          },
+          "Accidents cause ice cream sales": {
+            "ru": "Обратная причина тоже не доказана.",
+            "kk": "Кері себеп те дәлелденбеген.",
+            "en": "Reverse causation is unproven."
+          },
+          "Both variables may respond to warmer weather": {
+            "ru": "Тёплая погода — возможный общий фактор.",
+            "kk": "Жылы ауа райы — ықтимал ортақ фактор.",
+            "en": "Warmer weather is a plausible common factor."
+          },
+          "The two variables must be independent": {
+            "ru": "Ассоциация не доказывает независимость.",
+            "kk": "Байланыс тәуелсіздікті дәлелдемейді.",
+            "en": "Association does not prove independence."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Продажи зонтов и число мокрых улиц растут вместе. Назови возможный общий фактор.",
+            "kk": "Қолшатыр сатылымы мен дымқыл көше саны бірге өседі. Ықтимал ортақ факторды ата.",
+            "en": "Umbrella sales and wet streets rise together. Name a possible common factor."
+          },
+          "answer": "Rain",
+          "solution": {
+            "ru": "Дождь может влиять на обе величины.",
+            "kk": "Жаңбыр екі шамаға да әсер етуі мүмкін.",
+            "en": "Rain may affect both."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-04-Q5",
@@ -11288,7 +11656,110 @@
           "kk": "25"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В модели ŷ=b+mx коэффициент m — прогнозируемая прибавка за единицу x.",
+          "kk": "ŷ=b+mx моделінде m — x бірлігіне болжамды өсім.",
+          "en": "In ŷ=b+mx, m is predicted increase per unit x."
+        },
+        "hint": {
+          "ru": "Умножь 1.5 на 10 и добавь 5.",
+          "kk": "1.5-ті 10-ға көбейтіп, 5 қос.",
+          "en": "Multiply 1.5 by 10 and add 5."
+        },
+        "steps": [
+          {
+            "ru": "x=10",
+            "kk": "x=10",
+            "en": "x=10"
+          },
+          {
+            "ru": "1.5·10=15",
+            "kk": "1.5·10=15",
+            "en": "1.5·10=15"
+          },
+          {
+            "ru": "ŷ=5+15=20",
+            "kk": "ŷ=5+15=20",
+            "en": "ŷ=5+15=20"
+          }
+        ],
+        "check": {
+          "ru": "ŷ(10)−ŷ(0)=15",
+          "kk": "ŷ(10)−ŷ(0)=15",
+          "en": "ŷ(10)−ŷ(0)=15"
+        },
+        "trap": {
+          "ru": "Не обещай ровно 20 баллов: это прогноз.",
+          "kk": "Дәл 20 балл уәде етпе: бұл болжам.",
+          "en": "Do not guarantee exactly 20 points: it is a prediction."
+        },
+        "alternative": {
+          "ru": "Пять двухчасовых шагов дают по 3 балла, плюс 5 начальных.",
+          "kk": "Бес екі сағаттық қадам 3 балдан, оған бастапқы 5 қосылады.",
+          "en": "Five two-hour increments add 3 each, plus the initial 5."
+        },
+        "option_rationales": {
+          "15": {
+            "ru": "15 — только прирост.",
+            "kk": "15 — тек өсім.",
+            "en": "15 is the increase only."
+          },
+          "20": {
+            "ru": "20=5+15",
+            "kk": "20=5+15",
+            "en": "20=5+15"
+          },
+          "25": {
+            "ru": "25≠5+15",
+            "kk": "25≠5+15",
+            "en": "25≠5+15"
+          },
+          "17.5": {
+            "ru": "17.5≠5+15",
+            "kk": "17.5≠5+15",
+            "en": "17.5≠5+15"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для ŷ=4+2.5x найди прогноз при x=8.",
+            "kk": "ŷ=4+2.5x үшін x=8 болжамын тап.",
+            "en": "Predict at x=8 for ŷ=4+2.5x."
+          },
+          "answer": "24",
+          "solution": {
+            "ru": "4+2.5·8=24",
+            "kk": "4+2.5·8=24",
+            "en": "4+2.5·8=24"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Линия модели",
+            "kk": "Модель сызығы",
+            "en": "Model line"
+          },
+          "xMin": 0,
+          "xMax": 12,
+          "yMin": 0,
+          "yMax": 24,
+          "initialX": 10,
+          "curves": [
+            {
+              "label": "y=5+1.5x",
+              "coefficients": [
+                0,
+                1.5,
+                5
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-PSD-05-Q1",
@@ -11339,7 +11810,88 @@
           "kk": "3/4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для равновероятных исходов вероятность равна доле благоприятных исходов.",
+          "kk": "Тең ықтималды нәтижелерде ықтималдық қолайлы нәтиже үлесіне тең.",
+          "en": "For equally likely outcomes, probability is the favorable fraction."
+        },
+        "hint": {
+          "ru": "Сосчитай красные и все секторы.",
+          "kk": "Қызыл және барлық секторды сана.",
+          "en": "Count red and total sectors."
+        },
+        "steps": [
+          {
+            "ru": "n=4",
+            "kk": "n=4",
+            "en": "n=4"
+          },
+          {
+            "ru": "k=1",
+            "kk": "k=1",
+            "en": "k=1"
+          },
+          {
+            "ru": "P=1/4",
+            "kk": "P=1/4",
+            "en": "P=1/4"
+          }
+        ],
+        "check": {
+          "ru": "P(red)+P(not red)=1/4+3/4=1",
+          "kk": "P(red)+P(not red)=1/4+3/4=1",
+          "en": "P(red)+P(not red)=1/4+3/4=1"
+        },
+        "trap": {
+          "ru": "Не дели на число некрасных секторов.",
+          "kk": "Қызыл емес сектор санына бөлме.",
+          "en": "Do not divide by the nonred count."
+        },
+        "alternative": {
+          "ru": "P(red)=1−3/4=1/4",
+          "kk": "P(red)=1−3/4=1/4",
+          "en": "P(red)=1−3/4=1/4"
+        },
+        "option_rationales": {
+          "1/8": {
+            "ru": "1/8 требует восьми равных секторов при одном красном.",
+            "kk": "1/8 бір қызыл болғанда сегіз тең секторды қажет етеді.",
+            "en": "1/8 would require eight equal sectors with one red."
+          },
+          "1/4": {
+            "ru": "1/4",
+            "kk": "1/4",
+            "en": "1/4"
+          },
+          "1/2": {
+            "ru": "1/2 соответствовало бы двум красным.",
+            "kk": "1/2 екі қызылға сәйкес болар еді.",
+            "en": "1/2 would correspond to two red sectors."
+          },
+          "3/4": {
+            "ru": "3/4 — вероятность некрасного.",
+            "kk": "3/4 — қызыл емес ықтималдық.",
+            "en": "3/4 is the nonred probability."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "На круге 8 равных секторов, 3 синих. Найди P(синий).",
+            "kk": "Шеңберде 8 тең сектор, 3 көк. P(көк) тап.",
+            "en": "A spinner has 8 equal sectors, 3 blue. Find P(blue)."
+          },
+          "answer": "3/8",
+          "solution": {
+            "ru": "k/n=3/8",
+            "kk": "k/n=3/8",
+            "en": "k/n=3/8"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-05-Q2",
@@ -11390,7 +11942,88 @@
           "kk": "2/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У честного шестигранного кубика шесть равновероятных исходов.",
+          "kk": "Әділ алты жақты текшеде алты тең ықтималды нәтиже бар.",
+          "en": "A fair six-sided die has six equally likely outcomes."
+        },
+        "hint": {
+          "ru": "Перечисли чётные грани.",
+          "kk": "Жұп жақтарды тіз.",
+          "en": "List even faces."
+        },
+        "steps": [
+          {
+            "ru": "Ω={1,2,3,4,5,6}",
+            "kk": "Ω={1,2,3,4,5,6}",
+            "en": "Ω={1,2,3,4,5,6}"
+          },
+          {
+            "ru": "E={2,4,6}",
+            "kk": "E={2,4,6}",
+            "en": "E={2,4,6}"
+          },
+          {
+            "ru": "P(E)=3/6=1/2",
+            "kk": "P(E)=3/6=1/2",
+            "en": "P(E)=3/6=1/2"
+          }
+        ],
+        "check": {
+          "ru": "P(E)+P(odd)=1",
+          "kk": "P(E)+P(odd)=1",
+          "en": "P(E)+P(odd)=1"
+        },
+        "trap": {
+          "ru": "Не включай 0, такой грани нет.",
+          "kk": "0-ді қоспа, ондай жақ жоқ.",
+          "en": "Do not include zero, which is not a face."
+        },
+        "alternative": {
+          "ru": "Раздели грани на равные группы чётных и нечётных.",
+          "kk": "Жақтарды жұп және тақ тең топтарға бөл.",
+          "en": "Partition faces into equal even and odd groups."
+        },
+        "option_rationales": {
+          "1/6": {
+            "ru": "1/6 — одна грань.",
+            "kk": "1/6 — бір жақ.",
+            "en": "1/6 is one face."
+          },
+          "1/3": {
+            "ru": "1/3 — две грани.",
+            "kk": "1/3 — екі жақ.",
+            "en": "1/3 is two faces."
+          },
+          "1/2": {
+            "ru": "3/6=1/2",
+            "kk": "3/6=1/2",
+            "en": "3/6=1/2"
+          },
+          "2/3": {
+            "ru": "2/3 — четыре грани.",
+            "kk": "2/3 — төрт жақ.",
+            "en": "2/3 is four faces."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вероятность числа больше 4 на честном кубике?",
+            "kk": "Әділ текшеде 4-тен үлкен сан ықтималдығы?",
+            "en": "Probability of rolling greater than 4 on a fair die?"
+          },
+          "answer": "1/3",
+          "solution": {
+            "ru": "{5,6} ⇒ 2/6=1/3",
+            "kk": "{5,6} ⇒ 2/6=1/3",
+            "en": "{5,6} ⇒ 2/6=1/3"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-05-Q3",
@@ -11441,7 +12074,88 @@
           "kk": "2/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вероятность цвета при случайном равномерном выборе шара — его доля среди всех шаров.",
+          "kk": "Шарды біркелкі кездейсоқ таңдауда түс ықтималдығы оның барлық шарлардағы үлесі.",
+          "en": "With uniform random selection, color probability is its fraction of all marbles."
+        },
+        "hint": {
+          "ru": "Сложи обе группы для знаменателя.",
+          "kk": "Бөлім үшін екі топты қос.",
+          "en": "Add both groups for the denominator."
+        },
+        "steps": [
+          {
+            "ru": "B=3",
+            "kk": "B=3",
+            "en": "B=3"
+          },
+          {
+            "ru": "N=3+2=5",
+            "kk": "N=3+2=5",
+            "en": "N=3+2=5"
+          },
+          {
+            "ru": "P(B)=3/5",
+            "kk": "P(B)=3/5",
+            "en": "P(B)=3/5"
+          }
+        ],
+        "check": {
+          "ru": "3/5+2/5=1",
+          "kk": "3/5+2/5=1",
+          "en": "3/5+2/5=1"
+        },
+        "trap": {
+          "ru": "Вероятность не может превышать 1.",
+          "kk": "Ықтималдық 1-ден аспайды.",
+          "en": "Probability cannot exceed 1."
+        },
+        "alternative": {
+          "ru": "Используй дополнение: 1−2/5.",
+          "kk": "Толықтауышты қолдан: 1−2/5.",
+          "en": "Use the complement: 1−2/5."
+        },
+        "option_rationales": {
+          "2/5": {
+            "ru": "2/5 — красные.",
+            "kk": "2/5 — қызылдар.",
+            "en": "2/5 is red."
+          },
+          "3/5": {
+            "ru": "3/5 — синие.",
+            "kk": "3/5 — көктер.",
+            "en": "3/5 is blue."
+          },
+          "3/2": {
+            "ru": "3/2>1",
+            "kk": "3/2>1",
+            "en": "3/2>1"
+          },
+          "2/3": {
+            "ru": "2/3 сравнивает группы, а не часть с целым.",
+            "kk": "2/3 топтарды салыстырады, бөлікті бүтінмен емес.",
+            "en": "2/3 compares groups, not part to whole."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В мешке 7 зелёных и 3 белых шара. Найди P(белый).",
+            "kk": "Қапта 7 жасыл және 3 ақ шар. P(ақ) тап.",
+            "en": "A bag has 7 green and 3 white marbles. Find P(white)."
+          },
+          "answer": "3/10",
+          "solution": {
+            "ru": "3/(7+3)=3/10",
+            "kk": "3/(7+3)=3/10",
+            "en": "3/(7+3)=3/10"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-05-Q4",
@@ -11492,7 +12206,88 @@
           "kk": "5/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Условная вероятность P(A|B) ограничивает знаменатель исходами, удовлетворяющими условию B.",
+          "kk": "P(A|B) шартты ықтималдығы бөлімді B шартына сай нәтижелермен шектейді.",
+          "en": "Conditional probability P(A|B) restricts the denominator to outcomes satisfying B."
+        },
+        "hint": {
+          "ru": "Выбирают только среди пяти спортсменов.",
+          "kk": "Тек бес спортшы арасынан таңдайды.",
+          "en": "Selection is restricted to five sports players."
+        },
+        "steps": [
+          {
+            "ru": "n(S)=5",
+            "kk": "n(S)=5",
+            "en": "n(S)=5"
+          },
+          {
+            "ru": "n(G∩S)=3",
+            "kk": "n(G∩S)=3",
+            "en": "n(G∩S)=3"
+          },
+          {
+            "ru": "P(G|S)=3/5",
+            "kk": "P(G|S)=3/5",
+            "en": "P(G|S)=3/5"
+          }
+        ],
+        "check": {
+          "ru": "3/5+2/5=1",
+          "kk": "3/5+2/5=1",
+          "en": "3/5+2/5=1"
+        },
+        "trap": {
+          "ru": "Трое в очках уже входят в пятёрку.",
+          "kk": "Көзілдірікті үшеу бесеудің ішінде.",
+          "en": "The three with glasses are already included in the five."
+        },
+        "alternative": {
+          "ru": "Отметь три значка очков среди пяти спортсменов.",
+          "kk": "Бес спортшы арасында үш көзілдірік белгісін қой.",
+          "en": "Mark three glasses symbols among five players."
+        },
+        "option_rationales": {
+          "3/8": {
+            "ru": "8 не является размером условной группы.",
+            "kk": "8 шартты топ көлемі емес.",
+            "en": "8 is not the conditional group size."
+          },
+          "3/5": {
+            "ru": "3/5",
+            "kk": "3/5",
+            "en": "3/5"
+          },
+          "5/8": {
+            "ru": "5/8 не использует нужную группу.",
+            "kk": "5/8 қажетті топты қолданбайды.",
+            "en": "5/8 uses the wrong group."
+          },
+          "5/3": {
+            "ru": "5/3>1",
+            "kk": "5/3>1",
+            "en": "5/3>1"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из 12 участников кружка 7 изучают Python. Выбирают участника кружка случайно. Найди вероятность Python.",
+            "kk": "Үйірменің 12 қатысушысының 7-еуі Python оқиды. Қатысушыны кездейсоқ таңдағанда Python ықтималдығын тап.",
+            "en": "Of 12 club members, 7 study Python. A club member is chosen randomly. Probability of studying Python?"
+          },
+          "answer": "7/12",
+          "solution": {
+            "ru": "7/12",
+            "kk": "7/12",
+            "en": "7/12"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-05-Q5",
@@ -11543,7 +12338,88 @@
           "kk": "3/4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для независимых событий вероятность совместного наступления равна произведению вероятностей.",
+          "kk": "Тәуелсіз оқиғалардың бірге орындалу ықтималдығы олардың ықтималдықтарының көбейтіндісіне тең.",
+          "en": "For independent events, joint probability is the product of probabilities."
+        },
+        "hint": {
+          "ru": "Нужны орлы в обоих бросках.",
+          "kk": "Екі лақтыруда да елтаңба жағы керек.",
+          "en": "Both tosses must be heads."
+        },
+        "steps": [
+          {
+            "ru": "P(H₁)=1/2",
+            "kk": "P(H₁)=1/2",
+            "en": "P(H₁)=1/2"
+          },
+          {
+            "ru": "P(H₂)=1/2",
+            "kk": "P(H₂)=1/2",
+            "en": "P(H₂)=1/2"
+          },
+          {
+            "ru": "P(H₁∩H₂)=1/4",
+            "kk": "P(H₁∩H₂)=1/4",
+            "en": "P(H₁∩H₂)=1/4"
+          }
+        ],
+        "check": {
+          "ru": "Ω={HH,HT,TH,TT}; P(HH)=1/4",
+          "kk": "Ω={HH,HT,TH,TT}; P(HH)=1/4",
+          "en": "Ω={HH,HT,TH,TT}; P(HH)=1/4"
+        },
+        "trap": {
+          "ru": "Не складывай вероятности: нужно совместное событие.",
+          "kk": "Ықтималдықтарды қоспа: бірлескен оқиға керек.",
+          "en": "Do not add probabilities: a joint event is required."
+        },
+        "alternative": {
+          "ru": "Перечисли четыре равновероятных последовательности HH,HT,TH,TT.",
+          "kk": "Төрт тең ықтималды HH,HT,TH,TT тізбегін жаз.",
+          "en": "Enumerate the four equally likely sequences."
+        },
+        "option_rationales": {
+          "1/2": {
+            "ru": "1/2 — орёл в одном заданном броске.",
+            "kk": "1/2 — бір берілген лақтыруда елтаңба.",
+            "en": "1/2 is a head on one specified toss."
+          },
+          "1/3": {
+            "ru": "Четыре равных исхода, не три.",
+            "kk": "Үш емес, төрт тең нәтиже.",
+            "en": "Four equal outcomes, not three."
+          },
+          "1/4": {
+            "ru": "1/4",
+            "kk": "1/4",
+            "en": "1/4"
+          },
+          "3/4": {
+            "ru": "3/4 — хотя бы один орёл.",
+            "kk": "3/4 — кемінде бір елтаңба.",
+            "en": "3/4 is at least one head."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Три независимых броска честной монеты. Вероятность трёх орлов?",
+            "kk": "Әділ тиынды үш тәуелсіз лақтыру. Үш елтаңба ықтималдығы?",
+            "en": "Three independent fair coin tosses. Probability of three heads?"
+          },
+          "answer": "1/8",
+          "solution": {
+            "ru": "(1/2)³=1/8",
+            "kk": "(1/2)³=1/8",
+            "en": "(1/2)³=1/8"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-06-Q1",

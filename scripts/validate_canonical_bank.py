@@ -958,7 +958,7 @@ def main():
         if bank_id == "dm":
             r83a = {f"D1-ADV-{topic:02d}-Q{n}" for topic in (1, 2) for n in range(1, 6)}
             require(r83a <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3A advanced-expression and quadratic EXTRA regression")
-            require(sum(q.get("pedagogy") is not None for q in qs) >= 81, "R8.3D1 diagnostic EXTRA floor")
+            require(sum(q.get("pedagogy") is not None for q in qs) >= 91, "R8.3D2 diagnostic EXTRA floor")
             r83b1 = {f"D1-ADV-{topic:02d}-Q{n}" for topic in (3, 4, 5) for n in range(1, 6)}
             require(r83b1 <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3B1 polynomial/exponential/rational EXTRA regression")
             advanced = [q for q in qs if q["id"].startswith("D1-ADV-")]
@@ -967,6 +967,8 @@ def main():
             require(len(algebra) == 20 and all(q.get("pedagogy") for q in algebra), "R8.3C Algebra diagnostic EXTRA closure")
             r83d1 = {f"D1-PSD-{topic:02d}-Q{n}" for topic in (1, 2, 3) for n in range(1, 6)}
             require(r83d1 <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3D1 ratio, percent and statistics EXTRA regression")
+            r83d2 = {f"D1-PSD-{topic:02d}-Q{n}" for topic in (4, 5) for n in range(1, 6)}
+            require(r83d2 <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3D2 model and probability EXTRA regression")
         if bank_id == "fm":
             require(all(q.get("pedagogy") is not None for q in qs), "Foundation EXTRA regression")
             verify_foundation(qs)
@@ -994,9 +996,9 @@ def main():
     require(len(ids) >= 1149, "inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
-    require(metrics["extra"] >= 232, "EXTRA coverage regression")
+    require(metrics["extra"] >= 242, "EXTRA coverage regression")
     require(metrics["trace"] >= 14, "trace coverage regression")
-    require(metrics["graph"] >= 20, "graph coverage regression")
+    require(metrics["graph"] >= 23, "graph coverage regression")
     require(metrics["triangle"] >= 1, "triangle coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
     print("NOT COVERED: independent correctness, translation quality, near duplicates, mastery or official SAT score.")

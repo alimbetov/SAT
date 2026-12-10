@@ -87,3 +87,5 @@ R8.3B2: 19 further diagnostic lessons (radicals, absolute value, nonlinear funct
 R8.3C: 20 Algebra Diagnostic items (ALG-02–05) migrated with individual EXTRA, 80 distractor rationales and five interactive line/system graph models. Algebra Diagnostic 25/25 including five pilot. Math Diagnostic 71/125, global EXTRA 217/1,149. Candidate; CI and independent review pending.
 
 R8.3D1: 15 D1 PSD lessons (ratio/rate/unit conversion, percentages, one-variable statistics) migrated to individualized trilingual EXTRA; Math Diagnostic 86/125 including pilot; global EXTRA 232/1,149. Candidate, successor CI and independent review pending.
+
+R8.3D2: 10 additional diagnostic EXTRA (two-variable models and probability), 3 interactive linear graphs. PSD 25/35; Math Diagnostic 96/125 including pilot; global EXTRA 242/1,149. Candidate pending CI and independent review.
