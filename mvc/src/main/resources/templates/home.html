@@ -41,4 +41,10 @@
 </details>
 <details id="allTopics"><summary><span th:text="${lang == 'kk' ? 'Барлық оқу тақырыптары' : lang == 'en' ? 'All learning topics' : 'Все учебные темы'}"></span> · <span th:text="${total}"></span></summary><div class="grid"><a class="tile" th:each="b : ${banks}" th:href="@{/learn/{bank}/1(bank=${b.id()},lang=${lang})}"><strong th:text="${b.title()}"></strong><span th:text="${b.count()}"></span></a></div></details>
 <p class="notice"><span th:text="${lang == 'kk' ? 'Барлық әрекет:' : lang == 'en' ? 'Total attempts:' : 'Всего попыток:'}"></span> <span id="attemptCount" th:text="${summary.attempts()}"></span></p>
+<section id="satResources" class="panel" aria-labelledby="satResourcesTitle">
+<h2 id="satResourcesTitle" th:text="${lang == 'kk' ? 'Қосымша SAT ресурстары' : lang == 'en' ? 'Additional SAT resources' : 'Дополнительные ресурсы SAT'}"></h2>
+<div class="grid">
+<a id="khanAcademyLink" class="tile" href="https://www.khanacademy.org/test-prep" target="_blank" rel="noopener noreferrer"><strong>Khan Academy ↗</strong><span th:text="${lang == 'kk' ? 'Қосымша оқу және SAT тапсырмаларымен жаттығу' : lang == 'en' ? 'Additional learning and SAT practice' : 'Дополнительное обучение и практика SAT'}"></span></a>
+<a id="bluebookLink" class="tile" href="https://satsuite.collegeboard.org/practice/bluebook" target="_blank" rel="noopener noreferrer"><strong>College Board Bluebook ↗</strong><span th:text="${lang == 'kk' ? 'Емтиханға дайындық деңгейін ресми сынақтармен тәуелсіз бағалау' : lang == 'en' ? 'Independent readiness check using official practice tests' : 'Независимое измерение экзаменационной готовности на официальных пробных тестах'}"></span></a>
+</div></section>
 </main></body></html>
