@@ -10468,7 +10468,66 @@
         "ru": "Какова степень 4x^5−2x²+7?",
         "kk": "4x^5−2x²+7 көпмүшесінің дәрежесі қандай?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Степень ненулевого многочлена — наибольший показатель с ненулевым коэффициентом; степени произведения складываются.",
+          "kk": "Нөл емес көпмүшенің дәрежесі — коэффициенті нөл емес ең үлкен көрсеткіш; көбейтінді дәрежелері қосылады.",
+          "en": "The degree of a nonzero polynomial is the largest exponent with nonzero coefficient; degrees add under multiplication."
+        },
+        "hint": {
+          "ru": "Найди старшие ненулевые члены.",
+          "kk": "Ең жоғары дәрежелі нөл емес мүшелерді тап.",
+          "en": "Identify the leading nonzero terms."
+        },
+        "steps": [
+          {
+            "ru": "4x⁵−2x²+7",
+            "kk": "4x⁵−2x²+7",
+            "en": "4x⁵−2x²+7"
+          },
+          {
+            "ru": "5>2>0",
+            "kk": "5>2>0",
+            "en": "5>2>0"
+          },
+          {
+            "ru": "deg f=5",
+            "kk": "deg f=5",
+            "en": "deg f=5"
+          }
+        ],
+        "check": {
+          "ru": "4≠0",
+          "kk": "4≠0",
+          "en": "4≠0"
+        },
+        "trap": {
+          "ru": "Не путай степень и коэффициент старшего члена.",
+          "kk": "Дәрежені бас коэффициентпен шатастырма.",
+          "en": "Do not confuse degree with leading coefficient."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди степень многочлена: 7x⁸−3x⁴+x",
+            "kk": "Көпмүшенің дәрежесін тап: 7x⁸−3x⁴+x",
+            "en": "Find the polynomial degree: 7x⁸−3x⁴+x"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "8>4>1",
+            "kk": "8>4>1",
+            "en": "8>4>1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-02",
@@ -10491,7 +10550,66 @@
         "ru": "Найдите старший коэффициент −3x^4+x−8.",
         "kk": "−3x^4+x−8 көпмүшесінің бас коэффициентін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Старший коэффициент — множитель при члене наибольшей степени.",
+          "kk": "Бас коэффициент — ең жоғары дәрежелі мүшенің көбейткіші.",
+          "en": "The leading coefficient multiplies the highest-degree term."
+        },
+        "hint": {
+          "ru": "Сначала найди член наибольшей степени, затем его множитель.",
+          "kk": "Алдымен ең жоғары дәрежелі мүшені, кейін оның көбейткішін тап.",
+          "en": "Find the highest-degree term, then its multiplier."
+        },
+        "steps": [
+          {
+            "ru": "−3x⁴+x−8",
+            "kk": "−3x⁴+x−8",
+            "en": "−3x⁴+x−8"
+          },
+          {
+            "ru": "deg f=4",
+            "kk": "deg f=4",
+            "en": "deg f=4"
+          },
+          {
+            "ru": "−3x⁴ ⇒ −3",
+            "kk": "−3x⁴ ⇒ −3",
+            "en": "−3x⁴ ⇒ −3"
+          }
+        ],
+        "check": {
+          "ru": "−3≠0",
+          "kk": "−3≠0",
+          "en": "−3≠0"
+        },
+        "trap": {
+          "ru": "Свободный член и показатель степени не являются старшим коэффициентом.",
+          "kk": "Бос мүше мен дәреже көрсеткіші бас коэффициент емес.",
+          "en": "The constant and exponent are not the leading coefficient."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди старший коэффициент: −8x⁶+2x⁴−3",
+            "kk": "Бас коэффициентті тап: −8x⁶+2x⁴−3",
+            "en": "Find the leading coefficient: −8x⁶+2x⁴−3"
+          },
+          "answer": "-8",
+          "solution": {
+            "ru": "−8x⁶",
+            "kk": "−8x⁶",
+            "en": "−8x⁶"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-03",
@@ -10514,7 +10632,66 @@
         "ru": "Если (x−3) — множитель f(x), найдите f(3).",
         "kk": "(x−3) f(x) көбейткіші болса, f(3) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема о множителе: (x−r) делит многочлен f тогда и только тогда, когда f(r)=0.",
+          "kk": "Көбейткіш теоремасы: (x−r) f көпмүшесін f(r)=0 болғанда ғана бөледі.",
+          "en": "Factor theorem: (x−r) divides polynomial f exactly when f(r)=0."
+        },
+        "hint": {
+          "ru": "Подставь число, которое обращает предполагаемый множитель в нуль.",
+          "kk": "Болжамды көбейткішті нөлге айналдыратын санды қой.",
+          "en": "Substitute the number that makes the proposed factor zero."
+        },
+        "steps": [
+          {
+            "ru": "f(x)=(x−3)q(x)",
+            "kk": "f(x)=(x−3)q(x)",
+            "en": "f(x)=(x−3)q(x)"
+          },
+          {
+            "ru": "f(3)=(3−3)q(3)",
+            "kk": "f(3)=(3−3)q(3)",
+            "en": "f(3)=(3−3)q(3)"
+          },
+          {
+            "ru": "f(3)=0",
+            "kk": "f(3)=0",
+            "en": "f(3)=0"
+          }
+        ],
+        "check": {
+          "ru": "0·q(3)=0",
+          "kk": "0·q(3)=0",
+          "en": "0·q(3)=0"
+        },
+        "trap": {
+          "ru": "Корню −r соответствует x+r, а не x−r.",
+          "kk": "−r түбіріне x−r емес, x+r сәйкес.",
+          "en": "Root −r corresponds to x+r, not x−r."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: f(−5), f(x)=(x+5)(x²+2)",
+            "kk": "Көрсетілген мәнді есепте: f(−5), f(x)=(x+5)(x²+2)",
+            "en": "Calculate the indicated value: f(−5), f(x)=(x+5)(x²+2)"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "0·27=0",
+            "kk": "0·27=0",
+            "en": "0·27=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-04",
@@ -10566,7 +10743,88 @@
           "kk": "x-12"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема о множителе: (x−r) делит многочлен f тогда и только тогда, когда f(r)=0.",
+          "kk": "Көбейткіш теоремасы: (x−r) f көпмүшесін f(r)=0 болғанда ғана бөледі.",
+          "en": "Factor theorem: (x−r) divides polynomial f exactly when f(r)=0."
+        },
+        "hint": {
+          "ru": "Подставь число, которое обращает предполагаемый множитель в нуль.",
+          "kk": "Болжамды көбейткішті нөлге айналдыратын санды қой.",
+          "en": "Substitute the number that makes the proposed factor zero."
+        },
+        "steps": [
+          {
+            "ru": "x²−7x+12",
+            "kk": "x²−7x+12",
+            "en": "x²−7x+12"
+          },
+          {
+            "ru": "−3−4=−7; (−3)(−4)=12",
+            "kk": "−3−4=−7; (−3)(−4)=12",
+            "en": "−3−4=−7; (−3)(−4)=12"
+          },
+          {
+            "ru": "(x−3)(x−4)",
+            "kk": "(x−3)(x−4)",
+            "en": "(x−3)(x−4)"
+          }
+        ],
+        "check": {
+          "ru": "f(3)=9−21+12=0",
+          "kk": "f(3)=9−21+12=0",
+          "en": "f(3)=9−21+12=0"
+        },
+        "trap": {
+          "ru": "Корню −r соответствует x+r, а не x−r.",
+          "kk": "−r түбіріне x−r емес, x+r сәйкес.",
+          "en": "Root −r corresponds to x+r, not x−r."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Является ли указанный множитель делителем? Введи 1 (да) или 0 (нет): x+2; f(x)=x²−x−6",
+            "kk": "Көрсетілген көбейткіш бөлгіш пе? 1 (иә) немесе 0 (жоқ) енгіз: x+2; f(x)=x²−x−6",
+            "en": "Is the indicated factor a divisor? Enter 1 (yes) or 0 (no): x+2; f(x)=x²−x−6"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "f(−2)=4+2−6=0",
+            "kk": "f(−2)=4+2−6=0",
+            "en": "f(−2)=4+2−6=0"
+          }
+        },
+        "option_rationales": {
+          "x+3": {
+            "ru": "f(−3)=9+21+12=42",
+            "kk": "f(−3)=9+21+12=42",
+            "en": "f(−3)=9+21+12=42"
+          },
+          "x-3": {
+            "ru": "f(3)=0",
+            "kk": "f(3)=0",
+            "en": "f(3)=0"
+          },
+          "x+4": {
+            "ru": "f(−4)=16+28+12=56",
+            "kk": "f(−4)=16+28+12=56",
+            "en": "f(−4)=16+28+12=56"
+          },
+          "x-12": {
+            "ru": "f(12)=144−84+12=72",
+            "kk": "f(12)=144−84+12=72",
+            "en": "f(12)=144−84+12=72"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-05",
@@ -10589,7 +10847,66 @@
         "ru": "Для f(x)=x³−2x+5 найдите остаток от деления на (x−2).",
         "kk": "f(x)=x³−2x+5 көпмүшесін (x−2)-ге бөлгендегі қалдықты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема об остатке: f(x)=(x−r)q(x)+R, поэтому R=f(r).",
+          "kk": "Қалдық теоремасы: f(x)=(x−r)q(x)+R, сондықтан R=f(r).",
+          "en": "Remainder theorem: f(x)=(x−r)q(x)+R, hence R=f(r)."
+        },
+        "hint": {
+          "ru": "Какое значение x обнуляет делитель?",
+          "kk": "Қандай x бөлгішті нөлге айналдырады?",
+          "en": "Which x makes the divisor zero?"
+        },
+        "steps": [
+          {
+            "ru": "f(x)=x³−2x+5",
+            "kk": "f(x)=x³−2x+5",
+            "en": "f(x)=x³−2x+5"
+          },
+          {
+            "ru": "f(2)=8−4+5",
+            "kk": "f(2)=8−4+5",
+            "en": "f(2)=8−4+5"
+          },
+          {
+            "ru": "R=9",
+            "kk": "R=9",
+            "en": "R=9"
+          }
+        ],
+        "check": {
+          "ru": "f(x)=(x−2)(x²+2x+2)+9",
+          "kk": "f(x)=(x−2)(x²+2x+2)+9",
+          "en": "f(x)=(x−2)(x²+2x+2)+9"
+        },
+        "trap": {
+          "ru": "Остаток не равен частному и не обязательно равен нулю.",
+          "kk": "Қалдық бөліндіге тең емес және нөл болуы міндетті емес.",
+          "en": "The remainder is not the quotient and need not be zero."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди остаток при делении x³+3x−1 на x−3.",
+            "kk": "x³+3x−1 көпмүшесін x−3 өрнегіне бөлгендегі қалдықты тап.",
+            "en": "Find the remainder when x³+3x−1 is divided by x−3."
+          },
+          "answer": "35",
+          "solution": {
+            "ru": "27+9−1=35",
+            "kk": "27+9−1=35",
+            "en": "27+9−1=35"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-06",
@@ -10641,7 +10958,88 @@
           "kk": "x²-4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема о множителе: (x−r) делит многочлен f тогда и только тогда, когда f(r)=0.",
+          "kk": "Көбейткіш теоремасы: (x−r) f көпмүшесін f(r)=0 болғанда ғана бөледі.",
+          "en": "Factor theorem: (x−r) divides polynomial f exactly when f(r)=0."
+        },
+        "hint": {
+          "ru": "Подставь число, которое обращает предполагаемый множитель в нуль.",
+          "kk": "Болжамды көбейткішті нөлге айналдыратын санды қой.",
+          "en": "Substitute the number that makes the proposed factor zero."
+        },
+        "steps": [
+          {
+            "ru": "r=−4",
+            "kk": "r=−4",
+            "en": "r=−4"
+          },
+          {
+            "ru": "x−r=x−(−4)",
+            "kk": "x−r=x−(−4)",
+            "en": "x−r=x−(−4)"
+          },
+          {
+            "ru": "x+4",
+            "kk": "x+4",
+            "en": "x+4"
+          }
+        ],
+        "check": {
+          "ru": "−4+4=0",
+          "kk": "−4+4=0",
+          "en": "−4+4=0"
+        },
+        "trap": {
+          "ru": "Корню −r соответствует x+r, а не x−r.",
+          "kk": "−r түбіріне x−r емес, x+r сәйкес.",
+          "en": "Root −r corresponds to x+r, not x−r."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: f(−7), f(x)=(x+7)(x−2)",
+            "kk": "Көрсетілген мәнді есепте: f(−7), f(x)=(x+7)(x−2)",
+            "en": "Calculate the indicated value: f(−7), f(x)=(x+7)(x−2)"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "0·(−9)=0",
+            "kk": "0·(−9)=0",
+            "en": "0·(−9)=0"
+          }
+        },
+        "option_rationales": {
+          "x-4": {
+            "ru": "−4−4=−8",
+            "kk": "−4−4=−8",
+            "en": "−4−4=−8"
+          },
+          "x+4": {
+            "ru": "−4+4=0",
+            "kk": "−4+4=0",
+            "en": "−4+4=0"
+          },
+          "4x+1": {
+            "ru": "4(−4)+1=−15",
+            "kk": "4(−4)+1=−15",
+            "en": "4(−4)+1=−15"
+          },
+          "x²-4": {
+            "ru": "(−4)²−4=12",
+            "kk": "(−4)²−4=12",
+            "en": "(−4)²−4=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-07",
@@ -10664,7 +11062,66 @@
         "ru": "В (x+2)(x+5)=x²+kx+10 найдите k.",
         "kk": "(x+2)(x+5)=x²+kx+10 теңдігінде k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Раскрытие произведения и сбор одинаковых степеней дают коэффициенты многочлена.",
+          "kk": "Көбейтіндіні ашу және бірдей дәрежелерді жинау көпмүше коэффициенттерін береді.",
+          "en": "Expansion and collecting equal powers gives polynomial coefficients."
+        },
+        "hint": {
+          "ru": "Выпиши все произведения, которые дают нужную степень.",
+          "kk": "Қажетті дәрежені беретін барлық көбейтіндіні жаз.",
+          "en": "List every product that contributes to the required power."
+        },
+        "steps": [
+          {
+            "ru": "(x+2)(x+5)",
+            "kk": "(x+2)(x+5)",
+            "en": "(x+2)(x+5)"
+          },
+          {
+            "ru": "x²+5x+2x+10",
+            "kk": "x²+5x+2x+10",
+            "en": "x²+5x+2x+10"
+          },
+          {
+            "ru": "k=7",
+            "kk": "k=7",
+            "en": "k=7"
+          }
+        ],
+        "check": {
+          "ru": "x=1 ⇒ 18=1+7+10",
+          "kk": "x=1 ⇒ 18=1+7+10",
+          "en": "x=1 ⇒ 18=1+7+10"
+        },
+        "trap": {
+          "ru": "Не пропускай перекрёстные произведения.",
+          "kk": "Айқас көбейтінділерді ұмытпа.",
+          "en": "Do not omit cross products."
+        },
+        "alternative": {
+          "ru": "Вычисли значения в характерных точках и сравни их с формулой.",
+          "kk": "Ерекше нүктелердегі мәндерді есептеп, формуламен салыстыр.",
+          "en": "Evaluate key points and compare them with the formula."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: (x+3)(x+8)=x²+kx+24",
+            "kk": "k-ны тап: (x+3)(x+8)=x²+kx+24",
+            "en": "Find k: (x+3)(x+8)=x²+kx+24"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "k=3+8",
+            "kk": "k=3+8",
+            "en": "k=3+8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-08",
@@ -10716,7 +11173,88 @@
           "kk": "Ешқайсысы"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема о множителе: (x−r) делит многочлен f тогда и только тогда, когда f(r)=0.",
+          "kk": "Көбейткіш теоремасы: (x−r) f көпмүшесін f(r)=0 болғанда ғана бөледі.",
+          "en": "Factor theorem: (x−r) divides polynomial f exactly when f(r)=0."
+        },
+        "hint": {
+          "ru": "Подставь число, которое обращает предполагаемый множитель в нуль.",
+          "kk": "Болжамды көбейткішті нөлге айналдыратын санды қой.",
+          "en": "Substitute the number that makes the proposed factor zero."
+        },
+        "steps": [
+          {
+            "ru": "x³−4x²−x+4",
+            "kk": "x³−4x²−x+4",
+            "en": "x³−4x²−x+4"
+          },
+          {
+            "ru": "x²(x−4)−(x−4)",
+            "kk": "x²(x−4)−(x−4)",
+            "en": "x²(x−4)−(x−4)"
+          },
+          {
+            "ru": "(x−4)(x−1)(x+1)",
+            "kk": "(x−4)(x−1)(x+1)",
+            "en": "(x−4)(x−1)(x+1)"
+          }
+        ],
+        "check": {
+          "ru": "f(4)=64−64−4+4=0",
+          "kk": "f(4)=64−64−4+4=0",
+          "en": "f(4)=64−64−4+4=0"
+        },
+        "trap": {
+          "ru": "Корню −r соответствует x+r, а не x−r.",
+          "kk": "−r түбіріне x−r емес, x+r сәйкес.",
+          "en": "Root −r corresponds to x+r, not x−r."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Является ли указанный множитель делителем? Введи 1 (да) или 0 (нет): x−5; f(x)=x³−5x²−2x+10",
+            "kk": "Көрсетілген көбейткіш бөлгіш пе? 1 (иә) немесе 0 (жоқ) енгіз: x−5; f(x)=x³−5x²−2x+10",
+            "en": "Is the indicated factor a divisor? Enter 1 (yes) or 0 (no): x−5; f(x)=x³−5x²−2x+10"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "f(5)=125−125−10+10=0",
+            "kk": "f(5)=125−125−10+10=0",
+            "en": "f(5)=125−125−10+10=0"
+          }
+        },
+        "option_rationales": {
+          "x-4": {
+            "ru": "f(4)=0",
+            "kk": "f(4)=0",
+            "en": "f(4)=0"
+          },
+          "x-2": {
+            "ru": "f(2)=8−16−2+4=−6",
+            "kk": "f(2)=8−16−2+4=−6",
+            "en": "f(2)=8−16−2+4=−6"
+          },
+          "x+4": {
+            "ru": "f(−4)=−64−64+4+4=−120",
+            "kk": "f(−4)=−64−64+4+4=−120",
+            "en": "f(−4)=−64−64+4+4=−120"
+          },
+          "none": {
+            "ru": "Разложение содержит три линейных множителя.",
+            "kk": "Жіктеуде үш сызықтық көбейткіш бар.",
+            "en": "The factorization contains three linear factors."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-09",
@@ -10739,7 +11277,66 @@
         "ru": "Какова степень x²·x³?",
         "kk": "x²·x³ көпмүшесінің дәрежесі қандай?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Степень ненулевого многочлена — наибольший показатель с ненулевым коэффициентом; степени произведения складываются.",
+          "kk": "Нөл емес көпмүшенің дәрежесі — коэффициенті нөл емес ең үлкен көрсеткіш; көбейтінді дәрежелері қосылады.",
+          "en": "The degree of a nonzero polynomial is the largest exponent with nonzero coefficient; degrees add under multiplication."
+        },
+        "hint": {
+          "ru": "Найди старшие ненулевые члены.",
+          "kk": "Ең жоғары дәрежелі нөл емес мүшелерді тап.",
+          "en": "Identify the leading nonzero terms."
+        },
+        "steps": [
+          {
+            "ru": "x²·x³",
+            "kk": "x²·x³",
+            "en": "x²·x³"
+          },
+          {
+            "ru": "x^(2+3)=x⁵",
+            "kk": "x^(2+3)=x⁵",
+            "en": "x^(2+3)=x⁵"
+          },
+          {
+            "ru": "deg=5",
+            "kk": "deg=5",
+            "en": "deg=5"
+          }
+        ],
+        "check": {
+          "ru": "1·1≠0",
+          "kk": "1·1≠0",
+          "en": "1·1≠0"
+        },
+        "trap": {
+          "ru": "Не путай степень и коэффициент старшего члена.",
+          "kk": "Дәрежені бас коэффициентпен шатастырма.",
+          "en": "Do not confuse degree with leading coefficient."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди степень многочлена: (2x⁴+1)(3x⁵−x)",
+            "kk": "Көпмүшенің дәрежесін тап: (2x⁴+1)(3x⁵−x)",
+            "en": "Find the polynomial degree: (2x⁴+1)(3x⁵−x)"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "2x⁴·3x⁵=6x⁹",
+            "kk": "2x⁴·3x⁵=6x⁹",
+            "en": "2x⁴·3x⁵=6x⁹"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-10",
@@ -10762,7 +11359,66 @@
         "ru": "Для f(x)=x³−6x²+11x−6 найдите f(4).",
         "kk": "f(x)=x³−6x²+11x−6 үшін f(4) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Чтобы вычислить f(r), подставь r во все члены и соблюдай порядок действий.",
+          "kk": "f(r) есептеу үшін барлық мүшеге r қойып, амалдар ретін сақта.",
+          "en": "Evaluate f(r) by substituting r into every term and respecting operation order."
+        },
+        "hint": {
+          "ru": "Вычисли каждую степень отдельно.",
+          "kk": "Әр дәрежені бөлек есепте.",
+          "en": "Calculate each power separately."
+        },
+        "steps": [
+          {
+            "ru": "f(4)=4³−6·4²+11·4−6",
+            "kk": "f(4)=4³−6·4²+11·4−6",
+            "en": "f(4)=4³−6·4²+11·4−6"
+          },
+          {
+            "ru": "64−96+44−6",
+            "kk": "64−96+44−6",
+            "en": "64−96+44−6"
+          },
+          {
+            "ru": "6",
+            "kk": "6",
+            "en": "6"
+          }
+        ],
+        "check": {
+          "ru": "(4−1)(4−2)(4−3)=6",
+          "kk": "(4−1)(4−2)(4−3)=6",
+          "en": "(4−1)(4−2)(4−3)=6"
+        },
+        "trap": {
+          "ru": "Не теряй знаки коэффициентов при подстановке.",
+          "kk": "Орнына қойғанда коэффициент таңбаларын жоғалтпа.",
+          "en": "Keep coefficient signs during substitution."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: f(3), f(x)=x³−4x²+2x+1",
+            "kk": "Көрсетілген мәнді есепте: f(3), f(x)=x³−4x²+2x+1",
+            "en": "Calculate the indicated value: f(3), f(x)=x³−4x²+2x+1"
+          },
+          "answer": "-2",
+          "solution": {
+            "ru": "27−36+6+1=−2",
+            "kk": "27−36+6+1=−2",
+            "en": "27−36+6+1=−2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-01",
@@ -10814,7 +11470,88 @@
           "kk": "Туынды алу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема о множителе: (x−r) делит многочлен f тогда и только тогда, когда f(r)=0.",
+          "kk": "Көбейткіш теоремасы: (x−r) f көпмүшесін f(r)=0 болғанда ғана бөледі.",
+          "en": "Factor theorem: (x−r) divides polynomial f exactly when f(r)=0."
+        },
+        "hint": {
+          "ru": "Подставь число, которое обращает предполагаемый множитель в нуль.",
+          "kk": "Болжамды көбейткішті нөлге айналдыратын санды қой.",
+          "en": "Substitute the number that makes the proposed factor zero."
+        },
+        "steps": [
+          {
+            "ru": "x−2=0 ⇒ x=2",
+            "kk": "x−2=0 ⇒ x=2",
+            "en": "x−2=0 ⇒ x=2"
+          },
+          {
+            "ru": "R=f(2)",
+            "kk": "R=f(2)",
+            "en": "R=f(2)"
+          },
+          {
+            "ru": "R=0 ⇔ (x−2)|f(x)",
+            "kk": "R=0 ⇔ (x−2)|f(x)",
+            "en": "R=0 ⇔ (x−2)|f(x)"
+          }
+        ],
+        "check": {
+          "ru": "Ненулевой остаток исключает делимость.",
+          "kk": "Нөл емес қалдық бөлінгіштікті жоққа шығарады.",
+          "en": "A nonzero remainder rules out divisibility."
+        },
+        "trap": {
+          "ru": "Корню −r соответствует x+r, а не x−r.",
+          "kk": "−r түбіріне x−r емес, x+r сәйкес.",
+          "en": "Root −r corresponds to x+r, not x−r."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Является ли указанный множитель делителем? Введи 1 (да) или 0 (нет): x−4; f(x)=x²−5x+4",
+            "kk": "Көрсетілген көбейткіш бөлгіш пе? 1 (иә) немесе 0 (жоқ) енгіз: x−4; f(x)=x²−5x+4",
+            "en": "Is the indicated factor a divisor? Enter 1 (yes) or 0 (no): x−4; f(x)=x²−5x+4"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "f(4)=16−20+4=0",
+            "kk": "f(4)=16−20+4=0",
+            "en": "f(4)=16−20+4=0"
+          }
+        },
+        "option_rationales": {
+          "expand everything": {
+            "ru": "Раскрытие не нужно, если можно вычислить значение.",
+            "kk": "Мәнді есептеуге болса, ашу қажет емес.",
+            "en": "Expansion is unnecessary if evaluation works."
+          },
+          "compute f(2)": {
+            "ru": "f(2)=0 ⇔ x−2",
+            "kk": "f(2)=0 ⇔ x−2",
+            "en": "f(2)=0 ⇔ x−2"
+          },
+          "graph y=x": {
+            "ru": "График y=x не является графиком f.",
+            "kk": "y=x графигі f графигі емес.",
+            "en": "The graph y=x is not f."
+          },
+          "differentiate": {
+            "ru": "Производная не проверяет делимость.",
+            "kk": "Туынды бөлінгіштікті тексермейді.",
+            "en": "A derivative does not test divisibility."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-02",
@@ -10837,7 +11574,66 @@
         "ru": "(x−2) — множитель x²+kx−6. Найдите k.",
         "kk": "(x−2) — x²+kx−6 көбейткіші. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема о множителе: (x−r) делит многочлен f тогда и только тогда, когда f(r)=0.",
+          "kk": "Көбейткіш теоремасы: (x−r) f көпмүшесін f(r)=0 болғанда ғана бөледі.",
+          "en": "Factor theorem: (x−r) divides polynomial f exactly when f(r)=0."
+        },
+        "hint": {
+          "ru": "Подставь число, которое обращает предполагаемый множитель в нуль.",
+          "kk": "Болжамды көбейткішті нөлге айналдыратын санды қой.",
+          "en": "Substitute the number that makes the proposed factor zero."
+        },
+        "steps": [
+          {
+            "ru": "f(2)=0",
+            "kk": "f(2)=0",
+            "en": "f(2)=0"
+          },
+          {
+            "ru": "4+2k−6=0",
+            "kk": "4+2k−6=0",
+            "en": "4+2k−6=0"
+          },
+          {
+            "ru": "k=1",
+            "kk": "k=1",
+            "en": "k=1"
+          }
+        ],
+        "check": {
+          "ru": "4+2−6=0",
+          "kk": "4+2−6=0",
+          "en": "4+2−6=0"
+        },
+        "trap": {
+          "ru": "Корню −r соответствует x+r, а не x−r.",
+          "kk": "−r түбіріне x−r емес, x+r сәйкес.",
+          "en": "Root −r corresponds to x+r, not x−r."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: x−3 | x²+kx−15",
+            "kk": "k-ны тап: x−3 | x²+kx−15",
+            "en": "Find k: x−3 | x²+kx−15"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "9+3k−15=0 ⇒ k=2",
+            "kk": "9+3k−15=0 ⇒ k=2",
+            "en": "9+3k−15=0 ⇒ k=2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-03",
@@ -10860,7 +11656,66 @@
         "ru": "Найдите остаток от деления 2x³−x+4 на (x−3).",
         "kk": "2x³−x+4 өрнегін (x−3)-ке бөлгендегі қалдықты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема об остатке: f(x)=(x−r)q(x)+R, поэтому R=f(r).",
+          "kk": "Қалдық теоремасы: f(x)=(x−r)q(x)+R, сондықтан R=f(r).",
+          "en": "Remainder theorem: f(x)=(x−r)q(x)+R, hence R=f(r)."
+        },
+        "hint": {
+          "ru": "Какое значение x обнуляет делитель?",
+          "kk": "Қандай x бөлгішті нөлге айналдырады?",
+          "en": "Which x makes the divisor zero?"
+        },
+        "steps": [
+          {
+            "ru": "R=f(3)",
+            "kk": "R=f(3)",
+            "en": "R=f(3)"
+          },
+          {
+            "ru": "2·3³−3+4",
+            "kk": "2·3³−3+4",
+            "en": "2·3³−3+4"
+          },
+          {
+            "ru": "54−3+4=55",
+            "kk": "54−3+4=55",
+            "en": "54−3+4=55"
+          }
+        ],
+        "check": {
+          "ru": "2x³−x+4=(x−3)(2x²+6x+17)+55",
+          "kk": "2x³−x+4=(x−3)(2x²+6x+17)+55",
+          "en": "2x³−x+4=(x−3)(2x²+6x+17)+55"
+        },
+        "trap": {
+          "ru": "Остаток не равен частному и не обязательно равен нулю.",
+          "kk": "Қалдық бөліндіге тең емес және нөл болуы міндетті емес.",
+          "en": "The remainder is not the quotient and need not be zero."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди остаток при делении 3x³+2x−5 на x−2.",
+            "kk": "3x³+2x−5 көпмүшесін x−2 өрнегіне бөлгендегі қалдықты тап.",
+            "en": "Find the remainder when 3x³+2x−5 is divided by x−2."
+          },
+          "answer": "23",
+          "solution": {
+            "ru": "24+4−5=23",
+            "kk": "24+4−5=23",
+            "en": "24+4−5=23"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-04",
@@ -10883,7 +11738,66 @@
         "ru": "Приведённый кубический многочлен имеет корни −2,3,5. Найдите свободный член.",
         "kk": "Бас коэффициенті 1 болатын куб көпмүшенің түбірлері −2,3,5. Бос мүшесін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Раскрытие произведения и сбор одинаковых степеней дают коэффициенты многочлена.",
+          "kk": "Көбейтіндіні ашу және бірдей дәрежелерді жинау көпмүше коэффициенттерін береді.",
+          "en": "Expansion and collecting equal powers gives polynomial coefficients."
+        },
+        "hint": {
+          "ru": "Выпиши все произведения, которые дают нужную степень.",
+          "kk": "Қажетті дәрежені беретін барлық көбейтіндіні жаз.",
+          "en": "List every product that contributes to the required power."
+        },
+        "steps": [
+          {
+            "ru": "f(x)=(x+2)(x−3)(x−5)",
+            "kk": "f(x)=(x+2)(x−3)(x−5)",
+            "en": "f(x)=(x+2)(x−3)(x−5)"
+          },
+          {
+            "ru": "f(0)=2·(−3)·(−5)",
+            "kk": "f(0)=2·(−3)·(−5)",
+            "en": "f(0)=2·(−3)·(−5)"
+          },
+          {
+            "ru": "30",
+            "kk": "30",
+            "en": "30"
+          }
+        ],
+        "check": {
+          "ru": "x³−6x²−x+30",
+          "kk": "x³−6x²−x+30",
+          "en": "x³−6x²−x+30"
+        },
+        "trap": {
+          "ru": "Не пропускай перекрёстные произведения.",
+          "kk": "Айқас көбейтінділерді ұмытпа.",
+          "en": "Do not omit cross products."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: f(0), f(x)=(x+4)(x−2)(x−6)",
+            "kk": "Көрсетілген мәнді есепте: f(0), f(x)=(x+4)(x−2)(x−6)",
+            "en": "Calculate the indicated value: f(0), f(x)=(x+4)(x−2)(x−6)"
+          },
+          "answer": "48",
+          "solution": {
+            "ru": "4·(−2)·(−6)=48",
+            "kk": "4·(−2)·(−6)=48",
+            "en": "4·(−2)·(−6)=48"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-05",
@@ -10906,7 +11820,66 @@
         "ru": "Приведённый кубический многочлен имеет корни 1,4,−2. Найдите коэффициент при x².",
         "kk": "Бас коэффициенті 1 болатын куб көпмүшенің түбірлері 1,4,−2. x² коэффициентін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для квадратного уравнения ax²+bx+c=0 сумма корней −b/a, произведение c/a. Для приведённого кубического коэффициент x² равен минус сумме трёх корней.",
+          "kk": "ax²+bx+c=0 квадрат теңдеуінде түбірлер қосындысы −b/a, көбейтіндісі c/a. Келтірілген куб теңдеуінде x² коэффициенті үш түбір қосындысының терісіне тең.",
+          "en": "For ax²+bx+c=0, root sum is −b/a and product c/a. For a monic cubic the x² coefficient is the negative sum of its three roots."
+        },
+        "hint": {
+          "ru": "Свяжи нужный коэффициент с суммой или произведением корней.",
+          "kk": "Қажетті коэффициентті түбірлер қосындысы не көбейтіндісімен байланыстыр.",
+          "en": "Relate the requested coefficient to the root sum or product."
+        },
+        "steps": [
+          {
+            "ru": "r₁+r₂+r₃=1+4−2=3",
+            "kk": "r₁+r₂+r₃=1+4−2=3",
+            "en": "r₁+r₂+r₃=1+4−2=3"
+          },
+          {
+            "ru": "−(r₁+r₂+r₃)",
+            "kk": "−(r₁+r₂+r₃)",
+            "en": "−(r₁+r₂+r₃)"
+          },
+          {
+            "ru": "−3",
+            "kk": "−3",
+            "en": "−3"
+          }
+        ],
+        "check": {
+          "ru": "(x−1)(x−4)(x+2)=x³−3x²−6x+8",
+          "kk": "(x−1)(x−4)(x+2)=x³−3x²−6x+8",
+          "en": "(x−1)(x−4)(x+2)=x³−3x²−6x+8"
+        },
+        "trap": {
+          "ru": "В формуле суммы есть минус; для неприведённого квадратного уравнения дели на a.",
+          "kk": "Қосынды формуласында минус бар; келтірілмеген квадрат теңдеуінде a-ға бөл.",
+          "en": "The sum formula has a minus sign; for nonmonic quadratics divide by a."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди указанный коэффициент: x²: (x−2)(x−6)(x+3)",
+            "kk": "Көрсетілген коэффициентті тап: x²: (x−2)(x−6)(x+3)",
+            "en": "Find the specified coefficient: x²: (x−2)(x−6)(x+3)"
+          },
+          "answer": "-5",
+          "solution": {
+            "ru": "−(2+6−3)=−5",
+            "kk": "−(2+6−3)=−5",
+            "en": "−(2+6−3)=−5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-06",
@@ -10958,7 +11931,88 @@
           "kk": "x²+4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема о множителе: (x−r) делит многочлен f тогда и только тогда, когда f(r)=0.",
+          "kk": "Көбейткіш теоремасы: (x−r) f көпмүшесін f(r)=0 болғанда ғана бөледі.",
+          "en": "Factor theorem: (x−r) divides polynomial f exactly when f(r)=0."
+        },
+        "hint": {
+          "ru": "Подставь число, которое обращает предполагаемый множитель в нуль.",
+          "kk": "Болжамды көбейткішті нөлге айналдыратын санды қой.",
+          "en": "Substitute the number that makes the proposed factor zero."
+        },
+        "steps": [
+          {
+            "ru": "r=−4",
+            "kk": "r=−4",
+            "en": "r=−4"
+          },
+          {
+            "ru": "x−r=x+4",
+            "kk": "x−r=x+4",
+            "en": "x−r=x+4"
+          },
+          {
+            "ru": "x=−4 ⇒ x+4=0",
+            "kk": "x=−4 ⇒ x+4=0",
+            "en": "x=−4 ⇒ x+4=0"
+          }
+        ],
+        "check": {
+          "ru": "−4+4=0",
+          "kk": "−4+4=0",
+          "en": "−4+4=0"
+        },
+        "trap": {
+          "ru": "Корню −r соответствует x+r, а не x−r.",
+          "kk": "−r түбіріне x−r емес, x+r сәйкес.",
+          "en": "Root −r corresponds to x+r, not x−r."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: f(−9), f(x)=(x+9)(x+1)",
+            "kk": "Көрсетілген мәнді есепте: f(−9), f(x)=(x+9)(x+1)",
+            "en": "Calculate the indicated value: f(−9), f(x)=(x+9)(x+1)"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "0·(−8)=0",
+            "kk": "0·(−8)=0",
+            "en": "0·(−8)=0"
+          }
+        },
+        "option_rationales": {
+          "x-4": {
+            "ru": "−4−4=−8",
+            "kk": "−4−4=−8",
+            "en": "−4−4=−8"
+          },
+          "x+4": {
+            "ru": "−4+4=0",
+            "kk": "−4+4=0",
+            "en": "−4+4=0"
+          },
+          "4x-1": {
+            "ru": "4(−4)−1=−17",
+            "kk": "4(−4)−1=−17",
+            "en": "4(−4)−1=−17"
+          },
+          "x²+4": {
+            "ru": "(−4)²+4=20",
+            "kk": "(−4)²+4=20",
+            "en": "(−4)²+4=20"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-07",
@@ -10981,7 +12035,66 @@
         "ru": "Какова степень произведения многочленов степеней 2 и 3?",
         "kk": "Дәрежелері 2 және 3 болатын көпмүшелер көбейтіндісінің дәрежесі қандай?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Степень ненулевого многочлена — наибольший показатель с ненулевым коэффициентом; степени произведения складываются.",
+          "kk": "Нөл емес көпмүшенің дәрежесі — коэффициенті нөл емес ең үлкен көрсеткіш; көбейтінді дәрежелері қосылады.",
+          "en": "The degree of a nonzero polynomial is the largest exponent with nonzero coefficient; degrees add under multiplication."
+        },
+        "hint": {
+          "ru": "Найди старшие ненулевые члены.",
+          "kk": "Ең жоғары дәрежелі нөл емес мүшелерді тап.",
+          "en": "Identify the leading nonzero terms."
+        },
+        "steps": [
+          {
+            "ru": "f(x)=ax²+…; a≠0",
+            "kk": "f(x)=ax²+…; a≠0",
+            "en": "f(x)=ax²+…; a≠0"
+          },
+          {
+            "ru": "g(x)=bx³+…; b≠0",
+            "kk": "g(x)=bx³+…; b≠0",
+            "en": "g(x)=bx³+…; b≠0"
+          },
+          {
+            "ru": "fg=abx⁵+…; ab≠0",
+            "kk": "fg=abx⁵+…; ab≠0",
+            "en": "fg=abx⁵+…; ab≠0"
+          }
+        ],
+        "check": {
+          "ru": "2+3=5",
+          "kk": "2+3=5",
+          "en": "2+3=5"
+        },
+        "trap": {
+          "ru": "Не путай степень и коэффициент старшего члена.",
+          "kk": "Дәрежені бас коэффициентпен шатастырма.",
+          "en": "Do not confuse degree with leading coefficient."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди степень многочлена: (x³+1)(2x⁷−4)",
+            "kk": "Көпмүшенің дәрежесін тап: (x³+1)(2x⁷−4)",
+            "en": "Find the polynomial degree: (x³+1)(2x⁷−4)"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "x³·2x⁷=2x¹⁰",
+            "kk": "x³·2x⁷=2x¹⁰",
+            "en": "x³·2x⁷=2x¹⁰"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-08",
@@ -11004,7 +12117,66 @@
         "ru": "f(x)=(x−1)²(x+3). Сколько различных действительных корней?",
         "kk": "f(x)=(x−1)²(x+3). Неше әртүрлі нақты түбір бар?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Нули произведения находятся из каждого множителя. Кратность корня не увеличивает число различных корней.",
+          "kk": "Көбейтіндінің нөлдері әр көбейткіштен табылады. Түбір еселігі әртүрлі түбірлер санын арттырмайды.",
+          "en": "A product's zeros come from its factors. Multiplicity does not increase the number of distinct roots."
+        },
+        "hint": {
+          "ru": "Приравняй каждый множитель к нулю и убери повторы.",
+          "kk": "Әр көбейткішті нөлге теңестіріп, қайталауларды алып таста.",
+          "en": "Set each factor to zero and remove repetitions."
+        },
+        "steps": [
+          {
+            "ru": "(x−1)²=0 ⇒ x=1",
+            "kk": "(x−1)²=0 ⇒ x=1",
+            "en": "(x−1)²=0 ⇒ x=1"
+          },
+          {
+            "ru": "x+3=0 ⇒ x=−3",
+            "kk": "x+3=0 ⇒ x=−3",
+            "en": "x+3=0 ⇒ x=−3"
+          },
+          {
+            "ru": "{1,−3}: 2",
+            "kk": "{1,−3}: 2",
+            "en": "{1,−3}: 2"
+          }
+        ],
+        "check": {
+          "ru": "f(1)=f(−3)=0",
+          "kk": "f(1)=f(−3)=0",
+          "en": "f(1)=f(−3)=0"
+        },
+        "trap": {
+          "ru": "Не считай двойной корень двумя различными числами.",
+          "kk": "Қос түбірді екі әртүрлі сан деп санама.",
+          "en": "Do not count a double root as two distinct numbers."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько различных действительных корней? (x+2)³(x−5)²(x−1)=0",
+            "kk": "Неше түрлі нақты түбір бар? (x+2)³(x−5)²(x−1)=0",
+            "en": "How many distinct real roots? (x+2)³(x−5)²(x−1)=0"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "x=−2,5,1",
+            "kk": "x=−2,5,1",
+            "en": "x=−2,5,1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-09",
@@ -11027,7 +12199,66 @@
         "ru": "Остаток от деления f(x) на (x−1) равен 7. Найдите f(1).",
         "kk": "f(x)-ті (x−1)-ге бөлгендегі қалдық 7. f(1) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Теорема об остатке: f(x)=(x−r)q(x)+R, поэтому R=f(r).",
+          "kk": "Қалдық теоремасы: f(x)=(x−r)q(x)+R, сондықтан R=f(r).",
+          "en": "Remainder theorem: f(x)=(x−r)q(x)+R, hence R=f(r)."
+        },
+        "hint": {
+          "ru": "Какое значение x обнуляет делитель?",
+          "kk": "Қандай x бөлгішті нөлге айналдырады?",
+          "en": "Which x makes the divisor zero?"
+        },
+        "steps": [
+          {
+            "ru": "f(x)=(x−1)q(x)+7",
+            "kk": "f(x)=(x−1)q(x)+7",
+            "en": "f(x)=(x−1)q(x)+7"
+          },
+          {
+            "ru": "f(1)=0·q(1)+7",
+            "kk": "f(1)=0·q(1)+7",
+            "en": "f(1)=0·q(1)+7"
+          },
+          {
+            "ru": "f(1)=7",
+            "kk": "f(1)=7",
+            "en": "f(1)=7"
+          }
+        ],
+        "check": {
+          "ru": "0·q(1)=0",
+          "kk": "0·q(1)=0",
+          "en": "0·q(1)=0"
+        },
+        "trap": {
+          "ru": "Остаток не равен частному и не обязательно равен нулю.",
+          "kk": "Қалдық бөліндіге тең емес және нөл болуы міндетті емес.",
+          "en": "The remainder is not the quotient and need not be zero."
+        },
+        "alternative": {
+          "ru": "Выполни деление многочлена на линейный делитель и проверь остаток.",
+          "kk": "Көпмүшені сызықтық бөлгішке бөліп, қалдықты тексер.",
+          "en": "Divide the polynomial by the linear divisor and check the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: f(4), f(x)=(x−4)q(x)−6",
+            "kk": "Көрсетілген мәнді есепте: f(4), f(x)=(x−4)q(x)−6",
+            "en": "Calculate the indicated value: f(4), f(x)=(x−4)q(x)−6"
+          },
+          "answer": "-6",
+          "solution": {
+            "ru": "f(4)=−6",
+            "kk": "f(4)=−6",
+            "en": "f(4)=−6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-10",
@@ -11050,7 +12281,66 @@
         "ru": "p(x)=x³+ax²+bx+6 имеет корни −1,−2,−3. Найдите a+b.",
         "kk": "p(x)=x³+ax²+bx+6 түбірлері −1,−2,−3. a+b табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Раскрытие произведения и сбор одинаковых степеней дают коэффициенты многочлена.",
+          "kk": "Көбейтіндіні ашу және бірдей дәрежелерді жинау көпмүше коэффициенттерін береді.",
+          "en": "Expansion and collecting equal powers gives polynomial coefficients."
+        },
+        "hint": {
+          "ru": "Выпиши все произведения, которые дают нужную степень.",
+          "kk": "Қажетті дәрежені беретін барлық көбейтіндіні жаз.",
+          "en": "List every product that contributes to the required power."
+        },
+        "steps": [
+          {
+            "ru": "(x+1)(x+2)=x²+3x+2",
+            "kk": "(x+1)(x+2)=x²+3x+2",
+            "en": "(x+1)(x+2)=x²+3x+2"
+          },
+          {
+            "ru": "(x²+3x+2)(x+3)=x³+6x²+11x+6",
+            "kk": "(x²+3x+2)(x+3)=x³+6x²+11x+6",
+            "en": "(x²+3x+2)(x+3)=x³+6x²+11x+6"
+          },
+          {
+            "ru": "a+b=6+11=17",
+            "kk": "a+b=6+11=17",
+            "en": "a+b=6+11=17"
+          }
+        ],
+        "check": {
+          "ru": "p(−1)=p(−2)=p(−3)=0",
+          "kk": "p(−1)=p(−2)=p(−3)=0",
+          "en": "p(−1)=p(−2)=p(−3)=0"
+        },
+        "trap": {
+          "ru": "Не пропускай перекрёстные произведения.",
+          "kk": "Айқас көбейтінділерді ұмытпа.",
+          "en": "Do not omit cross products."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: (x+1)(x+3)(x+4)=x³+ax²+bx+12; a+b",
+            "kk": "Көрсетілген мәнді есепте: (x+1)(x+3)(x+4)=x³+ax²+bx+12; a+b",
+            "en": "Calculate the indicated value: (x+1)(x+3)(x+4)=x³+ax²+bx+12; a+b"
+          },
+          "answer": "27",
+          "solution": {
+            "ru": "a=8; b=3+4+12=19 ⇒ 27",
+            "kk": "a=8; b=3+4+12=19 ⇒ 27",
+            "en": "a=8; b=3+4+12=19 ⇒ 27"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-01",
@@ -11102,7 +12392,88 @@
           "kk": "Кесте"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Нули произведения находятся из каждого множителя. Кратность корня не увеличивает число различных корней.",
+          "kk": "Көбейтіндінің нөлдері әр көбейткіштен табылады. Түбір еселігі әртүрлі түбірлер санын арттырмайды.",
+          "en": "A product's zeros come from its factors. Multiplicity does not increase the number of distinct roots."
+        },
+        "hint": {
+          "ru": "Приравняй каждый множитель к нулю и убери повторы.",
+          "kk": "Әр көбейткішті нөлге теңестіріп, қайталауларды алып таста.",
+          "en": "Set each factor to zero and remove repetitions."
+        },
+        "steps": [
+          {
+            "ru": "a(x−r₁)(x−r₂)=0; a≠0",
+            "kk": "a(x−r₁)(x−r₂)=0; a≠0",
+            "en": "a(x−r₁)(x−r₂)=0; a≠0"
+          },
+          {
+            "ru": "x−r₁=0 ∨ x−r₂=0",
+            "kk": "x−r₁=0 ∨ x−r₂=0",
+            "en": "x−r₁=0 ∨ x−r₂=0"
+          },
+          {
+            "ru": "x=r₁ ∨ x=r₂",
+            "kk": "x=r₁ ∨ x=r₂",
+            "en": "x=r₁ ∨ x=r₂"
+          }
+        ],
+        "check": {
+          "ru": "(x−2)(x−5)=0 ⇒ x=2,5",
+          "kk": "(x−2)(x−5)=0 ⇒ x=2,5",
+          "en": "(x−2)(x−5)=0 ⇒ x=2,5"
+        },
+        "trap": {
+          "ru": "Не считай двойной корень двумя различными числами.",
+          "kk": "Қос түбірді екі әртүрлі сан деп санама.",
+          "en": "Do not count a double root as two distinct numbers."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: 3(x+4)(x−9)=0",
+            "kk": "Үлкен нақты түбірді тап: 3(x+4)(x−9)=0",
+            "en": "Find the larger real root: 3(x+4)(x−9)=0"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "x=−4,9",
+            "kk": "x=−4,9",
+            "en": "x=−4,9"
+          }
+        },
+        "option_rationales": {
+          "ax²+bx+c": {
+            "ru": "Раскрытая форма требует решения уравнения.",
+            "kk": "Ашылған түр теңдеуді шешуді қажет етеді.",
+            "en": "Expanded form requires solving."
+          },
+          "a(x-r1)(x-r2)": {
+            "ru": "Нули непосредственно видны в множителях.",
+            "kk": "Нөлдер көбейткіштерден тікелей көрінеді.",
+            "en": "Zeros are directly visible in the factors."
+          },
+          "a(x-h)²+k": {
+            "ru": "Вершинная форма показывает вершину, не оба корня сразу.",
+            "kk": "Төбелік түр төбені көрсетеді, екі түбірді бірден емес.",
+            "en": "Vertex form shows the vertex, not both roots immediately."
+          },
+          "table": {
+            "ru": "Таблица может пропустить корни.",
+            "kk": "Кесте түбірлерді өткізіп алуы мүмкін.",
+            "en": "A table may miss roots."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-02",
@@ -11154,7 +12525,88 @@
           "kk": "(-2,-5)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У параболы y=a(x−h)²+k вершина (h,k); ось симметрии x=h. При a>0 минимум k, при a<0 максимум k.",
+          "kk": "y=a(x−h)²+k параболасының төбесі (h,k), симметрия осі x=h. a>0 болса минимум k, a<0 болса максимум k.",
+          "en": "For y=a(x−h)²+k, vertex is (h,k), axis x=h. If a>0, minimum k; if a<0, maximum k."
+        },
+        "hint": {
+          "ru": "Найди аргумент, при котором квадрат равен нулю.",
+          "kk": "Квадрат нөл болатын аргументті тап.",
+          "en": "Find the input where the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "x−2=0 ⇒ x=2",
+            "kk": "x−2=0 ⇒ x=2",
+            "en": "x−2=0 ⇒ x=2"
+          },
+          {
+            "ru": "y=(2−2)²+5=5",
+            "kk": "y=(2−2)²+5=5",
+            "en": "y=(2−2)²+5=5"
+          },
+          {
+            "ru": "(2,5)",
+            "kk": "(2,5)",
+            "en": "(2,5)"
+          }
+        ],
+        "check": {
+          "ru": "y(1)=6=y(3)",
+          "kk": "y(1)=6=y(3)",
+          "en": "y(1)=6=y(3)"
+        },
+        "trap": {
+          "ru": "Не путай координату вершины h с экстремальным значением k.",
+          "kk": "Төбенің h координатасын k экстремумымен шатастырма.",
+          "en": "Do not confuse vertex coordinate h with extreme value k."
+        },
+        "alternative": {
+          "ru": "Вычисли значения в характерных точках и сравни их с формулой.",
+          "kk": "Ерекше нүктелердегі мәндерді есептеп, формуламен салыстыр.",
+          "en": "Evaluate key points and compare them with the formula."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди абсциссу оси симметрии: y=2(x+6)²−1",
+            "kk": "Симметрия осінің абсциссасын тап: y=2(x+6)²−1",
+            "en": "Find the x-coordinate of the axis of symmetry: y=2(x+6)²−1"
+          },
+          "answer": "-6",
+          "solution": {
+            "ru": "x+6=0",
+            "kk": "x+6=0",
+            "en": "x+6=0"
+          }
+        },
+        "option_rationales": {
+          "(-2,5)": {
+            "ru": "y(−2)=21",
+            "kk": "y(−2)=21",
+            "en": "y(−2)=21"
+          },
+          "(2,5)": {
+            "ru": "y(2)=5",
+            "kk": "y(2)=5",
+            "en": "y(2)=5"
+          },
+          "(2,-5)": {
+            "ru": "y(2)≠−5",
+            "kk": "y(2)≠−5",
+            "en": "y(2)≠−5"
+          },
+          "(-2,-5)": {
+            "ru": "y(−2)=21",
+            "kk": "y(−2)=21",
+            "en": "y(−2)=21"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-03",
@@ -11177,7 +12629,66 @@
         "ru": "Найдите больший корень x²−7x+12=0.",
         "kk": "x²−7x+12=0 теңдеуінің үлкен түбірін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Нули произведения находятся из каждого множителя. Кратность корня не увеличивает число различных корней.",
+          "kk": "Көбейтіндінің нөлдері әр көбейткіштен табылады. Түбір еселігі әртүрлі түбірлер санын арттырмайды.",
+          "en": "A product's zeros come from its factors. Multiplicity does not increase the number of distinct roots."
+        },
+        "hint": {
+          "ru": "Приравняй каждый множитель к нулю и убери повторы.",
+          "kk": "Әр көбейткішті нөлге теңестіріп, қайталауларды алып таста.",
+          "en": "Set each factor to zero and remove repetitions."
+        },
+        "steps": [
+          {
+            "ru": "x²−7x+12=0",
+            "kk": "x²−7x+12=0",
+            "en": "x²−7x+12=0"
+          },
+          {
+            "ru": "(x−3)(x−4)=0",
+            "kk": "(x−3)(x−4)=0",
+            "en": "(x−3)(x−4)=0"
+          },
+          {
+            "ru": "x=3,4 ⇒ 4",
+            "kk": "x=3,4 ⇒ 4",
+            "en": "x=3,4 ⇒ 4"
+          }
+        ],
+        "check": {
+          "ru": "16−28+12=0",
+          "kk": "16−28+12=0",
+          "en": "16−28+12=0"
+        },
+        "trap": {
+          "ru": "Не считай двойной корень двумя различными числами.",
+          "kk": "Қос түбірді екі әртүрлі сан деп санама.",
+          "en": "Do not count a double root as two distinct numbers."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²−11x+28=0",
+            "kk": "Үлкен нақты түбірді тап: x²−11x+28=0",
+            "en": "Find the larger real root: x²−11x+28=0"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "(x−4)(x−7)=0",
+            "kk": "(x−4)(x−7)=0",
+            "en": "(x−4)(x−7)=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-04",
@@ -11200,7 +12711,66 @@
         "ru": "Найдите абсциссу оси симметрии y=x²+6x+1.",
         "kk": "y=x²+6x+1 симметрия осінің абсциссасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В y=ax²+bx+c при a≠0 ось симметрии x=−b/(2a).",
+          "kk": "y=ax²+bx+c, a≠0 кезінде симметрия осі x=−b/(2a).",
+          "en": "For y=ax²+bx+c with a≠0, the axis is x=−b/(2a)."
+        },
+        "hint": {
+          "ru": "Выдели коэффициенты a,b с их знаками.",
+          "kk": "a,b коэффициенттерін таңбаларымен анықта.",
+          "en": "Identify a and b including their signs."
+        },
+        "steps": [
+          {
+            "ru": "a=1; b=6",
+            "kk": "a=1; b=6",
+            "en": "a=1; b=6"
+          },
+          {
+            "ru": "x=−6/(2·1)",
+            "kk": "x=−6/(2·1)",
+            "en": "x=−6/(2·1)"
+          },
+          {
+            "ru": "x=−3",
+            "kk": "x=−3",
+            "en": "x=−3"
+          }
+        ],
+        "check": {
+          "ru": "y(−2)=−7=y(−4)",
+          "kk": "y(−2)=−7=y(−4)",
+          "en": "y(−2)=−7=y(−4)"
+        },
+        "trap": {
+          "ru": "Сохраняй скобки вокруг 2a; знак минус относится к b.",
+          "kk": "2a айналасындағы жақшаны сақта; минус b-ға қатысты.",
+          "en": "Keep parentheses around 2a; negate b."
+        },
+        "alternative": {
+          "ru": "y=(x+3)²−8",
+          "kk": "y=(x+3)²−8",
+          "en": "y=(x+3)²−8"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди абсциссу оси симметрии: y=2x²−12x+8",
+            "kk": "Симметрия осінің абсциссасын тап: y=2x²−12x+8",
+            "en": "Find the x-coordinate of the axis of symmetry: y=2x²−12x+8"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "−(−12)/4=3",
+            "kk": "−(−12)/4=3",
+            "en": "−(−12)/4=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-05",
@@ -11252,7 +12822,88 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для квадратного уравнения D=b²−4ac: D>0 даёт два действительных корня, D=0 один различный, D<0 ни одного.",
+          "kk": "Квадрат теңдеу үшін D=b²−4ac: D>0 екі нақты түбір, D=0 бір түрлі, D<0 нөл.",
+          "en": "For a quadratic D=b²−4ac: positive gives two real roots, zero one distinct root, negative none."
+        },
+        "hint": {
+          "ru": "Вычисли дискриминант, затем сравни его с нулём.",
+          "kk": "Дискриминантты есептеп, нөлмен салыстыр.",
+          "en": "Calculate the discriminant and compare it with zero."
+        },
+        "steps": [
+          {
+            "ru": "a=1; b=−4; c=7",
+            "kk": "a=1; b=−4; c=7",
+            "en": "a=1; b=−4; c=7"
+          },
+          {
+            "ru": "D=(−4)²−4·1·7=−12",
+            "kk": "D=(−4)²−4·1·7=−12",
+            "en": "D=(−4)²−4·1·7=−12"
+          },
+          {
+            "ru": "D<0 ⇒ 0",
+            "kk": "D<0 ⇒ 0",
+            "en": "D<0 ⇒ 0"
+          }
+        ],
+        "check": {
+          "ru": "x²−4x+7=(x−2)²+3>0",
+          "kk": "x²−4x+7=(x−2)²+3>0",
+          "en": "x²−4x+7=(x−2)²+3>0"
+        },
+        "trap": {
+          "ru": "Не путай значение дискриминанта с количеством корней.",
+          "kk": "Дискриминант мәнін түбірлер санымен шатастырма.",
+          "en": "Do not confuse the discriminant value with the root count."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько различных действительных корней? x²−6x+11=0",
+            "kk": "Неше түрлі нақты түбір бар? x²−6x+11=0",
+            "en": "How many distinct real roots? x²−6x+11=0"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "D=36−44=−8",
+            "kk": "D=36−44=−8",
+            "en": "D=36−44=−8"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "D=−12",
+            "kk": "D=−12",
+            "en": "D=−12"
+          },
+          "1": {
+            "ru": "D≠0",
+            "kk": "D≠0",
+            "en": "D≠0"
+          },
+          "2": {
+            "ru": "D<0",
+            "kk": "D<0",
+            "en": "D<0"
+          },
+          "infinitely many": {
+            "ru": "a=1≠0",
+            "kk": "a=1≠0",
+            "en": "a=1≠0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-06",
@@ -11275,7 +12926,66 @@
         "ru": "Найдите максимум y=−2(x+1)²+8.",
         "kk": "y=−2(x+1)²+8 функциясының максимумын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У параболы y=a(x−h)²+k вершина (h,k); ось симметрии x=h. При a>0 минимум k, при a<0 максимум k.",
+          "kk": "y=a(x−h)²+k параболасының төбесі (h,k), симметрия осі x=h. a>0 болса минимум k, a<0 болса максимум k.",
+          "en": "For y=a(x−h)²+k, vertex is (h,k), axis x=h. If a>0, minimum k; if a<0, maximum k."
+        },
+        "hint": {
+          "ru": "Найди аргумент, при котором квадрат равен нулю.",
+          "kk": "Квадрат нөл болатын аргументті тап.",
+          "en": "Find the input where the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "(x+1)²≥0",
+            "kk": "(x+1)²≥0",
+            "en": "(x+1)²≥0"
+          },
+          {
+            "ru": "−2(x+1)²+8≤8",
+            "kk": "−2(x+1)²+8≤8",
+            "en": "−2(x+1)²+8≤8"
+          },
+          {
+            "ru": "x=−1 ⇒ y=8",
+            "kk": "x=−1 ⇒ y=8",
+            "en": "x=−1 ⇒ y=8"
+          }
+        ],
+        "check": {
+          "ru": "y(0)=6=y(−2)",
+          "kk": "y(0)=6=y(−2)",
+          "en": "y(0)=6=y(−2)"
+        },
+        "trap": {
+          "ru": "Не путай координату вершины h с экстремальным значением k.",
+          "kk": "Төбенің h координатасын k экстремумымен шатастырма.",
+          "en": "Do not confuse vertex coordinate h with extreme value k."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди максимум функции: y=−3(x−5)²+12",
+            "kk": "Функция максимумын тап: y=−3(x−5)²+12",
+            "en": "Find the maximum value: y=−3(x−5)²+12"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "x=5 ⇒ y=12",
+            "kk": "x=5 ⇒ y=12",
+            "en": "x=5 ⇒ y=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-07",
@@ -11298,7 +13008,66 @@
         "ru": "Корни x²−9x+20=0 равны 4 и 5. Найдите произведение.",
         "kk": "x²−9x+20=0 түбірлері 4 және 5. Көбейтіндісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для квадратного уравнения ax²+bx+c=0 сумма корней −b/a, произведение c/a. Для приведённого кубического коэффициент x² равен минус сумме трёх корней.",
+          "kk": "ax²+bx+c=0 квадрат теңдеуінде түбірлер қосындысы −b/a, көбейтіндісі c/a. Келтірілген куб теңдеуінде x² коэффициенті үш түбір қосындысының терісіне тең.",
+          "en": "For ax²+bx+c=0, root sum is −b/a and product c/a. For a monic cubic the x² coefficient is the negative sum of its three roots."
+        },
+        "hint": {
+          "ru": "Свяжи нужный коэффициент с суммой или произведением корней.",
+          "kk": "Қажетті коэффициентті түбірлер қосындысы не көбейтіндісімен байланыстыр.",
+          "en": "Relate the requested coefficient to the root sum or product."
+        },
+        "steps": [
+          {
+            "ru": "r₁=4; r₂=5",
+            "kk": "r₁=4; r₂=5",
+            "en": "r₁=4; r₂=5"
+          },
+          {
+            "ru": "r₁r₂=4·5",
+            "kk": "r₁r₂=4·5",
+            "en": "r₁r₂=4·5"
+          },
+          {
+            "ru": "20=c/a",
+            "kk": "20=c/a",
+            "en": "20=c/a"
+          }
+        ],
+        "check": {
+          "ru": "(x−4)(x−5)=x²−9x+20",
+          "kk": "(x−4)(x−5)=x²−9x+20",
+          "en": "(x−4)(x−5)=x²−9x+20"
+        },
+        "trap": {
+          "ru": "В формуле суммы есть минус; для неприведённого квадратного уравнения дели на a.",
+          "kk": "Қосынды формуласында минус бар; келтірілмеген квадрат теңдеуінде a-ға бөл.",
+          "en": "The sum formula has a minus sign; for nonmonic quadratics divide by a."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли указанное значение: r₁r₂: 2x²−14x+24=0",
+            "kk": "Көрсетілген мәнді есепте: r₁r₂: 2x²−14x+24=0",
+            "en": "Calculate the indicated value: r₁r₂: 2x²−14x+24=0"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "c/a=24/2=12",
+            "kk": "c/a=24/2=12",
+            "en": "c/a=24/2=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-08",
@@ -11321,7 +13090,66 @@
         "ru": "h(t)=−5t²+20t+1. Когда достигается максимальная высота?",
         "kk": "h(t)=−5t²+20t+1. Ең үлкен биіктік қай уақытта алынады?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В y=ax²+bx+c при a≠0 ось симметрии x=−b/(2a).",
+          "kk": "y=ax²+bx+c, a≠0 кезінде симметрия осі x=−b/(2a).",
+          "en": "For y=ax²+bx+c with a≠0, the axis is x=−b/(2a)."
+        },
+        "hint": {
+          "ru": "Выдели коэффициенты a,b с их знаками.",
+          "kk": "a,b коэффициенттерін таңбаларымен анықта.",
+          "en": "Identify a and b including their signs."
+        },
+        "steps": [
+          {
+            "ru": "a=−5; b=20",
+            "kk": "a=−5; b=20",
+            "en": "a=−5; b=20"
+          },
+          {
+            "ru": "t=−20/(2·(−5))",
+            "kk": "t=−20/(2·(−5))",
+            "en": "t=−20/(2·(−5))"
+          },
+          {
+            "ru": "t=2",
+            "kk": "t=2",
+            "en": "t=2"
+          }
+        ],
+        "check": {
+          "ru": "h(2)=21; h(1)=16=h(3)",
+          "kk": "h(2)=21; h(1)=16=h(3)",
+          "en": "h(2)=21; h(1)=16=h(3)"
+        },
+        "trap": {
+          "ru": "Сохраняй скобки вокруг 2a; знак минус относится к b.",
+          "kk": "2a айналасындағы жақшаны сақта; минус b-ға қатысты.",
+          "en": "Keep parentheses around 2a; negate b."
+        },
+        "alternative": {
+          "ru": "h(t)=−5(t−2)²+21",
+          "kk": "h(t)=−5(t−2)²+21",
+          "en": "h(t)=−5(t−2)²+21"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В какой момент достигается максимум h(t)=−4t²+24t+2 при t≥0?",
+            "kk": "t≥0 кезінде h(t)=−4t²+24t+2 максимумы қай сәтте болады?",
+            "en": "At what time t≥0 is h(t)=−4t²+24t+2 maximized?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "−24/(−8)=3",
+            "kk": "−24/(−8)=3",
+            "en": "−24/(−8)=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-09",
@@ -11373,7 +13201,88 @@
           "kk": "25"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При c>0 из x²=c следует x=±√c. При c=0 один корень; при c<0 действительных корней нет.",
+          "kk": "c>0 болса x²=c теңдігінен x=±√c шығады. c=0 бір түбір; c<0 нақты түбір жоқ.",
+          "en": "For c>0, x²=c gives x=±√c. Zero gives one root; a negative c gives no real roots."
+        },
+        "hint": {
+          "ru": "Учти оба знака при извлечении корня.",
+          "kk": "Түбір алғанда екі таңбаны ескер.",
+          "en": "Account for both signs when solving a square equation."
+        },
+        "steps": [
+          {
+            "ru": "x²=25",
+            "kk": "x²=25",
+            "en": "x²=25"
+          },
+          {
+            "ru": "x=±√25",
+            "kk": "x=±√25",
+            "en": "x=±√25"
+          },
+          {
+            "ru": "x=−5,5",
+            "kk": "x=−5,5",
+            "en": "x=−5,5"
+          }
+        ],
+        "check": {
+          "ru": "(−5)²=5²=25",
+          "kk": "(−5)²=5²=25",
+          "en": "(−5)²=5²=25"
+        },
+        "trap": {
+          "ru": "√c обозначает неотрицательный корень, но x может быть отрицательным.",
+          "kk": "√c теріс емес түбірді білдіреді, бірақ x теріс болуы мүмкін.",
+          "en": "√c denotes the nonnegative root, but x may be negative."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько различных действительных корней? x²=81",
+            "kk": "Неше түрлі нақты түбір бар? x²=81",
+            "en": "How many distinct real roots? x²=81"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "x=±9",
+            "kk": "x=±9",
+            "en": "x=±9"
+          }
+        },
+        "option_rationales": {
+          "25": {
+            "ru": "25²=625",
+            "kk": "25²=625",
+            "en": "25²=625"
+          },
+          "5 only": {
+            "ru": "(−5)²=25",
+            "kk": "(−5)²=25",
+            "en": "(−5)²=25"
+          },
+          "-5 only": {
+            "ru": "5²=25",
+            "kk": "5²=25",
+            "en": "5²=25"
+          },
+          "±5": {
+            "ru": "(±5)²=25",
+            "kk": "(±5)²=25",
+            "en": "(±5)²=25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-10",
@@ -11396,7 +13305,66 @@
         "ru": "f(x)=a(x−2)(x−8) проходит через (0,16). Найдите a.",
         "kk": "f(x)=a(x−2)(x−8) графигі (0,16) арқылы өтеді. a табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Чтобы вычислить f(r), подставь r во все члены и соблюдай порядок действий.",
+          "kk": "f(r) есептеу үшін барлық мүшеге r қойып, амалдар ретін сақта.",
+          "en": "Evaluate f(r) by substituting r into every term and respecting operation order."
+        },
+        "hint": {
+          "ru": "Вычисли каждую степень отдельно.",
+          "kk": "Әр дәрежені бөлек есепте.",
+          "en": "Calculate each power separately."
+        },
+        "steps": [
+          {
+            "ru": "f(0)=a(0−2)(0−8)",
+            "kk": "f(0)=a(0−2)(0−8)",
+            "en": "f(0)=a(0−2)(0−8)"
+          },
+          {
+            "ru": "16=16a",
+            "kk": "16=16a",
+            "en": "16=16a"
+          },
+          {
+            "ru": "a=1",
+            "kk": "a=1",
+            "en": "a=1"
+          }
+        ],
+        "check": {
+          "ru": "f(0)=16",
+          "kk": "f(0)=16",
+          "en": "f(0)=16"
+        },
+        "trap": {
+          "ru": "Не теряй знаки коэффициентов при подстановке.",
+          "kk": "Орнына қойғанда коэффициент таңбаларын жоғалтпа.",
+          "en": "Keep coefficient signs during substitution."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: y=a(x−3)(x−5); (0,30)",
+            "kk": "a-ны тап: y=a(x−3)(x−5); (0,30)",
+            "en": "Find a: y=a(x−3)(x−5); (0,30)"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "30=15a ⇒ a=2",
+            "kk": "30=15a ⇒ a=2",
+            "en": "30=15a ⇒ a=2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-01",
@@ -11448,7 +13416,88 @@
           "kk": "Толық квадрат бөлу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При c>0 из x²=c следует x=±√c. При c=0 один корень; при c<0 действительных корней нет.",
+          "kk": "c>0 болса x²=c теңдігінен x=±√c шығады. c=0 бір түбір; c<0 нақты түбір жоқ.",
+          "en": "For c>0, x²=c gives x=±√c. Zero gives one root; a negative c gives no real roots."
+        },
+        "hint": {
+          "ru": "Учти оба знака при извлечении корня.",
+          "kk": "Түбір алғанда екі таңбаны ескер.",
+          "en": "Account for both signs when solving a square equation."
+        },
+        "steps": [
+          {
+            "ru": "x²=49",
+            "kk": "x²=49",
+            "en": "x²=49"
+          },
+          {
+            "ru": "x=±√49",
+            "kk": "x=±√49",
+            "en": "x=±√49"
+          },
+          {
+            "ru": "x=−7,7",
+            "kk": "x=−7,7",
+            "en": "x=−7,7"
+          }
+        ],
+        "check": {
+          "ru": "(−7)²=7²=49",
+          "kk": "(−7)²=7²=49",
+          "en": "(−7)²=7²=49"
+        },
+        "trap": {
+          "ru": "√c обозначает неотрицательный корень, но x может быть отрицательным.",
+          "kk": "√c теріс емес түбірді білдіреді, бірақ x теріс болуы мүмкін.",
+          "en": "√c denotes the nonnegative root, but x may be negative."
+        },
+        "alternative": {
+          "ru": "(x−7)(x+7)=0",
+          "kk": "(x−7)(x+7)=0",
+          "en": "(x−7)(x+7)=0"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²=121",
+            "kk": "Үлкен нақты түбірді тап: x²=121",
+            "en": "Find the larger real root: x²=121"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "x=±11",
+            "kk": "x=±11",
+            "en": "x=±11"
+          }
+        },
+        "option_rationales": {
+          "quadratic formula": {
+            "ru": "Квадратная формула верна, но длиннее.",
+            "kk": "Квадрат формула дұрыс, бірақ ұзақ.",
+            "en": "Quadratic formula works but is longer."
+          },
+          "square root": {
+            "ru": "x=±√49=±7",
+            "kk": "x=±√49=±7",
+            "en": "x=±√49=±7"
+          },
+          "graph only": {
+            "ru": "График не нужен для точного корня.",
+            "kk": "Дәл түбір үшін график қажет емес.",
+            "en": "A graph is unnecessary for an exact root."
+          },
+          "complete square": {
+            "ru": "Полный квадрат уже выделен.",
+            "kk": "Толық квадрат бөлінген.",
+            "en": "The square is already isolated."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-02",
@@ -11471,7 +13520,66 @@
         "ru": "Решите x²−10x+25=0.",
         "kk": "x²−10x+25=0 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Нули произведения находятся из каждого множителя. Кратность корня не увеличивает число различных корней.",
+          "kk": "Көбейтіндінің нөлдері әр көбейткіштен табылады. Түбір еселігі әртүрлі түбірлер санын арттырмайды.",
+          "en": "A product's zeros come from its factors. Multiplicity does not increase the number of distinct roots."
+        },
+        "hint": {
+          "ru": "Приравняй каждый множитель к нулю и убери повторы.",
+          "kk": "Әр көбейткішті нөлге теңестіріп, қайталауларды алып таста.",
+          "en": "Set each factor to zero and remove repetitions."
+        },
+        "steps": [
+          {
+            "ru": "x²−10x+25=0",
+            "kk": "x²−10x+25=0",
+            "en": "x²−10x+25=0"
+          },
+          {
+            "ru": "(x−5)²=0",
+            "kk": "(x−5)²=0",
+            "en": "(x−5)²=0"
+          },
+          {
+            "ru": "x=5",
+            "kk": "x=5",
+            "en": "x=5"
+          }
+        ],
+        "check": {
+          "ru": "25−50+25=0",
+          "kk": "25−50+25=0",
+          "en": "25−50+25=0"
+        },
+        "trap": {
+          "ru": "Не считай двойной корень двумя различными числами.",
+          "kk": "Қос түбірді екі әртүрлі сан деп санама.",
+          "en": "Do not count a double root as two distinct numbers."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: x²−14x+49=0",
+            "kk": "x-ті тап: x²−14x+49=0",
+            "en": "Find x: x²−14x+49=0"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "(x−7)²=0",
+            "kk": "(x−7)²=0",
+            "en": "(x−7)²=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-03",
@@ -11494,7 +13602,66 @@
         "ru": "При каком k у x²+6x+k=0 ровно один действительный корень?",
         "kk": "Қандай k кезінде x²+6x+k=0 теңдеуінің дәл бір нақты түбірі бар?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для квадратного уравнения D=b²−4ac: D>0 даёт два действительных корня, D=0 один различный, D<0 ни одного.",
+          "kk": "Квадрат теңдеу үшін D=b²−4ac: D>0 екі нақты түбір, D=0 бір түрлі, D<0 нөл.",
+          "en": "For a quadratic D=b²−4ac: positive gives two real roots, zero one distinct root, negative none."
+        },
+        "hint": {
+          "ru": "Вычисли дискриминант, затем сравни его с нулём.",
+          "kk": "Дискриминантты есептеп, нөлмен салыстыр.",
+          "en": "Calculate the discriminant and compare it with zero."
+        },
+        "steps": [
+          {
+            "ru": "D=6²−4k",
+            "kk": "D=6²−4k",
+            "en": "D=6²−4k"
+          },
+          {
+            "ru": "D=0",
+            "kk": "D=0",
+            "en": "D=0"
+          },
+          {
+            "ru": "k=9",
+            "kk": "k=9",
+            "en": "k=9"
+          }
+        ],
+        "check": {
+          "ru": "x²+6x+9=(x+3)²",
+          "kk": "x²+6x+9=(x+3)²",
+          "en": "x²+6x+9=(x+3)²"
+        },
+        "trap": {
+          "ru": "Не путай значение дискриминанта с количеством корней.",
+          "kk": "Дискриминант мәнін түбірлер санымен шатастырма.",
+          "en": "Do not confuse the discriminant value with the root count."
+        },
+        "alternative": {
+          "ru": "(x+3)²+k−9=0",
+          "kk": "(x+3)²+k−9=0",
+          "en": "(x+3)²+k−9=0"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: x²−8x+k=0; D=0",
+            "kk": "k-ны тап: x²−8x+k=0; D=0",
+            "en": "Find k: x²−8x+k=0; D=0"
+          },
+          "answer": "16",
+          "solution": {
+            "ru": "64−4k=0",
+            "kk": "64−4k=0",
+            "en": "64−4k=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-04",
@@ -11517,7 +13684,66 @@
         "ru": "Найдите минимум y=2x²−8x+3.",
         "kk": "y=2x²−8x+3 функциясының минимумын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выделение полного квадрата: x²+bx+c=(x+b/2)²+c−(b/2)².",
+          "kk": "Толық квадрат бөлу: x²+bx+c=(x+b/2)²+c−(b/2)².",
+          "en": "Completing the square: x²+bx+c=(x+b/2)²+c−(b/2)²."
+        },
+        "hint": {
+          "ru": "Возьми половину коэффициента при x и возведи в квадрат.",
+          "kk": "x коэффициентінің жартысын алып, квадратта.",
+          "en": "Take half the x coefficient and square it."
+        },
+        "steps": [
+          {
+            "ru": "2(x²−4x)+3",
+            "kk": "2(x²−4x)+3",
+            "en": "2(x²−4x)+3"
+          },
+          {
+            "ru": "2((x−2)²−4)+3",
+            "kk": "2((x−2)²−4)+3",
+            "en": "2((x−2)²−4)+3"
+          },
+          {
+            "ru": "2(x−2)²−5",
+            "kk": "2(x−2)²−5",
+            "en": "2(x−2)²−5"
+          }
+        ],
+        "check": {
+          "ru": "x=2 ⇒ 8−16+3=−5",
+          "kk": "x=2 ⇒ 8−16+3=−5",
+          "en": "x=2 ⇒ 8−16+3=−5"
+        },
+        "trap": {
+          "ru": "Добавленный внутри квадрат нужно компенсировать снаружи.",
+          "kk": "Ішке қосылған квадратты сыртта өтеу керек.",
+          "en": "Compensate outside for the square added inside."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди минимум функции: y=3x²−12x+7",
+            "kk": "Функция минимумын тап: y=3x²−12x+7",
+            "en": "Find the minimum value: y=3x²−12x+7"
+          },
+          "answer": "-5",
+          "solution": {
+            "ru": "3(x−2)²−5",
+            "kk": "3(x−2)²−5",
+            "en": "3(x−2)²−5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-05",
@@ -11540,7 +13766,66 @@
         "ru": "Представьте x²−6x+13=(x−3)²+k. Найдите k.",
         "kk": "x²−6x+13=(x−3)²+k түрінде жазыңыз. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выделение полного квадрата: x²+bx+c=(x+b/2)²+c−(b/2)².",
+          "kk": "Толық квадрат бөлу: x²+bx+c=(x+b/2)²+c−(b/2)².",
+          "en": "Completing the square: x²+bx+c=(x+b/2)²+c−(b/2)²."
+        },
+        "hint": {
+          "ru": "Возьми половину коэффициента при x и возведи в квадрат.",
+          "kk": "x коэффициентінің жартысын алып, квадратта.",
+          "en": "Take half the x coefficient and square it."
+        },
+        "steps": [
+          {
+            "ru": "(x−3)²=x²−6x+9",
+            "kk": "(x−3)²=x²−6x+9",
+            "en": "(x−3)²=x²−6x+9"
+          },
+          {
+            "ru": "9+k=13",
+            "kk": "9+k=13",
+            "en": "9+k=13"
+          },
+          {
+            "ru": "k=4",
+            "kk": "k=4",
+            "en": "k=4"
+          }
+        ],
+        "check": {
+          "ru": "x=3 ⇒ 4=4",
+          "kk": "x=3 ⇒ 4=4",
+          "en": "x=3 ⇒ 4=4"
+        },
+        "trap": {
+          "ru": "Добавленный внутри квадрат нужно компенсировать снаружи.",
+          "kk": "Ішке қосылған квадратты сыртта өтеу керек.",
+          "en": "Compensate outside for the square added inside."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: x²+10x+31=(x+5)²+k",
+            "kk": "k-ны тап: x²+10x+31=(x+5)²+k",
+            "en": "Find k: x²+10x+31=(x+5)²+k"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "31−25=6",
+            "kk": "31−25=6",
+            "en": "31−25=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-06",
@@ -11592,7 +13877,88 @@
           "kk": "(4,7)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У параболы y=a(x−h)²+k вершина (h,k); ось симметрии x=h. При a>0 минимум k, при a<0 максимум k.",
+          "kk": "y=a(x−h)²+k параболасының төбесі (h,k), симметрия осі x=h. a>0 болса минимум k, a<0 болса максимум k.",
+          "en": "For y=a(x−h)²+k, vertex is (h,k), axis x=h. If a>0, minimum k; if a<0, maximum k."
+        },
+        "hint": {
+          "ru": "Найди аргумент, при котором квадрат равен нулю.",
+          "kk": "Квадрат нөл болатын аргументті тап.",
+          "en": "Find the input where the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "x+4=0 ⇒ x=−4",
+            "kk": "x+4=0 ⇒ x=−4",
+            "en": "x+4=0 ⇒ x=−4"
+          },
+          {
+            "ru": "y=0−7",
+            "kk": "y=0−7",
+            "en": "y=0−7"
+          },
+          {
+            "ru": "(−4,−7)",
+            "kk": "(−4,−7)",
+            "en": "(−4,−7)"
+          }
+        ],
+        "check": {
+          "ru": "y(−5)=−6=y(−3)",
+          "kk": "y(−5)=−6=y(−3)",
+          "en": "y(−5)=−6=y(−3)"
+        },
+        "trap": {
+          "ru": "Не путай координату вершины h с экстремальным значением k.",
+          "kk": "Төбенің h координатасын k экстремумымен шатастырма.",
+          "en": "Do not confuse vertex coordinate h with extreme value k."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди минимум функции: y=(x−6)²−11",
+            "kk": "Функция минимумын тап: y=(x−6)²−11",
+            "en": "Find the minimum value: y=(x−6)²−11"
+          },
+          "answer": "-11",
+          "solution": {
+            "ru": "x=6 ⇒ y=−11",
+            "kk": "x=6 ⇒ y=−11",
+            "en": "x=6 ⇒ y=−11"
+          }
+        },
+        "option_rationales": {
+          "(4,-7)": {
+            "ru": "y(4)=57",
+            "kk": "y(4)=57",
+            "en": "y(4)=57"
+          },
+          "(-4,-7)": {
+            "ru": "y(−4)=−7",
+            "kk": "y(−4)=−7",
+            "en": "y(−4)=−7"
+          },
+          "(-4,7)": {
+            "ru": "y(−4)≠7",
+            "kk": "y(−4)≠7",
+            "en": "y(−4)≠7"
+          },
+          "(4,7)": {
+            "ru": "y(4)=57",
+            "kk": "y(4)=57",
+            "en": "y(4)=57"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-07",
@@ -11615,7 +13981,66 @@
         "ru": "Графики y=x² и y=6x−5 пересекаются дважды. Найдите большую абсциссу.",
         "kk": "y=x² және y=6x−5 графиктері екі нүктеде қиылысады. Үлкен абсциссаны табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Нули произведения находятся из каждого множителя. Кратность корня не увеличивает число различных корней.",
+          "kk": "Көбейтіндінің нөлдері әр көбейткіштен табылады. Түбір еселігі әртүрлі түбірлер санын арттырмайды.",
+          "en": "A product's zeros come from its factors. Multiplicity does not increase the number of distinct roots."
+        },
+        "hint": {
+          "ru": "Приравняй каждый множитель к нулю и убери повторы.",
+          "kk": "Әр көбейткішті нөлге теңестіріп, қайталауларды алып таста.",
+          "en": "Set each factor to zero and remove repetitions."
+        },
+        "steps": [
+          {
+            "ru": "x²=6x−5",
+            "kk": "x²=6x−5",
+            "en": "x²=6x−5"
+          },
+          {
+            "ru": "(x−1)(x−5)=0",
+            "kk": "(x−1)(x−5)=0",
+            "en": "(x−1)(x−5)=0"
+          },
+          {
+            "ru": "x=1,5 ⇒ 5",
+            "kk": "x=1,5 ⇒ 5",
+            "en": "x=1,5 ⇒ 5"
+          }
+        ],
+        "check": {
+          "ru": "25=6·5−5",
+          "kk": "25=6·5−5",
+          "en": "25=6·5−5"
+        },
+        "trap": {
+          "ru": "Не считай двойной корень двумя различными числами.",
+          "kk": "Қос түбірді екі әртүрлі сан деп санама.",
+          "en": "Do not count a double root as two distinct numbers."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²=9x−14",
+            "kk": "Үлкен нақты түбірді тап: x²=9x−14",
+            "en": "Find the larger real root: x²=9x−14"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "(x−2)(x−7)=0",
+            "kk": "(x−2)(x−7)=0",
+            "en": "(x−2)(x−7)=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-08",
@@ -11638,7 +14063,66 @@
         "ru": "Приведённое квадратное уравнение имеет корни 3 и 7. Найдите коэффициент при x.",
         "kk": "Бас коэффициенті 1 квадрат теңдеудің түбірлері 3 және 7. x коэффициентін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для квадратного уравнения ax²+bx+c=0 сумма корней −b/a, произведение c/a. Для приведённого кубического коэффициент x² равен минус сумме трёх корней.",
+          "kk": "ax²+bx+c=0 квадрат теңдеуінде түбірлер қосындысы −b/a, көбейтіндісі c/a. Келтірілген куб теңдеуінде x² коэффициенті үш түбір қосындысының терісіне тең.",
+          "en": "For ax²+bx+c=0, root sum is −b/a and product c/a. For a monic cubic the x² coefficient is the negative sum of its three roots."
+        },
+        "hint": {
+          "ru": "Свяжи нужный коэффициент с суммой или произведением корней.",
+          "kk": "Қажетті коэффициентті түбірлер қосындысы не көбейтіндісімен байланыстыр.",
+          "en": "Relate the requested coefficient to the root sum or product."
+        },
+        "steps": [
+          {
+            "ru": "(x−3)(x−7)",
+            "kk": "(x−3)(x−7)",
+            "en": "(x−3)(x−7)"
+          },
+          {
+            "ru": "x²−(3+7)x+21",
+            "kk": "x²−(3+7)x+21",
+            "en": "x²−(3+7)x+21"
+          },
+          {
+            "ru": "b=−10",
+            "kk": "b=−10",
+            "en": "b=−10"
+          }
+        ],
+        "check": {
+          "ru": "−b/a=10",
+          "kk": "−b/a=10",
+          "en": "−b/a=10"
+        },
+        "trap": {
+          "ru": "В формуле суммы есть минус; для неприведённого квадратного уравнения дели на a.",
+          "kk": "Қосынды формуласында минус бар; келтірілмеген квадрат теңдеуінде a-ға бөл.",
+          "en": "The sum formula has a minus sign; for nonmonic quadratics divide by a."
+        },
+        "alternative": {
+          "ru": "Раскрой множители и сопоставь все коэффициенты.",
+          "kk": "Көбейткіштерді ашып, барлық коэффициенттерді салыстыр.",
+          "en": "Expand the factors and compare all coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди указанный коэффициент: x: (x−4)(x+9)",
+            "kk": "Көрсетілген коэффициентті тап: x: (x−4)(x+9)",
+            "en": "Find the specified coefficient: x: (x−4)(x+9)"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "x²+5x−36",
+            "kk": "x²+5x−36",
+            "en": "x²+5x−36"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-09",
@@ -11661,7 +14145,66 @@
         "ru": "Прямоугольник со сторонами x и x+3 имеет площадь 40. Найдите положительное x.",
         "kk": "Қабырғалары x және x+3 тіктөртбұрыштың ауданы 40. Оң x-ті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Алгебраическая модель геометрической задачи должна сохранять ограничения величин: длины положительны.",
+          "kk": "Геометриялық есептің алгебралық моделі шамалар шектеуін сақтауы керек: ұзындықтар оң.",
+          "en": "An algebraic geometry model must retain physical constraints: lengths are positive."
+        },
+        "hint": {
+          "ru": "Запиши площадь как произведение сторон; после решения проверь положительность.",
+          "kk": "Ауданды қабырғалар көбейтіндісі ретінде жаз; шешкеннен кейін оңдықты тексер.",
+          "en": "Write area as a product of sides, then check positivity."
+        },
+        "steps": [
+          {
+            "ru": "x(x+3)=40",
+            "kk": "x(x+3)=40",
+            "en": "x(x+3)=40"
+          },
+          {
+            "ru": "(x+8)(x−5)=0",
+            "kk": "(x+8)(x−5)=0",
+            "en": "(x+8)(x−5)=0"
+          },
+          {
+            "ru": "x=5; −8<0",
+            "kk": "x=5; −8<0",
+            "en": "x=5; −8<0"
+          }
+        ],
+        "check": {
+          "ru": "5·8=40",
+          "kk": "5·8=40",
+          "en": "5·8=40"
+        },
+        "trap": {
+          "ru": "Отрицательный корень уравнения не может быть длиной.",
+          "kk": "Теңдеудің теріс түбірі ұзындық бола алмайды.",
+          "en": "A negative equation root cannot be a length."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди положительный корень: x(x+4)=45",
+            "kk": "Оң түбірді тап: x(x+4)=45",
+            "en": "Find the positive root: x(x+4)=45"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "(x−5)(x+9)=0",
+            "kk": "(x−5)(x+9)=0",
+            "en": "(x−5)(x+9)=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-10",
@@ -11684,7 +14227,66 @@
         "ru": "Горизонтальная прямая y=k касается y=x²−6x+13 в одной точке. Найдите k.",
         "kk": "y=k көлденең түзуі y=x²−6x+13 параболасына бір нүктеде жанасады. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У параболы y=a(x−h)²+k вершина (h,k); ось симметрии x=h. При a>0 минимум k, при a<0 максимум k.",
+          "kk": "y=a(x−h)²+k параболасының төбесі (h,k), симметрия осі x=h. a>0 болса минимум k, a<0 болса максимум k.",
+          "en": "For y=a(x−h)²+k, vertex is (h,k), axis x=h. If a>0, minimum k; if a<0, maximum k."
+        },
+        "hint": {
+          "ru": "Найди аргумент, при котором квадрат равен нулю.",
+          "kk": "Квадрат нөл болатын аргументті тап.",
+          "en": "Find the input where the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "x²−6x+13=(x−3)²+4",
+            "kk": "x²−6x+13=(x−3)²+4",
+            "en": "x²−6x+13=(x−3)²+4"
+          },
+          {
+            "ru": "(x−3)²≥0",
+            "kk": "(x−3)²≥0",
+            "en": "(x−3)²≥0"
+          },
+          {
+            "ru": "k=4",
+            "kk": "k=4",
+            "en": "k=4"
+          }
+        ],
+        "check": {
+          "ru": "x=3 ⇒ y=4",
+          "kk": "x=3 ⇒ y=4",
+          "en": "x=3 ⇒ y=4"
+        },
+        "trap": {
+          "ru": "Не путай координату вершины h с экстремальным значением k.",
+          "kk": "Төбенің h координатасын k экстремумымен шатастырма.",
+          "en": "Do not confuse vertex coordinate h with extreme value k."
+        },
+        "alternative": {
+          "ru": "Проверь нули, вершину или пересечения на графике; затем подтверди результат алгебраически.",
+          "kk": "Графикте нөлдерді, төбені немесе қиылысуларды тексер; кейін алгебралық түрде раста.",
+          "en": "Check zeros, vertex or intersections on a graph; confirm algebraically."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k, при котором y=k касается y=x²+4x+9.",
+            "kk": "y=k түзуі y=x²+4x+9 параболасына жанасатын k-ны тап.",
+            "en": "Find k for which y=k is tangent to y=x²+4x+9."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "y=(x+2)²+5",
+            "kk": "y=(x+2)²+5",
+            "en": "y=(x+2)²+5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-01",
