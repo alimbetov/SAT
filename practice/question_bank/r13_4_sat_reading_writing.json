@@ -8081,20 +8081,20 @@
       "skill": "transition",
       "difficulty": "provisional_medium",
       "type": "multiple_choice",
-      "passage_en": "The research team planned to use printed maps during the expedition. The printing service canceled the order. ___, the team downloaded digital maps before departure.",
+      "passage_en": "The research team planned to use printed maps during the expedition. The printing service canceled the order, leaving the team without the maps it needed. ___, the team downloaded digital maps as replacements before departure.",
       "prompt_en": "Which choice completes the text with the most logical transition?",
       "options_en": [
         "For example",
         "Consequently",
-        "Nevertheless",
+        "By contrast",
         "Similarly"
       ],
       "key": "B",
       "answer_en": "Consequently",
       "explanation": {
-        "en": "Consequently connects the cancellation to the resulting new action.",
-        "ru": "Consequently связывает отмену с последующим действием.",
-        "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+        "en": "Consequently marks the replacement download as a direct result of the canceled order.",
+        "ru": "Consequently показывает, что загрузка карт на замену стала прямым следствием отмены заказа.",
+        "kk": "Consequently балама карталарды жүктеу тапсырыстың жойылуының тікелей салдары екенін көрсетеді."
       },
       "pedagogy": {
         "version": "extra/1",
@@ -8105,58 +8105,58 @@
           "kk": "Байланыстырушы сөз алдыңғы оқиғаның салдарын білдіре алады."
         },
         "hint": {
-          "en": "What changed the team's original plan?",
-          "ru": "Что изменило первоначальный план команды?",
-          "kk": "Топтың бастапқы жоспарын не өзгертті?"
+          "en": "Identify the event that disrupted the plan.",
+          "ru": "Определи событие, нарушившее план.",
+          "kk": "Жоспарды бұзған оқиғаны анықта."
         },
         "progressive_hints": [
           {
-            "en": "What changed the team's original plan?",
-            "ru": "Что изменило первоначальный план команды?",
-            "kk": "Топтың бастапқы жоспарын не өзгертті?"
+            "en": "Identify the event that disrupted the plan.",
+            "ru": "Определи событие, нарушившее план.",
+            "kk": "Жоспарды бұзған оқиғаны анықта."
           },
           {
-            "en": "The final action responds to the cancellation.",
-            "ru": "Последнее действие является реакцией на отмену.",
-            "kk": "Соңғы әрекет тапсырыстың жойылуына жауап."
+            "en": "Ask why the team needed digital replacements.",
+            "ru": "Почему команде понадобилась цифровая замена?",
+            "kk": "Топқа цифрлық балама не үшін қажет болды?"
           },
           {
-            "en": "Choose the connector that marks cause followed by result.",
-            "ru": "Выбери связку, обозначающую причину и последствие.",
-            "kk": "Себептен кейін салдар келетінін білдіретін байланыстырушыны таңда."
+            "en": "Choose a connector that signals a result, not a comparison.",
+            "ru": "Выбери связку, обозначающую следствие, а не сравнение.",
+            "kk": "Салыстыруды емес, салдарды білдіретін байланыстырушыны таңда."
           }
         ],
         "steps": [
           {
-            "en": "What changed the team's original plan?",
-            "ru": "Что изменило первоначальный план команды?",
-            "kk": "Топтың бастапқы жоспарын не өзгертті?"
+            "en": "Identify the event that disrupted the plan.",
+            "ru": "Определи событие, нарушившее план.",
+            "kk": "Жоспарды бұзған оқиғаны анықта."
           },
           {
-            "en": "The final action responds to the cancellation.",
-            "ru": "Последнее действие является реакцией на отмену.",
-            "kk": "Соңғы әрекет тапсырыстың жойылуына жауап."
+            "en": "Ask why the team needed digital replacements.",
+            "ru": "Почему команде понадобилась цифровая замена?",
+            "kk": "Топқа цифрлық балама не үшін қажет болды?"
           },
           {
-            "en": "Consequently connects the cancellation to the resulting new action.",
-            "ru": "Consequently связывает отмену с последующим действием.",
-            "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+            "en": "Consequently marks the replacement download as a direct result of the canceled order.",
+            "ru": "Consequently показывает, что загрузка карт на замену стала прямым следствием отмены заказа.",
+            "kk": "Consequently балама карталарды жүктеу тапсырыстың жойылуының тікелей салдары екенін көрсетеді."
           }
         ],
         "check": {
-          "en": "Consequently connects the cancellation to the resulting new action.",
-          "ru": "Consequently связывает отмену с последующим действием.",
-          "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+          "en": "Consequently marks the replacement download as a direct result of the canceled order.",
+          "ru": "Consequently показывает, что загрузка карт на замену стала прямым следствием отмены заказа.",
+          "kk": "Consequently балама карталарды жүктеу тапсырыстың жойылуының тікелей салдары екенін көрсетеді."
         },
         "trap": {
-          "en": "Nevertheless normally signals an opposing or unexpected continuation, not the direct response described.",
-          "ru": "Nevertheless обычно вводит противопоставление или неожиданный результат, а не описанную прямую реакцию.",
-          "kk": "Nevertheless әдетте тікелей жауапты емес, қарама-қайшы немесе күтпеген жалғасты білдіреді."
+          "en": "By contrast compares differences; the last sentence describes a direct consequence.",
+          "ru": "By contrast сопоставляет различия; последнее предложение описывает прямое следствие.",
+          "kk": "By contrast айырмашылықтарды салыстырады; соңғы сөйлем тікелей салдарды сипаттайды."
         },
         "alternative": {
-          "en": "Choose the connector that marks cause followed by result.",
-          "ru": "Выбери связку, обозначающую причину и последствие.",
-          "kk": "Себептен кейін салдар келетінін білдіретін байланыстырушыны таңда."
+          "en": "Use a cause-to-result arrow between the two events.",
+          "ru": "Соедини события стрелкой от причины к следствию.",
+          "kk": "Екі оқиғаны себептен салдарға бағытталған көрсеткімен байланыстыр."
         },
         "mnemonic": {
           "en": "Draw an arrow from cause to effect: consequently/therefore label the arrow. A contrast instead turns against an expectation.",
@@ -8183,24 +8183,24 @@
         },
         "option_rationales": {
           "For example": {
-            "en": "The download is not an example of cancellation.",
-            "ru": "Загрузка — не пример отмены.",
-            "kk": "Жүктеу тапсырыстың жойылуына мысал емес."
+            "en": "Downloading replacements is not an example of an order cancellation.",
+            "ru": "Загрузка замены — не пример отмены заказа.",
+            "kk": "Балама карталарды жүктеу тапсырыстың жойылуына мысал емес."
           },
           "Consequently": {
-            "en": "Consequently connects the cancellation to the resulting new action.",
-            "ru": "Consequently связывает отмену с последующим действием.",
-            "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+            "en": "Consequently marks the replacement download as a direct result of the canceled order.",
+            "ru": "Consequently показывает, что загрузка карт на замену стала прямым следствием отмены заказа.",
+            "kk": "Consequently балама карталарды жүктеу тапсырыстың жойылуының тікелей салдары екенін көрсетеді."
           },
-          "Nevertheless": {
-            "en": "Nevertheless normally signals an opposing or unexpected continuation, not the direct response described.",
-            "ru": "Nevertheless обычно вводит противопоставление или неожиданный результат, а не описанную прямую реакцию.",
-            "kk": "Nevertheless әдетте тікелей жауапты емес, қарама-қайшы немесе күтпеген жалғасты білдіреді."
+          "By contrast": {
+            "en": "By contrast compares differences; the last sentence describes a direct consequence.",
+            "ru": "By contrast сопоставляет различия; последнее предложение описывает прямое следствие.",
+            "kk": "By contrast айырмашылықтарды салыстырады; соңғы сөйлем тікелей салдарды сипаттайды."
           },
           "Similarly": {
-            "en": "Similarly requires a parallel case; no such comparison is made.",
-            "ru": "Similarly требует параллельного случая, которого здесь нет.",
-            "kk": "Similarly ұқсас жағдайды қажет етеді, мұнда салыстыру жоқ."
+            "en": "Similarly requires a parallel case rather than a causal response.",
+            "ru": "Similarly требует аналогичного случая, а не реакции на причину.",
+            "kk": "Similarly себепке жауапты емес, ұқсас жағдайды қажет етеді."
           }
         }
       }
@@ -10941,126 +10941,126 @@
       "skill": "command_of_evidence_textual",
       "difficulty": "provisional_medium",
       "type": "multiple_choice",
-      "passage_en": "A study of a fictional island's lizards found that individuals resting on pale rocks were harder for observers to detect than those resting on dark rocks. The lizards' skin color was pale in both settings.",
+      "passage_en": "Researchers studying a fictional island hypothesize that pale lizards are harder to detect when their skin matches the rocks beneath them. To test the effect of background color, the researchers place identical pale lizard models on pale and dark rocks.",
       "prompt_en": "Which finding would most directly support the claim that background matching reduces detection?",
       "options_en": [
-        "Pale rocks were more abundant.",
-        "Lizards rested at noon.",
-        "The island had several plant species.",
-        "Observers detected fewer pale lizards on pale rocks than on dark rocks."
+        "Observers spotted fewer models on pale rocks, but those rocks were farther away.",
+        "Observers spent less time searching pale rocks than dark rocks.",
+        "Observers found models on both backgrounds equally easy to detect.",
+        "With viewing distance, lighting, and search time held constant, observers spotted fewer models on pale rocks than on dark rocks."
       ],
       "key": "D",
-      "answer_en": "Observers detected fewer pale lizards on pale rocks than on dark rocks.",
+      "answer_en": "With viewing distance, lighting, and search time held constant, observers spotted fewer models on pale rocks than on dark rocks.",
       "explanation": {
-        "en": "It directly compares detection while skin color stays constant.",
-        "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
-        "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+        "en": "The controlled comparison changes background color while keeping other detection conditions constant. Fewer detections on matching rocks directly support the hypothesis.",
+        "ru": "В контролируемом сравнении меняется цвет фона, а остальные условия обнаружения сохраняются. Меньшее число обнаружений на совпадающем фоне подтверждает гипотезу.",
+        "kk": "Бақыланатын салыстыруда фон түсі өзгереді, ал анықтаудың басқа шарттары бірдей сақталады. Түсі сәйкес тастарда үлгілердің азырақ байқалуы гипотезаны қолдайды."
       },
       "pedagogy": {
         "version": "extra/1",
         "status": "author_reviewed_candidate",
         "concept": {
-          "en": "Evidence must test the specific relationship in a claim.",
-          "ru": "Доказательство должно проверять конкретную связь в тезисе.",
-          "kk": "Дәлел тұжырымдағы нақты байланысты тексеруі тиіс."
+          "en": "Evidence is strongest when the comparison tests the claimed relationship and controls plausible confounding factors.",
+          "ru": "Доказательство сильнее, когда сравнение проверяет заявленную связь и контролирует возможные смешивающие факторы.",
+          "kk": "Салыстыру мәлімделген байланысты тексеріп, ықтимал араласушы факторларды бақылағанда дәлел күштірек болады."
         },
         "hint": {
-          "en": "Identify the proposed mechanism.",
-          "ru": "Определи предполагаемый механизм.",
-          "kk": "Ұсынылған механизмді анықта."
+          "en": "Identify the predicted relationship between background color and detection.",
+          "ru": "Определи предполагаемую связь цвета фона с обнаружением.",
+          "kk": "Фон түсі мен анықталу арасындағы болжамды байланысты анықта."
         },
         "progressive_hints": [
           {
-            "en": "Identify the proposed mechanism.",
-            "ru": "Определи предполагаемый механизм.",
-            "kk": "Ұсынылған механизмді анықта."
+            "en": "Identify the predicted relationship between background color and detection.",
+            "ru": "Определи предполагаемую связь цвета фона с обнаружением.",
+            "kk": "Фон түсі мен анықталу арасындағы болжамды байланысты анықта."
           },
           {
-            "en": "Which variable is held constant?",
-            "ru": "Какая переменная неизменна?",
-            "kk": "Қай айнымалы тұрақты?"
+            "en": "Look for a comparison that rules out distance, lighting and search time as alternative explanations.",
+            "ru": "Найди сравнение, исключающее расстояние, освещение и время поиска как альтернативные объяснения.",
+            "kk": "Қашықтық, жарық және іздеу уақытының әсерін жоққа шығаратын салыстыруды ізде."
           },
           {
-            "en": "Compare detection across different backgrounds.",
-            "ru": "Сравни обнаружение на разных фонах.",
-            "kk": "Әртүрлі фонда байқалуын салыстыр."
+            "en": "Choose the controlled result showing fewer detections on the matching background.",
+            "ru": "Выбери контролируемый результат с меньшим числом обнаружений на совпадающем фоне.",
+            "kk": "Түсі сәйкес фонда азырақ анықталуды көрсететін бақыланатын нәтижені таңда."
           }
         ],
         "steps": [
           {
-            "en": "Identify the proposed mechanism.",
-            "ru": "Определи предполагаемый механизм.",
-            "kk": "Ұсынылған механизмді анықта."
+            "en": "Identify the predicted relationship between background color and detection.",
+            "ru": "Определи предполагаемую связь цвета фона с обнаружением.",
+            "kk": "Фон түсі мен анықталу арасындағы болжамды байланысты анықта."
           },
           {
-            "en": "Which variable is held constant?",
-            "ru": "Какая переменная неизменна?",
-            "kk": "Қай айнымалы тұрақты?"
+            "en": "Look for a comparison that rules out distance, lighting and search time as alternative explanations.",
+            "ru": "Найди сравнение, исключающее расстояние, освещение и время поиска как альтернативные объяснения.",
+            "kk": "Қашықтық, жарық және іздеу уақытының әсерін жоққа шығаратын салыстыруды ізде."
           },
           {
-            "en": "It directly compares detection while skin color stays constant.",
-            "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
-            "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+            "en": "The controlled comparison changes background color while keeping other detection conditions constant. Fewer detections on matching rocks directly support the hypothesis.",
+            "ru": "В контролируемом сравнении меняется цвет фона, а остальные условия обнаружения сохраняются. Меньшее число обнаружений на совпадающем фоне подтверждает гипотезу.",
+            "kk": "Бақыланатын салыстыруда фон түсі өзгереді, ал анықтаудың басқа шарттары бірдей сақталады. Түсі сәйкес тастарда үлгілердің азырақ байқалуы гипотезаны қолдайды."
           }
         ],
         "check": {
-          "en": "It directly compares detection while skin color stays constant.",
-          "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
-          "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+          "en": "The controlled comparison changes background color while keeping other detection conditions constant. Fewer detections on matching rocks directly support the hypothesis.",
+          "ru": "В контролируемом сравнении меняется цвет фона, а остальные условия обнаружения сохраняются. Меньшее число обнаружений на совпадающем фоне подтверждает гипотезу.",
+          "kk": "Бақыланатын салыстыруда фон түсі өзгереді, ал анықтаудың басқа шарттары бірдей сақталады. Түсі сәйкес тастарда үлгілердің азырақ байқалуы гипотезаны қолдайды."
         },
         "trap": {
-          "en": "Rock abundance does not measure detection.",
-          "ru": "Число камней не измеряет обнаружение.",
-          "kk": "Тас саны байқалуды өлшемейді."
+          "en": "Fewer detections alone are not enough if distance or search time also differs.",
+          "ru": "Одного уменьшения числа обнаружений недостаточно, если различаются расстояние или время поиска.",
+          "kk": "Қашықтық не іздеу уақыты да өзгерсе, азырақ анықталу жеткілікті дәлел емес."
         },
         "alternative": {
-          "en": "Make a two-column comparison with skin color fixed.",
-          "ru": "Составь сравнение при фиксированном цвете кожи.",
-          "kk": "Тері түсі тұрақты екі бағанды салыстыру жаса."
+          "en": "Make a table of background color, controlled conditions and detection outcome.",
+          "ru": "Составь таблицу цвета фона, контролируемых условий и результата обнаружения.",
+          "kk": "Фон түсі, бақыланатын шарттар және анықталу нәтижесі бойынша кесте жаса."
         },
         "mnemonic": {
-          "en": "Same subject, different condition, measured outcome.",
-          "ru": "Тот же объект, разные условия, измеренный результат.",
-          "kk": "Бір нысан, әртүрлі жағдай, өлшенген нәтиже."
+          "en": "Change one factor; hold the rest steady; measure the outcome.",
+          "ru": "Меняй один фактор, сохраняй остальные, измеряй результат.",
+          "kk": "Бір факторды өзгерт, қалғанын тұрақты ұста, нәтижені өлше."
         },
         "recall_prompt": {
-          "en": "Design a comparison testing whether matching color hides an object.",
-          "ru": "Придумай сравнение для проверки маскировки цветом.",
-          "kk": "Түс сәйкестігі нысанды жасыра ма, салыстыру ойлап тап."
+          "en": "Explain why unequal search times could invalidate a camouflage comparison.",
+          "ru": "Объясни, почему разное время поиска может исказить сравнение маскировки.",
+          "kk": "Іздеу уақыты әртүрлі болса, бүркемелеуді салыстыру неліктен бұрмаланатынын түсіндір."
         },
         "transfer": {
           "prompt": {
-            "en": "A: identical gray tokens are harder to find on gray paper than white paper. B: gray paper costs less. Which supports camouflage?",
-            "ru": "Выполни задание: A: identical gray tokens are harder to find on gray paper than white paper. B: gray paper costs less. Which supports camouflage?",
-            "kk": "Тапсырманы орында: A: identical gray tokens are harder to find on gray paper than white paper. B: gray paper costs less. Which supports camouflage?"
+            "en": "A team tests whether a textured surface makes a marker harder to find. Which comparison isolates texture? A: same lighting and search time, different textures. B: different textures and different lighting.",
+            "ru": "Какое сравнение выделяет эффект текстуры? A: same lighting and search time, different textures. B: different textures and different lighting.",
+            "kk": "Текстураның әсерін қай салыстыру бөліп көрсетеді? A: same lighting and search time, different textures. B: different textures and different lighting."
           },
           "answer": "A",
           "solution": {
-            "en": "A measures detection across backgrounds.",
-            "ru": "A измеряет обнаружение на разных фонах.",
-            "kk": "A әртүрлі фонда байқалуды өлшейді."
+            "en": "A changes texture while controlling lighting and search time; B confounds texture with lighting.",
+            "ru": "A меняет текстуру при одинаковом освещении и времени поиска; B смешивает эффекты текстуры и освещения.",
+            "kk": "A жарық пен іздеу уақытын тұрақты ұстап, текстураны өзгертеді; B текстура мен жарық әсерін араластырады."
           }
         },
         "option_rationales": {
-          "Observers detected fewer pale lizards on pale rocks than on dark rocks.": {
-            "en": "It directly compares detection while skin color stays constant.",
-            "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
-            "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+          "Observers spotted fewer models on pale rocks, but those rocks were farther away.": {
+            "en": "Greater viewing distance could explain the lower detection count.",
+            "ru": "Большее расстояние может объяснять снижение обнаружения.",
+            "kk": "Алысырақ қашықтық анықталудың азаюын түсіндіруі мүмкін."
           },
-          "Pale rocks were more abundant.": {
-            "en": "Rock abundance does not measure detection.",
-            "ru": "Число камней не измеряет обнаружение.",
-            "kk": "Тас саны байқалуды өлшемейді."
+          "Observers spent less time searching pale rocks than dark rocks.": {
+            "en": "Unequal search time confounds a comparison and does not establish a background effect.",
+            "ru": "Разное время поиска искажает сравнение и не устанавливает эффект фона.",
+            "kk": "Іздеу уақытының әртүрлі болуы салыстыруды бұрмалайды және фон әсерін анықтамайды."
           },
-          "Lizards rested at noon.": {
-            "en": "Resting time does not compare backgrounds.",
-            "ru": "Время отдыха не сравнивает фон.",
-            "kk": "Демалыс уақыты фонды салыстырмайды."
+          "Observers found models on both backgrounds equally easy to detect.": {
+            "en": "Equal detection does not support the predicted advantage of matching color.",
+            "ru": "Одинаковое обнаружение не подтверждает ожидаемое преимущество совпадения цвета.",
+            "kk": "Бірдей анықталу түс сәйкестігінің болжамды артықшылығын қолдамайды."
           },
-          "The island had several plant species.": {
-            "en": "Plant diversity is unrelated to the measured relationship.",
-            "ru": "Разнообразие растений не связано с измеряемой связью.",
-            "kk": "Өсімдік алуандығы өлшенетін байланысқа қатыссыз."
+          "With viewing distance, lighting, and search time held constant, observers spotted fewer models on pale rocks than on dark rocks.": {
+            "en": "The controlled comparison changes background color while keeping other detection conditions constant. Fewer detections on matching rocks directly support the hypothesis.",
+            "ru": "В контролируемом сравнении меняется цвет фона, а остальные условия обнаружения сохраняются. Меньшее число обнаружений на совпадающем фоне подтверждает гипотезу.",
+            "kk": "Бақыланатын салыстыруда фон түсі өзгереді, ал анықтаудың басқа шарттары бірдей сақталады. Түсі сәйкес тастарда үлгілердің азырақ байқалуы гипотезаны қолдайды."
           }
         }
       }
@@ -13151,7 +13151,7 @@
       "skill": "form_structure_sense",
       "difficulty": "provisional_medium",
       "type": "multiple_choice",
-      "passage_en": "By the time the train arrived yesterday, the maintenance crew ___ the track inspection. Choose the form that explicitly marks completion before the arrival.",
+      "passage_en": "When the train arrived at the station yesterday, the maintenance crew was already packing away its tools because it ___ the track inspection.",
       "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
       "options_en": [
         "had finished",
@@ -13162,9 +13162,9 @@
       "key": "A",
       "answer_en": "had finished",
       "explanation": {
-        "en": "Had finished places completion before arrival in the past.",
-        "ru": "Had finished помещает завершение до прибытия в прошлом.",
-        "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+        "en": "Had finished places the inspection before the past reference point, when the crew was packing away its tools.",
+        "ru": "Had finished помещает завершение проверки до точки отсчёта в прошлом, когда бригада уже убирала инструменты.",
+        "kk": "Had finished тексерудің бригада құралдарын жинап жатқан өткен уақыт нүктесіне дейін аяқталғанын көрсетеді."
       },
       "pedagogy": {
         "version": "extra/1",
@@ -13175,48 +13175,48 @@
           "kk": "Past perfect өткендегі басқа уақыт нүктесінен бұрын аяқталуды білдіреді."
         },
         "hint": {
-          "en": "Locate the past reference point.",
+          "en": "Locate the past reference point in the sentence.",
           "ru": "Найди точку отсчёта в прошлом.",
-          "kk": "Өткендегі уақыт нүктесін тап."
+          "kk": "Сөйлемдегі өткен уақыт нүктесін тап."
         },
         "progressive_hints": [
           {
-            "en": "Locate the past reference point.",
+            "en": "Locate the past reference point in the sentence.",
             "ru": "Найди точку отсчёта в прошлом.",
-            "kk": "Өткендегі уақыт нүктесін тап."
+            "kk": "Сөйлемдегі өткен уақыт нүктесін тап."
           },
           {
-            "en": "Which action happened earlier?",
-            "ru": "Какое действие произошло раньше?",
-            "kk": "Қай әрекет бұрын болды?"
+            "en": "The tools were being put away after the inspection was complete.",
+            "ru": "Инструменты убирали после завершения проверки.",
+            "kk": "Құралдарды тексеру аяқталғаннан кейін жинап жатты."
           },
           {
-            "en": "Choose the tense explicitly marking earlier completion.",
-            "ru": "Выбери время, явно отмечающее предшествующее завершение.",
-            "kk": "Бұрын аяқталуды нақты білдіретін шақты таңда."
+            "en": "Choose the verb form that places completion before another past event.",
+            "ru": "Выбери форму, обозначающую завершение до другого события в прошлом.",
+            "kk": "Басқа өткен оқиғаға дейін аяқталуды білдіретін етістік формасын таңда."
           }
         ],
         "steps": [
           {
-            "en": "Locate the past reference point.",
+            "en": "Locate the past reference point in the sentence.",
             "ru": "Найди точку отсчёта в прошлом.",
-            "kk": "Өткендегі уақыт нүктесін тап."
+            "kk": "Сөйлемдегі өткен уақыт нүктесін тап."
           },
           {
-            "en": "Which action happened earlier?",
-            "ru": "Какое действие произошло раньше?",
-            "kk": "Қай әрекет бұрын болды?"
+            "en": "The tools were being put away after the inspection was complete.",
+            "ru": "Инструменты убирали после завершения проверки.",
+            "kk": "Құралдарды тексеру аяқталғаннан кейін жинап жатты."
           },
           {
-            "en": "Had finished places completion before arrival in the past.",
-            "ru": "Had finished помещает завершение до прибытия в прошлом.",
-            "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+            "en": "Had finished places the inspection before the past reference point, when the crew was packing away its tools.",
+            "ru": "Had finished помещает завершение проверки до точки отсчёта в прошлом, когда бригада уже убирала инструменты.",
+            "kk": "Had finished тексерудің бригада құралдарын жинап жатқан өткен уақыт нүктесіне дейін аяқталғанын көрсетеді."
           }
         ],
         "check": {
-          "en": "Had finished places completion before arrival in the past.",
-          "ru": "Had finished помещает завершение до прибытия в прошлом.",
-          "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+          "en": "Had finished places the inspection before the past reference point, when the crew was packing away its tools.",
+          "ru": "Had finished помещает завершение проверки до точки отсчёта в прошлом, когда бригада уже убирала инструменты.",
+          "kk": "Had finished тексерудің бригада құралдарын жинап жатқан өткен уақыт нүктесіне дейін аяқталғанын көрсетеді."
         },
         "trap": {
           "en": "Has finished links to the present rather than that past reference point.",
@@ -13253,9 +13253,9 @@
         },
         "option_rationales": {
           "had finished": {
-            "en": "Had finished places completion before arrival in the past.",
-            "ru": "Had finished помещает завершение до прибытия в прошлом.",
-            "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+            "en": "Had finished places the inspection before the past reference point, when the crew was packing away its tools.",
+            "ru": "Had finished помещает завершение проверки до точки отсчёта в прошлом, когда бригада уже убирала инструменты.",
+            "kk": "Had finished тексерудің бригада құралдарын жинап жатқан өткен уақыт нүктесіне дейін аяқталғанын көрсетеді."
           },
           "has finished": {
             "en": "Has finished links to the present rather than that past reference point.",
@@ -14061,7 +14061,7 @@
       "skill": "words",
       "difficulty": "provisional_medium",
       "type": "multiple_choice",
-      "passage_en": "The scientist's initial description was broad, but later observations allowed her to ___ the species' geographic range to three valleys.",
+      "passage_en": "The scientist had planned to survey twelve valleys, but a shortage of field staff forced her to ___ the study to three valleys.",
       "prompt_en": "Which choice completes the text with the most logical and precise word?",
       "options_en": [
         "restrict",
@@ -14072,9 +14072,9 @@
       "key": "A",
       "answer_en": "restrict",
       "explanation": {
-        "en": "Restrict means limit the range.",
-        "ru": "Restrict означает ограничить ареал.",
-        "kk": "Restrict ареалды шектеу деген сөз."
+        "en": "Restrict means deliberately limit the scope of the study. Staff shortages forced the scientist to survey three valleys instead of twelve.",
+        "ru": "Restrict означает намеренно ограничить масштаб исследования. Нехватка сотрудников вынудила учёного обследовать три долины вместо двенадцати.",
+        "kk": "Restrict зерттеу ауқымын әдейі шектеуді білдіреді. Қызметкерлердің жетіспеуі ғалымды он екі аңғардың орнына үш аңғарды зерттеуге мәжбүр етті."
       },
       "pedagogy": {
         "version": "extra/1",
@@ -14085,58 +14085,58 @@
           "kk": "Контекст өзгерістің жалпы синонимін емес, тарылту мағынасын талап етуі мүмкін."
         },
         "hint": {
-          "en": "Contrast broad with three valleys.",
-          "ru": "Сопоставь broad и three valleys.",
-          "kk": "Broad пен three valleys сөздерін салыстыр."
+          "en": "Compare the planned twelve valleys with the final three.",
+          "ru": "Сравни запланированные двенадцать долин с итоговыми тремя.",
+          "kk": "Жоспарланған он екі аңғарды соңғы үш аңғармен салыстыр."
         },
         "progressive_hints": [
           {
-            "en": "Contrast broad with three valleys.",
-            "ru": "Сопоставь broad и three valleys.",
-            "kk": "Broad пен three valleys сөздерін салыстыр."
+            "en": "Compare the planned twelve valleys with the final three.",
+            "ru": "Сравни запланированные двенадцать долин с итоговыми тремя.",
+            "kk": "Жоспарланған он екі аңғарды соңғы үш аңғармен салыстыр."
           },
           {
-            "en": "Decide whether the range grows or shrinks.",
-            "ru": "Определи, расширяется или сужается ареал.",
-            "kk": "Ареал кеңейе ме, тарыла ма, анықта."
+            "en": "The staff shortage reduces the study's scope; it does not change the species' actual distribution.",
+            "ru": "Нехватка сотрудников сокращает масштаб исследования, а не фактический ареал вида.",
+            "kk": "Қызметкерлердің жетіспеуі түрдің нақты таралу аймағын емес, зерттеу ауқымын қысқартады."
           },
           {
-            "en": "Choose the verb that sets a narrower limit.",
-            "ru": "Выбери глагол, устанавливающий более узкую границу.",
-            "kk": "Тар шек орнататын етістікті таңда."
+            "en": "Choose the verb meaning to set a limit on the study.",
+            "ru": "Выбери глагол, означающий ограничить исследование.",
+            "kk": "Зерттеуге шек қоюды білдіретін етістікті таңда."
           }
         ],
         "steps": [
           {
-            "en": "Contrast broad with three valleys.",
-            "ru": "Сопоставь broad и three valleys.",
-            "kk": "Broad пен three valleys сөздерін салыстыр."
+            "en": "Compare the planned twelve valleys with the final three.",
+            "ru": "Сравни запланированные двенадцать долин с итоговыми тремя.",
+            "kk": "Жоспарланған он екі аңғарды соңғы үш аңғармен салыстыр."
           },
           {
-            "en": "Decide whether the range grows or shrinks.",
-            "ru": "Определи, расширяется или сужается ареал.",
-            "kk": "Ареал кеңейе ме, тарыла ма, анықта."
+            "en": "The staff shortage reduces the study's scope; it does not change the species' actual distribution.",
+            "ru": "Нехватка сотрудников сокращает масштаб исследования, а не фактический ареал вида.",
+            "kk": "Қызметкерлердің жетіспеуі түрдің нақты таралу аймағын емес, зерттеу ауқымын қысқартады."
           },
           {
-            "en": "Restrict means limit the range.",
-            "ru": "Restrict означает ограничить ареал.",
-            "kk": "Restrict ареалды шектеу деген сөз."
+            "en": "Restrict means deliberately limit the scope of the study. Staff shortages forced the scientist to survey three valleys instead of twelve.",
+            "ru": "Restrict означает намеренно ограничить масштаб исследования. Нехватка сотрудников вынудила учёного обследовать три долины вместо двенадцати.",
+            "kk": "Restrict зерттеу ауқымын әдейі шектеуді білдіреді. Қызметкерлердің жетіспеуі ғалымды он екі аңғардың орнына үш аңғарды зерттеуге мәжбүр етті."
           }
         ],
         "check": {
-          "en": "Restrict means limit the range.",
-          "ru": "Restrict означает ограничить ареал.",
-          "kk": "Restrict ареалды шектеу деген сөз."
+          "en": "Restrict means deliberately limit the scope of the study. Staff shortages forced the scientist to survey three valleys instead of twelve.",
+          "ru": "Restrict означает намеренно ограничить масштаб исследования. Нехватка сотрудников вынудила учёного обследовать три долины вместо двенадцати.",
+          "kk": "Restrict зерттеу ауқымын әдейі шектеуді білдіреді. Қызметкерлердің жетіспеуі ғалымды он екі аңғардың орнына үш аңғарды зерттеуге мәжбүр етті."
         },
         "trap": {
-          "en": "Expand means enlarge, the opposite direction.",
-          "ru": "Expand означает расширить, противоположное направление.",
-          "kk": "Expand кеңейту, қарсы бағыт."
+          "en": "Expand means increase the scope, the opposite of the stated change.",
+          "ru": "Expand означает увеличить масштаб — это противоположное изменение.",
+          "kk": "Expand ауқымды ұлғайтуды білдіреді, бұл көрсетілген өзгеріске қарама-қарсы."
         },
         "alternative": {
-          "en": "Substitute limit to three valleys.",
-          "ru": "Подставь limit to three valleys.",
-          "kk": "Limit to three valleys тіркесін қой."
+          "en": "Substitute 'limit the study to three valleys' and check that the meaning remains unchanged.",
+          "ru": "Подставь 'limit the study to three valleys' и проверь, сохранился ли смысл.",
+          "kk": "'Limit the study to three valleys' тіркесін қойып, мағынасы сақталғанын тексер."
         },
         "mnemonic": {
           "en": "Broad → smaller boundary: narrowing verb.",
@@ -14163,24 +14163,24 @@
         },
         "option_rationales": {
           "restrict": {
-            "en": "Restrict means limit the range.",
-            "ru": "Restrict означает ограничить ареал.",
-            "kk": "Restrict ареалды шектеу деген сөз."
+            "en": "Restrict means deliberately limit the scope of the study. Staff shortages forced the scientist to survey three valleys instead of twelve.",
+            "ru": "Restrict означает намеренно ограничить масштаб исследования. Нехватка сотрудников вынудила учёного обследовать три долины вместо двенадцати.",
+            "kk": "Restrict зерттеу ауқымын әдейі шектеуді білдіреді. Қызметкерлердің жетіспеуі ғалымды он екі аңғардың орнына үш аңғарды зерттеуге мәжбүр етті."
           },
           "expand": {
-            "en": "Expand means enlarge, the opposite direction.",
-            "ru": "Expand означает расширить, противоположное направление.",
-            "kk": "Expand кеңейту, қарсы бағыт."
+            "en": "Expand means increase the scope, the opposite of the stated change.",
+            "ru": "Expand означает увеличить масштаб — это противоположное изменение.",
+            "kk": "Expand ауқымды ұлғайтуды білдіреді, бұл көрсетілген өзгеріске қарама-қарсы."
           },
           "obscure": {
-            "en": "Obscure means make unclear, not narrow.",
-            "ru": "Obscure означает затруднить понимание, не сузить.",
-            "kk": "Obscure түсініксіз ету, тарылту емес."
+            "en": "Obscure means make unclear, not reduce the number of sites.",
+            "ru": "Obscure означает сделать неясным, а не уменьшить число участков.",
+            "kk": "Obscure түсініксіз етуді білдіреді, зерттеу орындарының санын азайтуды емес."
           },
           "duplicate": {
-            "en": "Duplicate means make a copy.",
-            "ru": "Duplicate означает копировать.",
-            "kk": "Duplicate көшірме жасау деген сөз."
+            "en": "Duplicate means make a copy; the scientist is changing the scope, not copying the study.",
+            "ru": "Duplicate означает создать копию; учёный меняет масштаб, а не копирует исследование.",
+            "kk": "Duplicate көшірме жасауды білдіреді; ғалым зерттеуді көшірмей, ауқымын өзгертеді."
           }
         }
       }

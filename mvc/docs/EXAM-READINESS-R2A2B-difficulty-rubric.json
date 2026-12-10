@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "status": "AUTHOR_RUBRIC_PROPOSAL_NOT_CALIBRATED",
+  "source_blob_sha": "36eaf4fabd6815c46d11778f7826fe2ee2c06872",
+  "criteria": {
+    "easy": "Explicit one-step inference, direct vocabulary cue or isolated convention; most distractors readily eliminable.",
+    "medium": "Two-step reasoning, comparison or contextual interpretation; at least one plausible distractor.",
+    "hard": "Multiple evidence constraints or subtle distinctions; every distractor represents a plausible specific misreading.",
+    "challenge": "Sustained reasoning across multiple constraints, precise academic register or close alternatives; not a claim of an official SAT difficulty level."
+  },
+  "distractor_checks": [
+    "Each option grammatical in context where applicable",
+    "One uniquely best answer under stated constraints",
+    "All wrong answers have specific reasons, not merely wrong labels",
+    "No answer leakage through passage, prompt, formatting or gratuitous clues",
+    "No alternative defensible interpretation",
+    "Equivalent register and approximate length where appropriate; do not force equal length"
+  ],
+  "existing_author_estimate": {
+    "EASY": 77,
+    "MEDIUM": 43,
+    "HARD": 0,
+    "CHALLENGE": 0
+  },
+  "proposed_expansion": {
+    "new_items": 180,
+    "MEDIUM": 67,
+    "HARD": 83,
+    "CHALLENGE": 30
+  },
+  "planned_batches": [
+    {
+      "target": 180,
+      "MEDIUM": 23,
+      "HARD": 27,
+      "CHALLENGE": 10
+    },
+    {
+      "target": 240,
+      "MEDIUM": 22,
+      "HARD": 28,
+      "CHALLENGE": 10
+    },
+    {
+      "target": 300,
+      "MEDIUM": 22,
+      "HARD": 28,
+      "CHALLENGE": 10
+    }
+  ],
+  "domain_target_300": {
+    "Information and Ideas": 78,
+    "Craft and Structure": 84,
+    "Expression of Ideas": 60,
+    "Standard English Conventions": 78
+  },
+  "gate": "R2A-RQ independent acceptance required before admitting new canonical RW items; draft authoring is not admission."
+}

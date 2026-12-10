@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "status": "AUTHOR_CLUSTER_CANDIDATES_PENDING_INDEPENDENT_REVIEW",
+  "source_blob_sha": "36eaf4fabd6815c46d11778f7826fe2ee2c06872",
+  "clusters": [
+    {
+      "id": "REVIEW-FAMILY-01",
+      "question_ids": [
+        "R13-RW-001",
+        "R13-RW-065",
+        "R13-RW-088"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-02",
+      "question_ids": [
+        "R13-RW-006",
+        "R13-RW-105"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-03",
+      "question_ids": [
+        "R13-RW-019",
+        "R13-RW-073"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-04",
+      "question_ids": [
+        "R13-RW-023",
+        "R13-RW-109"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-05",
+      "question_ids": [
+        "R13-RW-034",
+        "R13-RW-075"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-06",
+      "question_ids": [
+        "R13-RW-035",
+        "R13-RW-077",
+        "R13-RW-095"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-07",
+      "question_ids": [
+        "R13-RW-036",
+        "R13-RW-097"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-08",
+      "question_ids": [
+        "R13-RW-038",
+        "R13-RW-079"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-09",
+      "question_ids": [
+        "R13-RW-039",
+        "R13-RW-114"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-10",
+      "question_ids": [
+        "R13-RW-046",
+        "R13-RW-081"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-18",
+      "question_ids": [
+        "R13-RW-047",
+        "R13-RW-064",
+        "R13-RW-101"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-11",
+      "question_ids": [
+        "R13-RW-051",
+        "R13-RW-120"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-12",
+      "question_ids": [
+        "R13-RW-053",
+        "R13-RW-080"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-13",
+      "question_ids": [
+        "R13-RW-054",
+        "R13-RW-102"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-14",
+      "question_ids": [
+        "R13-RW-055",
+        "R13-RW-117"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-15",
+      "question_ids": [
+        "R13-RW-056",
+        "R13-RW-084"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-16",
+      "question_ids": [
+        "R13-RW-057",
+        "R13-RW-082"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    },
+    {
+      "id": "REVIEW-FAMILY-17",
+      "question_ids": [
+        "R13-RW-059",
+        "R13-RW-104"
+      ],
+      "decision": "PENDING",
+      "reviewer": null
+    }
+  ],
+  "policy": {
+    "same_skill_is_not_duplicate": true,
+    "classification": [
+      "DISTINCT",
+      "SAME_SKILL_DIFFERENT_REASONING",
+      "NEAR_VARIANT",
+      "DUPLICATE"
+    ],
+    "reserve": "Exclude approved near variants and duplicates of previously exposed training/transfer items; candidate clusters alone do not prove equivalence."
+  },
+  "limitations": "18 previously observed candidate clusters carried forward; no exhaustive semantic-family qualification, no independent approval."
+}
