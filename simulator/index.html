@@ -95,8 +95,8 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 <div class="row" id="answerActions"><button id="check" class="primary">Проверить</button><button id="next">Следующее</button><button id="prev">Назад</button><button id="retry" hidden>Повторить задание</button></div>
 <section id="coachPanel" aria-labelledby="coachTitle">
 <div class="coach-heading"><span class="coach-avatar" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v4M13 3h6M6 13H4v8h2m20-8h2v8h-2"/><rect x="6" y="7" width="20" height="20" rx="6"/><circle cx="12" cy="15" r="1.5" fill="currentColor"/><circle cx="20" cy="15" r="1.5" fill="currentColor"/><path d="M12 21q4 3 8 0"/></svg></span><div><h3 id="coachTitle">Учебный помощник · Q</h3><p id="coachRole">Локальный помощник по учебным материалам</p></div></div>
-<p id="coachMessage" aria-live="polite"></p><p id="coachDetails" hidden></p>
-<div id="coachActions"><button id="coachHint" aria-expanded="false" aria-controls="coachDetails">Как начать?</button><button id="coachReview" hidden>Разобрать ошибку</button><button id="coachRecommend" hidden>Рекомендованное задание</button></div>
+<p id="coachMessage" aria-live="polite"></p><p id="coachDetails" hidden></p><p id="coachStage" class="small" hidden></p><section id="coachError" hidden><strong id="coachErrorTitle"></strong><p id="coachErrorText"></p></section>
+<div id="coachActions"><button id="coachHint" aria-expanded="false" aria-controls="coachDetails">Как начать?</button><button id="coachMore" hidden>Следующая подсказка</button><button id="coachReview" hidden>Разобрать ошибку</button><button id="coachRecommend" hidden>Рекомендованное задание</button></div>
 <p id="coachTarget" hidden></p></section>
 <div id="feedback" class="panel" aria-live="polite" hidden><strong id="result"></strong><p id="correct"></p><p id="steps"></p><p id="explanation"></p><p id="transfer"></p><section id="extraLesson" hidden><h3 id="extraTitle">Углублённый разбор · EXTRA</h3><div id="extraBody"></div><details id="extraTransferAnswer"><summary id="extraTransferLabel">Показать решение контрольного упражнения</summary><p id="extraTransferSolution"></p></details></section><button id="selfCorrect" hidden>Мой ответ математически эквивалентен</button></div>
 </section><p id="loadStatus" role="status"></p></div><aside id="studySidebar" aria-label="Учебная статистика"><details class="panel" open><summary><strong>Личная статистика</strong></summary><p id="firstStats"></p><p id="todayStats"></p><h3>Навыки текущего банка</h3><div id="skillStats"></div><button id="weakNext">К следующему слабому навыку</button><h3>Последние попытки</h3><div id="history"></div></details><details class="panel"><summary><strong>Рейтинг героев — локальный</strong></summary><p class="small">По числу правильных первых ответов. Самопроверка не даёт баллов.</p><div id="leaderboard"></div></details><button id="reset">Сбросить прогресс этого героя</button></aside></div>
@@ -608,6 +608,28 @@ function coachTarget(questions,st,currentId){
  index=questions.findIndex(x=>x.id!==currentId&&missing(x));
  return index>=0?{index,kind:"newQ",retry:false}:null;
 }
+const tutorLabels={
+ru:{stages:["Что известно и что нужно найти?","Какое правило или метод подходит?","Как проверить результат, не подглядывая в ответ?"],more:"Следующая подсказка",step:"Шаг",author:"Авторская подсказка",strategy:"Общая стратегия",error:"Разбор выбранного ответа",unknown:"По одному итоговому ответу нельзя определить точную причину ошибки. Сравни промежуточные шаги и проверь единицы, знаки и условия.",option:"Выбранный вариант не соответствует ключу. Индивидуального разбора для этого варианта пока нет.",manual:"Автоматическая эквивалентность не подтверждена. Сравни решение с эталоном.",verify:"Проверь, отвечает ли результат на исходный вопрос. Можно ли обосновать каждый шаг?"},
+kk:{stages:["Не белгілі және нені табу керек?","Қай ереже немесе әдіс сәйкес келеді?","Жауапқа қарамай нәтижені қалай тексеруге болады?"],more:"Келесі көмек",step:"Қадам",author:"Авторлық көмек",strategy:"Жалпы тәсіл",error:"Таңдалған жауапты талдау",unknown:"Тек соңғы жауаптан қатенің нақты себебін анықтау мүмкін емес. Аралық қадамдарды, өлшемдерді, таңбаларды және шарттарды тексер.",option:"Таңдалған нұсқа кілтке сәйкес емес. Бұл нұсқаның жеке талдауы әзірге жоқ.",manual:"Автоматты баламалылық расталмаған. Шешіміңді үлгімен салыстыр.",verify:"Нәтиже бастапқы сұраққа жауап бере ме? Әр қадамды негіздей аласың ба?"},
+en:{stages:["What is given and what must you find?","Which rule or method fits?","How can you verify without looking at the answer?"],more:"Next hint",step:"Step",author:"Authored hint",strategy:"General strategy",error:"Your answer explained",unknown:"A final answer alone cannot establish the exact cause. Compare intermediate steps and check units, signs and constraints.",option:"The selected choice differs from the key. No individual rationale is available yet.",manual:"Automatic equivalence is not confirmed. Compare your solution with the model.",verify:"Does the result answer the original question? Can you justify every step?"}
+};
+function tutorPending(st,id){const n=st.coachPending?.[id];return Number.isInteger(n)&&n>=0&&n<=3?n:0;}
+function tutorMark(st,id,n){st.coachPending??={};const next=Math.max(tutorPending(st,id),n);if(next!==tutorPending(st,id)){st.coachPending[id]=next;save();}}
+function tutorSteps(q,st){
+ const l=tutorLabels[st.lang]||tutorLabels.ru,c=coachLabels[st.lang]||coachLabels.ru;
+ const authored=q.pedagogy?.hint?.[st.lang];
+ return [l.stages[0],l.stages[1]+"\n"+(authored?l.author+": "+authored:c.noHint+" "+c[academyTrack(st.bank)]),l.stages[2]+"\n"+l.verify];
+}
+function tutorError(q,record,lang){
+ const l=tutorLabels[lang]||tutorLabels.ru;
+ if(!record||record.correct)return null;
+ if(record.self)return {kind:"manual",text:l.manual};
+ if(q.options_en){
+  const rationale=q.pedagogy?.option_rationales?.[record.answer]?.[lang];
+  return {kind:rationale?"authored_choice":"unclassified_choice",text:rationale||l.option};
+ }
+ return {kind:"unclassified_response",text:l.unknown};
+}
 function coachHintText(q,st,labels){
  const hint=q.pedagogy?.hint?.[st.lang];
  return hint?labels.authored+" "+hint:labels.noHint+" "+labels[academyTrack(st.bank)];
@@ -616,9 +638,26 @@ function renderCoach(q,record){
  const st=state(),l=coachLabels[st.lang]||coachLabels.ru;
  $("coachTitle").textContent=l.title;$("coachRole").textContent=l.role;
  $("coachMessage").textContent=record?(record.self?l.self:record.correct?l.correct:l.wrong):(retrying===q.id?l.retry:l.start);
+ const t=tutorLabels[st.lang]||tutorLabels.ru;
  $("coachDetails").hidden=true;$("coachDetails").textContent="";
+ $("coachStage").hidden=true;$("coachMore").hidden=true;
  $("coachHint").hidden=!!record;$("coachHint").textContent=l.hint;$("coachHint").setAttribute("aria-expanded","false");
- $("coachHint").onclick=()=>{const show=$("coachDetails").hidden;$("coachDetails").hidden=!show;$("coachDetails").textContent=show?coachHintText(q,st,l):"";$("coachHint").textContent=show?l.hide:l.hint;$("coachHint").setAttribute("aria-expanded",String(show));};
+ const steps=tutorSteps(q,st);let depth=0;
+ function showStep(){
+  $("coachDetails").hidden=false;$("coachDetails").textContent=steps[depth-1];
+  $("coachStage").hidden=false;$("coachStage").textContent=t.step+" "+depth+"/3";
+  $("coachMore").hidden=depth>=3;$("coachMore").textContent=t.more;
+  $("coachHint").textContent=l.hide;$("coachHint").setAttribute("aria-expanded","true");
+  tutorMark(st,q.id,depth);
+ }
+ $("coachHint").onclick=()=>{
+  if(!$("coachDetails").hidden){$("coachDetails").hidden=true;$("coachStage").hidden=true;$("coachMore").hidden=true;$("coachHint").textContent=l.hint;$("coachHint").setAttribute("aria-expanded","false");return;}
+  depth=Math.max(1,depth);showStep();
+ };
+ $("coachMore").onclick=()=>{if(!$("coachDetails").hidden&&depth<3){depth++;showStep();}};
+ const error=tutorError(q,record,st.lang);
+ $("coachError").hidden=!error;$("coachErrorTitle").textContent=t.error;
+ $("coachErrorText").textContent=error?.text||"";
  $("coachReview").hidden=!record;$("coachReview").textContent=l.review;
  $("coachReview").onclick=()=>{$("result").setAttribute("tabindex","-1");$("result").focus();$("result").scrollIntoView({block:"nearest"});};
  const target=coachTarget(bankData,st,q.id), retry=!!record&&!record.correct&&!record.self;
@@ -648,7 +687,7 @@ function renderGraph(body,g,l){if(!g)return;const ns="http://www.w3.org/2000/svg
 function renderTriangle(body,t,l){if(!t)return;const ns="http://www.w3.org/2000/svg",labels={ru:["Угол θ","Противолежащий катет","Прилежащий катет","Гипотенуза","Исходный треугольник"],kk:["θ бұрышы","Қарсы катет","Іргелес катет","Гипотенуза","Бастапқы үшбұрыш"],en:["Angle θ","Opposite leg","Adjacent leg","Hypotenuse","Original triangle"]}[l]||[];body.append(node("h4",extraText(t.title,l)));const graph=document.createElementNS(ns,"svg");graph.setAttribute("viewBox","0 0 360 260");graph.setAttribute("width","100%");graph.setAttribute("role","img");graph.setAttribute("aria-label",extraText(t.title,l));body.append(graph);const slider=node("input");slider.type="range";slider.min="1";slider.max="89";slider.step="any";slider.className="triangle-angle";slider.setAttribute("aria-label",labels[0]);slider.style.width="100%";const initial=Math.asin(t.opposite/t.hypotenuse)*180/Math.PI;slider.value=initial;body.append(slider);const out=node("p");out.className="triangle-values";out.setAttribute("aria-live","polite");body.append(out);const reset=node("button",labels[4]);body.append(reset);function draw(){const deg=Number(slider.value),a=deg*Math.PI/180,opp=t.hypotenuse*Math.sin(a),adj=t.hypotenuse*Math.cos(a),x=42+190*Math.cos(a),y=222-190*Math.sin(a);graph.replaceChildren();const add=(tag,attrs,txt)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(txt)e.textContent=txt;graph.append(e);return e;};add("polygon",{points:"42,222 "+x+",222 "+x+","+y,fill:"#5489BD20",stroke:"#5489BD","stroke-width":2.5});add("path",{d:"M "+(x-10)+" 222 L "+(x-10)+" 212 L "+x+" 212",fill:"none",stroke:"currentColor"});add("path",{d:"M 66 222 A 24 24 0 0 0 "+(42+24*Math.cos(a))+" "+(222-24*Math.sin(a)),fill:"none",stroke:"#CA8040","stroke-width":2});const f=v=>Number(v.toFixed(3));add("text",{x:42+(x-42)/2,y:242,"text-anchor":"middle",fill:"currentColor","font-size":12},String(f(adj)));add("text",{x:x+8,y:(222+y)/2,fill:"currentColor","font-size":12},String(f(opp)));add("text",{x:42+(x-42)/2-10,y:(222+y)/2-12,fill:"currentColor","font-size":12},String(t.hypotenuse));add("text",{x:18,y:212,fill:"currentColor","font-size":12},"θ");out.textContent=labels[0]+": "+f(deg)+"° · "+labels[1]+": "+f(opp)+" · "+labels[2]+": "+f(adj)+" · "+labels[3]+": "+t.hypotenuse+" · sin θ = "+f(Math.sin(a));}slider.oninput=draw;reset.onclick=()=>{slider.value=initial;draw();};draw();}
 function renderExtraLesson(q){const p=q.pedagogy,l=state().lang,labels=extraLabels[l]||extraLabels.ru,body=$("extraBody");body.replaceChildren();$("extraLesson").hidden=!p;$("extraTransferAnswer").open=false;$("extraTransferSolution").textContent="";if(!p)return;$("extraTitle").textContent=labels.title;function section(title,value){if(!value)return;body.append(node("h4",title),node("p",value));}section(labels.concept,extraText(p.concept,l));if(p.steps?.length){body.append(node("h4",labels.steps));const ol=node("ol");for(const step of p.steps)ol.append(node("li",extraText(step,l)));body.append(ol);}renderTrace(body,p.trace,l);renderGraph(body,p.graph,l);renderTriangle(body,p.triangle,l);section(labels.check,extraText(p.check,l));section(labels.trap,extraText(p.trap,l));section(labels.alternative,extraText(p.alternative,l));if(p.option_rationales&&q.options_en){body.append(node("h4",labels.options));const ul=node("ul");q.options_en.forEach((o,i)=>ul.append(node("li",String.fromCharCode(65+i)+". "+o+" — "+extraText(p.option_rationales[o],l))));body.append(ul);}section(labels.transfer,extraText(p.transfer?.prompt,l));$("extraTransferAnswer").hidden=!p.transfer;$("extraTransferLabel").textContent=labels.reveal;if(p.transfer){body.append(node("p",labels.notice));$("extraTransferSolution").textContent=labels.answer+": "+p.transfer.answer+" · "+extraText(p.transfer.solution,l);}}
 function showResult(q,record){$("feedback").hidden=false;$("result").textContent=record.self?"Самопроверка (не автоматический балл)":record.correct?"Правильно":"Ответ не совпал с ключом";$("result").className=record.correct?"good":"bad";$("correct").textContent="Ответ: "+(q.options_localized?.["ABCD".indexOf(q.key)]?.[state().lang]||q.answer_en||q.answer);$("steps").textContent=q.worked_steps||"";$("explanation").textContent=q.explanation?.[state().lang]||(q.explanation?.en?"[English — перевод пока не готов] "+q.explanation.en:q.explanation?.ru?"[Русский — перевод пока не готов] "+q.explanation.ru:q.explanation?.kk?"[Қазақша — перевод пока не готов] "+q.explanation.kk:"");$("transfer").textContent=!q.pedagogy&&q.transfer?"Дополнительное упражнение: "+(q.transfer.prompt?.[state().lang]||q.transfer.stem_en||""):"";renderExtraLesson(q);$("selfCorrect").hidden=Boolean(q.options_en)||record.correct||record.self;}
-$("check").onclick=()=>{const st=state(),q=current();if(!q||(st.answers[q.id]&&retrying!==q.id))return;const answer=q.options_en?selection:$("mathInput").value.trim();if(answer===null||answer===""){alert("Введите или выберите ответ.");return;}const correct=q.options_en?answer===q.answer_en:q.id==="CS-040"?answer===q.answer:compare(answer,q.answer);const first=!firstRecords(st)[q.id],at=new Date().toISOString();st.history.push({id:q.id,answer,correct,at,first});st.answers[q.id]={answer,correct,self:false,at};retrying=null;save();render();};
+$("check").onclick=()=>{const st=state(),q=current();if(!q||(st.answers[q.id]&&retrying!==q.id))return;const answer=q.options_en?selection:$("mathInput").value.trim();if(answer===null||answer===""){alert("Введите или выберите ответ.");return;}const correct=q.options_en?answer===q.answer_en:q.id==="CS-040"?answer===q.answer:compare(answer,q.answer);const first=!firstRecords(st)[q.id],at=new Date().toISOString();const assistance=tutorPending(st,q.id);st.history.push({id:q.id,answer,correct,at,first,assistance});st.answers[q.id]={answer,correct,self:false,at,assistance};if(st.coachPending)delete st.coachPending[q.id];retrying=null;save();render();};
 $("selfCorrect").onclick=()=>{const q=current(),r=state().answers[q.id];if(!q.options_en&&r&&!r.correct){r.self=true;save();render();}};
 $("retry").onclick=()=>{const q=current();if(q&&state().answers[q.id]){retrying=q.id;render();}};
 $("weakNext").onclick=()=>{const st=state(),i=weakTarget(bankData,firstRecords(st),st.answers);if(i>=0){retrying=null;st.positions[st.bank]=i;save();render();if(st.answers[current().id])$("retry").click();}};
@@ -656,8 +695,9 @@ function move(delta){retrying=null;const st=state(),i=(st.positions[st.bank]||0)
 $("next").onclick=()=>move(1);$("prev").onclick=()=>move(-1);
 $("bank").onchange=()=>{state().bank=$("bank").value;save();load();};$("lang").onchange=()=>{state().lang=$("lang").value;save();render();};
 $("logout").onclick=()=>{++loadVersion;active=null;bankData=[];$("app").hidden=true;$("login").hidden=false;$("brandTitle").textContent=academyLabels.ru.brand;$("brandSubtitle").textContent=academyLabels.ru.subtitle;renderProfiles();};
-$("reset").onclick=()=>{if(!active||!confirm("Удалить прогресс только выбранного героя?"))return;const st=state();st.answers={};st.positions={};st.history=[];retrying=null;save();if(bankData.length)render();else renderDashboard();};
+$("reset").onclick=()=>{if(!active||!confirm("Удалить прогресс только выбранного героя?"))return;const st=state();st.answers={};st.positions={};st.history=[];st.coachPending={};retrying=null;save();if(bankData.length)render();else renderDashboard();};
 $("mathInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!$("check").disabled)$("check").click();});
+$("extraHint").querySelector("summary").addEventListener("click",()=>{if(active&&current()&&!$("extraHint").hidden&&!$("extraHint").open)tutorMark(state(),current().id,2);});
 $("profileSearch").addEventListener("input",renderProfiles);
 $("profileGroup").addEventListener("change",renderProfiles);
 renderProfiles();
