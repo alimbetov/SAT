@@ -359,6 +359,24 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#lang").select_option("en")
         expect(self.page.locator("#stem")).to_contain_text("40 students total")
 
+    def test_mixed_and_timed_localization(self):
+        self.select_hero("Iron Man")
+        self.change_bank("mm", "PV2-MIX-ALG-01")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#stem")).to_contain_text("қанағаттандырады")
+        self.page.locator("#options button").nth(2).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#explanation")).to_contain_text("x=6")
+        self.change_bank("tm", "PV2-TIMED-1-01")
+        self.page.locator("#lang").select_option("ru")
+        expect(self.page.locator("#stem")).to_contain_text("удовлетворяет")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.page.locator("#lang").select_option("en")
+        expect(self.page.locator("#explanation")).to_contain_text("divide by 7")
+
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
         self.select_hero("Iron Man")
