@@ -74,6 +74,15 @@ class BrowserAcceptance(unittest.TestCase):
         expect(self.page.locator("#extraSteps > li:visible")).to_have_count(steps.count())
         self.page.locator("#contextLabLink").click()
         expect(self.page.locator("#fractionLab")).to_be_focused()
+        foreign = self.browser.new_context()
+        try:
+            p = foreign.new_page()
+            self.assertEqual(404, p.goto(self.page.url).status)
+        finally:
+            foreign.close()
+        self.page.locator("#returnToLesson").click()
+        expect(self.page.locator("#submittedAnswer")).to_have_text("0")
+        expect(self.page.locator("#transferForm")).to_be_visible()
 
     def test_ux_dashboard_start_and_resume(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
