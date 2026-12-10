@@ -98,6 +98,10 @@ def main():
             if not p:
                 continue
             tag = q["id"]
+            if "mnemonic" in p or "recall_prompt" in p:
+                require(localized(p.get("mnemonic")) and localized(p.get("recall_prompt")), f"{tag}: incomplete memory scaffold")
+            if prefix == "EF" and int(tag.split("-")[-1]) in (1,7,11,23,35,73,74,75,76):
+                require(localized(p.get("mnemonic")) and localized(p.get("recall_prompt")), f"{tag}: memory pilot regression")
             require(p.get("version") == "extra/1", f"{tag}: EXTRA version")
             for field in ("concept", "hint", "check", "trap", "alternative"):
                 require(localized(p.get(field)), f"{tag}: missing EXTRA {field}")

@@ -130,7 +130,8 @@ public final class QuestionBank {
         return Optional.of(new ExtraLesson(localized(p.path("concept"),lang),List.copyOf(steps),
             localized(p.path("check"),lang),localized(p.path("trap"),lang),localized(p.path("alternative"),lang),
             List.copyOf(choices),localized(p.path("transfer").path("prompt"),lang),
-            ExtraLesson.visual(p.path("graph")),ExtraLesson.visual(p.path("triangle")),ExtraLesson.visual(p.path("trace"))));
+            ExtraLesson.visual(p.path("graph")),ExtraLesson.visual(p.path("triangle")),ExtraLesson.visual(p.path("trace")),
+            localized(p.path("mnemonic"),lang),localized(p.path("recall_prompt"),lang)));
     }
     public Optional<ExtraLesson.TransferResult> checkTransfer(String bank,int number,String lang,String answer){
         if(answer==null||answer.isBlank()||answer.length()>2000)throw new IllegalArgumentException("Invalid answer");

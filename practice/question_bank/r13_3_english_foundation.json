@@ -127,7 +127,17 @@
             "kk": "A мен an таңдау әріпке емес, дыбысқа байланысты. A cat пен an apple мысалдарын салыстыр.",
             "en": "Choose a or an by sound, not spelling. Compare a cat and an apple."
           }
-        ]
+        ],
+        "mnemonic": {
+          "en": "Sound, not spelling: say the next word aloud. A university begins with a consonant sound; an hour begins with a vowel sound. This applies to indefinite singular count nouns, not every noun.",
+          "ru": "Звук, не буква: произнеси следующее слово. A university начинается с согласного звука, an hour — с гласного. Правило относится к неопределённым исчисляемым существительным в единственном числе.",
+          "kk": "Әріп емес, дыбыс: келесі сөзді айт. A university дауыссыз дыбыстан, an hour дауысты дыбыстан басталады. Ереже белгісіз жекеше саналатын зат есімдерге қатысты."
+        },
+        "recall_prompt": {
+          "en": "Without looking, explain why a uniform and an umbrella use different articles.",
+          "ru": "Не подглядывая, объясни, почему a uniform и an umbrella требуют разных артиклей.",
+          "kk": "Қарамай, a uniform және an umbrella неліктен әртүрлі артикль қолданатынын түсіндір."
+        }
       }
     },
     {
@@ -889,6 +899,16 @@
             "kk": "Opens museum сөзімен қиысады.",
             "en": "Opens agrees with museum."
           }
+        },
+        "mnemonic": {
+          "en": "HE, SHE, IT → check the ending. In affirmative present simple, most verbs take -s or -es, and consonant + y becomes -ies. Be and have are irregular; after does use the base verb.",
+          "ru": "HE, SHE, IT → проверь окончание. В утверждении Present Simple обычно -s/-es, согласная + y меняется на -ies. Be и have — исключения; после does нужна начальная форма.",
+          "kk": "HE, SHE, IT → жалғауды тексер. Present Simple болымды сөйлемде көбіне -s/-es, дауыссыз + y орнына -ies жазылады. Be және have ерекше; does сөзінен кейін негізгі түр қолданылады."
+        },
+        "recall_prompt": {
+          "en": "Recall the difference between He studies and Does he study? without looking.",
+          "ru": "Не подглядывая, объясни разницу между He studies и Does he study?",
+          "kk": "Қарамай, He studies және Does he study? айырмасын түсіндір."
         }
       }
     },
@@ -1397,6 +1417,16 @@
             "kk": "has climb есімше формасын бұзады.",
             "en": "has climb uses an invalid participle."
           }
+        },
+        "mnemonic": {
+          "en": "Think of a live camera: BE + ING. Match am/is/are to the subject, then add the activity. Some state verbs normally use the simple form.",
+          "ru": "Представь прямой эфир: BE + ING. Согласуй am/is/are с подлежащим, затем добавь действие. Некоторые глаголы состояния обычно употребляются в простой форме.",
+          "kk": "Тікелей эфирді елестет: BE + ING. Am/is/are түрін бастауышпен сәйкестендір, содан кейін әрекетті қос. Кейбір күй етістіктері әдетте жай шақта қолданылады."
+        },
+        "recall_prompt": {
+          "en": "Describe what two people are doing now, then describe what one person is doing.",
+          "ru": "Опиши, что сейчас делают два человека, затем что делает один человек.",
+          "kk": "Екі адамның қазір не істеп жатқанын, содан кейін бір адамның әрекетін сипатта."
         }
       }
     },
@@ -2845,9 +2875,9 @@
             "en": "Two past events: the film began before our arrival."
           },
           {
-            "ru": "Past Perfect: had + V3 обозначает событие до другой точки в прошлом.",
-            "kk": "Past Perfect: had + V3 өткен шақтағы басқа сәттен бұрынғы оқиғаны білдіреді.",
-            "en": "Past perfect: had + participle marks an event before a past reference point."
+            "en": "Which event is earlier than the other past reference? Choose a tense that explicitly marks this relationship.",
+            "ru": "Какое событие произошло раньше другой точки в прошлом? Выбери время, подчёркивающее эту связь.",
+            "kk": "Қай оқиға өткен шақтағы басқа сәттен бұрын болды? Осы байланысты көрсететін шақты таңда."
           },
           {
             "ru": "Нарисуй линию времени: начало фильма → приезд.",
@@ -2921,6 +2951,16 @@
             "kk": "Will have келер шақтағы межеге қатысты.",
             "en": "Will have refers to a future point."
           }
+        },
+        "mnemonic": {
+          "en": "Past before past: put the earlier event on the left of a timeline and the later past reference on the right. Past perfect can mark the earlier event (had + V3); do not use it for every past event.",
+          "ru": "Прошлое до прошлого: раннее событие слева на шкале, более поздняя точка прошлого справа. Past Perfect может обозначать раннее событие (had + V3); не ставь его в каждое прошедшее действие.",
+          "kk": "Өткеннен бұрынғы өткен: ертерек оқиға уақыт сызығының сол жағында, кейінгі өткен сәт оң жағында. Past Perfect ертерек оқиғаны білдіре алады (had + V3); оны барлық өткен әрекетке қолданба."
+        },
+        "recall_prompt": {
+          "en": "Draw a timeline for: The train left before we reached the station. Retell using the past perfect for the earlier event.",
+          "ru": "Нарисуй шкалу для The train left before we reached the station. Перескажи, применив Past Perfect к раннему событию.",
+          "kk": "The train left before we reached the station сөйлеміне уақыт сызығын сыз. Ертерек оқиғаны Past Perfect арқылы қайта айт."
         }
       }
     },
@@ -4369,9 +4409,9 @@
             "en": "If we had checked describes an unreal past condition."
           },
           {
-            "ru": "Third Conditional: if + had + V3, would have + V3 в результате.",
-            "kk": "Third Conditional: if + had + V3, нәтиже would have + V3.",
-            "en": "Third conditional: if + past perfect, result would have + past participle."
+            "en": "The condition is imagined in the past. The result must also refer to an unreal past outcome.",
+            "ru": "Условие воображаемое и относится к прошлому. Результат тоже должен описывать нереальный исход в прошлом.",
+            "kk": "Шарт ойдан шығарылған және өткен шаққа қатысты. Нәтиже де өткендегі іске аспаған жағдайды білдіруі тиіс."
           },
           {
             "ru": "Сравни If I had studied, I would have passed.",
@@ -4445,6 +4485,16 @@
             "kk": "Had found Past Perfect, would бар нәтиже формасы емес.",
             "en": "Had found is past perfect, not the conditional result."
           }
+        },
+        "mnemonic": {
+          "en": "Imagine rewinding a film that cannot be changed: IF had + V3 → WOULD HAVE + V3. The third conditional imagines a different past result; could/might have are also possible with different meanings.",
+          "ru": "Представь перемотку фильма, который нельзя изменить: IF had + V3 → WOULD HAVE + V3. Third Conditional воображает иной результат прошлого; could/might have возможны с другими оттенками.",
+          "kk": "Өзгертуге болмайтын фильмді кері айналдыруды елестет: IF had + V3 → WOULD HAVE + V3. Third Conditional өткендегі басқа нәтижені елестетеді; could/might have басқа мағына реңктерімен қолданылады."
+        },
+        "recall_prompt": {
+          "en": "Invent a past mistake and describe a different past result using a conditional.",
+          "ru": "Придумай ошибку в прошлом и опиши иной результат условным предложением.",
+          "kk": "Өткендегі қатені ойлап, шартты сөйлем арқылы басқа нәтижені сипатта."
         }
       }
     },
@@ -9271,6 +9321,16 @@
             "ru": "Апостроф обозначает принадлежность, а не множественное число.",
             "kk": "Апостроф көптікті емес, меншіктілікті білдіреді."
           }
+        },
+        "mnemonic": {
+          "en": "Picture a flock: one sheep, many sheep. Some nouns keep their shape in the plural; do not generalize this to every animal noun.",
+          "ru": "Представь стадо: one sheep, many sheep. Некоторые существительные не меняются во множественном числе; не распространяй правило на всех животных.",
+          "kk": "Отарды елестет: one sheep, many sheep. Кейбір зат есімдер көпше түрде өзгермейді; ережені барлық жануар атауына қолданба."
+        },
+        "recall_prompt": {
+          "en": "Recall the plural forms of sheep, deer and dog and explain which pattern differs.",
+          "ru": "Вспомни множественные формы sheep, deer и dog и объясни различие.",
+          "kk": "Sheep, deer және dog сөздерінің көпше түрлерін еске түсіріп, айырмасын түсіндір."
         }
       }
     },
@@ -9398,6 +9458,16 @@
             "ru": "Этот вариант спрашивает о расстоянии.",
             "kk": "Бұл нұсқа қашықтықты сұрайды."
           }
+        },
+        "mnemonic": {
+          "en": "Frequency is a calendar with repeated marks; duration is a stopwatch; distance is a ruler. Choose the question type by the kind of answer.",
+          "ru": "Частота — календарь с повторяющимися отметками, длительность — секундомер, расстояние — линейка. Выбирай тип вопроса по виду ответа.",
+          "kk": "Жиілік — қайталанатын белгілері бар күнтізбе, ұзақтық — секундомер, қашықтық — сызғыш. Жауап түріне қарай сұрақты таңда."
+        },
+        "recall_prompt": {
+          "en": "Ask three questions that would produce answers of once a week, ten minutes and five kilometers.",
+          "ru": "Задай три вопроса, ответы на которые: раз в неделю, десять минут и пять километров.",
+          "kk": "Аптасына бір рет, он минут және бес километр жауаптары болатын үш сұрақ қой."
         }
       }
     },
@@ -9525,6 +9595,16 @@
             "ru": "Это описывает будущее событие.",
             "kk": "Бұл болашақ оқиғаны сипаттайды."
           }
+        },
+        "mnemonic": {
+          "en": "Think of a trail leading to NOW: HAVE/HAS BEEN + ING highlights recent or continuing activity, while the simple perfect often highlights a result. The distinction depends on context and verb type.",
+          "ru": "Представь след, ведущий к СЕЙЧАС: HAVE/HAS BEEN + ING выделяет недавний или продолжающийся процесс, а простой перфект часто — результат. Различие зависит от контекста и глагола.",
+          "kk": "Қазіргі сәтке апаратын ізді елестет: HAVE/HAS BEEN + ING жақындағы немесе жалғасқан әрекетті, ал жай перфект көбіне нәтижені көрсетеді. Айырма мәнмәтін мен етістікке тәуелді."
+        },
+        "recall_prompt": {
+          "en": "Contrast I have read the book with I have been reading the book. What does each emphasize?",
+          "ru": "Сравни I have read the book и I have been reading the book. Что подчёркивает каждое?",
+          "kk": "I have read the book және I have been reading the book сөйлемдерін салыстыр. Әрқайсысы нені көрсетеді?"
         }
       }
     },
@@ -9652,6 +9732,16 @@
             "ru": "Это стандартная структура it-cleft с выделением времени.",
             "kk": "Бұл мезгілді ерекшелеуші it-cleft құрылымына сәйкес."
           }
+        },
+        "mnemonic": {
+          "en": "A spotlight on one sentence element: IT + BE + FOCUS + THAT clause. This is the standard time-focused it-cleft pattern, not a rule for every sentence with it.",
+          "ru": "Прожектор на одном члене предложения: IT + BE + ВЫДЕЛЕНИЕ + THAT. Это типичная it-cleft с выделением времени, не правило для каждого предложения с it.",
+          "kk": "Сөйлемнің бір мүшесіне жарық түсіру: IT + BE + ЕРЕКШЕЛЕНГЕН МҮШЕ + THAT. Бұл мезгілді ерекшелеуші it-cleft үлгісі, it бар әр сөйлемге арналған ереже емес."
+        },
+        "recall_prompt": {
+          "en": "Rewrite The meeting ended on Friday to emphasize the day using an it-cleft.",
+          "ru": "Перепиши The meeting ended on Friday, выделив день конструкцией it-cleft.",
+          "kk": "The meeting ended on Friday сөйлемін күнді it-cleft арқылы ерекшелей отырып қайта жаз."
         }
       }
     }

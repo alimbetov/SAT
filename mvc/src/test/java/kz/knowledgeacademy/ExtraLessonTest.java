@@ -723,6 +723,19 @@ class ExtraLessonTest {
             assertTrue(distinct.stream().noneMatch(String::isBlank));
         }
     }
+    @Test void englishMemoryAnchorsR71M(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"ru","kk","en"}){
+            for(int n:new int[]{1,7,11,23,35,73,74,75,76}){
+                var e=bank.extra("ef",n,lang).orElseThrow();
+                assertFalse(e.mnemonic().isBlank(),"ef/"+n);
+                assertFalse(e.recallPrompt().isBlank(),"ef/"+n);
+                assertNotEquals(e.mnemonic(),e.recallPrompt());
+                for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("ef",n,lang,h).orElseThrow().isBlank());
+            }
+            assertTrue(bank.extra("ef",2,lang).orElseThrow().mnemonic().isBlank());
+        }
+    }
     @Test void transferUsesSeparateAnswer(){
         var bank=new QuestionBank(new ObjectMapper());
         assertTrue(bank.checkTransfer("fm",1,"en","5/6").orElseThrow().correct());
