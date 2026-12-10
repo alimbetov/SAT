@@ -33,7 +33,7 @@ jobs:
       - name: Verify non-root runtime
         run: |
           test "$(docker compose -f simulator/compose.yaml exec -T sat id -u)" = "10001"
-          for file in r13_1_math_foundation r13_2_sat_math r13_3_english_foundation r13_4_sat_reading_writing computer_science_foundation canonical_legacy_math_d1 canonical_legacy_english_d1 canonical_legacy_math_mixed; do
+          for file in r13_1_math_foundation r13_2_sat_math r13_3_english_foundation r13_4_sat_reading_writing computer_science_foundation canonical_legacy_math_d1 canonical_legacy_english_d1 canonical_legacy_math_mixed canonical_legacy_drills_algebra canonical_legacy_drills_advanced canonical_legacy_drills_psd canonical_legacy_drills_geo canonical_legacy_timed_math canonical_legacy_diagnostic_pilot; do
             curl -fsS "http://127.0.0.1:8080/practice/question_bank/${file}.json" > /dev/null
           done
       - name: Install browser test dependencies
