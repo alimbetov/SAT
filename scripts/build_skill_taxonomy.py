@@ -12,7 +12,7 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from audit_skill_coverage import ROOT, SOURCE, audit
+from audit_skill_coverage import ROOT, SOURCE, audit, localized
 
 MATH_TOPICS = {
     "ALG": ("linear_equations", "linear_equations_two_variables",
@@ -535,6 +535,7 @@ def build():
     banks = re.findall(r'new Bank\("([^"]+)","([^"]+)","([^"]+)",(\d+)\)',
                        SOURCE.read_text(encoding="utf-8"))
     question_index = defaultdict(list)
+    question_metrics = {}
     source_digests = {}
     seen = set()
     for bank, _, filename, expected in banks:
@@ -551,12 +552,22 @@ def build():
             seen.add(qid)
             skill = q.get("skill", "").strip() or "other"
             question_index[(bank, skill)].append(qid)
+            p = q.get("pedagogy") or {}
+            h = p.get("progressive_hints") or []
+            t = p.get("transfer") or {}
+            question_metrics[qid] = {"extra": int(bool(p)),
+                "hints": int(len(h) == 3 and all(localized(x) for x in h)),
+                "mnemonic": int(localized(p.get("mnemonic"))),
+                "recall": int(localized(p.get("recall_prompt"))),
+                "transfer": int(bool(localized(t.get("prompt")) and localized(t.get("solution")) and str(t.get("answer", "")).strip()))}
     for path in (SOURCE, Path(__file__), ROOT / "scripts/audit_skill_coverage.py",
                  ROOT / "mvc/src/main/java/kz/knowledgeacademy/learning/KnowledgeGalaxy.java"):
         source_digests[str(path.relative_to(ROOT))] = hashlib.sha256(path.read_bytes()).hexdigest()
 
     groups = []
     parents = defaultdict(list)
+    topic_rows = defaultdict(list)
+    unmapped_questions = []
     gaps = []
     for row in rows:
         bank, skill, count = row["bank"], row["skill"], row["items"]
@@ -582,15 +593,21 @@ def build():
         if skill == "other":
             entry["sourceSkillMissingOrOther"] = True
         groups.append(entry)
-        if parent:
-            parents[parent].append(gid)
+        for qid in ids:
+            candidate = split.get(qid, parent)
+            if candidate is None:
+                unmapped_questions.append(qid)
+            else:
+                if gid not in parents[candidate]:
+                    parents[candidate].append(gid)
+                topic_rows[candidate].append((bank, qid))
         missing = {k: v["missing"] for k, v in entry["coverage"].items() if v["missing"]}
         # A small raw group is a review signal, not a proven under-covered skill.
-        if count <= 2 or missing or not parent:
+        if count <= 2 or missing or (not parent and not split):
             gaps.append({"rawGroupId": gid, "candidateTopicId": parent,
                          "items": count, "structuralMissing": missing,
                          "smallGroupReview": count <= 2,
-                         "topicMappingPending": parent is None})
+                         "topicMappingPending": parent is None and not split})
     if question_index or len({g["rawGroupId"] for g in groups}) != len(groups):
         raise ValueError("Unmapped source group or group ID collision")
     if sum(g["items"] for g in groups) != len(seen):
@@ -599,6 +616,35 @@ def build():
         if sum(g["coverage"][metric]["present"] for g in groups) != inventory["totals"].get(metric, 0):
             raise ValueError("Coverage reconciliation failed: " + metric)
     counts = Counter(g["bank"] for g in groups)
+    # Topic rollups are exact item projections, never averages of group percentages.
+    # Diagnostic and timed roles are not evidence of mastery or lesson availability.
+    roles = {"dm": "diagnostic", "de": "diagnostic", "pi": "diagnostic",
+             "tm": "timed_learning", "mm": "mixed_learning"}
+    topic_coverage = []
+    assigned = set()
+    for topic, items in sorted(topic_rows.items()):
+        metrics = Counter()
+        role_counts = Counter()
+        for bank, qid in items:
+            if qid in assigned:
+                raise ValueError("Duplicate topic assignment: " + qid)
+            assigned.add(qid)
+            metrics.update(question_metrics[qid])
+            role_counts[roles.get(bank, "guided_learning")] += 1
+        topic_coverage.append({"topicId": topic, "items": len(items),
+            "questionIds": sorted(qid for _, qid in items),
+            "roleCounts": dict(sorted(role_counts.items())),
+            "coverage": {metric: {"present": metrics[metric],
+                                  "missing": len(items) - metrics[metric]}
+                         for metric in METRICS},
+            "qualification": "TOPIC_CANDIDATE_ONLY"})
+    if assigned.intersection(unmapped_questions) or assigned.union(unmapped_questions) != seen:
+        raise ValueError("Topic question conservation failed")
+    if unmapped_questions:
+        raise ValueError("Missing topic candidates; classify new source items explicitly: " + ", ".join(sorted(unmapped_questions)))
+    for metric in METRICS:
+        if sum(t["coverage"][metric]["present"] for t in topic_coverage) != inventory["totals"].get(metric, 0):
+            raise ValueError("Topic coverage reconciliation failed: " + metric)
     return {
         "schemaVersion": "skill-taxonomy-candidate-v1",
         "status": "STRUCTURAL_ONLY_SEMANTIC_REVIEW_REQUIRED",
@@ -606,8 +652,10 @@ def build():
         "summary": {"banks": len(banks), "questions": len(seen),
                     "rawGroups": len(groups), "rawGroupsByBank": dict(sorted(counts.items())),
                     "candidateTopics": len(parents),
-                    "topicMappedRawGroups": sum(len(v) for v in parents.values()),
-                    "topicUnmappedRawGroups": sum(g["candidateTopicId"] is None for g in groups),
+                    "topicMappedRawGroups": sum(g["candidateTopicId"] is not None for g in groups),
+                    "topicUnmappedRawGroups": sum(g["candidateTopicId"] is None and not g["questionTopicCandidates"] for g in groups),
+                    "topicAssignedQuestions": len(assigned),
+                    "topicUnmappedQuestions": len(unmapped_questions),
                     "explicitSplitGroups": sum(g["splitRequired"] for g in groups),
                     "explicitSplitQuestions": sum(len(g["questionTopicCandidates"]) for g in groups),
                     "semanticAcceptedGroups": 0,
@@ -616,6 +664,10 @@ def build():
                     "structuralTotals": inventory["totals"]},
         "candidateTopics": [{"topicId": topic, "rawGroupIds": sorted(members)}
                             for topic, members in sorted(parents.items())],
+        "topicCoverage": topic_coverage,
+        "semanticReviewQueue": [{"rawGroupId": g["rawGroupId"], "bank": g["bank"],
+                                 "rawSkill": g["rawSkill"], "questionIds": g["questionIds"],
+                                 "status": "PENDING_REVIEW"} for g in groups],
         "rawGroups": groups,
         "reviewQueue": sorted(gaps, key=lambda g: (g["items"], g["rawGroupId"])),
         # Structural gaps are not a substitute for the complete semantic review backlog.
