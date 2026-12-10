@@ -77,3 +77,5 @@ Computer Science expanded from 24 to 36 items (18 per suggested grade 6/9); 12 n
 ## R8.1–R8.2 — EXTRA quality engineering
 
 14 connected candidate banks, 1,149 IDs; 100 school informatics items (50 per suggested grade 6/9), all with KK/RU/EN EXTRA. R8.1 closed CS-005–CS-024; R8.2 adds CS-061–CS-100 with 32 numeric tasks and 8 MCQs. All 1,109 prior question IDs are retained; total structured EXTRA = 153. The validator checks 64 fixed numeric main/transfer references for the new items; actual CI and independent linguistic/pedagogical review are separate. CS is school enrichment, not official SAT coverage.
+
+R8.3A: migrated ten existing D1 questions (ADV-01 equivalent expressions and ADV-02 quadratics) to trilingual EXTRA with all four distractor rationales, four interactive graphs and transfer exercises. Math Diagnostic EXTRA now 17/125 including five pilot items. Total EXTRA 163/1,149. R8.2 wording cleanup localizes explanatory step prose; identifiers/keys unchanged. Independent review and successor CI acceptance remain separate.

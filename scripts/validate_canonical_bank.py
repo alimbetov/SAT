@@ -955,6 +955,10 @@ def main():
             verify_cs_r82(qs)
         if bank_id in ("dm", "da", "dv"):
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "math diagnostic/algebra localization regression")
+        if bank_id == "dm":
+            r83a = {f"D1-ADV-{topic:02d}-Q{n}" for topic in (1, 2) for n in range(1, 6)}
+            require(r83a <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3A advanced-expression and quadratic EXTRA regression")
+            require(sum(q.get("pedagogy") is not None for q in qs) >= 12, "R8.3A diagnostic EXTRA floor")
         if bank_id == "fm":
             require(all(q.get("pedagogy") is not None for q in qs), "Foundation EXTRA regression")
             verify_foundation(qs)
@@ -982,9 +986,9 @@ def main():
     require(len(ids) >= 1149, "inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
-    require(metrics["extra"] >= 153, "EXTRA coverage regression")
+    require(metrics["extra"] >= 163, "EXTRA coverage regression")
     require(metrics["trace"] >= 14, "trace coverage regression")
-    require(metrics["graph"] >= 4, "graph coverage regression")
+    require(metrics["graph"] >= 8, "graph coverage regression")
     require(metrics["triangle"] >= 1, "triangle coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
     print("NOT COVERED: independent correctness, translation quality, near duplicates, mastery or official SAT score.")

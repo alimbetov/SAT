@@ -52,7 +52,88 @@
           "kk": "12x"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Распределительный закон: множитель перед скобками умножает каждое слагаемое внутри, а не только первое.",
+          "kk": "Үлестірімділік заңы: жақша алдындағы көбейткіш тек бірінші емес, ішіндегі әр қосылғышты көбейтеді.",
+          "en": "Distributive property: multiply every term inside the parentheses by the outside factor."
+        },
+        "hint": {
+          "ru": "Нарисуй две стрелки от 3 к x и к 4.",
+          "kk": "3-тен x пен 4-ке екі көрсеткі сыз.",
+          "en": "Draw two arrows from 3 to x and to 4."
+        },
+        "steps": [
+          {
+            "ru": "3(x+4)=3·x+3·4",
+            "kk": "3(x+4)=3·x+3·4",
+            "en": "3(x+4)=3·x+3·4"
+          },
+          {
+            "ru": "3·4=12",
+            "kk": "3·4=12",
+            "en": "3·4=12"
+          },
+          {
+            "ru": "3x+12",
+            "kk": "3x+12",
+            "en": "3x+12"
+          }
+        ],
+        "check": {
+          "ru": "При x=2 исходное выражение равно 18; 3x+12 тоже равно 18. Это проверка, а закон доказывает равенство для всех x.",
+          "kk": "x=2 кезінде бастапқы өрнек 18; 3x+12 де 18. Бұл тексеру, ал заң барлық x үшін теңдікті дәлелдейді.",
+          "en": "At x=2 both expressions equal 18. This checks the result; the law proves equivalence for all x."
+        },
+        "trap": {
+          "ru": "Не оставляй 4 без множителя 3.",
+          "kk": "4-ті 3 көбейткішінсіз қалдырма.",
+          "en": "Do not leave 4 unmultiplied."
+        },
+        "alternative": {
+          "ru": "Сложи три одинаковых группы: (x+4)+(x+4)+(x+4).",
+          "kk": "Үш бірдей топты қос: (x+4)+(x+4)+(x+4).",
+          "en": "Add three identical groups: (x+4)+(x+4)+(x+4)."
+        },
+        "option_rationales": {
+          "3x + 4": {
+            "ru": "Число 4 не умножено на 3.",
+            "kk": "4 саны 3-ке көбейтілмеген.",
+            "en": "4 was not multiplied by 3."
+          },
+          "3x + 12": {
+            "ru": "Оба слагаемых умножены на 3.",
+            "kk": "Екі қосылғыш та 3-ке көбейтілді.",
+            "en": "Both terms are multiplied by 3."
+          },
+          "x + 12": {
+            "ru": "Пропущен множитель у x.",
+            "kk": "x алдындағы көбейткіш түсіп қалған.",
+            "en": "The factor of x is missing."
+          },
+          "12x": {
+            "ru": "Переменный и постоянный члены ошибочно перемножены.",
+            "kk": "Айнымалы және тұрақты мүшелер қате көбейтілген.",
+            "en": "Variable and constant terms were incorrectly multiplied."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Раскрой скобки 5(2x−3).",
+            "kk": "5(2x−3) жақшасын аш.",
+            "en": "Expand 5(2x−3)."
+          },
+          "answer": "10x−15",
+          "solution": {
+            "ru": "5·2x+5·(−3)=10x−15",
+            "kk": "5·2x+5·(−3)=10x−15",
+            "en": "5·2x+5·(−3)=10x−15"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-01-Q2",
@@ -103,7 +184,88 @@
           "kk": "2x + 5"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Произведение двух двучленов содержит четыре произведения; затем объединяются подобные члены.",
+          "kk": "Екі екімүшенің көбейтіндісі төрт көбейтіндіден тұрады; кейін ұқсас мүшелер біріктіріледі.",
+          "en": "Multiplying two binomials produces four products; then combine like terms."
+        },
+        "hint": {
+          "ru": "Умножь x и 2 по очереди на x и 3.",
+          "kk": "x пен 2-ні кезекпен x пен 3-ке көбейт.",
+          "en": "Multiply x and 2 separately by x and 3."
+        },
+        "steps": [
+          {
+            "ru": "(x+2)(x+3)=x(x+3)+2(x+3)",
+            "kk": "(x+2)(x+3)=x(x+3)+2(x+3)",
+            "en": "(x+2)(x+3)=x(x+3)+2(x+3)"
+          },
+          {
+            "ru": "=x²+3x+2x+6",
+            "kk": "=x²+3x+2x+6",
+            "en": "=x²+3x+2x+6"
+          },
+          {
+            "ru": "=x²+5x+6",
+            "kk": "=x²+5x+6",
+            "en": "=x²+5x+6"
+          }
+        ],
+        "check": {
+          "ru": "x=1: (1+2)(1+3)=12; 1+5+6=12.",
+          "kk": "x=1: (1+2)(1+3)=12; 1+5+6=12.",
+          "en": "x=1: (1+2)(1+3)=12; 1+5+6=12."
+        },
+        "trap": {
+          "ru": "Не теряй два перекрёстных произведения 3x и 2x.",
+          "kk": "3x және 2x айқас көбейтінділерін жоғалтпа.",
+          "en": "Do not omit the two cross products, 3x and 2x."
+        },
+        "alternative": {
+          "ru": "Построй таблицу 2×2 с заголовками x,2 и x,3; сложи четыре ячейки.",
+          "kk": "x,2 және x,3 тақырыптары бар 2×2 кесте құр; төрт ұяшықты қос.",
+          "en": "Build a 2×2 product grid with headers x,2 and x,3; add its four cells."
+        },
+        "option_rationales": {
+          "x² + 6": {
+            "ru": "Пропущены 3x и 2x.",
+            "kk": "3x пен 2x түсіп қалған.",
+            "en": "The terms 3x and 2x are missing."
+          },
+          "x² + 5x + 6": {
+            "ru": "Четыре произведения и объединение выполнены верно.",
+            "kk": "Төрт көбейтінді мен біріктіру дұрыс.",
+            "en": "All four products and the combination are correct."
+          },
+          "x² + 6x + 5": {
+            "ru": "Коэффициент x равен 2+3=5, постоянный член 2×3=6.",
+            "kk": "x коэффициенті 2+3=5, тұрақты мүше 2×3=6.",
+            "en": "The x coefficient is 2+3=5; constant is 2×3=6."
+          },
+          "2x + 5": {
+            "ru": "Сложены скобки вместо умножения.",
+            "kk": "Жақшалар көбейтілмей қосылған.",
+            "en": "The binomials were added instead of multiplied."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Раскрой (x−2)(x+5).",
+            "kk": "(x−2)(x+5) жақшаларын аш.",
+            "en": "Expand (x−2)(x+5)."
+          },
+          "answer": "x²+3x−10",
+          "solution": {
+            "ru": "x²+5x−2x−10=x²+3x−10",
+            "kk": "x²+5x−2x−10=x²+3x−10",
+            "en": "x²+5x−2x−10=x²+3x−10"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-01-Q3",
@@ -154,7 +316,88 @@
           "kk": "6x"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Подобные члены имеют одинаковую переменную в одинаковой степени. Складываются коэффициенты, но постоянные остаются отдельно.",
+          "kk": "Ұқсас мүшелердің айнымалысы мен дәрежесі бірдей. Коэффициенттер қосылады, тұрақтылар бөлек қалады.",
+          "en": "Like terms have the same variable and exponent. Add coefficients; keep constants separate."
+        },
+        "hint": {
+          "ru": "Отметь два члена с x одним цветом, число −5 другим.",
+          "kk": "x бар екі мүшені бір түспен, −5 санын басқа түспен белгіле.",
+          "en": "Mark both x terms in one color and −5 in another."
+        },
+        "steps": [
+          {
+            "ru": "2x+4x=(2+4)x",
+            "kk": "2x+4x=(2+4)x",
+            "en": "2x+4x=(2+4)x"
+          },
+          {
+            "ru": "(2+4)x=6x",
+            "kk": "(2+4)x=6x",
+            "en": "(2+4)x=6x"
+          },
+          {
+            "ru": "6x−5",
+            "kk": "6x−5",
+            "en": "6x−5"
+          }
+        ],
+        "check": {
+          "ru": "При x=0 выражение должно давать −5.",
+          "kk": "x=0 кезінде өрнек −5 беруі тиіс.",
+          "en": "At x=0 the expression must equal −5."
+        },
+        "trap": {
+          "ru": "При сложении 2x и 4x не умножай коэффициенты.",
+          "kk": "2x пен 4x-ті қосқанда коэффициенттерді көбейтпе.",
+          "en": "Do not multiply coefficients when adding 2x and 4x."
+        },
+        "alternative": {
+          "ru": "Представь 2 и 4 одинаковых пакета по x предметов, затем вычти 5 предметов.",
+          "kk": "x заттан тұратын 2 және 4 бірдей топты елестет, кейін 5 затты азайт.",
+          "en": "Imagine 2 and 4 identical groups of x objects, then subtract five objects."
+        },
+        "option_rationales": {
+          "6x − 5": {
+            "ru": "6x−5 сохраняет оба типа членов.",
+            "kk": "6x−5 екі мүше түрін де сақтайды.",
+            "en": "6x−5 preserves both types of terms."
+          },
+          "6x + 5": {
+            "ru": "Знак постоянного члена изменён без основания.",
+            "kk": "Тұрақты мүшенің таңбасы себепсіз өзгерген.",
+            "en": "The constant's sign was changed without justification."
+          },
+          "8x − 5": {
+            "ru": "2+4=6, а не 8.",
+            "kk": "2+4=6, 8 емес.",
+            "en": "2+4=6, not 8."
+          },
+          "6x": {
+            "ru": "Потерян постоянный член −5.",
+            "kk": "−5 тұрақты мүшесі жоғалған.",
+            "en": "The constant −5 was dropped."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Упрости 7x−3x+8.",
+            "kk": "7x−3x+8 өрнегін ықшамда.",
+            "en": "Simplify 7x−3x+8."
+          },
+          "answer": "4x+8",
+          "solution": {
+            "ru": "(7−3)x+8=4x+8",
+            "kk": "(7−3)x+8=4x+8",
+            "en": "(7−3)x+8=4x+8"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-01-Q4",
@@ -205,7 +448,88 @@
           "kk": "−x − 3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Минус перед скобками означает умножение всей скобки на −1, поэтому каждый знак внутри меняется.",
+          "kk": "Жақша алдындағы минус бүкіл жақшаны −1-ге көбейтуді білдіреді, сондықтан ішіндегі әр таңба өзгереді.",
+          "en": "A minus before parentheses multiplies the whole expression by −1, reversing every sign inside."
+        },
+        "hint": {
+          "ru": "Перепиши −(2x−3) как (−1)(2x−3).",
+          "kk": "−(2x−3) өрнегін (−1)(2x−3) түрінде жаз.",
+          "en": "Rewrite −(2x−3) as (−1)(2x−3)."
+        },
+        "steps": [
+          {
+            "ru": "−(2x−3)=−2x+3",
+            "kk": "−(2x−3)=−2x+3",
+            "en": "−(2x−3)=−2x+3"
+          },
+          {
+            "ru": "−2x+x=−x",
+            "kk": "−2x+x=−x",
+            "en": "−2x+x=−x"
+          },
+          {
+            "ru": "−x+3",
+            "kk": "−x+3",
+            "en": "−x+3"
+          }
+        ],
+        "check": {
+          "ru": "x=2: −(4−3)+2=1; −2+3=1.",
+          "kk": "x=2: −(4−3)+2=1; −2+3=1.",
+          "en": "x=2: −(4−3)+2=1; −2+3=1."
+        },
+        "trap": {
+          "ru": "Второй член −3 становится +3; внешний +x не меняется.",
+          "kk": "Екінші −3 мүшесі +3 болады; сыртқы +x өзгермейді.",
+          "en": "The second term −3 becomes +3; the outer +x is unchanged."
+        },
+        "alternative": {
+          "ru": "Переставь слагаемые: x−(2x−3)=x−2x+3.",
+          "kk": "Қосылғыштарды ауыстыр: x−(2x−3)=x−2x+3.",
+          "en": "Reorder terms: x−(2x−3)=x−2x+3."
+        },
+        "option_rationales": {
+          "3x − 3": {
+            "ru": "Скобка не была умножена на −1.",
+            "kk": "Жақша −1-ге көбейтілмеген.",
+            "en": "The parentheses were not negated."
+          },
+          "−3x + 3": {
+            "ru": "Внешний +x ошибочно вычтен.",
+            "kk": "Сыртқы +x қате азайтылған.",
+            "en": "The outside +x was incorrectly subtracted."
+          },
+          "−x + 3": {
+            "ru": "Знаки раскрыты и члены объединены верно.",
+            "kk": "Таңбалар дұрыс ашылып, мүшелер біріктірілген.",
+            "en": "Signs and combination are correct."
+          },
+          "−x − 3": {
+            "ru": "Знак −3 внутри не изменён.",
+            "kk": "Ішкі −3 таңбасы өзгермеген.",
+            "en": "The inner −3 was not negated."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Упрости −(4x+5)+2x.",
+            "kk": "−(4x+5)+2x өрнегін ықшамда.",
+            "en": "Simplify −(4x+5)+2x."
+          },
+          "answer": "−2x−5",
+          "solution": {
+            "ru": "−4x−5+2x=−2x−5",
+            "kk": "−4x−5+2x=−2x−5",
+            "en": "−4x−5+2x=−2x−5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-01-Q5",
@@ -256,7 +580,88 @@
           "kk": "14x"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Периметр измеряет длину границы: у прямоугольника две стороны длины l и две ширины w.",
+          "kk": "Периметр шекара ұзындығын өлшейді: тіктөртбұрышта ұзындығы l екі, ені w екі қабырға бар.",
+          "en": "Perimeter measures boundary length: a rectangle has two sides of length l and two of width w."
+        },
+        "hint": {
+          "ru": "Обойди все четыре стороны, не заполняй внутреннюю площадь.",
+          "kk": "Төрт қабырғаны айналып шық, ішкі ауданды толтырма.",
+          "en": "Walk around all four sides, not across the area."
+        },
+        "steps": [
+          {
+            "ru": "P=7+x+7+x",
+            "kk": "P=7+x+7+x",
+            "en": "P=7+x+7+x"
+          },
+          {
+            "ru": "P=2(7+x)",
+            "kk": "P=2(7+x)",
+            "en": "P=2(7+x)"
+          },
+          {
+            "ru": "P=14+2x",
+            "kk": "P=14+2x",
+            "en": "P=14+2x"
+          }
+        ],
+        "check": {
+          "ru": "При x=3 периметр 7+3+7+3=20; формула даёт 20.",
+          "kk": "x=3 кезінде периметр 7+3+7+3=20; формула 20 береді.",
+          "en": "At x=3 the boundary is 7+3+7+3=20; the formula gives 20."
+        },
+        "trap": {
+          "ru": "7x — площадь, а не длина границы.",
+          "kk": "7x — аудан, шекара ұзындығы емес.",
+          "en": "7x is area, not boundary length."
+        },
+        "alternative": {
+          "ru": "Сложи две противоположные длинные стороны (14) и две короткие (2x).",
+          "kk": "Қарама-қарсы екі ұзын (14) және екі қысқа (2x) қабырғаны қос.",
+          "en": "Add the two long sides (14) and two short sides (2x)."
+        },
+        "option_rationales": {
+          "7x": {
+            "ru": "Это произведение длины и ширины, то есть площадь.",
+            "kk": "Бұл ұзындық пен ен көбейтіндісі, яғни аудан.",
+            "en": "This is length times width, the area."
+          },
+          "14 + 2x": {
+            "ru": "Учтены все четыре стороны.",
+            "kk": "Төрт қабырға түгел есептелген.",
+            "en": "All four sides are included."
+          },
+          "7 + x": {
+            "ru": "Учтены только две соседние стороны.",
+            "kk": "Тек екі көршілес қабырға есептелген.",
+            "en": "Only two adjacent sides are counted."
+          },
+          "14x": {
+            "ru": "Удвоенная площадь не равна периметру.",
+            "kk": "Екі еселенген аудан периметрге тең емес.",
+            "en": "Twice the area is not the perimeter."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Длина 9, ширина 2x. Запиши периметр.",
+            "kk": "Ұзындығы 9, ені 2x. Периметрді жаз.",
+            "en": "Length 9, width 2x. Write the perimeter."
+          },
+          "answer": "18+4x",
+          "solution": {
+            "ru": "2(9+2x)=18+4x",
+            "kk": "2(9+2x)=18+4x",
+            "en": "2(9+2x)=18+4x"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-02-Q1",
@@ -307,7 +712,118 @@
           "kk": "Тек 9"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Уравнение x²=a при a>0 имеет два действительных решения, противоположных по знаку. √a обозначает только неотрицательное значение.",
+          "kk": "a>0 кезінде x²=a теңдеуінің таңбалары қарама-қарсы екі нақты шешімі бар. √a тек теріс емес мәнді білдіреді.",
+          "en": "For a>0, x²=a has two opposite real solutions. √a denotes only the nonnegative value."
+        },
+        "hint": {
+          "ru": "Проверь и положительное, и отрицательное число с квадратом 9.",
+          "kk": "Квадраты 9 болатын оң және теріс сандарды тексер.",
+          "en": "Check both positive and negative numbers whose square is 9."
+        },
+        "steps": [
+          {
+            "ru": "x²=9 → |x|=3",
+            "kk": "x²=9 → |x|=3",
+            "en": "x²=9 → |x|=3"
+          },
+          {
+            "ru": "x=3 or x=−3",
+            "kk": "x=3 or x=−3",
+            "en": "x=3 or x=−3"
+          },
+          {
+            "ru": "3²=(−3)²=9",
+            "kk": "3²=(−3)²=9",
+            "en": "3²=(−3)²=9"
+          }
+        ],
+        "check": {
+          "ru": "Подстановка обоих решений даёт 9.",
+          "kk": "Екі шешімді де қойғанда 9 шығады.",
+          "en": "Substitution of both roots gives 9."
+        },
+        "trap": {
+          "ru": "Не путай значение √9 с множеством решений x²=9.",
+          "kk": "√9 мәнін x²=9 теңдеуінің шешімдер жиынымен шатастырма.",
+          "en": "Do not confuse √9 with the solution set of x²=9."
+        },
+        "alternative": {
+          "ru": "x²−9=(x−3)(x+3)=0: каждый множитель может быть нулём.",
+          "kk": "x²−9=(x−3)(x+3)=0: әр көбейткіш нөл бола алады.",
+          "en": "x²−9=(x−3)(x+3)=0: either factor may be zero."
+        },
+        "option_rationales": {
+          "3 only": {
+            "ru": "Пропущен корень −3.",
+            "kk": "−3 түбірі түсіп қалған.",
+            "en": "The root −3 is omitted."
+          },
+          "−3 only": {
+            "ru": "Пропущен корень 3.",
+            "kk": "3 түбірі түсіп қалған.",
+            "en": "The root 3 is omitted."
+          },
+          "−3 and 3": {
+            "ru": "Оба числа дают квадрат 9.",
+            "kk": "Екі санның квадраты 9.",
+            "en": "Both numbers square to 9."
+          },
+          "9 only": {
+            "ru": "9²=81, а не 9.",
+            "kk": "9²=81, 9 емес.",
+            "en": "9²=81, not 9."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди все действительные решения x²=49.",
+            "kk": "x²=49 теңдеуінің барлық нақты шешімдерін тап.",
+            "en": "Find all real solutions of x²=49."
+          },
+          "answer": "−7, 7",
+          "solution": {
+            "ru": "x²−49=(x−7)(x+7)=0 → x=±7",
+            "kk": "x²−49=(x−7)(x+7)=0 → x=±7",
+            "en": "x²−49=(x−7)(x+7)=0 → x=±7"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Пересечения y=x² и y=9",
+            "kk": "y=x² және y=9 қиылысулары",
+            "en": "Intersections of y=x² and y=9"
+          },
+          "xMin": -5,
+          "xMax": 5,
+          "yMin": -1,
+          "yMax": 25,
+          "initialX": 3,
+          "curves": [
+            {
+              "label": "y=x²",
+              "coefficients": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "label": "y=9",
+              "coefficients": [
+                0,
+                0,
+                9
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-02-Q2",
@@ -358,7 +874,88 @@
           "kk": "−1, −6"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для x²−sx+p=0 ищи два числа с суммой s и произведением p; затем применяй правило нулевого произведения.",
+          "kk": "x²−sx+p=0 үшін қосындысы s, көбейтіндісі p болатын екі санды тап; кейін нөлдік көбейтінді ережесін қолдан.",
+          "en": "For x²−sx+p=0, find two numbers with sum s and product p, then use the zero-product property."
+        },
+        "hint": {
+          "ru": "Какая пара положительных множителей 6 даёт сумму 5?",
+          "kk": "6-ның қай оң көбейткіш жұбы 5 қосындысын береді?",
+          "en": "Which positive factor pair of 6 sums to 5?"
+        },
+        "steps": [
+          {
+            "ru": "2+3=5; 2·3=6",
+            "kk": "2+3=5; 2·3=6",
+            "en": "2+3=5; 2·3=6"
+          },
+          {
+            "ru": "x²−5x+6=(x−2)(x−3)",
+            "kk": "x²−5x+6=(x−2)(x−3)",
+            "en": "x²−5x+6=(x−2)(x−3)"
+          },
+          {
+            "ru": "(x−2)(x−3)=0 → x=2 or x=3",
+            "kk": "(x−2)(x−3)=0 → x=2 or x=3",
+            "en": "(x−2)(x−3)=0 → x=2 or x=3"
+          }
+        ],
+        "check": {
+          "ru": "2²−5·2+6=0; 3²−5·3+6=0.",
+          "kk": "2²−5·2+6=0; 3²−5·3+6=0.",
+          "en": "2²−5·2+6=0; 3²−5·3+6=0."
+        },
+        "trap": {
+          "ru": "Знаки корней противоположны знакам свободных частей множителей.",
+          "kk": "Түбір таңбалары көбейткіштердегі тұрақты мүшелердің таңбаларына қарама-қарсы.",
+          "en": "Root signs are opposite the constants in the factors."
+        },
+        "alternative": {
+          "ru": "D=25−24=1; x=(5±1)/2.",
+          "kk": "D=25−24=1; x=(5±1)/2.",
+          "en": "D=25−24=1; x=(5±1)/2."
+        },
+        "option_rationales": {
+          "−2, −3": {
+            "ru": "Сумма −5 вместо 5; подстановка не даёт нуля.",
+            "kk": "Қосынды 5 орнына −5; орнына қойғанда нөл шықпайды.",
+            "en": "Sum is −5 instead of 5; substitution fails."
+          },
+          "1, 6": {
+            "ru": "Произведение 6, но сумма 7.",
+            "kk": "Көбейтінді 6, бірақ қосынды 7.",
+            "en": "Product is 6, but sum is 7."
+          },
+          "2, 3": {
+            "ru": "Сумма 5, произведение 6; оба корня подходят.",
+            "kk": "Қосынды 5, көбейтінді 6; екі түбір де сәйкес.",
+            "en": "Sum 5, product 6; both roots work."
+          },
+          "−1, −6": {
+            "ru": "Сумма −7 не соответствует коэффициенту.",
+            "kk": "−7 қосындысы коэффициентке сәйкес емес.",
+            "en": "Sum −7 does not match the coefficient."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши x²−7x+12=0.",
+            "kk": "x²−7x+12=0 теңдеуін шеш.",
+            "en": "Solve x²−7x+12=0."
+          },
+          "answer": "3, 4",
+          "solution": {
+            "ru": "(x−3)(x−4)=0 → x=3 or x=4",
+            "kk": "(x−3)(x−4)=0 → x=3 or x=4",
+            "en": "(x−3)(x−4)=0 → x=3 or x=4"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-02-Q3",
@@ -409,7 +1006,110 @@
           "kk": "(4,−1)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В форме y=a(x−h)²+k вершина имеет координаты (h,k); при a>0 это минимум.",
+          "kk": "y=a(x−h)²+k түрінде төбе координаталары (h,k); a>0 болса бұл минимум.",
+          "en": "In vertex form y=a(x−h)²+k, the vertex is (h,k); for a>0 it is a minimum."
+        },
+        "hint": {
+          "ru": "Найди x, при котором выражение внутри квадрата становится нулём.",
+          "kk": "Квадрат ішіндегі өрнек нөл болатын x-ті тап.",
+          "en": "Find x that makes the squared expression zero."
+        },
+        "steps": [
+          {
+            "ru": "x−4=0 → x=4",
+            "kk": "x−4=0 → x=4",
+            "en": "x−4=0 → x=4"
+          },
+          {
+            "ru": "y=(4−4)²+1=1",
+            "kk": "y=(4−4)²+1=1",
+            "en": "y=(4−4)²+1=1"
+          },
+          {
+            "ru": "vertex=(4,1)",
+            "kk": "vertex=(4,1)",
+            "en": "vertex=(4,1)"
+          }
+        ],
+        "check": {
+          "ru": "x=3 и x=5 дают одинаковое y=2; ось симметрии x=4.",
+          "kk": "x=3 және x=5 бірдей y=2 береді; симметрия осі x=4.",
+          "en": "x=3 and x=5 both give y=2; the axis of symmetry is x=4."
+        },
+        "trap": {
+          "ru": "Знак в скобке противоположен координате h; порядок координат (x,y).",
+          "kk": "Жақшадағы таңба h координатасына қарама-қарсы; координата реті (x,y).",
+          "en": "The sign inside the parentheses is opposite h; coordinate order is (x,y)."
+        },
+        "alternative": {
+          "ru": "Разверни y=x²−8x+17; ось x=−b/(2a)=4.",
+          "kk": "y=x²−8x+17 түріне аш; ось x=−b/(2a)=4.",
+          "en": "Expand y=x²−8x+17; axis x=−b/(2a)=4."
+        },
+        "option_rationales": {
+          "(−4,1)": {
+            "ru": "При x=−4 скобка не равна нулю.",
+            "kk": "x=−4 кезінде жақша нөл емес.",
+            "en": "At x=−4 the parentheses are not zero."
+          },
+          "(4,1)": {
+            "ru": "Квадрат обнуляется при x=4, y=1.",
+            "kk": "Квадрат x=4 кезінде нөл, y=1.",
+            "en": "The square vanishes at x=4, y=1."
+          },
+          "(1,4)": {
+            "ru": "Координаты переставлены местами.",
+            "kk": "Координаталардың орны ауыстырылған.",
+            "en": "Coordinates are reversed."
+          },
+          "(4,−1)": {
+            "ru": "Вертикальный сдвиг +1, а не −1.",
+            "kk": "Тік ығысу +1, −1 емес.",
+            "en": "Vertical shift is +1, not −1."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди вершину y=2(x+3)²−5.",
+            "kk": "y=2(x+3)²−5 параболасының төбесін тап.",
+            "en": "Find the vertex of y=2(x+3)²−5."
+          },
+          "answer": "(−3,−5)",
+          "solution": {
+            "ru": "x+3=0 → x=−3; y=−5",
+            "kk": "x+3=0 → x=−3; y=−5",
+            "en": "x+3=0 → x=−3; y=−5"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Вершина параболы",
+            "kk": "Параболаның төбесі",
+            "en": "Parabola vertex"
+          },
+          "xMin": 0,
+          "xMax": 8,
+          "yMin": 0,
+          "yMax": 18,
+          "initialX": 4,
+          "curves": [
+            {
+              "label": "y=(x−4)²+1",
+              "coefficients": [
+                1,
+                -8,
+                17
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-02-Q4",
@@ -460,7 +1160,118 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дискриминант D=b²−4ac определяет число действительных корней: D<0 — ноль, D=0 — один, D>0 — два.",
+          "kk": "D=b²−4ac дискриминанты нақты түбір санын анықтайды: D<0 — нөл, D=0 — бір, D>0 — екі.",
+          "en": "The discriminant D=b²−4ac determines the real root count: D<0 means none, D=0 one, D>0 two."
+        },
+        "hint": {
+          "ru": "Выдели a=1, b=2, c=5 и вычисли D со знаками.",
+          "kk": "a=1, b=2, c=5 мәндерін анықтап, D-ні таңбаларымен есепте.",
+          "en": "Identify a=1, b=2, c=5 and compute D with signs."
+        },
+        "steps": [
+          {
+            "ru": "D=2²−4·1·5",
+            "kk": "D=2²−4·1·5",
+            "en": "D=2²−4·1·5"
+          },
+          {
+            "ru": "D=4−20=−16",
+            "kk": "D=4−20=−16",
+            "en": "D=4−20=−16"
+          },
+          {
+            "ru": "D<0 → 0 real roots",
+            "kk": "D<0 → 0 real roots",
+            "en": "D<0 → 0 real roots"
+          }
+        ],
+        "check": {
+          "ru": "x²+2x+5=(x+1)²+4≥4; ноль невозможен.",
+          "kk": "x²+2x+5=(x+1)²+4≥4; нөл мүмкін емес.",
+          "en": "x²+2x+5=(x+1)²+4≥4; zero is impossible."
+        },
+        "trap": {
+          "ru": "Не используй √−16 как действительное число.",
+          "kk": "√−16-ны нақты сан ретінде қолданба.",
+          "en": "Do not treat √−16 as a real number."
+        },
+        "alternative": {
+          "ru": "Дополнение до квадрата показывает, что минимум параболы 4 выше оси x.",
+          "kk": "Толық квадратқа келтіру параболаның 4 минимумы x осінен жоғары екенін көрсетеді.",
+          "en": "Completing the square shows the minimum 4 lies above the x-axis."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "D отрицателен, действительных корней нет.",
+            "kk": "D теріс, нақты түбір жоқ.",
+            "en": "D is negative, so there are no real roots."
+          },
+          "1": {
+            "ru": "Один корень потребовал бы D=0.",
+            "kk": "Бір түбір үшін D=0 керек.",
+            "en": "One root would require D=0."
+          },
+          "2": {
+            "ru": "Два действительных корня потребовали бы D>0.",
+            "kk": "Екі нақты түбір үшін D>0 керек.",
+            "en": "Two real roots would require D>0."
+          },
+          "Infinitely many": {
+            "ru": "Ненулевой квадратный многочлен не может иметь бесконечно много корней.",
+            "kk": "Нөлдік емес квадрат көпмүшенің шексіз көп түбірі болмайды.",
+            "en": "A nonzero quadratic cannot have infinitely many roots."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько действительных корней у 2x²−4x+2=0?",
+            "kk": "2x²−4x+2=0 теңдеуінің неше нақты түбірі бар?",
+            "en": "How many real roots does 2x²−4x+2=0 have?"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "D=16−16=0 → 1",
+            "kk": "D=16−16=0 → 1",
+            "en": "D=16−16=0 → 1"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Парабола выше оси x",
+            "kk": "Парабола x осінен жоғары",
+            "en": "Parabola above the x-axis"
+          },
+          "xMin": -5,
+          "xMax": 3,
+          "yMin": -1,
+          "yMax": 22,
+          "initialX": -1,
+          "curves": [
+            {
+              "label": "y=x²+2x+5",
+              "coefficients": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "y=0",
+              "coefficients": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-02-Q5",
@@ -511,7 +1322,110 @@
           "kk": "5 секунд"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для квадратичной модели h(t)=at²+bt+c с a<0 максимум достигается в вершине t=−b/(2a), если она входит в допустимую область.",
+          "kk": "a<0 болатын h(t)=at²+bt+c квадрат моделінің максимумы t=−b/(2a) төбесінде, егер ол рұқсат етілген облыста болса, жетеді.",
+          "en": "For h(t)=at²+bt+c with a<0, the maximum occurs at t=−b/(2a) if that time lies in the allowed domain."
+        },
+        "hint": {
+          "ru": "Определи знак a и координату вершины; спрашивают время, а не высоту.",
+          "kk": "a таңбасын және төбе координатасын анықта; биіктік емес, уақыт сұралған.",
+          "en": "Identify the sign of a and vertex coordinate; the question asks for time, not height."
+        },
+        "steps": [
+          {
+            "ru": "a=−5; b=20",
+            "kk": "a=−5; b=20",
+            "en": "a=−5; b=20"
+          },
+          {
+            "ru": "t=−20/(2·(−5))=2",
+            "kk": "t=−20/(2·(−5))=2",
+            "en": "t=−20/(2·(−5))=2"
+          },
+          {
+            "ru": "t=2≥0; h(2)=21",
+            "kk": "t=2≥0; h(2)=21",
+            "en": "t=2≥0; h(2)=21"
+          }
+        ],
+        "check": {
+          "ru": "h(1)=16, h(3)=16, h(2)=21; вершина — максимум.",
+          "kk": "h(1)=16, h(3)=16, h(2)=21; төбе — максимум.",
+          "en": "h(1)=16, h(3)=16, h(2)=21; the vertex is the maximum."
+        },
+        "trap": {
+          "ru": "Не выдавай высоту 21 вместо времени 2 секунды.",
+          "kk": "2 секунд уақыттың орнына 21 биіктігін берме.",
+          "en": "Do not report height 21 instead of time 2 seconds."
+        },
+        "alternative": {
+          "ru": "Дополнение до квадрата: h(t)=−5(t−2)²+21.",
+          "kk": "Толық квадратқа келтіру: h(t)=−5(t−2)²+21.",
+          "en": "Complete the square: h(t)=−5(t−2)²+21."
+        },
+        "option_rationales": {
+          "1 second": {
+            "ru": "h(1)=16 ниже максимума 21.",
+            "kk": "h(1)=16 максимал 21-ден төмен.",
+            "en": "h(1)=16 is below the maximum 21."
+          },
+          "2 seconds": {
+            "ru": "Вершина при t=2, допустимом времени.",
+            "kk": "Төбе t=2 рұқсат етілген уақытында.",
+            "en": "The vertex occurs at allowed time t=2."
+          },
+          "4 seconds": {
+            "ru": "t=4 даёт h(4)=1, а не максимум.",
+            "kk": "t=4 кезінде h(4)=1, максимум емес.",
+            "en": "t=4 yields h(4)=1, not the maximum."
+          },
+          "5 seconds": {
+            "ru": "t=5 даёт h(5)=−24, не вершину модели.",
+            "kk": "t=5 кезінде h(5)=−24, модель төбесі емес.",
+            "en": "t=5 yields h(5)=−24, not the model's vertex."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для h(t)=−2t²+12t+4, t≥0, найди время максимума.",
+            "kk": "h(t)=−2t²+12t+4, t≥0 үшін максимум уақытын тап.",
+            "en": "For h(t)=−2t²+12t+4, t≥0, find the time of maximum height."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "t=−12/(−4)=3",
+            "kk": "t=−12/(−4)=3",
+            "en": "t=−12/(−4)=3"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Максимум высоты",
+            "kk": "Биіктіктің максимумы",
+            "en": "Maximum height"
+          },
+          "xMin": 0,
+          "xMax": 4,
+          "yMin": 0,
+          "yMax": 25,
+          "initialX": 2,
+          "curves": [
+            {
+              "label": "h(t)=−5t²+20t+1",
+              "coefficients": [
+                -5,
+                20,
+                1
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-03-Q1",

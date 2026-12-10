@@ -206,6 +206,28 @@ class SimulatorTests(unittest.TestCase):
             expect(self.page.locator("#extraBody")).to_contain_text(phrase)
             expect(self.page.locator("#extraBody li")).to_have_count(7)
 
+    def test_r83a_diagnostic_expansion_and_quadratic_graph(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        expect(self.page.locator("#extraHint")).to_be_visible()
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#extraBody li")).to_have_count(7)
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("10x−15")
+        for _ in range(5):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-ADV-02-Q1")
+        self.page.locator("#options button").nth(2).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator(".graph-values")).to_contain_text("y=x²: 9")
+        self.page.locator(".graph-x").evaluate("(e) => { e.value = '-3'; e.dispatchEvent(new Event('input')); }")
+        expect(self.page.locator(".graph-values")).to_contain_text("y=x²: 9")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#extraBody")).to_contain_text("екі нақты шешімі")
+
     def test_r82_informatics_expansion(self):
         self.select_hero("Iron Man")
         self.change_bank("cs", "CS-001")
