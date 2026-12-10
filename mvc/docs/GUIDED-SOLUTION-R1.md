@@ -39,3 +39,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R6.3D Standard English Conventions
 15 additional authored EXTRA and H1–H3; Reading & Writing 60/60, English 200/200. Global EXTRA 977. Original question data preserved. Independent review and exact CI pending.
+
+## R4.2C Linear functions
+20 further hint sequences (algebra 60/100), H2 retains previous author hint. No changes to main questions or transfer keys. Independent editorial review pending.
