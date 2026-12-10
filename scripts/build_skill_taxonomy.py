@@ -13,6 +13,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from audit_skill_coverage import ROOT, SOURCE, audit, localized
+from validate_canonical_bank import duplicate_fingerprint, KNOWN_EXACT_DUPLICATES
 
 MATH_TOPICS = {
     "ALG": ("linear_equations", "linear_equations_two_variables",
@@ -1492,6 +1493,7 @@ def build():
                        SOURCE.read_text(encoding="utf-8"))
     question_index = defaultdict(list)
     question_metrics = {}
+    fingerprints = {}
     micro_evidence = {}
     source_digests = {}
     seen = set()
@@ -1509,6 +1511,7 @@ def build():
             seen.add(qid)
             skill = q.get("skill", "").strip() or "other"
             question_index[(bank, skill)].append(qid)
+            fingerprints[qid] = duplicate_fingerprint(q)
             if qid in MICROSKILL_PILOT:
                 objective, rationale, stem, given, answer = MICROSKILL_PILOT[qid]
                 actual = [q.get("stem_en") or (q.get("stem") or {}).get("en", ""),
@@ -1532,9 +1535,23 @@ def build():
                 "recall": int(localized(p.get("recall_prompt"))),
                 "transfer": int(bool(localized(t.get("prompt")) and localized(t.get("solution")) and str(t.get("answer", "")).strip()))}
     for path in (SOURCE, Path(__file__), ROOT / "scripts/audit_skill_coverage.py",
-                 ROOT / "mvc/src/main/java/kz/knowledgeacademy/learning/KnowledgeGalaxy.java"):
+                 ROOT / "mvc/src/main/java/kz/knowledgeacademy/learning/KnowledgeGalaxy.java",
+                 ROOT / "scripts/validate_canonical_bank.py"):
         source_digests[str(path.relative_to(ROOT))] = hashlib.sha256(path.read_bytes()).hexdigest()
 
+    # Exact duplicates retain historical IDs but do not add independent task capacity.
+    duplicate_sets = defaultdict(list)
+    for qid, fingerprint in fingerprints.items():
+        duplicate_sets[fingerprint].append(qid)
+    duplicate_clusters = sorted(sorted(ids) for ids in duplicate_sets.values() if len(ids) > 1)
+    if any(frozenset(ids) not in KNOWN_EXACT_DUPLICATES for ids in duplicate_clusters):
+        raise ValueError("Unregistered exact duplicate cluster")
+    def capacity(ids):
+        distinct = len({fingerprints[qid] for qid in ids})
+        return {"questionIds": sorted(ids), "registeredItems": len(ids),
+                "distinctExactTasks": distinct, "minimumIndependentTasks": 3,
+                "missingDistinctTasks": max(0, 3 - distinct),
+                "status": "INSUFFICIENT_INVENTORY" if distinct < 3 else "INVENTORY_ONLY_NOT_MASTERY"}
     groups = []
     parents = defaultdict(list)
     topic_rows = defaultdict(list)
@@ -1558,6 +1575,7 @@ def build():
             "splitRequired": bool(split),
             "questionIds": ids,
             "items": count,
+            "masteryInventory": capacity(ids),
             "coverage": {metric: {"present": row.get(metric, 0),
                                   "missing": count - row.get(metric, 0)}
                          for metric in METRICS},
@@ -1634,7 +1652,10 @@ def build():
             "questionIds": sorted(ids),
             "coverage": {metric: {"present": metrics[metric], "missing": len(ids) - metrics[metric]}
                          for metric in METRICS},
+            "masteryInventory": capacity(ids),
             "qualification": "AUTHOR_PILOT_ONLY"})
+    raw_short = [g for g in groups if g["masteryInventory"]["missingDistinctTasks"]]
+    micro_short = [m for m in micro_coverage if m["masteryInventory"]["missingDistinctTasks"]]
     return {
         "schemaVersion": "skill-taxonomy-candidate-v1",
         "status": "STRUCTURAL_ONLY_SEMANTIC_REVIEW_REQUIRED",
@@ -1649,6 +1670,12 @@ def build():
                     "explicitSplitGroups": sum(g["splitRequired"] for g in groups),
                     "explicitSplitQuestions": sum(len(g["questionTopicCandidates"]) for g in groups),
                     "semanticAcceptedGroups": 0,
+                    "exactDuplicateClusters": len(duplicate_clusters),
+                    "distinctExactTasks": len(duplicate_sets),
+                    "rawMasteryInventoryShortGroups": len(raw_short),
+                    "rawMasteryInventoryMissingTasks": sum(g["masteryInventory"]["missingDistinctTasks"] for g in raw_short),
+                    "authorMicroSkillInventoryShortGroups": len(micro_short),
+                    "authorMicroSkillInventoryMissingTasks": sum(m["masteryInventory"]["missingDistinctTasks"] for m in micro_short),
                     "microSkillAuthorReviewedQuestions": len(micro_evidence),
                     "microSkillAuthorReviewedRawGroups": sum(all(qid in micro_evidence for qid in g["questionIds"]) for g in groups),
                     "microSkillCandidates": len(micro_coverage),
@@ -1660,6 +1687,10 @@ def build():
         "topicCoverage": topic_coverage,
         "microSkillAuthorEvidence": [micro_evidence[qid] for qid in sorted(micro_evidence)],
         "microSkillCoveragePilot": micro_coverage,
+        "masteryInventoryAudit": {"status": "CAPACITY_ONLY_NO_RUNTIME_MIGRATION",
+            "duplicateClusters": duplicate_clusters,
+            "rawShortGroups": [{"rawGroupId": g["rawGroupId"], **g["masteryInventory"]} for g in raw_short],
+            "authorMicroSkillShortGroups": [{"microSkillId": m["microSkillId"], **m["masteryInventory"]} for m in micro_short]},
         "rawGroups": groups,
         "reviewQueue": sorted(gaps, key=lambda g: (g["items"], g["rawGroupId"])),
         # Structural gaps are not a substitute for the complete semantic review backlog.
