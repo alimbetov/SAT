@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1107")
+        expect(self.page.locator("#summary")).to_contain_text("/1109")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -313,6 +313,30 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator(".graph-values")).to_contain_text("y = 4x + 20: 44")
         self.page.locator(".graph-x").evaluate("(e) => { e.value = '5'; e.dispatchEvent(new Event('input')); }")
         expect(self.page.locator(".graph-values")).to_contain_text("y = 7x + 2: 37")
+
+    def test_data_analysis_localization_and_binary_trace(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dp", "PV2-DR-PSD-observational_studies_experiments-1-01")
+        self.page.locator("#lang").select_option("ru")
+        expect(self.page.locator("#stem")).to_contain_text("Исследователи регистрируют сон")
+        expect(self.page.locator("#options button").nth(1)).to_contain_text("Наблюдательное исследование")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#explanation")).to_contain_text("бақылаулық зерттеу")
+        self.page.locator("#lang").select_option("ru")
+        self.change_bank("cs", "CS-001")
+        self.page.locator("#next").click()
+        self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-003")
+        self.answer_math("11")
+        trace = self.page.locator(".trace-table")
+        expect(trace.locator("tbody tr")).to_have_count(1)
+        for _ in range(3):
+            self.page.get_by_role("button", name="Следующий шаг", exact=True).click()
+        expect(trace.locator("tbody tr")).to_have_count(4)
+        expect(trace.locator("tbody tr.active")).to_contain_text("11")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
