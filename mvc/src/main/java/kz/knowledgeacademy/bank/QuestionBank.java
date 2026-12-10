@@ -63,11 +63,22 @@ public final class QuestionBank {
         String value = q.path(lang).asText("");
         return value.isBlank() ? q.path("en").asText("") : value;
     }
+    private static List<Integer> choiceOrder(JsonNode q,String profileSeed) {
+        List<Integer> order=new ArrayList<>();
+        for(int i=0;i<q.path("options_en").size();i++)order.add(i);
+        if(profileSeed!=null && "profile_permute_v1".equals(text(q,"choice_order_policy"))) {
+            Collections.shuffle(order,new Random((profileSeed+"|"+text(q,"id")).hashCode()));
+        }
+        return order;
+    }
     public Question question(String bank,int number,String lang) {
+        return question(bank,number,lang,null);
+    }
+    public Question question(String bank,int number,String lang,String profileSeed) {
         var q = raw(bank,number);
         List<Option> options = new ArrayList<>();
         var original = q.path("options_en");
-        for (int i=0;i<original.size();i++) {
+        for (int i:choiceOrder(q,profileSeed)) {
             String value = original.get(i).asText();
             String label = localized(q.path("options_localized").path(i),lang);
             options.add(new Option(value,label.isBlank()?value:label));
@@ -99,17 +110,22 @@ public final class QuestionBank {
         return value.isBlank()?Optional.empty():Optional.of(value);
     }
     public Optional<ExtraLesson> extra(String bank,int number,String lang){
+        return extra(bank,number,lang,null);
+    }
+    public Optional<ExtraLesson> extra(String bank,int number,String lang,String profileSeed){
         var q=raw(bank,number);var p=q.path("pedagogy");
         if(!p.isObject())return Optional.empty();
         List<String> steps=new ArrayList<>();
         for(var step:p.path("steps"))steps.add(localized(step,lang));
         List<ExtraLesson.ChoiceRationale> choices=new ArrayList<>();
         var original=q.path("options_en");
-        for(int i=0;i<original.size();i++){
+        var order=choiceOrder(q,profileSeed);
+        for(int pos=0;pos<order.size();pos++){
+            int i=order.get(pos);
             String value=original.get(i).asText();
             String rationale=localized(p.path("option_rationales").path(value),lang);
             String label=localized(q.path("options_localized").path(i),lang);
-            if(!rationale.isBlank())choices.add(new ExtraLesson.ChoiceRationale((char)('A'+i)+". "+(label.isBlank()?value:label),rationale));
+            if(!rationale.isBlank())choices.add(new ExtraLesson.ChoiceRationale((char)('A'+pos)+". "+(label.isBlank()?value:label),rationale));
         }
         return Optional.of(new ExtraLesson(localized(p.path("concept"),lang),List.copyOf(steps),
             localized(p.path("check"),lang),localized(p.path("trap"),lang),localized(p.path("alternative"),lang),

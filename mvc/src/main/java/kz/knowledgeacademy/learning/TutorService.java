@@ -21,7 +21,7 @@ public class TutorService {
     public Guided solution(UUID learner,String bankId,int number,String lang){
         profiles.lockById(learner).orElseThrow();
         var q=bank.question(bankId,number,lang);
-        var lesson=bank.extra(bankId,number,lang).orElseThrow();
+        var lesson=bank.extra(bankId,number,lang,learner.toString()).orElseThrow();
         var state=hints.findByLearnerIdAndQuestionId(learner,q.id()).orElseGet(()->new PendingHint(learner,q.id(),4));
         state.mark(4);hints.save(state);
         return new Guided(4,lesson);

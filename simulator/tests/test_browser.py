@@ -44,6 +44,27 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#bank").select_option(bank)
         expect(self.page.locator("#meta")).to_contain_text(prefix)
 
+    def test_profile_choice_permutation_pilot(self):
+        self.select_hero("Iron Man")
+        self.change_bank("de", "D1-EN-A1-02-Q1")
+        self.page.evaluate("state().positions.de=35;save();render()")
+        expect(self.page.locator("#meta")).to_contain_text("D1-EN-A2-05-Q1")
+        order=self.page.locator("#options button").evaluate_all("(els)=>els.map(e=>e.dataset.answerValue)")
+        self.assertEqual(set(order), {"may","must","might","can"})
+        self.page.locator("#lang").select_option("kk")
+        self.assertEqual(order,self.page.locator("#options button").evaluate_all("(els)=>els.map(e=>e.dataset.answerValue)"))
+        self.page.reload()
+        self.select_hero("Iron Man")
+        expect(self.page.locator("#meta")).to_contain_text("D1-EN-A2-05-Q1")
+        self.assertEqual(order,self.page.locator("#options button").evaluate_all("(els)=>els.map(e=>e.dataset.answerValue)"))
+        self.page.locator('#options button[data-answer-value="must"]').click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator('#options button[data-answer-value="must"]')).to_have_class("answer correct-choice")
+        result=self.page.evaluate("() => ({answer:state().answers[current().id].answer,correct:state().answers[current().id].correct})")
+        self.assertEqual(result,{"answer":"must","correct":True})
+        self.assertGreater(self.page.evaluate("new Set(Array.from({length:20},(_,i)=>choiceOrder(current(),'profile-'+i).join(','))).size"),1)
+
     def test_equation_lab_guided_steps(self):
         self.select_hero("Iron Man")
         self.page.locator("#equationLabToggle").click()

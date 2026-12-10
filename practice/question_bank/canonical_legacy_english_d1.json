@@ -4356,7 +4356,111 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Must + начальная форма глагола выражает обязанность.",
+          "kk": "Must + етістіктің бастапқы түрі міндетті білдіреді.",
+          "en": "Must + base verb expresses obligation."
+        },
+        "hint": {
+          "ru": "Красный сигнал — обязательное правило или разрешение?",
+          "kk": "Қызыл сигнал — міндетті ереже ме, рұқсат па?",
+          "en": "Is a red signal an obligation or permission?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Красный сигнал — обязательное правило или разрешение?",
+            "kk": "Қызыл сигнал — міндетті ереже ме, рұқсат па?",
+            "en": "Is a red signal an obligation or permission?"
+          },
+          {
+            "ru": "May и can выражают разрешение или возможность; might — вероятность.",
+            "kk": "May және can рұқсатты не мүмкіндікті, might ықтималдықты білдіреді.",
+            "en": "May and can express permission or possibility; might expresses possibility."
+          },
+          {
+            "ru": "Водители обязаны остановиться, а не просто могут это сделать.",
+            "kk": "Жүргізушілер тоқтауға міндетті, тек тоқтай алады деген емес.",
+            "en": "Drivers are required to stop, not merely allowed to."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Красный сигнал — обязательное правило или разрешение?",
+            "kk": "Қызыл сигнал — міндетті ереже ме, рұқсат па?",
+            "en": "Is a red signal an obligation or permission?"
+          },
+          {
+            "ru": "May и can выражают разрешение или возможность; might — вероятность.",
+            "kk": "May және can рұқсатты не мүмкіндікті, might ықтималдықты білдіреді.",
+            "en": "May and can express permission or possibility; might expresses possibility."
+          },
+          {
+            "ru": "Водители обязаны остановиться, а не просто могут это сделать.",
+            "kk": "Жүргізушілер тоқтауға міндетті, тек тоқтай алады деген емес.",
+            "en": "Drivers are required to stop, not merely allowed to."
+          },
+          {
+            "ru": "At a red traffic light, drivers must stop.",
+            "kk": "At a red traffic light, drivers must stop.",
+            "en": "At a red traffic light, drivers must stop."
+          }
+        ],
+        "check": {
+          "ru": "At a red traffic light, drivers must stop.",
+          "kk": "At a red traffic light, drivers must stop.",
+          "en": "At a red traffic light, drivers must stop."
+        },
+        "trap": {
+          "ru": "May означает разрешение, а не обязанность.",
+          "kk": "May рұқсатты, міндетті емес, білдіреді.",
+          "en": "May indicates permission, not obligation."
+        },
+        "alternative": {
+          "ru": "Перефразируй: Drivers are required to stop.",
+          "kk": "Drivers are required to stop деп басқаша айт.",
+          "en": "Paraphrase: Drivers are required to stop."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни одним словом: The rule says visitors ___ wear a badge. (must / might)",
+            "kk": "Бір сөзбен толтыр: The rule says visitors ___ wear a badge. (must / might)",
+            "en": "Complete with one word: The rule says visitors ___ wear a badge. (must / might)"
+          },
+          "answer": "must",
+          "solution": {
+            "ru": "Правило требует бейдж; must выражает обязанность.",
+            "kk": "Ереже бейджді міндеттейді; must міндетті білдіреді.",
+            "en": "The rule requires a badge; must expresses obligation."
+          }
+        },
+        "option_rationales": {
+          "may": {
+            "ru": "May означает разрешение, а не обязанность.",
+            "kk": "May рұқсатты, міндетті емес, білдіреді.",
+            "en": "May indicates permission, not obligation."
+          },
+          "must": {
+            "ru": "Must выражает обязательное требование.",
+            "kk": "Must міндетті талапты білдіреді.",
+            "en": "Must expresses a requirement."
+          },
+          "might": {
+            "ru": "Might выражает возможность.",
+            "kk": "Might ықтималдықты білдіреді.",
+            "en": "Might expresses possibility."
+          },
+          "can": {
+            "ru": "Can выражает способность или разрешение.",
+            "kk": "Can қабілетті не рұқсатты білдіреді.",
+            "en": "Can expresses ability or permission."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-05-Q2",
@@ -4381,7 +4485,111 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Should + начальная форма глагола выражает совет.",
+          "kk": "Should + етістіктің бастапқы түрі кеңес білдіреді.",
+          "en": "Should + base verb gives advice."
+        },
+        "hint": {
+          "ru": "Усталому человеку дают совет, а не запрещают отдыхать.",
+          "kk": "Шаршаған адамға демалуға кеңес береді, тыйым салмайды.",
+          "en": "A tired person needs advice, not a prohibition on resting."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Усталому человеку дают совет, а не запрещают отдыхать.",
+            "kk": "Шаршаған адамға демалуға кеңес береді, тыйым салмайды.",
+            "en": "A tired person needs advice, not a prohibition on resting."
+          },
+          {
+            "ru": "После модального глагола обычно не ставят to.",
+            "kk": "Модаль етістіктен кейін әдетте to қойылмайды.",
+            "en": "A core modal is normally followed by the bare infinitive."
+          },
+          {
+            "ru": "Нужна рекомендация отдохнуть.",
+            "kk": "Демалуға ұсыныс қажет.",
+            "en": "Choose the form expressing a recommendation to rest."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Усталому человеку дают совет, а не запрещают отдыхать.",
+            "kk": "Шаршаған адамға демалуға кеңес береді, тыйым салмайды.",
+            "en": "A tired person needs advice, not a prohibition on resting."
+          },
+          {
+            "ru": "После модального глагола обычно не ставят to.",
+            "kk": "Модаль етістіктен кейін әдетте to қойылмайды.",
+            "en": "A core modal is normally followed by the bare infinitive."
+          },
+          {
+            "ru": "Нужна рекомендация отдохнуть.",
+            "kk": "Демалуға ұсыныс қажет.",
+            "en": "Choose the form expressing a recommendation to rest."
+          },
+          {
+            "ru": "You look exhausted. You should get some rest.",
+            "kk": "You look exhausted. You should get some rest.",
+            "en": "You look exhausted. You should get some rest."
+          }
+        ],
+        "check": {
+          "ru": "You look exhausted. You should get some rest.",
+          "kk": "You look exhausted. You should get some rest.",
+          "en": "You look exhausted. You should get some rest."
+        },
+        "trap": {
+          "ru": "Can to неверно: после can нужен глагол без to.",
+          "kk": "Can to қате: can-нан кейін to болмайды.",
+          "en": "Can to is ungrammatical: can takes a bare verb."
+        },
+        "alternative": {
+          "ru": "Перефразируй: It would be a good idea to rest.",
+          "kk": "It would be a good idea to rest деп айт.",
+          "en": "Paraphrase: It would be a good idea to rest."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: You have a headache. You ___ drink some water. (should / mustn't)",
+            "kk": "Толтыр: You have a headache. You ___ drink some water. (should / mustn't)",
+            "en": "Complete: You have a headache. You ___ drink some water. (should / mustn't)"
+          },
+          "answer": "should",
+          "solution": {
+            "ru": "Совет выражается should, после него drink.",
+            "kk": "Кеңес should арқылы беріледі, одан кейін drink.",
+            "en": "Should gives advice and is followed by drink."
+          }
+        },
+        "option_rationales": {
+          "should": {
+            "ru": "Should выражает совет.",
+            "kk": "Should кеңес білдіреді.",
+            "en": "Should expresses advice."
+          },
+          "can to": {
+            "ru": "Can to неверно: после can нужен глагол без to.",
+            "kk": "Can to қате: can-нан кейін to болмайды.",
+            "en": "Can to is ungrammatical: can takes a bare verb."
+          },
+          "mustn't": {
+            "ru": "Mustn't запрещает отдыхать.",
+            "kk": "Mustn't демалуға тыйым салады.",
+            "en": "Mustn't prohibits resting."
+          },
+          "may not": {
+            "ru": "May not не выражает положительный совет.",
+            "kk": "May not оң кеңес білдірмейді.",
+            "en": "May not does not express positive advice."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-05-Q3",
@@ -4406,7 +4614,111 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Could выражает общую способность в прошлом.",
+          "kk": "Could өткен шақтағы жалпы қабілетті білдіреді.",
+          "en": "Could expresses general past ability."
+        },
+        "hint": {
+          "ru": "When she was four переносит ситуацию в прошлое.",
+          "kk": "When she was four оқиғаны өткен шаққа ауыстырады.",
+          "en": "When she was four anchors the situation in the past."
+        },
+        "progressive_hints": [
+          {
+            "ru": "When she was four переносит ситуацию в прошлое.",
+            "kk": "When she was four оқиғаны өткен шаққа ауыстырады.",
+            "en": "When she was four anchors the situation in the past."
+          },
+          {
+            "ru": "После модального глагола count остаётся в начальной форме.",
+            "kk": "Модаль етістіктен кейін count бастапқы түрде қалады.",
+            "en": "After a modal, count stays in base form."
+          },
+          {
+            "ru": "Выбери прошедшую форму для способности, а не настоящее время.",
+            "kk": "Қабілеттің қазіргі емес, өткен шақ түрін таңда.",
+            "en": "Choose the past ability form, not the present."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "When she was four переносит ситуацию в прошлое.",
+            "kk": "When she was four оқиғаны өткен шаққа ауыстырады.",
+            "en": "When she was four anchors the situation in the past."
+          },
+          {
+            "ru": "После модального глагола count остаётся в начальной форме.",
+            "kk": "Модаль етістіктен кейін count бастапқы түрде қалады.",
+            "en": "After a modal, count stays in base form."
+          },
+          {
+            "ru": "Выбери прошедшую форму для способности, а не настоящее время.",
+            "kk": "Қабілеттің қазіргі емес, өткен шақ түрін таңда.",
+            "en": "Choose the past ability form, not the present."
+          },
+          {
+            "ru": "When she was four years old, she could already count to twenty.",
+            "kk": "When she was four years old, she could already count to twenty.",
+            "en": "When she was four years old, she could already count to twenty."
+          }
+        ],
+        "check": {
+          "ru": "When she was four years old, she could already count to twenty.",
+          "kk": "When she was four years old, she could already count to twenty.",
+          "en": "When she was four years old, she could already count to twenty."
+        },
+        "trap": {
+          "ru": "Can обычно обозначает способность сейчас.",
+          "kk": "Can әдетте қазіргі қабілетті білдіреді.",
+          "en": "Can normally expresses present ability."
+        },
+        "alternative": {
+          "ru": "Сравни: Now she can read; at five she could read.",
+          "kk": "Now she can read; at five she could read сөйлемдерін салыстыр.",
+          "en": "Contrast now she can read with at five she could read."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: At age six, he ___ swim. (can / could)",
+            "kk": "Толтыр: At age six, he ___ swim. (can / could)",
+            "en": "Complete: At age six, he ___ swim. (can / could)"
+          },
+          "answer": "could",
+          "solution": {
+            "ru": "Возраст в прошлом задаёт could.",
+            "kk": "Өткен шақтағы жас could түрін қажет етеді.",
+            "en": "Past age calls for could."
+          }
+        },
+        "option_rationales": {
+          "can": {
+            "ru": "Can обычно обозначает способность сейчас.",
+            "kk": "Can әдетте қазіргі қабілетті білдіреді.",
+            "en": "Can normally expresses present ability."
+          },
+          "could": {
+            "ru": "Could подходит для общей способности в прошлом.",
+            "kk": "Could өткендегі жалпы қабілетке сай.",
+            "en": "Could fits general past ability."
+          },
+          "can to": {
+            "ru": "Can to нарушает правило bare infinitive.",
+            "kk": "Can to bare infinitive ережесін бұзады.",
+            "en": "Can to violates the bare-infinitive pattern."
+          },
+          "was can": {
+            "ru": "Was can не является формой прошедшего времени.",
+            "kk": "Was can өткен шақ түрі емес.",
+            "en": "Was can is not a past modal form."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-05-Q4",
@@ -4431,7 +4743,111 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В обычном First Conditional после if используется Present Simple, в главной части — will + глагол.",
+          "kk": "Қалыпты First Conditional-де if-тен кейін Present Simple, негізгі бөлікте will + етістік қолданылады.",
+          "en": "In the ordinary first conditional, use present simple in the if-clause and will + verb in the result clause."
+        },
+        "hint": {
+          "ru": "Раздели условие и результат.",
+          "kk": "Шарт пен нәтижені ажырат.",
+          "en": "Separate the condition from the result."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Раздели условие и результат.",
+            "kk": "Шарт пен нәтижені ажырат.",
+            "en": "Separate the condition from the result."
+          },
+          {
+            "ru": "Tomorrow относится к будущему, но форма в if-clause обычно настоящая.",
+            "kk": "Tomorrow келешекті білдіреді, бірақ if бөлігінің түрі әдетте осы шақ.",
+            "en": "Tomorrow is future time, but the if-clause normally uses present form."
+          },
+          {
+            "ru": "Подлежащее it требует окончания -s в Present Simple.",
+            "kk": "It бастауышы Present Simple-де -s жалғауын қажет етеді.",
+            "en": "It requires the third-person -s in present simple."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Раздели условие и результат.",
+            "kk": "Шарт пен нәтижені ажырат.",
+            "en": "Separate the condition from the result."
+          },
+          {
+            "ru": "Tomorrow относится к будущему, но форма в if-clause обычно настоящая.",
+            "kk": "Tomorrow келешекті білдіреді, бірақ if бөлігінің түрі әдетте осы шақ.",
+            "en": "Tomorrow is future time, but the if-clause normally uses present form."
+          },
+          {
+            "ru": "Подлежащее it требует окончания -s в Present Simple.",
+            "kk": "It бастауышы Present Simple-де -s жалғауын қажет етеді.",
+            "en": "It requires the third-person -s in present simple."
+          },
+          {
+            "ru": "If it rains tomorrow, we will stay at home.",
+            "kk": "If it rains tomorrow, we will stay at home.",
+            "en": "If it rains tomorrow, we will stay at home."
+          }
+        ],
+        "check": {
+          "ru": "If it rains tomorrow, we will stay at home.",
+          "kk": "If it rains tomorrow, we will stay at home.",
+          "en": "If it rains tomorrow, we will stay at home."
+        },
+        "trap": {
+          "ru": "Will rain не подходит к обычному реальному условию.",
+          "kk": "Will rain қалыпты нақты шартқа сай емес.",
+          "en": "Will rain is not the ordinary real-condition form here."
+        },
+        "alternative": {
+          "ru": "Поменяй порядок: We will stay at home if it rains.",
+          "kk": "Ретін ауыстыр: We will stay at home if it rains.",
+          "en": "Reverse the clauses: We will stay at home if it rains."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: If she ___ early, we will start. (arrive)",
+            "kk": "Толтыр: If she ___ early, we will start. (arrive)",
+            "en": "Complete: If she ___ early, we will start. (arrive)"
+          },
+          "answer": "arrives",
+          "solution": {
+            "ru": "She + present simple: arrives; will уже в результате.",
+            "kk": "She + Present Simple: arrives; will нәтижеде тұр.",
+            "en": "She takes arrives; will belongs to the result clause."
+          }
+        },
+        "option_rationales": {
+          "will rain": {
+            "ru": "Will rain не подходит к обычному реальному условию.",
+            "kk": "Will rain қалыпты нақты шартқа сай емес.",
+            "en": "Will rain is not the ordinary real-condition form here."
+          },
+          "rained": {
+            "ru": "Rained обычно соответствует гипотетическому условию с would.",
+            "kk": "Rained әдетте would бар гипотетикалық шартқа сай.",
+            "en": "Rained normally pairs with would in a hypothetical conditional."
+          },
+          "rains": {
+            "ru": "Rains соответствует it и First Conditional.",
+            "kk": "Rains it және First Conditional үлгісіне сай.",
+            "en": "Rains matches it and the first conditional."
+          },
+          "raining": {
+            "ru": "Raining без вспомогательного глагола не образует сказуемого.",
+            "kk": "Raining көмекші етістіксіз баяндауыш болмайды.",
+            "en": "Raining alone is not a finite verb."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-05-Q5",
@@ -4456,7 +4872,111 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Because вводит придаточное причины с подлежащим и сказуемым.",
+          "kk": "Because себеп бағыныңқы сөйлемін бастауыш пен баяндауышымен енгізеді.",
+          "en": "Because introduces a reason clause with subject and verb."
+        },
+        "hint": {
+          "ru": "Спроси: почему мы остались дома?",
+          "kk": "Сұра: неге үйде қалдық?",
+          "en": "Ask why we stayed inside."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Спроси: почему мы остались дома?",
+            "kk": "Сұра: неге үйде қалдық?",
+            "en": "Ask why we stayed inside."
+          },
+          {
+            "ru": "Союз должен объяснить причину, а не противопоставление или условие.",
+            "kk": "Жалғаулық қарсылық не шартты емес, себепті түсіндіруі керек.",
+            "en": "The connector must signal reason, not contrast or condition."
+          },
+          {
+            "ru": "Сильный дождь объясняет решение остаться внутри.",
+            "kk": "Қатты жаңбыр үйде қалу шешімін түсіндіреді.",
+            "en": "Heavy rain explains the decision to stay inside."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Спроси: почему мы остались дома?",
+            "kk": "Сұра: неге үйде қалдық?",
+            "en": "Ask why we stayed inside."
+          },
+          {
+            "ru": "Союз должен объяснить причину, а не противопоставление или условие.",
+            "kk": "Жалғаулық қарсылық не шартты емес, себепті түсіндіруі керек.",
+            "en": "The connector must signal reason, not contrast or condition."
+          },
+          {
+            "ru": "Сильный дождь объясняет решение остаться внутри.",
+            "kk": "Қатты жаңбыр үйде қалу шешімін түсіндіреді.",
+            "en": "Heavy rain explains the decision to stay inside."
+          },
+          {
+            "ru": "We stayed inside because it was raining heavily.",
+            "kk": "We stayed inside because it was raining heavily.",
+            "en": "We stayed inside because it was raining heavily."
+          }
+        ],
+        "check": {
+          "ru": "We stayed inside because it was raining heavily.",
+          "kk": "We stayed inside because it was raining heavily.",
+          "en": "We stayed inside because it was raining heavily."
+        },
+        "trap": {
+          "ru": "Although означает уступку.",
+          "kk": "Although қарсылықты білдіреді.",
+          "en": "Although signals concession."
+        },
+        "alternative": {
+          "ru": "Преобразуй: We stayed inside because of the heavy rain.",
+          "kk": "We stayed inside because of the heavy rain деп түрлендір.",
+          "en": "Transform: We stayed inside because of the heavy rain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни союз причины: She took an umbrella ___ it was raining.",
+            "kk": "Себеп жалғаулығын толтыр: She took an umbrella ___ it was raining.",
+            "en": "Complete with a reason conjunction: She took an umbrella ___ it was raining."
+          },
+          "answer": "because",
+          "solution": {
+            "ru": "Because связывает решение с причиной.",
+            "kk": "Because шешімді себеппен байланыстырады.",
+            "en": "Because links the action to its reason."
+          }
+        },
+        "option_rationales": {
+          "although": {
+            "ru": "Although означает уступку.",
+            "kk": "Although қарсылықты білдіреді.",
+            "en": "Although signals concession."
+          },
+          "because": {
+            "ru": "Because вводит причину.",
+            "kk": "Because себепті енгізеді.",
+            "en": "Because introduces reason."
+          },
+          "unless": {
+            "ru": "Unless означает if not.",
+            "kk": "Unless if not мағынасын береді.",
+            "en": "Unless means if not."
+          },
+          "but": {
+            "ru": "But обозначает противопоставление.",
+            "kk": "But қарама-қарсылықты білдіреді.",
+            "en": "But signals contrast."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B1-02-Q1",

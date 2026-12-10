@@ -1324,7 +1324,111 @@
           "kk": "Өзгергіштік жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Контрольная группа создаёт базу сравнения для оценки эффекта воздействия.",
+          "kk": "Бақылау тобы әсерді бағалау үшін салыстыру негізін береді.",
+          "en": "A control group supplies a baseline for evaluating a treatment effect."
+        },
+        "hint": {
+          "ru": "С чем нужно сравнить группу, получившую воздействие?",
+          "kk": "Әсер алған топты немен салыстыру қажет?",
+          "en": "What should the treated group be compared with?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "С чем нужно сравнить группу, получившую воздействие?",
+            "kk": "Әсер алған топты немен салыстыру қажет?",
+            "en": "What should the treated group be compared with?"
+          },
+          {
+            "ru": "Контрольная группа помогает отделить эффект от общих изменений.",
+            "kk": "Бақылау тобы әсерді ортақ өзгерістерден ажыратуға көмектеседі.",
+            "en": "A control helps separate treatment from changes common to both groups."
+          },
+          {
+            "ru": "Она не увеличивает популяцию и не устраняет всю изменчивость.",
+            "kk": "Ол популяцияны үлкейтпейді және барлық өзгергіштікті жоймайды.",
+            "en": "It neither enlarges the population nor eliminates variability."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "С чем нужно сравнить группу, получившую воздействие?",
+            "kk": "Әсер алған топты немен салыстыру қажет?",
+            "en": "What should the treated group be compared with?"
+          },
+          {
+            "ru": "Контрольная группа помогает отделить эффект от общих изменений.",
+            "kk": "Бақылау тобы әсерді ортақ өзгерістерден ажыратуға көмектеседі.",
+            "en": "A control helps separate treatment from changes common to both groups."
+          },
+          {
+            "ru": "Она не увеличивает популяцию и не устраняет всю изменчивость.",
+            "kk": "Ол популяцияны үлкейтпейді және барлық өзгергіштікті жоймайды.",
+            "en": "It neither enlarges the population nor eliminates variability."
+          },
+          {
+            "ru": "Основная роль — база сравнения.",
+            "kk": "Негізгі рөлі — салыстыру негізі.",
+            "en": "The primary role is a comparison baseline."
+          }
+        ],
+        "check": {
+          "ru": "Основная роль — база сравнения.",
+          "kk": "Негізгі рөлі — салыстыру негізі.",
+          "en": "The primary role is a comparison baseline."
+        },
+        "trap": {
+          "ru": "Численность популяции не меняется.",
+          "kk": "Популяция саны өзгермейді.",
+          "en": "Population size does not change."
+        },
+        "alternative": {
+          "ru": "Нарисуй две группы с одинаковым измерением результата, но разным воздействием.",
+          "kk": "Нәтижесі бірдей өлшенетін, әсерлері әртүрлі екі топты сыз.",
+          "en": "Draw two groups with the same outcome measure and different treatments."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Среднее изменение в группе метода 8 баллов, в контрольной 3. Найди разницу средних изменений.",
+            "kk": "Әдіс тобында орташа өзгеріс 8 балл, бақылау тобында 3. Орташа өзгерістер айырмасын тап.",
+            "en": "Mean improvement is 8 points with treatment and 3 in control. Find the difference in mean improvements."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "8 − 3 = 5",
+            "kk": "8 − 3 = 5",
+            "en": "8 − 3 = 5"
+          }
+        },
+        "option_rationales": {
+          "comparison baseline": {
+            "ru": "Даёт сравнение с альтернативным условием.",
+            "kk": "Балама шартпен салыстыру береді.",
+            "en": "Provides a comparison with an alternative condition."
+          },
+          "bigger population": {
+            "ru": "Численность популяции не меняется.",
+            "kk": "Популяция саны өзгермейді.",
+            "en": "Population size does not change."
+          },
+          "guaranteed generalization": {
+            "ru": "Обобщение зависит от выборки.",
+            "kk": "Жалпылау іріктемеге байланысты.",
+            "en": "Generalization depends on sampling."
+          },
+          "no variability": {
+            "ru": "Изменчивость сохраняется.",
+            "kk": "Өзгергіштік сақталады.",
+            "en": "Variability remains."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-07",
@@ -1376,7 +1480,111 @@
           "kk": "Өлшем бірліктері"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Плацебо и контроль помогают отделять эффект вмешательства от ожиданий и других общих условий.",
+          "kk": "Плацебо мен бақылау араласу әсерін күтулерден және ортақ жағдайлардан ажыратуға көмектеседі.",
+          "en": "Placebo and control designs help distinguish a treatment effect from expectations and shared conditions."
+        },
+        "hint": {
+          "ru": "Что изменяется между экспериментальной и контрольной группами?",
+          "kk": "Эксперименттік және бақылау топтарының арасында не өзгереді?",
+          "en": "What differs between the treatment and control groups?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Что изменяется между экспериментальной и контрольной группами?",
+            "kk": "Эксперименттік және бақылау топтарының арасында не өзгереді?",
+            "en": "What differs between the treatment and control groups?"
+          },
+          {
+            "ru": "Плацебо может сделать ожидания участников более сопоставимыми.",
+            "kk": "Плацебо қатысушылардың күтулерін салыстырмалы етуі мүмкін.",
+            "en": "A placebo can make participant expectations more comparable."
+          },
+          {
+            "ru": "При хорошем дизайне разница результатов помогает оценивать эффект воздействия.",
+            "kk": "Жақсы дизайнда нәтижелер айырмасы әсерді бағалауға көмектеседі.",
+            "en": "In a sound design, outcome differences help estimate treatment effect."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Что изменяется между экспериментальной и контрольной группами?",
+            "kk": "Эксперименттік және бақылау топтарының арасында не өзгереді?",
+            "en": "What differs between the treatment and control groups?"
+          },
+          {
+            "ru": "Плацебо может сделать ожидания участников более сопоставимыми.",
+            "kk": "Плацебо қатысушылардың күтулерін салыстырмалы етуі мүмкін.",
+            "en": "A placebo can make participant expectations more comparable."
+          },
+          {
+            "ru": "При хорошем дизайне разница результатов помогает оценивать эффект воздействия.",
+            "kk": "Жақсы дизайнда нәтижелер айырмасы әсерді бағалауға көмектеседі.",
+            "en": "In a sound design, outcome differences help estimate treatment effect."
+          },
+          {
+            "ru": "Выбери эффект вмешательства, а не параметры графика.",
+            "kk": "График параметрлерін емес, араласу әсерін таңда.",
+            "en": "Choose treatment effect rather than graph parameters."
+          }
+        ],
+        "check": {
+          "ru": "Выбери эффект вмешательства, а не параметры графика.",
+          "kk": "График параметрлерін емес, араласу әсерін таңда.",
+          "en": "Choose treatment effect rather than graph parameters."
+        },
+        "trap": {
+          "ru": "Размер выборки определяют отдельно.",
+          "kk": "Іріктеме көлемі бөлек анықталады.",
+          "en": "Sample size is determined separately."
+        },
+        "alternative": {
+          "ru": "Сопоставь одинаково выглядящие таблетки с активным веществом и без него.",
+          "kk": "Белсенді заты бар және жоқ, сырттай бірдей дәрілерді салыстыр.",
+          "en": "Compare identical-looking pills with and without active ingredient."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В контрольной группе дают неактивную таблетку, похожую на активную. Назови её по-английски: placebo или slope.",
+            "kk": "Бақылау тобында белсенді дәріге ұқсайтын белсенді емес дәрі беріледі. Ағылшынша ата: placebo не slope.",
+            "en": "A control group receives an inactive pill resembling the active pill. Name it: placebo or slope."
+          },
+          "answer": "placebo",
+          "solution": {
+            "ru": "Неактивное имитирующее воздействие — placebo.",
+            "kk": "Белсенді емес ұқсас әсер — placebo.",
+            "en": "An inactive look-alike treatment is a placebo."
+          }
+        },
+        "option_rationales": {
+          "treatment effect": {
+            "ru": "Это цель сопоставления групп.",
+            "kk": "Бұл топтарды салыстыру мақсаты.",
+            "en": "This is the target of the comparison."
+          },
+          "sample size formula": {
+            "ru": "Размер выборки определяют отдельно.",
+            "kk": "Іріктеме көлемі бөлек анықталады.",
+            "en": "Sample size is determined separately."
+          },
+          "slope": {
+            "ru": "Угловой коэффициент описывает наклон.",
+            "kk": "Бұрыштық коэффициент көлбеулікті сипаттайды.",
+            "en": "Slope describes steepness."
+          },
+          "units": {
+            "ru": "Единицы описывают измерение, не эффект.",
+            "kk": "Бірліктер әсерді емес, өлшеуді сипаттайды.",
+            "en": "Units describe measurement, not the effect."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-08",
@@ -1416,7 +1624,101 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Большая наблюдательная выборка может повысить точность оценки связи, но не устраняет смешивание автоматически.",
+          "kk": "Үлкен бақылаулық іріктеме байланысты бағалау дәлдігін арттыруы мүмкін, бірақ араласуды автоматты жоймайды.",
+          "en": "A large observational sample can improve precision but does not automatically remove confounding."
+        },
+        "hint": {
+          "ru": "Размер выборки и дизайн исследования — разные свойства.",
+          "kk": "Іріктеме көлемі мен зерттеу дизайны бөлек қасиеттер.",
+          "en": "Sample size and study design are different properties."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Размер выборки и дизайн исследования — разные свойства.",
+            "kk": "Іріктеме көлемі мен зерттеу дизайны бөлек қасиеттер.",
+            "en": "Sample size and study design are different properties."
+          },
+          {
+            "ru": "Если воздействие не назначено, остаются альтернативные объяснения.",
+            "kk": "Әсер тағайындалмаса, балама түсіндірмелер қалады.",
+            "en": "If treatment is not assigned, alternative explanations remain."
+          },
+          {
+            "ru": "Даже очень точная ассоциация не является доказанной причинностью.",
+            "kk": "Тіпті өте дәл байланыс дәлелденген себептілік емес.",
+            "en": "Even a precise association is not proven causation."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Размер выборки и дизайн исследования — разные свойства.",
+            "kk": "Іріктеме көлемі мен зерттеу дизайны бөлек қасиеттер.",
+            "en": "Sample size and study design are different properties."
+          },
+          {
+            "ru": "Если воздействие не назначено, остаются альтернативные объяснения.",
+            "kk": "Әсер тағайындалмаса, балама түсіндірмелер қалады.",
+            "en": "If treatment is not assigned, alternative explanations remain."
+          },
+          {
+            "ru": "Даже очень точная ассоциация не является доказанной причинностью.",
+            "kk": "Тіпті өте дәл байланыс дәлелденген себептілік емес.",
+            "en": "Even a precise association is not proven causation."
+          },
+          {
+            "ru": "Нет: размер сам по себе не доказывает причину.",
+            "kk": "Жоқ: көлем өздігінен себепті дәлелдемейді.",
+            "en": "No: size alone does not prove causation."
+          }
+        ],
+        "check": {
+          "ru": "Нет: размер сам по себе не доказывает причину.",
+          "kk": "Жоқ: көлем өздігінен себепті дәлелдемейді.",
+          "en": "No: size alone does not prove causation."
+        },
+        "trap": {
+          "ru": "Большое число наблюдений не гарантирует причинность.",
+          "kk": "Көп бақылау себептілікті кепілдемейді.",
+          "en": "Many observations do not guarantee causation."
+        },
+        "alternative": {
+          "ru": "В жару растут продажи мороженого и число посещений бассейна; больше наблюдений не устраняет общую причину.",
+          "kk": "Ыстықта балмұздақ сатылымы мен бассейнге бару өседі; көбірек бақылау ортақ себепті жоймайды.",
+          "en": "Heat increases ice cream sales and pool visits; more observations do not remove the common cause."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В наблюдательном исследовании миллион записей. Доказывает ли только размер причинность? Введи yes или no.",
+            "kk": "Бақылаулық зерттеуде миллион жазба бар. Тек көлем себептілікті дәлелдей ме? Yes не no енгіз.",
+            "en": "An observational study has a million records. Does size alone prove causation? Enter yes or no."
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "Смешивание и обратная причинность всё ещё возможны.",
+            "kk": "Араласу мен кері себептілік әлі мүмкін.",
+            "en": "Confounding and reverse causation remain possible."
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Большое число наблюдений не гарантирует причинность.",
+            "kk": "Көп бақылау себептілікті кепілдемейді.",
+            "en": "Many observations do not guarantee causation."
+          },
+          "no": {
+            "ru": "Верно: размер и причинная идентификация различаются.",
+            "kk": "Дұрыс: көлем мен себептік анықтау бөлек.",
+            "en": "Correct: size and causal identification differ."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-09",
@@ -1456,7 +1758,101 @@
           "kk": "Рандомизацияланған эксперимент"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При наблюдательном исследовании исследователь измеряет данные, но не назначает воздействие.",
+          "kk": "Бақылаулық зерттеуде зерттеуші деректерді өлшейді, бірақ әсерді тағайындамайды.",
+          "en": "In an observational study, researchers measure data without assigning treatment."
+        },
+        "hint": {
+          "ru": "Записи уже существуют; кто назначал лечение?",
+          "kk": "Жазбалар бұрыннан бар; емді кім тағайындаған?",
+          "en": "The records already exist; who assigned treatment?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Записи уже существуют; кто назначал лечение?",
+            "kk": "Жазбалар бұрыннан бар; емді кім тағайындаған?",
+            "en": "The records already exist; who assigned treatment?"
+          },
+          {
+            "ru": "Анализ прошлых записей не является случайным назначением.",
+            "kk": "Өткен жазбаларды талдау кездейсоқ тағайындау емес.",
+            "en": "Analyzing past records is not random assignment."
+          },
+          {
+            "ru": "Исследователи только анализируют результаты.",
+            "kk": "Зерттеушілер нәтижелерді ғана талдайды.",
+            "en": "Researchers merely analyze outcomes."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Записи уже существуют; кто назначал лечение?",
+            "kk": "Жазбалар бұрыннан бар; емді кім тағайындаған?",
+            "en": "The records already exist; who assigned treatment?"
+          },
+          {
+            "ru": "Анализ прошлых записей не является случайным назначением.",
+            "kk": "Өткен жазбаларды талдау кездейсоқ тағайындау емес.",
+            "en": "Analyzing past records is not random assignment."
+          },
+          {
+            "ru": "Исследователи только анализируют результаты.",
+            "kk": "Зерттеушілер нәтижелерді ғана талдайды.",
+            "en": "Researchers merely analyze outcomes."
+          },
+          {
+            "ru": "Это наблюдательный дизайн.",
+            "kk": "Бұл бақылаулық дизайн.",
+            "en": "This is an observational design."
+          }
+        ],
+        "check": {
+          "ru": "Это наблюдательный дизайн.",
+          "kk": "Бұл бақылаулық дизайн.",
+          "en": "This is an observational design."
+        },
+        "trap": {
+          "ru": "Случайное распределение отсутствует.",
+          "kk": "Кездейсоқ бөлу жоқ.",
+          "en": "Random assignment is absent."
+        },
+        "alternative": {
+          "ru": "Сравни ретроспективный анализ с экспериментом, где заранее назначают группы.",
+          "kk": "Ретроспективті талдауды топтар алдын ала тағайындалатын экспериментпен салыстыр.",
+          "en": "Contrast retrospective analysis with prospective assignment to groups."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Исследователь анализирует старые школьные оценки без назначения методов. Введи observational или experiment.",
+            "kk": "Зерттеуші әдістер тағайындамай, бұрынғы мектеп бағаларын талдайды. Observational не experiment енгіз.",
+            "en": "A researcher analyzes old school grades without assigning methods. Enter observational or experiment."
+          },
+          "answer": "observational",
+          "solution": {
+            "ru": "Нет назначенного исследователем воздействия.",
+            "kk": "Зерттеуші тағайындаған әсер жоқ.",
+            "en": "No researcher-assigned treatment."
+          }
+        },
+        "option_rationales": {
+          "observational": {
+            "ru": "Исследователь наблюдает уже существующие данные.",
+            "kk": "Зерттеуші бұрыннан бар деректерді бақылайды.",
+            "en": "The researcher observes existing data."
+          },
+          "randomized experiment": {
+            "ru": "Случайное распределение отсутствует.",
+            "kk": "Кездейсоқ бөлу жоқ.",
+            "en": "Random assignment is absent."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-10",
@@ -1508,7 +1904,111 @@
           "kk": "Кездейсоқ бөлу себептілікке кедергі жасайды"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "choice_order_policy": "profile_permute_v1",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайная выборка и случайное распределение поддерживают соответственно обобщение и причинный вывод при качественном дизайне.",
+          "kk": "Кездейсоқ іріктеу мен бөлу сапалы дизайнда тиісінше жалпылау мен себептік қорытындыны қолдайды.",
+          "en": "Random sampling and random assignment support generalization and causal inference, respectively, in a sound design."
+        },
+        "hint": {
+          "ru": "Найди отдельно способ отбора учеников и назначения методов.",
+          "kk": "Оқушыларды іріктеу мен әдістерді тағайындау тәсілін бөлек тап.",
+          "en": "Identify student recruitment and method assignment separately."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди отдельно способ отбора учеников и назначения методов.",
+            "kk": "Оқушыларды іріктеу мен әдістерді тағайындау тәсілін бөлек тап.",
+            "en": "Identify student recruitment and method assignment separately."
+          },
+          {
+            "ru": "Выборка из округа задаёт целевую популяцию; распределение создаёт сопоставимые группы в среднем.",
+            "kk": "Округтен іріктеу мақсатты популяцияны анықтайды; бөлу орта есеппен салыстырмалы топтар құрады.",
+            "en": "District sampling defines the target population; assignment creates comparable groups on average."
+          },
+          {
+            "ru": "Разница может отражать эффект метода; нужны статистическая неопределённость и качество выполнения.",
+            "kk": "Айырма әдіс әсерін көрсетуі мүмкін; статистикалық белгісіздік пен орындау сапасын ескеру керек.",
+            "en": "The difference may reflect the method effect; statistical uncertainty and implementation matter."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Найди отдельно способ отбора учеников и назначения методов.",
+            "kk": "Оқушыларды іріктеу мен әдістерді тағайындау тәсілін бөлек тап.",
+            "en": "Identify student recruitment and method assignment separately."
+          },
+          {
+            "ru": "Выборка из округа задаёт целевую популяцию; распределение создаёт сопоставимые группы в среднем.",
+            "kk": "Округтен іріктеу мақсатты популяцияны анықтайды; бөлу орта есеппен салыстырмалы топтар құрады.",
+            "en": "District sampling defines the target population; assignment creates comparable groups on average."
+          },
+          {
+            "ru": "Разница может отражать эффект метода; нужны статистическая неопределённость и качество выполнения.",
+            "kk": "Айырма әдіс әсерін көрсетуі мүмкін; статистикалық белгісіздік пен орындау сапасын ескеру керек.",
+            "en": "The difference may reflect the method effect; statistical uncertainty and implementation matter."
+          },
+          {
+            "ru": "Вывод относится к округу, не ко всем школьникам мира.",
+            "kk": "Қорытынды бүкіл әлем оқушыларына емес, округке қатысты.",
+            "en": "The conclusion concerns the district, not all students worldwide."
+          }
+        ],
+        "check": {
+          "ru": "Вывод относится к округу, не ко всем школьникам мира.",
+          "kk": "Қорытынды бүкіл әлем оқушыларына емес, округке қатысты.",
+          "en": "The conclusion concerns the district, not all students worldwide."
+        },
+        "trap": {
+          "ru": "Распределение добавляет основание для причинного вывода.",
+          "kk": "Бөлу себептік қорытындыға негіз қосады.",
+          "en": "Assignment adds support for causal inference."
+        },
+        "alternative": {
+          "ru": "Составь таблицу из двух вопросов: откуда выборка и кто назначает воздействие?",
+          "kk": "Екі сұрақтан кесте құр: іріктеме қайдан және әсерді кім тағайындайды?",
+          "en": "Make a two-question table: where is the sample from, and who assigns treatment?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из района случайно отобрали жителей и случайно назначили два режима. Сколько типов вывода может поддержать хороший дизайн: обобщение и причинность?",
+            "kk": "Ауданнан тұрғындарды кездейсоқ іріктеп, екі режимге кездейсоқ бөлді. Жақсы дизайн жалпылау мен себептілік түрлерінің нешеуін қолдайды?",
+            "en": "Residents are randomly sampled from a district and randomly assigned to two treatments. How many inference types can sound design support: generalization and causation?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "Оба при выполнении необходимых предпосылок.",
+            "kk": "Қажетті алғышарттар орындалса, екеуі де.",
+            "en": "Both, subject to the required assumptions."
+          }
+        },
+        "option_rationales": {
+          "method may cause improvement and result may generalize to district students": {
+            "ru": "Верно с оговорками о дизайне и неопределённости.",
+            "kk": "Дизайн мен белгісіздік ескерілсе, дұрыс.",
+            "en": "Correct, subject to design and uncertainty."
+          },
+          "association only": {
+            "ru": "Распределение добавляет основание для причинного вывода.",
+            "kk": "Бөлу себептік қорытындыға негіз қосады.",
+            "en": "Assignment adds support for causal inference."
+          },
+          "no generalization": {
+            "ru": "Случайная выборка поддерживает обобщение на округ.",
+            "kk": "Кездейсоқ іріктеу округке жалпылауды қолдайды.",
+            "en": "Random sampling supports district generalization."
+          },
+          "random assignment prevents causation": {
+            "ru": "Распределение помогает, а не препятствует причинному выводу.",
+            "kk": "Бөлу себептік қорытындыға кедергі емес, көмек береді.",
+            "en": "Random assignment supports rather than prevents causal inference."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-01",

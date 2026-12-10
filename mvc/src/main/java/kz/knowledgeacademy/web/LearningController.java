@@ -71,7 +71,7 @@ public class LearningController {
                 .orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
             var checked=banks.check(bank,number,lang,a.getAnswer());
             model.addAttribute("result",new QuestionBank.Result(a.isCorrect(),checked.expected(),checked.explanation()));
-            model.addAttribute("extra",banks.extra(bank,number,lang).orElse(null));
+            model.addAttribute("extra",banks.extra(bank,number,lang,learner.toString()).orElse(null));
             model.addAttribute("parentAttempt",a.getId());
             model.addAttribute("transferResult",transfers.result(learner,a.getId(),bank,number,lang).orElse(null));
             model.addAttribute("tutorError",tutor.error(bank,number,lang,a.getAnswer(),a.isCorrect()));
@@ -79,7 +79,7 @@ public class LearningController {
             model.addAttribute("assistance",a.getAssistance());
         }else{learner=browser.getOrCreate(req,res);}
         model.addAttribute("guidedAvailable",banks.extra(bank,number,lang).isPresent());
-        model.addAttribute("question",q);model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
+        model.addAttribute("question",banks.question(bank,number,lang,learner.toString()));model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
         model.addAttribute("tutorMode",tutor.mode(learner));model.addAttribute("hintDepth",tutor.depth(learner,q.id()));
         model.addAttribute("summary",history.summary(learner));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("submission",UUID.randomUUID());
         return "learn";

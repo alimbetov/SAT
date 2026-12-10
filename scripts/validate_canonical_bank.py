@@ -904,6 +904,9 @@ def main():
             metrics["trilingual"] += int(localized(explanation))
             require(nonempty(str(q.get("answer", q.get("answer_en", "")))), f"{tag}: missing answer")
             opts = q.get("options_en")
+            if "choice_order_policy" in q:
+                require(q["choice_order_policy"] == "profile_permute_v1" and isinstance(opts,list) and len(opts) in (2,4) and q.get("pedagogy"), f"{tag}: invalid choice-order pilot")
+                metrics["choice_order_pilot"] += 1
             if opts is not None:
                 require(2 <= len(opts) <= 4 and all(nonempty(x) for x in opts) and len(set(opts)) == len(opts), f"{tag}: invalid options")
                 key = q.get("key")
@@ -997,7 +1000,8 @@ def main():
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1149, "inventory regression")
+    require(len(ids) == 1149, "frozen inventory regression")
+    require(metrics["choice_order_pilot"] == 10, "choice-order pilot inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
     require(metrics["extra"] >= 271, "EXTRA coverage regression")

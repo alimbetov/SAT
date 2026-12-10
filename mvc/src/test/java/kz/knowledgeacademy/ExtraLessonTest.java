@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(759,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(759,transfers);
+            assertEquals(769,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(769,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -211,6 +211,20 @@ class ExtraLessonTest {
                 int n=(code.equals("de")?31:11)+i;
                 String expected=(code.equals("de")?english:design).get(i);
                 assertEquals(4,bank.extra(code,n,lang).orElseThrow().options().size());
+                assertTrue(bank.checkTransfer(code,n,lang,expected).orElseThrow().correct(),code+"/"+n);
+                assertFalse(bank.checkTransfer(code,n,lang,"wrong answer").orElseThrow().correct());
+                for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint(code,n,lang,h).orElseThrow().isBlank());
+            }
+        }
+    }
+    @Test void qualityGazA2ModalsAndStudyDesignClosure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var english=java.util.List.of("must","should","could","arrives","because");
+        var design=java.util.List.of("5","placebo","no","observational","2");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<5;i++){
+            for(String code:new String[]{"de","dp"}){
+                int n=(code.equals("de")?36:16)+i;
+                String expected=(code.equals("de")?english:design).get(i);
                 assertTrue(bank.checkTransfer(code,n,lang,expected).orElseThrow().correct(),code+"/"+n);
                 assertFalse(bank.checkTransfer(code,n,lang,"wrong answer").orElseThrow().correct());
                 for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint(code,n,lang,h).orElseThrow().isBlank());

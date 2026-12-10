@@ -43,6 +43,38 @@ class MvcIntegrationTest {
         assertEquals(200,result.statusCode());assertTrue(result.body().contains("Correct"));assertTrue(result.body().contains("7/8"));
         assertFalse(bank.check("fm",1,"en","0").correct());
     }
+    @Test void profileChoiceOrderPreservesValuesAndRationales() throws Exception {
+        for(String code:new String[]{"de","dp"})for(int i=0;i<5;i++){
+            int n=(code.equals("de")?36:16)+i;
+            var original=bank.question(code,n,"en").options();
+            var orders=new java.util.HashSet<java.util.List<String>>();
+            for(int profile=0;profile<20;profile++){
+                String seed="test-profile-"+profile;
+                var shuffled=bank.question(code,n,"en",seed).options();
+                var values=shuffled.stream().map(QuestionBank.Option::value).toList();
+                orders.add(values);
+                assertEquals(new java.util.HashSet<>(original),new java.util.HashSet<>(shuffled));
+                for(String lang:new String[]{"ru","kk","en"}){
+                    var displayed=bank.question(code,n,lang,seed).options();
+                    assertEquals(values,displayed.stream().map(QuestionBank.Option::value).toList());
+                    var localized=bank.question(code,n,lang).options();
+                    var rationale=bank.extra(code,n,lang,seed).orElseThrow().options();
+                    for(int pos=0;pos<displayed.size();pos++){
+                        var opt=displayed.get(pos);
+                        assertTrue(localized.contains(opt));
+                        assertEquals((char)('A'+pos)+". "+opt.label(),rationale.get(pos).choice());
+                        assertEquals(bank.choiceRationale(code,n,lang,opt.value()).orElseThrow(),rationale.get(pos).explanation());
+                    }
+                }
+            }
+            assertTrue(orders.size()>1,code+"/"+n);
+        }
+        var c=browser();String route="/learn/de/36?lang=en";
+        var before=get(c,route);assertEquals(200,before.statusCode());
+        var result=get(c,path(redirect(post(c,route,form(before.body(),"must")))));
+        assertEquals(200,result.statusCode());assertTrue(result.body().contains("Correct"));
+        assertTrue(bank.check("de",36,"en","must").correct());
+    }
     @Test void choicesAndInvalidRequests() throws Exception {
         var c=browser();assertTrue(bank.check("ef",1,"ru","an").correct());
         String page=get(c,"/learn/ef/1").body();
