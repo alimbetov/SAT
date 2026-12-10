@@ -50,6 +50,13 @@ jobs:
           matrix = taxonomy["canonicalKnowledgeCoverageMatrix"]
           manifest = taxonomy["independentReviewManifest"]
           summary = taxonomy["summary"]
+          proposal = taxonomy["normalizationProposal"]
+          projected = proposal["projectedKnowledgeCoverageMatrix"]
+          assert proposal["summary"]["conservedQuestions"] == summary["questions"]
+          assert proposal["summary"]["sourceCandidates"] == summary["microSkillCandidates"]
+          assert proposal["summary"]["projectedCandidates"] == projected["summary"]["auditedCandidates"]
+          assert proposal["summary"]["independentlyApprovedAliases"] == 0
+          assert projected["summary"]["independentlyQualifiedCandidates"] == 0
           assert matrix["summary"]["auditedQuestions"] == summary["questions"]
           assert matrix["summary"]["auditedCandidates"] == summary["microSkillCandidates"]
           assert len(manifest["items"]) == summary["questions"]
@@ -57,6 +64,8 @@ jobs:
           assert all(item["decision"] == "PENDING" for item in manifest["items"])
           for name, value in (
               ("knowledge-coverage-matrix.json", matrix),
+              ("normalization-proposal.json", proposal),
+              ("projected-knowledge-coverage-matrix.json", projected),
               ("normalization-review-queue.json", matrix["normalizationReview"]),
               ("independent-semantic-review-input.json", manifest),
           ):
@@ -64,6 +73,10 @@ jobs:
           print(json.dumps(summary, indent=2))
           print("Canonical knowledge coverage matrix:")
           print(json.dumps(matrix["summary"], indent=2))
+          print("Author normalization projection:")
+          print(json.dumps(proposal["summary"], indent=2))
+          print("Projected knowledge coverage matrix:")
+          print(json.dumps(projected["summary"], indent=2))
           PY
       - name: Validate review admission contract without invented approvals
         run: |
