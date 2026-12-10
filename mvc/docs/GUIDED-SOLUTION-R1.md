@@ -81,3 +81,6 @@ Nine additional task-specific localized EXTRA and H1–H3 for PV2-TIMED-1-07–1
 
 ## Knowledge Academy R7.2B.3–4 — Timed Module 1 closure and Module 2 expansion
 Concurrent commit 174f8792 completed module 1 (22/22). Six additional task-specific trilingual EXTRA and H1–H3 for PV2-TIMED-2-01–06; timed total 28/44. Original fields and keys retained. Fixed stale JVM/browser fallback tests to target uncovered item 29. Global EXTRA 1105; author checks only, exact-SHA CI and independent review pending.
+
+## R7.2B closure reconciliation
+Concurrent commit 1c80546d4e9a6f0d09cf1d663d51c2fafdbc8369 completed Timed Math 44/44. Actual read of all 14 banks at that SHA: 1169 unique IDs, 1121 EXTRA/transfers, 619 trilingual H1–H3 sequences. Mathematics EXTRA 801/849; 48 missing in SAT Math. English 220/700. Browser fallback moved from covered timed item to uncovered SAT Math item 11. See RELEASE-1.0-GATES.md. Independent review and exact-SHA CI pending.
