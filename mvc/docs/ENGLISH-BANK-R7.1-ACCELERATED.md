@@ -38,3 +38,6 @@ Eight EF candidates 109–116 integrated from draft 7a71590166ec3e65d3525340d9b2
 
 ## RELEASE-R2B–D — English 350+ milestone
 EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 352, global EXTRA 1301, global H1–H3 1021. Exact normalized stem check across four existing English-related banks passed. Memory fields contain rule anchors; mnemonic quality requires further review. Independent academic review, leakage review, near duplicates and exact-SHA CI pending. Remaining mathematics H1–H3 debt 280.
+
+## RELEASE-R3A.5–6 — rational and radical coaching
+40 original records gain individual EN/RU/KK H1–H3. Original question fields, answers, transfer and previous hints preserved. Advanced Math 140/180; global guided 1061/1301. Independent semantic, linguistic and leakage review plus exact-SHA CI pending.
