@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Imported original source questions and key explanations; may contain mixed English/Russian wording. No independent content review or translation.",
+  "notes": "Imported original source questions and key explanations; may contain mixed English/Russian wording. No independent content review or translation. R5.4A: 40 linear-equation and two-variable algebra drills localized; original source keys retained. EN source explanations may contain mixed-language text.",
   "questions": [
     {
       "id": "PV2-DR-ALG-linear_equations-1-01",
@@ -13,7 +13,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: variable on both sides. Method: collect x-terms. Common error: начинать вычисления, не распознав структуру."
+        "en": "Pattern: variable on both sides. Method: collect x-terms. Common error: начинать вычисления, не распознав структуру.",
+        "ru": "В 5x+8=2x+29 члены с x есть слева и справа. В остальных уравнениях справа только число.",
+        "kk": "5x+8=2x+29 теңдеуінде x бар мүшелер екі жақта да кездеседі. Қалған теңдеулердің оң жағында тек сан бар."
       },
       "stem_en": "Which equation has the variable on both sides?",
       "options_en": [
@@ -23,7 +25,35 @@
         "3(x-2)=21"
       ],
       "key": "C",
-      "answer_en": "5x+8=2x+29"
+      "answer_en": "5x+8=2x+29",
+      "stem": {
+        "en": "Which equation has the variable on both sides?",
+        "ru": "В каком уравнении переменная находится в обеих частях?",
+        "kk": "Қай теңдеуде айнымалы екі жақта да бар?"
+      },
+      "options_localized": [
+        {
+          "en": "4x+3=19",
+          "ru": "4x+3=19",
+          "kk": "4x+3=19"
+        },
+        {
+          "en": "7-2x=15",
+          "ru": "7-2x=15",
+          "kk": "7-2x=15"
+        },
+        {
+          "en": "5x+8=2x+29",
+          "ru": "5x+8=2x+29",
+          "kk": "5x+8=2x+29"
+        },
+        {
+          "en": "3(x-2)=21",
+          "ru": "3(x-2)=21",
+          "kk": "3(x-2)=21"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-02",
@@ -35,7 +65,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: coefficients of x cancel but constants conflict. Method: simplify → 8=9. Error code: R/T."
+        "en": "Pattern: coefficients of x cancel but constants conflict. Method: simplify → 8=9. Error code: R/T.",
+        "ru": "4x+8=4x+9 ⇒ 8=9. Это противоречие, решений нет.",
+        "kk": "4x+8=4x+9 ⇒ 8=9. Бұл қайшылық, шешімі жоқ."
       },
       "stem_en": "After simplifying 4(x+2)=4x+9, which outcome should you expect?",
       "options_en": [
@@ -45,7 +77,35 @@
         "x=1"
       ],
       "key": "B",
-      "answer_en": "no solution"
+      "answer_en": "no solution",
+      "stem": {
+        "en": "After simplifying 4(x+2)=4x+9, which outcome should you expect?",
+        "ru": "Каков результат упрощения 4(x+2)=4x+9?",
+        "kk": "4(x+2)=4x+9 теңдеуін ықшамдағанда қандай нәтиже шығады?"
+      },
+      "options_localized": [
+        {
+          "en": "one solution",
+          "ru": "Одно решение",
+          "kk": "Бір шешім"
+        },
+        {
+          "en": "no solution",
+          "ru": "Нет решений",
+          "kk": "Шешімі жоқ"
+        },
+        {
+          "en": "infinitely many solutions",
+          "ru": "Бесконечно много решений",
+          "kk": "Шешімдер шексіз көп"
+        },
+        {
+          "en": "x=1",
+          "ru": "x=1",
+          "kk": "x=1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-03",
@@ -57,10 +117,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: ax+b=c. Method: undo +3, then ×4. Check: 4(4)+3=19."
+        "en": "Pattern: ax+b=c. Method: undo +3, then ×4. Check: 4(4)+3=19.",
+        "ru": "Вычитаем 3: 4x=16. Делим на 4: x=4. Проверка: 16+3=19.",
+        "kk": "3-ті азайтамыз: 4x=16. 4-ке бөлеміз: x=4. Тексеру: 16+3=19."
       },
       "stem_en": "Solve 4x+3=19.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Solve 4x+3=19.",
+        "ru": "Решите 4x+3=19.",
+        "kk": "4x+3=19 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-04",
@@ -72,10 +140,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: two-step equation. Method: subtract 7, then divide by -2. Common error: sign mistake."
+        "en": "Pattern: two-step equation. Method: subtract 7, then divide by -2. Common error: sign mistake.",
+        "ru": "−2x=8; x=−4. Проверка: 7−2·(−4)=15.",
+        "kk": "−2x=8; x=−4. Тексеру: 7−2·(−4)=15."
       },
       "stem_en": "Solve 7-2x=15.",
-      "answer": "-4"
+      "answer": "-4",
+      "stem": {
+        "en": "Solve 7-2x=15.",
+        "ru": "Решите 7−2x=15.",
+        "kk": "7−2x=15 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-05",
@@ -87,10 +163,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: parentheses with common outside factor. Method: divide by 3 first. Common error: unnecessary expansion."
+        "en": "Pattern: parentheses with common outside factor. Method: divide by 3 first. Common error: unnecessary expansion.",
+        "ru": "Делим обе части на 3: x−2=7; x=9. Проверка: 3·7=21.",
+        "kk": "Екі жақты 3-ке бөлеміз: x−2=7; x=9. Тексеру: 3·7=21."
       },
       "stem_en": "Solve 3(x-2)=21.",
-      "answer": "9"
+      "answer": "9",
+      "stem": {
+        "en": "Solve 3(x-2)=21.",
+        "ru": "Решите 3(x−2)=21.",
+        "kk": "3(x−2)=21 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-06",
@@ -102,10 +186,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: fraction as outer operation. Method: multiply by 4 → x+3=20."
+        "en": "Pattern: fraction as outer operation. Method: multiply by 4 → x+3=20.",
+        "ru": "Умножаем на 4: x+3=20; x=17. Проверка: (17+3)/4=5.",
+        "kk": "4-ке көбейтеміз: x+3=20; x=17. Тексеру: (17+3)/4=5."
       },
       "stem_en": "Solve (x+3)/4=5.",
-      "answer": "17"
+      "answer": "17",
+      "stem": {
+        "en": "Solve (x+3)/4=5.",
+        "ru": "Решите (x+3)/4=5.",
+        "kk": "(x+3)/4=5 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-07",
@@ -117,10 +209,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: parentheses + variable both sides. Method: expand → collect → solve."
+        "en": "Pattern: parentheses + variable both sides. Method: expand → collect → solve.",
+        "ru": "Раскрываем скобки: 6x−2=4x+10. Собираем члены: 2x=12, x=6. Обе части равны 34.",
+        "kk": "Жақшаны ашамыз: 6x−2=4x+10. Ұқсас мүшелерді жинаймыз: 2x=12, x=6. Екі жағы да 34."
       },
       "stem_en": "Solve 2(3x-1)=4x+10.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Solve 2(3x-1)=4x+10.",
+        "ru": "Решите 2(3x−1)=4x+10.",
+        "kk": "2(3x−1)=4x+10 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-08",
@@ -132,10 +232,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: total=fixed+rate·quantity. Model: 22+6m=88."
+        "en": "Pattern: total=fixed+rate·quantity. Model: 22+6m=88.",
+        "ru": "22+6m=88 ⇒ 6m=66 ⇒ m=11. Сначала исключаем фиксированную плату.",
+        "kk": "22+6m=88 ⇒ 6m=66 ⇒ m=11. Алдымен тұрақты ақыны алып тастаймыз."
       },
       "stem_en": "A service charges $22 initially plus $6 per month. The total bill is $88. How many months were charged?",
-      "answer": "11"
+      "answer": "11",
+      "stem": {
+        "en": "A service charges $22 initially plus $6 per month. The total bill is $88. How many months were charged?",
+        "ru": "Услуга стоит $22 первоначально и $6 ежемесячно. Общий счёт $88. За сколько месяцев начислена плата?",
+        "kk": "Қызметтің бастапқы ақысы $22, ай сайынғы ақысы $6. Жалпы шот $88. Неше айға ақы есептелген?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-09",
@@ -147,7 +255,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: no solution. Method: simplify both sides; variable disappears and false statement remains."
+        "en": "Pattern: no solution. Method: simplify both sides; variable disappears and false statement remains.",
+        "ru": "После раскрытия и вычитания 4x остаётся 8=9. Ни одно x не устраняет противоречие.",
+        "kk": "Жақшаны ашып, 4x-ті азайтқанда 8=9 қалады. Ешбір x қайшылықты жоймайды."
       },
       "stem_en": "What is the solution set of 4(x+2)=4x+9?",
       "options_en": [
@@ -157,7 +267,35 @@
         "infinitely many solutions"
       ],
       "key": "C",
-      "answer_en": "no solution"
+      "answer_en": "no solution",
+      "stem": {
+        "en": "What is the solution set of 4(x+2)=4x+9?",
+        "ru": "Каково множество решений 4(x+2)=4x+9?",
+        "kk": "4(x+2)=4x+9 теңдеуінің шешімдер жиыны қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "x=1/4",
+          "ru": "x=1/4",
+          "kk": "x=1/4"
+        },
+        {
+          "en": "x=1",
+          "ru": "x=1",
+          "kk": "x=1"
+        },
+        {
+          "en": "no solution",
+          "ru": "Нет решений",
+          "kk": "Шешімі жоқ"
+        },
+        {
+          "en": "infinitely many solutions",
+          "ru": "Бесконечно много решений",
+          "kk": "Шешімдер шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-10",
@@ -169,10 +307,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: known solution + parameter. Method: substitute x=3: 3(k+1)-5=13."
+        "en": "Pattern: known solution + parameter. Method: substitute x=3: 3(k+1)-5=13.",
+        "ru": "Подставляем 3: 3(k+1)=18 ⇒ k+1=6 ⇒ k=5.",
+        "kk": "3-ті қоямыз: 3(k+1)=18 ⇒ k+1=6 ⇒ k=5."
       },
       "stem_en": "The equation (k+1)x-5=13 has solution x=3. What is k?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "The equation (k+1)x-5=13 has solution x=3. What is k?",
+        "ru": "Уравнение (k+1)x−5=13 имеет решение x=3. Найдите k.",
+        "kk": "(k+1)x−5=13 теңдеуінің шешімі x=3. k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-01",
@@ -184,7 +330,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: common outside factor. Method: divide first; fewer operations means fewer errors."
+        "en": "Pattern: common outside factor. Method: divide first; fewer operations means fewer errors.",
+        "ru": "Деление на 3 сразу даёт x+4=9. Раскрытие скобок тоже допустимо, но требует больше действий.",
+        "kk": "3-ке бөлу бірден x+4=9 теңдігін береді. Жақшаны ашуға да болады, бірақ амал саны көп."
       },
       "stem_en": "What is the most efficient first step for 3(x+4)=27?",
       "options_en": [
@@ -194,7 +342,35 @@
         "graph in Desmos"
       ],
       "key": "B",
-      "answer_en": "divide both sides by 3"
+      "answer_en": "divide both sides by 3",
+      "stem": {
+        "en": "What is the most efficient first step for 3(x+4)=27?",
+        "ru": "Какой первый шаг наиболее эффективен для 3(x+4)=27?",
+        "kk": "3(x+4)=27 теңдеуін шешудің ең тиімді алғашқы қадамы қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "expand",
+          "ru": "Раскрыть скобки",
+          "kk": "Жақшаны ашу"
+        },
+        {
+          "en": "divide both sides by 3",
+          "ru": "Разделить обе части на 3",
+          "kk": "Екі жақты 3-ке бөлу"
+        },
+        {
+          "en": "subtract 27",
+          "ru": "Вычесть 27",
+          "kk": "27-ні азайту"
+        },
+        {
+          "en": "graph in Desmos",
+          "ru": "Построить график в Desmos",
+          "kk": "Desmos-та график салу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-02",
@@ -206,7 +382,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: identity. Method: match coefficient of x and constant term."
+        "en": "Pattern: identity. Method: match coefficient of x and constant term.",
+        "ru": "ax+2a=4x+8 должно быть тождеством: a=4 и 2a=8. Совпасть должны коэффициент и постоянный член.",
+        "kk": "ax+2a=4x+8 тепе-теңдік болуы керек: a=4 және 2a=8. Коэффициент пен тұрақты мүше сәйкес болуы тиіс."
       },
       "stem_en": "To make a(x+2)=4x+8 true for infinitely many x, what must be matched first?",
       "options_en": [
@@ -216,7 +394,35 @@
         "slope only"
       ],
       "key": "B",
-      "answer_en": "coefficients and constants"
+      "answer_en": "coefficients and constants",
+      "stem": {
+        "en": "To make a(x+2)=4x+8 true for infinitely many x, what must be matched first?",
+        "ru": "Что необходимо приравнять, чтобы a(x+2)=4x+8 было верно для бесконечно многих x?",
+        "kk": "a(x+2)=4x+8 теңдігі шексіз көп x үшін орындалуы үшін нені теңестіру керек?"
+      },
+      "options_localized": [
+        {
+          "en": "only constants",
+          "ru": "Только постоянные члены",
+          "kk": "Тек тұрақты мүшелер"
+        },
+        {
+          "en": "coefficients and constants",
+          "ru": "Коэффициенты и постоянные члены",
+          "kk": "Коэффициенттер мен тұрақты мүшелер"
+        },
+        {
+          "en": "x-intercepts",
+          "ru": "Пересечения с осью x",
+          "kk": "x осімен қиылысу нүктелері"
+        },
+        {
+          "en": "slope only",
+          "ru": "Только угловой коэффициент",
+          "kk": "Тек бұрыштық коэффициент"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-03",
@@ -228,10 +434,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: distribute + variable both sides. 10x-11=3x+31 → 7x=42."
+        "en": "Pattern: distribute + variable both sides. 10x-11=3x+31 → 7x=42.",
+        "ru": "10x−15+4=3x+31 ⇒ 7x=42 ⇒ x=6. Проверка: 49=49.",
+        "kk": "10x−15+4=3x+31 ⇒ 7x=42 ⇒ x=6. Тексеру: 49=49."
       },
       "stem_en": "Solve 5(2x-3)+4=3x+31.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Solve 5(2x-3)+4=3x+31.",
+        "ru": "Решите 5(2x−3)+4=3x+31.",
+        "kk": "5(2x−3)+4=3x+31 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-04",
@@ -243,10 +457,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: fractional multiplier. Multiply by 3/2: x-3=15."
+        "en": "Pattern: fractional multiplier. Multiply by 3/2: x-3=15.",
+        "ru": "Умножаем на обратную дробь 3/2: x−3=15; x=18.",
+        "kk": "3/2 кері бөлшегіне көбейтеміз: x−3=15; x=18."
       },
       "stem_en": "Solve (2/3)(x-3)=10.",
-      "answer": "18"
+      "answer": "18",
+      "stem": {
+        "en": "Solve (2/3)(x-3)=10.",
+        "ru": "Решите (2/3)(x−3)=10.",
+        "kk": "(2/3)(x−3)=10 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-05",
@@ -258,10 +480,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: decimal linear equation. Subtract 1.2, divide by .4."
+        "en": "Pattern: decimal linear equation. Subtract 1.2, divide by .4.",
+        "ru": "0,4x=2,4; x=2,4/0,4=6. Можно сначала умножить всё уравнение на 10.",
+        "kk": "0,4x=2,4; x=2,4/0,4=6. Алдымен теңдеуді толық 10-ға көбейтуге де болады."
       },
       "stem_en": "Solve 0.4x+1.2=3.6.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Solve 0.4x+1.2=3.6.",
+        "ru": "Решите 0,4x+1,2=3,6.",
+        "kk": "0,4x+1,2=3,6 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-06",
@@ -273,7 +503,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: identity. Both sides are exactly the same. Error code: T if x=0 is invented."
+        "en": "Pattern: identity. Both sides are exactly the same. Error code: T if x=0 is invented.",
+        "ru": "Раскрываем скобки: обе части 6x−12. Равенство верно при любом действительном x.",
+        "kk": "Жақшаны ашқанда екі жақ та 6x−12 болады. Теңдік кез келген нақты x үшін орындалады."
       },
       "stem_en": "How many solutions does 6(x-2)=6x-12 have?",
       "options_en": [
@@ -283,7 +515,35 @@
         "infinitely many"
       ],
       "key": "D",
-      "answer_en": "infinitely many"
+      "answer_en": "infinitely many",
+      "stem": {
+        "en": "How many solutions does 6(x-2)=6x-12 have?",
+        "ru": "Сколько решений у 6(x−2)=6x−12?",
+        "kk": "6(x−2)=6x−12 теңдеуінің неше шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-07",
@@ -295,7 +555,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: variable cancels → false statement -5=1. No solution."
+        "en": "Pattern: variable cancels → false statement -5=1. No solution.",
+        "ru": "Умножаем на 2, вычитаем x: −5=1. Противоречие, решений 0.",
+        "kk": "2-ге көбейтіп, x-ті азайтамыз: −5=1. Қайшылық, шешім саны 0."
       },
       "stem_en": "How many solutions does (x-5)/2=(x+1)/2 have?",
       "options_en": [
@@ -305,7 +567,35 @@
         "infinitely many"
       ],
       "key": "A",
-      "answer_en": "0"
+      "answer_en": "0",
+      "stem": {
+        "en": "How many solutions does (x-5)/2=(x+1)/2 have?",
+        "ru": "Сколько решений у (x−5)/2=(x+1)/2?",
+        "kk": "(x−5)/2=(x+1)/2 теңдеуінің неше шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-08",
@@ -317,10 +607,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: fixed + rate × quantity. 15+4.5v=55.5."
+        "en": "Pattern: fixed + rate × quantity. 15+4.5v=55.5.",
+        "ru": "15+4,5v=55,5 ⇒ 4,5v=40,5 ⇒ v=9.",
+        "kk": "15+4,5v=55,5 ⇒ 4,5v=40,5 ⇒ v=9."
       },
       "stem_en": "A club charges a $15 registration fee and $4.50 per visit. A member paid $55.50. How many visits were made?",
-      "answer": "9"
+      "answer": "9",
+      "stem": {
+        "en": "A club charges a $15 registration fee and $4.50 per visit. A member paid $55.50. How many visits were made?",
+        "ru": "Клуб берёт $15 за регистрацию и $4,50 за посещение. Участник заплатил $55,50. Сколько было посещений?",
+        "kk": "Клуб тіркелуге $15, әр келуге $4,50 алады. Қатысушы $55,50 төледі. Неше рет келген?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-09",
@@ -332,10 +630,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: infinitely many solutions. Match: a-2=5 → a=7, b=7."
+        "en": "Pattern: infinitely many solutions. Match: a-2=5 → a=7, b=7.",
+        "ru": "Приравниваем коэффициенты: a−2=5 и 7=b. Тогда a=b=7, сумма 14.",
+        "kk": "Коэффициенттерді теңестіреміз: a−2=5 және 7=b. Сонда a=b=7, қосынды 14."
       },
       "stem_en": "The equation (a-2)x+7=5x+b has infinitely many solutions. Find a+b.",
-      "answer": "14"
+      "answer": "14",
+      "stem": {
+        "en": "The equation (a-2)x+7=5x+b has infinitely many solutions. Find a+b.",
+        "ru": "Уравнение (a−2)x+7=5x+b имеет бесконечно много решений. Найдите a+b.",
+        "kk": "(a−2)x+7=5x+b теңдеуінің шешімдері шексіз көп. a+b мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-10",
@@ -347,10 +653,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: parameter with known root. Substitute x=6: 12k-6=42."
+        "en": "Pattern: parameter with known root. Substitute x=6: 12k-6=42.",
+        "ru": "Подставляем 6: 12k−6=42 ⇒ 12k=48 ⇒ k=4.",
+        "kk": "6-ны қоямыз: 12k−6=42 ⇒ 12k=48 ⇒ k=4."
       },
       "stem_en": "The equation 2(kx-3)=5x+12 has solution x=6. Find k.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "The equation 2(kx-3)=5x+12 has solution x=6. Find k.",
+        "ru": "Уравнение 2(kx−3)=5x+12 имеет решение x=6. Найдите k.",
+        "kk": "2(kx−3)=5x+12 теңдеуінің шешімі x=6. k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-01",
@@ -362,7 +676,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: x-intercept means y=0."
+        "en": "Pattern: x-intercept means y=0.",
+        "ru": "На оси x ордината любой точки равна нулю. Подставляем y=0.",
+        "kk": "x осіндегі кез келген нүктенің ординатасы нөл. y=0 қоямыз."
       },
       "stem_en": "To find the x-intercept of 3x+2y=18, which substitution should you make?",
       "options_en": [
@@ -372,7 +688,35 @@
         "y=1"
       ],
       "key": "B",
-      "answer_en": "y=0"
+      "answer_en": "y=0",
+      "stem": {
+        "en": "To find the x-intercept of 3x+2y=18, which substitution should you make?",
+        "ru": "Что нужно подставить, чтобы найти абсциссу пересечения 3x+2y=18 с осью x?",
+        "kk": "3x+2y=18 түзуінің x осімен қиылысу нүктесінің абсциссасын табу үшін нені қою керек?"
+      },
+      "options_localized": [
+        {
+          "en": "x=0",
+          "ru": "x=0",
+          "kk": "x=0"
+        },
+        {
+          "en": "y=0",
+          "ru": "y=0",
+          "kk": "y=0"
+        },
+        {
+          "en": "x=y",
+          "ru": "x=y",
+          "kk": "x=y"
+        },
+        {
+          "en": "y=1",
+          "ru": "y=1",
+          "kk": "y=1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-02",
@@ -384,7 +728,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: point-on-line check. Substitute coordinates."
+        "en": "Pattern: point-on-line check. Substitute coordinates.",
+        "ru": "Для (1,3) получаем 2·1+1=3. Остальные точки не удовлетворяют уравнению.",
+        "kk": "(1,3) үшін 2·1+1=3. Қалған нүктелер теңдеуді қанағаттандырмайды."
       },
       "stem_en": "Which point lies on y=2x+1?",
       "options_en": [
@@ -394,7 +740,35 @@
         "(3,8)"
       ],
       "key": "B",
-      "answer_en": "(1,3)"
+      "answer_en": "(1,3)",
+      "stem": {
+        "en": "Which point lies on y=2x+1?",
+        "ru": "Какая точка лежит на прямой y=2x+1?",
+        "kk": "Қай нүкте y=2x+1 түзуінде жатыр?"
+      },
+      "options_localized": [
+        {
+          "en": "(1,2)",
+          "ru": "(1,2)",
+          "kk": "(1,2)"
+        },
+        {
+          "en": "(1,3)",
+          "ru": "(1,3)",
+          "kk": "(1,3)"
+        },
+        {
+          "en": "(2,4)",
+          "ru": "(2,4)",
+          "kk": "(2,4)"
+        },
+        {
+          "en": "(3,8)",
+          "ru": "(3,8)",
+          "kk": "(3,8)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-03",
@@ -406,10 +780,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "y=0 → 3x=18."
+        "en": "y=0 → 3x=18.",
+        "ru": "При y=0: 3x=18 ⇒ x=6. Точка (6,0).",
+        "kk": "y=0 кезінде: 3x=18 ⇒ x=6. Нүкте (6,0)."
       },
       "stem_en": "Find the x-intercept of 3x+2y=18.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Find the x-intercept of 3x+2y=18.",
+        "ru": "Найдите абсциссу пересечения 3x+2y=18 с осью x.",
+        "kk": "3x+2y=18 түзуінің x осімен қиылысу нүктесінің абсциссасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-04",
@@ -421,10 +803,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x=0 → 5y=20."
+        "en": "x=0 → 5y=20.",
+        "ru": "При x=0: 5y=20 ⇒ y=4. Точка (0,4).",
+        "kk": "x=0 кезінде: 5y=20 ⇒ y=4. Нүкте (0,4)."
       },
       "stem_en": "Find the y-intercept of 4x+5y=20.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Find the y-intercept of 4x+5y=20.",
+        "ru": "Найдите ординату пересечения 4x+5y=20 с осью y.",
+        "kk": "4x+5y=20 түзуінің y осімен қиылысу нүктесінің ординатасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-05",
@@ -436,10 +826,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: slope from two points, Δy/Δx=8/4."
+        "en": "Pattern: slope from two points, Δy/Δx=8/4.",
+        "ru": "m=(13−5)/(6−2)=8/4=2. Порядок точек одинаков в числителе и знаменателе.",
+        "kk": "m=(13−5)/(6−2)=8/4=2. Алым мен бөлімде нүктелердің реті бірдей."
       },
       "stem_en": "Find the slope through (2,5) and (6,13).",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "Find the slope through (2,5) and (6,13).",
+        "ru": "Найдите угловой коэффициент прямой через (2,5) и (6,13).",
+        "kk": "(2,5) және (6,13) нүктелерінен өтетін түзудің бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-06",
@@ -451,10 +849,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: point + slope. 5=3(2)+b."
+        "en": "Pattern: point + slope. 5=3(2)+b.",
+        "ru": "y=3x+b. Подставляем точку: 5=6+b ⇒ b=−1.",
+        "kk": "y=3x+b. Нүктені қоямыз: 5=6+b ⇒ b=−1."
       },
       "stem_en": "A line has slope 3 and passes through (2,5). What is its y-intercept?",
-      "answer": "-1"
+      "answer": "-1",
+      "stem": {
+        "en": "A line has slope 3 and passes through (2,5). What is its y-intercept?",
+        "ru": "Прямая имеет угловой коэффициент 3 и проходит через (2,5). Найдите ординату пересечения с осью y.",
+        "kk": "Түзудің бұрыштық коэффициенті 3, ол (2,5) арқылы өтеді. y осімен қиылысу ординатасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-07",
@@ -466,10 +872,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: parallel → same slope. 4=-2(1)+b."
+        "en": "Pattern: parallel → same slope. 4=-2(1)+b.",
+        "ru": "Параллельные прямые имеют одинаковый наклон −2. 4=−2+b ⇒ b=6.",
+        "kk": "Параллель түзулердің бұрыштық коэффициенті бірдей: −2. 4=−2+b ⇒ b=6."
       },
       "stem_en": "A line is parallel to y=-2x+5 and passes through (1,4). What is its y-intercept?",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "A line is parallel to y=-2x+5 and passes through (1,4). What is its y-intercept?",
+        "ru": "Прямая параллельна y=−2x+5 и проходит через (1,4). Найдите её свободный член.",
+        "kk": "Түзу y=−2x+5 түзуіне параллель және (1,4) арқылы өтеді. Бос мүшесін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-08",
@@ -481,7 +895,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: slope in context = output change per input unit."
+        "en": "Pattern: slope in context = output change per input unit.",
+        "ru": "При увеличении m на одну милю стоимость растёт на 2,5. Это цена за милю, а 4 — начальная плата.",
+        "kk": "m бір мильге артқанда құн 2,5-ке өседі. Бұл бір мильдің бағасы, ал 4 — бастапқы ақы."
       },
       "stem_en": "A line C(m)=4+2.5m models taxi cost. What does 2.5 represent?",
       "options_en": [
@@ -491,7 +907,35 @@
         "total cost"
       ],
       "key": "B",
-      "answer_en": "cost per mile"
+      "answer_en": "cost per mile",
+      "stem": {
+        "en": "A line C(m)=4+2.5m models taxi cost. What does 2.5 represent?",
+        "ru": "Модель стоимости такси C(m)=4+2,5m, где m — число миль. Что означает 2,5?",
+        "kk": "Такси құнының моделі C(m)=4+2,5m, мұнда m — миль саны. 2,5 нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "starting fee",
+          "ru": "Начальная плата",
+          "kk": "Бастапқы ақы"
+        },
+        {
+          "en": "cost per mile",
+          "ru": "Цена за милю",
+          "kk": "Бір мильдің бағасы"
+        },
+        {
+          "en": "total miles",
+          "ru": "Общее число миль",
+          "kk": "Мильдердің жалпы саны"
+        },
+        {
+          "en": "total cost",
+          "ru": "Общая стоимость",
+          "kk": "Жалпы құн"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-09",
@@ -503,10 +947,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: perpendicular slopes are negative reciprocals."
+        "en": "Pattern: perpendicular slopes are negative reciprocals.",
+        "ru": "Для двух невeртикальных перпендикулярных прямых m₁m₂=−1. Значит m₂=−3/2.",
+        "kk": "Екі вертикаль емес перпендикуляр түзу үшін m₁m₂=−1. Демек m₂=−3/2."
       },
       "stem_en": "What is the slope of a line perpendicular to a line with slope 2/3?",
-      "answer": "-3/2"
+      "answer": "-3/2",
+      "stem": {
+        "en": "What is the slope of a line perpendicular to a line with slope 2/3?",
+        "ru": "Найдите угловой коэффициент прямой, перпендикулярной прямой с коэффициентом 2/3.",
+        "kk": "Бұрыштық коэффициенті 2/3 болатын түзуге перпендикуляр түзудің бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-10",
@@ -518,10 +970,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Intercept form gives x/4+y/6=1 → 3x+2y=12; A+B=5."
+        "en": "Intercept form gives x/4+y/6=1 → 3x+2y=12; A+B=5.",
+        "ru": "Подставляем (4,0): 4A=12 ⇒ A=3. Подставляем (0,6): 6B=12 ⇒ B=2. Сумма 5.",
+        "kk": "(4,0) нүктесін қоямыз: 4A=12 ⇒ A=3. (0,6) нүктесі: 6B=12 ⇒ B=2. Қосынды 5."
       },
       "stem_en": "A line has x-intercept 4 and y-intercept 6. Written as Ax+By=12 with positive integer A,B, find A+B.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "A line has x-intercept 4 and y-intercept 6. Written as Ax+By=12 with positive integer A,B, find A+B.",
+        "ru": "Прямая пересекает ось x при x=4, ось y при y=6. В форме Ax+By=12 с положительными целыми A,B найдите A+B.",
+        "kk": "Түзу x осін x=4, y осін y=6 кезінде қиып өтеді. Ax+By=12 түріндегі оң бүтін A,B үшін A+B табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-01",
@@ -533,7 +993,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: standard form → slope-intercept form. Method choice matters more than extra work."
+        "en": "Pattern: standard form → slope-intercept form. Method choice matters more than extra work.",
+        "ru": "Выражаем y: y=x/2−2. Коэффициент при x равен 1/2. Таблица точек не требуется.",
+        "kk": "y-ті өрнектейміз: y=x/2−2. x алдындағы коэффициент 1/2. Нүктелер кестесі қажет емес."
       },
       "stem_en": "For 2x-4y=8, what is fastest if the question asks only for slope?",
       "options_en": [
@@ -543,7 +1005,35 @@
         "use distance formula"
       ],
       "key": "B",
-      "answer_en": "solve for y"
+      "answer_en": "solve for y",
+      "stem": {
+        "en": "For 2x-4y=8, what is fastest if the question asks only for slope?",
+        "ru": "Для 2x−4y=8 какой метод быстрее всего определяет только угловой коэффициент?",
+        "kk": "2x−4y=8 теңдеуінің тек бұрыштық коэффициентін анықтаудың ең жылдам әдісі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "make a table",
+          "ru": "Составить таблицу",
+          "kk": "Кесте құру"
+        },
+        {
+          "en": "solve for y",
+          "ru": "Выразить y",
+          "kk": "y-ті өрнектеу"
+        },
+        {
+          "en": "find both intercepts",
+          "ru": "Найти оба пересечения с осями",
+          "kk": "Екі осьпен қиылысуды табу"
+        },
+        {
+          "en": "use distance formula",
+          "ru": "Использовать формулу расстояния",
+          "kk": "Қашықтық формуласын қолдану"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-02",
@@ -555,10 +1045,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "-4y=-2x+8 → y=(1/2)x-2."
+        "en": "-4y=-2x+8 → y=(1/2)x-2.",
+        "ru": "−4y=8−2x ⇒ y=x/2−2. Угловой коэффициент 1/2.",
+        "kk": "−4y=8−2x ⇒ y=x/2−2. Бұрыштық коэффициент 1/2."
       },
       "stem_en": "What is the slope of 2x-4y=8?",
-      "answer": "1/2"
+      "answer": "1/2",
+      "stem": {
+        "en": "What is the slope of 2x-4y=8?",
+        "ru": "Найдите угловой коэффициент 2x−4y=8.",
+        "kk": "2x−4y=8 түзуінің бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-03",
@@ -570,10 +1068,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slope (-12)/4=-3; use (−1,4): 4=3+b → b=1."
+        "en": "Slope (-12)/4=-3; use (−1,4): 4=3+b → b=1.",
+        "ru": "m=(−8−4)/(3−(−1))=−3. Подставляем (−1,4): 4=3+b ⇒ b=1.",
+        "kk": "m=(−8−4)/(3−(−1))=−3. (−1,4) нүктесін қоямыз: 4=3+b ⇒ b=1."
       },
       "stem_en": "Find the y-intercept of the line through (-1,4) and (3,-8).",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "Find the y-intercept of the line through (-1,4) and (3,-8).",
+        "ru": "Найдите свободный член прямой через (−1,4) и (3,−8).",
+        "kk": "(−1,4) және (3,−8) нүктелерінен өтетін түзудің бос мүшесін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-04",
@@ -585,10 +1091,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slopes: -k/6=-2/3."
+        "en": "Slopes: -k/6=-2/3.",
+        "ru": "Наклоны −k/6 и −2/3 равны. Умножаем на −6: k=4.",
+        "kk": "−k/6 және −2/3 бұрыштық коэффициенттері тең. −6-ға көбейтеміз: k=4."
       },
       "stem_en": "The line kx+6y=12 is parallel to 2x+3y=7. Find k.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "The line kx+6y=12 is parallel to 2x+3y=7. Find k.",
+        "ru": "Прямая kx+6y=12 параллельна 2x+3y=7. Найдите k.",
+        "kk": "kx+6y=12 түзуі 2x+3y=7 түзуіне параллель. k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-05",
@@ -600,10 +1114,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Perpendicular slope to 1/3 is -3; a-1=-3."
+        "en": "Perpendicular slope to 1/3 is -3; a-1=-3.",
+        "ru": "(a−1)·1/3=−1 ⇒ a−1=−3 ⇒ a=−2.",
+        "kk": "(a−1)·1/3=−1 ⇒ a−1=−3 ⇒ a=−2."
       },
       "stem_en": "The line y=(a-1)x+2 is perpendicular to a line with slope 1/3. Find a.",
-      "answer": "-2"
+      "answer": "-2",
+      "stem": {
+        "en": "The line y=(a-1)x+2 is perpendicular to a line with slope 1/3. Find a.",
+        "ru": "Прямая y=(a−1)x+2 перпендикулярна прямой с угловым коэффициентом 1/3. Найдите a.",
+        "kk": "y=(a−1)x+2 түзуі бұрыштық коэффициенті 1/3 болатын түзуге перпендикуляр. a мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-06",
@@ -615,7 +1137,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "First line simplifies to 2x-y=3, same slope, different intercept."
+        "en": "First line simplifies to 2x-y=3, same slope, different intercept.",
+        "ru": "Первая: y=2x−3. Вторая: y=2x−5. Наклоны равны, свободные члены различны: параллельные несовпадающие прямые.",
+        "kk": "Біріншісі: y=2x−3. Екіншісі: y=2x−5. Бұрыштық коэффициенттері тең, бос мүшелері әртүрлі: беттеспейтін параллель түзулер."
       },
       "stem_en": "What is the relationship between 4x-2y=6 and 2x-y=5?",
       "options_en": [
@@ -625,7 +1149,35 @@
         "intersect at origin"
       ],
       "key": "B",
-      "answer_en": "parallel distinct lines"
+      "answer_en": "parallel distinct lines",
+      "stem": {
+        "en": "What is the relationship between 4x-2y=6 and 2x-y=5?",
+        "ru": "Как расположены прямые 4x−2y=6 и 2x−y=5?",
+        "kk": "4x−2y=6 және 2x−y=5 түзулері қалай орналасқан?"
+      },
+      "options_localized": [
+        {
+          "en": "same line",
+          "ru": "Совпадают",
+          "kk": "Беттеседі"
+        },
+        {
+          "en": "parallel distinct lines",
+          "ru": "Параллельны и не совпадают",
+          "kk": "Параллель, беттеспейді"
+        },
+        {
+          "en": "perpendicular",
+          "ru": "Перпендикулярны",
+          "kk": "Перпендикуляр"
+        },
+        {
+          "en": "intersect at origin",
+          "ru": "Пересекаются в начале координат",
+          "kk": "Координаталар басында қиылысады"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-07",
@@ -637,7 +1189,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: point-slope form."
+        "en": "Pattern: point-slope form.",
+        "ru": "Форма y−y₀=m(x−x₀) даёт y+2=4(x−3). При x=3 получаем y=−2.",
+        "kk": "y−y₀=m(x−x₀) түрінен y+2=4(x−3) шығады. x=3 кезінде y=−2."
       },
       "stem_en": "Which equation represents a line through (3,-2) with slope 4?",
       "options_en": [
@@ -647,7 +1201,35 @@
         "y=3x+4"
       ],
       "key": "A",
-      "answer_en": "y+2=4(x-3)"
+      "answer_en": "y+2=4(x-3)",
+      "stem": {
+        "en": "Which equation represents a line through (3,-2) with slope 4?",
+        "ru": "Какое уравнение описывает прямую через (3,−2) с угловым коэффициентом 4?",
+        "kk": "(3,−2) нүктесі арқылы өтетін, бұрыштық коэффициенті 4 болатын түзуді қай теңдеу сипаттайды?"
+      },
+      "options_localized": [
+        {
+          "en": "y+2=4(x-3)",
+          "ru": "y+2=4(x-3)",
+          "kk": "y+2=4(x-3)"
+        },
+        {
+          "en": "y-2=4(x+3)",
+          "ru": "y-2=4(x+3)",
+          "kk": "y-2=4(x+3)"
+        },
+        {
+          "en": "y+3=4(x-2)",
+          "ru": "y+3=4(x-2)",
+          "kk": "y+3=4(x-2)"
+        },
+        {
+          "en": "y=3x+4",
+          "ru": "y=3x+4",
+          "kk": "y=3x+4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-08",
@@ -659,10 +1241,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Δy/Δx=(38-14)/(8-2)=24/6."
+        "en": "Δy/Δx=(38-14)/(8-2)=24/6.",
+        "ru": "Δy/Δx=(38−14)/(8−2)=24/6=4.",
+        "kk": "Δy/Δx=(38−14)/(8−2)=24/6=4."
       },
       "stem_en": "A quantity is 14 when x=2 and 38 when x=8, and changes linearly. Find the rate of change.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "A quantity is 14 when x=2 and 38 when x=8, and changes linearly. Find the rate of change.",
+        "ru": "Величина линейно меняется: при x=2 она равна 14, при x=8 равна 38. Найдите скорость изменения.",
+        "kk": "Шама сызықтық өзгереді: x=2 кезінде 14, x=8 кезінде 38. Өзгеру жылдамдығын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-09",
@@ -674,10 +1264,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "From (0,4) to (8,0)."
+        "en": "From (0,4) to (8,0).",
+        "ru": "Точки (0,4) и (8,0). m=(0−4)/(8−0)=−1/2.",
+        "kk": "Нүктелер (0,4) және (8,0). m=(0−4)/(8−0)=−1/2."
       },
       "stem_en": "A line has x-intercept 8 and y-intercept 4. Find its slope.",
-      "answer": "-1/2"
+      "answer": "-1/2",
+      "stem": {
+        "en": "A line has x-intercept 8 and y-intercept 4. Find its slope.",
+        "ru": "Прямая пересекает ось x при x=8 и ось y при y=4. Найдите угловой коэффициент.",
+        "kk": "Түзу x осін x=8, y осін y=4 кезінде қиып өтеді. Бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-2-10",
@@ -689,10 +1287,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Given line has slope 2, so perpendicular slope -1/2; x-intercept of 3x+y=12 is (4,0); new line y=-x/2+2."
+        "en": "Given line has slope 2, so perpendicular slope -1/2; x-intercept of 3x+y=12 is (4,0); new line y=-x/2+2.",
+        "ru": "Наклон данной прямой 2, перпендикулярной −1/2. Точка (4,0): 0=−4/2+b ⇒ b=2.",
+        "kk": "Берілген түзудің бұрыштық коэффициенті 2, перпендикуляр түзудікі −1/2. (4,0) нүктесі: 0=−4/2+b ⇒ b=2."
       },
       "stem_en": "A line is perpendicular to 2x-y=7 and passes through the x-intercept of 3x+y=12. Find the y-intercept of the new line.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "A line is perpendicular to 2x-y=7 and passes through the x-intercept of 3x+y=12. Find the y-intercept of the new line.",
+        "ru": "Прямая перпендикулярна 2x−y=7 и проходит через точку пересечения 3x+y=12 с осью x. Найдите её свободный член.",
+        "kk": "Түзу 2x−y=7 түзуіне перпендикуляр және 3x+y=12 түзуінің x осімен қиылысу нүктесі арқылы өтеді. Бос мүшесін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-01",
