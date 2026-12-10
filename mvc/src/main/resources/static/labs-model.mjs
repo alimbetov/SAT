@@ -25,3 +25,12 @@ export function structureStep(values,kind,operation,value){
  if(!next.length)return {values:next,kind:"empty"};
  return {values:next,kind:"removed",value:kind==="stack"?next.pop():next.shift()};
 }
+
+export function fractionModel(a,b,c,d,op){
+ if(![a,b,c,d].every(Number.isInteger)||b<1||d<1||b>12||d>12||a<0||c<0||a>b||c>d||!["add","subtract","multiply","divide"].includes(op))throw Error("Invalid fraction");
+ const gcd=(x,y)=>y?gcd(y,x%y):Math.abs(x);
+ if(op==="divide"&&c===0)return {kind:"undefined"};
+ const common=b*d/gcd(b,d),left=a*(common/b),right=c*(common/d);
+ const raw=op==="add"?[left+right,common]:op==="subtract"?[left-right,common]:op==="multiply"?[a*c,b*d]:[a*d,b*c];
+ const g=gcd(raw[0],raw[1]);return {kind:"number",common,left,right,raw,n:raw[0]/g,d:raw[1]/g};
+}

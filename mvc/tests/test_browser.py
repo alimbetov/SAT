@@ -40,7 +40,7 @@ class BrowserAcceptance(unittest.TestCase):
 
     def labs(self, lang="en"):
         self.visit("/labs?lang=" + lang)
-        expect(self.page.locator(".lab-panel")).to_have_count(9)
+        expect(self.page.locator(".lab-panel")).to_have_count(10)
 
     def panel(self, title):
         return self.page.locator(".lab-panel").filter(has=self.page.get_by_role("heading", name=title, exact=True))
@@ -60,6 +60,16 @@ class BrowserAcceptance(unittest.TestCase):
             form.locator('input[name=answer]').fill(value)
         form.locator('button[type=submit]').click()
         expect(self.page.locator("#extraLesson")).to_be_visible()
+
+    def test_fraction_lab_four_operations(self):
+        self.labs()
+        lab=self.page.locator("#fractionLab")
+        for op,answer in [("add","7/8"),("subtract","5/8"),("multiply","3/32"),("divide","6/1")]:
+            lab.locator("select").select_option(op)
+            for _ in range(3): lab.get_by_role("button",name="Next step").click()
+            expect(lab.locator("ol")).to_contain_text(answer)
+        lab.locator("input").nth(2).fill("0")
+        expect(lab).to_contain_text("Division by zero is undefined")
 
     def test_five_math_labs(self):
         self.labs()

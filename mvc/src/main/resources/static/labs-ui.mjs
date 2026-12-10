@@ -1,4 +1,4 @@
-import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep} from "./labs-model.mjs";
+import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep,fractionModel} from "./labs-model.mjs";
 const lang=document.documentElement.lang;
 const tr=(ru,kk,en)=>lang==="kk"?kk:lang==="en"?en:ru;
 const root=document.getElementById("labs"),fmt=n=>Number(n.toFixed(3)).toString();
@@ -56,3 +56,40 @@ for(const kind of ["stack","queue"]){const p=panel(kind==="stack"?"Stack · LIFO
  function apply(op){const r=structureStep(values,kind,op,input.value.trim()===""?NaN:Number(input.value));values=r.values;valuesView(view,values);o.textContent=r.kind==="removed"?tr("Извлечено: ","Алынды: ","Removed: ")+r.value:r.kind==="empty"?tr("Пусто","Бос","Empty"):r.kind==="invalid"?tr("Допустимо 0–99, максимум 8 элементов","0–99, ең көбі 8 элемент","Use 0–99, maximum 8 items"):tr("Добавлено","Қосылды","Added");}
  button(p,kind==="stack"?"push":"enqueue",()=>apply("add"));button(p,kind==="stack"?"pop":"dequeue",()=>apply("remove"));button(p,tr("Очистить","Тазалау","Clear"),()=>{values=[];valuesView(view,values);o.textContent="";});
 }
+
+function mountFractionLab(parent,lang,model){
+ const tr=(ru,kk,en)=>lang==="kk"?kk:lang==="en"?en:ru;
+ const el=(tag,text,host=parent)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;host.append(n);return n;};
+ parent.replaceChildren();
+ el("h2",tr("Дроби: четыре действия","Бөлшектер: төрт амал","Fractions: four operations"));
+ el("p",tr("Изменяй дроби и раскрывай ход решения по шагам.","Бөлшектерді өзгертіп, шешімді қадамдап аш.","Change fractions and reveal the reasoning step by step."));
+ const controls=el("div");const select=el("select",undefined,controls);select.setAttribute("aria-label",tr("Действие","Амал","Operation"));
+ const ops=[["add","+"],["subtract","−"],["multiply","×"],["divide","÷"]];for(const [v,t] of ops){const o=el("option",t,select);o.value=v;}
+ const nums=[3,4,1,8].map((v,i)=>{const label=el("label",["a","b","c","d"][i]+" ",controls);const input=el("input",undefined,label);input.type="number";input.min=i%2?1:0;input.max=12;input.step=1;input.value=v;input.style.width="4.5em";return input;});
+ const visual=el("div"),out=el("div");out.setAttribute("aria-live","polite");const next=el("button",tr("Следующий шаг","Келесі қадам","Next step"));next.type="button";let stage=0;
+ function draw(){
+  visual.replaceChildren();out.replaceChildren();let [a,b,c,d]=nums.map(n=>n.value.trim()===""?NaN:Number(n.value)),op=select.value,r;
+  try{r=model(a,b,c,d,op);}catch(e){el("p",tr("Используй целые числа: 1–12 для знаменателей, числитель от 0 до знаменателя.","Бүтін сандарды қолдан: бөлім 1–12, алым 0-ден бөлімге дейін.","Use integers: denominators 1–12, numerators 0 to denominator."),out);next.disabled=true;return;}
+  function bar(n,m,label){const row=el("div",undefined,visual);el("span",label+" ",row);const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 300 24");svg.setAttribute("role","img");svg.setAttribute("aria-label",label);svg.style.display="block";svg.style.width="100%";svg.style.maxHeight="32px";row.append(svg);for(let i=0;i<m;i++){const rect=document.createElementNS(svg.namespaceURI,"rect");for(const [k,v] of Object.entries({x:i*300/m+.5,y:2,width:Math.max(.5,300/m-1),height:20,fill:i<n?"#5489bd":"none",stroke:"currentColor","stroke-width":.6}))rect.setAttribute(k,String(v));svg.append(rect);}}
+  bar(a,b,a+"/"+b);bar(c,d,c+"/"+d);
+  if(r.kind==="undefined"){el("p",tr("На ноль делить нельзя: вторая дробь равна нулю.","Нөлге бөлуге болмайды: екінші бөлшек нөлге тең.","Division by zero is undefined: the second fraction is zero."),out);next.disabled=true;return;}
+  const sign=ops.find(x=>x[0]===op)[1];el("p",a+"/"+b+" "+sign+" "+c+"/"+d,out);
+  const steps=op==="add"||op==="subtract"?[
+   tr("Найди общий знаменатель: НОК = ","Ортақ бөлім: ЕКОЕ = ","Find the common denominator: LCM = ")+r.common,
+   r.left+"/"+r.common+" "+sign+" "+r.right+"/"+r.common+" = "+r.raw[0]+"/"+r.raw[1],
+   tr("Сократи дробь: ","Бөлшекті қысқарт: ","Reduce the fraction: ")+r.n+"/"+r.d
+  ]:op==="multiply"?[
+   tr("Берём часть от части. Общий знаменатель не требуется.","Бөліктің бөлігін аламыз. Ортақ бөлім қажет емес.","Take a fraction of a fraction. No common denominator is needed."),
+   "("+a+" × "+c+") / ("+b+" × "+d+") = "+r.raw[0]+"/"+r.raw[1],
+   tr("Сократи дробь: ","Бөлшекті қысқарт: ","Reduce the fraction: ")+r.n+"/"+r.d
+  ]:[
+   tr("Деление на ненулевую дробь заменяем умножением на обратную.","Нөл емес бөлшекке бөлуді кері бөлшекке көбейтумен алмастырамыз.","Replace division by a nonzero fraction with multiplication by its reciprocal."),
+   a+"/"+b+" × "+d+"/"+c+" = "+r.raw[0]+"/"+r.raw[1],
+   tr("Сократи дробь: ","Бөлшекті қысқарт: ","Reduce the fraction: ")+r.n+"/"+r.d];
+  if(stage>=1&&(op==="add"||op==="subtract")){bar(r.left,r.common,r.left+"/"+r.common);bar(r.right,r.common,r.right+"/"+r.common);}
+  if(stage>=1&&op==="multiply"){const grid=document.createElementNS("http://www.w3.org/2000/svg","svg");grid.setAttribute("viewBox","0 0 180 120");grid.setAttribute("role","img");grid.setAttribute("aria-label",tr("Пересечение долей","Үлестер қиылысы","Overlap of fractions"));grid.style.width="100%";grid.style.maxHeight="120px";for(let y=0;y<d;y++)for(let x=0;x<b;x++){const rect=document.createElementNS(grid.namespaceURI,"rect");for(const [k,v] of Object.entries({x:x*180/b,y:y*120/d,width:180/b,height:120/d,fill:x<a&&y<c?"#5489bd":x<a||y<c?"#5489bd44":"none",stroke:"currentColor","stroke-width":.5}))rect.setAttribute(k,String(v));grid.append(rect);}visual.append(grid);}
+  const ol=el("ol",undefined,out);steps.slice(0,stage).forEach(s=>el("li",s,ol));next.disabled=stage>=steps.length;
+ }
+ next.onclick=()=>{stage=Math.min(3,stage+1);draw();};for(const n of [select,...nums])n.addEventListener("input",()=>{stage=0;draw();});draw();
+}
+const fractions=el('section',undefined,root);fractions.id='fractionLab';fractions.className='lab-panel panel';mountFractionLab(fractions,lang,fractionModel);

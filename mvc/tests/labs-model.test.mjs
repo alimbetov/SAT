@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep} from "../src/main/resources/static/labs-model.mjs";
+import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep,fractionModel} from "../src/main/resources/static/labs-model.mjs";
 test("equations including zero coefficient",()=>{assert.deepEqual(equation(3,4,19),{kind:"one",x:5});assert.equal(equation(0,1,1).kind,"all");assert.equal(equation(0,1,2).kind,"none");});
 test("quadratic vertex and discriminant",()=>{assert.deepEqual(quadratic(1,-4,3),{d:4,vertex:{x:2,y:-1}});assert.equal(quadratic(0,1,2).vertex,null);});
 test("triangle and dice distribution",()=>{const r=triangle(10,30);assert.ok(Math.abs(r.opposite-5)<1e-9);assert.equal(diceProbability(7).count,6);assert.equal(Array.from({length:11},(_,i)=>diceProbability(i+2).count).reduce((a,b)=>a+b),36);});
@@ -8,3 +8,5 @@ test("statistics",()=>assert.deepEqual(stats([9,1,3,7,5]),{mean:5,median:5,range
 test("bubble sort includes every comparison and swap decision",()=>{const f=bubbleFrames([7,3,5,1,8]);assert.deepEqual(f.at(-1).values,[1,3,5,7,8]);assert.equal(f.filter(x=>x.kind==="compare").length,10);assert.deepEqual(bubbleFrames([2,1,2]).at(-1).values,[1,2,2]);});
 test("binary search found and absent",()=>{assert.equal(binaryFrames([1,4,7],4).at(-1).kind,"found");assert.equal(binaryFrames([1,4,7],2).at(-1).kind,"missing");});
 test("stack LIFO queue FIFO and bounds",()=>{assert.deepEqual(structureStep([1,2],"stack","remove"),{values:[1],kind:"removed",value:2});assert.deepEqual(structureStep([1,2],"queue","remove"),{values:[2],kind:"removed",value:1});assert.equal(structureStep([],"queue","remove").kind,"empty");assert.equal(structureStep([],"stack","add",100).kind,"invalid");});
+
+test('fraction exact arithmetic and invalid division',()=>{for(const [op,n,d] of [['add',7,8],['subtract',5,8],['multiply',3,32],['divide',6,1]]){const r=fractionModel(3,4,1,8,op);assert.deepEqual([r.n,r.d],[n,d]);}assert.equal(fractionModel(1,2,0,3,'divide').kind,'undefined');assert.deepEqual([fractionModel(1,4,3,4,'subtract').n,fractionModel(1,4,3,4,'subtract').d],[-1,2]);assert.throws(()=>fractionModel(1,0,1,2,'add'));});
