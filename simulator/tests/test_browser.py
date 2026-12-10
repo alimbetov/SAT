@@ -467,7 +467,22 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#memoryDiagram .ka-diagram-cell")).to_have_count(2)
         self.page.locator("#activeRecall summary").click()
         expect(self.page.locator("#memoryAnchor")).not_to_have_attribute("open", "")
-        self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 320)
+        overflow = self.page.evaluate("""() => {
+            const width = document.documentElement.clientWidth;
+            return [...document.querySelectorAll('body *')].filter(el => {
+                const r = el.getBoundingClientRect();
+                return r.width > 0 && (r.right > width + 0.5 || r.left < -0.5);
+            }).map(el => {
+                const r = el.getBoundingClientRect(), css = getComputedStyle(el);
+                return {tag: el.tagName, id: el.id, className: String(el.className),
+                        left: Math.round(r.left), right: Math.round(r.right),
+                        width: Math.round(r.width), scrollWidth: el.scrollWidth,
+                        minWidth: css.minWidth, whiteSpace: css.whiteSpace,
+                        overflowX: css.overflowX};
+            }).slice(0, 25);
+        }""")
+        self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 320,
+                             f"Mobile overflow elements: {overflow}")
         self.page.locator("#next").click()
         expect(self.page.locator("#memoryAnchor")).to_have_count(0)
         expect(self.page.locator("#extraSteps")).to_have_count(0)
