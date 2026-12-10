@@ -40,3 +40,13 @@
 /* DESIGN-R1 MVC token adapters */
 :root{color-scheme:light dark;--accent:var(--ka-primary)}body{background:var(--ka-page);color:var(--ka-ink)}main{max-width:1180px}.panel,.tile{background:var(--ka-paper);border-color:var(--ka-line);border-radius:var(--ka-radius);box-shadow:var(--ka-shadow)}.panel{max-width:820px}.student-home{max-width:1000px}.tile,.secondary-action{color:var(--ka-ink)}header{border-color:var(--ka-line)}header a{color:var(--ka-primary)}.notice,.meta{color:var(--ka-muted);opacity:1}.feedback,details,.option{border-color:var(--ka-line)}.help-panel{background:var(--ka-primary-soft)}.help-panel button{background:var(--ka-paper);color:var(--ka-ink)}button,.primary-action{background:#3659aa;color:white}.lesson-controls #lessonAll{background:var(--ka-paper);color:var(--ka-ink)}@media(prefers-color-scheme:dark){button,.primary-action{background:#456bc5;color:white}.help-panel button,.lesson-controls #lessonAll{background:var(--ka-paper);color:var(--ka-ink)}}
 .lesson-shell>header h1{margin:10px 0}.lesson-shell>section.panel{margin-inline:auto}.lesson-shell .passage{line-height:1.7}.lesson-shell .option{background:var(--ka-paper)}.lesson-shell .option:has(input:focus-visible){outline:2px solid var(--ka-primary);outline-offset:2px}#extraLesson .ka-memory-card,#extraLesson .ka-recall-card{padding:14px}#extraLesson .ka-memory-card p,#extraLesson .ka-recall-card p{margin:6px 0 12px}#extraLesson .ka-recall-card textarea:focus-visible{outline:3px solid var(--ka-primary);outline-offset:2px}
+
+/* DESIGN-R2.1: progressive controls and responsive memory layouts */
+.ka-step-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.ka-step-controls button{min-height:44px;white-space:normal;max-width:100%}
+.ka-step-controls [role=status]{font-size:.85rem;color:var(--ka-muted)}
+#extraSteps>li[hidden]{display:none!important}
+.ka-diagram-cell{flex:1 1 135px;min-width:0}
+.ka-diagram-cell span{display:block;overflow-wrap:anywhere}
+@media(max-width:520px){.ka-diagram-cell{flex-basis:100%}.ka-step-controls button{flex:1 1 120px}.ka-step-controls [role=status]{flex-basis:100%}}
+/* END DESIGN R2.1 CSS */

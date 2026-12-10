@@ -62,6 +62,22 @@ class BrowserAcceptance(unittest.TestCase):
         form.locator('button[type=submit]').click()
         expect(self.page.locator("#extraLesson")).to_be_visible()
 
+    def test_design_visual_memory_and_recall_mobile(self):
+        self.page.set_viewport_size({"width": 320, "height": 760})
+        self.answer("/learn/ef/96?lang=en", "few")
+        expect(self.page.locator("#lessonPath [aria-current=step]")).to_contain_text("2")
+        self.page.locator("#memoryAnchor summary").focus()
+        self.page.keyboard.press("Enter")
+        expect(self.page.locator("#memoryDiagram .ka-diagram-cell")).to_have_count(2)
+        expect(self.page.locator("#memoryDiagram")).to_be_visible()
+        self.page.locator("#activeRecall summary").click()
+        expect(self.page.locator("#memoryAnchor")).not_to_have_attribute("open", "")
+        self.page.locator("#recallDraft").fill("Countable nouns take a few.")
+        self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 320)
+        self.page.locator("#memoryAnchor summary").click()
+        expect(self.page.locator("#activeRecall")).not_to_have_attribute("open", "")
+        expect(self.page.locator("#memoryDiagram")).to_be_visible()
+
     def test_ux_progressive_solution_and_context_lab(self):
         self.answer("/learn/fm/1?lang=en", "0")
         expect(self.page.locator("#submittedAnswer")).to_have_text("0")
