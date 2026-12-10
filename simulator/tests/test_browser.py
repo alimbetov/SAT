@@ -169,11 +169,14 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#options button")).to_have_count(4)
         self.page.locator("#options button").first.click()
         self.page.locator("#check").click()
-        expect(self.page.locator("#explanation")).to_contain_text("English — перевод пока не готов")
+        expect(self.page.locator("#explanation")).to_contain_text("3 көбейткішін екі қосылғышқа да таратамыз")
         self.change_bank("de", "D1-EN-")
         expect(self.page.locator("#options button")).to_have_count(4)
         self.change_bank("mm", "PV2-MIX-ALG-01")
         expect(self.page.locator("#options button")).to_have_count(4)
+        self.page.locator("#options button").first.click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#explanation")).to_contain_text("English — перевод пока не готов")
 
     def test_all_historical_banks_and_cs_extra(self):
         self.select_hero("Iron Man")
