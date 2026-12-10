@@ -95,7 +95,17 @@
             "kk": "3/4 бөлшегінің алымы мен бөлімін 2-ге көбейтіп, бөлімін 8 ет. Содан кейін алымдарды қос.",
             "en": "Rewrite 3/4 with denominator 8 by multiplying numerator and denominator by 2. Then add the numerators."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Сначала одинаковый размер долей, потом счёт долей.",
+          "kk": "Алдымен бөліктердің өлшемін теңестір, содан кейін санын қос.",
+          "en": "Match part sizes first, then count the parts."
+        },
+        "recall_prompt": {
+          "ru": "Почему при сложении дробей нельзя складывать знаменатели?",
+          "kk": "Бөлшектерді қосқанда бөлімдерді неге қосуға болмайды?",
+          "en": "Why must denominators not be added when adding fractions?"
+        }
       }
     },
     {
@@ -190,7 +200,17 @@
             "kk": "Бірінші бөлшектің алымы мен бөлімін 2-ге, екіншісін 3-ке көбейт. Тек алымдарды азайт.",
             "en": "Multiply both terms of the first fraction by 2 and of the second by 3. Subtract only numerators."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Одинаковые доли: вычитай количество, не размер.",
+          "kk": "Бірдей бөліктер: өлшемін емес, санын азайт.",
+          "en": "Same-sized parts: subtract the count, not the size."
+        },
+        "recall_prompt": {
+          "ru": "Как найти общий знаменатель для 1/6 и 1/4?",
+          "kk": "1/6 және 1/4 үшін ортақ бөлімді қалай табасың?",
+          "en": "How would you find a common denominator for 1/6 and 1/4?"
+        }
       }
     },
     {
@@ -285,7 +305,17 @@
             "kk": "9 бен 3-ті 3-ке, 2 мен 10-ды 2-ге қысқарт. Қалған алымдар мен бөлімдерді көбейт.",
             "en": "Cancel 9 and 3 by 3, and 2 and 10 by 2. Then multiply remaining numerators and denominators."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Умножение дробей: верх на верх, низ на низ; сократи.",
+          "kk": "Бөлшектерді көбейту: алымды алымға, бөлімді бөлімге көбейт; қысқарт.",
+          "en": "Fraction multiplication: top times top, bottom times bottom; simplify."
+        },
+        "recall_prompt": {
+          "ru": "Как сократить перекрёстные множители до умножения?",
+          "kk": "Көбейтуден бұрын айқас көбейткіштерді қалай қысқартуға болады?",
+          "en": "How can you cancel common factors across fractions before multiplying?"
+        }
       }
     },
     {
@@ -380,7 +410,17 @@
             "kk": "3/5-ті өзгертпей, 9/10-ға бөлуді 10/9-ға көбейтумен алмастыр. Ортақ көбейткіштерді қысқарт.",
             "en": "Keep 3/5 unchanged and replace division by 9/10 with multiplication by 10/9. Cancel common factors."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Деление на дробь: переверни только делитель и умножь.",
+          "kk": "Бөлшекке бөлу: тек бөлгішті кері айналдырып, көбейт.",
+          "en": "Divide by a fraction: invert only the divisor, then multiply."
+        },
+        "recall_prompt": {
+          "ru": "Почему деление на 1/2 удваивает число?",
+          "kk": "1/2-ге бөлу санды неге екі еселейді?",
+          "en": "Why does dividing by 1/2 double a number?"
+        }
       }
     },
     {
@@ -475,7 +515,17 @@
             "kk": "24-ті 8-ге бөлудің нәтижесін 5-ке көбейт. Бұл бес бірдей бөлік.",
             "en": "Multiply the result of 24 divided by 8 by 5. This counts five equal parts."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Дробь от числа: раздели целое на равные части, возьми нужное количество.",
+          "kk": "Санның бөлшегі: бүтінді тең бөліктерге бөл де, керекті санын ал.",
+          "en": "Fraction of a quantity: split into equal parts, take the required number."
+        },
+        "recall_prompt": {
+          "ru": "Как найти 3/7 от 35 двумя действиями?",
+          "kk": "35 санының 3/7 бөлігін екі амалмен қалай табасың?",
+          "en": "How can you find 3/7 of 35 in two operations?"
+        }
       }
     },
     {
@@ -570,7 +620,17 @@
             "kk": "Жүздіктерді, ондықтарды, бүтіндерді қос; қажет болса разрядты тасымалда.",
             "en": "Add hundredths, tenths and units, carrying as needed."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Запятые в один столбец: единицы под единицами, сотые под сотыми.",
+          "kk": "Үтірлерді бір бағанға қой: бірліктер бірліктермен, жүздіктер жүздіктермен сәйкес болсын.",
+          "en": "Line up decimal points: ones under ones, hundredths under hundredths."
+        },
+        "recall_prompt": {
+          "ru": "Зачем можно дописать ноль справа к 2.5 перед сложением с 0.08?",
+          "kk": "2.5 пен 0.08-ді қосарда 2.5 санының соңына нөлді неге қосуға болады?",
+          "en": "Why can you write 2.5 as 2.50 before adding 0.08?"
+        }
       }
     },
     {
@@ -665,7 +725,17 @@
             "kk": "Екі көбейткіште үтірден кейін барлығы үш цифр. Үтірді үш орынға қайтар.",
             "en": "There are three decimal places in total. Restore three decimal places."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Умножь как целые, затем верни суммарное число десятичных знаков.",
+          "kk": "Бүтін сандарша көбейт, кейін үтірден кейінгі цифрлардың жалпы санын қайтар.",
+          "en": "Multiply as integers, then restore the total number of decimal places."
+        },
+        "recall_prompt": {
+          "ru": "Сколько десятичных знаков нужно в несокращённом произведении 0.12 × 0.3? Почему?",
+          "kk": "0.12 × 0.3 көбейтіндісінде үтірден кейін неше цифр болуы керек? Неге?",
+          "en": "How many decimal places are needed before trimming zeros in 0.12 × 0.3, and why?"
+        }
       }
     },
     {
@@ -760,7 +830,17 @@
             "ru": "Запиши деление с целыми числами и вычисли 72 ÷ 6.",
             "kk": "Бөлуді бүтін сандармен жазып, 72 ÷ 6 мәнін есепте."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Сдвигай запятую в обоих числах одинаково, пока делитель не станет целым.",
+          "kk": "Бөлгіш бүтін болғанша екі санда да үтірді бірдей жылжыт.",
+          "en": "Move both decimal points equally until the divisor is an integer."
+        },
+        "recall_prompt": {
+          "ru": "Почему 4.2 ÷ 0.7 = 42 ÷ 7?",
+          "kk": "4.2 ÷ 0.7 неге 42 ÷ 7-ге тең?",
+          "en": "Why is 4.2 ÷ 0.7 equal to 42 ÷ 7?"
+        }
       }
     },
     {
@@ -855,7 +935,17 @@
             "kk": "−7-ден бастап, 12 қадам оңға, кейін 9 қадам солға жүр.",
             "en": "Start at −7, move 12 right, then 9 left."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "На числовой прямой плюс ведёт вправо, минус — влево.",
+          "kk": "Сан түзуінде оң қосылғыш оңға, теріс қосылғыш солға жылжытады.",
+          "en": "On a number line, positive addends move right and negative addends move left."
+        },
+        "recall_prompt": {
+          "ru": "Опиши перемещения для выражения −3 + 8 − 6.",
+          "kk": "−3 + 8 − 6 өрнегі үшін сан түзуіндегі қозғалыстарды сипатта.",
+          "en": "Describe the number-line movements for −3 + 8 − 6."
+        }
       }
     },
     {
@@ -950,7 +1040,17 @@
             "kk": "Екі теріс санды көбейт; көбейтінді оң болады.",
             "en": "Multiply two negative numbers; their product is positive."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Два минуса при умножении дают плюс; разные знаки — минус.",
+          "kk": "Көбейтуде екі теріс таңба оң нәтиже береді, әртүрлі таңбалар теріс нәтиже береді.",
+          "en": "Two negative factors give positive; unlike signs give negative."
+        },
+        "recall_prompt": {
+          "ru": "Определи знак произведения (−5)(2−9), не вычисляя величину.",
+          "kk": "(−5)(2−9) көбейтіндісінің мәнін есептемей, таңбасын анықта.",
+          "en": "Determine the sign of (−5)(2−9) without finding its magnitude."
+        }
       }
     },
     {
