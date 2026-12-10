@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(869,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(869,transfers);
+            assertEquals(883,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(883,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -311,6 +311,15 @@ class ExtraLessonTest {
             int n=121+i;assertTrue(bank.checkTransfer("dp",n,lang,keys.get(i)).orElseThrow().correct(),"dp/"+n);
             assertFalse(bank.checkTransfer("dp",n,lang,"wrong answer").orElseThrow().correct());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("dp",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void readingWritingInformationAndIdeas(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.Map.ofEntries(java.util.Map.entry(2,"A"),java.util.Map.entry(3,"B"),java.util.Map.entry(4,"B"),java.util.Map.entry(5,"A"),java.util.Map.entry(6,"B"),java.util.Map.entry(7,"A"),java.util.Map.entry(8,"A"),java.util.Map.entry(9,"B"),java.util.Map.entry(11,"A"),java.util.Map.entry(12,"A"),java.util.Map.entry(13,"A"),java.util.Map.entry(14,"B"),java.util.Map.entry(15,"A"),java.util.Map.entry(16,"B"));
+        for(String lang:new String[]{"ru","kk","en"})for(int n=1;n<=16;n++){
+            assertEquals(4,bank.extra("rw",n,lang).orElseThrow().options().size());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("rw",n,lang,h).orElseThrow().isBlank(),"rw/"+n);
+            if(keys.containsKey(n)){assertTrue(bank.checkTransfer("rw",n,lang,keys.get(n)).orElseThrow().correct(),"rw/"+n);assertFalse(bank.checkTransfer("rw",n,lang,keys.get(n).equals("A")?"B":"A").orElseThrow().correct());}
         }
     }
     @Test void transferUsesSeparateAnswer(){

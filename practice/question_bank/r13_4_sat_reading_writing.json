@@ -109,7 +109,24 @@
             "kk": "Керісінше, асфальт алынғаннан кейін оқушылар математикада өсімдік өсуін өлшеді.",
             "en": "Students measured plant growth in mathematics after asphalt was replaced."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "ru": "Отметь первоначальное ожидание учителей.",
+            "kk": "Мұғалімдердің бастапқы күтілімін белгіле.",
+            "en": "Identify the teachers' initial expectation."
+          },
+          {
+            "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+            "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+            "en": "A main idea integrates key details without adding unsupported claims."
+          },
+          {
+            "ru": "Сгруппируй примеры после However по школьным предметам.",
+            "kk": "However-ден кейінгі мысалдарды пәндер бойынша топта.",
+            "en": "Group the examples after However by subject."
+          }
+        ]
       }
     },
     {
@@ -132,6 +149,104 @@
         "en": "The display exposes stages of artistic production.",
         "ru": "Экспозиция раскрывает этапы творческого процесса.",
         "kk": "Көрме шығармашылық үдерістің кезеңдерін ашады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+          "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+          "en": "A main idea integrates key details without adding unsupported claims."
+        },
+        "hint": {
+          "ru": "Сравни незавершённые и готовые скульптуры.",
+          "kk": "Аяқталмаған және дайын мүсіндерді салыстыр.",
+          "en": "Compare unfinished and completed sculptures."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни незавершённые и готовые скульптуры.",
+            "kk": "Аяқталмаған және дайын мүсіндерді салыстыр.",
+            "en": "Compare unfinished and completed sculptures."
+          },
+          {
+            "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+            "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+            "en": "A main idea integrates key details without adding unsupported claims."
+          },
+          {
+            "ru": "Найди, что посетители видят только благодаря незавершённым работам: следы инструментов и изменения.",
+            "kk": "Аяқталмаған жұмыстар арқылы көрінетін белгілерді тап: құрал іздері мен өзгерістер.",
+            "en": "Identify what unfinished works make visible: tool marks and revisions."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни незавершённые и готовые скульптуры.",
+            "kk": "Аяқталмаған және дайын мүсіндерді салыстыр.",
+            "en": "Compare unfinished and completed sculptures."
+          },
+          {
+            "ru": "Найди, что посетители видят только благодаря незавершённым работам: следы инструментов и изменения.",
+            "kk": "Аяқталмаған жұмыстар арқылы көрінетін белгілерді тап: құрал іздері мен өзгерістер.",
+            "en": "Identify what unfinished works make visible: tool marks and revisions."
+          },
+          {
+            "ru": "Следы инструментов показывают решения художника; кураторы хотят сделать процесс видимым.",
+            "kk": "Құрал іздері суретшінің шешімдерін көрсетеді; кураторлар үдерісті ашқысы келеді.",
+            "en": "Tool marks and revisions expose artistic decisions, the stated curatorial goal."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Displaying unfinished works can reveal the creative process.",
+          "kk": "Қорытындыны шартпен салыстыр: Displaying unfinished works can reveal the creative process.",
+          "en": "Check the conclusion against the passage: Displaying unfinished works can reveal the creative process."
+        },
+        "trap": {
+          "ru": "Цена не обсуждается.",
+          "kk": "Баға талқыланбайды.",
+          "en": "Value is not discussed."
+        },
+        "alternative": {
+          "ru": "Найди, что посетители видят только благодаря незавершённым работам: следы инструментов и изменения.",
+          "kk": "Аяқталмаған жұмыстар арқылы көрінетін белгілерді тап: құрал іздері мен өзгерістер.",
+          "en": "Identify what unfinished works make visible: tool marks and revisions."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A gallery shows composers' drafts beside final scores so visitors can see revisions. Main idea? A) Drafts reveal creative choices. B) Final scores are worthless. Ответь A или B.",
+            "kk": "A gallery shows composers' drafts beside final scores so visitors can see revisions. Main idea? A) Drafts reveal creative choices. B) Final scores are worthless. A не B деп жауап бер.",
+            "en": "A gallery shows composers' drafts beside final scores so visitors can see revisions. Main idea? A) Drafts reveal creative choices. B) Final scores are worthless. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Черновики раскрывают творческие решения, а не обесценивают итог.",
+            "kk": "Нобайлар шығармашылық шешімдерді ашады, дайын жұмысты құнсыз етпейді.",
+            "en": "Drafts reveal creative choices; the final works are not devalued."
+          }
+        },
+        "option_rationales": {
+          "Displaying unfinished works can reveal the creative process.": {
+            "ru": "Обобщает цель экспозиции.",
+            "kk": "Көрменің мақсатын біріктіреді.",
+            "en": "Captures the display's purpose."
+          },
+          "Unfinished sculptures are more valuable.": {
+            "ru": "Цена не обсуждается.",
+            "kk": "Баға талқыланбайды.",
+            "en": "Value is not discussed."
+          },
+          "Museums should remove completed art.": {
+            "ru": "Автор не предлагает убрать готовые работы.",
+            "kk": "Автор дайын жұмыстарды алып тастауды ұсынбайды.",
+            "en": "No removal is proposed."
+          },
+          "Visitors prefer modern tools.": {
+            "ru": "Предпочтения посетителей не указаны.",
+            "kk": "Келушілердің талғамы көрсетілмеген.",
+            "en": "Visitor preferences are not stated."
+          }
+        }
       }
     },
     {
@@ -154,6 +269,104 @@
         "en": "The middle condition was best for this species; generalization is limited.",
         "ru": "Умеренная тень оказалась оптимальной для изученных растений; обобщение ограничено.",
         "kk": "Орташа көлеңке зерттелген өсімдіктерге тиімді болды; қорытындыны жалпылау шектеулі."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+          "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+          "en": "A main idea integrates key details without adding unsupported claims."
+        },
+        "hint": {
+          "ru": "Отметь три условия освещения и ограничение в последнем предложении.",
+          "kk": "Жарықтың үш жағдайын және соңғы сөйлемдегі шектеуді белгіле.",
+          "en": "Identify the three light conditions and the final caveat."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Отметь три условия освещения и ограничение в последнем предложении.",
+            "kk": "Жарықтың үш жағдайын және соңғы сөйлемдегі шектеуді белгіле.",
+            "en": "Identify the three light conditions and the final caveat."
+          },
+          {
+            "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+            "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+            "en": "A main idea integrates key details without adding unsupported claims."
+          },
+          {
+            "ru": "Выбери вариант, который сохраняет одновременно результат опыта и ограничение применимости.",
+            "kk": "Тәжірибе нәтижесі мен қолдану шектеуін бірге сақтайтын нұсқаны таңда.",
+            "en": "Look for a choice preserving both the result and the limit on generalization."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Отметь три условия освещения и ограничение в последнем предложении.",
+            "kk": "Жарықтың үш жағдайын және соңғы сөйлемдегі шектеуді белгіле.",
+            "en": "Identify the three light conditions and the final caveat."
+          },
+          {
+            "ru": "Выбери вариант, который сохраняет одновременно результат опыта и ограничение применимости.",
+            "kk": "Тәжірибе нәтижесі мен қолдану шектеуін бірге сақтайтын нұсқаны таңда.",
+            "en": "Look for a choice preserving both the result and the limit on generalization."
+          },
+          {
+            "ru": "Умеренная тень дала наибольший рост одинаковых саженцев; другие виды не проверены.",
+            "kk": "Орташа көлеңкеде бірдей көшеттер ең жақсы өсті; басқа түрлер тексерілмеді.",
+            "en": "Moderate shade produced the most growth in identical seedlings; other species were not tested."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Moderate shade benefited the tested seedlings, but the result may not apply universally.",
+          "kk": "Қорытындыны шартпен салыстыр: Moderate shade benefited the tested seedlings, but the result may not apply universally.",
+          "en": "Check the conclusion against the passage: Moderate shade benefited the tested seedlings, but the result may not apply universally."
+        },
+        "trap": {
+          "ru": "Глубокая тень дала меньший рост; all необоснованно.",
+          "kk": "Қалың көлеңкеде өсім аз; all негізсіз.",
+          "en": "Deep shade performed worse; all is unsupported."
+        },
+        "alternative": {
+          "ru": "Выбери вариант, который сохраняет одновременно результат опыта и ограничение применимости.",
+          "kk": "Тәжірибе нәтижесі мен қолдану шектеуін бірге сақтайтын нұсқаны таңда.",
+          "en": "Look for a choice preserving both the result and the limit on generalization."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A test finds one bean variety grows best at 20°C; other varieties were not tested. Main idea? A) All beans require 20°C. B) 20°C worked best for the tested variety, with limited generalizability. Ответь A или B.",
+            "kk": "A test finds one bean variety grows best at 20°C; other varieties were not tested. Main idea? A) All beans require 20°C. B) 20°C worked best for the tested variety, with limited generalizability. A не B деп жауап бер.",
+            "en": "A test finds one bean variety grows best at 20°C; other varieties were not tested. Main idea? A) All beans require 20°C. B) 20°C worked best for the tested variety, with limited generalizability. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Нужно сохранить ограничение выборки.",
+            "kk": "Іріктеме шектеуін сақтау керек.",
+            "en": "Retain the sample limitation."
+          }
+        },
+        "option_rationales": {
+          "Moderate shade benefited the tested seedlings, but the result may not apply universally.": {
+            "ru": "Сохраняет результат и оговорку.",
+            "kk": "Нәтиже мен шектеуді сақтайды.",
+            "en": "Preserves the finding and caveat."
+          },
+          "All plants require deep shade.": {
+            "ru": "Глубокая тень дала меньший рост; all необоснованно.",
+            "kk": "Қалың көлеңкеде өсім аз; all негізсіз.",
+            "en": "Deep shade performed worse; all is unsupported."
+          },
+          "Sunlight always reduces growth.": {
+            "ru": "Полное солнце хуже умеренной тени только в этом опыте.",
+            "kk": "Толық күн осы тәжірибеде ғана орташа көлеңкеден нашар.",
+            "en": "Full sun did worse only in this comparison."
+          },
+          "The study compared different species.": {
+            "ru": "Саженцы были одинаковыми, не разных видов.",
+            "kk": "Көшеттер әртүрлі емес, бірдей болды.",
+            "en": "The seedlings were identical, not different species."
+          }
+        }
       }
     },
     {
@@ -176,6 +389,104 @@
         "en": "Interviews supply information absent from documents.",
         "ru": "Устные рассказы дополняют документы социальным контекстом.",
         "kk": "Ауызша тарих жазба деректерді әлеуметтік мәнмәтінмен толықтырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+          "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+          "en": "A main idea integrates key details without adding unsupported claims."
+        },
+        "hint": {
+          "ru": "Whereas противопоставляет два типа исторической информации.",
+          "kk": "Whereas тарихи ақпараттың екі түрін салыстырады.",
+          "en": "Whereas contrasts two kinds of historical information."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Whereas противопоставляет два типа исторической информации.",
+            "kk": "Whereas тарихи ақпараттың екі түрін салыстырады.",
+            "en": "Whereas contrasts two kinds of historical information."
+          },
+          {
+            "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+            "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+            "en": "A main idea integrates key details without adding unsupported claims."
+          },
+          {
+            "ru": "Составь две колонки: документы — даты и границы; интервью — причины и отношения.",
+            "kk": "Екі баған құр: құжаттар — күндер мен шекаралар; сұхбат — себептер мен қатынастар.",
+            "en": "Make two columns: records give dates and boundaries; interviews give reasons and relationships."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Whereas противопоставляет два типа исторической информации.",
+            "kk": "Whereas тарихи ақпараттың екі түрін салыстырады.",
+            "en": "Whereas contrasts two kinds of historical information."
+          },
+          {
+            "ru": "Составь две колонки: документы — даты и границы; интервью — причины и отношения.",
+            "kk": "Екі баған құр: құжаттар — күндер мен шекаралар; сұхбат — себептер мен қатынастар.",
+            "en": "Make two columns: records give dates and boundaries; interviews give reasons and relationships."
+          },
+          {
+            "ru": "Интервью добавляют социальный контекст, которого нет в документах; источники дополняют друг друга.",
+            "kk": "Сұхбат құжаттарда жоқ әлеуметтік мәнмәтінді қосады; дереккөздер бірін-бірі толықтырады.",
+            "en": "Interviews add social context absent from records; the sources complement each other."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Oral histories complement written records by providing social context.",
+          "kk": "Қорытындыны шартпен салыстыр: Oral histories complement written records by providing social context.",
+          "en": "Check the conclusion against the passage: Oral histories complement written records by providing social context."
+        },
+        "trap": {
+          "ru": "Yet показывает, что интервью продолжились.",
+          "kk": "Yet сұхбаттардың жалғасқанын көрсетеді.",
+          "en": "Yet indicates interviews continued."
+        },
+        "alternative": {
+          "ru": "Составь две колонки: документы — даты и границы; интервью — причины и отношения.",
+          "kk": "Екі баған құр: құжаттар — күндер мен шекаралар; сұхбат — себептер мен қатынастар.",
+          "en": "Make two columns: records give dates and boundaries; interviews give reasons and relationships."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Maps show where settlements existed; letters explain why residents moved. Main idea? A) Maps are false. B) Letters and maps provide complementary evidence. Ответь A или B.",
+            "kk": "Maps show where settlements existed; letters explain why residents moved. Main idea? A) Maps are false. B) Letters and maps provide complementary evidence. A не B деп жауап бер.",
+            "en": "Maps show where settlements existed; letters explain why residents moved. Main idea? A) Maps are false. B) Letters and maps provide complementary evidence. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Разные источники отвечают на разные вопросы.",
+            "kk": "Әртүрлі дереккөздер әртүрлі сұрақтарға жауап береді.",
+            "en": "Different sources answer different questions."
+          }
+        },
+        "option_rationales": {
+          "Digital records make interviews unnecessary.": {
+            "ru": "Yet показывает, что интервью продолжились.",
+            "kk": "Yet сұхбаттардың жалғасқанын көрсетеді.",
+            "en": "Yet indicates interviews continued."
+          },
+          "Interviews are always more accurate than documents.": {
+            "ru": "Точность двух источников не сравнивается.",
+            "kk": "Екі дереккөздің дәлдігі салыстырылмайды.",
+            "en": "Accuracy is not compared."
+          },
+          "Oral histories complement written records by providing social context.": {
+            "ru": "Объединяет функции обоих источников.",
+            "kk": "Екі дереккөздің қызметін біріктіреді.",
+            "en": "Unifies both sources' functions."
+          },
+          "Property records are unreliable.": {
+            "ru": "Ненадёжность записей не утверждается.",
+            "kk": "Жазбалардың сенімсіздігі айтылмайды.",
+            "en": "Unreliability is not asserted."
+          }
+        }
       }
     },
     {
@@ -198,6 +509,104 @@
         "en": "Reconfiguration enables multiple uses.",
         "ru": "Перестановка мебели позволяет использовать помещение по-разному.",
         "kk": "Жиһазды қайта орналастыру кеңістікті әртүрлі мақсатта пайдалануға мүмкіндік береді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+          "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+          "en": "A main idea integrates key details without adding unsupported claims."
+        },
+        "hint": {
+          "ru": "Найди изменение и его результат: мебель перемещается, помещение остаётся прежним.",
+          "kk": "Өзгеріс пен нәтижені тап: жиһаз жылжиды, бөлме сол қалпында.",
+          "en": "Find the change and result: movable furniture, same room."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди изменение и его результат: мебель перемещается, помещение остаётся прежним.",
+            "kk": "Өзгеріс пен нәтижені тап: жиһаз жылжиды, бөлме сол қалпында.",
+            "en": "Find the change and result: movable furniture, same room."
+          },
+          {
+            "ru": "Главная мысль объединяет ключевые детали без новых утверждений.",
+            "kk": "Негізгі ой маңызды деректерді жаңа тұжырым қоспай біріктіреді.",
+            "en": "A main idea integrates key details without adding unsupported claims."
+          },
+          {
+            "ru": "Сравни утреннее индивидуальное и дневное групповое использование.",
+            "kk": "Таңғы жеке және түстен кейінгі топтық қолдануды салыстыр.",
+            "en": "Compare morning individual study and afternoon group use."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Найди изменение и его результат: мебель перемещается, помещение остаётся прежним.",
+            "kk": "Өзгеріс пен нәтижені тап: жиһаз жылжиды, бөлме сол қалпында.",
+            "en": "Find the change and result: movable furniture, same room."
+          },
+          {
+            "ru": "Сравни утреннее индивидуальное и дневное групповое использование.",
+            "kk": "Таңғы жеке және түстен кейінгі топтық қолдануды салыстыр.",
+            "en": "Compare morning individual study and afternoon group use."
+          },
+          {
+            "ru": "Перестановка позволяет одному помещению выполнять несколько функций без строительства.",
+            "kk": "Қайта орналастыру бір бөлмеге құрылыссыз бірнеше қызмет атқаруға мүмкіндік береді.",
+            "en": "Rearrangement lets one room serve multiple functions without construction."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Flexible furniture made a single space more versatile.",
+          "kk": "Қорытындыны шартпен салыстыр: Flexible furniture made a single space more versatile.",
+          "en": "Check the conclusion against the passage: Flexible furniture made a single space more versatile."
+        },
+        "trap": {
+          "ru": "Новое здание как раз не потребовалось.",
+          "kk": "Жаңа ғимарат қажет болмады.",
+          "en": "No new building was needed."
+        },
+        "alternative": {
+          "ru": "Сравни утреннее индивидуальное и дневное групповое использование.",
+          "kk": "Таңғы жеке және түстен кейінгі топтық қолдануды салыстыр.",
+          "en": "Compare morning individual study and afternoon group use."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A hall uses folding partitions for lectures and small meetings. Main idea? A) Flexible partitions enable multiple uses. B) The hall is closed for lectures. Ответь A или B.",
+            "kk": "A hall uses folding partitions for lectures and small meetings. Main idea? A) Flexible partitions enable multiple uses. B) The hall is closed for lectures. A не B деп жауап бер.",
+            "en": "A hall uses folding partitions for lectures and small meetings. Main idea? A) Flexible partitions enable multiple uses. B) The hall is closed for lectures. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Перегородки меняют назначение одного пространства.",
+            "kk": "Қалқалар бір кеңістіктің қызметін өзгертеді.",
+            "en": "Partitions enable different uses of one space."
+          }
+        },
+        "option_rationales": {
+          "Flexible furniture made a single space more versatile.": {
+            "ru": "Передаёт общий результат.",
+            "kk": "Жалпы нәтижені береді.",
+            "en": "Captures the overall result."
+          },
+          "Group study requires a new building.": {
+            "ru": "Новое здание как раз не потребовалось.",
+            "kk": "Жаңа ғимарат қажет болмады.",
+            "en": "No new building was needed."
+          },
+          "Readers disliked individual study.": {
+            "ru": "Недовольство не упоминается.",
+            "kk": "Наразылық айтылмаған.",
+            "en": "No dissatisfaction is reported."
+          },
+          "Furniture reduced library opening hours.": {
+            "ru": "Часы работы не обсуждаются.",
+            "kk": "Жұмыс уақыты талқыланбайды.",
+            "en": "Opening hours are not discussed."
+          }
+        }
       }
     },
     {
@@ -220,6 +629,104 @@
         "en": "The quotation explicitly contrasts replacement with repair.",
         "ru": "Цитата прямо противопоставляет покупку нового предмета его восстановлению.",
         "kk": "Дәйексөз жаңа зат сатып алу мен ескісін қалпына келтіруді тікелей салыстырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+          "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+          "en": "Evidence must directly support each essential part of the claim."
+        },
+        "hint": {
+          "ru": "Тезис содержит сравнение ценности ремонта и замены.",
+          "kk": "Тезис жөндеу мен ауыстырудың құндылығын салыстырады.",
+          "en": "The claim compares the value of repair and replacement."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Тезис содержит сравнение ценности ремонта и замены.",
+            "kk": "Тезис жөндеу мен ауыстырудың құндылығын салыстырады.",
+            "en": "The claim compares the value of repair and replacement."
+          },
+          {
+            "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+            "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+            "en": "Evidence must directly support each essential part of the claim."
+          },
+          {
+            "ru": "Ищи цитату с двумя альтернативами и явным предпочтением, а не просто упоминанием часов.",
+            "kk": "Екі балама мен айқын таңдауы бар дәйексөзді ізде, сағатты ғана атағанын емес.",
+            "en": "Find a quotation with both alternatives and an explicit preference, not merely a clock reference."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Тезис содержит сравнение ценности ремонта и замены.",
+            "kk": "Тезис жөндеу мен ауыстырудың құндылығын салыстырады.",
+            "en": "The claim compares the value of repair and replacement."
+          },
+          {
+            "ru": "Ищи цитату с двумя альтернативами и явным предпочтением, а не просто упоминанием часов.",
+            "kk": "Екі балама мен айқын таңдауы бар дәйексөзді ізде, сағатты ғана атағанын емес.",
+            "en": "Find a quotation with both alternatives and an explicit preference, not merely a clock reference."
+          },
+          {
+            "ru": "Could have bought показывает возможность замены; mattered more показывает предпочтение восстановления.",
+            "kk": "Could have bought ауыстыру мүмкіндігін, mattered more қалпына келтіруді артық көруді көрсетеді.",
+            "en": "Could have bought establishes replacement as an option; mattered more establishes preference."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: I could have bought a new clock, but restoring this one mattered more to me.",
+          "kk": "Қорытындыны шартпен салыстыр: I could have bought a new clock, but restoring this one mattered more to me.",
+          "en": "Check the conclusion against the passage: I could have bought a new clock, but restoring this one mattered more to me."
+        },
+        "trap": {
+          "ru": "Только местоположение часов.",
+          "kk": "Сағаттың орны ғана.",
+          "en": "Only the clock's location."
+        },
+        "alternative": {
+          "ru": "Ищи цитату с двумя альтернативами и явным предпочтением, а не просто упоминанием часов.",
+          "kk": "Екі балама мен айқын таңдауы бар дәйексөзді ізде, сағатты ғана атағанын емес.",
+          "en": "Find a quotation with both alternatives and an explicit preference, not merely a clock reference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Claim: a narrator prefers reusing a bag to buying one. Evidence? A) The bag was blue. B) A new bag was available, but I chose to mend mine. Ответь A или B.",
+            "kk": "Claim: a narrator prefers reusing a bag to buying one. Evidence? A) The bag was blue. B) A new bag was available, but I chose to mend mine. A не B деп жауап бер.",
+            "en": "Claim: a narrator prefers reusing a bag to buying one. Evidence? A) The bag was blue. B) A new bag was available, but I chose to mend mine. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Вариант B содержит обе альтернативы и выбор.",
+            "kk": "B екі балама мен таңдауды қамтиды.",
+            "en": "B contains both alternatives and a choice."
+          }
+        },
+        "option_rationales": {
+          "The clock stood beside the window.": {
+            "ru": "Только местоположение часов.",
+            "kk": "Сағаттың орны ғана.",
+            "en": "Only the clock's location."
+          },
+          "I could have bought a new clock, but restoring this one mattered more to me.": {
+            "ru": "Прямое сравнение и предпочтение.",
+            "kk": "Тікелей салыстыру және таңдау.",
+            "en": "Direct comparison and preference."
+          },
+          "The window faced the garden.": {
+            "ru": "Сад не связан с тезисом.",
+            "kk": "Бақ тезиске қатысы жоқ.",
+            "en": "The garden is irrelevant."
+          },
+          "My grandfather owned several books.": {
+            "ru": "Книги не доказывают предпочтение ремонта.",
+            "kk": "Кітаптар жөндеуді артық көруді дәлелдемейді.",
+            "en": "Books do not establish a repair preference."
+          }
+        }
       }
     },
     {
@@ -242,6 +749,104 @@
         "en": "The assurance contrasts with private doubt.",
         "ru": "Внешняя уверенность противопоставлена внутреннему сомнению.",
         "kk": "Сыртқы сенімділік ішкі күмәнға қарама-қарсы қойылған."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+          "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+          "en": "Evidence must directly support each essential part of the claim."
+        },
+        "hint": {
+          "ru": "Тезис требует внешней уверенности и внутреннего сомнения одновременно.",
+          "kk": "Тезис сыртқы сенімділік пен ішкі күмәнді бірге талап етеді.",
+          "en": "The claim requires both outward confidence and private doubt."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Тезис требует внешней уверенности и внутреннего сомнения одновременно.",
+            "kk": "Тезис сыртқы сенімділік пен ішкі күмәнді бірге талап етеді.",
+            "en": "The claim requires both outward confidence and private doubt."
+          },
+          {
+            "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+            "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+            "en": "Evidence must directly support each essential part of the claim."
+          },
+          {
+            "ru": "Ищи противопоставление публичного поведения и личной мысли.",
+            "kk": "Көпшілік алдындағы әрекет пен жеке ойдың қарама-қайшылығын ізде.",
+            "en": "Look for a contrast between public behavior and private thought."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Тезис требует внешней уверенности и внутреннего сомнения одновременно.",
+            "kk": "Тезис сыртқы сенімділік пен ішкі күмәнді бірге талап етеді.",
+            "en": "The claim requires both outward confidence and private doubt."
+          },
+          {
+            "ru": "Ищи противопоставление публичного поведения и личной мысли.",
+            "kk": "Көпшілік алдындағы әрекет пен жеке ойдың қарама-қайшылығын ізде.",
+            "en": "Look for a contrast between public behavior and private thought."
+          },
+          {
+            "ru": "Assured the group описывает внешнюю уверенность; privately doubted — внутреннее сомнение.",
+            "kk": "Assured the group сыртқы сенімділікті, privately doubted ішкі күмәнді сипаттайды.",
+            "en": "Assured the group establishes confidence; privately doubted establishes uncertainty."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: She assured the group that the path was correct, though privately she doubted the map.",
+          "kk": "Қорытындыны шартпен салыстыр: She assured the group that the path was correct, though privately she doubted the map.",
+          "en": "Check the conclusion against the passage: She assured the group that the path was correct, though privately she doubted the map."
+        },
+        "trap": {
+          "ru": "Количество блокнотов ничего не говорит о сомнении.",
+          "kk": "Дәптер саны күмәнді көрсетпейді.",
+          "en": "Notebook count says nothing about doubt."
+        },
+        "alternative": {
+          "ru": "Ищи противопоставление публичного поведения и личной мысли.",
+          "kk": "Көпшілік алдындағы әрекет пен жеке ойдың қарама-қайшылығын ізде.",
+          "en": "Look for a contrast between public behavior and private thought."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Claim: a speaker appeared calm but felt nervous. Evidence? A) She smiled at the audience while privately fearing a mistake. B) She wore a jacket. Ответь A или B.",
+            "kk": "Claim: a speaker appeared calm but felt nervous. Evidence? A) She smiled at the audience while privately fearing a mistake. B) She wore a jacket. A не B деп жауап бер.",
+            "en": "Claim: a speaker appeared calm but felt nervous. Evidence? A) She smiled at the audience while privately fearing a mistake. B) She wore a jacket. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Улыбка и личный страх подтверждают обе стороны.",
+            "kk": "Күлкі мен жеке қорқыныш екі бөлікті растайды.",
+            "en": "The smile and private fear support both parts."
+          }
+        },
+        "option_rationales": {
+          "She assured the group that the path was correct, though privately she doubted the map.": {
+            "ru": "Подтверждает обе части тезиса.",
+            "kk": "Тезистің екі бөлігін растайды.",
+            "en": "Supports both parts of the claim."
+          },
+          "She packed two notebooks.": {
+            "ru": "Количество блокнотов ничего не говорит о сомнении.",
+            "kk": "Дәптер саны күмәнді көрсетпейді.",
+            "en": "Notebook count says nothing about doubt."
+          },
+          "Her companions carried water.": {
+            "ru": "Вода не связана с уверенностью.",
+            "kk": "Су сенімділікке қатысы жоқ.",
+            "en": "Water is unrelated to confidence."
+          },
+          "The mountains were visible at sunrise.": {
+            "ru": "Видимость гор не доказывает сомнение.",
+            "kk": "Таудың көрінуі күмәнді дәлелдемейді.",
+            "en": "Visible mountains do not establish doubt."
+          }
+        }
       }
     },
     {
@@ -264,6 +869,104 @@
         "en": "The evidence measures the target group and outcome.",
         "ru": "Данные относятся именно к целевой группе и участию.",
         "kk": "Дерек мақсатты топтың сабаққа қатысуын тікелей өлшейді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+          "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+          "en": "Evidence must directly support each essential part of the claim."
+        },
+        "hint": {
+          "ru": "Выдели целевую группу: ученики, которые редко говорят.",
+          "kk": "Мақсатты топты белгіле: сирек сөйлейтін оқушылар.",
+          "en": "Identify the target group: students who rarely speak."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Выдели целевую группу: ученики, которые редко говорят.",
+            "kk": "Мақсатты топты белгіле: сирек сөйлейтін оқушылар.",
+            "en": "Identify the target group: students who rarely speak."
+          },
+          {
+            "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+            "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+            "en": "Evidence must directly support each essential part of the claim."
+          },
+          {
+            "ru": "Нужны данные об участии именно этой группы до и после изменения.",
+            "kk": "Дәл осы топтың өзгеріске дейінгі және кейінгі қатысу деректері керек.",
+            "en": "Find before-and-after participation data for that specific group."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Выдели целевую группу: ученики, которые редко говорят.",
+            "kk": "Мақсатты топты белгіле: сирек сөйлейтін оқушылар.",
+            "en": "Identify the target group: students who rarely speak."
+          },
+          {
+            "ru": "Нужны данные об участии именно этой группы до и после изменения.",
+            "kk": "Дәл осы топтың өзгеріске дейінгі және кейінгі қатысу деректері керек.",
+            "en": "Find before-and-after participation data for that specific group."
+          },
+          {
+            "ru": "Previously quiet students contributed more comments directly measures the target outcome. Это поддержка тезиса, не строгая причинная гарантия.",
+            "kk": "Previously quiet students contributed more comments мақсатты нәтижені тікелей өлшейді. Бұл тезисті қолдайды, бірақ себептілікті толық дәлелдемейді.",
+            "en": "More comments from previously quiet students measure the target outcome, supporting but not proving causation."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Previously quiet students contributed more comments after the routine began than before.",
+          "kk": "Қорытындыны шартпен салыстыр: Previously quiet students contributed more comments after the routine began than before.",
+          "en": "Check the conclusion against the passage: Previously quiet students contributed more comments after the routine began than before."
+        },
+        "trap": {
+          "ru": "Покраска не измеряет участие.",
+          "kk": "Бояу қатысуды өлшемейді.",
+          "en": "Painting does not measure participation."
+        },
+        "alternative": {
+          "ru": "Нужны данные об участии именно этой группы до и после изменения.",
+          "kk": "Дәл осы топтың өзгеріске дейінгі және кейінгі қатысу деректері керек.",
+          "en": "Find before-and-after participation data for that specific group."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Claim: a reading routine helps reluctant readers. Evidence? A) Reluctant readers completed more pages after the routine. B) The room gained a poster. Ответь A или B.",
+            "kk": "Claim: a reading routine helps reluctant readers. Evidence? A) Reluctant readers completed more pages after the routine. B) The room gained a poster. A не B деп жауап бер.",
+            "en": "Claim: a reading routine helps reluctant readers. Evidence? A) Reluctant readers completed more pages after the routine. B) The room gained a poster. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Измерено чтение нужной группы, а не посторонняя деталь.",
+            "kk": "Қажетті топтың оқуы өлшенген, бөгде дерек емес.",
+            "en": "The target group's reading is measured, not an unrelated detail."
+          }
+        },
+        "option_rationales": {
+          "The classroom walls were repainted.": {
+            "ru": "Покраска не измеряет участие.",
+            "kk": "Бояу қатысуды өлшемейді.",
+            "en": "Painting does not measure participation."
+          },
+          "The most talkative students remained talkative.": {
+            "ru": "Активные ученики — не целевая группа.",
+            "kk": "Белсенді оқушылар мақсатты топ емес.",
+            "en": "Talkative students are not the target group."
+          },
+          "Previously quiet students contributed more comments after the routine began than before.": {
+            "ru": "Содержит нужную группу и изменение.",
+            "kk": "Қажетті топ пен өзгерісті қамтиды.",
+            "en": "Contains the relevant group and change."
+          },
+          "The teacher used the same textbook.": {
+            "ru": "Учебник не измеряет участие.",
+            "kk": "Оқулық қатысуды өлшемейді.",
+            "en": "Textbook choice does not measure participation."
+          }
+        }
       }
     },
     {
@@ -286,6 +989,104 @@
         "en": "The quotation states the poet's intended technique.",
         "ru": "Цитата прямо описывает выбранный художественный приём.",
         "kk": "Дәйексөз ақынның әдейі қолданатын көркемдік тәсілін сипаттайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+          "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+          "en": "Evidence must directly support each essential part of the claim."
+        },
+        "hint": {
+          "ru": "Тезис связывает обычные предметы, абстрактные идеи и намерение поэта.",
+          "kk": "Тезис күнделікті заттарды, дерексіз ойларды және ақын ниетін байланыстырады.",
+          "en": "The claim links ordinary objects, abstract ideas, and deliberate intention."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Тезис связывает обычные предметы, абстрактные идеи и намерение поэта.",
+            "kk": "Тезис күнделікті заттарды, дерексіз ойларды және ақын ниетін байланыстырады.",
+            "en": "The claim links ordinary objects, abstract ideas, and deliberate intention."
+          },
+          {
+            "ru": "Доказательство должно прямо поддерживать каждую существенную часть тезиса.",
+            "kk": "Дәлел тезистің әр маңызды бөлігін тікелей қолдауы керек.",
+            "en": "Evidence must directly support each essential part of the claim."
+          },
+          {
+            "ru": "Ищи высказывание, где предметы служат способом сделать идею понятной.",
+            "kk": "Заттар ойды түсінікті ету тәсілі болатын сөзді ізде.",
+            "en": "Find a statement where objects make an idea concrete."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Тезис связывает обычные предметы, абстрактные идеи и намерение поэта.",
+            "kk": "Тезис күнделікті заттарды, дерексіз ойларды және ақын ниетін байланыстырады.",
+            "en": "The claim links ordinary objects, abstract ideas, and deliberate intention."
+          },
+          {
+            "ru": "Ищи высказывание, где предметы служат способом сделать идею понятной.",
+            "kk": "Заттар ойды түсінікті ету тәсілі болатын сөзді ізде.",
+            "en": "Find a statement where objects make an idea concrete."
+          },
+          {
+            "ru": "Cups and doorways — конкретные предметы; absence and belonging — абстрактные идеи; I use показывает намерение.",
+            "kk": "Cups and doorways нақты заттар; absence and belonging дерексіз ұғымдар; I use ниетті білдіреді.",
+            "en": "Cups and doorways are concrete objects; absence and belonging are abstract ideas; I use signals intention."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: I use cups and doorways to make ideas such as absence and belonging tangible.",
+          "kk": "Қорытындыны шартпен салыстыр: I use cups and doorways to make ideas such as absence and belonging tangible.",
+          "en": "Check the conclusion against the passage: I use cups and doorways to make ideas such as absence and belonging tangible."
+        },
+        "trap": {
+          "ru": "Частота публикаций не раскрывает приём.",
+          "kk": "Жариялау жиілігі тәсілді ашпайды.",
+          "en": "Publication frequency does not reveal technique."
+        },
+        "alternative": {
+          "ru": "Ищи высказывание, где предметы служат способом сделать идею понятной.",
+          "kk": "Заттар ойды түсінікті ету тәсілі болатын сөзді ізде.",
+          "en": "Find a statement where objects make an idea concrete."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Claim: a poet uses household objects to express memory. Evidence? A) I bought a lamp. B) I use lamps to represent memories of home. Ответь A или B.",
+            "kk": "Claim: a poet uses household objects to express memory. Evidence? A) I bought a lamp. B) I use lamps to represent memories of home. A не B деп жауап бер.",
+            "en": "Claim: a poet uses household objects to express memory. Evidence? A) I bought a lamp. B) I use lamps to represent memories of home. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Лампа прямо связывается с абстрактным воспоминанием.",
+            "kk": "Шам дерексіз естелікпен тікелей байланысады.",
+            "en": "The lamp is explicitly linked to memory."
+          }
+        },
+        "option_rationales": {
+          "I publish a collection every few years.": {
+            "ru": "Частота публикаций не раскрывает приём.",
+            "kk": "Жариялау жиілігі тәсілді ашпайды.",
+            "en": "Publication frequency does not reveal technique."
+          },
+          "I sometimes write before breakfast.": {
+            "ru": "Время письма не связано с приёмом.",
+            "kk": "Жазу уақыты тәсілге қатысты емес.",
+            "en": "Writing time is unrelated to technique."
+          },
+          "I use cups and doorways to make ideas such as absence and belonging tangible.": {
+            "ru": "Содержит все три части тезиса.",
+            "kk": "Тезистің үш бөлігін де қамтиды.",
+            "en": "Contains all three claim components."
+          },
+          "My first notebook had a green cover.": {
+            "ru": "Цвет блокнота не связывает предмет с идеей.",
+            "kk": "Дәптер түсі затты оймен байланыстырмайды.",
+            "en": "Notebook color does not link an object to an idea."
+          }
+        }
       }
     },
     {
@@ -393,7 +1194,24 @@
             "kk": "Жоқ: тек A 30-ға артты; B-де 45, C-де 20.",
             "en": "No: only A gained 30; B gained 45 and C gained 20."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни значения до и после для каждого парка, а не итоговые числа.",
+            "kk": "Әр саябақтың бастапқы және соңғы мәндерін салыстыр, тек соңғы сандарды емес.",
+            "en": "Compare before and after within each park, not final totals."
+          },
+          {
+            "ru": "Сравнивай требуемую величину, учитывая единицы и знаменатель.",
+            "kk": "Өлшем бірлігі мен бөлімді ескеріп, сұралған шаманы салыстыр.",
+            "en": "Compare the requested measure, respecting units and denominators."
+          },
+          {
+            "ru": "Для Park A начни с 150−120; повтори для B и C.",
+            "kk": "Park A үшін 150−120-дан баста; B мен C үшін қайтала.",
+            "en": "Start with 150−120 for A; repeat for B and C."
+          }
+        ]
       }
     },
     {
@@ -416,6 +1234,104 @@
         "en": "The efficiencies are 50, 45, and 40 lumens per watt.",
         "ru": "Эффективность равна 50, 45 и 40 лм/Вт; максимальна Low.",
         "kk": "Тиімділік 50, 45 және 40 лм/Вт; ең жоғарысы Low."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сравнивай требуемую величину, учитывая единицы и знаменатель.",
+          "kk": "Өлшем бірлігі мен бөлімді ескеріп, сұралған шаманы салыстыр.",
+          "en": "Compare the requested measure, respecting units and denominators."
+        },
+        "hint": {
+          "ru": "Уточни, что эффективность — световой поток на единицу мощности, а не общий свет.",
+          "kk": "Тиімділік жалпы жарық емес, қуат бірлігіне шаққандағы жарық ағыны екенін анықта.",
+          "en": "Efficiency is light output per unit of power, not total light."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Уточни, что эффективность — световой поток на единицу мощности, а не общий свет.",
+            "kk": "Тиімділік жалпы жарық емес, қуат бірлігіне шаққандағы жарық ағыны екенін анықта.",
+            "en": "Efficiency is light output per unit of power, not total light."
+          },
+          {
+            "ru": "Сравнивай требуемую величину, учитывая единицы и знаменатель.",
+            "kk": "Өлшем бірлігі мен бөлімді ескеріп, сұралған шаманы салыстыр.",
+            "en": "Compare the requested measure, respecting units and denominators."
+          },
+          {
+            "ru": "Вычисли для каждого режима lumens ÷ watts и сравни в одинаковых единицах.",
+            "kk": "Әр режим үшін lumens ÷ watts есептеп, бірдей бірлікте салыстыр.",
+            "en": "Compute lumens ÷ watts for each setting and compare equal units."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Уточни, что эффективность — световой поток на единицу мощности, а не общий свет.",
+            "kk": "Тиімділік жалпы жарық емес, қуат бірлігіне шаққандағы жарық ағыны екенін анықта.",
+            "en": "Efficiency is light output per unit of power, not total light."
+          },
+          {
+            "ru": "Вычисли для каждого режима lumens ÷ watts и сравни в одинаковых единицах.",
+            "kk": "Әр режим үшін lumens ÷ watts есептеп, бірдей бірлікте салыстыр.",
+            "en": "Compute lumens ÷ watts for each setting and compare equal units."
+          },
+          {
+            "ru": "Low: 600/12=50; Medium: 900/20=45; High: 1200/30=40 лм/Вт. Максимум 50.",
+            "kk": "Low: 600/12=50; Medium: 900/20=45; High: 1200/30=40 лм/Вт. Ең үлкені 50.",
+            "en": "Low: 600/12=50; Medium: 900/20=45; High: 1200/30=40 lm/W. Maximum 50."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Low only",
+          "kk": "Қорытындыны шартпен салыстыр: Low only",
+          "en": "Check the conclusion against the passage: Low only"
+        },
+        "trap": {
+          "ru": "1200/30=40, не максимум.",
+          "kk": "1200/30=40, ең үлкені емес.",
+          "en": "1200/30=40, not the maximum."
+        },
+        "alternative": {
+          "ru": "Вычисли для каждого режима lumens ÷ watts и сравни в одинаковых единицах.",
+          "kk": "Әр режим үшін lumens ÷ watts есептеп, бірдей бірлікте салыстыр.",
+          "en": "Compute lumens ÷ watts for each setting and compare equal units."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Lamp A: 480 lumens, 8 W. Lamp B: 900 lumens, 20 W. Which is more efficient? A) A B) B Ответь A или B.",
+            "kk": "Lamp A: 480 lumens, 8 W. Lamp B: 900 lumens, 20 W. Which is more efficient? A) A B) B A не B деп жауап бер.",
+            "en": "Lamp A: 480 lumens, 8 W. Lamp B: 900 lumens, 20 W. Which is more efficient? A) A B) B Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "A: 480/8=60; B: 900/20=45 лм/Вт.",
+            "kk": "A: 480/8=60; B: 900/20=45 лм/Вт.",
+            "en": "A: 60; B: 45 lm/W."
+          }
+        },
+        "option_rationales": {
+          "High only": {
+            "ru": "1200/30=40, не максимум.",
+            "kk": "1200/30=40, ең үлкені емес.",
+            "en": "1200/30=40, not the maximum."
+          },
+          "Medium only": {
+            "ru": "900/20=45, меньше 50.",
+            "kk": "900/20=45, 50-ден аз.",
+            "en": "900/20=45, below 50."
+          },
+          "Low only": {
+            "ru": "600/12=50, больше 45 и 40.",
+            "kk": "600/12=50, 45 пен 40-тан үлкен.",
+            "en": "600/12=50, above 45 and 40."
+          },
+          "All three equally": {
+            "ru": "Три отношения различны.",
+            "kk": "Үш қатынас әртүрлі.",
+            "en": "The three ratios differ."
+          }
+        }
       }
     },
     {
@@ -438,6 +1354,104 @@
         "en": "The proportions are 25%, 50%, and 30%.",
         "ru": "Доли составляют 25%, 50% и 30%; максимум в феврале.",
         "kk": "Үлестер 25%, 50% және 30%; ең жоғарысы ақпанда."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сравнивай требуемую величину, учитывая единицы и знаменатель.",
+          "kk": "Өлшем бірлігі мен бөлімді ескеріп, сұралған шаманы салыстыр.",
+          "en": "Compare the requested measure, respecting units and denominators."
+        },
+        "hint": {
+          "ru": "В каждом месяце разное общее число писем; сравни долю переводов.",
+          "kk": "Әр айда хаттардың жалпы саны әртүрлі; аударма үлесін салыстыр.",
+          "en": "Monthly totals differ; compare the translated proportion."
+        },
+        "progressive_hints": [
+          {
+            "ru": "В каждом месяце разное общее число писем; сравни долю переводов.",
+            "kk": "Әр айда хаттардың жалпы саны әртүрлі; аударма үлесін салыстыр.",
+            "en": "Monthly totals differ; compare the translated proportion."
+          },
+          {
+            "ru": "Сравнивай требуемую величину, учитывая единицы и знаменатель.",
+            "kk": "Өлшем бірлігі мен бөлімді ескеріп, сұралған шаманы салыстыр.",
+            "en": "Compare the requested measure, respecting units and denominators."
+          },
+          {
+            "ru": "Раздели переведённые письма на все письма соответствующего месяца.",
+            "kk": "Аударылған хаттарды сол айдағы барлық хаттарға бөл.",
+            "en": "Divide translated letters by the total for that same month."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "В каждом месяце разное общее число писем; сравни долю переводов.",
+            "kk": "Әр айда хаттардың жалпы саны әртүрлі; аударма үлесін салыстыр.",
+            "en": "Monthly totals differ; compare the translated proportion."
+          },
+          {
+            "ru": "Раздели переведённые письма на все письма соответствующего месяца.",
+            "kk": "Аударылған хаттарды сол айдағы барлық хаттарға бөл.",
+            "en": "Divide translated letters by the total for that same month."
+          },
+          {
+            "ru": "January 20/80=25%; February 60/120=50%; March 30/100=30%. Сравни проценты.",
+            "kk": "January 20/80=25%; February 60/120=50%; March 30/100=30%. Пайыздарды салыстыр.",
+            "en": "January 25%; February 50%; March 30%. Compare proportions."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: February",
+          "kk": "Қорытындыны шартпен салыстыр: February",
+          "en": "Check the conclusion against the passage: February"
+        },
+        "trap": {
+          "ru": "25% меньше 50%.",
+          "kk": "25% 50%-дан аз.",
+          "en": "25% is below 50%."
+        },
+        "alternative": {
+          "ru": "Раздели переведённые письма на все письма соответствующего месяца.",
+          "kk": "Аударылған хаттарды сол айдағы барлық хаттарға бөл.",
+          "en": "Divide translated letters by the total for that same month."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A translated 12 of 20 letters; B translated 25 of 50. Which has the larger proportion? A) A B) B Ответь A или B.",
+            "kk": "A translated 12 of 20 letters; B translated 25 of 50. Which has the larger proportion? A) A B) B A не B деп жауап бер.",
+            "en": "A translated 12 of 20 letters; B translated 25 of 50. Which has the larger proportion? A) A B) B Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "12/20=60%, 25/50=50%; сравниваем доли, не количество.",
+            "kk": "12/20=60%, 25/50=50%; сан емес, үлес салыстырылады.",
+            "en": "60% exceeds 50%, despite a smaller count."
+          }
+        },
+        "option_rationales": {
+          "February": {
+            "ru": "50% — наибольшая доля.",
+            "kk": "50% — ең үлкен үлес.",
+            "en": "50% is the highest share."
+          },
+          "January": {
+            "ru": "25% меньше 50%.",
+            "kk": "25% 50%-дан аз.",
+            "en": "25% is below 50%."
+          },
+          "March": {
+            "ru": "30% меньше 50%.",
+            "kk": "30% 50%-дан аз.",
+            "en": "30% is below 50%."
+          },
+          "All months had the same proportion.": {
+            "ru": "25%, 50% и 30% не равны.",
+            "kk": "25%, 50% және 30% тең емес.",
+            "en": "The proportions differ."
+          }
+        }
       }
     },
     {
@@ -460,6 +1474,104 @@
         "en": "Relative performance depends on humidity.",
         "ru": "Сравнительная эффективность зависит от влажности.",
         "kk": "Салыстырмалы тиімділік ылғалдылыққа тәуелді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+          "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+          "en": "An inference must follow from the passage; do not turn possibility into established fact."
+        },
+        "hint": {
+          "ru": "Найди условие, при котором меняется сравнительная эффективность материалов.",
+          "kk": "Материалдардың салыстырмалы тиімділігі өзгеретін жағдайды тап.",
+          "en": "Identify the condition that changes relative performance."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди условие, при котором меняется сравнительная эффективность материалов.",
+            "kk": "Материалдардың салыстырмалы тиімділігі өзгеретін жағдайды тап.",
+            "en": "Identify the condition that changes relative performance."
+          },
+          {
+            "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+            "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+            "en": "An inference must follow from the passage; do not turn possibility into established fact."
+          },
+          {
+            "ru": "Сопоставь сухой климат с X, влажный с Y; что должен учитывать подрядчик?",
+            "kk": "Құрғақ климатты X-пен, ылғалдыны Y-пен салыстыр; мердігер нені ескеруі керек?",
+            "en": "Map dry to X and humid to Y; what should the contractor consider?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Найди условие, при котором меняется сравнительная эффективность материалов.",
+            "kk": "Материалдардың салыстырмалы тиімділігі өзгеретін жағдайды тап.",
+            "en": "Identify the condition that changes relative performance."
+          },
+          {
+            "ru": "Сопоставь сухой климат с X, влажный с Y; что должен учитывать подрядчик?",
+            "kk": "Құрғақ климатты X-пен, ылғалдыны Y-пен салыстыр; мердігер нені ескеруі керек?",
+            "en": "Map dry to X and humid to Y; what should the contractor consider?"
+          },
+          {
+            "ru": "Победитель меняется при изменении влажности; выбор не универсален.",
+            "kk": "Ылғалдылық өзгергенде тиімді материал өзгереді; таңдау әмбебап емес.",
+            "en": "The better material changes with humidity, so no universal choice follows."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Climate should be considered when choosing between the materials.",
+          "kk": "Қорытындыны шартпен салыстыр: Climate should be considered when choosing between the materials.",
+          "en": "Check the conclusion against the passage: Climate should be considered when choosing between the materials."
+        },
+        "trap": {
+          "ru": "X проигрывает Y во влажности.",
+          "kk": "X ылғалда Y-ден нашар.",
+          "en": "X loses to Y in humid conditions."
+        },
+        "alternative": {
+          "ru": "Сопоставь сухой климат с X, влажный с Y; что должен учитывать подрядчик?",
+          "kk": "Құрғақ климатты X-пен, ылғалдыны Y-пен салыстыр; мердігер нені ескеруі керек?",
+          "en": "Map dry to X and humid to Y; what should the contractor consider?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Plant A thrives in dry soil; B thrives in wet soil. Inference? A) Soil moisture matters when choosing. B) A is always best. Ответь A или B.",
+            "kk": "Plant A thrives in dry soil; B thrives in wet soil. Inference? A) Soil moisture matters when choosing. B) A is always best. A не B деп жауап бер.",
+            "en": "Plant A thrives in dry soil; B thrives in wet soil. Inference? A) Soil moisture matters when choosing. B) A is always best. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Результат зависит от условий почвы.",
+            "kk": "Нәтиже топырақ жағдайына тәуелді.",
+            "en": "The result depends on soil conditions."
+          }
+        },
+        "option_rationales": {
+          "X is best everywhere.": {
+            "ru": "X проигрывает Y во влажности.",
+            "kk": "X ылғалда Y-ден нашар.",
+            "en": "X loses to Y in humid conditions."
+          },
+          "Humidity is irrelevant.": {
+            "ru": "Влажность меняет результат.",
+            "kk": "Ылғалдылық нәтижені өзгертеді.",
+            "en": "Humidity changes the result."
+          },
+          "Climate should be considered when choosing between the materials.": {
+            "ru": "Учитывает зависимость от условий.",
+            "kk": "Жағдайға тәуелділікті ескереді.",
+            "en": "Reflects the dependence on conditions."
+          },
+          "Neither material provides insulation.": {
+            "ru": "Оба материала сравнивались как изоляторы; неэффективность не доказана.",
+            "kk": "Екі материал оқшаулағыш ретінде салыстырылған; тиімсіздігі дәлелденбеген.",
+            "en": "Both were compared as insulation; ineffectiveness is not established."
+          }
+        }
       }
     },
     {
@@ -482,6 +1594,104 @@
         "en": "Different perspectives can explain divergent observations.",
         "ru": "Разные позиции авторов могут объяснять различия в описаниях.",
         "kk": "Авторлардың әртүрлі рөлдері сипаттамалардағы айырманы түсіндіруі мүмкін."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+          "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+          "en": "An inference must follow from the passage; do not turn possibility into established fact."
+        },
+        "hint": {
+          "ru": "Авторы описали одно событие, но находились в разных ролях.",
+          "kk": "Авторлар бір оқиғаны сипаттаған, бірақ рөлдері әртүрлі.",
+          "en": "The authors describe one event from different roles."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Авторы описали одно событие, но находились в разных ролях.",
+            "kk": "Авторлар бір оқиғаны сипаттаған, бірақ рөлдері әртүрлі.",
+            "en": "The authors describe one event from different roles."
+          },
+          {
+            "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+            "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+            "en": "An inference must follow from the passage; do not turn possibility into established fact."
+          },
+          {
+            "ru": "Подумай, какие детали организатор мог знать, а поздний посетитель — пропустить.",
+            "kk": "Ұйымдастырушы біліп, кеш келген қонақ өткізіп алуы мүмкін деректерді ойла.",
+            "en": "Consider what an organizer could know that a late visitor might miss."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Авторы описали одно событие, но находились в разных ролях.",
+            "kk": "Авторлар бір оқиғаны сипаттаған, бірақ рөлдері әртүрлі.",
+            "en": "The authors describe one event from different roles."
+          },
+          {
+            "ru": "Подумай, какие детали организатор мог знать, а поздний посетитель — пропустить.",
+            "kk": "Ұйымдастырушы біліп, кеш келген қонақ өткізіп алуы мүмкін деректерді ойла.",
+            "en": "Consider what an organizer could know that a late visitor might miss."
+          },
+          {
+            "ru": "Разные роли дают разные наблюдения. Это возможное объяснение расхождений, не доказательство подделки.",
+            "kk": "Әртүрлі рөлдер әртүрлі бақылау береді. Бұл айырманың ықтимал түсіндірмесі, жалғандық дәлелі емес.",
+            "en": "Different roles yield different observations, a plausible explanation rather than proof of forgery."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: The authors' different roles may help explain their accounts.",
+          "kk": "Қорытындыны шартпен салыстыр: The authors' different roles may help explain their accounts.",
+          "en": "Check the conclusion against the passage: The authors' different roles may help explain their accounts."
+        },
+        "trap": {
+          "ru": "Подделка не подтверждена.",
+          "kk": "Жалғандық расталмаған.",
+          "en": "Forgery is unsupported."
+        },
+        "alternative": {
+          "ru": "Подумай, какие детали организатор мог знать, а поздний посетитель — пропустить.",
+          "kk": "Ұйымдастырушы біліп, кеш келген қонақ өткізіп алуы мүмкін деректерді ойла.",
+          "en": "Consider what an organizer could know that a late visitor might miss."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A chef and a diner describe a banquet differently. Inference? A) One must lie. B) Their roles may explain the difference. Ответь A или B.",
+            "kk": "A chef and a diner describe a banquet differently. Inference? A) One must lie. B) Their roles may explain the difference. A не B деп жауап бер.",
+            "en": "A chef and a diner describe a banquet differently. Inference? A) One must lie. B) Their roles may explain the difference. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Различие перспектив объясняет расхождение без обвинения.",
+            "kk": "Көзқарас айырмасы айыптаусыз алшақтықты түсіндіреді.",
+            "en": "Different perspectives may explain the discrepancy without accusing anyone."
+          }
+        },
+        "option_rationales": {
+          "The authors' different roles may help explain their accounts.": {
+            "ru": "Осторожный вывод согласуется с данными.",
+            "kk": "Сақ қорытынды дерекке сай.",
+            "en": "The cautious inference fits the evidence."
+          },
+          "One diary must be forged.": {
+            "ru": "Подделка не подтверждена.",
+            "kk": "Жалғандық расталмаған.",
+            "en": "Forgery is unsupported."
+          },
+          "The festival never occurred.": {
+            "ru": "Оба дневника описывают фестиваль; его отсутствие не следует.",
+            "kk": "Екі күнделік фестивальді сипаттайды; болмағаны шықпайды.",
+            "en": "Both describe the festival; nonoccurrence does not follow."
+          },
+          "Both authors had identical experiences.": {
+            "ru": "Роли и время прихода различались.",
+            "kk": "Рөлдері мен келу уақыты әртүрлі болды.",
+            "en": "Roles and arrival times differed."
+          }
+        }
       }
     },
     {
@@ -504,6 +1714,104 @@
         "en": "The pattern suggests notifications matter, without proving universal causation.",
         "ru": "Результат указывает на возможную роль уведомлений, но не доказывает универсальный эффект.",
         "kk": "Нәтиже хабарландырулардың ықтимал рөлін көрсетеді, бірақ әмбебап әсерді дәлелдемейді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+          "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+          "en": "An inference must follow from the passage; do not turn possibility into established fact."
+        },
+        "hint": {
+          "ru": "Сравни две группы пользователей по настройке уведомлений и результату.",
+          "kk": "Екі пайдаланушы тобын хабарландыру баптауы мен нәтиже бойынша салыстыр.",
+          "en": "Compare the groups by notification setting and outcome."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни две группы пользователей по настройке уведомлений и результату.",
+            "kk": "Екі пайдаланушы тобын хабарландыру баптауы мен нәтиже бойынша салыстыр.",
+            "en": "Compare the groups by notification setting and outcome."
+          },
+          {
+            "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+            "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+            "en": "An inference must follow from the passage; do not turn possibility into established fact."
+          },
+          {
+            "ru": "Ищи осторожный вывод о связи уведомлений с пользой, а не обещание универсального эффекта.",
+            "kk": "Хабарландыру мен пайда байланысы туралы сақ қорытындыны ізде, әмбебап әсер уәдесін емес.",
+            "en": "Look for a cautious inference about notifications, not a universal guarantee."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни две группы пользователей по настройке уведомлений и результату.",
+            "kk": "Екі пайдаланушы тобын хабарландыру баптауы мен нәтиже бойынша салыстыр.",
+            "en": "Compare the groups by notification setting and outcome."
+          },
+          {
+            "ru": "Ищи осторожный вывод о связи уведомлений с пользой, а не обещание универсального эффекта.",
+            "kk": "Хабарландыру мен пайда байланысы туралы сақ қорытындыны ізде, әмбебап әсер уәдесін емес.",
+            "en": "Look for a cautious inference about notifications, not a universal guarantee."
+          },
+          {
+            "ru": "Улучшение наблюдалось только в группе с уведомлениями. Это предполагает их роль, но не изолирует причинность.",
+            "kk": "Жақсару тек хабарландыруы бар топта байқалды. Бұл олардың рөлін болжайды, бірақ себептілікті жеке дәлелдемейді.",
+            "en": "Improvement appears only in the enabled group, suggesting a role without isolating causation."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: Notifications may be an important part of the app's observed benefit.",
+          "kk": "Қорытындыны шартпен салыстыр: Notifications may be an important part of the app's observed benefit.",
+          "en": "Check the conclusion against the passage: Notifications may be an important part of the app's observed benefit."
+        },
+        "trap": {
+          "ru": "Противоречит улучшению у части пользователей.",
+          "kk": "Кей пайдаланушылардың жақсаруына қайшы.",
+          "en": "Contradicts the observed benefit in one group."
+        },
+        "alternative": {
+          "ru": "Ищи осторожный вывод о связи уведомлений с пользой, а не обещание универсального эффекта.",
+          "kk": "Хабарландыру мен пайда байланысы туралы сақ қорытындыны ізде, әмбебап әсер уәдесін емес.",
+          "en": "Look for a cautious inference about notifications, not a universal guarantee."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A planner helped users who set reminders, not those who did not. Inference? A) Reminders may contribute to the benefit. B) Reminders always work for everyone. Ответь A или B.",
+            "kk": "A planner helped users who set reminders, not those who did not. Inference? A) Reminders may contribute to the benefit. B) Reminders always work for everyone. A не B деп жауап бер.",
+            "en": "A planner helped users who set reminders, not those who did not. Inference? A) Reminders may contribute to the benefit. B) Reminders always work for everyone. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "May отражает наблюдаемую связь без универсального обещания.",
+            "kk": "May әмбебап уәдесіз байқалған байланысты білдіреді.",
+            "en": "May captures the association without a universal guarantee."
+          }
+        },
+        "option_rationales": {
+          "The app is ineffective for everyone.": {
+            "ru": "Противоречит улучшению у части пользователей.",
+            "kk": "Кей пайдаланушылардың жақсаруына қайшы.",
+            "en": "Contradicts the observed benefit in one group."
+          },
+          "Notifications may be an important part of the app's observed benefit.": {
+            "ru": "Сохраняет осторожное may и связь с наблюдением.",
+            "kk": "Сақ may формасын және бақылаумен байланысты сақтайды.",
+            "en": "Retains may and the observed association."
+          },
+          "All users enabled notifications.": {
+            "ru": "Была группа с отключёнными уведомлениями.",
+            "kk": "Хабарландыруы өшірілген топ болды.",
+            "en": "A disabled group existed."
+          },
+          "The trial proves notifications help every person.": {
+            "ru": "Every person выходит за пределы данных.",
+            "kk": "Every person дерек шегінен шығады.",
+            "en": "Every person exceeds the evidence."
+          }
+        }
       }
     },
     {
@@ -526,6 +1834,104 @@
         "en": "Keeping expressions and explaining them serves both goals.",
         "ru": "Сохранение выражений и их пояснение служит обеим целям.",
         "kk": "Тіркестерді сақтап, түсіндіру екі мақсатқа да қызмет етеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+          "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+          "en": "An inference must follow from the passage; do not turn possibility into established fact."
+        },
+        "hint": {
+          "ru": "Редактор сохраняет выражения и одновременно добавляет сноски.",
+          "kk": "Редактор тіркестерді сақтап, сонымен бірге түсіндірме қосады.",
+          "en": "The editor retains expressions and adds footnotes."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Редактор сохраняет выражения и одновременно добавляет сноски.",
+            "kk": "Редактор тіркестерді сақтап, сонымен бірге түсіндірме қосады.",
+            "en": "The editor retains expressions and adds footnotes."
+          },
+          {
+            "ru": "Вывод должен следовать из данных текста; не превращай возможность в доказанный факт.",
+            "kk": "Қорытынды мәтін деректерінен шығуы керек; мүмкіндікті дәлелденген факт етпе.",
+            "en": "An inference must follow from the passage; do not turn possibility into established fact."
+          },
+          {
+            "ru": "Определи назначение каждого действия: оригинал сохраняет ассоциации, сноска помогает читателю.",
+            "kk": "Әр әрекеттің мақсатын анықта: түпнұсқа ассоциацияны сақтайды, түсіндірме оқырманға көмектеседі.",
+            "en": "Identify each action's purpose: original terms preserve associations; footnotes aid readers."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Редактор сохраняет выражения и одновременно добавляет сноски.",
+            "kk": "Редактор тіркестерді сақтап, сонымен бірге түсіндірме қосады.",
+            "en": "The editor retains expressions and adds footnotes."
+          },
+          {
+            "ru": "Определи назначение каждого действия: оригинал сохраняет ассоциации, сноска помогает читателю.",
+            "kk": "Әр әрекеттің мақсатын анықта: түпнұсқа ассоциацияны сақтайды, түсіндірме оқырманға көмектеседі.",
+            "en": "Identify each action's purpose: original terms preserve associations; footnotes aid readers."
+          },
+          {
+            "ru": "Два действия совместно сохраняют культурный смысл и делают текст понятным.",
+            "kk": "Екі әрекет мәдени мағынаны сақтап, мәтінді түсінікті етеді.",
+            "en": "Together the actions preserve cultural meaning and support comprehension."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с условием: The editor sought to preserve cultural meaning while helping readers understand.",
+          "kk": "Қорытындыны шартпен салыстыр: The editor sought to preserve cultural meaning while helping readers understand.",
+          "en": "Check the conclusion against the passage: The editor sought to preserve cultural meaning while helping readers understand."
+        },
+        "trap": {
+          "ru": "Проект является переводом; запрета переводить нет.",
+          "kk": "Жоба аударма; аударуға тыйым жоқ.",
+          "en": "It is a translation project; no general opposition is stated."
+        },
+        "alternative": {
+          "ru": "Определи назначение каждого действия: оригинал сохраняет ассоциации, сноска помогает читателю.",
+          "kk": "Әр әрекеттің мақсатын анықта: түпнұсқа ассоциацияны сақтайды, түсіндірме оқырманға көмектеседі.",
+          "en": "Identify each action's purpose: original terms preserve associations; footnotes aid readers."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A translator keeps a ceremonial term and adds a glossary entry. Inference? A) The translator rejects all translation. B) The translator preserves nuance while aiding comprehension. Ответь A или B.",
+            "kk": "A translator keeps a ceremonial term and adds a glossary entry. Inference? A) The translator rejects all translation. B) The translator preserves nuance while aiding comprehension. A не B деп жауап бер.",
+            "en": "A translator keeps a ceremonial term and adds a glossary entry. Inference? A) The translator rejects all translation. B) The translator preserves nuance while aiding comprehension. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Оригинал и пояснение служат двум совместимым целям.",
+            "kk": "Түпнұсқа мен түсіндірме екі үйлесімді мақсатқа қызмет етеді.",
+            "en": "The original and explanation serve two compatible goals."
+          }
+        },
+        "option_rationales": {
+          "The editor opposed all translation.": {
+            "ru": "Проект является переводом; запрета переводить нет.",
+            "kk": "Жоба аударма; аударуға тыйым жоқ.",
+            "en": "It is a translation project; no general opposition is stated."
+          },
+          "Footnotes were forbidden.": {
+            "ru": "Сноски фактически добавлены.",
+            "kk": "Түсіндірмелер іс жүзінде қосылған.",
+            "en": "Footnotes were added."
+          },
+          "The expressions had no cultural significance.": {
+            "ru": "Редактор прямо говорит о культурных ассоциациях.",
+            "kk": "Редактор мәдени ассоциациялар туралы тікелей айтады.",
+            "en": "The editor explicitly mentions cultural associations."
+          },
+          "The editor sought to preserve cultural meaning while helping readers understand.": {
+            "ru": "Объединяет обе цели.",
+            "kk": "Екі мақсатты біріктіреді.",
+            "en": "Combines both aims."
+          }
+        }
       }
     },
     {

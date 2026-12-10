@@ -24,3 +24,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R4.2A Linear equations
 20/100 algebra drills now have individual H1–H3 (H2 retains prior authored hint). Main question data and transfer keys unchanged. Independent hint leakage review remains pending.
+
+## R6.3A Information and Ideas
+16/16 EXTRA and H1–H3 (14 new lessons). Reapplied on concurrent quality HEAD 3905760 without overwriting its changes. Global EXTRA 883. New transfer prompts use A/B choices. Exact CI and independent editorial review pending.
