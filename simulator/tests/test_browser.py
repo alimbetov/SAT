@@ -164,7 +164,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_coach_fallback_localization_and_profile_isolation(self):
         self.select_hero("Iron Man")
-        self.change_bank("da", "PV2-DR-ALG-linear_equations-1-01")
+        self.change_bank("dv", "PV2-DR-ADV-absolute_value-1-01")
         self.page.locator("#lang").select_option("kk")
         self.page.locator("#coachHint").click()
         self.page.locator("#coachMore").click()
@@ -180,6 +180,21 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#coachDetails")).to_be_hidden()
         expect(self.page.locator("#coachTitle")).to_contain_text("Учебный помощник")
         expect(self.page.locator("#coachRecommend")).to_be_hidden()
+
+    def test_algebra_authored_hint_localization(self):
+        self.select_hero("Iron Man")
+        self.change_bank("da", "PV2-DR-ALG-linear_equations-1-01")
+        self.page.locator("#lang").select_option("kk")
+        self.page.locator("#coachHint").click()
+        self.page.locator("#coachMore").click()
+        expect(self.page.locator("#coachDetails")).to_contain_text("Теңдік белгісінің екі жағындағы")
+        expect(self.page.locator("#feedback")).to_be_hidden()
+        self.page.locator("#lang").select_option("en")
+        expect(self.page.locator("#coachDetails")).to_be_hidden()
+        self.page.locator("#coachHint").click()
+        self.page.locator("#coachMore").click()
+        expect(self.page.locator("#coachDetails")).to_contain_text("Look for terms containing x")
+        expect(self.page.locator("#feedback")).to_be_hidden()
 
     def test_coach_recommendation_prioritizes_unresolved_same_skill(self):
         self.select_hero("Iron Man")
