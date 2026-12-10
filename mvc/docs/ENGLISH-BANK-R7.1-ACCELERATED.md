@@ -44,3 +44,6 @@ EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 35
 
 ## RELEASE-R3A.7–8 — Advanced Mathematics structural closure
 40 nonlinear functions and nonlinear systems receive individual EN/RU/KK H1–H3. Advanced Math guided 180/180; global guided 1101/1301. No previous question fields, keys, transfer or hints changed. Remaining Geometry 80 and Math Diagnostic 120. Independent semantic, linguistic and leakage review plus exact-SHA CI pending.
+
+## RELEASE-R3B.1–2 — Geometry Area/Volume and Circles
+40 existing Geometry questions receive individual EN/RU/KK H1–H3; prior content preserved. Geometry guided 40/80; global guided 1141/1301. Independent semantic, linguistic, leakage review and exact-SHA CI pending.
