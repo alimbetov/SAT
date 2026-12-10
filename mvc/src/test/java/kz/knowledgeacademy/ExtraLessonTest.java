@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(734,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(734,transfers);
+            assertEquals(749,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(749,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -191,6 +191,15 @@ class ExtraLessonTest {
         for(String lang:new String[]{"ru","kk","en"}){
             for(int n=11;n<=20;n++){assertTrue(bank.checkTransfer("de",n,lang,keys.get(n-11)).orElseThrow().correct());for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("de",n,lang,h).orElseThrow().isBlank());}
             for(int n=6;n<=10;n++){assertTrue(bank.checkTransfer("pi",n,lang,pilot.get(n-6)).orElseThrow().correct());for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("pi",n,lang,h).orElseThrow().isBlank());}
+        }
+    }
+    @Test void diagnosticA2TensesAndFuture(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("cycles","are writing","is barking","know","is reading","is going to fall","will help","are going to visit","will call","will be");
+        var pilot=java.util.List.of("went","write","didn't","completed","rented");
+        for(String lang:new String[]{"ru","kk","en"}){
+            for(int n=21;n<=30;n++){assertTrue(bank.checkTransfer("de",n,lang,keys.get(n-21)).orElseThrow().correct(),"de/"+n);assertEquals(4,bank.extra("de",n,lang).orElseThrow().options().size());for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("de",n,lang,h).orElseThrow().isBlank());}
+            for(int n=11;n<=15;n++){assertTrue(bank.checkTransfer("pi",n,lang,pilot.get(n-11)).orElseThrow().correct(),"pi/"+n);assertEquals(4,bank.extra("pi",n,lang).orElseThrow().options().size());for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("pi",n,lang,h).orElseThrow().isBlank());}
         }
     }
     @Test void transferUsesSeparateAnswer(){

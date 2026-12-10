@@ -2486,7 +2486,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Simple для привычек; с he/she/it глагол получает -s/-es.",
+          "kk": "Present Simple әдетті білдіреді; he/she/it-пен етістік -s/-es алады.",
+          "en": "Present simple describes habits; he/she/it takes -s/-es."
+        },
+        "hint": {
+          "ru": "Usually относится к привычке, today — к исключению.",
+          "kk": "Usually әдетке, today ерекшелікке қатысты.",
+          "en": "Usually marks the routine; today marks the exception."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Usually относится к привычке, today — к исключению.",
+            "kk": "Usually әдетке, today ерекшелікке қатысты.",
+            "en": "Usually marks the routine; today marks the exception."
+          },
+          {
+            "ru": "Present Simple для привычек; с he/she/it глагол получает -s/-es.",
+            "kk": "Present Simple әдетті білдіреді; he/she/it-пен етістік -s/-es алады.",
+            "en": "Present simple describes habits; he/she/it takes -s/-es."
+          },
+          {
+            "ru": "Сравни She cycles every day и Today she is taking the bus.",
+            "kk": "She cycles every day және Today she is taking the bus салыстыр.",
+            "en": "Compare She cycles every day with Today she is taking the bus."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Usually относится к привычке, today — к исключению.",
+            "kk": "Usually әдетке, today ерекшелікке қатысты.",
+            "en": "Usually marks the routine; today marks the exception."
+          },
+          {
+            "ru": "Present Simple для привычек; с he/she/it глагол получает -s/-es.",
+            "kk": "Present Simple әдетті білдіреді; he/she/it-пен етістік -s/-es алады.",
+            "en": "Present simple describes habits; he/she/it takes -s/-es."
+          },
+          {
+            "en": "'Usually' signals routine, so Present Simple for Tom is 'walks'.",
+            "ru": "Usually описывает привычку, даже если сегодня ситуация другая. Tom (he) + walks в Present Simple.",
+            "kk": "Usually бүгінгі жағдай өзгеше болса да әдетті білдіреді. Present Simple-де Tom (he) + walks."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Tom usually walks to school, but today his father is driving him.",
+          "kk": "Тексер: Tom usually walks to school, but today his father is driving him.",
+          "en": "Check: Tom usually walks to school, but today his father is driving him."
+        },
+        "trap": {
+          "ru": "Walk не согласуется с Tom.",
+          "kk": "Walk Tom-мен қиыспайды.",
+          "en": "Walk lacks agreement with Tom."
+        },
+        "alternative": {
+          "ru": "Сравни She cycles every day и Today she is taking the bus.",
+          "kk": "She cycles every day және Today she is taking the bus салыстыр.",
+          "en": "Compare She cycles every day with Today she is taking the bus."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Nina usually ___ to work. (cycle)",
+            "kk": "Бос орынды толтыр: Nina usually ___ to work. (cycle)",
+            "en": "Complete: Nina usually ___ to work. (cycle)"
+          },
+          "answer": "cycles",
+          "solution": {
+            "ru": "Nina = she; cycle получает -s.",
+            "kk": "Nina = she; cycle -s алады.",
+            "en": "Nina is singular; cycle takes -s."
+          }
+        },
+        "option_rationales": {
+          "walk": {
+            "ru": "Walk не согласуется с Tom.",
+            "kk": "Walk Tom-мен қиыспайды.",
+            "en": "Walk lacks agreement with Tom."
+          },
+          "walks": {
+            "ru": "Walks описывает привычку одного человека.",
+            "kk": "Walks бір адамның әдетін білдіреді.",
+            "en": "Walks expresses a singular subject's habit."
+          },
+          "is walking": {
+            "ru": "Is walking описывает процесс, а не указанную привычку.",
+            "kk": "Is walking әдетті емес, үдерісті білдіреді.",
+            "en": "Is walking describes an ongoing action rather than the stated routine."
+          },
+          "walking": {
+            "ru": "Walking не имеет личного глагола.",
+            "kk": "Walking жіктелген етістіксіз.",
+            "en": "Walking lacks a finite verb."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-01-Q2",
@@ -2511,7 +2609,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+          "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+          "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+        },
+        "hint": {
+          "ru": "Right now и просьба тишины показывают действие сейчас.",
+          "kk": "Right now және тыныштық сұрауы қазіргі әрекетті көрсетеді.",
+          "en": "Right now and the request for silence identify an ongoing action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Right now и просьба тишины показывают действие сейчас.",
+            "kk": "Right now және тыныштық сұрауы қазіргі әрекетті көрсетеді.",
+            "en": "Right now and the request for silence identify an ongoing action."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+            "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+            "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+          },
+          {
+            "ru": "Замени students на they и вспомни форму be.",
+            "kk": "Students орнына they қойып, be формасын еске түсір.",
+            "en": "Replace students with they and recall the matching form of be."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Right now и просьба тишины показывают действие сейчас.",
+            "kk": "Right now және тыныштық сұрауы қазіргі әрекетті көрсетеді.",
+            "en": "Right now and the request for silence identify an ongoing action."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+            "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+            "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+          },
+          {
+            "en": "'Right now' describes an action in progress: 'are taking'.",
+            "ru": "Right now показывает действие в процессе. Students — множественное число: are + taking.",
+            "kk": "Right now жүріп жатқан әрекетті көрсетеді. Students — көпше түр: are + taking."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Please be quiet! The students are taking an exam right now.",
+          "kk": "Тексер: Please be quiet! The students are taking an exam right now.",
+          "en": "Check: Please be quiet! The students are taking an exam right now."
+        },
+        "trap": {
+          "ru": "Take выражает обычное действие.",
+          "kk": "Take әдеттегі әрекетті білдіреді.",
+          "en": "Take describes a routine."
+        },
+        "alternative": {
+          "ru": "Замени students на they и вспомни форму be.",
+          "kk": "Students орнына they қойып, be формасын еске түсір.",
+          "en": "Replace students with they and recall the matching form of be."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Quiet! The children ___ a test now. (write)",
+            "kk": "Бос орынды толтыр: Quiet! The children ___ a test now. (write)",
+            "en": "Complete: Quiet! The children ___ a test now. (write)"
+          },
+          "answer": "are writing",
+          "solution": {
+            "ru": "Children = they; are + writing; write теряет конечную e.",
+            "kk": "Children = they; are + writing; write соңғы e әрпін жоғалтады.",
+            "en": "Children is plural; use are + writing, dropping final e."
+          }
+        },
+        "option_rationales": {
+          "take": {
+            "ru": "Take выражает обычное действие.",
+            "kk": "Take әдеттегі әрекетті білдіреді.",
+            "en": "Take describes a routine."
+          },
+          "takes": {
+            "ru": "Takes не согласуется с students.",
+            "kk": "Takes students-пен қиыспайды.",
+            "en": "Takes disagrees with students."
+          },
+          "are taking": {
+            "ru": "Are taking выражает процесс во множественном числе.",
+            "kk": "Are taking көпше бастауышпен үдерісті білдіреді.",
+            "en": "Are taking is plural progressive."
+          },
+          "took": {
+            "ru": "Took относится к прошлому.",
+            "kk": "Took өткен шаққа қатысты.",
+            "en": "Took is past."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-01-Q3",
@@ -2536,7 +2732,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+          "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+          "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+        },
+        "hint": {
+          "ru": "Listen! обращает внимание на звук в момент речи.",
+          "kk": "Listen! сөйлеу сәтіндегі дыбысқа назар аударады.",
+          "en": "Listen! directs attention to a sound happening now."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Listen! обращает внимание на звук в момент речи.",
+            "kk": "Listen! сөйлеу сәтіндегі дыбысқа назар аударады.",
+            "en": "Listen! directs attention to a sound happening now."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+            "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+            "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+          },
+          {
+            "ru": "Baby — один ребёнок; выбери форму be для it.",
+            "kk": "Baby бір бала; it үшін be формасын таңда.",
+            "en": "Baby is singular; choose the form of be for it."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Listen! обращает внимание на звук в момент речи.",
+            "kk": "Listen! сөйлеу сәтіндегі дыбысқа назар аударады.",
+            "en": "Listen! directs attention to a sound happening now."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+            "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+            "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+          },
+          {
+            "en": "'Listen!' describes a sound happening now, so Present Continuous 'is crying'.",
+            "ru": "Listen! обращает внимание на звук сейчас. A baby — единственное число, поэтому is crying.",
+            "kk": "Listen! дәл қазір естілетін дыбысқа назар аудартады. A baby — жекеше, сондықтан is crying."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Listen! A baby is crying next door.",
+          "kk": "Тексер: Listen! A baby is crying next door.",
+          "en": "Check: Listen! A baby is crying next door."
+        },
+        "trap": {
+          "ru": "Cries выражает привычку, не текущий звук.",
+          "kk": "Cries әдетті білдіреді, қазіргі дыбысты емес.",
+          "en": "Cries describes a habit rather than the current sound."
+        },
+        "alternative": {
+          "ru": "Baby — один ребёнок; выбери форму be для it.",
+          "kk": "Baby бір бала; it үшін be формасын таңда.",
+          "en": "Baby is singular; choose the form of be for it."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Listen! The dog ___ outside. (bark)",
+            "kk": "Бос орынды толтыр: Listen! The dog ___ outside. (bark)",
+            "en": "Complete: Listen! The dog ___ outside. (bark)"
+          },
+          "answer": "is barking",
+          "solution": {
+            "ru": "Dog — единственное число; is + barking.",
+            "kk": "Dog жекеше; is + barking.",
+            "en": "Dog is singular; is + barking."
+          }
+        },
+        "option_rationales": {
+          "cries": {
+            "ru": "Cries выражает привычку, не текущий звук.",
+            "kk": "Cries әдетті білдіреді, қазіргі дыбысты емес.",
+            "en": "Cries describes a habit rather than the current sound."
+          },
+          "is crying": {
+            "ru": "Is crying показывает происходящий сейчас процесс.",
+            "kk": "Is crying қазіргі үдерісті білдіреді.",
+            "en": "Is crying describes the ongoing action."
+          },
+          "cry": {
+            "ru": "Cry не согласуется с baby.",
+            "kk": "Cry baby-мен қиыспайды.",
+            "en": "Cry lacks agreement with baby."
+          },
+          "cried": {
+            "ru": "Cried обозначает прошлое.",
+            "kk": "Cried өткен шақты білдіреді.",
+            "en": "Cried marks past time."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-01-Q4",
@@ -2561,7 +2855,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Know в значении «знать» обычно обозначает состояние и употребляется в простой форме.",
+          "kk": "Know «білу» мағынасында әдетте күйді білдіреді және жай шақта қолданылады.",
+          "en": "Know in the sense of possessing knowledge normally uses simple aspect."
+        },
+        "hint": {
+          "ru": "Знание — состояние, а не действие, выполняемое по этапам.",
+          "kk": "Білім — кезеңмен орындалатын әрекет емес, күй.",
+          "en": "Knowledge is a state, not an activity in progress."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Знание — состояние, а не действие, выполняемое по этапам.",
+            "kk": "Білім — кезеңмен орындалатын әрекет емес, күй.",
+            "en": "Knowledge is a state, not an activity in progress."
+          },
+          {
+            "ru": "Know в значении «знать» обычно обозначает состояние и употребляется в простой форме.",
+            "kk": "Know «білу» мағынасында әдетте күйді білдіреді және жай шақта қолданылады.",
+            "en": "Know in the sense of possessing knowledge normally uses simple aspect."
+          },
+          {
+            "ru": "Сравни I understand и I am reading: состояние против процесса.",
+            "kk": "I understand және I am reading салыстыр: күй мен үдеріс.",
+            "en": "Compare I understand with I am reading: state versus process."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Знание — состояние, а не действие, выполняемое по этапам.",
+            "kk": "Білім — кезеңмен орындалатын әрекет емес, күй.",
+            "en": "Knowledge is a state, not an activity in progress."
+          },
+          {
+            "ru": "Know в значении «знать» обычно обозначает состояние и употребляется в простой форме.",
+            "kk": "Know «білу» мағынасында әдетте күйді білдіреді және жай шақта қолданылады.",
+            "en": "Know in the sense of possessing knowledge normally uses simple aspect."
+          },
+          {
+            "en": "The stative verb 'know' normally uses Present Simple, not the progressive for this meaning.",
+            "ru": "Know в значении «знать» описывает состояние, а не процесс. Стандартная форма I know the answer.",
+            "kk": "Know «білу» мағынасында үдерісті емес, күйді білдіреді. Дұрыс форма: I know the answer."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: I know the answer.",
+          "kk": "Тексер: I know the answer.",
+          "en": "Check: I know the answer."
+        },
+        "trap": {
+          "ru": "Am knowing нестандартно для значения «знать ответ».",
+          "kk": "Am knowing «жауапты білу» мағынасында қалыпты емес.",
+          "en": "Am knowing is not standard for this meaning."
+        },
+        "alternative": {
+          "ru": "Сравни I understand и I am reading: состояние против процесса.",
+          "kk": "I understand және I am reading салыстыр: күй мен үдеріс.",
+          "en": "Compare I understand with I am reading: state versus process."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I ___ this word now. (know)",
+            "kk": "Бос орынды толтыр: I ___ this word now. (know)",
+            "en": "Complete: I ___ this word now. (know)"
+          },
+          "answer": "know",
+          "solution": {
+            "ru": "Know обозначает состояние; с I используется V1.",
+            "kk": "Know күйді білдіреді; I-мен V1 қолданылады.",
+            "en": "Know denotes a state; I takes the base form."
+          }
+        },
+        "option_rationales": {
+          "I am knowing the answer.": {
+            "ru": "Am knowing нестандартно для значения «знать ответ».",
+            "kk": "Am knowing «жауапты білу» мағынасында қалыпты емес.",
+            "en": "Am knowing is not standard for this meaning."
+          },
+          "I know the answer.": {
+            "ru": "Know — простая форма состояния с I.",
+            "kk": "Know I-мен күйдің жай формасы.",
+            "en": "Know is the simple state form with I."
+          },
+          "I knows the answer.": {
+            "ru": "Knows не согласуется с I.",
+            "kk": "Knows I-мен қиыспайды.",
+            "en": "Knows disagrees with I."
+          },
+          "I knowing the answer.": {
+            "ru": "Knowing без личной формы не сказуемое.",
+            "kk": "Knowing жіктелген формасыз баяндауыш емес.",
+            "en": "Knowing alone is not finite."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-01-Q5",
@@ -2586,7 +2978,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+          "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+          "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+        },
+        "hint": {
+          "ru": "Normally и at this moment относятся к разным временным ситуациям.",
+          "kk": "Normally және at this moment әртүрлі уақыт жағдайына қатысты.",
+          "en": "Normally and at this moment refer to different time situations."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Normally и at this moment относятся к разным временным ситуациям.",
+            "kk": "Normally және at this moment әртүрлі уақыт жағдайына қатысты.",
+            "en": "Normally and at this moment refer to different time situations."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+            "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+            "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+          },
+          {
+            "ru": "Для второй части выбери форму, описывающую действие в процессе, а не привычку.",
+            "kk": "Екінші бөлікте әдетті емес, жүріп жатқан әрекетті білдіретін форманы таңда.",
+            "en": "For the second clause choose an ongoing-action form rather than a habitual one."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Normally и at this moment относятся к разным временным ситуациям.",
+            "kk": "Normally және at this moment әртүрлі уақыт жағдайына қатысты.",
+            "en": "Normally and at this moment refer to different time situations."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing для действия в процессе.",
+            "kk": "Present Continuous: жүріп жатқан әрекетке am/is/are + V-ing.",
+            "en": "Present continuous: am/is/are + V-ing for an ongoing action."
+          },
+          {
+            "en": "'At this moment' points to an action happening now, so 'is working' describes what Nina is doing; 'works' refers to a general routine.",
+            "ru": "Normally works описывает привычку, at this moment — текущее действие. Поэтому is working.",
+            "kk": "Normally works әдетті, at this moment қазіргі әрекетті білдіреді. Сондықтан is working."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Look at Nina on the video call right now. She normally works in the office, but she is working from home at this moment.",
+          "kk": "Тексер: Look at Nina on the video call right now. She normally works in the office, but she is working from home at this moment.",
+          "en": "Check: Look at Nina on the video call right now. She normally works in the office, but she is working from home at this moment."
+        },
+        "trap": {
+          "ru": "Work не согласуется с she.",
+          "kk": "Work she-мен қиыспайды.",
+          "en": "Work disagrees with she."
+        },
+        "alternative": {
+          "ru": "Для второй части выбери форму, описывающую действие в процессе, а не привычку.",
+          "kk": "Екінші бөлікте әдетті емес, жүріп жатқан әрекетті білдіретін форманы таңда.",
+          "en": "For the second clause choose an ongoing-action form rather than a habitual one."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: He normally reads paper books, but right now he ___ an e-book. (read)",
+            "kk": "Бос орынды толтыр: He normally reads paper books, but right now he ___ an e-book. (read)",
+            "en": "Complete: He normally reads paper books, but right now he ___ an e-book. (read)"
+          },
+          "answer": "is reading",
+          "solution": {
+            "ru": "Right now требует процесса; he + is + reading.",
+            "kk": "Right now үдерісті көрсетеді; he + is + reading.",
+            "en": "Right now marks an ongoing action: he + is + reading."
+          }
+        },
+        "option_rationales": {
+          "work": {
+            "ru": "Work не согласуется с she.",
+            "kk": "Work she-мен қиыспайды.",
+            "en": "Work disagrees with she."
+          },
+          "works": {
+            "ru": "Works описывает привычку, уже указанную в первой части.",
+            "kk": "Works бірінші бөліктегі әдетті білдіреді.",
+            "en": "Works describes the routine already stated."
+          },
+          "is working": {
+            "ru": "Is working выражает действие в момент видеозвонка.",
+            "kk": "Is working бейнеқоңырау кезіндегі әрекетті білдіреді.",
+            "en": "Is working describes the activity on the call."
+          },
+          "has work": {
+            "ru": "Has work не образует Present Perfect с глаголом work.",
+            "kk": "Has work work етістігінің Present Perfect формасын жасамайды.",
+            "en": "Has work does not form the present perfect of work."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-03-Q1",
@@ -2611,7 +3101,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Be going to + V1 выражает прогноз по наблюдаемым признакам или заранее принятое намерение.",
+          "kk": "Be going to + V1 байқалатын белгіге негізделген болжамды не алдын ала ниетті білдіреді.",
+          "en": "Be going to + base verb expresses an evidence-based prediction or prior intention."
+        },
+        "hint": {
+          "ru": "Чёрные облака — наблюдаемый сейчас признак будущего события.",
+          "kk": "Қара бұлттар болашақ оқиғаның қазіргі белгісі.",
+          "en": "Black clouds are present evidence for a future event."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Чёрные облака — наблюдаемый сейчас признак будущего события.",
+            "kk": "Қара бұлттар болашақ оқиғаның қазіргі белгісі.",
+            "en": "Black clouds are present evidence for a future event."
+          },
+          {
+            "ru": "Be going to + V1 выражает прогноз по наблюдаемым признакам или заранее принятое намерение.",
+            "kk": "Be going to + V1 байқалатын белгіге негізделген болжамды не алдын ала ниетті білдіреді.",
+            "en": "Be going to + base verb expresses an evidence-based prediction or prior intention."
+          },
+          {
+            "ru": "Сравни Look at the ice! It's going to melt и I promise I'll help.",
+            "kk": "Look at the ice! It's going to melt және I promise I'll help салыстыр.",
+            "en": "Compare visible evidence with a promise."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Чёрные облака — наблюдаемый сейчас признак будущего события.",
+            "kk": "Қара бұлттар болашақ оқиғаның қазіргі белгісі.",
+            "en": "Black clouds are present evidence for a future event."
+          },
+          {
+            "ru": "Be going to + V1 выражает прогноз по наблюдаемым признакам или заранее принятое намерение.",
+            "kk": "Be going to + V1 байқалатын белгіге негізделген болжамды не алдын ала ниетті білдіреді.",
+            "en": "Be going to + base verb expresses an evidence-based prediction or prior intention."
+          },
+          {
+            "en": "Current visible evidence supports the prediction 'is going to rain'.",
+            "ru": "Тёмные облака — наблюдаемое доказательство будущего дождя. Конструкция be going to подходит для прогноза на основе признаков.",
+            "kk": "Қара бұлттар — алдағы жаңбырдың байқалатын белгісі. Be going to көрінетін дәлелге сүйенген болжамға сай."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Look at those black storm clouds! It is going to rain soon.",
+          "kk": "Тексер: Look at those black storm clouds! It is going to rain soon.",
+          "en": "Check: Look at those black storm clouds! It is going to rain soon."
+        },
+        "trap": {
+          "ru": "Rained означает прошедшее событие.",
+          "kk": "Rained өткен оқиғаны білдіреді.",
+          "en": "Rained is past."
+        },
+        "alternative": {
+          "ru": "Сравни Look at the ice! It's going to melt и I promise I'll help.",
+          "kk": "Look at the ice! It's going to melt және I promise I'll help салыстыр.",
+          "en": "Compare visible evidence with a promise."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Look at that unstable tower! It ___ soon. (fall; going to)",
+            "kk": "Бос орынды толтыр: Look at that unstable tower! It ___ soon. (fall; going to)",
+            "en": "Complete: Look at that unstable tower! It ___ soon. (fall; going to)"
+          },
+          "answer": "is going to fall",
+          "solution": {
+            "ru": "It + is going to + fall: прогноз по признаку.",
+            "kk": "It + is going to + fall: белгіге негізделген болжам.",
+            "en": "It + is going to + fall predicts from evidence."
+          }
+        },
+        "option_rationales": {
+          "is going to rain": {
+            "ru": "Is going to rain выражает прогноз по признакам.",
+            "kk": "Is going to rain белгіге негізделген болжамды білдіреді.",
+            "en": "Is going to rain expresses an evidence-based prediction."
+          },
+          "rained": {
+            "ru": "Rained означает прошедшее событие.",
+            "kk": "Rained өткен оқиғаны білдіреді.",
+            "en": "Rained is past."
+          },
+          "rains yesterday": {
+            "ru": "Rains yesterday смешивает настоящее с прошлым.",
+            "kk": "Rains yesterday осы және өткен шақты араластырады.",
+            "en": "Rains yesterday mixes present and past."
+          },
+          "to rain": {
+            "ru": "To rain не имеет личной формы.",
+            "kk": "To rain жіктелген формасыз.",
+            "en": "To rain lacks a finite verb."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-03-Q2",
@@ -2636,7 +3224,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Will + V1 употребляется для решения в момент речи или обещания.",
+          "kk": "Will + V1 сөйлеу сәтіндегі шешім не уәде үшін қолданылады.",
+          "en": "Will + base verb expresses a spontaneous decision or promise."
+        },
+        "hint": {
+          "ru": "Телефон звонит; решение принимается сейчас.",
+          "kk": "Телефон соғылып жатыр; шешім қазір қабылданады.",
+          "en": "The phone is ringing; the decision is made now."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Телефон звонит; решение принимается сейчас.",
+            "kk": "Телефон соғылып жатыр; шешім қазір қабылданады.",
+            "en": "The phone is ringing; the decision is made now."
+          },
+          {
+            "ru": "Will + V1 употребляется для решения в момент речи или обещания.",
+            "kk": "Will + V1 сөйлеу сәтіндегі шешім не уәде үшін қолданылады.",
+            "en": "Will + base verb expresses a spontaneous decision or promise."
+          },
+          {
+            "ru": "Сравни заранее запланированное действие и реакцию на внезапную ситуацию.",
+            "kk": "Алдын ала жоспарланған әрекет пен кенет жағдайға реакцияны салыстыр.",
+            "en": "Contrast a prior plan with a reaction to a sudden event."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Телефон звонит; решение принимается сейчас.",
+            "kk": "Телефон соғылып жатыр; шешім қазір қабылданады.",
+            "en": "The phone is ringing; the decision is made now."
+          },
+          {
+            "ru": "Will + V1 употребляется для решения в момент речи или обещания.",
+            "kk": "Will + V1 сөйлеу сәтіндегі шешім не уәде үшін қолданылады.",
+            "en": "Will + base verb expresses a spontaneous decision or promise."
+          },
+          {
+            "en": "A spontaneous decision made now is naturally expressed with 'will answer'.",
+            "ru": "Решение принято непосредственно сейчас, когда звонит телефон: will + answer.",
+            "kk": "Шешім телефон шырылдаған сәтте қабылданды: will + answer."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: The phone is ringing. I will answer it!",
+          "kk": "Тексер: The phone is ringing. I will answer it!",
+          "en": "Check: The phone is ringing. I will answer it!"
+        },
+        "trap": {
+          "ru": "Answered — прошлое, не решение сейчас.",
+          "kk": "Answered өткен шақ, қазіргі шешім емес.",
+          "en": "Answered is past."
+        },
+        "alternative": {
+          "ru": "Сравни заранее запланированное действие и реакцию на внезапную ситуацию.",
+          "kk": "Алдын ала жоспарланған әрекет пен кенет жағдайға реакцияны салыстыр.",
+          "en": "Contrast a prior plan with a reaction to a sudden event."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Someone needs help. I ___ them! (help; will)",
+            "kk": "Бос орынды толтыр: Someone needs help. I ___ them! (help; will)",
+            "en": "Complete: Someone needs help. I ___ them! (help; will)"
+          },
+          "answer": "will help",
+          "solution": {
+            "ru": "Решение сейчас: will + help.",
+            "kk": "Қазіргі шешім: will + help.",
+            "en": "Immediate decision: will + help."
+          }
+        },
+        "option_rationales": {
+          "answered": {
+            "ru": "Answered — прошлое, не решение сейчас.",
+            "kk": "Answered өткен шақ, қазіргі шешім емес.",
+            "en": "Answered is past."
+          },
+          "am answering yesterday": {
+            "ru": "Am answering yesterday противоречит моменту речи.",
+            "kk": "Am answering yesterday сөйлеу сәтіне қайшы.",
+            "en": "Am answering yesterday contradicts the present context."
+          },
+          "will answer": {
+            "ru": "Will answer выражает спонтанное решение.",
+            "kk": "Will answer жедел шешімді білдіреді.",
+            "en": "Will answer expresses a spontaneous decision."
+          },
+          "answering": {
+            "ru": "Answering не личное сказуемое.",
+            "kk": "Answering жіктелген баяндауыш емес.",
+            "en": "Answering lacks a finite verb."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-03-Q3",
@@ -2661,7 +3347,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Be going to + V1 выражает прогноз по наблюдаемым признакам или заранее принятое намерение.",
+          "kk": "Be going to + V1 байқалатын белгіге негізделген болжамды не алдын ала ниетті білдіреді.",
+          "en": "Be going to + base verb expresses an evidence-based prediction or prior intention."
+        },
+        "hint": {
+          "ru": "Have decided указывает на уже принятое намерение.",
+          "kk": "Have decided алдын ала қабылданған ниетті көрсетеді.",
+          "en": "Have decided indicates a prior intention."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Have decided указывает на уже принятое намерение.",
+            "kk": "Have decided алдын ала қабылданған ниетті көрсетеді.",
+            "en": "Have decided indicates a prior intention."
+          },
+          {
+            "ru": "Be going to + V1 выражает прогноз по наблюдаемым признакам или заранее принятое намерение.",
+            "kk": "Be going to + V1 байқалатын белгіге негізделген болжамды не алдын ала ниетті білдіреді.",
+            "en": "Be going to + base verb expresses an evidence-based prediction or prior intention."
+          },
+          {
+            "ru": "They — несколько людей; вспомни be перед going to.",
+            "kk": "They бірнеше адам; going to алдында be формасын еске түсір.",
+            "en": "They is plural; recall the form of be before going to."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Have decided указывает на уже принятое намерение.",
+            "kk": "Have decided алдын ала қабылданған ниетті көрсетеді.",
+            "en": "Have decided indicates a prior intention."
+          },
+          {
+            "ru": "Be going to + V1 выражает прогноз по наблюдаемым признакам или заранее принятое намерение.",
+            "kk": "Be going to + V1 байқалатын белгіге негізделген болжамды не алдын ала ниетті білдіреді.",
+            "en": "Be going to + base verb expresses an evidence-based prediction or prior intention."
+          },
+          {
+            "en": "A prior intention or plan takes 'are going to + base verb'.",
+            "ru": "Have decided показывает уже принятое намерение. They are going to buy: be going to + базовый глагол.",
+            "kk": "Have decided бұрын қабылданған ниетті көрсетеді. They are going to buy: be going to + негізгі етістік."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: They have decided to buy a new bicycle next month. They are going to buy one.",
+          "kk": "Тексер: They have decided to buy a new bicycle next month. They are going to buy one.",
+          "en": "Check: They have decided to buy a new bicycle next month. They are going to buy one."
+        },
+        "trap": {
+          "ru": "Buying не имеет личной формы.",
+          "kk": "Buying жіктелген формасыз.",
+          "en": "Buying lacks a finite verb."
+        },
+        "alternative": {
+          "ru": "They — несколько людей; вспомни be перед going to.",
+          "kk": "They бірнеше адам; going to алдында be формасын еске түсір.",
+          "en": "They is plural; recall the form of be before going to."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: We have decided to visit the lake. We ___ it next week. (visit; going to)",
+            "kk": "Бос орынды толтыр: We have decided to visit the lake. We ___ it next week. (visit; going to)",
+            "en": "Complete: We have decided to visit the lake. We ___ it next week. (visit; going to)"
+          },
+          "answer": "are going to visit",
+          "solution": {
+            "ru": "We + are going to + visit.",
+            "kk": "We + are going to + visit.",
+            "en": "We takes are going to + visit."
+          }
+        },
+        "option_rationales": {
+          "buying": {
+            "ru": "Buying не имеет личной формы.",
+            "kk": "Buying жіктелген формасыз.",
+            "en": "Buying lacks a finite verb."
+          },
+          "are going to buy": {
+            "ru": "Are going to buy выражает ранее принятое намерение.",
+            "kk": "Are going to buy бұрын қабылданған ниетті білдіреді.",
+            "en": "Are going to buy expresses a prior intention."
+          },
+          "bought": {
+            "ru": "Bought означает завершённую покупку в прошлом.",
+            "kk": "Bought өткенде аяқталған сатып алуды білдіреді.",
+            "en": "Bought is a completed past purchase."
+          },
+          "have buy": {
+            "ru": "Have buy содержит неверное причастие и не передаёт план.",
+            "kk": "Have buy қате есімшені қолданады және жоспарды білдірмейді.",
+            "en": "Have buy uses an invalid participle and does not express the plan."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-03-Q4",
@@ -2686,7 +3470,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Will + V1 употребляется для решения в момент речи или обещания.",
+          "kk": "Will + V1 сөйлеу сәтіндегі шешім не уәде үшін қолданылады.",
+          "en": "Will + base verb expresses a spontaneous decision or promise."
+        },
+        "hint": {
+          "ru": "Promise задаёт контекст обещания на будущее.",
+          "kk": "Promise болашаққа уәде мәнмәтінін көрсетеді.",
+          "en": "Promise signals a future commitment."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Promise задаёт контекст обещания на будущее.",
+            "kk": "Promise болашаққа уәде мәнмәтінін көрсетеді.",
+            "en": "Promise signals a future commitment."
+          },
+          {
+            "ru": "Will + V1 употребляется для решения в момент речи или обещания.",
+            "kk": "Will + V1 сөйлеу сәтіндегі шешім не уәде үшін қолданылады.",
+            "en": "Will + base verb expresses a spontaneous decision or promise."
+          },
+          {
+            "ru": "После модального вспомогательного глагола оставь смысловой глагол в V1.",
+            "kk": "Модаль көмекшіден кейін мағыналы етістікті V1-де қалдыр.",
+            "en": "Keep the lexical verb in base form after the modal."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Promise задаёт контекст обещания на будущее.",
+            "kk": "Promise болашаққа уәде мәнмәтінін көрсетеді.",
+            "en": "Promise signals a future commitment."
+          },
+          {
+            "ru": "Will + V1 употребляется для решения в момент речи или обещания.",
+            "kk": "Will + V1 сөйлеу сәтіндегі шешім не уәде үшін қолданылады.",
+            "en": "Will + base verb expresses a spontaneous decision or promise."
+          },
+          {
+            "en": "Promises commonly use 'will + base verb': 'I will send'.",
+            "ru": "Promise выражает обещание на будущее. Используем will + send без окончания -s.",
+            "kk": "Promise болашаққа уәдені білдіреді. Will + send қолданылады, -s жалғанбайды."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: I promise I will send you the notes tomorrow.",
+          "kk": "Тексер: I promise I will send you the notes tomorrow.",
+          "en": "Check: I promise I will send you the notes tomorrow."
+        },
+        "trap": {
+          "ru": "Sent относится к прошлому.",
+          "kk": "Sent өткен шаққа қатысты.",
+          "en": "Sent is past."
+        },
+        "alternative": {
+          "ru": "После модального вспомогательного глагола оставь смысловой глагол в V1.",
+          "kk": "Модаль көмекшіден кейін мағыналы етістікті V1-де қалдыр.",
+          "en": "Keep the lexical verb in base form after the modal."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I promise I ___ you tomorrow. (call; will)",
+            "kk": "Бос орынды толтыр: I promise I ___ you tomorrow. (call; will)",
+            "en": "Complete: I promise I ___ you tomorrow. (call; will)"
+          },
+          "answer": "will call",
+          "solution": {
+            "ru": "Will + call выражает обещание.",
+            "kk": "Will + call уәдені білдіреді.",
+            "en": "Will + call expresses the promise."
+          }
+        },
+        "option_rationales": {
+          "will send": {
+            "ru": "Will send выражает обещание.",
+            "kk": "Will send уәдені білдіреді.",
+            "en": "Will send expresses the promise."
+          },
+          "sent": {
+            "ru": "Sent относится к прошлому.",
+            "kk": "Sent өткен шаққа қатысты.",
+            "en": "Sent is past."
+          },
+          "am send": {
+            "ru": "Am send неверно соединяет be и V1.",
+            "kk": "Am send be мен V1-ді қате біріктіреді.",
+            "en": "Am send incorrectly combines be and a base verb."
+          },
+          "was sending": {
+            "ru": "Was sending описывает прошлый процесс.",
+            "kk": "Was sending өткен үдерісті білдіреді.",
+            "en": "Was sending is past progressive."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-03-Q5",
@@ -2711,7 +3593,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "First conditional: if + Present Simple, результат will + V1.",
+          "kk": "First conditional: if + Present Simple, нәтиже will + V1.",
+          "en": "First conditional: if + present simple, result will + base verb."
+        },
+        "hint": {
+          "ru": "If you press this button — условие; экран включится как результат.",
+          "kk": "If you press this button шарт; экранның қосылуы нәтиже.",
+          "en": "If you press this button is the condition; the screen turning on is the result."
+        },
+        "progressive_hints": [
+          {
+            "ru": "If you press this button — условие; экран включится как результат.",
+            "kk": "If you press this button шарт; экранның қосылуы нәтиже.",
+            "en": "If you press this button is the condition; the screen turning on is the result."
+          },
+          {
+            "ru": "First conditional: if + Present Simple, результат will + V1.",
+            "kk": "First conditional: if + Present Simple, нәтиже will + V1.",
+            "en": "First conditional: if + present simple, result will + base verb."
+          },
+          {
+            "ru": "Сравни If you heat the water, it will boil (возможный будущий результат).",
+            "kk": "If you heat the water, it will boil мысалын қара (ықтимал болашақ нәтиже).",
+            "en": "Compare If you heat the water, it will boil as a possible future result."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "If you press this button — условие; экран включится как результат.",
+            "kk": "If you press this button шарт; экранның қосылуы нәтиже.",
+            "en": "If you press this button is the condition; the screen turning on is the result."
+          },
+          {
+            "ru": "First conditional: if + Present Simple, результат will + V1.",
+            "kk": "First conditional: if + Present Simple, нәтиже will + V1.",
+            "en": "First conditional: if + present simple, result will + base verb."
+          },
+          {
+            "en": "First conditional result: if + present, 'will + base verb' for the expected future effect.",
+            "ru": "В первом условном предложении if + Present Simple задаёт условие, will turn — ожидаемый будущий результат.",
+            "kk": "Бірінші шартты сөйлемде if + Present Simple шартты, will turn күтілетін болашақ нәтижені білдіреді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: If you press this button, the screen will turn on.",
+          "kk": "Тексер: If you press this button, the screen will turn on.",
+          "en": "Check: If you press this button, the screen will turn on."
+        },
+        "trap": {
+          "ru": "Turned относится к прошлому.",
+          "kk": "Turned өткен шаққа қатысты.",
+          "en": "Turned is past."
+        },
+        "alternative": {
+          "ru": "Сравни If you heat the water, it will boil (возможный будущий результат).",
+          "kk": "If you heat the water, it will boil мысалын қара (ықтимал болашақ нәтиже).",
+          "en": "Compare If you heat the water, it will boil as a possible future result."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: If you study tonight, you ___ ready tomorrow. (be; will)",
+            "kk": "Бос орынды толтыр: If you study tonight, you ___ ready tomorrow. (be; will)",
+            "en": "Complete: If you study tonight, you ___ ready tomorrow. (be; will)"
+          },
+          "answer": "will be",
+          "solution": {
+            "ru": "If + present, результат will + be.",
+            "kk": "If + present, нәтиже will + be.",
+            "en": "If + present, result will + be."
+          }
+        },
+        "option_rationales": {
+          "will turn": {
+            "ru": "Will turn соответствует ожидаемому будущему результату.",
+            "kk": "Will turn күтілетін болашақ нәтижеге сай.",
+            "en": "Will turn matches the future result."
+          },
+          "turned": {
+            "ru": "Turned относится к прошлому.",
+            "kk": "Turned өткен шаққа қатысты.",
+            "en": "Turned is past."
+          },
+          "turning": {
+            "ru": "Turning не личная форма.",
+            "kk": "Turning жіктелген форма емес.",
+            "en": "Turning lacks a finite verb."
+          },
+          "have turned": {
+            "ru": "Have turned не согласуется с screen и не выражает нужный результат.",
+            "kk": "Have turned screen-мен қиыспайды әрі қажетті нәтижені білдірмейді.",
+            "en": "Have turned disagrees with screen and does not express the future result."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-04-Q1",
