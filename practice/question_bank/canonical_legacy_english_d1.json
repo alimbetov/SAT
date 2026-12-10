@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded.",
+  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.3A: 40 A1/A2 items have localized KK/RU explanations; English stems/options intentionally preserved. Independent review pending.",
   "questions": [
     {
       "id": "D1-EN-A1-02-Q1",
@@ -20,10 +20,13 @@
       "key": "B",
       "answer_en": "goes",
       "explanation": {
-        "en": "Third-person singular in Present Simple adds -s: Sara goes. A daily routine uses Present Simple."
+        "en": "Third-person singular in Present Simple adds -s: Sara goes. A daily routine uses Present Simple.",
+        "ru": "Every morning указывает на регулярное действие. В Present Simple с Sara (she) к go добавляется -es: goes.",
+        "kk": "Every morning тұрақты әрекетті білдіреді. Present Simple-де Sara (she) бастауышымен go етістігіне -es жалғанады: goes."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-02-Q2",
@@ -42,10 +45,13 @@
       "key": "C",
       "answer_en": "drink",
       "explanation": {
-        "en": "Plural subject 'parents' takes base verb 'drink' in Present Simple."
+        "en": "Plural subject 'parents' takes base verb 'drink' in Present Simple.",
+        "ru": "Parents — множественное число, поэтому Present Simple использует исходную форму drink, без -s.",
+        "kk": "Parents — көпше бастауыш, сондықтан Present Simple-де drink негізгі формасы -s жалғауынсыз қолданылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-02-Q3",
@@ -64,10 +70,13 @@
       "key": "A",
       "answer_en": "speak",
       "explanation": {
-        "en": "After auxiliary 'does', use the bare infinitive 'speak', not 'speaks'."
+        "en": "After auxiliary 'does', use the bare infinitive 'speak', not 'speaks'.",
+        "ru": "Does уже выражает третье лицо единственного числа. После него нужна исходная форма speak, а не speaks.",
+        "kk": "Does үшінші жақтың жекеше түрін білдіреді. Одан кейін speaks емес, speak негізгі формасы керек."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-02-Q4",
@@ -86,10 +95,13 @@
       "key": "C",
       "answer_en": "does",
       "explanation": {
-        "en": "Present Simple negation for 'my brother' is 'does not + base verb'."
+        "en": "Present Simple negation for 'my brother' is 'does not + base verb'.",
+        "ru": "My brother соответствует he. Отрицание Present Simple: does not + like. Не добавляем -s к like.",
+        "kk": "My brother he есімдігіне сәйкес. Present Simple болымсыз түрі: does not + like. Like етістігіне -s жалғанбайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-02-Q5",
@@ -108,10 +120,13 @@
       "key": "B",
       "answer_en": "Where does Laura work?",
       "explanation": {
-        "en": "Wh-question in Present Simple: Where + does + singular subject + base verb?"
+        "en": "Wh-question in Present Simple: Where + does + singular subject + base verb?",
+        "ru": "Вопрос о месте работы: Where + does + Laura + work? После does глагол имеет базовую форму.",
+        "kk": "Жұмыс орны туралы сұрақ: Where + does + Laura + work? Does-тен кейін етістіктің негізгі формасы қолданылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-03-Q1",
@@ -130,10 +145,13 @@
       "key": "B",
       "answer_en": "an",
       "explanation": {
-        "en": "Before the vowel sound in 'apple', use the indefinite article 'an'."
+        "en": "Before the vowel sound in 'apple', use the indefinite article 'an'.",
+        "ru": "Apple начинается с гласного звука и обозначает один неопределённый предмет. Поэтому an apple.",
+        "kk": "Apple дауысты дыбыстан басталады және бір белгісіз затты білдіреді. Сондықтан an apple."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-03-Q2",
@@ -152,10 +170,13 @@
       "key": "C",
       "answer_en": "children",
       "explanation": {
-        "en": "'Child' has irregular plural 'children'."
+        "en": "'Child' has irregular plural 'children'.",
+        "ru": "Child имеет неправильную форму множественного числа children. Окончание -s к children не добавляется.",
+        "kk": "Child сөзінің бұрыс көпше түрі — children. Children сөзіне -s қосылмайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-03-Q3",
@@ -174,10 +195,13 @@
       "key": "C",
       "answer_en": "Those",
       "explanation": {
-        "en": "'Those' refers to plural items at a distance; 'these' refers to ones nearby."
+        "en": "'Those' refers to plural items at a distance; 'these' refers to ones nearby.",
+        "ru": "Over there указывает на удалённость, books — множественное число. Those означает «те», these — «эти».",
+        "kk": "Over there алыстықты, books көпше түрді білдіреді. Those — анау заттар, these — мынау заттар."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-03-Q4",
@@ -196,10 +220,13 @@
       "key": "B",
       "answer_en": "an",
       "explanation": {
-        "en": "'Engineer' begins with a vowel sound, so a singular indefinite profession takes 'an'."
+        "en": "'Engineer' begins with a vowel sound, so a singular indefinite profession takes 'an'.",
+        "ru": "Engineer — профессия в единственном числе, слово начинается с гласного звука. Нужен an.",
+        "kk": "Engineer — жекеше түрдегі мамандық атауы, сөз дауысты дыбыстан басталады. An қажет."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-03-Q5",
@@ -218,10 +245,13 @@
       "key": "C",
       "answer_en": "The",
       "explanation": {
-        "en": "For the unique sun of Earth in this context, English uses 'the sun'."
+        "en": "For the unique sun of Earth in this context, English uses 'the sun'.",
+        "ru": "Речь об известном единственном Солнце в земном контексте. Употребляем определённый артикль the.",
+        "kk": "Жер туралы мәнмәтінде белгілі жалғыз Күн айтылған. The белгілілік артиклі қолданылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-04-Q1",
@@ -240,10 +270,13 @@
       "key": "B",
       "answer_en": "There is",
       "explanation": {
-        "en": "Singular countable noun 'a book' follows 'There is'."
+        "en": "Singular countable noun 'a book' follows 'There is'.",
+        "ru": "A book — один предмет. В конструкции существования используем There is + существительное в единственном числе.",
+        "kk": "A book — бір зат. Бар болуды білдіретін құрылым: There is + жекеше зат есім."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-04-Q2",
@@ -262,10 +295,13 @@
       "key": "C",
       "answer_en": "There are",
       "explanation": {
-        "en": "Plural 'three chairs' takes 'There are'."
+        "en": "Plural 'three chairs' takes 'There are'.",
+        "ru": "Three chairs — множественное число. Стандартная форма: There are three chairs.",
+        "kk": "Three chairs — көпше түр. Дұрыс құрылым: There are three chairs."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-04-Q3",
@@ -284,10 +320,13 @@
       "key": "B",
       "answer_en": "under",
       "explanation": {
-        "en": "'Under' means below the table; 'on' would mean on its upper surface."
+        "en": "'Under' means below the table; 'on' would mean on its upper surface.",
+        "ru": "Below its surface означает ниже поверхности. Under the table — под столом, on the table — на столе.",
+        "kk": "Below its surface бетінен төмен дегенді білдіреді. Under the table — үстел астында, on the table — үстел үстінде."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-04-Q4",
@@ -306,10 +345,13 @@
       "key": "B",
       "answer_en": "aren't",
       "explanation": {
-        "en": "Plural 'apples' with 'any' in a negative existential sentence takes 'There aren't'."
+        "en": "Plural 'apples' with 'any' in a negative existential sentence takes 'There aren't'.",
+        "ru": "Apples — множественное число. Отрицание конструкции there are: there aren't any apples.",
+        "kk": "Apples — көпше түр. There are құрылымының болымсыз түрі: there aren't any apples."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-04-Q5",
@@ -328,10 +370,13 @@
       "key": "C",
       "answer_en": "There are two windows.",
       "explanation": {
-        "en": "Plural 'two windows' requires 'There are two windows'."
+        "en": "Plural 'two windows' requires 'There are two windows'.",
+        "ru": "Two windows — два окна. Для множественного числа требуется there are, не there is.",
+        "kk": "Two windows — екі терезе. Көпше түрде there is емес, there are керек."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-05-Q1",
@@ -350,10 +395,13 @@
       "key": "A",
       "answer_en": "my",
       "explanation": {
-        "en": "A possessive determiner before a noun is 'my'; 'mine' stands without the noun."
+        "en": "A possessive determiner before a noun is 'my'; 'mine' stands without the noun.",
+        "ru": "Перед существительным notebook нужен притяжательный определитель my. Mine используется самостоятельно: It is mine.",
+        "kk": "Notebook зат есімінің алдында my тәуелдік анықтауышы керек. Mine жеке қолданылады: It is mine."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-05-Q2",
@@ -372,10 +420,13 @@
       "key": "C",
       "answer_en": "his",
       "explanation": {
-        "en": "The possessive pronoun 'his' stands alone: 'They are his'."
+        "en": "The possessive pronoun 'his' stands alone: 'They are his'.",
+        "ru": "His — притяжательное местоимение, обозначающее принадлежность Омару. He — подлежащее, him — дополнение.",
+        "kk": "His Омарға тиесілі екенін білдіретін тәуелдік есімдігі. He — бастауыш, him — толықтауыш."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-05-Q3",
@@ -394,10 +445,13 @@
       "key": "B",
       "answer_en": "can",
       "explanation": {
-        "en": "Modal 'can' has no -s and takes a base verb: 'She can swim'."
+        "en": "Modal 'can' has no -s and takes a base verb: 'She can swim'.",
+        "ru": "Can — модальный глагол: не получает -s и требует базовой формы без to. She can swim.",
+        "kk": "Can — модаль етістік: -s жалғанбайды және to-сыз негізгі форма керек. She can swim."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-05-Q4",
@@ -416,10 +470,13 @@
       "key": "A",
       "answer_en": "Can you ride a bicycle?",
       "explanation": {
-        "en": "A neutral ability question places modal before subject: 'Can you ride...?'"
+        "en": "A neutral ability question places modal before subject: 'Can you ride...?'",
+        "ru": "В нейтральном общем вопросе can ставится перед подлежащим: Can you ride...? Вспомогательное do не требуется.",
+        "kk": "Бейтарап жалпы сұрақта can бастауыштың алдына қойылады: Can you ride...? Do көмекші етістігі қажет емес."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A1-05-Q5",
@@ -438,10 +495,13 @@
       "key": "C",
       "answer_en": "Do",
       "explanation": {
-        "en": "'Parents' is plural, so Present Simple question uses 'Do ... live?'"
+        "en": "'Parents' is plural, so Present Simple question uses 'Do ... live?'",
+        "ru": "Parents — множественное число. Вопрос Present Simple образуется с do + subject + live.",
+        "kk": "Parents — көпше бастауыш. Present Simple сұрағы do + subject + live арқылы құрылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "A1"
+      "level": "A1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-01-Q1",
@@ -460,10 +520,13 @@
       "key": "B",
       "answer_en": "walks",
       "explanation": {
-        "en": "'Usually' signals routine, so Present Simple for Tom is 'walks'."
+        "en": "'Usually' signals routine, so Present Simple for Tom is 'walks'.",
+        "ru": "Usually описывает привычку, даже если сегодня ситуация другая. Tom (he) + walks в Present Simple.",
+        "kk": "Usually бүгінгі жағдай өзгеше болса да әдетті білдіреді. Present Simple-де Tom (he) + walks."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-01-Q2",
@@ -482,10 +545,13 @@
       "key": "C",
       "answer_en": "are taking",
       "explanation": {
-        "en": "'Right now' describes an action in progress: 'are taking'."
+        "en": "'Right now' describes an action in progress: 'are taking'.",
+        "ru": "Right now показывает действие в процессе. Students — множественное число: are + taking.",
+        "kk": "Right now жүріп жатқан әрекетті көрсетеді. Students — көпше түр: are + taking."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-01-Q3",
@@ -504,10 +570,13 @@
       "key": "B",
       "answer_en": "is crying",
       "explanation": {
-        "en": "'Listen!' describes a sound happening now, so Present Continuous 'is crying'."
+        "en": "'Listen!' describes a sound happening now, so Present Continuous 'is crying'.",
+        "ru": "Listen! обращает внимание на звук сейчас. A baby — единственное число, поэтому is crying.",
+        "kk": "Listen! дәл қазір естілетін дыбысқа назар аудартады. A baby — жекеше, сондықтан is crying."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-01-Q4",
@@ -526,10 +595,13 @@
       "key": "B",
       "answer_en": "I know the answer.",
       "explanation": {
-        "en": "The stative verb 'know' normally uses Present Simple, not the progressive for this meaning."
+        "en": "The stative verb 'know' normally uses Present Simple, not the progressive for this meaning.",
+        "ru": "Know в значении «знать» описывает состояние, а не процесс. Стандартная форма I know the answer.",
+        "kk": "Know «білу» мағынасында үдерісті емес, күйді білдіреді. Дұрыс форма: I know the answer."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-01-Q5",
@@ -548,10 +620,13 @@
       "key": "C",
       "answer_en": "is working",
       "explanation": {
-        "en": "'At this moment' points to an action happening now, so 'is working' describes what Nina is doing; 'works' refers to a general routine."
+        "en": "'At this moment' points to an action happening now, so 'is working' describes what Nina is doing; 'works' refers to a general routine.",
+        "ru": "Normally works описывает привычку, at this moment — текущее действие. Поэтому is working.",
+        "kk": "Normally works әдетті, at this moment қазіргі әрекетті білдіреді. Сондықтан is working."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-03-Q1",
@@ -570,10 +645,13 @@
       "key": "A",
       "answer_en": "is going to rain",
       "explanation": {
-        "en": "Current visible evidence supports the prediction 'is going to rain'."
+        "en": "Current visible evidence supports the prediction 'is going to rain'.",
+        "ru": "Тёмные облака — наблюдаемое доказательство будущего дождя. Конструкция be going to подходит для прогноза на основе признаков.",
+        "kk": "Қара бұлттар — алдағы жаңбырдың байқалатын белгісі. Be going to көрінетін дәлелге сүйенген болжамға сай."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-03-Q2",
@@ -592,10 +670,13 @@
       "key": "C",
       "answer_en": "will answer",
       "explanation": {
-        "en": "A spontaneous decision made now is naturally expressed with 'will answer'."
+        "en": "A spontaneous decision made now is naturally expressed with 'will answer'.",
+        "ru": "Решение принято непосредственно сейчас, когда звонит телефон: will + answer.",
+        "kk": "Шешім телефон шырылдаған сәтте қабылданды: will + answer."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-03-Q3",
@@ -614,10 +695,13 @@
       "key": "B",
       "answer_en": "are going to buy",
       "explanation": {
-        "en": "A prior intention or plan takes 'are going to + base verb'."
+        "en": "A prior intention or plan takes 'are going to + base verb'.",
+        "ru": "Have decided показывает уже принятое намерение. They are going to buy: be going to + базовый глагол.",
+        "kk": "Have decided бұрын қабылданған ниетті көрсетеді. They are going to buy: be going to + негізгі етістік."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-03-Q4",
@@ -636,10 +720,13 @@
       "key": "A",
       "answer_en": "will send",
       "explanation": {
-        "en": "Promises commonly use 'will + base verb': 'I will send'."
+        "en": "Promises commonly use 'will + base verb': 'I will send'.",
+        "ru": "Promise выражает обещание на будущее. Используем will + send без окончания -s.",
+        "kk": "Promise болашаққа уәдені білдіреді. Will + send қолданылады, -s жалғанбайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-03-Q5",
@@ -658,10 +745,13 @@
       "key": "A",
       "answer_en": "will turn",
       "explanation": {
-        "en": "First conditional result: if + present, 'will + base verb' for the expected future effect."
+        "en": "First conditional result: if + present, 'will + base verb' for the expected future effect.",
+        "ru": "В первом условном предложении if + Present Simple задаёт условие, will turn — ожидаемый будущий результат.",
+        "kk": "Бірінші шартты сөйлемде if + Present Simple шартты, will turn күтілетін болашақ нәтижені білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-04-Q1",
@@ -680,10 +770,13 @@
       "key": "B",
       "answer_en": "many",
       "explanation": {
-        "en": "'Apples' is a countable plural; use 'many' in a quantity question."
+        "en": "'Apples' is a countable plural; use 'many' in a quantity question.",
+        "ru": "Apples можно посчитать, это множественное число. How many спрашивает количество предметов; how much — объём или массу.",
+        "kk": "Apples саналатын көпше зат есім. How many заттардың санын, how much көлемді не мөлшерді сұрайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-04-Q2",
@@ -702,10 +795,13 @@
       "key": "C",
       "answer_en": "little",
       "explanation": {
-        "en": "'Milk' is uncountable; 'little' means not much. 'Few' applies to countable nouns."
+        "en": "'Milk' is uncountable; 'little' means not much. 'Few' applies to countable nouns.",
+        "ru": "Milk неисчисляемо. Very little означает, что молока почти не осталось. Few применяется к исчисляемым предметам.",
+        "kk": "Milk саналмайды. Very little сүттің өте аз қалғанын білдіреді. Few саналатын заттарға қолданылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-04-Q3",
@@ -724,10 +820,13 @@
       "key": "B",
       "answer_en": "bigger",
       "explanation": {
-        "en": "Comparison between two uses comparative adjective 'bigger ... than'."
+        "en": "Comparison between two uses comparative adjective 'bigger ... than'.",
+        "ru": "Than вводит сравнение двух комнат. Сравнительная степень big — bigger с удвоенной g.",
+        "kk": "Than екі бөлмені салыстырады. Big сын есімінің салыстырмалы шырайы — bigger, g қосарланады."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-04-Q4",
@@ -746,10 +845,13 @@
       "key": "C",
       "answer_en": "fastest",
       "explanation": {
-        "en": "Superlative among all runners is 'the fastest'."
+        "en": "Superlative among all runners is 'the fastest'.",
+        "ru": "Of all обозначает сравнение со всей группой. Превосходная степень fast — fastest.",
+        "kk": "Of all бүкіл топпен салыстыруды білдіреді. Fast сын есімінің асырмалы шырайы — fastest."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-04-Q5",
@@ -768,10 +870,13 @@
       "key": "B",
       "answer_en": "fewer",
       "explanation": {
-        "en": "'Students' is countable plural, so 'fewer' compares numbers; 'less' normally compares uncountable amounts."
+        "en": "'Students' is countable plural, so 'fewer' compares numbers; 'less' normally compares uncountable amounts.",
+        "ru": "Students — исчисляемое множественное существительное. Fewer сравнивает число учеников; less обычно относится к неисчисляемому количеству.",
+        "kk": "Students — саналатын көпше зат есім. Fewer оқушылар санын салыстырады; less әдетте саналмайтын мөлшерге қатысты."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-05-Q1",
@@ -790,10 +895,13 @@
       "key": "B",
       "answer_en": "must",
       "explanation": {
-        "en": "'Must' expresses a strong obligation: drivers must stop."
+        "en": "'Must' expresses a strong obligation: drivers must stop.",
+        "ru": "Красный сигнал требует остановки. Must выражает обязательность, may и can — разрешение или возможность.",
+        "kk": "Қызыл бағдаршам тоқтауды талап етеді. Must міндеттілікті, may және can рұқсат не мүмкіндікті білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-05-Q2",
@@ -812,10 +920,13 @@
       "key": "A",
       "answer_en": "should",
       "explanation": {
-        "en": "'Should' expresses advice. The other options are ungrammatical or mean prohibition/possible non-action."
+        "en": "'Should' expresses advice. The other options are ungrammatical or mean prohibition/possible non-action.",
+        "ru": "You look exhausted задаёт контекст совета. Should get some rest — рекомендация отдохнуть.",
+        "kk": "You look exhausted кеңес беру мәнмәтінін жасайды. Should get some rest — демалу туралы кеңес."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-05-Q3",
@@ -834,10 +945,13 @@
       "key": "B",
       "answer_en": "could",
       "explanation": {
-        "en": "Past ability is expressed with 'could + base verb'."
+        "en": "Past ability is expressed with 'could + base verb'.",
+        "ru": "When she was four указывает на способность в прошлом. Could + count, без to.",
+        "kk": "When she was four өткендегі қабілетті көрсетеді. Could + count, to қолданылмайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-05-Q4",
@@ -856,10 +970,13 @@
       "key": "C",
       "answer_en": "rains",
       "explanation": {
-        "en": "First conditional uses Present Simple in the if-clause: 'If it rains, we will ...'."
+        "en": "First conditional uses Present Simple in the if-clause: 'If it rains, we will ...'.",
+        "ru": "В условной части первого типа используем Present Simple: If it rains tomorrow. Will стоит в главной части.",
+        "kk": "Бірінші типті шартты сөйлемнің if бөлігінде Present Simple қолданылады: If it rains tomorrow. Will басыңқы бөлікте тұрады."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-A2-05-Q5",
@@ -878,10 +995,13 @@
       "key": "B",
       "answer_en": "because",
       "explanation": {
-        "en": "'Because' gives the reason for staying indoors. The other conjunctions express contrast or conditions."
+        "en": "'Because' gives the reason for staying indoors. The other conjunctions express contrast or conditions.",
+        "ru": "Because вводит причину: мы остались дома, поскольку шёл сильный дождь. Although обозначает уступку, unless — условие.",
+        "kk": "Because себепті енгізеді: қатты жаңбыр жауғандықтан үйде қалдық. Although қарсылықты, unless шартты білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "A2"
+      "level": "A2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-02-Q1",
