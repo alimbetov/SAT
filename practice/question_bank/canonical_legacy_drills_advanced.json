@@ -14338,7 +14338,88 @@
           "kk": "50"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для неотрицательных a,b верно √(ab)=√a·√b. Извлекай полный квадрат из подкоренного выражения.",
+          "kk": "Теріс емес a,b үшін √(ab)=√a·√b. Түбір астындағы өрнектен толық квадратты шығар.",
+          "en": "For nonnegative a,b, √(ab)=√a·√b. Extract perfect-square factors from the radicand."
+        },
+        "hint": {
+          "ru": "Найди наибольший полный квадрат, делящий подкоренное число.",
+          "kk": "Түбір астындағы санды бөлетін ең үлкен толық квадратты тап.",
+          "en": "Find the largest perfect-square factor of the radicand."
+        },
+        "steps": [
+          {
+            "ru": "50=25·2",
+            "kk": "50=25·2",
+            "en": "50=25·2"
+          },
+          {
+            "ru": "√50=√25·√2",
+            "kk": "√50=√25·√2",
+            "en": "√50=√25·√2"
+          },
+          {
+            "ru": "5√2",
+            "kk": "5√2",
+            "en": "5√2"
+          }
+        ],
+        "check": {
+          "ru": "(5√2)²=50",
+          "kk": "(5√2)²=50",
+          "en": "(5√2)²=50"
+        },
+        "trap": {
+          "ru": "Корень произведения можно разделять при допустимых знаках, но корень суммы нельзя распределять.",
+          "kk": "Жарамды таңбаларда көбейтінді түбірін бөлуге болады, бірақ қосынды түбірін бөлуге болмайды.",
+          "en": "A product radical splits under appropriate signs; a sum radical does not distribute."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: √98=a√2; a≥0",
+            "kk": "a-ны тап: √98=a√2; a≥0",
+            "en": "Find a: √98=a√2; a≥0"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "98=49·2 ⇒ a=7",
+            "kk": "98=49·2 ⇒ a=7",
+            "en": "98=49·2 ⇒ a=7"
+          }
+        },
+        "option_rationales": {
+          "50": {
+            "ru": "50²=2500",
+            "kk": "50²=2500",
+            "en": "50²=2500"
+          },
+          "5√2": {
+            "ru": "(5√2)²=50",
+            "kk": "(5√2)²=50",
+            "en": "(5√2)²=50"
+          },
+          "10√5": {
+            "ru": "(10√5)²=500",
+            "kk": "(10√5)²=500",
+            "en": "(10√5)²=500"
+          },
+          "25√2": {
+            "ru": "(25√2)²=1250",
+            "kk": "(25√2)²=1250",
+            "en": "(25√2)²=1250"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-02",
@@ -14390,7 +14471,88 @@
           "kk": "2x"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рациональная степень a^(m/n) при a≥0 и положительных целых m,n означает (ⁿ√a)^m. Для отрицательного a действительная интерпретация требует нечётного знаменателя сокращённой дроби.",
+          "kk": "a≥0 және оң бүтін m,n кезінде a^(m/n)=(ⁿ√a)^m. Теріс a үшін нақты мәнде қысқартылған бөлшектің бөлімі тақ болуы керек.",
+          "en": "For a≥0 and positive integers m,n, a^(m/n)=(ⁿ√a)^m. For negative a, a real rational power requires an odd denominator in lowest terms."
+        },
+        "hint": {
+          "ru": "Знаменатель показателя задаёт степень корня, числитель — степень результата.",
+          "kk": "Көрсеткіштің бөлімі түбір дәрежесін, алымы нәтиже дәрежесін береді.",
+          "en": "The exponent denominator gives the root index, and numerator gives the resulting power."
+        },
+        "steps": [
+          {
+            "ru": "x≥0",
+            "kk": "x≥0",
+            "en": "x≥0"
+          },
+          {
+            "ru": "(√x)²=x",
+            "kk": "(√x)²=x",
+            "en": "(√x)²=x"
+          },
+          {
+            "ru": "x^(1/2)=√x",
+            "kk": "x^(1/2)=√x",
+            "en": "x^(1/2)=√x"
+          }
+        ],
+        "check": {
+          "ru": "x=16 ⇒ 16^(1/2)=4",
+          "kk": "x=16 ⇒ 16^(1/2)=4",
+          "en": "x=16 ⇒ 16^(1/2)=4"
+        },
+        "trap": {
+          "ru": "Не путай показатель 1/2 с делением числа на 2.",
+          "kk": "1/2 көрсеткішін санды 2-ге бөлумен шатастырма.",
+          "en": "Do not confuse exponent 1/2 with division by 2."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: 81^(1/2)",
+            "kk": "Есепте: 81^(1/2)",
+            "en": "Calculate: 81^(1/2)"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "9²=81",
+            "kk": "9²=81",
+            "en": "9²=81"
+          }
+        },
+        "option_rationales": {
+          "x/2": {
+            "ru": "x=16 ⇒ x/2=8≠4",
+            "kk": "x=16 ⇒ x/2=8≠4",
+            "en": "x=16 ⇒ x/2=8≠4"
+          },
+          "√x": {
+            "ru": "16^(1/2)=4",
+            "kk": "16^(1/2)=4",
+            "en": "16^(1/2)=4"
+          },
+          "x²": {
+            "ru": "16²=256",
+            "kk": "16²=256",
+            "en": "16²=256"
+          },
+          "2x": {
+            "ru": "2·16=32",
+            "kk": "2·16=32",
+            "en": "2·16=32"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-03",
@@ -14442,7 +14604,88 @@
           "kk": "x²/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рациональная степень a^(m/n) при a≥0 и положительных целых m,n означает (ⁿ√a)^m. Для отрицательного a действительная интерпретация требует нечётного знаменателя сокращённой дроби.",
+          "kk": "a≥0 және оң бүтін m,n кезінде a^(m/n)=(ⁿ√a)^m. Теріс a үшін нақты мәнде қысқартылған бөлшектің бөлімі тақ болуы керек.",
+          "en": "For a≥0 and positive integers m,n, a^(m/n)=(ⁿ√a)^m. For negative a, a real rational power requires an odd denominator in lowest terms."
+        },
+        "hint": {
+          "ru": "Знаменатель показателя задаёт степень корня, числитель — степень результата.",
+          "kk": "Көрсеткіштің бөлімі түбір дәрежесін, алымы нәтиже дәрежесін береді.",
+          "en": "The exponent denominator gives the root index, and numerator gives the resulting power."
+        },
+        "steps": [
+          {
+            "ru": "∛(x²)=(x²)^(1/3)",
+            "kk": "∛(x²)=(x²)^(1/3)",
+            "en": "∛(x²)=(x²)^(1/3)"
+          },
+          {
+            "ru": "(x²)^(1/3)=x^(2/3)",
+            "kk": "(x²)^(1/3)=x^(2/3)",
+            "en": "(x²)^(1/3)=x^(2/3)"
+          },
+          {
+            "ru": "x^(2/3)=(∛x)²",
+            "kk": "x^(2/3)=(∛x)²",
+            "en": "x^(2/3)=(∛x)²"
+          }
+        ],
+        "check": {
+          "ru": "x=−8 ⇒ ∛64=4=(−2)²",
+          "kk": "x=−8 ⇒ ∛64=4=(−2)²",
+          "en": "x=−8 ⇒ ∛64=4=(−2)²"
+        },
+        "trap": {
+          "ru": "Не путай показатель 1/2 с делением числа на 2.",
+          "kk": "1/2 көрсеткішін санды 2-ге бөлумен шатастырма.",
+          "en": "Do not confuse exponent 1/2 with division by 2."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: 27^(2/3)",
+            "kk": "Есепте: 27^(2/3)",
+            "en": "Calculate: 27^(2/3)"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "(∛27)²=3²=9",
+            "kk": "(∛27)²=3²=9",
+            "en": "(∛27)²=3²=9"
+          }
+        },
+        "option_rationales": {
+          "x^(2/3)": {
+            "ru": "∛(x²)=x^(2/3)",
+            "kk": "∛(x²)=x^(2/3)",
+            "en": "∛(x²)=x^(2/3)"
+          },
+          "x^(3/2)": {
+            "ru": "x=8 ⇒ x^(3/2)=16√2≠4",
+            "kk": "x=8 ⇒ x^(3/2)=16√2≠4",
+            "en": "x=8 ⇒ x^(3/2)=16√2≠4"
+          },
+          "x^6": {
+            "ru": "8⁶≠4",
+            "kk": "8⁶≠4",
+            "en": "8⁶≠4"
+          },
+          "x²/3": {
+            "ru": "8²/3≠4",
+            "kk": "8²/3≠4",
+            "en": "8²/3≠4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-04",
@@ -14465,7 +14708,66 @@
         "ru": "Решите √(x+1)=5.",
         "kk": "√(x+1)=5 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "x+1≥0",
+            "kk": "x+1≥0",
+            "en": "x+1≥0"
+          },
+          {
+            "ru": "x+1=25",
+            "kk": "x+1=25",
+            "en": "x+1=25"
+          },
+          {
+            "ru": "x=24",
+            "kk": "x=24",
+            "en": "x=24"
+          }
+        ],
+        "check": {
+          "ru": "√(24+1)=5",
+          "kk": "√(24+1)=5",
+          "en": "√(24+1)=5"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(x+4)=6",
+            "kk": "Нақты x-ті тап: √(x+4)=6",
+            "en": "Find real x: √(x+4)=6"
+          },
+          "answer": "32",
+          "solution": {
+            "ru": "x+4=36 ⇒ x=32; √36=6",
+            "kk": "x+4=36 ⇒ x=32; √36=6",
+            "en": "x+4=36 ⇒ x=32; √36=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-05",
@@ -14488,7 +14790,66 @@
         "ru": "Решите √(2x+3)=x, найдите допустимый действительный корень.",
         "kk": "√(2x+3)=x теңдеуінің жарамды нақты түбірін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "2x+3≥0; x≥0",
+            "kk": "2x+3≥0; x≥0",
+            "en": "2x+3≥0; x≥0"
+          },
+          {
+            "ru": "x²−2x−3=(x−3)(x+1)=0",
+            "kk": "x²−2x−3=(x−3)(x+1)=0",
+            "en": "x²−2x−3=(x−3)(x+1)=0"
+          },
+          {
+            "ru": "x=3; x=−1<0",
+            "kk": "x=3; x=−1<0",
+            "en": "x=3; x=−1<0"
+          }
+        ],
+        "check": {
+          "ru": "√9=3; √1=1≠−1",
+          "kk": "√9=3; √1=1≠−1",
+          "en": "√9=3; √1=1≠−1"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(3x+4)=x",
+            "kk": "Нақты x-ті тап: √(3x+4)=x",
+            "en": "Find real x: √(3x+4)=x"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "x≥0; x²−3x−4=(x−4)(x+1)=0; √16=4",
+            "kk": "x≥0; x²−3x−4=(x−4)(x+1)=0; √16=4",
+            "en": "x≥0; x²−3x−4=(x−4)(x+1)=0; √16=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-06",
@@ -14511,7 +14872,66 @@
         "ru": "Найдите наименьшее x в области определения √(x−4).",
         "kk": "√(x−4) анықталу облысындағы ең кіші x-ті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Арифметический квадратный корень в действительных числах определён при неотрицательном подкоренном выражении.",
+          "kk": "Нақты сандарда арифметикалық квадрат түбір түбір астындағы өрнек теріс емес кезде анықталған.",
+          "en": "A principal square root is real only when its radicand is nonnegative."
+        },
+        "hint": {
+          "ru": "Приравняй подкоренное выражение к нулю и реши неравенство ≥0.",
+          "kk": "Түбір астындағы өрнекті нөлге теңестіріп, ≥0 теңсіздігін шеш.",
+          "en": "Set the radicand to zero and solve the inequality ≥0."
+        },
+        "steps": [
+          {
+            "ru": "x−4≥0",
+            "kk": "x−4≥0",
+            "en": "x−4≥0"
+          },
+          {
+            "ru": "x≥4",
+            "kk": "x≥4",
+            "en": "x≥4"
+          },
+          {
+            "ru": "min x=4",
+            "kk": "min x=4",
+            "en": "min x=4"
+          }
+        ],
+        "check": {
+          "ru": "√(4−4)=0; x=3 ⇒ −1<0",
+          "kk": "√(4−4)=0; x=3 ⇒ −1<0",
+          "en": "√(4−4)=0; x=3 ⇒ −1<0"
+        },
+        "trap": {
+          "ru": "Ноль под корнем допустим, отрицательное число — нет.",
+          "kk": "Түбір астында нөл жарамды, теріс сан жарамсыз.",
+          "en": "Zero under the radical is allowed; a negative radicand is not."
+        },
+        "alternative": {
+          "ru": "Изобрази область на числовой прямой и проверь граничное значение.",
+          "kk": "Облысты сан түзуінде көрсетіп, шекаралық мәнді тексер.",
+          "en": "Draw the domain on a number line and test the boundary."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди наименьшее x в области определения: √(x−9)",
+            "kk": "Анықталу облысындағы ең кіші x-ті тап: √(x−9)",
+            "en": "Find the least x in the domain: √(x−9)"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "x−9≥0 ⇒ x≥9",
+            "kk": "x−9≥0 ⇒ x≥9",
+            "en": "x−9≥0 ⇒ x≥9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-07",
@@ -14534,7 +14954,66 @@
         "ru": "Упростите √72=a√2. Найдите a.",
         "kk": "√72=a√2 өрнегін ықшамдаңыз. a табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для неотрицательных a,b верно √(ab)=√a·√b. Извлекай полный квадрат из подкоренного выражения.",
+          "kk": "Теріс емес a,b үшін √(ab)=√a·√b. Түбір астындағы өрнектен толық квадратты шығар.",
+          "en": "For nonnegative a,b, √(ab)=√a·√b. Extract perfect-square factors from the radicand."
+        },
+        "hint": {
+          "ru": "Найди наибольший полный квадрат, делящий подкоренное число.",
+          "kk": "Түбір астындағы санды бөлетін ең үлкен толық квадратты тап.",
+          "en": "Find the largest perfect-square factor of the radicand."
+        },
+        "steps": [
+          {
+            "ru": "72=36·2",
+            "kk": "72=36·2",
+            "en": "72=36·2"
+          },
+          {
+            "ru": "√72=6√2",
+            "kk": "√72=6√2",
+            "en": "√72=6√2"
+          },
+          {
+            "ru": "a=6",
+            "kk": "a=6",
+            "en": "a=6"
+          }
+        ],
+        "check": {
+          "ru": "(6√2)²=72",
+          "kk": "(6√2)²=72",
+          "en": "(6√2)²=72"
+        },
+        "trap": {
+          "ru": "Корень произведения можно разделять при допустимых знаках, но корень суммы нельзя распределять.",
+          "kk": "Жарамды таңбаларда көбейтінді түбірін бөлуге болады, бірақ қосынды түбірін бөлуге болмайды.",
+          "en": "A product radical splits under appropriate signs; a sum radical does not distribute."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: √200=a√2; a≥0",
+            "kk": "a-ны тап: √200=a√2; a≥0",
+            "en": "Find a: √200=a√2; a≥0"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "200=100·2 ⇒ a=10",
+            "kk": "200=100·2 ⇒ a=10",
+            "en": "200=100·2 ⇒ a=10"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-08",
@@ -14586,7 +15065,88 @@
           "kk": "a^(1/2)=√a"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для неотрицательных a,b верно √(ab)=√a·√b. Извлекай полный квадрат из подкоренного выражения.",
+          "kk": "Теріс емес a,b үшін √(ab)=√a·√b. Түбір астындағы өрнектен толық квадратты шығар.",
+          "en": "For nonnegative a,b, √(ab)=√a·√b. Extract perfect-square factors from the radicand."
+        },
+        "hint": {
+          "ru": "Найди наибольший полный квадрат, делящий подкоренное число.",
+          "kk": "Түбір астындағы санды бөлетін ең үлкен толық квадратты тап.",
+          "en": "Find the largest perfect-square factor of the radicand."
+        },
+        "steps": [
+          {
+            "ru": "a=b=1",
+            "kk": "a=b=1",
+            "en": "a=b=1"
+          },
+          {
+            "ru": "√(1+1)=√2",
+            "kk": "√(1+1)=√2",
+            "en": "√(1+1)=√2"
+          },
+          {
+            "ru": "√1+√1=2 ≠ √2",
+            "kk": "√1+√1=2 ≠ √2",
+            "en": "√1+√1=2 ≠ √2"
+          }
+        ],
+        "check": {
+          "ru": "2²=4≠2",
+          "kk": "2²=4≠2",
+          "en": "2²=4≠2"
+        },
+        "trap": {
+          "ru": "Корень произведения можно разделять при допустимых знаках, но корень суммы нельзя распределять.",
+          "kk": "Жарамды таңбаларда көбейтінді түбірін бөлуге болады, бірақ қосынды түбірін бөлуге болмайды.",
+          "en": "A product radical splits under appropriate signs; a sum radical does not distribute."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Верно ли утверждение? Введи 1 (да) или 0 (нет): √(9+16)=√9+√16",
+            "kk": "Тұжырым дұрыс па? 1 (иә) немесе 0 (жоқ) енгіз: √(9+16)=√9+√16",
+            "en": "Is the statement true? Enter 1 (yes) or 0 (no): √(9+16)=√9+√16"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "5≠7",
+            "kk": "5≠7",
+            "en": "5≠7"
+          }
+        },
+        "option_rationales": {
+          "√(ab)=√a√b for suitable nonnegative values": {
+            "ru": "Верно при a,b≥0.",
+            "kk": "a,b≥0 болса дұрыс.",
+            "en": "True for a,b≥0."
+          },
+          "√(a+b)=√a+√b": {
+            "ru": "a=b=1 ⇒ √2≠2",
+            "kk": "a=b=1 ⇒ √2≠2",
+            "en": "a=b=1 ⇒ √2≠2"
+          },
+          "(√a)²=a for a≥0": {
+            "ru": "a≥0 ⇒ (√a)²=a",
+            "kk": "a≥0 ⇒ (√a)²=a",
+            "en": "a≥0 ⇒ (√a)²=a"
+          },
+          "a^(1/2)=√a": {
+            "ru": "a≥0 ⇒ a^(1/2)=√a",
+            "kk": "a≥0 ⇒ a^(1/2)=√a",
+            "en": "a≥0 ⇒ a^(1/2)=√a"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-09",
@@ -14609,7 +15169,66 @@
         "ru": "Решите √x=7.",
         "kk": "√x=7 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "x≥0",
+            "kk": "x≥0",
+            "en": "x≥0"
+          },
+          {
+            "ru": "(√x)²=7²",
+            "kk": "(√x)²=7²",
+            "en": "(√x)²=7²"
+          },
+          {
+            "ru": "x=49",
+            "kk": "x=49",
+            "en": "x=49"
+          }
+        ],
+        "check": {
+          "ru": "√49=7",
+          "kk": "√49=7",
+          "en": "√49=7"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √x=11",
+            "kk": "Нақты x-ті тап: √x=11",
+            "en": "Find real x: √x=11"
+          },
+          "answer": "121",
+          "solution": {
+            "ru": "x=121; √121=11",
+            "kk": "x=121; √121=11",
+            "en": "x=121; √121=11"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-10",
@@ -14632,7 +15251,66 @@
         "ru": "Решите √(x+5)=x−1.",
         "kk": "√(x+5)=x−1 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "x+5≥0; x−1≥0 ⇒ x≥1",
+            "kk": "x+5≥0; x−1≥0 ⇒ x≥1",
+            "en": "x+5≥0; x−1≥0 ⇒ x≥1"
+          },
+          {
+            "ru": "x+5=(x−1)² ⇒ (x−4)(x+1)=0",
+            "kk": "x+5=(x−1)² ⇒ (x−4)(x+1)=0",
+            "en": "x+5=(x−1)² ⇒ (x−4)(x+1)=0"
+          },
+          {
+            "ru": "x=4; −1<1",
+            "kk": "x=4; −1<1",
+            "en": "x=4; −1<1"
+          }
+        ],
+        "check": {
+          "ru": "√9=3=4−1",
+          "kk": "√9=3=4−1",
+          "en": "√9=3=4−1"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(x+10)=x−2",
+            "kk": "Нақты x-ті тап: √(x+10)=x−2",
+            "en": "Find real x: √(x+10)=x−2"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "x≥2; x+10=(x−2)² ⇒ x²−5x−6=(x−6)(x+1)=0; √16=4",
+            "kk": "x≥2; x+10=(x−2)² ⇒ x²−5x−6=(x−6)(x+1)=0; √16=4",
+            "en": "x≥2; x+10=(x−2)² ⇒ x²−5x−6=(x−6)(x+1)=0; √16=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-01",
@@ -14684,7 +15362,88 @@
           "kk": "Бұрыштық коэффициентті табу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "√(2x+5)=x−1",
+            "kk": "√(2x+5)=x−1",
+            "en": "√(2x+5)=x−1"
+          },
+          {
+            "ru": "x≥1",
+            "kk": "x≥1",
+            "en": "x≥1"
+          },
+          {
+            "ru": "2x+5=(x−1)² ⇒ x²−4x−4=0",
+            "kk": "2x+5=(x−1)² ⇒ x²−4x−4=0",
+            "en": "2x+5=(x−1)² ⇒ x²−4x−4=0"
+          }
+        ],
+        "check": {
+          "ru": "x=2+2√2≥1; 2−2√2<1",
+          "kk": "x=2+2√2≥1; 2−2√2<1",
+          "en": "x=2+2√2≥1; 2−2√2<1"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(2x+4)=x−2",
+            "kk": "Нақты x-ті тап: √(2x+4)=x−2",
+            "en": "Find real x: √(2x+4)=x−2"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "x≥2; 2x+4=(x−2)² ⇒ x²−6x=0; x=6; √16=4",
+            "kk": "x≥2; 2x+4=(x−2)² ⇒ x²−6x=0; x=6; √16=4",
+            "en": "x≥2; 2x+4=(x−2)² ⇒ x²−6x=0; x=6; √16=4"
+          }
+        },
+        "option_rationales": {
+          "isolate radical": {
+            "ru": "Корень уже изолирован; теперь ОДЗ и квадратирование.",
+            "kk": "Түбір жеке тұр; енді ОДЗ және квадраттау.",
+            "en": "The radical is already isolated; check the domain and square."
+          },
+          "factor denominator": {
+            "ru": "Знаменателя нет.",
+            "kk": "Бөлім жоқ.",
+            "en": "There is no denominator."
+          },
+          "take log": {
+            "ru": "Логарифм не нужен.",
+            "kk": "Логарифм қажет емес.",
+            "en": "No logarithm is needed."
+          },
+          "find slope": {
+            "ru": "Наклон не решает равенство.",
+            "kk": "Көлбеулік теңдікті шешпейді.",
+            "en": "Slope does not solve the equality."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-02",
@@ -14707,7 +15466,66 @@
         "ru": "Решите √(3x+1)=4.",
         "kk": "√(3x+1)=4 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "3x+1≥0",
+            "kk": "3x+1≥0",
+            "en": "3x+1≥0"
+          },
+          {
+            "ru": "3x+1=16",
+            "kk": "3x+1=16",
+            "en": "3x+1=16"
+          },
+          {
+            "ru": "x=5",
+            "kk": "x=5",
+            "en": "x=5"
+          }
+        ],
+        "check": {
+          "ru": "√(15+1)=4",
+          "kk": "√(15+1)=4",
+          "en": "√(15+1)=4"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(4x+5)=7",
+            "kk": "Нақты x-ті тап: √(4x+5)=7",
+            "en": "Find real x: √(4x+5)=7"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "4x+5=49 ⇒ x=11; √49=7",
+            "kk": "4x+5=49 ⇒ x=11; √49=7",
+            "en": "4x+5=49 ⇒ x=11; √49=7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-03",
@@ -14730,7 +15548,66 @@
         "ru": "Решите √(x+6)=x, найдите допустимый действительный корень.",
         "kk": "√(x+6)=x теңдеуінің жарамды нақты түбірін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "x≥0",
+            "kk": "x≥0",
+            "en": "x≥0"
+          },
+          {
+            "ru": "x²−x−6=(x−3)(x+2)=0",
+            "kk": "x²−x−6=(x−3)(x+2)=0",
+            "en": "x²−x−6=(x−3)(x+2)=0"
+          },
+          {
+            "ru": "x=3; −2<0",
+            "kk": "x=3; −2<0",
+            "en": "x=3; −2<0"
+          }
+        ],
+        "check": {
+          "ru": "√9=3; √4≠−2",
+          "kk": "√9=3; √4≠−2",
+          "en": "√9=3; √4≠−2"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(x+30)=x",
+            "kk": "Нақты x-ті тап: √(x+30)=x",
+            "en": "Find real x: √(x+30)=x"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "x≥0; (x−6)(x+5)=0; √36=6",
+            "kk": "x≥0; (x−6)(x+5)=0; √36=6",
+            "en": "x≥0; (x−6)(x+5)=0; √36=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-04",
@@ -14753,7 +15630,66 @@
         "ru": "Вычислите 16^(3/4).",
         "kk": "16^(3/4) мәнін есептеңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рациональная степень a^(m/n) при a≥0 и положительных целых m,n означает (ⁿ√a)^m. Для отрицательного a действительная интерпретация требует нечётного знаменателя сокращённой дроби.",
+          "kk": "a≥0 және оң бүтін m,n кезінде a^(m/n)=(ⁿ√a)^m. Теріс a үшін нақты мәнде қысқартылған бөлшектің бөлімі тақ болуы керек.",
+          "en": "For a≥0 and positive integers m,n, a^(m/n)=(ⁿ√a)^m. For negative a, a real rational power requires an odd denominator in lowest terms."
+        },
+        "hint": {
+          "ru": "Знаменатель показателя задаёт степень корня, числитель — степень результата.",
+          "kk": "Көрсеткіштің бөлімі түбір дәрежесін, алымы нәтиже дәрежесін береді.",
+          "en": "The exponent denominator gives the root index, and numerator gives the resulting power."
+        },
+        "steps": [
+          {
+            "ru": "16^(3/4)=(⁴√16)³",
+            "kk": "16^(3/4)=(⁴√16)³",
+            "en": "16^(3/4)=(⁴√16)³"
+          },
+          {
+            "ru": "⁴√16=2",
+            "kk": "⁴√16=2",
+            "en": "⁴√16=2"
+          },
+          {
+            "ru": "2³=8",
+            "kk": "2³=8",
+            "en": "2³=8"
+          }
+        ],
+        "check": {
+          "ru": "8⁴=16³=4096",
+          "kk": "8⁴=16³=4096",
+          "en": "8⁴=16³=4096"
+        },
+        "trap": {
+          "ru": "Не путай показатель 1/2 с делением числа на 2.",
+          "kk": "1/2 көрсеткішін санды 2-ге бөлумен шатастырма.",
+          "en": "Do not confuse exponent 1/2 with division by 2."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: 81^(3/4)",
+            "kk": "Есепте: 81^(3/4)",
+            "en": "Calculate: 81^(3/4)"
+          },
+          "answer": "27",
+          "solution": {
+            "ru": "⁴√81=3; 3³=27",
+            "kk": "⁴√81=3; 3³=27",
+            "en": "⁴√81=3; 3³=27"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-05",
@@ -14776,7 +15712,66 @@
         "ru": "При x≥0 упростите √(18x²)=ax√2. Найдите a.",
         "kk": "x≥0 кезінде √(18x²)=ax√2 өрнегін ықшамдаңыз. a табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для любого действительного x верно √(x²)=|x|; заменить |x| на x можно лишь при x≥0.",
+          "kk": "Кез келген нақты x үшін √(x²)=|x|; |x|-ті x-ке тек x≥0 кезінде ауыстыруға болады.",
+          "en": "For every real x, √(x²)=|x|; replace |x| by x only if x≥0."
+        },
+        "hint": {
+          "ru": "Вынеси квадратный множитель и учти модуль переменной.",
+          "kk": "Квадрат көбейткішті шығарып, айнымалы модулін ескер.",
+          "en": "Extract the square factor and account for absolute value."
+        },
+        "steps": [
+          {
+            "ru": "18x²=9·2·x²",
+            "kk": "18x²=9·2·x²",
+            "en": "18x²=9·2·x²"
+          },
+          {
+            "ru": "√(18x²)=3√2·|x|",
+            "kk": "√(18x²)=3√2·|x|",
+            "en": "√(18x²)=3√2·|x|"
+          },
+          {
+            "ru": "x≥0 ⇒ 3x√2",
+            "kk": "x≥0 ⇒ 3x√2",
+            "en": "x≥0 ⇒ 3x√2"
+          }
+        ],
+        "check": {
+          "ru": "x=2 ⇒ √72=6√2",
+          "kk": "x=2 ⇒ √72=6√2",
+          "en": "x=2 ⇒ √72=6√2"
+        },
+        "trap": {
+          "ru": "Без условия x≥0 выражение √(x²) не равно x для отрицательных x.",
+          "kk": "x≥0 шарты болмаса, теріс x үшін √(x²) x-ке тең емес.",
+          "en": "Without x≥0, √(x²) is not x for negative x."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: √(50x²)=a·x√2; x>0",
+            "kk": "a-ны тап: √(50x²)=a·x√2; x>0",
+            "en": "Find a: √(50x²)=a·x√2; x>0"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "√50·|x|=5x√2",
+            "kk": "√50·|x|=5x√2",
+            "en": "√50·|x|=5x√2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-06",
@@ -14828,7 +15823,88 @@
           "kk": "Тек өлшем бірлігі қатесі"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "−3≠3",
+            "kk": "−3≠3",
+            "en": "−3≠3"
+          },
+          {
+            "ru": "(−3)²=3²",
+            "kk": "(−3)²=3²",
+            "en": "(−3)²=3²"
+          },
+          {
+            "ru": "u²=v² ⇔ u=v ∨ u=−v",
+            "kk": "u²=v² ⇔ u=v ∨ u=−v",
+            "en": "u²=v² ⇔ u=v ∨ u=−v"
+          }
+        ],
+        "check": {
+          "ru": "√4=2≠−2",
+          "kk": "√4=2≠−2",
+          "en": "√4=2≠−2"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Верно ли утверждение? Введи 1 (да) или 0 (нет): x=−3; √9=x",
+            "kk": "Тұжырым дұрыс па? 1 (иә) немесе 0 (жоқ) енгіз: x=−3; √9=x",
+            "en": "Is the statement true? Enter 1 (yes) or 0 (no): x=−3; √9=x"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "√9=3≠−3",
+            "kk": "√9=3≠−3",
+            "en": "√9=3≠−3"
+          }
+        },
+        "option_rationales": {
+          "new valid domain always": {
+            "ru": "Квадратирование не гарантирует расширение допустимой области.",
+            "kk": "Квадраттау жарамды облыстың кеңеюіне кепіл емес.",
+            "en": "Squaring does not guarantee a larger valid domain."
+          },
+          "extraneous solutions": {
+            "ru": "Противоположные знаки дают один квадрат.",
+            "kk": "Қарама-қарсы таңбалар бір квадрат береді.",
+            "en": "Opposite signs give the same square."
+          },
+          "linear slope": {
+            "ru": "Квадратирование не определяет наклон.",
+            "kk": "Квадраттау көлбеулікті анықтамайды.",
+            "en": "Squaring does not determine slope."
+          },
+          "unit error only": {
+            "ru": "Посторонний корень — логическая, а не только размерностная ошибка.",
+            "kk": "Бөгде түбір — тек өлшемдік емес, логикалық қате.",
+            "en": "Extraneous roots are a logical issue, not just a unit error."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-07",
@@ -14851,7 +15927,66 @@
         "ru": "Решите √(2x−1)=5.",
         "kk": "√(2x−1)=5 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "2x−1≥0",
+            "kk": "2x−1≥0",
+            "en": "2x−1≥0"
+          },
+          {
+            "ru": "2x−1=25",
+            "kk": "2x−1=25",
+            "en": "2x−1=25"
+          },
+          {
+            "ru": "x=13",
+            "kk": "x=13",
+            "en": "x=13"
+          }
+        ],
+        "check": {
+          "ru": "√(26−1)=5",
+          "kk": "√(26−1)=5",
+          "en": "√(26−1)=5"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(3x−2)=8",
+            "kk": "Нақты x-ті тап: √(3x−2)=8",
+            "en": "Find real x: √(3x−2)=8"
+          },
+          "answer": "22",
+          "solution": {
+            "ru": "3x−2=64 ⇒ x=22",
+            "kk": "3x−2=64 ⇒ x=22",
+            "en": "3x−2=64 ⇒ x=22"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-08",
@@ -14874,7 +16009,66 @@
         "ru": "Решите √(x+2)=4.",
         "kk": "√(x+2)=4 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "x+2≥0",
+            "kk": "x+2≥0",
+            "en": "x+2≥0"
+          },
+          {
+            "ru": "x+2=16",
+            "kk": "x+2=16",
+            "en": "x+2=16"
+          },
+          {
+            "ru": "x=14",
+            "kk": "x=14",
+            "en": "x=14"
+          }
+        ],
+        "check": {
+          "ru": "√16=4",
+          "kk": "√16=4",
+          "en": "√16=4"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(x−3)=9",
+            "kk": "Нақты x-ті тап: √(x−3)=9",
+            "en": "Find real x: √(x−3)=9"
+          },
+          "answer": "84",
+          "solution": {
+            "ru": "x−3=81 ⇒ x=84",
+            "kk": "x−3=81 ⇒ x=84",
+            "en": "x−3=81 ⇒ x=84"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-09",
@@ -14897,7 +16091,66 @@
         "ru": "Решите √(x+9)=x−3.",
         "kk": "√(x+9)=x−3 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "x≥3",
+            "kk": "x≥3",
+            "en": "x≥3"
+          },
+          {
+            "ru": "x+9=(x−3)² ⇒ x²−7x=0",
+            "kk": "x+9=(x−3)² ⇒ x²−7x=0",
+            "en": "x+9=(x−3)² ⇒ x²−7x=0"
+          },
+          {
+            "ru": "x=7; 0<3",
+            "kk": "x=7; 0<3",
+            "en": "x=7; 0<3"
+          }
+        ],
+        "check": {
+          "ru": "√16=4=7−3",
+          "kk": "√16=4=7−3",
+          "en": "√16=4=7−3"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(x+16)=x−4",
+            "kk": "Нақты x-ті тап: √(x+16)=x−4",
+            "en": "Find real x: √(x+16)=x−4"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "x≥4; x²−9x=0 ⇒ x=9; √25=5",
+            "kk": "x≥4; x²−9x=0 ⇒ x=9; √25=5",
+            "en": "x≥4; x²−9x=0 ⇒ x=9; √25=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-10",
@@ -14920,7 +16173,66 @@
         "ru": "Решите √(x+1)=5−x.",
         "kk": "√(x+1)=5−x теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v необходимо u≥0 и v≥0. После квадратирования u=v² проверь каждый кандидат в исходном равенстве.",
+          "kk": "√u=v үшін u≥0 және v≥0 қажет. u=v² квадраттаудан кейін әр үміткерді бастапқы теңдікте тексер.",
+          "en": "For √u=v require u≥0 and v≥0. After squaring to u=v², verify each candidate in the original equation."
+        },
+        "hint": {
+          "ru": "Проверь область определения и знак правой части до квадратирования.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Check the domain and right-side sign before squaring."
+        },
+        "steps": [
+          {
+            "ru": "−1≤x≤5",
+            "kk": "−1≤x≤5",
+            "en": "−1≤x≤5"
+          },
+          {
+            "ru": "x+1=(5−x)² ⇒ (x−3)(x−8)=0",
+            "kk": "x+1=(5−x)² ⇒ (x−3)(x−8)=0",
+            "en": "x+1=(5−x)² ⇒ (x−3)(x−8)=0"
+          },
+          {
+            "ru": "x=3; 8>5",
+            "kk": "x=3; 8>5",
+            "en": "x=3; 8>5"
+          }
+        ],
+        "check": {
+          "ru": "√4=2=5−3",
+          "kk": "√4=2=5−3",
+          "en": "√4=2=5−3"
+        },
+        "trap": {
+          "ru": "Квадрат уничтожает знак: корень преобразованного уравнения может не удовлетворять исходному.",
+          "kk": "Квадрат таңбаны жояды: түрленген теңдеу түбірі бастапқы теңдеуге сай болмауы мүмкін.",
+          "en": "Squaring erases signs: a root of the transformed equation may fail the original."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: √(x+4)=8−x",
+            "kk": "Нақты x-ті тап: √(x+4)=8−x",
+            "en": "Find real x: √(x+4)=8−x"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "−4≤x≤8; x²−17x+60=(x−5)(x−12)=0; √9=3",
+            "kk": "−4≤x≤8; x²−17x+60=(x−5)(x−12)=0; √9=3",
+            "en": "−4≤x≤8; x²−17x+60=(x−5)(x−12)=0; √9=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-01",
@@ -14943,7 +16255,66 @@
         "ru": "При каком x выражение 5/(x−7) не определено?",
         "kk": "Қандай x кезінде 5/(x−7) өрнегі анықталмаған?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рациональное выражение определено только там, где каждый исходный знаменатель отличен от нуля.",
+          "kk": "Рационал өрнек әр бастапқы бөлім нөлден өзге жерде ғана анықталған.",
+          "en": "A rational expression is defined only where every original denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Найди все нули исходного знаменателя, включая отрицательные.",
+          "kk": "Бастапқы бөлімнің барлық нөлдерін, соның ішінде терістерін тап.",
+          "en": "Find every zero of the original denominator, including negative ones."
+        },
+        "steps": [
+          {
+            "ru": "x−7=0",
+            "kk": "x−7=0",
+            "en": "x−7=0"
+          },
+          {
+            "ru": "x=7",
+            "kk": "x=7",
+            "en": "x=7"
+          },
+          {
+            "ru": "x≠7",
+            "kk": "x≠7",
+            "en": "x≠7"
+          }
+        ],
+        "check": {
+          "ru": "x=7 ⇒ 5/0",
+          "kk": "x=7 ⇒ 5/0",
+          "en": "x=7 ⇒ 5/0"
+        },
+        "trap": {
+          "ru": "Не исключай нули числителя автоматически: нулевая дробь допустима при ненулевом знаменателе.",
+          "kk": "Алым нөлдерін автоматты түрде алып тастама: бөлім нөл емес болса, бөлшек нөл бола алады.",
+          "en": "Do not automatically exclude numerator zeros; a zero fraction is allowed with nonzero denominator."
+        },
+        "alternative": {
+          "ru": "Изобрази область на числовой прямой и проверь граничное значение.",
+          "kk": "Облысты сан түзуінде көрсетіп, шекаралық мәнді тексер.",
+          "en": "Draw the domain on a number line and test the boundary."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди исключённое значение x: 9/(x−12)",
+            "kk": "Алынып тасталған x мәнін тап: 9/(x−12)",
+            "en": "Find the excluded x value: 9/(x−12)"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "x−12=0",
+            "kk": "x−12=0",
+            "en": "x−12=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-02",
@@ -14966,7 +16337,66 @@
         "ru": "Укажите положительное исключённое значение для (x+1)/(x²−9).",
         "kk": "(x+1)/(x²−9) үшін жарамсыз оң мәнді көрсетіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рациональное выражение определено только там, где каждый исходный знаменатель отличен от нуля.",
+          "kk": "Рационал өрнек әр бастапқы бөлім нөлден өзге жерде ғана анықталған.",
+          "en": "A rational expression is defined only where every original denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Найди все нули исходного знаменателя, включая отрицательные.",
+          "kk": "Бастапқы бөлімнің барлық нөлдерін, соның ішінде терістерін тап.",
+          "en": "Find every zero of the original denominator, including negative ones."
+        },
+        "steps": [
+          {
+            "ru": "x²−9=(x−3)(x+3)",
+            "kk": "x²−9=(x−3)(x+3)",
+            "en": "x²−9=(x−3)(x+3)"
+          },
+          {
+            "ru": "x∈{−3,3}",
+            "kk": "x∈{−3,3}",
+            "en": "x∈{−3,3}"
+          },
+          {
+            "ru": "x>0 ⇒ x=3",
+            "kk": "x>0 ⇒ x=3",
+            "en": "x>0 ⇒ x=3"
+          }
+        ],
+        "check": {
+          "ru": "3²−9=0; (−3)²−9=0",
+          "kk": "3²−9=0; (−3)²−9=0",
+          "en": "3²−9=0; (−3)²−9=0"
+        },
+        "trap": {
+          "ru": "Не исключай нули числителя автоматически: нулевая дробь допустима при ненулевом знаменателе.",
+          "kk": "Алым нөлдерін автоматты түрде алып тастама: бөлім нөл емес болса, бөлшек нөл бола алады.",
+          "en": "Do not automatically exclude numerator zeros; a zero fraction is allowed with nonzero denominator."
+        },
+        "alternative": {
+          "ru": "Изобрази область на числовой прямой и проверь граничное значение.",
+          "kk": "Облысты сан түзуінде көрсетіп, шекаралық мәнді тексер.",
+          "en": "Draw the domain on a number line and test the boundary."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди положительное исключённое значение x: (x+2)/(x²−64)",
+            "kk": "Алынып тасталған оң x мәнін тап: (x+2)/(x²−64)",
+            "en": "Find the positive excluded x value: (x+2)/(x²−64)"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "x=±8; positive 8",
+            "kk": "x=±8; positive 8",
+            "en": "x=±8; positive 8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-03",
@@ -14989,7 +16419,66 @@
         "ru": "Упростите (x²−16)/(x−4) при x≠4. Введите постоянное слагаемое при x.",
         "kk": "x≠4 кезінде (x²−16)/(x−4) ықшамдаңыз. x-ке қосылатын тұрақты санды енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращение допустимо для общего ненулевого множителя числителя и знаменателя; ограничения исходной дроби сохраняются.",
+          "kk": "Қысқарту алым мен бөлімнің ортақ нөл емес көбейткіші үшін жарамды; бастапқы бөлшек шектеулері сақталады.",
+          "en": "Cancellation applies to a common nonzero factor; the original fraction's restrictions remain."
+        },
+        "hint": {
+          "ru": "Разложи числитель и знаменатель, затем выдели общие множители.",
+          "kk": "Алым мен бөлімді жіктеп, ортақ көбейткіштерді анықта.",
+          "en": "Factor numerator and denominator, then identify common factors."
+        },
+        "steps": [
+          {
+            "ru": "x≠4",
+            "kk": "x≠4",
+            "en": "x≠4"
+          },
+          {
+            "ru": "x²−16=(x−4)(x+4)",
+            "kk": "x²−16=(x−4)(x+4)",
+            "en": "x²−16=(x−4)(x+4)"
+          },
+          {
+            "ru": "(x−4)(x+4)/(x−4)=x+4",
+            "kk": "(x−4)(x+4)/(x−4)=x+4",
+            "en": "(x−4)(x+4)/(x−4)=x+4"
+          }
+        ],
+        "check": {
+          "ru": "x=5 ⇒ 9=9; x=4 ⇒ 0/0",
+          "kk": "x=5 ⇒ 9=9; x=4 ⇒ 0/0",
+          "en": "x=5 ⇒ 9=9; x=4 ⇒ 0/0"
+        },
+        "trap": {
+          "ru": "Сокращение слагаемых или восстановление точки 0/0 недопустимо.",
+          "kk": "Қосылғыштарды қысқарту не 0/0 нүктесін қалпына келтіру жарамсыз.",
+          "en": "Do not cancel terms in sums or restore a 0/0 point."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около исключённой точки; сама точка остаётся недопустимой.",
+          "kk": "Алынып тасталған нүкте маңындағы мәндер кестесін құр; нүктенің өзі жарамсыз.",
+          "en": "Make a table near the excluded point; the point itself remains invalid."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди постоянное слагаемое после сокращения до x+c: (x²−100)/(x−10); x≠10",
+            "kk": "x+c түріне қысқартқаннан кейін тұрақты қосылғышты тап: (x²−100)/(x−10); x≠10",
+            "en": "Find the constant term after reducing to x+c: (x²−100)/(x−10); x≠10"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "x+10",
+            "kk": "x+10",
+            "en": "x+10"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-04",
@@ -15012,7 +16501,66 @@
         "ru": "Решите 2/x=6/9.",
         "kk": "2/x=6/9 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "x≠0",
+            "kk": "x≠0",
+            "en": "x≠0"
+          },
+          {
+            "ru": "2·9=6x",
+            "kk": "2·9=6x",
+            "en": "2·9=6x"
+          },
+          {
+            "ru": "x=3",
+            "kk": "x=3",
+            "en": "x=3"
+          }
+        ],
+        "check": {
+          "ru": "2/3=6/9",
+          "kk": "2/3=6/9",
+          "en": "2/3=6/9"
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: 5/x=15/12",
+            "kk": "Нақты x-ті тап: 5/x=15/12",
+            "en": "Find real x: 5/x=15/12"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "x≠0; 60=15x ⇒ x=4; 5/4=15/12",
+            "kk": "x≠0; 60=15x ⇒ x=4; 5/4=15/12",
+            "en": "x≠0; 60=15x ⇒ x=4; 5/4=15/12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-05",
@@ -15064,7 +16612,88 @@
           "kk": "x²+2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Общий знаменатель содержит каждый различный множитель знаменателей с максимальной необходимой степенью.",
+          "kk": "Ортақ бөлім бөлімдердің әр түрлі көбейткішін қажетті ең үлкен дәрежесімен қамтиды.",
+          "en": "A least common denominator contains each distinct denominator factor to its highest required power."
+        },
+        "hint": {
+          "ru": "Разложи знаменатели и сравни их множители.",
+          "kk": "Бөлімдерді жіктеп, көбейткіштерін салыстыр.",
+          "en": "Factor denominators and compare their factors."
+        },
+        "steps": [
+          {
+            "ru": "x≠0,−2",
+            "kk": "x≠0,−2",
+            "en": "x≠0,−2"
+          },
+          {
+            "ru": "D₁=x; D₂=x+2",
+            "kk": "D₁=x; D₂=x+2",
+            "en": "D₁=x; D₂=x+2"
+          },
+          {
+            "ru": "LCD=x(x+2)",
+            "kk": "LCD=x(x+2)",
+            "en": "LCD=x(x+2)"
+          }
+        ],
+        "check": {
+          "ru": "LCD/x=x+2; LCD/(x+2)=x",
+          "kk": "LCD/x=x+2; LCD/(x+2)=x",
+          "en": "LCD/x=x+2; LCD/(x+2)=x"
+        },
+        "trap": {
+          "ru": "Не складывай знаменатели: общий знаменатель должен делиться на каждый исходный.",
+          "kk": "Бөлімдерді қоспа: ортақ бөлім әр бастапқы бөлімге бөлінуі керек.",
+          "en": "Do not add denominators; the common denominator must be a multiple of each."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди значение наименьшего общего знаменателя дробей 1/x и 1/(x+5) при x=3.",
+            "kk": "1/x және 1/(x+5) бөлшектерінің ең кіші ортақ бөлімінің x=3 кезіндегі мәнін тап.",
+            "en": "Find the value of the least common denominator of 1/x and 1/(x+5) at x=3."
+          },
+          "answer": "24",
+          "solution": {
+            "ru": "3(3+5)=24",
+            "kk": "3(3+5)=24",
+            "en": "3(3+5)=24"
+          }
+        },
+        "option_rationales": {
+          "2x": {
+            "ru": "2x не содержит множитель x+2.",
+            "kk": "2x құрамында x+2 көбейткіші жоқ.",
+            "en": "2x lacks the factor x+2."
+          },
+          "x+2": {
+            "ru": "x+2 не содержит множитель x.",
+            "kk": "x+2 құрамында x көбейткіші жоқ.",
+            "en": "x+2 lacks the factor x."
+          },
+          "x(x+2)": {
+            "ru": "x(x+2)",
+            "kk": "x(x+2)",
+            "en": "x(x+2)"
+          },
+          "x²+2": {
+            "ru": "x²+2≠x²+2x",
+            "kk": "x²+2≠x²+2x",
+            "en": "x²+2≠x²+2x"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-06",
@@ -15087,7 +16716,66 @@
         "ru": "Решите (x+1)/(x−2)=2.",
         "kk": "(x+1)/(x−2)=2 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "x≠2",
+            "kk": "x≠2",
+            "en": "x≠2"
+          },
+          {
+            "ru": "x+1=2x−4",
+            "kk": "x+1=2x−4",
+            "en": "x+1=2x−4"
+          },
+          {
+            "ru": "x=5",
+            "kk": "x=5",
+            "en": "x=5"
+          }
+        ],
+        "check": {
+          "ru": "6/3=2",
+          "kk": "6/3=2",
+          "en": "6/3=2"
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: (x+2)/(x−3)=3",
+            "kk": "Нақты x-ті тап: (x+2)/(x−3)=3",
+            "en": "Find real x: (x+2)/(x−3)=3"
+          },
+          "answer": "11/2",
+          "solution": {
+            "ru": "x≠3; x+2=3x−9 ⇒ 2x=11; (15/2)/(5/2)=3",
+            "kk": "x≠3; x+2=3x−9 ⇒ 2x=11; (15/2)/(5/2)=3",
+            "en": "x≠3; x+2=3x−9 ⇒ 2x=11; (15/2)/(5/2)=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-07",
@@ -15139,7 +16827,88 @@
           "kk": "Қосылғыштар"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращение допустимо для общего ненулевого множителя числителя и знаменателя; ограничения исходной дроби сохраняются.",
+          "kk": "Қысқарту алым мен бөлімнің ортақ нөл емес көбейткіші үшін жарамды; бастапқы бөлшек шектеулері сақталады.",
+          "en": "Cancellation applies to a common nonzero factor; the original fraction's restrictions remain."
+        },
+        "hint": {
+          "ru": "Разложи числитель и знаменатель, затем выдели общие множители.",
+          "kk": "Алым мен бөлімді жіктеп, ортақ көбейткіштерді анықта.",
+          "en": "Factor numerator and denominator, then identify common factors."
+        },
+        "steps": [
+          {
+            "ru": "AB/AC=B/C; A≠0,C≠0",
+            "kk": "AB/AC=B/C; A≠0,C≠0",
+            "en": "AB/AC=B/C; A≠0,C≠0"
+          },
+          {
+            "ru": "(x+2)/x=1+2/x; x≠0",
+            "kk": "(x+2)/x=1+2/x; x≠0",
+            "en": "(x+2)/x=1+2/x; x≠0"
+          },
+          {
+            "ru": "x(x+2)/x=x+2; x≠0",
+            "kk": "x(x+2)/x=x+2; x≠0",
+            "en": "x(x+2)/x=x+2; x≠0"
+          }
+        ],
+        "check": {
+          "ru": "x=2 ⇒ (2+2)/2=2≠4",
+          "kk": "x=2 ⇒ (2+2)/2=2≠4",
+          "en": "x=2 ⇒ (2+2)/2=2≠4"
+        },
+        "trap": {
+          "ru": "Сокращение слагаемых или восстановление точки 0/0 недопустимо.",
+          "kk": "Қосылғыштарды қысқарту не 0/0 нүктесін қалпына келтіру жарамсыз.",
+          "en": "Do not cancel terms in sums or restore a 0/0 point."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Верно ли утверждение? Введи 1 (да) или 0 (нет): (x+5)/x=5; x≠0",
+            "kk": "Тұжырым дұрыс па? 1 (иә) немесе 0 (жоқ) енгіз: (x+5)/x=5; x≠0",
+            "en": "Is the statement true? Enter 1 (yes) or 0 (no): (x+5)/x=5; x≠0"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "x=1 ⇒ 6≠5",
+            "kk": "x=1 ⇒ 6≠5",
+            "en": "x=1 ⇒ 6≠5"
+          }
+        },
+        "option_rationales": {
+          "terms across x+2": {
+            "ru": "Слагаемые суммы не сокращаются.",
+            "kk": "Қосынды мүшелері қысқармайды.",
+            "en": "Terms in sums do not cancel."
+          },
+          "common factors": {
+            "ru": "Сокращаются общие ненулевые множители.",
+            "kk": "Ортақ нөл емес көбейткіштер қысқарады.",
+            "en": "Common nonzero factors cancel."
+          },
+          "anything equal-looking": {
+            "ru": "Внешнее сходство не гарантирует общий множитель.",
+            "kk": "Сыртқы ұқсастық ортақ көбейткішке кепіл емес.",
+            "en": "Visual similarity does not guarantee a common factor."
+          },
+          "additions": {
+            "ru": "Сложение не образует общий множитель само по себе.",
+            "kk": "Қосу өздігінен ортақ көбейткіш жасамайды.",
+            "en": "Addition does not itself create a common factor."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-08",
@@ -15162,7 +16931,66 @@
         "ru": "Решите 3/(x−1)=6/(x+2).",
         "kk": "3/(x−1)=6/(x+2) теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "x≠1,−2",
+            "kk": "x≠1,−2",
+            "en": "x≠1,−2"
+          },
+          {
+            "ru": "3(x+2)=6(x−1)",
+            "kk": "3(x+2)=6(x−1)",
+            "en": "3(x+2)=6(x−1)"
+          },
+          {
+            "ru": "3x+6=6x−6 ⇒ x=4",
+            "kk": "3x+6=6x−6 ⇒ x=4",
+            "en": "3x+6=6x−6 ⇒ x=4"
+          }
+        ],
+        "check": {
+          "ru": "3/(4−1)=6/(4+2)=1",
+          "kk": "3/(4−1)=6/(4+2)=1",
+          "en": "3/(4−1)=6/(4+2)=1"
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: 4/(x−2)=8/(x+3)",
+            "kk": "Нақты x-ті тап: 4/(x−2)=8/(x+3)",
+            "en": "Find real x: 4/(x−2)=8/(x+3)"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "x≠2,−3; 4x+12=8x−16 ⇒ x=7; 4/5=8/10",
+            "kk": "x≠2,−3; 4x+12=8x−16 ⇒ x=7; 4/5=8/10",
+            "en": "x≠2,−3; 4x+12=8x−16 ⇒ x=7; 4/5=8/10"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-09",
@@ -15202,7 +17030,78 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращение допустимо для общего ненулевого множителя числителя и знаменателя; ограничения исходной дроби сохраняются.",
+          "kk": "Қысқарту алым мен бөлімнің ортақ нөл емес көбейткіші үшін жарамды; бастапқы бөлшек шектеулері сақталады.",
+          "en": "Cancellation applies to a common nonzero factor; the original fraction's restrictions remain."
+        },
+        "hint": {
+          "ru": "Разложи числитель и знаменатель, затем выдели общие множители.",
+          "kk": "Алым мен бөлімді жіктеп, ортақ көбейткіштерді анықта.",
+          "en": "Factor numerator and denominator, then identify common factors."
+        },
+        "steps": [
+          {
+            "ru": "x≠5",
+            "kk": "x≠5",
+            "en": "x≠5"
+          },
+          {
+            "ru": "(x²−25)/(x−5)=x+5",
+            "kk": "(x²−25)/(x−5)=x+5",
+            "en": "(x²−25)/(x−5)=x+5"
+          },
+          {
+            "ru": "x=5 ⇒ 0/0",
+            "kk": "x=5 ⇒ 0/0",
+            "en": "x=5 ⇒ 0/0"
+          }
+        ],
+        "check": {
+          "ru": "При x=6 дробь равна 11; при x=5 не определена.",
+          "kk": "x=6 кезінде бөлшек 11-ге тең; x=5 кезінде анықталмаған.",
+          "en": "At x=6 the fraction is 11; at x=5 it is undefined."
+        },
+        "trap": {
+          "ru": "Сокращение слагаемых или восстановление точки 0/0 недопустимо.",
+          "kk": "Қосылғыштарды қысқарту не 0/0 нүктесін қалпына келтіру жарамсыз.",
+          "en": "Do not cancel terms in sums or restore a 0/0 point."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около исключённой точки; сама точка остаётся недопустимой.",
+          "kk": "Алынып тасталған нүкте маңындағы мәндер кестесін құр; нүктенің өзі жарамсыз.",
+          "en": "Make a table near the excluded point; the point itself remains invalid."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Допустимо ли x=8 в (x²−64)/(x−8)? Введи 1 (да) или 0 (нет).",
+            "kk": "(x²−64)/(x−8) өрнегінде x=8 жарамды ма? 1 (иә) немесе 0 (жоқ) енгіз.",
+            "en": "Is x=8 allowed in (x²−64)/(x−8)? Enter 1 (yes) or 0 (no)."
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "x=8 ⇒ 0/0",
+            "kk": "x=8 ⇒ 0/0",
+            "en": "x=8 ⇒ 0/0"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "x=5 ⇒ 0/0",
+            "kk": "x=5 ⇒ 0/0",
+            "en": "x=5 ⇒ 0/0"
+          },
+          "no": {
+            "ru": "Исходная дробь не определена при x=5.",
+            "kk": "Бастапқы бөлшек x=5 кезінде анықталмаған.",
+            "en": "The original fraction is undefined at x=5."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-10",
@@ -15225,7 +17124,66 @@
         "ru": "(x²−9)/(x²−x−6) упрощается, но одно положительное x остаётся исключённым. Найдите его.",
         "kk": "(x²−9)/(x²−x−6) ықшамдалады, бірақ бір оң x жарамсыз болып қалады. Оны табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращение допустимо для общего ненулевого множителя числителя и знаменателя; ограничения исходной дроби сохраняются.",
+          "kk": "Қысқарту алым мен бөлімнің ортақ нөл емес көбейткіші үшін жарамды; бастапқы бөлшек шектеулері сақталады.",
+          "en": "Cancellation applies to a common nonzero factor; the original fraction's restrictions remain."
+        },
+        "hint": {
+          "ru": "Разложи числитель и знаменатель, затем выдели общие множители.",
+          "kk": "Алым мен бөлімді жіктеп, ортақ көбейткіштерді анықта.",
+          "en": "Factor numerator and denominator, then identify common factors."
+        },
+        "steps": [
+          {
+            "ru": "x²−x−6=(x−3)(x+2)",
+            "kk": "x²−x−6=(x−3)(x+2)",
+            "en": "x²−x−6=(x−3)(x+2)"
+          },
+          {
+            "ru": "x≠3,−2",
+            "kk": "x≠3,−2",
+            "en": "x≠3,−2"
+          },
+          {
+            "ru": "(x−3)(x+3)/((x−3)(x+2))=(x+3)/(x+2)",
+            "kk": "(x−3)(x+3)/((x−3)(x+2))=(x+3)/(x+2)",
+            "en": "(x−3)(x+3)/((x−3)(x+2))=(x+3)/(x+2)"
+          }
+        ],
+        "check": {
+          "ru": "x=3 ⇒ 0/0; x=−2 ⇒ −5/0",
+          "kk": "x=3 ⇒ 0/0; x=−2 ⇒ −5/0",
+          "en": "x=3 ⇒ 0/0; x=−2 ⇒ −5/0"
+        },
+        "trap": {
+          "ru": "Сокращение слагаемых или восстановление точки 0/0 недопустимо.",
+          "kk": "Қосылғыштарды қысқарту не 0/0 нүктесін қалпына келтіру жарамсыз.",
+          "en": "Do not cancel terms in sums or restore a 0/0 point."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около исключённой точки; сама точка остаётся недопустимой.",
+          "kk": "Алынып тасталған нүкте маңындағы мәндер кестесін құр; нүктенің өзі жарамсыз.",
+          "en": "Make a table near the excluded point; the point itself remains invalid."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди положительное исключённое значение x: (x²−16)/(x²−x−12)",
+            "kk": "Алынып тасталған оң x мәнін тап: (x²−16)/(x²−x−12)",
+            "en": "Find the positive excluded x value: (x²−16)/(x²−x−12)"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "(x−4)(x+3)=0 ⇒ x=4,−3; 4>0",
+            "kk": "(x−4)(x+3)=0 ⇒ x=4,−3; 4>0",
+            "en": "(x−4)(x+3)=0 ⇒ x=4,−3; 4>0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-01",
@@ -15277,7 +17235,88 @@
           "kk": "Бөлімдерді елемеу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "D₁(x)≠0; D₂(x)≠0",
+            "kk": "D₁(x)≠0; D₂(x)≠0",
+            "en": "D₁(x)≠0; D₂(x)≠0"
+          },
+          {
+            "ru": "LCD≠0",
+            "kk": "LCD≠0",
+            "en": "LCD≠0"
+          },
+          {
+            "ru": "LCD·(LHS−RHS)=0",
+            "kk": "LCD·(LHS−RHS)=0",
+            "en": "LCD·(LHS−RHS)=0"
+          }
+        ],
+        "check": {
+          "ru": "Каждый кандидат проверяется в исходной области.",
+          "kk": "Әр үміткер бастапқы облыста тексеріледі.",
+          "en": "Check each candidate against the original domain."
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди исключённое значение x: 1/(x+4)=3/(x+4)",
+            "kk": "Алынып тасталған x мәнін тап: 1/(x+4)=3/(x+4)",
+            "en": "Find the excluded x value: 1/(x+4)=3/(x+4)"
+          },
+          "answer": "-4",
+          "solution": {
+            "ru": "x+4≠0",
+            "kk": "x+4≠0",
+            "en": "x+4≠0"
+          }
+        },
+        "option_rationales": {
+          "find restrictions": {
+            "ru": "Ограничения задаются до умножения.",
+            "kk": "Шектеулер көбейтуден бұрын жазылады.",
+            "en": "Restrictions come before multiplication."
+          },
+          "square both sides": {
+            "ru": "Квадратирование не устраняет исходные запреты.",
+            "kk": "Квадраттау бастапқы шектеулерді жоймайды.",
+            "en": "Squaring does not remove original restrictions."
+          },
+          "differentiate": {
+            "ru": "Производная не требуется.",
+            "kk": "Туынды қажет емес.",
+            "en": "Differentiation is unnecessary."
+          },
+          "ignore denominators": {
+            "ru": "Игнорирование знаменателей может принять недопустимый корень.",
+            "kk": "Бөлімдерді елемеу жарамсыз түбірді қабылдауы мүмкін.",
+            "en": "Ignoring denominators can admit an invalid root."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-02",
@@ -15300,7 +17339,66 @@
         "ru": "Решите 1/x+1/2=1.",
         "kk": "1/x+1/2=1 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "x≠0",
+            "kk": "x≠0",
+            "en": "x≠0"
+          },
+          {
+            "ru": "1/x=1−1/2=1/2",
+            "kk": "1/x=1−1/2=1/2",
+            "en": "1/x=1−1/2=1/2"
+          },
+          {
+            "ru": "x=2",
+            "kk": "x=2",
+            "en": "x=2"
+          }
+        ],
+        "check": {
+          "ru": "1/2+1/2=1",
+          "kk": "1/2+1/2=1",
+          "en": "1/2+1/2=1"
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: 1/x+1/3=1",
+            "kk": "Нақты x-ті тап: 1/x+1/3=1",
+            "en": "Find real x: 1/x+1/3=1"
+          },
+          "answer": "3/2",
+          "solution": {
+            "ru": "x≠0; 1/x=2/3 ⇒ x=3/2; 2/3+1/3=1",
+            "kk": "x≠0; 1/x=2/3 ⇒ x=3/2; 2/3+1/3=1",
+            "en": "x≠0; 1/x=2/3 ⇒ x=3/2; 2/3+1/3=1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-03",
@@ -15323,7 +17421,66 @@
         "ru": "Решите 2/(x−1)=1/(x+2).",
         "kk": "2/(x−1)=1/(x+2) теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "x≠1,−2",
+            "kk": "x≠1,−2",
+            "en": "x≠1,−2"
+          },
+          {
+            "ru": "2(x+2)=x−1",
+            "kk": "2(x+2)=x−1",
+            "en": "2(x+2)=x−1"
+          },
+          {
+            "ru": "2x+4=x−1 ⇒ x=−5",
+            "kk": "2x+4=x−1 ⇒ x=−5",
+            "en": "2x+4=x−1 ⇒ x=−5"
+          }
+        ],
+        "check": {
+          "ru": "2/(−6)=1/(−3)=−1/3",
+          "kk": "2/(−6)=1/(−3)=−1/3",
+          "en": "2/(−6)=1/(−3)=−1/3"
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: 3/(x−2)=1/(x+4)",
+            "kk": "Нақты x-ті тап: 3/(x−2)=1/(x+4)",
+            "en": "Find real x: 3/(x−2)=1/(x+4)"
+          },
+          "answer": "-7",
+          "solution": {
+            "ru": "x≠2,−4; 3x+12=x−2 ⇒ x=−7; 3/(−9)=1/(−3)",
+            "kk": "x≠2,−4; 3x+12=x−2 ⇒ x=−7; 3/(−9)=1/(−3)",
+            "en": "x≠2,−4; 3x+12=x−2 ⇒ x=−7; 3/(−9)=1/(−3)"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-04",
@@ -15346,7 +17503,66 @@
         "ru": "Решите (x+3)/(x−3)=3.",
         "kk": "(x+3)/(x−3)=3 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "x≠3",
+            "kk": "x≠3",
+            "en": "x≠3"
+          },
+          {
+            "ru": "x+3=3x−9",
+            "kk": "x+3=3x−9",
+            "en": "x+3=3x−9"
+          },
+          {
+            "ru": "2x=12 ⇒ x=6",
+            "kk": "2x=12 ⇒ x=6",
+            "en": "2x=12 ⇒ x=6"
+          }
+        ],
+        "check": {
+          "ru": "9/3=3",
+          "kk": "9/3=3",
+          "en": "9/3=3"
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: (x+5)/(x−5)=4",
+            "kk": "Нақты x-ті тап: (x+5)/(x−5)=4",
+            "en": "Find real x: (x+5)/(x−5)=4"
+          },
+          "answer": "25/3",
+          "solution": {
+            "ru": "x≠5; x+5=4x−20 ⇒ x=25/3; (40/3)/(10/3)=4",
+            "kk": "x≠5; x+5=4x−20 ⇒ x=25/3; (40/3)/(10/3)=4",
+            "en": "x≠5; x+5=4x−20 ⇒ x=25/3; (40/3)/(10/3)=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-05",
@@ -15369,7 +17585,66 @@
         "ru": "Упростите (1/x)/(2/x) при x≠0.",
         "kk": "x≠0 кезінде (1/x)/(2/x) өрнегін ықшамдаңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Деление на дробь означает умножение на обратную. Обе дроби должны быть определены, а делитель ненулевым.",
+          "kk": "Бөлшекке бөлу кері бөлшекке көбейтуді білдіреді. Екі бөлшек анықталған, бөлгіш нөл емес болуы тиіс.",
+          "en": "Dividing by a fraction means multiplying by its reciprocal. Both fractions must be defined and the divisor nonzero."
+        },
+        "hint": {
+          "ru": "Сначала проверь знаменатели и делитель, затем переверни вторую дробь.",
+          "kk": "Алдымен бөлімдер мен бөлгішті тексер, кейін екінші бөлшекті кері айналдыр.",
+          "en": "Check denominators and the divisor, then invert the second fraction."
+        },
+        "steps": [
+          {
+            "ru": "x≠0; 2/x≠0",
+            "kk": "x≠0; 2/x≠0",
+            "en": "x≠0; 2/x≠0"
+          },
+          {
+            "ru": "(1/x)/(2/x)=(1/x)(x/2)",
+            "kk": "(1/x)/(2/x)=(1/x)(x/2)",
+            "en": "(1/x)/(2/x)=(1/x)(x/2)"
+          },
+          {
+            "ru": "1/2",
+            "kk": "1/2",
+            "en": "1/2"
+          }
+        ],
+        "check": {
+          "ru": "x=4 ⇒ (1/4)/(1/2)=1/2",
+          "kk": "x=4 ⇒ (1/4)/(1/2)=1/2",
+          "en": "x=4 ⇒ (1/4)/(1/2)=1/2"
+        },
+        "trap": {
+          "ru": "Не переворачивай первую дробь и не теряй ограничения после сокращения.",
+          "kk": "Бірінші бөлшекті кері айналдырма және қысқартудан кейін шектеулерді жоғалтпа.",
+          "en": "Do not invert the first fraction or lose restrictions after cancellation."
+        },
+        "alternative": {
+          "ru": "Разложи подкоренное число или многочлен на множители и проверь исходное выражение.",
+          "kk": "Түбір астындағы санды не көпмүшені көбейткіштерге жіктеп, бастапқы өрнекті тексер.",
+          "en": "Factor the radicand or polynomial and verify the original expression."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: (3/x)/(8/x); x≠0",
+            "kk": "Есепте: (3/x)/(8/x); x≠0",
+            "en": "Calculate: (3/x)/(8/x); x≠0"
+          },
+          "answer": "3/8",
+          "solution": {
+            "ru": "(3/x)(x/8)=3/8",
+            "kk": "(3/x)(x/8)=3/8",
+            "en": "(3/x)(x/8)=3/8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-06",
@@ -15421,7 +17696,88 @@
           "kk": "2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращение допустимо для общего ненулевого множителя числителя и знаменателя; ограничения исходной дроби сохраняются.",
+          "kk": "Қысқарту алым мен бөлімнің ортақ нөл емес көбейткіші үшін жарамды; бастапқы бөлшек шектеулері сақталады.",
+          "en": "Cancellation applies to a common nonzero factor; the original fraction's restrictions remain."
+        },
+        "hint": {
+          "ru": "Разложи числитель и знаменатель, затем выдели общие множители.",
+          "kk": "Алым мен бөлімді жіктеп, ортақ көбейткіштерді анықта.",
+          "en": "Factor numerator and denominator, then identify common factors."
+        },
+        "steps": [
+          {
+            "ru": "x≠2",
+            "kk": "x≠2",
+            "en": "x≠2"
+          },
+          {
+            "ru": "x=2 ⇒ (4−4)/(2−2)",
+            "kk": "x=2 ⇒ (4−4)/(2−2)",
+            "en": "x=2 ⇒ (4−4)/(2−2)"
+          },
+          {
+            "ru": "0/0",
+            "kk": "0/0",
+            "en": "0/0"
+          }
+        ],
+        "check": {
+          "ru": "При x=3 дробь равна 5; при x=2 не определена.",
+          "kk": "x=3 кезінде бөлшек 5-ке тең; x=2 кезінде анықталмаған.",
+          "en": "At x=3 the fraction is 5; at x=2 it is undefined."
+        },
+        "trap": {
+          "ru": "Сокращение слагаемых или восстановление точки 0/0 недопустимо.",
+          "kk": "Қосылғыштарды қысқарту не 0/0 нүктесін қалпына келтіру жарамсыз.",
+          "en": "Do not cancel terms in sums or restore a 0/0 point."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около исключённой точки; сама точка остаётся недопустимой.",
+          "kk": "Алынып тасталған нүкте маңындағы мәндер кестесін құр; нүктенің өзі жарамсыз.",
+          "en": "Make a table near the excluded point; the point itself remains invalid."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Допустимо ли x=6 в (x²−36)/(x−6)? Введи 1 (да) или 0 (нет).",
+            "kk": "(x²−36)/(x−6) өрнегінде x=6 жарамды ма? 1 (иә) немесе 0 (жоқ) енгіз.",
+            "en": "Is x=6 allowed in (x²−36)/(x−6)? Enter 1 (yes) or 0 (no)."
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "x=6 ⇒ 0/0",
+            "kk": "x=6 ⇒ 0/0",
+            "en": "x=6 ⇒ 0/0"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "0/0≠0",
+            "kk": "0/0≠0",
+            "en": "0/0≠0"
+          },
+          "2": {
+            "ru": "0/0≠2",
+            "kk": "0/0≠2",
+            "en": "0/0≠2"
+          },
+          "4": {
+            "ru": "4 — значение продолженной функции x+2, но не исходной дроби.",
+            "kk": "4 — x+2 жалғасқан функциясының мәні, бастапқы бөлшектікі емес.",
+            "en": "4 is the extension x+2, not the original fraction's value."
+          },
+          "undefined": {
+            "ru": "Деление на ноль не определено.",
+            "kk": "Нөлге бөлу анықталмаған.",
+            "en": "Division by zero is undefined."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-07",
@@ -15473,7 +17829,88 @@
           "kk": "-k"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рациональное выражение определено только там, где каждый исходный знаменатель отличен от нуля.",
+          "kk": "Рационал өрнек әр бастапқы бөлім нөлден өзге жерде ғана анықталған.",
+          "en": "A rational expression is defined only where every original denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Найди все нули исходного знаменателя, включая отрицательные.",
+          "kk": "Бастапқы бөлімнің барлық нөлдерін, соның ішінде терістерін тап.",
+          "en": "Find every zero of the original denominator, including negative ones."
+        },
+        "steps": [
+          {
+            "ru": "x−k=0",
+            "kk": "x−k=0",
+            "en": "x−k=0"
+          },
+          {
+            "ru": "x=k",
+            "kk": "x=k",
+            "en": "x=k"
+          },
+          {
+            "ru": "x≠k",
+            "kk": "x≠k",
+            "en": "x≠k"
+          }
+        ],
+        "check": {
+          "ru": "1/(k−k)=1/0",
+          "kk": "1/(k−k)=1/0",
+          "en": "1/(k−k)=1/0"
+        },
+        "trap": {
+          "ru": "Не исключай нули числителя автоматически: нулевая дробь допустима при ненулевом знаменателе.",
+          "kk": "Алым нөлдерін автоматты түрде алып тастама: бөлім нөл емес болса, бөлшек нөл бола алады.",
+          "en": "Do not automatically exclude numerator zeros; a zero fraction is allowed with nonzero denominator."
+        },
+        "alternative": {
+          "ru": "Изобрази область на числовой прямой и проверь граничное значение.",
+          "kk": "Облысты сан түзуінде көрсетіп, шекаралық мәнді тексер.",
+          "en": "Draw the domain on a number line and test the boundary."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди исключённое значение x: 1/(x−11)",
+            "kk": "Алынып тасталған x мәнін тап: 1/(x−11)",
+            "en": "Find the excluded x value: 1/(x−11)"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "x−11=0",
+            "kk": "x−11=0",
+            "en": "x−11=0"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "x=0 исключается лишь при k=0.",
+            "kk": "x=0 тек k=0 кезінде алынып тасталады.",
+            "en": "x=0 is excluded only if k=0."
+          },
+          "1": {
+            "ru": "x=1 исключается лишь при k=1.",
+            "kk": "x=1 тек k=1 кезінде алынып тасталады.",
+            "en": "x=1 is excluded only if k=1."
+          },
+          "k": {
+            "ru": "x=k ⇒ x−k=0",
+            "kk": "x=k ⇒ x−k=0",
+            "en": "x=k ⇒ x−k=0"
+          },
+          "-k": {
+            "ru": "x=−k не является общим правилом; −2k=0 лишь при k=0.",
+            "kk": "x=−k жалпы ереже емес; −2k=0 тек k=0 кезінде.",
+            "en": "x=−k is not the general rule; −2k=0 only for k=0."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-08",
@@ -15496,7 +17933,66 @@
         "ru": "Решите x/(x−1)=4.",
         "kk": "x/(x−1)=4 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение рационального уравнения на общий знаменатель равносильно только на исходной области определения, где знаменатель ненулевой.",
+          "kk": "Рационал теңдеуді ортақ бөлімге көбейту бастапқы бөлім нөл емес анықталу облысында ғана мәндес.",
+          "en": "Clearing denominators is equivalent only on the original domain where the common denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Запиши запреты, умножь на ненулевой общий знаменатель, реши и проверь.",
+          "kk": "Шектеулерді жаз, нөл емес ортақ бөлімге көбейт, шеш және тексер.",
+          "en": "List restrictions, multiply by a nonzero common denominator, solve and verify."
+        },
+        "steps": [
+          {
+            "ru": "x≠1",
+            "kk": "x≠1",
+            "en": "x≠1"
+          },
+          {
+            "ru": "x=4(x−1)",
+            "kk": "x=4(x−1)",
+            "en": "x=4(x−1)"
+          },
+          {
+            "ru": "3x=4 ⇒ x=4/3",
+            "kk": "3x=4 ⇒ x=4/3",
+            "en": "3x=4 ⇒ x=4/3"
+          }
+        ],
+        "check": {
+          "ru": "(4/3)/(1/3)=4",
+          "kk": "(4/3)/(1/3)=4",
+          "en": "(4/3)/(1/3)=4"
+        },
+        "trap": {
+          "ru": "Не принимай корень, который обнуляет исходный знаменатель.",
+          "kk": "Бастапқы бөлімді нөлге айналдыратын түбірді қабылдама.",
+          "en": "Reject any root making an original denominator zero."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: x/(x−2)=5",
+            "kk": "Нақты x-ті тап: x/(x−2)=5",
+            "en": "Find real x: x/(x−2)=5"
+          },
+          "answer": "5/2",
+          "solution": {
+            "ru": "x≠2; x=5x−10 ⇒ x=5/2; (5/2)/(1/2)=5",
+            "kk": "x≠2; x=5x−10 ⇒ x=5/2; (5/2)/(1/2)=5",
+            "en": "x≠2; x=5x−10 ⇒ x=5/2; (5/2)/(1/2)=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-09",
@@ -15519,7 +18015,66 @@
         "ru": "Сколько исключённых значений у (x+1)/(x²−5x+6)?",
         "kk": "(x+1)/(x²−5x+6) өрнегінің неше жарамсыз мәні бар?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рациональное выражение определено только там, где каждый исходный знаменатель отличен от нуля.",
+          "kk": "Рационал өрнек әр бастапқы бөлім нөлден өзге жерде ғана анықталған.",
+          "en": "A rational expression is defined only where every original denominator is nonzero."
+        },
+        "hint": {
+          "ru": "Найди все нули исходного знаменателя, включая отрицательные.",
+          "kk": "Бастапқы бөлімнің барлық нөлдерін, соның ішінде терістерін тап.",
+          "en": "Find every zero of the original denominator, including negative ones."
+        },
+        "steps": [
+          {
+            "ru": "x²−5x+6=(x−2)(x−3)",
+            "kk": "x²−5x+6=(x−2)(x−3)",
+            "en": "x²−5x+6=(x−2)(x−3)"
+          },
+          {
+            "ru": "x=2,3 ⇒ 0",
+            "kk": "x=2,3 ⇒ 0",
+            "en": "x=2,3 ⇒ 0"
+          },
+          {
+            "ru": "2",
+            "kk": "2",
+            "en": "2"
+          }
+        ],
+        "check": {
+          "ru": "2²−5·2+6=0; 3²−5·3+6=0",
+          "kk": "2²−5·2+6=0; 3²−5·3+6=0",
+          "en": "2²−5·2+6=0; 3²−5·3+6=0"
+        },
+        "trap": {
+          "ru": "Не исключай нули числителя автоматически: нулевая дробь допустима при ненулевом знаменателе.",
+          "kk": "Алым нөлдерін автоматты түрде алып тастама: бөлім нөл емес болса, бөлшек нөл бола алады.",
+          "en": "Do not automatically exclude numerator zeros; a zero fraction is allowed with nonzero denominator."
+        },
+        "alternative": {
+          "ru": "Изобрази область на числовой прямой и проверь граничное значение.",
+          "kk": "Облысты сан түзуінде көрсетіп, шекаралық мәнді тексер.",
+          "en": "Draw the domain on a number line and test the boundary."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько исключённых действительных значений x? (x+4)/(x²−9x+20)",
+            "kk": "Неше нақты x мәні алынып тасталады? (x+4)/(x²−9x+20)",
+            "en": "How many excluded real x values? (x+4)/(x²−9x+20)"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "(x−4)(x−5)=0 ⇒ x=4,5",
+            "kk": "(x−4)(x−5)=0 ⇒ x=4,5",
+            "en": "(x−4)(x−5)=0 ⇒ x=4,5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-10",
@@ -15542,7 +18097,66 @@
         "ru": "Решите (x²−9)/(x−3)=8 с учётом исходной области определения.",
         "kk": "Бастапқы анықталу облысын ескеріп, (x²−9)/(x−3)=8 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращение допустимо для общего ненулевого множителя числителя и знаменателя; ограничения исходной дроби сохраняются.",
+          "kk": "Қысқарту алым мен бөлімнің ортақ нөл емес көбейткіші үшін жарамды; бастапқы бөлшек шектеулері сақталады.",
+          "en": "Cancellation applies to a common nonzero factor; the original fraction's restrictions remain."
+        },
+        "hint": {
+          "ru": "Разложи числитель и знаменатель, затем выдели общие множители.",
+          "kk": "Алым мен бөлімді жіктеп, ортақ көбейткіштерді анықта.",
+          "en": "Factor numerator and denominator, then identify common factors."
+        },
+        "steps": [
+          {
+            "ru": "x≠3",
+            "kk": "x≠3",
+            "en": "x≠3"
+          },
+          {
+            "ru": "(x−3)(x+3)/(x−3)=x+3",
+            "kk": "(x−3)(x+3)/(x−3)=x+3",
+            "en": "(x−3)(x+3)/(x−3)=x+3"
+          },
+          {
+            "ru": "x+3=8 ⇒ x=5",
+            "kk": "x+3=8 ⇒ x=5",
+            "en": "x+3=8 ⇒ x=5"
+          }
+        ],
+        "check": {
+          "ru": "(25−9)/(5−3)=8",
+          "kk": "(25−9)/(5−3)=8",
+          "en": "(25−9)/(5−3)=8"
+        },
+        "trap": {
+          "ru": "Сокращение слагаемых или восстановление точки 0/0 недопустимо.",
+          "kk": "Қосылғыштарды қысқарту не 0/0 нүктесін қалпына келтіру жарамсыз.",
+          "en": "Do not cancel terms in sums or restore a 0/0 point."
+        },
+        "alternative": {
+          "ru": "Построй обе части на допустимой области и сравни точки пересечения; проверь точные значения подстановкой.",
+          "kk": "Екі жақты жарамды облыста салып, қиылысуларын салыстыр; дәл мәндерді орнына қоюмен тексер.",
+          "en": "Plot both sides on the valid domain and compare intersections; verify exact values by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди действительное x: (x²−16)/(x−4)=13",
+            "kk": "Нақты x-ті тап: (x²−16)/(x−4)=13",
+            "en": "Find real x: (x²−16)/(x−4)=13"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "x≠4; x+4=13 ⇒ x=9; (81−16)/5=13",
+            "kk": "x≠4; x+4=13 ⇒ x=9; (81−16)/5=13",
+            "en": "x≠4; x+4=13 ⇒ x=9; (81−16)/5=13"
+          }
+        }
+      }
     }
   ]
 }
