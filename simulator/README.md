@@ -69,3 +69,7 @@ Nominal historical inventory 849: 280 imported; 569 remain (500 drills, 44 timed
 ## Historical import R1–R3
 
 All nominal 849 historical questions are now wired into the simulator as candidate practice, plus 200 R13 and 24 CS = 1073. Added four drill banks (500), timed practice (44), diagnostic pilot (25). Most legacy explanations are English (some mixed-language); pilot explanations are Russian. No semantic uniqueness or independent correctness claim. Timed practice is not a protected exam reserve. Source IDs/provenance and existing storage keys preserved.
+
+## CS R4.1
+
+Computer Science expanded from 24 to 36 items (18 per suggested grade 6/9); 12 new items carry EXTRA lessons in KK/RU/EN. Total connected inventory: 1085 = 849 historical + 200 R13 + 36 CS. The original 1073 inventory was fully imported before this expansion. Counts denote candidate items, not independently qualified or semantically deduplicated items.
