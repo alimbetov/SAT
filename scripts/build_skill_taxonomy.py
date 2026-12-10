@@ -496,6 +496,106 @@ SPLIT_CANDIDATES.update({
 # R2C author micro-skill pilot: explicit task objective + worked key check.
 # Evidence is bound to stem, given and key, and is not independent acceptance.
 MICROSKILL_PILOT = {
+  "PV2-DR-ALG-linear_equations-1-01": ["recognize_variable_both_sides","Only 5x+8=2x+29 has x on both sides","Which equation has the variable on both sides?","[\"\",[\"4x+3=19\",\"7-2x=15\",\"5x+8=2x+29\",\"3(x-2)=21\"]]","5x+8=2x+29"],
+  "PV2-DR-ALG-linear_equations-1-02": ["recognize_inconsistent_equation","4x+8=4x+9 gives 8=9","After simplifying 4(x+2)=4x+9, which outcome should you expect?","[\"\",[\"one solution\",\"no solution\",\"infinitely many solutions\",\"x=1\"]]","no solution"],
+  "PV2-DR-ALG-linear_equations-1-03": ["solve_two_step_linear","4x=16, x=4","Solve 4x+3=19.","[\"\",[]]","4"],
+  "PV2-DR-ALG-linear_equations-1-04": ["solve_negative_coefficient","−2x=8, x=−4","Solve 7-2x=15.","[\"\",[]]","-4"],
+  "PV2-DR-ALG-linear_equations-1-05": ["solve_factored_linear","x−2=7, x=9","Solve 3(x-2)=21.","[\"\",[]]","9"],
+  "PV2-DR-ALG-linear_equations-1-06": ["solve_fractional_linear","x+3=20, x=17","Solve (x+3)/4=5.","[\"\",[]]","17"],
+  "PV2-DR-ALG-linear_equations-1-07": ["solve_both_sides_distributive","6x−2=4x+10, 2x=12","Solve 2(3x-1)=4x+10.","[\"\",[]]","6"],
+  "PV2-DR-ALG-linear_equations-1-08": ["model_fixed_plus_rate","22+6m=88, m=11","A service charges $22 initially plus $6 per month. The total bill is $88. How many months were charged?","[\"\",[]]","11"],
+  "PV2-DR-ALG-linear_equations-1-09": ["recognize_inconsistent_equation","Cancel 4x; 8=9 is impossible","What is the solution set of 4(x+2)=4x+9?","[\"\",[\"x=1/4\",\"x=1\",\"no solution\",\"infinitely many solutions\"]]","no solution"],
+  "PV2-DR-ALG-linear_equations-1-10": ["parameter_from_known_solution","3(k+1)−5=13, k=5","The equation (k+1)x-5=13 has solution x=3. What is k?","[\"\",[]]","5"],
+  "PV2-DR-ALG-linear_equations-2-01": ["select_divide_first","Divide by 3 to get x+4=9","What is the most efficient first step for 3(x+4)=27?","[\"\",[\"expand\",\"divide both sides by 3\",\"subtract 27\",\"graph in Desmos\"]]","divide both sides by 3"],
+  "PV2-DR-ALG-linear_equations-2-02": ["identity_match_coefficients_constants","Identity requires matching x coefficients and constants","To make a(x+2)=4x+8 true for infinitely many x, what must be matched first?","[\"\",[\"only constants\",\"coefficients and constants\",\"x-intercepts\",\"slope only\"]]","coefficients and constants"],
+  "PV2-DR-ALG-linear_equations-2-03": ["solve_both_sides_distributive","10x−11=3x+31, 7x=42","Solve 5(2x-3)+4=3x+31.","[\"\",[]]","6"],
+  "PV2-DR-ALG-linear_equations-2-04": ["solve_fractional_linear","x−3=15, x=18","Solve (2/3)(x-3)=10.","[\"\",[]]","18"],
+  "PV2-DR-ALG-linear_equations-2-05": ["solve_decimal_linear","0.4x=2.4, x=6","Solve 0.4x+1.2=3.6.","[\"\",[]]","6"],
+  "PV2-DR-ALG-linear_equations-2-06": ["recognize_identity","Both sides expand to 6x−12","How many solutions does 6(x-2)=6x-12 have?","[\"\",[\"0\",\"1\",\"2\",\"infinitely many\"]]","infinitely many"],
+  "PV2-DR-ALG-linear_equations-2-07": ["recognize_inconsistent_equation","Multiply by 2; −5=1 impossible","How many solutions does (x-5)/2=(x+1)/2 have?","[\"\",[\"0\",\"1\",\"2\",\"infinitely many\"]]","0"],
+  "PV2-DR-ALG-linear_equations-2-08": ["model_fixed_plus_rate","15+4.5v=55.5, v=9","A club charges a $15 registration fee and $4.50 per visit. A member paid $55.50. How many visits were made?","[\"\",[]]","9"],
+  "PV2-DR-ALG-linear_equations-2-09": ["identity_find_parameters","a−2=5 and b=7, so a+b=14","The equation (a-2)x+7=5x+b has infinitely many solutions. Find a+b.","[\"\",[]]","14"],
+  "PV2-DR-ALG-linear_equations-2-10": ["parameter_from_known_solution","12k−6=42, k=4","The equation 2(kx-3)=5x+12 has solution x=6. Find k.","[\"\",[]]","4"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-01": ["x_intercept_zero_y","At an x-intercept y=0","To find the x-intercept of 3x+2y=18, which substitution should you make?","[\"\",[\"x=0\",\"y=0\",\"x=y\",\"y=1\"]]","y=0"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-02": ["check_point_on_line","2×1+1=3, so (1,3) fits","Which point lies on y=2x+1?","[\"\",[\"(1,2)\",\"(1,3)\",\"(2,4)\",\"(3,8)\"]]","(1,3)"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-03": ["calculate_x_intercept","3x=18 at y=0; x=6","Find the x-intercept of 3x+2y=18.","[\"\",[]]","6"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-04": ["calculate_y_intercept","5y=20 at x=0; y=4","Find the y-intercept of 4x+5y=20.","[\"\",[]]","4"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-05": ["slope_from_two_points","(13−5)/(6−2)=2","Find the slope through (2,5) and (6,13).","[\"\",[]]","2"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-06": ["intercept_from_point_slope","5=3×2+b, b=−1","A line has slope 3 and passes through (2,5). What is its y-intercept?","[\"\",[]]","-1"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-07": ["parallel_line_intercept","Same slope −2; 4=−2+b, b=6","A line is parallel to y=-2x+5 and passes through (1,4). What is its y-intercept?","[\"\",[]]","6"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-08": ["interpret_slope_rate","2.5 is incremental cost per mile","A line C(m)=4+2.5m models taxi cost. What does 2.5 represent?","[\"\",[\"starting fee\",\"cost per mile\",\"total miles\",\"total cost\"]]","cost per mile"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-09": ["perpendicular_negative_reciprocal","m₁m₂=−1, so m₂=−3/2","What is the slope of a line perpendicular to a line with slope 2/3?","[\"\",[]]","-3/2"],
+  "PV2-DR-ALG-linear_equations_two_variables-1-10": ["standard_form_from_intercepts","x/4+y/6=1 gives 3x+2y=12; sum 5","A line has x-intercept 4 and y-intercept 6. Written as Ax+By=12 with positive integer A,B, find A+B.","[\"\",[]]","5"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-01": ["select_slope_intercept_form","Isolate y to read slope directly","For 2x-4y=8, what is fastest if the question asks only for slope?","[\"\",[\"make a table\",\"solve for y\",\"find both intercepts\",\"use distance formula\"]]","solve for y"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-02": ["slope_from_standard_form","y=x/2−2, slope 1/2","What is the slope of 2x-4y=8?","[\"\",[]]","1/2"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-03": ["intercept_from_two_points","Slope −12/4=−3; 4=3+b, b=1","Find the y-intercept of the line through (-1,4) and (3,-8).","[\"\",[]]","1"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-04": ["parameter_parallel_slopes","−k/6=−2/3, k=4","The line kx+6y=12 is parallel to 2x+3y=7. Find k.","[\"\",[]]","4"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-05": ["parameter_perpendicular_slopes","a−1=−3, a=−2","The line y=(a-1)x+2 is perpendicular to a line with slope 1/3. Find a.","[\"\",[]]","-2"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-06": ["classify_parallel_distinct","y=2x−3 and y=2x−5 have equal slope, different intercepts","What is the relationship between 4x-2y=6 and 2x-y=5?","[\"\",[\"same line\",\"parallel distinct lines\",\"perpendicular\",\"intersect at origin\"]]","parallel distinct lines"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-07": ["point_slope_form","y−(−2)=4(x−3)","Which equation represents a line through (3,-2) with slope 4?","[\"\",[\"y+2=4(x-3)\",\"y-2=4(x+3)\",\"y+3=4(x-2)\",\"y=3x+4\"]]","y+2=4(x-3)"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-08": ["slope_from_two_points","(38−14)/(8−2)=4","A quantity is 14 when x=2 and 38 when x=8, and changes linearly. Find the rate of change.","[\"\",[]]","4"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-09": ["slope_from_intercepts","(0−4)/(8−0)=−1/2","A line has x-intercept 8 and y-intercept 4. Find its slope.","[\"\",[]]","-1/2"],
+  "PV2-DR-ALG-linear_equations_two_variables-2-10": ["perpendicular_line_intercept","New slope −1/2; point (4,0); b=2","A line is perpendicular to 2x-y=7 and passes through the x-intercept of 3x+y=12. Find the y-intercept of the new line.","[\"\",[]]","2"],
+  "PV2-DR-ALG-linear_functions-1-01": ["read_initial_value","At x=0, y=7","In y=3x+7, which number is the starting value?","[\"\",[\"3\",\"7\",\"10\",\"x\"]]","7"],
+  "PV2-DR-ALG-linear_functions-1-02": ["recognize_constant_additive_change","Equal time steps add the same 5","Which description is linear?","[\"\",[\"doubles every hour\",\"increases by 5 every hour\",\"increases by 5% every hour\",\"squares every input\"]]","increases by 5 every hour"],
+  "PV2-DR-ALG-linear_functions-1-03": ["read_slope_coefficient","Coefficient of x is −4","What is the slope of y=-4x+11?","[\"\",[]]","-4"],
+  "PV2-DR-ALG-linear_functions-1-04": ["evaluate_linear_function","4×6−7=17","If f(x)=4x-7, find f(6).","[\"\",[]]","17"],
+  "PV2-DR-ALG-linear_functions-1-05": ["slope_from_table","(11−5)/2=3","A table contains (0,5),(2,11),(4,17). Find the slope.","[\"\",[]]","3"],
+  "PV2-DR-ALG-linear_functions-1-06": ["intercept_from_two_points","m=2; 5=2×2+b, b=1","Find the equation y=mx+b through (2,5) and (6,13). Enter b.","[\"\",[]]","1"],
+  "PV2-DR-ALG-linear_functions-1-07": ["interpret_slope_rate","8 liters added for each minute","A(t)=120+8t models water in a tank. What does 8 mean?","[\"\",[\"initial liters\",\"liters added per minute\",\"final liters\",\"minutes\"]]","liters added per minute"],
+  "PV2-DR-ALG-linear_functions-1-08": ["equalize_linear_models","18+6x=9x, x=6","Plan A costs 18+6x; Plan B costs 9x. At what x do they cost the same?","[\"\",[]]","6"],
+  "PV2-DR-ALG-linear_functions-1-09": ["consistent_slope_point_order","Both coordinate differences must use the same subtraction order","When using m=(y2-y1)/(x2-x1), what must stay consistent?","[\"\",[\"only numerator order\",\"only denominator order\",\"the same point order in numerator and denominator\",\"signs do not matter\"]]","the same point order in numerator and denominator"],
+  "PV2-DR-ALG-linear_functions-1-10": ["intercept_from_two_points","m=9/3=3; 7=6+b, b=1","A linear function has f(2)=7 and f(5)=16. Find f(0).","[\"\",[]]","1"],
+  "PV2-DR-ALG-linear_functions-2-01": ["recognize_constant_additive_change","Equal x steps and y differences imply constant slope","A table has equal x-steps and equal y-differences. Which family should you test first?","[\"\",[\"linear\",\"exponential\",\"quadratic\",\"radical\"]]","linear"],
+  "PV2-DR-ALG-linear_functions-2-02": ["recognize_constant_multiplicative_change","Successive terms are multiplied by 2","Values 5,10,20,40 occur for x=0,1,2,3. Which pattern is present?","[\"\",[\"constant difference\",\"constant ratio\",\"no pattern\",\"constant slope 5\"]]","constant ratio"],
+  "PV2-DR-ALG-linear_functions-2-03": ["slope_from_two_points","18/6=3","A line passes through (3,14) and (9,32). Find its slope.","[\"\",[]]","3"],
+  "PV2-DR-ALG-linear_functions-2-04": ["solve_linear_function_input","2.5x=20, x=8","If f(x)=2.5x+4, for what x is f(x)=24?","[\"\",[]]","8"],
+  "PV2-DR-ALG-linear_functions-2-05": ["intercept_from_two_points","m=−12/6=−2; 9=4+b, b=5","A linear function has f(-2)=9 and f(4)=-3. Find f(0).","[\"\",[]]","5"],
+  "PV2-DR-ALG-linear_functions-2-06": ["slope_from_changes","18/6=3","y increases by 18 when x increases by 6. What is the slope?","[\"\",[]]","3"],
+  "PV2-DR-ALG-linear_functions-2-07": ["distinguish_exponential_from_linear","x occurs in exponent of 1.2","Which equation is **not** linear?","[\"\",[\"y=3x-1\",\"2x+y=8\",\"y=4(1.2)^x\",\"y=7\"]]","y=4(1.2)^x"],
+  "PV2-DR-ALG-linear_functions-2-08": ["equalize_linear_models","3x=18, x=6","Find the x-coordinate where 5x+2=2x+20 as an intersection of two linear functions.","[\"\",[]]","6"],
+  "PV2-DR-ALG-linear_functions-2-09": ["interpret_slope_from_context","(31−7)/8=3 dollars per mile","A taxi costs $7 at 0 miles and $31 at 8 miles. Find the cost per mile.","[\"\",[]]","3"],
+  "PV2-DR-ALG-linear_functions-2-10": ["solve_input_from_two_points","m=4,b=3; 4x+3=51 gives 12","A linear function satisfies f(2)=11 and f(8)=35. Find the value of x for which f(x)=51.","[\"\",[]]","12"],
+  "PV2-DR-ALG-linear_inequalities-1-01": ["translate_at_least","At least includes 18 and greater values","“At least 18” translates to:","[\"\",[\"x>18\",\"x≥18\",\"x<18\",\"x≤18\"]]","x≥18"],
+  "PV2-DR-ALG-linear_inequalities-1-02": ["translate_at_most","No more than includes 50 and smaller values","“No more than 50” translates to:","[\"\",[\"x≥50\",\"x>50\",\"x≤50\",\"x<50\"]]","x≤50"],
+  "PV2-DR-ALG-linear_inequalities-1-03": ["positive_coefficient_boundary","3x<15 gives x<5","Solve 3x+5<20. Enter the boundary value.","[\"\",[]]","5"],
+  "PV2-DR-ALG-linear_inequalities-1-04": ["negative_coefficient_boundary","Divide by −2 and reverse: x<−4","Solve -2x>8. Enter the boundary value.","[\"\",[]]","-4"],
+  "PV2-DR-ALG-linear_inequalities-1-05": ["interpret_compound_interval","2 excluded, 7 included","Which describes 2<x≤7?","[\"\",[\"x is outside 2 and 7\",\"x is greater than 2 and at most 7\",\"x≥7\",\"x≤2\"]]","x is greater than 2 and at most 7"],
+  "PV2-DR-ALG-linear_inequalities-1-06": ["check_point_strict_inequality","For (2,4), 4>3 is true","Which point satisfies y>2x-1?","[\"\",[\"(2,2)\",\"(2,3)\",\"(2,4)\",\"(3,4)\"]]","(2,4)"],
+  "PV2-DR-ALG-linear_inequalities-1-07": ["negative_coefficient_boundary","−3x≤12 gives x≥−4","Solve 5-3x≤17. Enter the boundary value.","[\"\",[]]","-4"],
+  "PV2-DR-ALG-linear_inequalities-1-08": ["maximize_integer_budget","48+9n≤120, n≤8","A student has $120. A calculator costs $48, notebooks $9 each. What is the greatest number of notebooks that can be bought?","[\"\",[]]","8"],
+  "PV2-DR-ALG-linear_inequalities-1-09": ["explain_negative_sign_reversal","Dividing by a negative reverses order","Why does the sign reverse in -4x≥20?","[\"\",[\"because 20 is positive\",\"because we divide by a negative number\",\"because x is unknown\",\"it should not reverse\"]]","because we divide by a negative number"],
+  "PV2-DR-ALG-linear_inequalities-1-10": ["maximize_integer_budget","15+7v≤64, v≤7","A club charges $15 plus $7 per visit. A member can spend at most $64. What is the greatest number of visits?","[\"\",[]]","7"],
+  "PV2-DR-ALG-linear_inequalities-2-01": ["identify_negative_division_step","After subtracting 3, divide by −6 and reverse","In -6x+3≤15, what operation creates the critical sign decision?","[\"\",[\"adding 3\",\"subtracting 3\",\"dividing by -6\",\"multiplying by 0\"]]","dividing by -6"],
+  "PV2-DR-ALG-linear_inequalities-2-02": ["strict_inequality_graph_boundary","Strict < excludes equality; dashed boundary","For y<3x+2, should the boundary line be solid or dashed?","[\"\",[\"solid\",\"dashed\",\"invisible\",\"vertical\"]]","dashed"],
+  "PV2-DR-ALG-linear_inequalities-2-03": ["negative_coefficient_boundary","−6x+3≤15 gives x≥−2","Solve -3(2x-1)≤15. Enter the boundary value.","[\"\",[]]","-2"],
+  "PV2-DR-ALG-linear_inequalities-2-04": ["solve_compound_inequality","Subtract 1 then divide by 2: 2≤x<6","Which interval solves 5≤2x+1<13?","[\"\",[\"2≤x<6\",\"2<x≤6\",\"x<2 or x≥6\",\"x≤2\"]]","2≤x<6"],
+  "PV2-DR-ALG-linear_inequalities-2-05": ["minimize_integer_threshold","120+35w≥500; w≥380/35, ceiling 11","A student has $120 saved and adds $35 per week. What is the least whole number of weeks needed to reach at least $500?","[\"\",[]]","11"],
+  "PV2-DR-ALG-linear_inequalities-2-06": ["check_point_strict_inequality","5=2×2+1, strict > excludes boundary","Does the point (2,5) satisfy y>2x+1?","[\"\",[\"yes\",\"no, it is exactly on the boundary\",\"no, because x is positive\",\"impossible to tell\"]]","no, it is exactly on the boundary"],
+  "PV2-DR-ALG-linear_inequalities-2-07": ["check_intersection_of_inequalities","3≥3 and 3<4 both hold","Which point satisfies both y≥x and y<4?","[\"\",[\"(3,3)\",\"(4,4)\",\"(5,2)\",\"(1,5)\"]]","(3,3)"],
+  "PV2-DR-ALG-linear_inequalities-2-08": ["parameter_from_inequality_boundary","6/a=2 with a positive, a=3","For positive a, the inequality ax+4>10 has solution x>2. Find a.","[\"\",[]]","3"],
+  "PV2-DR-ALG-linear_inequalities-2-09": ["negative_coefficient_boundary","−5x>15 gives x<−3","Solve 2-5x>17. Enter the boundary value.","[\"\",[]]","-3"],
+  "PV2-DR-ALG-linear_inequalities-2-10": ["constrained_integer_revenue","480+12a≥960 and a≤40 imply a=40","Student tickets cost $8, adult tickets $12. At least $960 revenue is required. If exactly 60 student tickets are sold and at most 100 total tickets may be sold, what is the minimum number of adult tickets?","[\"\",[]]","40"],
+  "PV2-DR-ALG-systems_of_equations-1-01": ["select_substitution","y already isolated, substitute into other equation","If one equation is already y=2x+1, which method is usually most natural?","[\"\",[\"substitution\",\"elimination\",\"quadratic formula\",\"unit conversion\"]]","substitution"],
+  "PV2-DR-ALG-systems_of_equations-1-02": ["select_elimination","Opposite y coefficients cancel when added","If one equation has +y and the other -y, which method is immediately attractive?","[\"\",[\"substitution\",\"elimination\",\"factoring\",\"percentage change\"]]","elimination"],
+  "PV2-DR-ALG-systems_of_equations-1-03": ["solve_elimination_add","Add equations: 2x=10, x=5","For x+y=9 and x-y=1, find x.","[\"\",[]]","5"],
+  "PV2-DR-ALG-systems_of_equations-1-04": ["solve_substitution","x=5−y; 10−2y+3y=13 gives y=3","For 2x+3y=13 and x+y=5, find y.","[\"\",[]]","3"],
+  "PV2-DR-ALG-systems_of_equations-1-05": ["classify_parallel_no_solution","Equal slopes and different intercepts give no intersection","How many solutions do y=2x+1 and y=2x-4 have?","[\"\",[\"0\",\"1\",\"2\",\"infinitely many\"]]","0"],
+  "PV2-DR-ALG-systems_of_equations-1-06": ["classify_equivalent_infinite","Divide second equation by 2, obtaining first","How many solutions do y=3x-1 and 2y=6x-2 have?","[\"\",[\"0\",\"1\",\"2\",\"infinitely many\"]]","infinitely many"],
+  "PV2-DR-ALG-systems_of_equations-1-07": ["solve_substitution","2x+(x+2)=11, x=3","Solve y=x+2 and 2x+y=11. Find x.","[\"\",[]]","3"],
+  "PV2-DR-ALG-systems_of_equations-1-08": ["model_two_quantity_revenue","6s+10(120−s)=920; s=70","A school sold 120 tickets. Student tickets cost $6, adult tickets $10, and revenue was $920. How many student tickets were sold?","[\"\",[]]","70"],
+  "PV2-DR-ALG-systems_of_equations-1-09": ["classify_parallel_no_solution","Equal slopes and distinct intercepts never intersect","Two lines have the same slope but different y-intercepts. The system has:","[\"\",[\"one solution\",\"no solution\",\"infinitely many solutions\",\"always (0,0)\"]]","no solution"],
+  "PV2-DR-ALG-systems_of_equations-1-10": ["parameter_parallel_no_solution","k=3 matches slope with different intercepts","For what k do y=kx+2 and y=3x-4 have no solution?","[\"\",[]]","3"],
+  "PV2-DR-ALG-systems_of_equations-2-01": ["select_elimination","Adding equations cancels +2y and −2y","For 3x+2y=14 and 5x-2y=10, which first move is shortest?","[\"\",[\"add equations\",\"solve both for y\",\"graph by hand\",\"divide everything by x\"]]","add equations"],
+  "PV2-DR-ALG-systems_of_equations-2-02": ["select_substitution","y already isolated; substitute 4x−3","For y=4x-3 and 2x+y=15, which method is shortest?","[\"\",[\"substitution\",\"elimination after multiplying both by 100\",\"distance formula\",\"factoring\"]]","substitution"],
+  "PV2-DR-ALG-systems_of_equations-2-03": ["solve_elimination_add","8x=24, x=3","Solve 3x+2y=14, 5x-2y=10. Find x.","[\"\",[]]","3"],
+  "PV2-DR-ALG-systems_of_equations-2-04": ["parameter_equivalent_system","Equal y coefficients and constants require k=3","For what k do kx+2y=6 and 3x+2y=6 have infinitely many solutions?","[\"\",[]]","3"],
+  "PV2-DR-ALG-systems_of_equations-2-05": ["parameter_parallel_no_solution","Double second equation: 2x+4y=14 vs 8; k=4","For what k do 2x+ky=8 and x+2y=7 have no solution?","[\"\",[]]","4"],
+  "PV2-DR-ALG-systems_of_equations-2-06": ["verify_both_system_equations","A solution pair must satisfy both equations","A student solves only the first equation of a system and stops. What has not been checked?","[\"\",[\"whether the pair satisfies both equations\",\"whether x is positive\",\"whether slope exists\",\"whether units are metric\"]]","whether the pair satisfies both equations"],
+  "PV2-DR-ALG-systems_of_equations-2-07": ["classify_equivalent_infinite","0=0 after elimination is consistent with equivalent linear equations","A system reduces to 0=0. This means:","[\"\",[\"no solution\",\"exactly one solution\",\"infinitely many solutions if equations are equivalent\",\"x=0 only\"]]","infinitely many solutions if equations are equivalent"],
+  "PV2-DR-ALG-systems_of_equations-2-08": ["model_two_quantity_revenue","12a+8(30−a)=300; a=15","Adult tickets cost $12, student tickets $8. A group buys 30 tickets for $300. How many adult tickets were bought?","[\"\",[]]","15"],
+  "PV2-DR-ALG-systems_of_equations-2-09": ["equalize_linear_models","25+4m=10+7m, m=5","Plan A costs 25+4m; Plan B costs 10+7m. At what m are costs equal?","[\"\",[]]","5"],
+  "PV2-DR-ALG-systems_of_equations-2-10": ["parameter_from_known_solution","3×2−y=4 gives y=2; 2k+4=10 gives k=3","The system kx+2y=10 and 3x-y=4 has a solution with x=2. Find k.","[\"\",[]]","3"],
   "CS-001": ["bytes_to_bits","3×8=24","How many bits are in 3 bytes?","[]","24"],
   "CS-002": ["kibibytes_to_bytes","2×1024=2048","A file occupies 2 KiB. How many bytes is that?","[]","2048"],
   "CS-003": ["binary_to_decimal_place_value","8+2+1=11","Convert binary 1011₂ to decimal.","[]","11"],
@@ -1629,6 +1729,12 @@ def build():
                               q.get("answer", q.get("answer_en", ""))]
                     if options and (options.count(actual[2]) != 1 or q["key"] not in ("A", "B", "C", "D") or options[ord(q["key"]) - ord("A")] != actual[2]):
                         raise ValueError("Invalid CS answer key: " + qid)
+                if qid.startswith("PV2-DR-ALG-"):
+                    options = q.get("options_en", [])
+                    actual = [q["stem_en"], json.dumps([q.get("given") or "", options], ensure_ascii=False, separators=(",", ":")),
+                              q.get("answer", q.get("answer_en", ""))]
+                    if options and (options.count(actual[2]) != 1 or q["key"] not in ("A", "B", "C", "D") or options[ord(q["key"]) - ord("A")] != actual[2]):
+                        raise ValueError("Invalid algebra answer key: " + qid)
                 if actual != [stem, given, answer]:
                     raise ValueError("Stale micro-skill author evidence: " + qid)
                 micro_evidence[qid] = {"objective": objective, "workedKeyCheck": rationale,
@@ -1824,7 +1930,10 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
-    assert len(MICROSKILL_PILOT) == 452
+    assert len(MICROSKILL_PILOT) == 552
+    assert sum(qid.startswith('PV2-DR-ALG-') for qid in MICROSKILL_PILOT) == 100
+    assert MICROSKILL_PILOT['PV2-DR-ALG-linear_equations-1-02'][0] == MICROSKILL_PILOT['PV2-DR-ALG-linear_equations-1-09'][0]
+    assert MICROSKILL_PILOT['PV2-DR-ALG-linear_equations-1-02'][0] != MICROSKILL_PILOT['PV2-DR-ALG-linear_equations-2-06'][0]
     assert {qid for qid in MICROSKILL_PILOT if qid.startswith('CS-')} == {f'CS-{i:03d}' for i in range(1, 101)}
     assert MICROSKILL_PILOT['CS-025'][0] == MICROSKILL_PILOT['CS-053'][0]
     assert MICROSKILL_PILOT['CS-028'][0] == MICROSKILL_PILOT['CS-073'][0]
