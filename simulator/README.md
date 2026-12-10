@@ -85,3 +85,5 @@ R8.3B1: 15 additional D1 Advanced Math items (ADV-03 polynomial, ADV-04 exponent
 R8.3B2: 19 further diagnostic lessons (radicals, absolute value, nonlinear functions and nonlinear systems); seven additional exact quadratic/line graph models. Advanced Math Diagnostic 45/45 EXTRA; all Math Diagnostic 51/125 including pilot. Global EXTRA 197/1,149. Existing questions/keys retained. Candidate pending actual CI and independent review.
 
 R8.3C: 20 Algebra Diagnostic items (ALG-02–05) migrated with individual EXTRA, 80 distractor rationales and five interactive line/system graph models. Algebra Diagnostic 25/25 including five pilot. Math Diagnostic 71/125, global EXTRA 217/1,149. Candidate; CI and independent review pending.
+
+R8.3D1: 15 D1 PSD lessons (ratio/rate/unit conversion, percentages, one-variable statistics) migrated to individualized trilingual EXTRA; Math Diagnostic 86/125 including pilot; global EXTRA 232/1,149. Candidate, successor CI and independent review pending.
