@@ -2551,10 +2551,42 @@ NORMALIZATION_AUTHOR_GROUPS = [
     ["math.adv.rational_expressions_equations.cancel_common_factor_preserve_domain","cancel_common_factor_preserve_domain",["D1-ADV-05-Q2","PV2-MIX-ADV-05","PV2-DR-ADV-equivalent_expressions-2-04","PV2-DR-ADV-rational_expressions_equations-1-03"],"Factor and cancel a common nonzero factor while preserving the original excluded values."],
     ["math.adv.exponential_functions.solve_exponential_common_base","solve_exponential_common_base",["D1-ADV-04-Q3","PV2-MIX-ADV-10","PV2-TIMED-1-09","PV2-DR-ADV-exponential_functions-2-08","PV2-DR-ADV-nonlinear_equations_systems-1-02"],"Express both sides using a common positive base different from one, then equate exponents."],
     ["math.adv.radicals_and_radical_equations.radical_equation_check_extraneous","radical_equation_check_extraneous",["PV2-MIX-ADV-14","PV2-TIMED-2-13","PV2-DR-ADV-nonlinear_equations_systems-2-04","PV2-DR-ADV-radicals_and_radical_equations-1-05","PV2-DR-ADV-radicals_and_radical_equations-1-10","PV2-DR-ADV-radicals_and_radical_equations-2-03","PV2-DR-ADV-radicals_and_radical_equations-2-09","PV2-DR-ADV-radicals_and_radical_equations-2-10"],"Solve by squaring with domain and sign constraints and reject extraneous candidates using the original equation."],
+    ["math.adv.rational_expressions_equations.rational_domain_excluded_value","rational_domain_excluded_value",["D1-ADV-05-Q1","PV2-DR-ADV-nonlinear_functions-2-03","PV2-DR-ADV-rational_expressions_equations-1-01","PV2-DR-ADV-rational_expressions_equations-2-07"],"Exclude the zero of a single linear denominator; symbolic k and numerical roots require the same domain rule."],
+    ["math.adv.rational_expressions_equations.solve_rational_equation_cross_multiply","solve_rational_equation_cross_multiply",["D1-ADV-05-Q4","PV2-DR-ADV-nonlinear_equations_systems-2-05","PV2-DR-ADV-rational_expressions_equations-1-04","PV2-DR-ADV-rational_expressions_equations-1-06","PV2-DR-ADV-rational_expressions_equations-1-08","PV2-DR-ADV-rational_expressions_equations-2-03","PV2-DR-ADV-rational_expressions_equations-2-04","PV2-DR-ADV-rational_expressions_equations-2-08","PV2-MIX-ADV-11","PV2-TIMED-2-12"],"Exclude denominator zeros, cross multiply the equality, solve the resulting linear equation, and verify the solution."],
+    ["math.alg.linear_functions.evaluate_linear_function","evaluate_linear_function",["D1-ALG-02-Q2","D1-ALG-03-Q3","PV2-DR-ALG-linear_functions-1-04","PV2-MIX-ALG-17"],"Substitute a supplied input into an explicit linear expression and evaluate."],
+    ["math.alg.linear_functions.slope_from_two_points","slope_from_two_points",["D1-ALG-03-Q1","D1-PSD-04-Q3","PV2-DR-ALG-linear_equations_two_variables-1-05","PV2-DR-ALG-linear_equations_two_variables-2-08","PV2-DR-ALG-linear_functions-2-03","PV2-MIX-ALG-05","PV2-TIMED-1-02","R13-SM-006","R13-SM-007"],"Divide the consistent change in y by nonzero change in x; the fitted line, rate and coordinate contexts share this computation."],
+    ["math.psd.percentages.compound_opposite_percentage_changes","compound_opposite_percentage_changes",["D1-PSD-02-Q4","PV2-DR-ADV-exponential_functions-2-06","PV2-DR-PSD-percentages-2-02","PV2-DR-PSD-percentages-2-04"],"Multiply successive percentage factors, not signed percentage changes; final value versus net change is an output distinction."],
+    ["math.psd.sampling_margin_of_error.random_sample_generalization","random_sample_generalization",["D1-PSD-07-Q2","PV2-DR-PSD-sampling_margin_of_error-1-02","PV2-DR-PSD-sampling_margin_of_error-1-07","PV2-DR-PSD-sampling_margin_of_error-2-07","PV2-MIX-PSD-17"],"Recognize random selection from the target population as support for population inference, not causation."],
+    ["math.psd.observational_studies_experiments.association_not_causation","association_not_causation",["D1-PSD-07-Q3","PV2-DR-PSD-observational_studies_experiments-1-07","PV2-DR-PSD-observational_studies_experiments-2-08","PV2-DR-PSD-two_variable_data_scatterplots-1-09"],"An association alone cannot establish causal effect, regardless of its strength or sample size."],
+    ["math.alg.linear_equations_two_variables.intercept_from_point_slope","intercept_from_point_slope",["PV2-DR-ALG-linear_equations_two_variables-1-06","PV2-MIX-ALG-07"],"Use b=y−mx from a known point and slope; a complete line equation additionally substitutes that intercept."],
+    ["math.alg.linear_functions.interpret_slope_rate","interpret_slope_rate",["PV2-DR-ALG-linear_equations_two_variables-1-08","PV2-DR-ALG-linear_functions-1-07"],"Interpret slope in contextual output units per input unit, distinguishing rate from initial amount."],
+    ["math.alg.linear_equations_two_variables.perpendicular_negative_reciprocal","perpendicular_negative_reciprocal",["PV2-DR-ALG-linear_equations_two_variables-1-09","PV2-MIX-ALG-10","PV2-TIMED-2-02"],"Compute perpendicular slope as negative reciprocal for finite nonzero slopes."],
+    ["math.alg.linear_functions.intercept_from_two_points","intercept_from_two_points",["PV2-DR-ALG-linear_equations_two_variables-2-03","PV2-DR-ALG-linear_functions-1-06","PV2-DR-ALG-linear_functions-1-10","PV2-DR-ALG-linear_functions-2-05","R13-SM-020"],"Compute slope from two points and recover b or f(0) using either point."],
+    ["math.alg.linear_functions.equalize_linear_models","equalize_linear_models",["PV2-DR-ALG-linear_functions-1-08","PV2-DR-ALG-linear_functions-2-08","PV2-DR-ALG-systems_of_equations-2-09"],"Equate two affine expressions to find the input at their intersection or equal cost."],
+    ["math.adv.equivalent_expressions.binomial_product_coefficient_sum","binomial_product_coefficient_sum",["PV2-DR-ADV-equivalent_expressions-2-02","PV2-DR-ADV-polynomial_functions-1-07"],"Expand two monic linear factors and identify the middle coefficient as the sum of their constants."],
+    ["math.adv.rational_expressions_equations.distinguish_factor_from_addend","distinguish_factor_from_addend",["PV2-DR-ADV-equivalent_expressions-2-06","PV2-DR-ADV-rational_expressions_equations-1-07"],"Cancel nonzero common multiplicative factors only, never an isolated summand."],
+    ["math.adv.rational_expressions_equations.preserve_original_domain","preserve_original_domain",["PV2-DR-ADV-equivalent_expressions-2-07","PV2-DR-ADV-rational_expressions_equations-1-09","PV2-DR-ADV-rational_expressions_equations-2-06"],"Retain excluded denominator zeros even after algebraic cancellation; an apparent removable hole is not an allowed input."],
+    ["math.adv.exponential_functions.exponential_initial_value","exponential_initial_value",["PV2-DR-ADV-exponential_functions-1-03","PV2-DR-ADV-nonlinear_functions-1-06"],"Evaluate an exponential expression at zero using a nonzero base raised to power zero."],
+    ["math.adv.exponential_functions.recognize_constant_percentage_change","recognize_constant_percentage_change",["PV2-DR-ADV-exponential_functions-1-05","PV2-DR-ADV-nonlinear_functions-2-08"],"Recognize constant proportional change per equal interval as an exponential model rather than constant additive change."],
+    ["math.adv.rational_expressions_equations.rational_equation_domain_first","rational_equation_domain_first",["PV2-DR-ADV-nonlinear_equations_systems-1-07","PV2-DR-ADV-rational_expressions_equations-2-01"],"Identify all original denominator zeros before transforming a rational equation."],
+    ["math.adv.quadratics.horizontal_tangent_vertex_value","horizontal_tangent_vertex_value",["PV2-DR-ADV-nonlinear_equations_systems-2-10","PV2-DR-ADV-quadratics-2-10"],"For the given upward-opening parabola, a unique horizontal intersection occurs at its minimum vertex value."],
+    ["math.adv.radicals_and_radical_equations.radical_domain_lower_endpoint","radical_domain_lower_endpoint",["PV2-DR-ADV-nonlinear_functions-1-08","PV2-DR-ADV-radicals_and_radical_equations-1-06"],"Require the radicand x−c to be nonnegative and identify the least allowed x."],
+    ["math.geo.circles.degrees_to_radians","degrees_to_radians",["PV2-DR-GEO-circles-1-04","PV2-MIX-GEO-20","R13-SM-060"],"Convert degrees to radians by multiplying by pi/180; source topics differ but the operation is identical."],
+    ["english.grammar.prepositions.time.duration_preposition_for","duration_preposition_for",["D1-EN-B1-01-Q5","R13-EF-020"],"Use for before a duration rather than a starting point, regardless of tense."],
+    ["math.geo.area_volume.triangle_area","triangle_area",["D1-GEO-02-Q2","PV2-DR-GEO-area_volume-2-02","PV2-MIX-GEO-03","R13-FM-029"],"Compute half the product of a given base and perpendicular height."],
+    ["math.geo.lines_angles_triangles.triangle_angle_sum","triangle_angle_sum",["D1-GEO-01-Q3","PV2-DR-GEO-lines_angles_triangles-1-03","PV2-MIX-GEO-12","R13-FM-030"],"Subtract the two given interior angles from 180 degrees to determine the third."],
+]
+
+# Equal labels do not establish equal learning objectives.
+NORMALIZATION_AUTHOR_SEPARATIONS = [
+    ["factor_quadratic_integer_roots",["D1-ADV-02-Q2","PV2-DR-ADV-polynomial_functions-1-04","PV2-TIMED-1-06"],"Solving for both zeros, identifying one factor and expanding the expression into factored form have different output requirements; review objective split rather than merge."],
+    ["recognize_quadratic_graph_shape",["D1-ADV-08-Q1","PV2-DR-ADV-nonlinear_functions-2-02","PV2-DR-PSD-two_variable_data_scatterplots-1-02"],"A known y=x² graph is a parabola; a U-shaped scatterplot only suggests a quadratic model. Distinguish exact graph identification from model selection."],
+    ["parameter_from_known_solution",["PV2-DR-ALG-linear_equations-1-10","PV2-DR-ALG-linear_equations-2-10","PV2-DR-ALG-systems_of_equations-2-10"],"A known solution of one equation gives direct substitution, but a system with only x specified requires recovering y first. Preserve separate task complexity until granular review."],
+    ["unit_circle_sine_special_angle",["D1-GEO-03-Q4","PV2-DR-GEO-circles-1-10"],"Direct sine of a special angle and extracting a unit-circle coordinate expressed in radians require different representations; retain separate candidates pending transfer review."],
 ]
 
 
-def normalized_knowledge_projection(micro_rows, evidence, flags, roles, fingerprints, groups=NORMALIZATION_AUTHOR_GROUPS):
+def normalized_knowledge_projection(micro_rows, evidence, flags, roles, fingerprints, groups=NORMALIZATION_AUTHOR_GROUPS, separations=()):
     aliases = {}
     accepted_sources = set()
     proposals = []
@@ -2576,6 +2608,28 @@ def normalized_knowledge_projection(micro_rows, evidence, flags, roles, fingerpr
         proposals.append({"canonicalCandidateId": target, "objective": objective,
                           "sourceCandidateIds": sorted(source_ids), "questionIds": sorted(expected),
                           "rationale": rationale, "status": "AUTHOR_PROPOSED_PENDING_INDEPENDENT"})
+    separate_reviews = []
+    held_sources = set()
+    for objective, expected_ids, rationale in separations:
+        expected = set(expected_ids)
+        actual = {qid for qid, review in evidence.items() if review["objective"] == objective}
+        if actual != expected or len(expected_ids) != len(expected) or not rationale.strip():
+            raise ValueError("Separation review membership changed: " + objective)
+        source_ids = {evidence[qid]["microSkillId"] for qid in expected}
+        if len(source_ids) < 2 or source_ids.intersection(accepted_sources | held_sources):
+            raise ValueError("Invalid or overlapping separation proposal: " + objective)
+        held_sources.update(source_ids)
+        separate_reviews.append({"objective": objective, "sourceCandidateIds": sorted(source_ids),
+                                 "questionIds": sorted(expected), "rationale": rationale,
+                                 "status": "AUTHOR_KEEP_SEPARATE_PENDING_GRANULARITY_REVIEW"})
+    objective_sources = defaultdict(set)
+    for review in evidence.values():
+        objective_sources[review["objective"]].add(review["microSkillId"])
+    cross_objectives = {obj for obj, mids in objective_sources.items() if len(mids) > 1}
+    reviewed_objectives = {p["objective"] for p in proposals} | {p["objective"] for p in separate_reviews}
+    if not reviewed_objectives <= cross_objectives:
+        raise ValueError("Normalization decision must refer to a cross-candidate objective")
+    pending_objectives = sorted(cross_objectives - reviewed_objectives)
     if set(aliases).intersection(aliases.values()):
         raise ValueError("Chained aliases forbidden")
     projected = defaultdict(list)
@@ -2597,8 +2651,14 @@ def normalized_knowledge_projection(micro_rows, evidence, flags, roles, fingerpr
             "summary": {"sourceCandidates": len(micro_rows), "projectedCandidates": len(projected),
                         "authorProposedGroups": len(proposals), "proposedAliases": len(aliases),
                         "conservedQuestions": sum(len(ids) for ids in projected.values()),
+                        "authorSeparateGroups": len(separate_reviews),
+                        "sameObjectiveCrossCandidateGroups": len(cross_objectives),
+                        "authorDispositionGroups": len(reviewed_objectives),
+                        "unreviewedSameObjectiveGroups": len(pending_objectives),
                         "independentlyApprovedAliases": 0},
             "authorProposals": proposals,
+            "authorSeparationProposals": separate_reviews,
+            "unreviewedSameObjectiveLabels": pending_objectives,
             "candidateAliases": dict(sorted(aliases.items())),
             "candidateRegistry": [{"canonicalCandidateId": target, "sourceCandidateIds": sorted(sources),
                                     "questionIds": sorted(projected[target])}
@@ -2851,7 +2911,7 @@ def build():
     knowledge_matrix = knowledge_coverage_matrix(micro_rows, micro_evidence, teaching_metrics,
         {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints)
     normalization = normalized_knowledge_projection(micro_rows, micro_evidence, teaching_metrics,
-        {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints)
+        {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints, separations=NORMALIZATION_AUTHOR_SEPARATIONS)
     micro_coverage = []
     for micro_id, ids in sorted(micro_rows.items()):
         metrics = Counter()
