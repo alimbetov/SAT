@@ -2435,6 +2435,139 @@ def topic_candidate(bank, skill):
     return None
 
 
+# R3B.3: coverage is a structural audit, not pedagogical acceptance.
+GUIDED_ROLES = frozenset(("guided_learning", "mixed_learning"))
+TEACHING_DIMENSIONS = ("theory", "workedExample", "progressiveHints", "errorClinic",
+                       "memoryAnchor", "activeRecall", "transfer", "answerCheck")
+
+
+def teaching_flags(question):
+    p = question.get("pedagogy") or {}
+    steps = p.get("steps") or []
+    hints = p.get("progressive_hints") or []
+    transfer = p.get("transfer") or {}
+    return {
+        "theory": localized(p.get("concept")),
+        "workedExample": isinstance(steps, list) and len(steps) >= 2 and all(localized(x) for x in steps),
+        "progressiveHints": isinstance(hints, list) and len(hints) == 3 and all(localized(x) for x in hints),
+        "errorClinic": localized(p.get("trap")),
+        "memoryAnchor": localized(p.get("mnemonic")),
+        "activeRecall": localized(p.get("recall_prompt")),
+        "transfer": bool(localized(transfer.get("prompt")) and localized(transfer.get("solution"))
+                         and str(transfer.get("answer", "")).strip()),
+        "answerCheck": localized(p.get("check")),
+    }
+
+
+def knowledge_coverage_matrix(micro_rows, micro_evidence, flags, roles, fingerprints):
+    """Conserve every question; separate guided content, practice capacity and acceptance."""
+    from collections import Counter, defaultdict
+    all_ids = [qid for ids in micro_rows.values() for qid in ids]
+    if len(all_ids) != len(set(all_ids)) or set(all_ids) != set(micro_evidence) or set(all_ids) != set(flags):
+        raise ValueError("Knowledge coverage matrix must conserve every reviewed source question")
+    objective_index = defaultdict(set)
+    topic_index = defaultdict(set)
+    exact_index = defaultdict(set)
+    rows = []
+    absent = Counter()
+    for mid, ids in sorted(micro_rows.items()):
+        ids = sorted(ids)
+        guided = [qid for qid in ids if roles[qid] in GUIDED_ROLES]
+        by_role = {}
+        for role in sorted({roles[qid] for qid in ids}):
+            members = [qid for qid in ids if roles[qid] == role]
+            by_role[role] = {"questionIds": members, "items": len(members),
+                             "distinctExactTasks": len({fingerprints[qid] for qid in members})}
+        dimensions = {}
+        for metric in TEACHING_DIMENSIONS:
+            present = [qid for qid in guided if flags[qid][metric]]
+            missing = [qid for qid in guided if not flags[qid][metric]]
+            dimensions[metric] = {"presentGuidedQuestionIds": present,
+                                  "missingGuidedQuestionIds": missing,
+                                  "status": "NO_GUIDED_ITEM" if not guided else
+                                            "ABSENT" if not present else "PARTIAL" if missing else "PRESENT"}
+            if not present:
+                absent[metric] += 1
+        objectives = {micro_evidence[qid]["objective"] for qid in ids}
+        topics = {micro_evidence[qid]["topicId"] for qid in ids}
+        if len(objectives) != 1 or len(topics) != 1:
+            raise ValueError("Candidate micro-skill identity collision: " + mid)
+        objective = next(iter(objectives))
+        topic = next(iter(topics))
+        objective_index[objective].add(mid)
+        topic_index[topic].add(mid)
+        for qid in ids:
+            exact_index[fingerprints[qid]].add(mid)
+        guided_distinct = len({fingerprints[qid] for qid in guided})
+        rows.append({"candidateMicroSkillId": mid, "candidateTopicId": topic,
+                     "objective": objective, "questionIds": ids,
+                     "roleInventory": by_role, "guidedDistinctExactTasks": guided_distinct,
+                     "guidedPracticeTarget": 3, "missingGuidedDistinctTasks": max(0, 3 - guided_distinct),
+                     "teachingDimensions": dimensions,
+                     "independentAssessment": {"status": "NOT_QUALIFIED", "acceptedTaskIds": []},
+                     "delayedRetest": {"status": "NOT_QUALIFIED"},
+                     "semanticQualification": "PENDING_INDEPENDENT_REVIEW"})
+    same_label = [{"objective": obj, "candidateMicroSkillIds": sorted(mids),
+                   "decision": "PENDING_EQUIVALENCE_REVIEW"}
+                  for obj, mids in sorted(objective_index.items()) if len(mids) > 1]
+    duplicate_conflicts = sorted({tuple(sorted(mids)) for mids in exact_index.values() if len(mids) > 1})
+    return {
+        "schemaVersion": "canonical-knowledge-coverage-candidate-v1",
+        "status": "STRUCTURAL_AUDIT_ONLY",
+        "policy": {"guidedRoles": sorted(GUIDED_ROLES),
+                   "practiceTargetIsPlanningHeuristic": True,
+                   "memoryAnchorIsNotVisualDiagram": True,
+                   "structuralLocalizationIsNotSemanticAcceptance": True,
+                   "diagnosticAndTimedItemsAreNotIndependentAssessment": True,
+                   "noAutomaticSemanticMerge": True},
+        "summary": {"auditedQuestions": len(all_ids), "auditedCandidates": len(rows),
+                    "candidatesWithoutGuidedItems": sum(not r["guidedDistinctExactTasks"] for r in rows),
+                    "candidatesBelowGuidedPracticeTarget": sum(bool(r["missingGuidedDistinctTasks"]) for r in rows),
+                    "missingGuidedDistinctTasksBeforeNormalization": sum(r["missingGuidedDistinctTasks"] for r in rows),
+                    "candidatesWithoutGuidedDimension": {m: absent[m] for m in TEACHING_DIMENSIONS},
+                    "sameObjectiveCrossCandidateReviewGroups": len(same_label),
+                    "exactTaskCrossCandidateReviewGroups": len(duplicate_conflicts),
+                    "independentlyQualifiedCandidates": 0},
+        "rows": rows,
+        "normalizationReview": {"sameObjectiveAcrossCandidates": same_label,
+                                "exactTaskCrossCandidateConflicts": [
+                                    {"candidateMicroSkillIds": list(mids), "decision": "PENDING_EQUIVALENCE_REVIEW"}
+                                    for mids in duplicate_conflicts],
+                                "topicReviewGroups": [
+                                    {"candidateTopicId": topic, "candidateMicroSkillIds": sorted(mids),
+                                     "decision": "PENDING_GRANULARITY_REVIEW"}
+                                    for topic, mids in sorted(topic_index.items())]},
+    }
+
+
+def knowledge_coverage_self_test():
+    p = {"en": "example", "ru": "пример", "kk": "мысал"}
+    flags = teaching_flags({"pedagogy": {"concept": p, "steps": [p, p], "progressive_hints": [p, p, p],
+                                       "mnemonic": p, "transfer": {"prompt": p, "solution": p, "answer": "0"}}})
+    assert flags["theory"] and flags["workedExample"] and flags["progressiveHints"] and flags["transfer"]
+    assert not flags["activeRecall"] and not flags["errorClinic"]
+    assert not teaching_flags({"pedagogy": {"steps": [p]}})["workedExample"]
+    evidence = {"a": {"objective": "same", "topicId": "t"},
+                "b": {"objective": "same", "topicId": "t"},
+                "c": {"objective": "same", "topicId": "u"}}
+    result = knowledge_coverage_matrix({"t.same": ["a", "b"], "u.same": ["c"]}, evidence,
+               {q: flags for q in evidence}, {"a": "guided_learning", "b": "diagnostic", "c": "timed_learning"},
+               {"a": "identical", "b": "identical", "c": "identical"})
+    assert result["summary"]["auditedQuestions"] == 3
+    assert result["summary"]["candidatesWithoutGuidedItems"] == 1
+    assert result["summary"]["sameObjectiveCrossCandidateReviewGroups"] == 1
+    assert result["summary"]["exactTaskCrossCandidateReviewGroups"] == 1
+    assert result["summary"]["independentlyQualifiedCandidates"] == 0
+    assert result["rows"][0]["guidedDistinctExactTasks"] == 1
+    assert result["rows"][1]["teachingDimensions"]["theory"]["status"] == "NO_GUIDED_ITEM"
+    try:
+        knowledge_coverage_matrix({"t.same": ["a", "a"]}, evidence, {q: flags for q in evidence}, {}, {})
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Duplicate question assignment must fail closed")
+
+
 def build():
     inventory = audit()
     rows = inventory["rows"]
@@ -2442,6 +2575,8 @@ def build():
                        SOURCE.read_text(encoding="utf-8"))
     question_index = defaultdict(list)
     question_metrics = {}
+    teaching_metrics = {}
+    question_banks = {}
     fingerprints = {}
     micro_evidence = {}
     review_sources = {}
@@ -2491,6 +2626,8 @@ def build():
                     raise ValueError("Stale micro-skill author evidence: " + qid)
                 micro_evidence[qid] = {"objective": objective, "workedKeyCheck": rationale,
                                        "status": "AUTHOR_REVIEWED_PENDING_INDEPENDENT"}
+            teaching_metrics[qid] = teaching_flags(q)
+            question_banks[qid] = bank
             p = q.get("pedagogy") or {}
             h = p.get("progressive_hints") or []
             t = p.get("transfer") or {}
@@ -2623,6 +2760,8 @@ def build():
             raise ValueError("Topic coverage reconciliation failed: " + metric)
     if set(micro_evidence) != set(MICROSKILL_PILOT):
         raise ValueError("Micro-skill pilot inventory mismatch")
+    knowledge_matrix = knowledge_coverage_matrix(micro_rows, micro_evidence, teaching_metrics,
+        {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints)
     micro_coverage = []
     for micro_id, ids in sorted(micro_rows.items()):
         metrics = Counter()
@@ -2683,6 +2822,7 @@ def build():
         "topicCoverage": topic_coverage,
         "microSkillAuthorEvidence": [micro_evidence[qid] for qid in sorted(micro_evidence)],
         "microSkillCoveragePilot": micro_coverage,
+        "canonicalKnowledgeCoverageMatrix": knowledge_matrix,
         "independentReviewManifest": {"schemaVersion": "micro-skill-review-input-v1",
             "status": "PENDING_INDEPENDENT_REVIEW", "items": independent_review_items},
         "masteryInventoryAudit": {"status": "CAPACITY_ONLY_NO_RUNTIME_MIGRATION",
@@ -2706,6 +2846,7 @@ def build():
 
 
 def self_test():
+    knowledge_coverage_self_test()
     assert topic_candidate("pi", "ALG-01") == topic_candidate("da", "linear_equations")
     assert topic_candidate("dm", "ADV-02") == topic_candidate("dv", "quadratics")
     assert topic_candidate("rw", "transition") == topic_candidate("rw", "transitions")
