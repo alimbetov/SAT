@@ -3995,6 +3995,104 @@
         "en": "The second sentence contrasts a weakness with advantages.",
         "ru": "Второе предложение противопоставляет недостаток преимуществам.",
         "kk": "Екінші сөйлем кемшілікті артықшылықтарға қарсы қояды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+          "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+          "en": "Identify the logical relationship before choosing the transition."
+        },
+        "hint": {
+          "ru": "Первое предложение перечисляет достоинства, второе — недостаток.",
+          "kk": "Бірінші сөйлем артықшылықтарды, екіншісі кемшілікті атайды.",
+          "en": "The first sentence lists benefits; the second identifies a drawback."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Первое предложение перечисляет достоинства, второе — недостаток.",
+            "kk": "Бірінші сөйлем артықшылықтарды, екіншісі кемшілікті атайды.",
+            "en": "The first sentence lists benefits; the second identifies a drawback."
+          },
+          {
+            "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+            "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+            "en": "Identify the logical relationship before choosing the transition."
+          },
+          {
+            "ru": "Определи, ожидаем ли мы второй факт после первого или он ограничивает положительную оценку.",
+            "kk": "Екінші дерек біріншіден күтіле ме, әлде оң бағаны шектей ме, анықта.",
+            "en": "Decide whether the second fact follows from the first or qualifies it."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Первое предложение перечисляет достоинства, второе — недостаток.",
+            "kk": "Бірінші сөйлем артықшылықтарды, екіншісі кемшілікті атайды.",
+            "en": "The first sentence lists benefits; the second identifies a drawback."
+          },
+          {
+            "ru": "Определи, ожидаем ли мы второй факт после первого или он ограничивает положительную оценку.",
+            "kk": "Екінші дерек біріншіден күтіле ме, әлде оң бағаны шектей ме, анықта.",
+            "en": "Decide whether the second fact follows from the first or qualifies it."
+          },
+          {
+            "ru": "However вводит противопоставление: лёгкий, но неустойчивый к дождю.",
+            "kk": "However қарама-қайшылықты енгізеді: жеңіл, бірақ жаңбырға төзімсіз.",
+            "en": "However introduces a contrast: lightweight but vulnerable to rain."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: However",
+          "kk": "Сұрақ мақсатымен салыстыр: However",
+          "en": "Check against the question goal: However"
+        },
+        "trap": {
+          "ru": "Similarly означает сходство.",
+          "kk": "Similarly ұқсастықты білдіреді.",
+          "en": "Similarly indicates similarity."
+        },
+        "alternative": {
+          "ru": "Определи, ожидаем ли мы второй факт после первого или он ограничивает положительную оценку.",
+          "kk": "Екінші дерек біріншіден күтіле ме, әлде оң бағаны шектей ме, анықта.",
+          "en": "Decide whether the second fact follows from the first or qualifies it."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The bag is cheap. ___, it tears easily. A) However B) Similarly Ответь A или B.",
+            "kk": "The bag is cheap. ___, it tears easily. A) However B) Similarly A не B деп жауап бер.",
+            "en": "The bag is cheap. ___, it tears easily. A) However B) Similarly Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Второй факт ограничивает первое достоинство.",
+            "kk": "Екінші дерек бірінші артықшылықты шектейді.",
+            "en": "The second fact qualifies the benefit."
+          }
+        },
+        "option_rationales": {
+          "However": {
+            "ru": "Контраст соответствует недостатку.",
+            "kk": "Қарама-қайшылық кемшілікке сай.",
+            "en": "Correct contrast."
+          },
+          "Similarly": {
+            "ru": "Similarly означает сходство.",
+            "kk": "Similarly ұқсастықты білдіреді.",
+            "en": "Similarly indicates similarity."
+          },
+          "For example": {
+            "ru": "For example вводит пример, а не ограничение.",
+            "kk": "For example шектеуді емес, мысалды енгізеді.",
+            "en": "For example introduces an illustration."
+          },
+          "Therefore": {
+            "ru": "Therefore предполагает причинность, которая не установлена.",
+            "kk": "Therefore дәлелденбеген себептілікті білдіреді.",
+            "en": "Therefore asserts a causal link not established."
+          }
+        }
       }
     },
     {
@@ -4017,6 +4115,104 @@
         "en": "Rerouting is a consequence of the closure.",
         "ru": "Объезд является следствием закрытия дороги.",
         "kk": "Басқа жолмен жүру жолдың жабылуынан туындады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+          "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+          "en": "Identify the logical relationship before choosing the transition."
+        },
+        "hint": {
+          "ru": "Закрытие дороги вызывает необходимость изменить маршрут.",
+          "kk": "Жолдың жабылуы бағытты өзгертуді қажет етеді.",
+          "en": "The closure necessitates a detour."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Закрытие дороги вызывает необходимость изменить маршрут.",
+            "kk": "Жолдың жабылуы бағытты өзгертуді қажет етеді.",
+            "en": "The closure necessitates a detour."
+          },
+          {
+            "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+            "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+            "en": "Identify the logical relationship before choosing the transition."
+          },
+          {
+            "ru": "Проверь, отвечает ли второе предложение на вопрос «что произошло вследствие первого?».",
+            "kk": "Екінші сөйлем «бірінші деректің салдарынан не болды?» сұрағына жауап бере ме, тексер.",
+            "en": "Ask whether the second sentence answers what happened as a result."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Закрытие дороги вызывает необходимость изменить маршрут.",
+            "kk": "Жолдың жабылуы бағытты өзгертуді қажет етеді.",
+            "en": "The closure necessitates a detour."
+          },
+          {
+            "ru": "Проверь, отвечает ли второе предложение на вопрос «что произошло вследствие первого?».",
+            "kk": "Екінші сөйлем «бірінші деректің салдарынан не болды?» сұрағына жауап бере ме, тексер.",
+            "en": "Ask whether the second sentence answers what happened as a result."
+          },
+          {
+            "ru": "Consequently выражает следствие закрытия дороги.",
+            "kk": "Consequently жол жабылуының салдарын білдіреді.",
+            "en": "Consequently signals the consequence of the road closure."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Consequently",
+          "kk": "Сұрақ мақсатымен салыстыр: Consequently",
+          "en": "Check against the question goal: Consequently"
+        },
+        "trap": {
+          "ru": "Nevertheless означает уступку, а не прямое следствие.",
+          "kk": "Nevertheless тікелей салдарды емес, қарсылықты білдіреді.",
+          "en": "Nevertheless signals concession."
+        },
+        "alternative": {
+          "ru": "Проверь, отвечает ли второе предложение на вопрос «что произошло вследствие первого?».",
+          "kk": "Екінші сөйлем «бірінші деректің салдарынан не болды?» сұрағына жауап бере ме, тексер.",
+          "en": "Ask whether the second sentence answers what happened as a result."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A pipe broke. ___, the building lost water service. A) Similarly B) Consequently Ответь A или B.",
+            "kk": "A pipe broke. ___, the building lost water service. A) Similarly B) Consequently A не B деп жауап бер.",
+            "en": "A pipe broke. ___, the building lost water service. A) Similarly B) Consequently Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Отсутствие воды — результат поломки.",
+            "kk": "Судың болмауы — ақаудың салдары.",
+            "en": "The loss of water is a consequence."
+          }
+        },
+        "option_rationales": {
+          "Nevertheless": {
+            "ru": "Nevertheless означает уступку, а не прямое следствие.",
+            "kk": "Nevertheless тікелей салдарды емес, қарсылықты білдіреді.",
+            "en": "Nevertheless signals concession."
+          },
+          "In contrast": {
+            "ru": "In contrast противопоставляет.",
+            "kk": "In contrast салыстыра қарсы қояды.",
+            "en": "In contrast marks contrast."
+          },
+          "Consequently": {
+            "ru": "Consequently устанавливает связь причины и результата.",
+            "kk": "Consequently себеп пен салдарды байланыстырады.",
+            "en": "Consequently marks cause and effect."
+          },
+          "For instance": {
+            "ru": "For instance вводит пример, не результат.",
+            "kk": "For instance нәтижені емес, мысалды енгізеді.",
+            "en": "For instance introduces an example."
+          }
+        }
       }
     },
     {
@@ -4039,6 +4235,104 @@
         "en": "Glass illustrates the general statement.",
         "ru": "Стекло служит примером общего утверждения.",
         "kk": "Шыны жалпы тұжырымның мысалы болып табылады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+          "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+          "en": "Identify the logical relationship before choosing the transition."
+        },
+        "hint": {
+          "ru": "Several materials — общее утверждение; crushed glass — конкретный материал.",
+          "kk": "Several materials — жалпы тұжырым; crushed glass — нақты материал.",
+          "en": "Several materials is general; crushed glass is one instance."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Several materials — общее утверждение; crushed glass — конкретный материал.",
+            "kk": "Several materials — жалпы тұжырым; crushed glass — нақты материал.",
+            "en": "Several materials is general; crushed glass is one instance."
+          },
+          {
+            "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+            "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+            "en": "Identify the logical relationship before choosing the transition."
+          },
+          {
+            "ru": "Проверь, иллюстрирует ли стекло утверждение о переработке.",
+            "kk": "Әйнек қайта өңдеу туралы тұжырымды мысалдай ма, тексер.",
+            "en": "Check whether crushed glass illustrates the general claim."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Several materials — общее утверждение; crushed glass — конкретный материал.",
+            "kk": "Several materials — жалпы тұжырым; crushed glass — нақты материал.",
+            "en": "Several materials is general; crushed glass is one instance."
+          },
+          {
+            "ru": "Проверь, иллюстрирует ли стекло утверждение о переработке.",
+            "kk": "Әйнек қайта өңдеу туралы тұжырымды мысалдай ма, тексер.",
+            "en": "Check whether crushed glass illustrates the general claim."
+          },
+          {
+            "ru": "For example связывает общее правило с конкретным примером.",
+            "kk": "For example жалпы ережені нақты мысалмен байланыстырады.",
+            "en": "For example connects the general claim to a specific instance."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: For example",
+          "kk": "Сұрақ мақсатымен салыстыр: For example",
+          "en": "Check against the question goal: For example"
+        },
+        "trap": {
+          "ru": "Instead означает замену.",
+          "kk": "Instead алмастыруды білдіреді.",
+          "en": "Instead indicates substitution."
+        },
+        "alternative": {
+          "ru": "Проверь, иллюстрирует ли стекло утверждение о переработке.",
+          "kk": "Әйнек қайта өңдеу туралы тұжырымды мысалдай ма, тексер.",
+          "en": "Check whether crushed glass illustrates the general claim."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Many fruits contain vitamin C. ___, oranges contain it. A) For example B) Instead Ответь A или B.",
+            "kk": "Many fruits contain vitamin C. ___, oranges contain it. A) For example B) Instead A не B деп жауап бер.",
+            "en": "Many fruits contain vitamin C. ___, oranges contain it. A) For example B) Instead Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Апельсин — пример общей категории.",
+            "kk": "Апельсин жалпы санаттың мысалы.",
+            "en": "An orange illustrates the category."
+          }
+        },
+        "option_rationales": {
+          "Instead": {
+            "ru": "Instead означает замену.",
+            "kk": "Instead алмастыруды білдіреді.",
+            "en": "Instead indicates substitution."
+          },
+          "Nevertheless": {
+            "ru": "Nevertheless вводит уступку.",
+            "kk": "Nevertheless қарсылықты білдіреді.",
+            "en": "Nevertheless marks concession."
+          },
+          "Conversely": {
+            "ru": "Conversely предполагает обратное отношение.",
+            "kk": "Conversely кері қатынасты білдіреді.",
+            "en": "Conversely marks reversal."
+          },
+          "For example": {
+            "ru": "For example вводит конкретный перерабатываемый материал.",
+            "kk": "For example нақты қайта өңделетін материалды енгізеді.",
+            "en": "For example introduces a specific material."
+          }
+        }
       }
     },
     {
@@ -4061,6 +4355,104 @@
         "en": "The studies differ in what they measure.",
         "ru": "Исследования различаются измеряемыми показателями.",
         "kk": "Зерттеулер өлшейтін көрсеткіштерімен ерекшеленеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+          "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+          "en": "Identify the logical relationship before choosing the transition."
+        },
+        "hint": {
+          "ru": "Исследования измеряют разные показатели: скорость и точность воспоминания.",
+          "kk": "Зерттеулер әртүрлі көрсеткішті өлшейді: жылдамдық пен еске түсіру дәлдігі.",
+          "en": "The studies measure different outcomes: speed and recall accuracy."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Исследования измеряют разные показатели: скорость и точность воспоминания.",
+            "kk": "Зерттеулер әртүрлі көрсеткішті өлшейді: жылдамдық пен еске түсіру дәлдігі.",
+            "en": "The studies measure different outcomes: speed and recall accuracy."
+          },
+          {
+            "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+            "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+            "en": "Identify the logical relationship before choosing the transition."
+          },
+          {
+            "ru": "Сравни фокус двух исследований, не придумывая причинность.",
+            "kk": "Себептілік ойлап таппай, екі зерттеудің бағытын салыстыр.",
+            "en": "Compare the studies' focus without inventing a causal link."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Исследования измеряют разные показатели: скорость и точность воспоминания.",
+            "kk": "Зерттеулер әртүрлі көрсеткішті өлшейді: жылдамдық пен еске түсіру дәлдігі.",
+            "en": "The studies measure different outcomes: speed and recall accuracy."
+          },
+          {
+            "ru": "Сравни фокус двух исследований, не придумывая причинность.",
+            "kk": "Себептілік ойлап таппай, екі зерттеудің бағытын салыстыр.",
+            "en": "Compare the studies' focus without inventing a causal link."
+          },
+          {
+            "ru": "By contrast подчёркивает различие измеряемых показателей.",
+            "kk": "By contrast өлшенетін көрсеткіштердің айырмасын көрсетеді.",
+            "en": "By contrast marks the difference in outcomes."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: By contrast",
+          "kk": "Сұрақ мақсатымен салыстыр: By contrast",
+          "en": "Check against the question goal: By contrast"
+        },
+        "trap": {
+          "ru": "Therefore требует причинности.",
+          "kk": "Therefore себептілікті қажет етеді.",
+          "en": "Therefore requires a consequence."
+        },
+        "alternative": {
+          "ru": "Сравни фокус двух исследований, не придумывая причинность.",
+          "kk": "Себептілік ойлап таппай, екі зерттеудің бағытын салыстыр.",
+          "en": "Compare the studies' focus without inventing a causal link."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "One study measured cost; another measured durability. A) As a result B) By contrast Ответь A или B.",
+            "kk": "One study measured cost; another measured durability. A) As a result B) By contrast A не B деп жауап бер.",
+            "en": "One study measured cost; another measured durability. A) As a result B) By contrast Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Сопоставлены разные цели измерения.",
+            "kk": "Әртүрлі өлшеу мақсаттары салыстырылған.",
+            "en": "Different measurement goals are contrasted."
+          }
+        },
+        "option_rationales": {
+          "Therefore": {
+            "ru": "Therefore требует причинности.",
+            "kk": "Therefore себептілікті қажет етеді.",
+            "en": "Therefore requires a consequence."
+          },
+          "By contrast": {
+            "ru": "By contrast правильно сопоставляет различие.",
+            "kk": "By contrast айырманы дұрыс салыстырады.",
+            "en": "By contrast captures the difference."
+          },
+          "Specifically": {
+            "ru": "Specifically уточняет прежний показатель, но здесь другой показатель.",
+            "kk": "Specifically алдыңғы көрсеткішті нақтылайды, мұнда басқа көрсеткіш бар.",
+            "en": "Specifically elaborates the first measure, not a different one."
+          },
+          "As a result": {
+            "ru": "As a result не подтверждается текстом.",
+            "kk": "As a result мәтінмен расталмайды.",
+            "en": "As a result is unsupported."
+          }
+        }
       }
     },
     {
@@ -4083,6 +4475,104 @@
         "en": "The second sentence adds another benefit.",
         "ru": "Второе предложение добавляет ещё одно преимущество.",
         "kk": "Екінші сөйлем тағы бір артықшылықты қосады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+          "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+          "en": "Identify the logical relationship before choosing the transition."
+        },
+        "hint": {
+          "ru": "Оба факта — преимущества новой версии.",
+          "kk": "Екі дерек те жаңа нұсқаның артықшылығы.",
+          "en": "Both facts are advantages of the revision."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Оба факта — преимущества новой версии.",
+            "kk": "Екі дерек те жаңа нұсқаның артықшылығы.",
+            "en": "Both facts are advantages of the revision."
+          },
+          {
+            "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+            "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+            "en": "Identify the logical relationship before choosing the transition."
+          },
+          {
+            "ru": "Определи, добавляет ли второй факт ещё один плюс или отменяет первый.",
+            "kk": "Екінші дерек тағы бір артықшылық қоса ма, әлде біріншіні жоя ма, анықта.",
+            "en": "Does the second fact add another benefit or cancel the first?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Оба факта — преимущества новой версии.",
+            "kk": "Екі дерек те жаңа нұсқаның артықшылығы.",
+            "en": "Both facts are advantages of the revision."
+          },
+          {
+            "ru": "Определи, добавляет ли второй факт ещё один плюс или отменяет первый.",
+            "kk": "Екінші дерек тағы бір артықшылық қоса ма, әлде біріншіні жоя ма, анықта.",
+            "en": "Does the second fact add another benefit or cancel the first?"
+          },
+          {
+            "ru": "Moreover добавляет дополнительное преимущество — снижение энергопотребления.",
+            "kk": "Moreover қосымша артықшылықты — энергия тұтынудың азаюын қосады.",
+            "en": "Moreover adds another benefit: lower energy use."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Moreover",
+          "kk": "Сұрақ мақсатымен салыстыр: Moreover",
+          "en": "Check against the question goal: Moreover"
+        },
+        "trap": {
+          "ru": "Nonetheless выражает контраст, которого нет.",
+          "kk": "Nonetheless жоқ қарама-қайшылықты білдіреді.",
+          "en": "Nonetheless signals an absent contrast."
+        },
+        "alternative": {
+          "ru": "Определи, добавляет ли второй факт ещё один плюс или отменяет первый.",
+          "kk": "Екінші дерек тағы бір артықшылық қоса ма, әлде біріншіні жоя ма, анықта.",
+          "en": "Does the second fact add another benefit or cancel the first?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The new chair is stronger. ___, it is lighter. A) Moreover B) Nonetheless Ответь A или B.",
+            "kk": "The new chair is stronger. ___, it is lighter. A) Moreover B) Nonetheless A не B деп жауап бер.",
+            "en": "The new chair is stronger. ___, it is lighter. A) Moreover B) Nonetheless Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Оба свойства положительны.",
+            "kk": "Екі қасиет те оң.",
+            "en": "Both properties are benefits."
+          }
+        },
+        "option_rationales": {
+          "Nonetheless": {
+            "ru": "Nonetheless выражает контраст, которого нет.",
+            "kk": "Nonetheless жоқ қарама-қайшылықты білдіреді.",
+            "en": "Nonetheless signals an absent contrast."
+          },
+          "Instead": {
+            "ru": "Instead предполагает замену, не дополнение.",
+            "kk": "Instead толықтыру емес, алмастыруды білдіреді.",
+            "en": "Instead signals replacement."
+          },
+          "Conversely": {
+            "ru": "Conversely обозначает обратное отношение.",
+            "kk": "Conversely кері қатынасты білдіреді.",
+            "en": "Conversely marks reversal."
+          },
+          "Moreover": {
+            "ru": "Moreover добавляет независимое достоинство.",
+            "kk": "Moreover жеке артықшылықты қосады.",
+            "en": "Moreover adds a separate benefit."
+          }
+        }
       }
     },
     {
@@ -4105,6 +4595,104 @@
         "en": "The second action replaces abandonment.",
         "ru": "Вместо отказа команда выбрала переработку.",
         "kk": "Топ жобадан бас тартудың орнына оны қайта жетілдірді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+          "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+          "en": "Identify the logical relationship before choosing the transition."
+        },
+        "hint": {
+          "ru": "Did not abandon противопоставляется реальному действию команды.",
+          "kk": "Did not abandon команданың нақты әрекетіне қарсы қойылған.",
+          "en": "Did not abandon contrasts with the action actually taken."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Did not abandon противопоставляется реальному действию команды.",
+            "kk": "Did not abandon команданың нақты әрекетіне қарсы қойылған.",
+            "en": "Did not abandon contrasts with the action actually taken."
+          },
+          {
+            "ru": "Сначала определи смысловую связь между предложениями, затем выбери переход, который её выражает.",
+            "kk": "Алдымен сөйлемдер арасындағы мағыналық байланысты анықта, кейін оны білдіретін жалғаушыны таңда.",
+            "en": "Identify the logical relationship before choosing the transition."
+          },
+          {
+            "ru": "Второе предложение сообщает, что сделали вместо отказа.",
+            "kk": "Екінші сөйлем бас тартудың орнына не істегенін айтады.",
+            "en": "The second sentence states what they did in place of abandoning the project."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Did not abandon противопоставляется реальному действию команды.",
+            "kk": "Did not abandon команданың нақты әрекетіне қарсы қойылған.",
+            "en": "Did not abandon contrasts with the action actually taken."
+          },
+          {
+            "ru": "Второе предложение сообщает, что сделали вместо отказа.",
+            "kk": "Екінші сөйлем бас тартудың орнына не істегенін айтады.",
+            "en": "The second sentence states what they did in place of abandoning the project."
+          },
+          {
+            "ru": "Instead вводит альтернативное действие — переработку и повторную проверку.",
+            "kk": "Instead балама әрекетті — қайта жасау мен сынауды енгізеді.",
+            "en": "Instead introduces the alternative action: redesign and retest."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Instead",
+          "kk": "Сұрақ мақсатымен салыстыр: Instead",
+          "en": "Check against the question goal: Instead"
+        },
+        "trap": {
+          "ru": "Similarly не выражает замену.",
+          "kk": "Similarly алмастыруды білдірмейді.",
+          "en": "Similarly does not signal replacement."
+        },
+        "alternative": {
+          "ru": "Второе предложение сообщает, что сделали вместо отказа.",
+          "kk": "Екінші сөйлем бас тартудың орнына не істегенін айтады.",
+          "en": "The second sentence states what they did in place of abandoning the project."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "They did not discard the damaged book. ___, they repaired it. A) Similarly B) Instead Ответь A или B.",
+            "kk": "They did not discard the damaged book. ___, they repaired it. A) Similarly B) Instead A не B деп жауап бер.",
+            "en": "They did not discard the damaged book. ___, they repaired it. A) Similarly B) Instead Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Ремонт заменил выбрасывание.",
+            "kk": "Жөндеу тастаудың орнына жасалды.",
+            "en": "Repair replaced disposal."
+          }
+        },
+        "option_rationales": {
+          "Similarly": {
+            "ru": "Similarly не выражает замену.",
+            "kk": "Similarly алмастыруды білдірмейді.",
+            "en": "Similarly does not signal replacement."
+          },
+          "For this reason alone": {
+            "ru": "For this reason alone вводит необоснованную исключительную причину.",
+            "kk": "For this reason alone негізсіз жалғыз себепті енгізеді.",
+            "en": "For this reason alone asserts an unsupported exclusive cause."
+          },
+          "Instead": {
+            "ru": "Instead связывает отказ от одного действия с выбором другого.",
+            "kk": "Instead бір әрекеттен бас тартып, басқасын таңдауды байланыстырады.",
+            "en": "Instead marks the alternative."
+          },
+          "In conclusion": {
+            "ru": "In conclusion не обозначает альтернативу.",
+            "kk": "In conclusion баламаны білдірмейді.",
+            "en": "In conclusion signals a conclusion."
+          }
+        }
       }
     },
     {
@@ -4127,6 +4715,104 @@
         "en": "The answer directly compares opening dates.",
         "ru": "Ответ непосредственно сравнивает даты открытия.",
         "kk": "Жауап ашылған жылдарды тікелей салыстырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+          "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+          "en": "Select accurate notes that directly serve the stated writing goal."
+        },
+        "hint": {
+          "ru": "Цель — сравнить даты открытия, не фонды и не стоимость посещения.",
+          "kk": "Мақсат — қор мен кіру бағасын емес, ашылу күндерін салыстыру.",
+          "en": "The goal is to compare opening dates, not collection size or admission."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Цель — сравнить даты открытия, не фонды и не стоимость посещения.",
+            "kk": "Мақсат — қор мен кіру бағасын емес, ашылу күндерін салыстыру.",
+            "en": "The goal is to compare opening dates, not collection size or admission."
+          },
+          {
+            "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+            "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+            "en": "Select accurate notes that directly serve the stated writing goal."
+          },
+          {
+            "ru": "Выпиши 2018 и 2021, вычисли разницу и определи порядок.",
+            "kk": "2018 және 2021-ді жаз, айырмасы мен ретін анықта.",
+            "en": "Extract 2018 and 2021, calculate the difference, and determine order."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Цель — сравнить даты открытия, не фонды и не стоимость посещения.",
+            "kk": "Мақсат — қор мен кіру бағасын емес, ашылу күндерін салыстыру.",
+            "en": "The goal is to compare opening dates, not collection size or admission."
+          },
+          {
+            "ru": "Выпиши 2018 и 2021, вычисли разницу и определи порядок.",
+            "kk": "2018 және 2021-ді жаз, айырмасы мен ретін анықта.",
+            "en": "Extract 2018 and 2021, calculate the difference, and determine order."
+          },
+          {
+            "ru": "2021−2018=3; Luma открылась на три года раньше River.",
+            "kk": "2021−2018=3; Luma River-ден үш жыл бұрын ашылды.",
+            "en": "2021−2018=3; Luma opened three years earlier."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Luma opened three years before River.",
+          "kk": "Сұрақ мақсатымен салыстыр: Luma opened three years before River.",
+          "en": "Check against the question goal: Luma opened three years before River."
+        },
+        "trap": {
+          "ru": "Бесплатность не отвечает цели.",
+          "kk": "Тегін кіру мақсатқа сай емес.",
+          "en": "Free admission is irrelevant to the goal."
+        },
+        "alternative": {
+          "ru": "Выпиши 2018 и 2021, вычисли разницу и определи порядок.",
+          "kk": "2018 және 2021-ді жаз, айырмасы мен ретін анықта.",
+          "en": "Extract 2018 and 2021, calculate the difference, and determine order."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A opened in 2015; B in 2019. Compare dates. A) A opened four years earlier. B) Both are archives. Ответь A или B.",
+            "kk": "A opened in 2015; B in 2019. Compare dates. A) A opened four years earlier. B) Both are archives. A не B деп жауап бер.",
+            "en": "A opened in 2015; B in 2019. Compare dates. A) A opened four years earlier. B) Both are archives. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "2019−2015=4 года.",
+            "kk": "2019−2015=4 жыл.",
+            "en": "2019−2015=4 years."
+          }
+        },
+        "option_rationales": {
+          "Both archives are free.": {
+            "ru": "Бесплатность не отвечает цели.",
+            "kk": "Тегін кіру мақсатқа сай емес.",
+            "en": "Free admission is irrelevant to the goal."
+          },
+          "Luma contains 4,000 photographs.": {
+            "ru": "Количество фото не сравнивает даты.",
+            "kk": "Фото саны күндерді салыстырмайды.",
+            "en": "Photo count does not compare dates."
+          },
+          "River contains fewer photographs.": {
+            "ru": "Различие фондов — другой критерий.",
+            "kk": "Қор айырмасы — басқа өлшем.",
+            "en": "Collection size is a different criterion."
+          },
+          "Luma opened three years before River.": {
+            "ru": "Верно сравнивает годы открытия.",
+            "kk": "Ашылу жылдарын дұрыс салыстырады.",
+            "en": "Correctly compares opening dates."
+          }
+        }
       }
     },
     {
@@ -4149,6 +4835,104 @@
         "en": "Hourly measurement is the shared procedure.",
         "ru": "Ежечасное измерение — общий метод.",
         "kk": "Сағат сайын өлшеу — ортақ рәсім."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+          "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+          "en": "Select accurate notes that directly serve the stated writing goal."
+        },
+        "hint": {
+          "ru": "Цель касается сходства процедуры измерения.",
+          "kk": "Мақсат өлшеу рәсімінің ұқсастығына қатысты.",
+          "en": "The goal concerns a shared measurement procedure."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Цель касается сходства процедуры измерения.",
+            "kk": "Мақсат өлшеу рәсімінің ұқсастығына қатысты.",
+            "en": "The goal concerns a shared measurement procedure."
+          },
+          {
+            "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+            "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+            "en": "Select accurate notes that directly serve the stated writing goal."
+          },
+          {
+            "ru": "Среди общих признаков выбери тот, который описывает, как часто измеряли температуру.",
+            "kk": "Ортақ белгілерден температураны қаншалықты жиі өлшегенін таңда.",
+            "en": "Choose the shared feature that describes how frequently temperature was measured."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Цель касается сходства процедуры измерения.",
+            "kk": "Мақсат өлшеу рәсімінің ұқсастығына қатысты.",
+            "en": "The goal concerns a shared measurement procedure."
+          },
+          {
+            "ru": "Среди общих признаков выбери тот, который описывает, как часто измеряли температуру.",
+            "kk": "Ортақ белгілерден температураны қаншалықты жиі өлшегенін таңда.",
+            "en": "Choose the shared feature that describes how frequently temperature was measured."
+          },
+          {
+            "ru": "Оба проекта измеряли температуру каждый час.",
+            "kk": "Екі жоба да температураны сағат сайын өлшеді.",
+            "en": "Both measured temperature hourly."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Both projects measured temperature hourly.",
+          "kk": "Сұрақ мақсатымен салыстыр: Both projects measured temperature hourly.",
+          "en": "Check against the question goal: Both projects measured temperature hourly."
+        },
+        "trap": {
+          "ru": "Различие числа датчиков не является сходством.",
+          "kk": "Датчик санының айырмасы ұқсастық емес.",
+          "en": "Sensor count difference is not a similarity."
+        },
+        "alternative": {
+          "ru": "Среди общих признаков выбери тот, который описывает, как часто измеряли температуру.",
+          "kk": "Ортақ белгілерден температураны қаншалықты жиі өлшегенін таңда.",
+          "en": "Choose the shared feature that describes how frequently temperature was measured."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A and B both record humidity daily; B has more devices. Highlight shared procedure. A) B has more devices. B) Both record humidity daily. Ответь A или B.",
+            "kk": "A and B both record humidity daily; B has more devices. Highlight shared procedure. A) B has more devices. B) Both record humidity daily. A не B деп жауап бер.",
+            "en": "A and B both record humidity daily; B has more devices. Highlight shared procedure. A) B has more devices. B) Both record humidity daily. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Частота измерения совпадает.",
+            "kk": "Өлшеу жиілігі бірдей.",
+            "en": "Measurement frequency is shared."
+          }
+        },
+        "option_rationales": {
+          "Both projects measured temperature hourly.": {
+            "ru": "Описывает одинаковую процедуру.",
+            "kk": "Бірдей рәсімді сипаттайды.",
+            "en": "Describes the common procedure."
+          },
+          "Pine used more sensors.": {
+            "ru": "Различие числа датчиков не является сходством.",
+            "kk": "Датчик санының айырмасы ұқсастық емес.",
+            "en": "Sensor count difference is not a similarity."
+          },
+          "Cedar used 12 sensors.": {
+            "ru": "Описывает лишь Cedar.",
+            "kk": "Тек Cedar-ді сипаттайды.",
+            "en": "Describes only Cedar."
+          },
+          "Both projects were named after trees.": {
+            "ru": "Название не относится к процедуре измерения.",
+            "kk": "Атау өлшеу рәсіміне қатысты емес.",
+            "en": "Names are unrelated to measurement."
+          }
+        }
       }
     },
     {
@@ -4171,6 +4955,104 @@
         "en": "The goal is the depicted subject, not date or size.",
         "ru": "Цель — назвать изображённый сюжет, а не дату или размер.",
         "kk": "Мақсат — жылын не өлшемін емес, бейнеленген тақырыпты атау."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+          "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+          "en": "Select accurate notes that directly serve the stated writing goal."
+        },
+        "hint": {
+          "ru": "Subject означает изображённую тему, а не дату или размер.",
+          "kk": "Subject бейнеленген тақырыпты білдіреді, күнді не өлшемді емес.",
+          "en": "Subject means what the artwork depicts, not its date or size."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Subject означает изображённую тему, а не дату или размер.",
+            "kk": "Subject бейнеленген тақырыпты білдіреді, күнді не өлшемді емес.",
+            "en": "Subject means what the artwork depicts, not its date or size."
+          },
+          {
+            "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+            "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+            "en": "Select accurate notes that directly serve the stated writing goal."
+          },
+          {
+            "ru": "Найди заметку, отвечающую на вопрос «что изображено?».",
+            "kk": "«Не бейнеленген?» сұрағына жауап беретін жазбаны тап.",
+            "en": "Find the note answering what is depicted."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Subject означает изображённую тему, а не дату или размер.",
+            "kk": "Subject бейнеленген тақырыпты білдіреді, күнді не өлшемді емес.",
+            "en": "Subject means what the artwork depicts, not its date or size."
+          },
+          {
+            "ru": "Найди заметку, отвечающую на вопрос «что изображено?».",
+            "kk": "«Не бейнеленген?» сұрағына жауап беретін жазбаны тап.",
+            "en": "Find the note answering what is depicted."
+          },
+          {
+            "ru": "Мурал Нары изображает местных птиц; этого достаточно для поставленной цели.",
+            "kk": "Нараның муралы жергілікті құстарды бейнелейді; бұл мақсатқа жеткілікті.",
+            "en": "Nara's mural depicts local birds, satisfying the goal."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Nara's mural depicts local birds.",
+          "kk": "Сұрақ мақсатымен салыстыр: Nara's mural depicts local birds.",
+          "en": "Check against the question goal: Nara's mural depicts local birds."
+        },
+        "trap": {
+          "ru": "Год не раскрывает тему.",
+          "kk": "Жыл тақырыпты ашпайды.",
+          "en": "The date does not identify the subject."
+        },
+        "alternative": {
+          "ru": "Найди заметку, отвечающую на вопрос «что изображено?».",
+          "kk": "«Не бейнеленген?» сұрағына жауап беретін жазбаны тап.",
+          "en": "Find the note answering what is depicted."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Notes: a painting is 2 m wide, depicts mountains, and was made in 2020. Introduce its subject. A) It depicts mountains. B) It is 2 m wide. Ответь A или B.",
+            "kk": "Notes: a painting is 2 m wide, depicts mountains, and was made in 2020. Introduce its subject. A) It depicts mountains. B) It is 2 m wide. A не B деп жауап бер.",
+            "en": "Notes: a painting is 2 m wide, depicts mountains, and was made in 2020. Introduce its subject. A) It depicts mountains. B) It is 2 m wide. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Тема — то, что изображено.",
+            "kk": "Тақырып — бейнеленген нәрсе.",
+            "en": "The subject is what is depicted."
+          }
+        },
+        "option_rationales": {
+          "Nara worked in 2019.": {
+            "ru": "Год не раскрывает тему.",
+            "kk": "Жыл тақырыпты ашпайды.",
+            "en": "The date does not identify the subject."
+          },
+          "Nara's mural depicts local birds.": {
+            "ru": "Указывает автора и тему изображения.",
+            "kk": "Автор мен бейне тақырыбын көрсетеді.",
+            "en": "Identifies the artist and depicted subject."
+          },
+          "The mural covers 80 square meters.": {
+            "ru": "Размер не описывает сюжет.",
+            "kk": "Өлшем сюжетті сипаттамайды.",
+            "en": "Size does not state the subject."
+          },
+          "The community center has a wall.": {
+            "ru": "Стена не сообщает тему картины.",
+            "kk": "Қабырға суреттің тақырыбын айтпайды.",
+            "en": "The wall does not identify the subject."
+          }
+        }
       }
     },
     {
@@ -4193,6 +5075,104 @@
         "en": "The answer preserves equal performance and lower cost.",
         "ru": "Ответ сохраняет равную эффективность и меньшую стоимость.",
         "kk": "Жауап бірдей тиімділік пен төмен бағаны дұрыс көрсетеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+          "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+          "en": "Select accurate notes that directly serve the stated writing goal."
+        },
+        "hint": {
+          "ru": "Нужно сохранить два факта: разные цены, одинаковый процент фильтрации.",
+          "kk": "Екі деректі сақтау керек: баға әртүрлі, сүзу пайызы бірдей.",
+          "en": "Retain both facts: different prices and equal filtration."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Нужно сохранить два факта: разные цены, одинаковый процент фильтрации.",
+            "kk": "Екі деректі сақтау керек: баға әртүрлі, сүзу пайызы бірдей.",
+            "en": "Retain both facts: different prices and equal filtration."
+          },
+          {
+            "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+            "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+            "en": "Select accurate notes that directly serve the stated writing goal."
+          },
+          {
+            "ru": "Сравни $25 и $40, затем проверь 92% у обоих. Не добавляй превосходство.",
+            "kk": "$25 пен $40-ты салыстыр, кейін екеуіндегі 92%-ды тексер. Артықшылықты ойдан қоспа.",
+            "en": "Compare $25 and $40, then verify both 92%. Do not invent performance superiority."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Нужно сохранить два факта: разные цены, одинаковый процент фильтрации.",
+            "kk": "Екі деректі сақтау керек: баға әртүрлі, сүзу пайызы бірдей.",
+            "en": "Retain both facts: different prices and equal filtration."
+          },
+          {
+            "ru": "Сравни $25 и $40, затем проверь 92% у обоих. Не добавляй превосходство.",
+            "kk": "$25 пен $40-ты салыстыр, кейін екеуіндегі 92%-ды тексер. Артықшылықты ойдан қоспа.",
+            "en": "Compare $25 and $40, then verify both 92%. Do not invent performance superiority."
+          },
+          {
+            "ru": "Nova дешевле на $15 при одинаковом результате теста.",
+            "kk": "Nova $15-ға арзан, сынақ нәтижесі бірдей.",
+            "en": "Nova costs $15 less with the same tested filtration."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Nova costs less than Atlas while removing the same percentage of particles in the test.",
+          "kk": "Сұрақ мақсатымен салыстыр: Nova costs less than Atlas while removing the same percentage of particles in the test.",
+          "en": "Check against the question goal: Nova costs less than Atlas while removing the same percentage of particles in the test."
+        },
+        "trap": {
+          "ru": "Проценты одинаковы, не выше у Nova.",
+          "kk": "Пайыздар бірдей, Nova-да жоғары емес.",
+          "en": "Nova does not remove more."
+        },
+        "alternative": {
+          "ru": "Сравни $25 и $40, затем проверь 92% у обоих. Не добавляй превосходство.",
+          "kk": "$25 пен $40-ты салыстыр, кейін екеуіндегі 92%-ды тексер. Артықшылықты ойдан қоспа.",
+          "en": "Compare $25 and $40, then verify both 92%. Do not invent performance superiority."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A costs $30 and B $20; both remove 80% in a test. Highlight B's price advantage. A) B filters better. B) B costs less with equal tested filtration. Ответь A или B.",
+            "kk": "A costs $30 and B $20; both remove 80% in a test. Highlight B's price advantage. A) B filters better. B) B costs less with equal tested filtration. A не B деп жауап бер.",
+            "en": "A costs $30 and B $20; both remove 80% in a test. Highlight B's price advantage. A) B filters better. B) B costs less with equal tested filtration. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Сохраняем равную эффективность и различие цены.",
+            "kk": "Тең тиімділік пен баға айырмасын сақтаймыз.",
+            "en": "Preserve equal performance and lower price."
+          }
+        },
+        "option_rationales": {
+          "Nova removes more particles than Atlas.": {
+            "ru": "Проценты одинаковы, не выше у Nova.",
+            "kk": "Пайыздар бірдей, Nova-да жоғары емес.",
+            "en": "Nova does not remove more."
+          },
+          "Nova costs less than Atlas while removing the same percentage of particles in the test.": {
+            "ru": "Передаёт преимущество цены и равенство результатов теста.",
+            "kk": "Баға артықшылығы мен сынақ нәтижелерінің теңдігін береді.",
+            "en": "Captures price advantage and equal tested performance."
+          },
+          "Atlas costs less than Nova.": {
+            "ru": "Atlas стоит $40, больше $25.",
+            "kk": "Atlas $40 тұрады, $25-тан көп.",
+            "en": "Atlas is more expensive."
+          },
+          "Both filters remove all particles.": {
+            "ru": "92% не равно 100%.",
+            "kk": "92% 100%-ға тең емес.",
+            "en": "92% is not 100%."
+          }
+        }
       }
     },
     {
@@ -4215,6 +5195,104 @@
         "en": "The answer combines goal and mechanism.",
         "ru": "Ответ объединяет цель и механизм программы.",
         "kk": "Жауап бағдарламаның мақсаты мен іске асыру тәсілін біріктіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+          "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+          "en": "Select accurate notes that directly serve the stated writing goal."
+        },
+        "hint": {
+          "ru": "Цель состоит из двух частей: зачем программа и как она работает.",
+          "kk": "Мақсат екі бөліктен тұрады: бағдарлама не үшін және қалай жұмыс істейді.",
+          "en": "The goal has two parts: why the program exists and how it works."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Цель состоит из двух частей: зачем программа и как она работает.",
+            "kk": "Мақсат екі бөліктен тұрады: бағдарлама не үшін және қалай жұмыс істейді.",
+            "en": "The goal has two parts: why the program exists and how it works."
+          },
+          {
+            "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+            "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+            "en": "Select accurate notes that directly serve the stated writing goal."
+          },
+          {
+            "ru": "Найди отдельно encourage home gardening и donated seeds free of charge.",
+            "kk": "Encourage home gardening және donated seeds free of charge деректерін бөлек тап.",
+            "en": "Find the goal and the free distribution of donated seeds."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Цель состоит из двух частей: зачем программа и как она работает.",
+            "kk": "Мақсат екі бөліктен тұрады: бағдарлама не үшін және қалай жұмыс істейді.",
+            "en": "The goal has two parts: why the program exists and how it works."
+          },
+          {
+            "ru": "Найди отдельно encourage home gardening и donated seeds free of charge.",
+            "kk": "Encourage home gardening және donated seeds free of charge деректерін бөлек тап.",
+            "en": "Find the goal and the free distribution of donated seeds."
+          },
+          {
+            "ru": "Библиотека бесплатно раздаёт пожертвованные семена для поддержки домашнего садоводства.",
+            "kk": "Кітапхана үйдегі бағбандықты қолдау үшін сыйға берілген тұқымды тегін таратады.",
+            "en": "The library distributes donated seeds free to encourage home gardening."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: To encourage home gardening, the library distributed donated seeds free of charge.",
+          "kk": "Сұрақ мақсатымен салыстыр: To encourage home gardening, the library distributed donated seeds free of charge.",
+          "en": "Check against the question goal: To encourage home gardening, the library distributed donated seeds free of charge."
+        },
+        "trap": {
+          "ru": "Дата не описывает механизм или цель.",
+          "kk": "Күн механизмді не мақсатты сипаттамайды.",
+          "en": "Date does not address either requested part."
+        },
+        "alternative": {
+          "ru": "Найди отдельно encourage home gardening и donated seeds free of charge.",
+          "kk": "Encourage home gardening және donated seeds free of charge деректерін бөлек тап.",
+          "en": "Find the goal and the free distribution of donated seeds."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A club lends donated tools free to encourage repairs. Explain goal and method. A) It lends donated tools free to encourage repairs. B) The club exists. Ответь A или B.",
+            "kk": "A club lends donated tools free to encourage repairs. Explain goal and method. A) It lends donated tools free to encourage repairs. B) The club exists. A не B деп жауап бер.",
+            "en": "A club lends donated tools free to encourage repairs. Explain goal and method. A) It lends donated tools free to encourage repairs. B) The club exists. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Обе части представлены прямо.",
+            "kk": "Екі бөлік те тікелей берілген.",
+            "en": "Both requested parts are explicit."
+          }
+        },
+        "option_rationales": {
+          "The exchange began in April.": {
+            "ru": "Дата не описывает механизм или цель.",
+            "kk": "Күн механизмді не мақсатты сипаттамайды.",
+            "en": "Date does not address either requested part."
+          },
+          "Residents visited the library.": {
+            "ru": "Посещение библиотеки не раскрывает цель и способ.",
+            "kk": "Кітапханаға бару мақсат пен тәсілді ашпайды.",
+            "en": "Visiting does not explain purpose or mechanism."
+          },
+          "The library charged for seeds.": {
+            "ru": "Плата противоречит заметкам.",
+            "kk": "Төлем жазбаларға қайшы.",
+            "en": "Charging contradicts the notes."
+          },
+          "To encourage home gardening, the library distributed donated seeds free of charge.": {
+            "ru": "Объединяет цель и механизм без новых утверждений.",
+            "kk": "Мақсат пен механизмді жаңа тұжырымсыз біріктіреді.",
+            "en": "Combines purpose and mechanism accurately."
+          }
+        }
       }
     },
     {
@@ -4237,6 +5315,104 @@
         "en": "The answer states the measured result and limitation.",
         "ru": "Ответ передаёт измеренный результат и ограничение.",
         "kk": "Жауап өлшенген нәтижені және зерттеу шектеуін көрсетеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+          "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+          "en": "Select accurate notes that directly serve the stated writing goal."
+        },
+        "hint": {
+          "ru": "Данные ограничены двумя комнатами и измерением в полдень.",
+          "kk": "Деректер екі бөлме мен түскі өлшеумен шектелген.",
+          "en": "The evidence is limited to two rooms at noon."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Данные ограничены двумя комнатами и измерением в полдень.",
+            "kk": "Деректер екі бөлме мен түскі өлшеумен шектелген.",
+            "en": "The evidence is limited to two rooms at noon."
+          },
+          {
+            "ru": "Выбери только достоверные сведения из заметок, которые прямо отвечают на цель автора.",
+            "kk": "Жазбалардан автор мақсатына тікелей сәйкес келетін расталған деректерді ғана таңда.",
+            "en": "Select accurate notes that directly serve the stated writing goal."
+          },
+          {
+            "ru": "Сохрани 23°C против 27°C и отсутствие ночных измерений; не делай общего закона.",
+            "kk": "23°C пен 27°C айырмасын және түнгі өлшемнің жоқтығын сақта; жалпы заң жасама.",
+            "en": "Preserve 23°C versus 27°C and the missing nighttime data; avoid a universal rule."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Данные ограничены двумя комнатами и измерением в полдень.",
+            "kk": "Деректер екі бөлме мен түскі өлшеумен шектелген.",
+            "en": "The evidence is limited to two rooms at noon."
+          },
+          {
+            "ru": "Сохрани 23°C против 27°C и отсутствие ночных измерений; не делай общего закона.",
+            "kk": "23°C пен 27°C айырмасын және түнгі өлшемнің жоқтығын сақта; жалпы заң жасама.",
+            "en": "Preserve 23°C versus 27°C and the missing nighttime data; avoid a universal rule."
+          },
+          {
+            "ru": "В данном сравнении A прохладнее на 4°C в полдень; ночью не измеряли.",
+            "kk": "Осы салыстыруда A түсте 4°C салқынырақ; түнде өлшенбеген.",
+            "en": "A was 4°C cooler at noon in this comparison; nights were not measured."
+          }
+        ],
+        "check": {
+          "ru": "Сверь с целью вопроса: Room A was cooler at noon in this comparison, but nighttime temperatures were not measured.",
+          "kk": "Сұрақ мақсатымен салыстыр: Room A was cooler at noon in this comparison, but nighttime temperatures were not measured.",
+          "en": "Check against the question goal: Room A was cooler at noon in this comparison, but nighttime temperatures were not measured."
+        },
+        "trap": {
+          "ru": "Always необоснованно расширяет вывод.",
+          "kk": "Always қорытындыны негізсіз кеңейтеді.",
+          "en": "Always overgeneralizes."
+        },
+        "alternative": {
+          "ru": "Сохрани 23°C против 27°C и отсутствие ночных измерений; не делай общего закона.",
+          "kk": "23°C пен 27°C айырмасын және түнгі өлшемнің жоқтығын сақта; жалпы заң жасама.",
+          "en": "Preserve 23°C versus 27°C and the missing nighttime data; avoid a universal rule."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Two plots: shaded 18°C and sunny 22°C at noon; no evening readings. Report cautiously. A) Shade always cools by 4°C. B) The shaded plot was cooler at noon; evening was unmeasured. Ответь A или B.",
+            "kk": "Two plots: shaded 18°C and sunny 22°C at noon; no evening readings. Report cautiously. A) Shade always cools by 4°C. B) The shaded plot was cooler at noon; evening was unmeasured. A не B деп жауап бер.",
+            "en": "Two plots: shaded 18°C and sunny 22°C at noon; no evening readings. Report cautiously. A) Shade always cools by 4°C. B) The shaded plot was cooler at noon; evening was unmeasured. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Ограничение времени и выборки сохраняется.",
+            "kk": "Уақыт пен іріктеме шектеуі сақталады.",
+            "en": "Retain the time and sample limitation."
+          }
+        },
+        "option_rationales": {
+          "Curtains always lower temperatures by 4°C.": {
+            "ru": "Always необоснованно расширяет вывод.",
+            "kk": "Always қорытындыны негізсіз кеңейтеді.",
+            "en": "Always overgeneralizes."
+          },
+          "Room A was cooler at noon in this comparison, but nighttime temperatures were not measured.": {
+            "ru": "Сохраняет измеренный результат и ограничение.",
+            "kk": "Өлшенген нәтиже мен шектеуді сақтайды.",
+            "en": "Preserves result and limitation."
+          },
+          "Room B was colder all day.": {
+            "ru": "B была теплее в полдень; весь день не измеряли.",
+            "kk": "B түсте жылырақ болды; бүкіл күн өлшенбеген.",
+            "en": "B was warmer at noon; all-day data are absent."
+          },
+          "The study proved curtains work in every climate.": {
+            "ru": "Every climate не исследован.",
+            "kk": "Every climate зерттелмеген.",
+            "en": "Every climate is unsupported."
+          }
+        }
       }
     },
     {
