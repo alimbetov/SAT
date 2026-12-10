@@ -1,0 +1,1144 @@
+{
+  "schema_version": "gaz-supplement/1",
+  "status": "candidate",
+  "notes": "RELEASE-R2A author draft only, not canonical admission. Eight items, two per provisional CEFR level. Exact normalized English stem comparison against four existing banks at baseline passed; independent review, near-duplicate checks, transfer calibration and CI pending.",
+  "baseline_sha": "1d74f841a19ed93ead8acd758ffc153872ab059d",
+  "questions": [
+    {
+      "id": "R13-EF-109",
+      "level": "A1",
+      "skill": "plural_es",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "One bus is at the station. Two ___ are outside.",
+      "options_en": [
+        "bus",
+        "buss",
+        "buses",
+        "busies"
+      ],
+      "key": "C",
+      "answer_en": "buses",
+      "explanation": {
+        "en": "Regular nouns ending in -s commonly form their plural with -es.",
+        "ru": "Обычные существительные на -s часто образуют множественное число через -es.",
+        "kk": "-s әрпімен аяқталатын қалыпты зат есімдер көпше түрде көбіне -es жалғауын алады."
+      },
+      "transfer": {
+        "stem_en": "There are three ___ in the school timetable. (class/classes)",
+        "answer_en": "classes"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Regular nouns ending in -s commonly form their plural with -es.",
+          "ru": "Обычные существительные на -s часто образуют множественное число через -es.",
+          "kk": "-s әрпімен аяқталатын қалыпты зат есімдер көпше түрде көбіне -es жалғауын алады."
+        },
+        "hint": {
+          "en": "Look at the number before the blank.",
+          "ru": "Посмотри на число перед пропуском.",
+          "kk": "Бос орын алдындағы санға қара."
+        },
+        "progressive_hints": [
+          {
+            "en": "Look at the number before the blank.",
+            "ru": "Посмотри на число перед пропуском.",
+            "kk": "Бос орын алдындағы санға қара."
+          },
+          {
+            "en": "The noun names more than one vehicle.",
+            "ru": "Существительное обозначает несколько машин.",
+            "kk": "Зат есім бірнеше көлікті білдіреді."
+          },
+          {
+            "en": "Check the spelling rule for a noun ending in -s.",
+            "ru": "Проверь правило написания существительных на -s.",
+            "kk": "-s әрпімен аяқталатын зат есімнің жазылу ережесін тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Look at the number before the blank.",
+            "ru": "Посмотри на число перед пропуском.",
+            "kk": "Бос орын алдындағы санға қара."
+          },
+          {
+            "en": "The noun names more than one vehicle.",
+            "ru": "Существительное обозначает несколько машин.",
+            "kk": "Зат есім бірнеше көлікті білдіреді."
+          },
+          {
+            "en": "Regular nouns ending in -s commonly form their plural with -es.",
+            "ru": "Обычные существительные на -s часто образуют множественное число через -es.",
+            "kk": "-s әрпімен аяқталатын қалыпты зат есімдер көпше түрде көбіне -es жалғауын алады."
+          },
+          {
+            "en": "Check the selected answer in its context: buses.",
+            "ru": "Проверь выбранный ответ в контексте: buses.",
+            "kk": "Таңдалған жауапты контексте тексер: buses."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: buses.",
+          "ru": "Проверь выбранный ответ в контексте: buses.",
+          "kk": "Таңдалған жауапты контексте тексер: buses."
+        },
+        "trap": {
+          "en": "This is the singular form.",
+          "ru": "Это форма единственного числа.",
+          "kk": "Бұл жекеше түр."
+        },
+        "alternative": {
+          "en": "Check the spelling rule for a noun ending in -s.",
+          "ru": "Проверь правило написания существительных на -s.",
+          "kk": "-s әрпімен аяқталатын зат есімнің жазылу ережесін тексер."
+        },
+        "mnemonic": {
+          "en": "Bus ends in a hissing sound: remember the extra syllable in the plural.",
+          "ru": "Bus заканчивается шипящим звуком: запомни дополнительный слог во множественном числе.",
+          "kk": "Bus ызың дыбысымен аяқталады: көпше түрдегі қосымша буынды есте сақта."
+        },
+        "recall_prompt": {
+          "en": "Explain why the plural of class has an extra syllable.",
+          "ru": "Объясни, почему во множественном числе class появляется дополнительный слог.",
+          "kk": "Class сөзінің көпше түрінде неге қосымша буын пайда болатынын түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: There are three ___ in the school timetable. (class/classes)",
+            "ru": "Выполни задание на перенос: There are three ___ in the school timetable. (class/classes)",
+            "kk": "Дағдыны жаңа мысалда қолдан: There are three ___ in the school timetable. (class/classes)"
+          },
+          "answer": "classes",
+          "solution": {
+            "en": "Expected: classes. Regular nouns ending in -s commonly form their plural with -es.",
+            "ru": "Ожидаемый ответ: classes. Обычные существительные на -s часто образуют множественное число через -es.",
+            "kk": "Күтілетін жауап: classes. -s әрпімен аяқталатын қалыпты зат есімдер көпше түрде көбіне -es жалғауын алады."
+          }
+        },
+        "option_rationales": {
+          "bus": {
+            "en": "This is the singular form.",
+            "ru": "Это форма единственного числа.",
+            "kk": "Бұл жекеше түр."
+          },
+          "buss": {
+            "en": "Doubling the last letter does not form this plural.",
+            "ru": "Удвоение последней буквы не образует эту форму множественного числа.",
+            "kk": "Соңғы әріпті қосарлау бұл көпше түрді жасамайды."
+          },
+          "buses": {
+            "en": "Regular nouns ending in -s commonly form their plural with -es.",
+            "ru": "Обычные существительные на -s часто образуют множественное число через -es.",
+            "kk": "-s әрпімен аяқталатын қалыпты зат есімдер көпше түрде көбіне -es жалғауын алады."
+          },
+          "busies": {
+            "en": "The noun does not end in consonant + y.",
+            "ru": "Существительное не заканчивается на согласную + y.",
+            "kk": "Зат есім дауыссыз әріп + y тіркесіне аяқталмайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-110",
+      "level": "A1",
+      "skill": "preposition_weekday",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Our swimming lesson is ___ Tuesday.",
+      "options_en": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "key": "A",
+      "answer_en": "on",
+      "explanation": {
+        "en": "Use on before a named day of the week in a time expression.",
+        "ru": "Перед названием дня недели в выражении времени употребляется on.",
+        "kk": "Уақытты білдіретін тіркесте апта күнінің атауының алдында on қолданылады."
+      },
+      "transfer": {
+        "stem_en": "The music club meets ___ Friday. (at/on)",
+        "answer_en": "on"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Use on before a named day of the week in a time expression.",
+          "ru": "Перед названием дня недели в выражении времени употребляется on.",
+          "kk": "Уақытты білдіретін тіркесте апта күнінің атауының алдында on қолданылады."
+        },
+        "hint": {
+          "en": "Identify the word after the blank.",
+          "ru": "Определи слово после пропуска.",
+          "kk": "Бос орыннан кейінгі сөзді анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the word after the blank.",
+            "ru": "Определи слово после пропуска.",
+            "kk": "Бос орыннан кейінгі сөзді анықта."
+          },
+          {
+            "en": "Tuesday names a day, not an hour or a month.",
+            "ru": "Tuesday обозначает день, а не час или месяц.",
+            "kk": "Tuesday сағатты не айды емес, аптаның күнін білдіреді."
+          },
+          {
+            "en": "Recall which time preposition goes with a specific day.",
+            "ru": "Вспомни, какой предлог времени используется с конкретным днём.",
+            "kk": "Нақты күнмен қандай уақыт предлогы қолданылатынын еске түсір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the word after the blank.",
+            "ru": "Определи слово после пропуска.",
+            "kk": "Бос орыннан кейінгі сөзді анықта."
+          },
+          {
+            "en": "Tuesday names a day, not an hour or a month.",
+            "ru": "Tuesday обозначает день, а не час или месяц.",
+            "kk": "Tuesday сағатты не айды емес, аптаның күнін білдіреді."
+          },
+          {
+            "en": "Use on before a named day of the week in a time expression.",
+            "ru": "Перед названием дня недели в выражении времени употребляется on.",
+            "kk": "Уақытты білдіретін тіркесте апта күнінің атауының алдында on қолданылады."
+          },
+          {
+            "en": "Check the selected answer in its context: on.",
+            "ru": "Проверь выбранный ответ в контексте: on.",
+            "kk": "Таңдалған жауапты контексте тексер: on."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: on.",
+          "ru": "Проверь выбранный ответ в контексте: on.",
+          "kk": "Таңдалған жауапты контексте тексер: on."
+        },
+        "trap": {
+          "en": "At normally marks a clock time here, not a weekday.",
+          "ru": "At здесь обычно относится к точному времени, а не к дню недели.",
+          "kk": "At бұл жерде әдетте нақты сағатты білдіреді, апта күнін емес."
+        },
+        "alternative": {
+          "en": "Recall which time preposition goes with a specific day.",
+          "ru": "Вспомни, какой предлог времени используется с конкретным днём.",
+          "kk": "Нақты күнмен қандай уақыт предлогы қолданылатынын еске түсір."
+        },
+        "mnemonic": {
+          "en": "Clock: at; named day: on; month: in — for ordinary calendar expressions.",
+          "ru": "Часы: at; день: on; месяц: in — в обычных календарных выражениях.",
+          "kk": "Сағат: at; апта күні: on; ай: in — қалыпты күнтізбелік тіркестерде."
+        },
+        "recall_prompt": {
+          "en": "Make a sentence about a lesson on a different weekday.",
+          "ru": "Составь предложение об уроке в другой день недели.",
+          "kk": "Аптаның басқа күніндегі сабақ туралы сөйлем құра."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: The music club meets ___ Friday. (at/on)",
+            "ru": "Выполни задание на перенос: The music club meets ___ Friday. (at/on)",
+            "kk": "Дағдыны жаңа мысалда қолдан: The music club meets ___ Friday. (at/on)"
+          },
+          "answer": "on",
+          "solution": {
+            "en": "Expected: on. Use on before a named day of the week in a time expression.",
+            "ru": "Ожидаемый ответ: on. Перед названием дня недели в выражении времени употребляется on.",
+            "kk": "Күтілетін жауап: on. Уақытты білдіретін тіркесте апта күнінің атауының алдында on қолданылады."
+          }
+        },
+        "option_rationales": {
+          "on": {
+            "en": "Use on before a named day of the week in a time expression.",
+            "ru": "Перед названием дня недели в выражении времени употребляется on.",
+            "kk": "Уақытты білдіретін тіркесте апта күнінің атауының алдында on қолданылады."
+          },
+          "at": {
+            "en": "At normally marks a clock time here, not a weekday.",
+            "ru": "At здесь обычно относится к точному времени, а не к дню недели.",
+            "kk": "At бұл жерде әдетте нақты сағатты білдіреді, апта күнін емес."
+          },
+          "in": {
+            "en": "In is used with longer periods such as months in this pattern.",
+            "ru": "In в этой модели используется с более длительными периодами, например месяцами.",
+            "kk": "Бұл үлгіде in ай сияқты ұзағырақ кезеңдермен қолданылады."
+          },
+          "to": {
+            "en": "To expresses direction or an endpoint, not the day of this lesson.",
+            "ru": "To обозначает направление или конечную точку, а не день занятия.",
+            "kk": "To бағытты не соңғы шекті білдіреді, сабақ күнін емес."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-111",
+      "level": "A2",
+      "skill": "adjectives_ed_ing",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The lecture made the students feel sleepy. The students were ___.",
+      "options_en": [
+        "boring",
+        "bore",
+        "bored",
+        "boredom"
+      ],
+      "key": "C",
+      "answer_en": "bored",
+      "explanation": {
+        "en": "An -ed adjective can describe a person's feeling; an -ing adjective can describe what causes it.",
+        "ru": "Прилагательное на -ed может описывать чувство человека, а на -ing — его причину.",
+        "kk": "-ed тұлғалы сын есім адамның сезімін, ал -ing тұлғалы сын есім сол сезімді тудыратын нәрсені сипаттай алады."
+      },
+      "transfer": {
+        "stem_en": "The long wait made me feel annoyed. I was ___. (annoying/annoyed)",
+        "answer_en": "annoyed"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An -ed adjective can describe a person's feeling; an -ing adjective can describe what causes it.",
+          "ru": "Прилагательное на -ed может описывать чувство человека, а на -ing — его причину.",
+          "kk": "-ed тұлғалы сын есім адамның сезімін, ал -ing тұлғалы сын есім сол сезімді тудыратын нәрсені сипаттай алады."
+        },
+        "hint": {
+          "en": "Who is the subject of the second sentence?",
+          "ru": "Кто является подлежащим второго предложения?",
+          "kk": "Екінші сөйлемнің бастауышы кім?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Who is the subject of the second sentence?",
+            "ru": "Кто является подлежащим второго предложения?",
+            "kk": "Екінші сөйлемнің бастауышы кім?"
+          },
+          {
+            "en": "The students experience a feeling caused by the lecture.",
+            "ru": "Студенты испытывают чувство, вызванное лекцией.",
+            "kk": "Студенттер дәрістен туындаған сезімді бастан кешіреді."
+          },
+          {
+            "en": "Choose an adjective describing the person who experiences the feeling.",
+            "ru": "Выбери прилагательное, описывающее того, кто испытывает чувство.",
+            "kk": "Сезімді бастан кешіретін адамды сипаттайтын сын есімді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Who is the subject of the second sentence?",
+            "ru": "Кто является подлежащим второго предложения?",
+            "kk": "Екінші сөйлемнің бастауышы кім?"
+          },
+          {
+            "en": "The students experience a feeling caused by the lecture.",
+            "ru": "Студенты испытывают чувство, вызванное лекцией.",
+            "kk": "Студенттер дәрістен туындаған сезімді бастан кешіреді."
+          },
+          {
+            "en": "An -ed adjective can describe a person's feeling; an -ing adjective can describe what causes it.",
+            "ru": "Прилагательное на -ed может описывать чувство человека, а на -ing — его причину.",
+            "kk": "-ed тұлғалы сын есім адамның сезімін, ал -ing тұлғалы сын есім сол сезімді тудыратын нәрсені сипаттай алады."
+          },
+          {
+            "en": "Check the selected answer in its context: bored.",
+            "ru": "Проверь выбранный ответ в контексте: bored.",
+            "kk": "Таңдалған жауапты контексте тексер: bored."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: bored.",
+          "ru": "Проверь выбранный ответ в контексте: bored.",
+          "kk": "Таңдалған жауапты контексте тексер: bored."
+        },
+        "trap": {
+          "en": "This would describe the students as causing boredom, not experiencing it.",
+          "ru": "Это означало бы, что студенты вызывают скуку, а не испытывают её.",
+          "kk": "Бұл студенттердің өздері жалығуды тудыратынын білдірер еді."
+        },
+        "alternative": {
+          "en": "Choose an adjective describing the person who experiences the feeling.",
+          "ru": "Выбери прилагательное, описывающее того, кто испытывает чувство.",
+          "kk": "Сезімді бастан кешіретін адамды сипаттайтын сын есімді таңда."
+        },
+        "mnemonic": {
+          "en": "Feeling receiver: -ed; feeling source: -ing (for these paired adjectives).",
+          "ru": "Кто чувствует: -ed; что вызывает чувство: -ing (для таких пар прилагательных).",
+          "kk": "Сезімді қабылдаушы: -ed; сезімнің себебі: -ing (осындай жұп сын есімдер үшін)."
+        },
+        "recall_prompt": {
+          "en": "Make two sentences with interested and interesting and explain the contrast.",
+          "ru": "Составь два предложения с interested и interesting и объясни различие.",
+          "kk": "Interested және interesting сөздерімен екі сөйлем құрап, айырмасын түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: The long wait made me feel annoyed. I was ___. (annoying/annoyed)",
+            "ru": "Выполни задание на перенос: The long wait made me feel annoyed. I was ___. (annoying/annoyed)",
+            "kk": "Дағдыны жаңа мысалда қолдан: The long wait made me feel annoyed. I was ___. (annoying/annoyed)"
+          },
+          "answer": "annoyed",
+          "solution": {
+            "en": "Expected: annoyed. An -ed adjective can describe a person's feeling; an -ing adjective can describe what causes it.",
+            "ru": "Ожидаемый ответ: annoyed. Прилагательное на -ed может описывать чувство человека, а на -ing — его причину.",
+            "kk": "Күтілетін жауап: annoyed. -ed тұлғалы сын есім адамның сезімін, ал -ing тұлғалы сын есім сол сезімді тудыратын нәрсені сипаттай алады."
+          }
+        },
+        "option_rationales": {
+          "boring": {
+            "en": "This would describe the students as causing boredom, not experiencing it.",
+            "ru": "Это означало бы, что студенты вызывают скуку, а не испытывают её.",
+            "kk": "Бұл студенттердің өздері жалығуды тудыратынын білдірер еді."
+          },
+          "bore": {
+            "en": "This is a verb and does not fit after were in this sentence.",
+            "ru": "Это глагол, который не подходит после were в этом предложении.",
+            "kk": "Бұл етістік осы сөйлемде were сөзінен кейін жарамайды."
+          },
+          "bored": {
+            "en": "An -ed adjective can describe a person's feeling; an -ing adjective can describe what causes it.",
+            "ru": "Прилагательное на -ed может описывать чувство человека, а на -ing — его причину.",
+            "kk": "-ed тұлғалы сын есім адамның сезімін, ал -ing тұлғалы сын есім сол сезімді тудыратын нәрсені сипаттай алады."
+          },
+          "boredom": {
+            "en": "This is a noun, not the required adjective.",
+            "ru": "Это существительное, а не нужное прилагательное.",
+            "kk": "Бұл қажетті сын есім емес, зат есім."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-112",
+      "level": "A2",
+      "skill": "stative_verb",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the ordinary present-tense form for a current opinion: I ___ that this plan is practical.",
+      "options_en": [
+        "am believing",
+        "believes",
+        "believing",
+        "believe"
+      ],
+      "key": "D",
+      "answer_en": "believe",
+      "explanation": {
+        "en": "Believe normally describes a mental state and takes the simple present for an ordinary current opinion.",
+        "ru": "Believe обычно описывает состояние мысли; для обычного текущего мнения используется Present Simple.",
+        "kk": "Believe әдетте ой күйін білдіреді; қазіргі қалыпты пікірді жеткізу үшін Present Simple қолданылады."
+      },
+      "transfer": {
+        "stem_en": "Choose the ordinary form: We ___ the answer now. (know/are knowing)",
+        "answer_en": "know"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Believe normally describes a mental state and takes the simple present for an ordinary current opinion.",
+          "ru": "Believe обычно описывает состояние мысли; для обычного текущего мнения используется Present Simple.",
+          "kk": "Believe әдетте ой күйін білдіреді; қазіргі қалыпты пікірді жеткізу үшін Present Simple қолданылады."
+        },
+        "hint": {
+          "en": "Find the subject and the verb meaning.",
+          "ru": "Найди подлежащее и определи значение глагола.",
+          "kk": "Бастауыш пен етістіктің мағынасын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the subject and the verb meaning.",
+            "ru": "Найди подлежащее и определи значение глагола.",
+            "kk": "Бастауыш пен етістіктің мағынасын анықта."
+          },
+          {
+            "en": "The sentence describes an opinion, not a visible action in progress.",
+            "ru": "Предложение выражает мнение, а не наблюдаемое действие в процессе.",
+            "kk": "Сөйлем жүріп жатқан көрінетін әрекетті емес, пікірді білдіреді."
+          },
+          {
+            "en": "Check the simple present verb form used with I.",
+            "ru": "Проверь форму Present Simple с I.",
+            "kk": "I бастауышымен қолданылатын Present Simple тұлғасын тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the subject and the verb meaning.",
+            "ru": "Найди подлежащее и определи значение глагола.",
+            "kk": "Бастауыш пен етістіктің мағынасын анықта."
+          },
+          {
+            "en": "The sentence describes an opinion, not a visible action in progress.",
+            "ru": "Предложение выражает мнение, а не наблюдаемое действие в процессе.",
+            "kk": "Сөйлем жүріп жатқан көрінетін әрекетті емес, пікірді білдіреді."
+          },
+          {
+            "en": "Believe normally describes a mental state and takes the simple present for an ordinary current opinion.",
+            "ru": "Believe обычно описывает состояние мысли; для обычного текущего мнения используется Present Simple.",
+            "kk": "Believe әдетте ой күйін білдіреді; қазіргі қалыпты пікірді жеткізу үшін Present Simple қолданылады."
+          },
+          {
+            "en": "Check the selected answer in its context: believe.",
+            "ru": "Проверь выбранный ответ в контексте: believe.",
+            "kk": "Таңдалған жауапты контексте тексер: believe."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: believe.",
+          "ru": "Проверь выбранный ответ в контексте: believe.",
+          "kk": "Таңдалған жауапты контексте тексер: believe."
+        },
+        "trap": {
+          "en": "The progressive is not the ordinary form for this stative meaning.",
+          "ru": "Continuous не является обычной формой для этого значения состояния.",
+          "kk": "Бұл күй мағынасында Continuous қалыпты тұлға емес."
+        },
+        "alternative": {
+          "en": "Check the simple present verb form used with I.",
+          "ru": "Проверь форму Present Simple с I.",
+          "kk": "I бастауышымен қолданылатын Present Simple тұлғасын тексер."
+        },
+        "mnemonic": {
+          "en": "State or action? For a normal opinion with believe, think simple, not continuous.",
+          "ru": "Состояние или действие? Для обычного мнения с believe выбирай Simple, не Continuous.",
+          "kk": "Күй ме, әрекет пе? Believe арқылы қалыпты пікір айтқанда Continuous емес, Simple тұлғасын таңда."
+        },
+        "recall_prompt": {
+          "en": "Explain why I know the answer differs from I am writing the answer.",
+          "ru": "Объясни, почему I know the answer отличается от I am writing the answer.",
+          "kk": "I know the answer мен I am writing the answer сөйлемдерінің айырмасын түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: Choose the ordinary form: We ___ the answer now. (know/are knowing)",
+            "ru": "Выполни задание на перенос: Choose the ordinary form: We ___ the answer now. (know/are knowing)",
+            "kk": "Дағдыны жаңа мысалда қолдан: Choose the ordinary form: We ___ the answer now. (know/are knowing)"
+          },
+          "answer": "know",
+          "solution": {
+            "en": "Expected: know. Believe normally describes a mental state and takes the simple present for an ordinary current opinion.",
+            "ru": "Ожидаемый ответ: know. Believe обычно описывает состояние мысли; для обычного текущего мнения используется Present Simple.",
+            "kk": "Күтілетін жауап: know. Believe әдетте ой күйін білдіреді; қазіргі қалыпты пікірді жеткізу үшін Present Simple қолданылады."
+          }
+        },
+        "option_rationales": {
+          "am believing": {
+            "en": "The progressive is not the ordinary form for this stative meaning.",
+            "ru": "Continuous не является обычной формой для этого значения состояния.",
+            "kk": "Бұл күй мағынасында Continuous қалыпты тұлға емес."
+          },
+          "believes": {
+            "en": "The -s form agrees with he, she or it, not I.",
+            "ru": "Форма на -s согласуется с he, she, it, а не с I.",
+            "kk": "-s тұлғасы I емес, he, she, it бастауыштарымен үйлеседі."
+          },
+          "believing": {
+            "en": "A participle alone does not supply a finite verb here.",
+            "ru": "Одного причастия недостаточно для сказуемого здесь.",
+            "kk": "Бұл жерде есімше жалғыз өзі тиянақты баяндауыш бола алмайды."
+          },
+          "believe": {
+            "en": "Believe normally describes a mental state and takes the simple present for an ordinary current opinion.",
+            "ru": "Believe обычно описывает состояние мысли; для обычного текущего мнения используется Present Simple.",
+            "kk": "Believe әдетте ой күйін білдіреді; қазіргі қалыпты пікірді жеткізу үшін Present Simple қолданылады."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-113",
+      "level": "B1",
+      "skill": "be_used_to_gerund",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "After six months of night shifts, Ana is accustomed to working late. Ana is used to ___ late.",
+      "options_en": [
+        "working",
+        "work",
+        "worked",
+        "works"
+      ],
+      "key": "A",
+      "answer_en": "working",
+      "explanation": {
+        "en": "Be used to means be accustomed to; its to is a preposition followed by a noun or an -ing form.",
+        "ru": "Be used to означает привыкнуть к чему-либо; to здесь предлог, после которого употребляется существительное или форма -ing.",
+        "kk": "Be used to бір нәрсеге үйренгенді білдіреді; мұндағы to — предлог, одан кейін зат есім не -ing тұлғасы келеді."
+      },
+      "transfer": {
+        "stem_en": "She is used to ___ early. (getting up/get up)",
+        "answer_en": "getting up"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Be used to means be accustomed to; its to is a preposition followed by a noun or an -ing form.",
+          "ru": "Be used to означает привыкнуть к чему-либо; to здесь предлог, после которого употребляется существительное или форма -ing.",
+          "kk": "Be used to бір нәрсеге үйренгенді білдіреді; мұндағы to — предлог, одан кейін зат есім не -ing тұлғасы келеді."
+        },
+        "hint": {
+          "en": "Compare the meaning of the two sentences.",
+          "ru": "Сравни смысл двух предложений.",
+          "kk": "Екі сөйлемнің мағынасын салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the meaning of the two sentences.",
+            "ru": "Сравни смысл двух предложений.",
+            "kk": "Екі сөйлемнің мағынасын салыстыр."
+          },
+          {
+            "en": "Ana is accustomed to the schedule now, not describing a discontinued habit.",
+            "ru": "Ана сейчас привыкла к графику, а не описывает прекращённую привычку.",
+            "kk": "Ана қазір кестеге үйренген, бұрын тоқтаған әдетін сипаттап тұрған жоқ."
+          },
+          {
+            "en": "Treat to in be used to as a preposition and check the following verb form.",
+            "ru": "Считай to в be used to предлогом и проверь следующую форму глагола.",
+            "kk": "Be used to құрамындағы to сөзін предлог деп алып, кейінгі етістік тұлғасын тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Compare the meaning of the two sentences.",
+            "ru": "Сравни смысл двух предложений.",
+            "kk": "Екі сөйлемнің мағынасын салыстыр."
+          },
+          {
+            "en": "Ana is accustomed to the schedule now, not describing a discontinued habit.",
+            "ru": "Ана сейчас привыкла к графику, а не описывает прекращённую привычку.",
+            "kk": "Ана қазір кестеге үйренген, бұрын тоқтаған әдетін сипаттап тұрған жоқ."
+          },
+          {
+            "en": "Be used to means be accustomed to; its to is a preposition followed by a noun or an -ing form.",
+            "ru": "Be used to означает привыкнуть к чему-либо; to здесь предлог, после которого употребляется существительное или форма -ing.",
+            "kk": "Be used to бір нәрсеге үйренгенді білдіреді; мұндағы to — предлог, одан кейін зат есім не -ing тұлғасы келеді."
+          },
+          {
+            "en": "Check the selected answer in its context: working.",
+            "ru": "Проверь выбранный ответ в контексте: working.",
+            "kk": "Таңдалған жауапты контексте тексер: working."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: working.",
+          "ru": "Проверь выбранный ответ в контексте: working.",
+          "kk": "Таңдалған жауапты контексте тексер: working."
+        },
+        "trap": {
+          "en": "The base verb fits used to for a former habit, not be used to here.",
+          "ru": "Начальная форма подходит для used to в значении прошлой привычки, но не для be used to здесь.",
+          "kk": "Негізгі тұлға бұрынғы әдетті білдіретін used to құрылымына сай, бірақ мұндағы be used to құрылымына сай емес."
+        },
+        "alternative": {
+          "en": "Treat to in be used to as a preposition and check the following verb form.",
+          "ru": "Считай to в be used to предлогом и проверь следующую форму глагола.",
+          "kk": "Be used to құрамындағы to сөзін предлог деп алып, кейінгі етістік тұлғасын тексер."
+        },
+        "mnemonic": {
+          "en": "Used to + base = former habit; be used to + noun/-ing = accustomed.",
+          "ru": "Used to + основа = прошлая привычка; be used to + существительное/-ing = привычное состояние.",
+          "kk": "Used to + негізгі тұлға = бұрынғы әдет; be used to + зат есім/-ing = үйренген күй."
+        },
+        "recall_prompt": {
+          "en": "Explain the difference between I used to drive and I am used to driving.",
+          "ru": "Объясни разницу между I used to drive и I am used to driving.",
+          "kk": "I used to drive және I am used to driving айырмасын түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: She is used to ___ early. (getting up/get up)",
+            "ru": "Выполни задание на перенос: She is used to ___ early. (getting up/get up)",
+            "kk": "Дағдыны жаңа мысалда қолдан: She is used to ___ early. (getting up/get up)"
+          },
+          "answer": "getting up",
+          "solution": {
+            "en": "Expected: getting up. Be used to means be accustomed to; its to is a preposition followed by a noun or an -ing form.",
+            "ru": "Ожидаемый ответ: getting up. Be used to означает привыкнуть к чему-либо; to здесь предлог, после которого употребляется существительное или форма -ing.",
+            "kk": "Күтілетін жауап: getting up. Be used to бір нәрсеге үйренгенді білдіреді; мұндағы to — предлог, одан кейін зат есім не -ing тұлғасы келеді."
+          }
+        },
+        "option_rationales": {
+          "working": {
+            "en": "Be used to means be accustomed to; its to is a preposition followed by a noun or an -ing form.",
+            "ru": "Be used to означает привыкнуть к чему-либо; to здесь предлог, после которого употребляется существительное или форма -ing.",
+            "kk": "Be used to бір нәрсеге үйренгенді білдіреді; мұндағы to — предлог, одан кейін зат есім не -ing тұлғасы келеді."
+          },
+          "work": {
+            "en": "The base verb fits used to for a former habit, not be used to here.",
+            "ru": "Начальная форма подходит для used to в значении прошлой привычки, но не для be used to здесь.",
+            "kk": "Негізгі тұлға бұрынғы әдетті білдіретін used to құрылымына сай, бірақ мұндағы be used to құрылымына сай емес."
+          },
+          "worked": {
+            "en": "A past form does not serve as the complement of this preposition.",
+            "ru": "Прошедшая форма не подходит в качестве дополнения к этому предлогу.",
+            "kk": "Өткен шақ тұлғасы бұл предлогтың толықтауышы бола алмайды."
+          },
+          "works": {
+            "en": "A third-person finite verb cannot follow this preposition.",
+            "ru": "Личная форма третьего лица не может стоять после этого предлога.",
+            "kk": "Үшінші жақтағы тиянақты етістік бұл предлогтан кейін келе алмайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-114",
+      "level": "B1",
+      "skill": "remember_gerund",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "I have a clear memory of locking the door before I left. I remember ___ the door.",
+      "options_en": [
+        "to lock",
+        "lock",
+        "locking",
+        "locked"
+      ],
+      "key": "C",
+      "answer_en": "locking",
+      "explanation": {
+        "en": "Remember + -ing recalls a past experience; remember + to-infinitive means not forgetting a task to perform.",
+        "ru": "Remember + -ing означает помнить прошлое событие; remember + инфинитив с to — не забыть выполнить задачу.",
+        "kk": "Remember + -ing өткен оқиғаны еске түсіреді; remember + to-инфинитив орындалатын істі ұмытпауды білдіреді."
+      },
+      "transfer": {
+        "stem_en": "I can still picture meeting her in 2018. I remember ___ her. (meeting/to meet)",
+        "answer_en": "meeting"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Remember + -ing recalls a past experience; remember + to-infinitive means not forgetting a task to perform.",
+          "ru": "Remember + -ing означает помнить прошлое событие; remember + инфинитив с to — не забыть выполнить задачу.",
+          "kk": "Remember + -ing өткен оқиғаны еске түсіреді; remember + to-инфинитив орындалатын істі ұмытпауды білдіреді."
+        },
+        "hint": {
+          "en": "Is locking the door a memory or a task still to perform?",
+          "ru": "Запирание двери — воспоминание или ещё предстоящая задача?",
+          "kk": "Есікті құлыптау — естелік пе, әлде әлі орындалатын іс пе?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Is locking the door a memory or a task still to perform?",
+            "ru": "Запирание двери — воспоминание или ещё предстоящая задача?",
+            "kk": "Есікті құлыптау — естелік пе, әлде әлі орындалатын іс пе?"
+          },
+          {
+            "en": "The speaker explicitly recalls an event that already happened.",
+            "ru": "Говорящий явно вспоминает уже произошедшее событие.",
+            "kk": "Сөйлеуші бұрын болған оқиғаны анық еске түсіріп отыр."
+          },
+          {
+            "en": "Choose the complement of remember that refers to a past experience.",
+            "ru": "Выбери дополнение remember, относящееся к прошлому опыту.",
+            "kk": "Remember сөзінің өткен тәжірибеге қатысты толықтауышын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Is locking the door a memory or a task still to perform?",
+            "ru": "Запирание двери — воспоминание или ещё предстоящая задача?",
+            "kk": "Есікті құлыптау — естелік пе, әлде әлі орындалатын іс пе?"
+          },
+          {
+            "en": "The speaker explicitly recalls an event that already happened.",
+            "ru": "Говорящий явно вспоминает уже произошедшее событие.",
+            "kk": "Сөйлеуші бұрын болған оқиғаны анық еске түсіріп отыр."
+          },
+          {
+            "en": "Remember + -ing recalls a past experience; remember + to-infinitive means not forgetting a task to perform.",
+            "ru": "Remember + -ing означает помнить прошлое событие; remember + инфинитив с to — не забыть выполнить задачу.",
+            "kk": "Remember + -ing өткен оқиғаны еске түсіреді; remember + to-инфинитив орындалатын істі ұмытпауды білдіреді."
+          },
+          {
+            "en": "Check the selected answer in its context: locking.",
+            "ru": "Проверь выбранный ответ в контексте: locking.",
+            "kk": "Таңдалған жауапты контексте тексер: locking."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: locking.",
+          "ru": "Проверь выбранный ответ в контексте: locking.",
+          "kk": "Таңдалған жауапты контексте тексер: locking."
+        },
+        "trap": {
+          "en": "This pattern concerns remembering to perform a task, not recalling the experience.",
+          "ru": "Эта модель означает не забыть выполнить задачу, а не вспоминать опыт.",
+          "kk": "Бұл үлгі өткен тәжірибені еске түсіруді емес, істі орындауды ұмытпауды білдіреді."
+        },
+        "alternative": {
+          "en": "Choose the complement of remember that refers to a past experience.",
+          "ru": "Выбери дополнение remember, относящееся к прошлому опыту.",
+          "kk": "Remember сөзінің өткен тәжірибеге қатысты толықтауышын таңда."
+        },
+        "mnemonic": {
+          "en": "Remember a memory: -ing; remember a duty: to + verb.",
+          "ru": "Вспоминать событие: -ing; не забыть обязанность: to + глагол.",
+          "kk": "Оқиғаны еске түсіру: -ing; міндетті ұмытпау: to + етістік."
+        },
+        "recall_prompt": {
+          "en": "Create one sentence about a past memory and one reminder using remember.",
+          "ru": "Составь предложение о воспоминании и напоминание с remember.",
+          "kk": "Remember арқылы бір естелік пен бір ескерту сөйлемін құра."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: I can still picture meeting her in 2018. I remember ___ her. (meeting/to meet)",
+            "ru": "Выполни задание на перенос: I can still picture meeting her in 2018. I remember ___ her. (meeting/to meet)",
+            "kk": "Дағдыны жаңа мысалда қолдан: I can still picture meeting her in 2018. I remember ___ her. (meeting/to meet)"
+          },
+          "answer": "meeting",
+          "solution": {
+            "en": "Expected: meeting. Remember + -ing recalls a past experience; remember + to-infinitive means not forgetting a task to perform.",
+            "ru": "Ожидаемый ответ: meeting. Remember + -ing означает помнить прошлое событие; remember + инфинитив с to — не забыть выполнить задачу.",
+            "kk": "Күтілетін жауап: meeting. Remember + -ing өткен оқиғаны еске түсіреді; remember + to-инфинитив орындалатын істі ұмытпауды білдіреді."
+          }
+        },
+        "option_rationales": {
+          "to lock": {
+            "en": "This pattern concerns remembering to perform a task, not recalling the experience.",
+            "ru": "Эта модель означает не забыть выполнить задачу, а не вспоминать опыт.",
+            "kk": "Бұл үлгі өткен тәжірибені еске түсіруді емес, істі орындауды ұмытпауды білдіреді."
+          },
+          "lock": {
+            "en": "A bare verb is not the required complement of remember here.",
+            "ru": "Глагол без to не является нужным дополнением remember здесь.",
+            "kk": "To-сыз негізгі етістік мұнда remember сөзінің қажетті толықтауышы емес."
+          },
+          "locking": {
+            "en": "Remember + -ing recalls a past experience; remember + to-infinitive means not forgetting a task to perform.",
+            "ru": "Remember + -ing означает помнить прошлое событие; remember + инфинитив с to — не забыть выполнить задачу.",
+            "kk": "Remember + -ing өткен оқиғаны еске түсіреді; remember + to-инфинитив орындалатын істі ұмытпауды білдіреді."
+          },
+          "locked": {
+            "en": "A standalone past form does not fit this complement position.",
+            "ru": "Отдельная прошедшая форма не подходит на место дополнения.",
+            "kk": "Жеке өткен шақ тұлғасы бұл толықтауыш орнына сәйкес келмейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-115",
+      "level": "B2",
+      "skill": "would_rather_other_subject",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "I prefer you not to disclose these figures today. Choose the conventional past-form preference construction: I would rather you ___ these figures today.",
+      "options_en": [
+        "do not disclose",
+        "not to disclose",
+        "did not disclose",
+        "will not disclose"
+      ],
+      "key": "C",
+      "answer_en": "did not disclose",
+      "explanation": {
+        "en": "Would rather followed by a different subject commonly takes a past-form clause for a present or future preference.",
+        "ru": "После would rather с другим подлежащим обычно употребляется форма прошедшего времени для настоящего или будущего предпочтения.",
+        "kk": "Would rather құрылымынан кейін басқа бастауыш келгенде, қазіргі не келешек қалауды білдіру үшін әдетте өткен шақ тұлғасы қолданылады."
+      },
+      "transfer": {
+        "stem_en": "Choose the past-form preference: I would rather he ___ tomorrow. (came/comes)",
+        "answer_en": "came"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Would rather followed by a different subject commonly takes a past-form clause for a present or future preference.",
+          "ru": "После would rather с другим подлежащим обычно употребляется форма прошедшего времени для настоящего или будущего предпочтения.",
+          "kk": "Would rather құрылымынан кейін басқа бастауыш келгенде, қазіргі не келешек қалауды білдіру үшін әдетте өткен шақ тұлғасы қолданылады."
+        },
+        "hint": {
+          "en": "Compare the subject of would rather with the subject of disclose.",
+          "ru": "Сравни подлежащее would rather с подлежащим disclose.",
+          "kk": "Would rather мен disclose етістігінің бастауыштарын салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the subject of would rather with the subject of disclose.",
+            "ru": "Сравни подлежащее would rather с подлежащим disclose.",
+            "kk": "Would rather мен disclose етістігінің бастауыштарын салыстыр."
+          },
+          {
+            "en": "The speaker's preference concerns another person's action today.",
+            "ru": "Предпочтение говорящего относится к действию другого человека сегодня.",
+            "kk": "Сөйлеушінің қалауы бүгін басқа адамның жасайтын әрекетіне қатысты."
+          },
+          {
+            "en": "The task requests a past-form clause expressing distance, not past time.",
+            "ru": "Задание требует формы прошедшего времени для дистанцирования, а не для обозначения прошлого.",
+            "kk": "Тапсырма өткен уақытты емес, шартты алшақтықты білдіретін өткен шақ тұлғасын талап етеді."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Compare the subject of would rather with the subject of disclose.",
+            "ru": "Сравни подлежащее would rather с подлежащим disclose.",
+            "kk": "Would rather мен disclose етістігінің бастауыштарын салыстыр."
+          },
+          {
+            "en": "The speaker's preference concerns another person's action today.",
+            "ru": "Предпочтение говорящего относится к действию другого человека сегодня.",
+            "kk": "Сөйлеушінің қалауы бүгін басқа адамның жасайтын әрекетіне қатысты."
+          },
+          {
+            "en": "Would rather followed by a different subject commonly takes a past-form clause for a present or future preference.",
+            "ru": "После would rather с другим подлежащим обычно употребляется форма прошедшего времени для настоящего или будущего предпочтения.",
+            "kk": "Would rather құрылымынан кейін басқа бастауыш келгенде, қазіргі не келешек қалауды білдіру үшін әдетте өткен шақ тұлғасы қолданылады."
+          },
+          {
+            "en": "Check the selected answer in its context: did not disclose.",
+            "ru": "Проверь выбранный ответ в контексте: did not disclose.",
+            "kk": "Таңдалған жауапты контексте тексер: did not disclose."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: did not disclose.",
+          "ru": "Проверь выбранный ответ в контексте: did not disclose.",
+          "kk": "Таңдалған жауапты контексте тексер: did not disclose."
+        },
+        "trap": {
+          "en": "This is a present-form clause, not the requested conventional past form.",
+          "ru": "Это форма настоящего времени, а не запрошенная традиционная прошедшая форма.",
+          "kk": "Бұл сұралған дәстүрлі өткен шақ емес, осы шақ тұлғасы."
+        },
+        "alternative": {
+          "en": "The task requests a past-form clause expressing distance, not past time.",
+          "ru": "Задание требует формы прошедшего времени для дистанцирования, а не для обозначения прошлого.",
+          "kk": "Тапсырма өткен уақытты емес, шартты алшақтықты білдіретін өткен шақ тұлғасын талап етеді."
+        },
+        "mnemonic": {
+          "en": "Same subject: would rather + base verb; different subject: commonly a past-form clause.",
+          "ru": "Одно подлежащее: would rather + основа; разные подлежащие: обычно форма прошедшего времени.",
+          "kk": "Бір бастауыш: would rather + негізгі тұлға; бөлек бастауыштар: әдетте өткен шақ тұлғасы."
+        },
+        "recall_prompt": {
+          "en": "Rewrite I prefer you to stay with would rather and explain why the verb looks past.",
+          "ru": "Перепиши I prefer you to stay с would rather и объясни форму прошедшего времени.",
+          "kk": "I prefer you to stay сөйлемін would rather арқылы қайта жазып, өткен шақ тұлғасының себебін түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: Choose the past-form preference: I would rather he ___ tomorrow. (came/comes)",
+            "ru": "Выполни задание на перенос: Choose the past-form preference: I would rather he ___ tomorrow. (came/comes)",
+            "kk": "Дағдыны жаңа мысалда қолдан: Choose the past-form preference: I would rather he ___ tomorrow. (came/comes)"
+          },
+          "answer": "came",
+          "solution": {
+            "en": "Expected: came. Would rather followed by a different subject commonly takes a past-form clause for a present or future preference.",
+            "ru": "Ожидаемый ответ: came. После would rather с другим подлежащим обычно употребляется форма прошедшего времени для настоящего или будущего предпочтения.",
+            "kk": "Күтілетін жауап: came. Would rather құрылымынан кейін басқа бастауыш келгенде, қазіргі не келешек қалауды білдіру үшін әдетте өткен шақ тұлғасы қолданылады."
+          }
+        },
+        "option_rationales": {
+          "do not disclose": {
+            "en": "This is a present-form clause, not the requested conventional past form.",
+            "ru": "Это форма настоящего времени, а не запрошенная традиционная прошедшая форма.",
+            "kk": "Бұл сұралған дәстүрлі өткен шақ емес, осы шақ тұлғасы."
+          },
+          "not to disclose": {
+            "en": "A to-infinitive does not fit after the explicit subject in this pattern.",
+            "ru": "Инфинитив с to не подходит после явно указанного подлежащего в этой модели.",
+            "kk": "To-инфинитив бұл үлгіде анық берілген бастауыштан кейін сәйкес келмейді."
+          },
+          "did not disclose": {
+            "en": "Would rather followed by a different subject commonly takes a past-form clause for a present or future preference.",
+            "ru": "После would rather с другим подлежащим обычно употребляется форма прошедшего времени для настоящего или будущего предпочтения.",
+            "kk": "Would rather құрылымынан кейін басқа бастауыш келгенде, қазіргі не келешек қалауды білдіру үшін әдетте өткен шақ тұлғасы қолданылады."
+          },
+          "will not disclose": {
+            "en": "Will marks futurity rather than the requested modal past form.",
+            "ru": "Will выражает будущее, а не требуемую модальную прошедшую форму.",
+            "kk": "Will талап етілген модальді өткен шақ тұлғасын емес, келешекті білдіреді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-116",
+      "level": "B2",
+      "skill": "inversion_were_to",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the formal inverted equivalent of If the supplier were to withdraw, we would need a backup plan.",
+      "options_en": [
+        "Were the supplier to withdraw, we would need a backup plan.",
+        "Was the supplier to withdraw, we would need a backup plan.",
+        "Were to the supplier withdraw, we would need a backup plan.",
+        "Were the supplier withdrew, we would need a backup plan."
+      ],
+      "key": "A",
+      "answer_en": "Were the supplier to withdraw, we would need a backup plan.",
+      "explanation": {
+        "en": "A formal hypothetical conditional with if + subject + were to can be inverted by removing if and putting were before the subject.",
+        "ru": "Формальное условие if + подлежащее + were to можно преобразовать инверсией: убрать if и поставить were перед подлежащим.",
+        "kk": "If + бастауыш + were to ресми шартты құрылымын if сөзін алып, were сөзін бастауыш алдына шығару арқылы инверсиялауға болады."
+      },
+      "transfer": {
+        "stem_en": "Complete the formal inversion: ___ the server to fail, we would restore the backup. (Were/Did)",
+        "answer_en": "Were"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A formal hypothetical conditional with if + subject + were to can be inverted by removing if and putting were before the subject.",
+          "ru": "Формальное условие if + подлежащее + were to можно преобразовать инверсией: убрать if и поставить were перед подлежащим.",
+          "kk": "If + бастауыш + were to ресми шартты құрылымын if сөзін алып, were сөзін бастауыш алдына шығару арқылы инверсиялауға болады."
+        },
+        "hint": {
+          "en": "Identify the conditional clause rather than the result clause.",
+          "ru": "Определи условную часть, а не часть с результатом.",
+          "kk": "Нәтиже бөлігін емес, шартты бөлікті анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the conditional clause rather than the result clause.",
+            "ru": "Определи условную часть, а не часть с результатом.",
+            "kk": "Нәтиже бөлігін емес, шартты бөлікті анықта."
+          },
+          {
+            "en": "The original describes a hypothetical future event with were to.",
+            "ru": "Исходное предложение описывает гипотетическое будущее событие с were to.",
+            "kk": "Бастапқы сөйлем were to арқылы болжалды келешек оқиғаны сипаттайды."
+          },
+          {
+            "en": "Remove the conditional conjunction and check the order of auxiliary, subject and infinitive.",
+            "ru": "Убери условный союз и проверь порядок вспомогательного глагола, подлежащего и инфинитива.",
+            "kk": "Шартты жалғаулықты алып, көмекші етістік, бастауыш және инфинитив ретін тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the conditional clause rather than the result clause.",
+            "ru": "Определи условную часть, а не часть с результатом.",
+            "kk": "Нәтиже бөлігін емес, шартты бөлікті анықта."
+          },
+          {
+            "en": "The original describes a hypothetical future event with were to.",
+            "ru": "Исходное предложение описывает гипотетическое будущее событие с were to.",
+            "kk": "Бастапқы сөйлем were to арқылы болжалды келешек оқиғаны сипаттайды."
+          },
+          {
+            "en": "A formal hypothetical conditional with if + subject + were to can be inverted by removing if and putting were before the subject.",
+            "ru": "Формальное условие if + подлежащее + were to можно преобразовать инверсией: убрать if и поставить were перед подлежащим.",
+            "kk": "If + бастауыш + were to ресми шартты құрылымын if сөзін алып, were сөзін бастауыш алдына шығару арқылы инверсиялауға болады."
+          },
+          {
+            "en": "Check the selected answer in its context: Were the supplier to withdraw, we would need a backup plan..",
+            "ru": "Проверь выбранный ответ в контексте: Were the supplier to withdraw, we would need a backup plan..",
+            "kk": "Таңдалған жауапты контексте тексер: Were the supplier to withdraw, we would need a backup plan.."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer in its context: Were the supplier to withdraw, we would need a backup plan..",
+          "ru": "Проверь выбранный ответ в контексте: Were the supplier to withdraw, we would need a backup plan..",
+          "kk": "Таңдалған жауапты контексте тексер: Were the supplier to withdraw, we would need a backup plan.."
+        },
+        "trap": {
+          "en": "Was changes the requested formal hypothetical were construction.",
+          "ru": "Was изменяет требуемую формальную гипотетическую конструкцию с were.",
+          "kk": "Was талап етілген ресми болжалды were құрылымын өзгертеді."
+        },
+        "alternative": {
+          "en": "Remove the conditional conjunction and check the order of auxiliary, subject and infinitive.",
+          "ru": "Убери условный союз и проверь порядок вспомогательного глагола, подлежащего и инфинитива.",
+          "kk": "Шартты жалғаулықты алып, көмекші етістік, бастауыш және инфинитив ретін тексер."
+        },
+        "mnemonic": {
+          "en": "If + subject + were to → were + subject + to (formal hypothetical conditional).",
+          "ru": "If + подлежащее + were to → were + подлежащее + to (формальное гипотетическое условие).",
+          "kk": "If + бастауыш + were to → were + бастауыш + to (ресми болжалды шарт)."
+        },
+        "recall_prompt": {
+          "en": "Rewrite If the system were to fail, we would switch to manual mode without if.",
+          "ru": "Перепиши If the system were to fail, we would switch to manual mode без if.",
+          "kk": "If the system were to fail, we would switch to manual mode сөйлемін if сөзінсіз қайта жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the transfer task: Complete the formal inversion: ___ the server to fail, we would restore the backup. (Were/Did)",
+            "ru": "Выполни задание на перенос: Complete the formal inversion: ___ the server to fail, we would restore the backup. (Were/Did)",
+            "kk": "Дағдыны жаңа мысалда қолдан: Complete the formal inversion: ___ the server to fail, we would restore the backup. (Were/Did)"
+          },
+          "answer": "Were",
+          "solution": {
+            "en": "Expected: Were. A formal hypothetical conditional with if + subject + were to can be inverted by removing if and putting were before the subject.",
+            "ru": "Ожидаемый ответ: Were. Формальное условие if + подлежащее + were to можно преобразовать инверсией: убрать if и поставить were перед подлежащим.",
+            "kk": "Күтілетін жауап: Were. If + бастауыш + were to ресми шартты құрылымын if сөзін алып, were сөзін бастауыш алдына шығару арқылы инверсиялауға болады."
+          }
+        },
+        "option_rationales": {
+          "Were the supplier to withdraw, we would need a backup plan.": {
+            "en": "A formal hypothetical conditional with if + subject + were to can be inverted by removing if and putting were before the subject.",
+            "ru": "Формальное условие if + подлежащее + were to можно преобразовать инверсией: убрать if и поставить were перед подлежащим.",
+            "kk": "If + бастауыш + were to ресми шартты құрылымын if сөзін алып, were сөзін бастауыш алдына шығару арқылы инверсиялауға болады."
+          },
+          "Was the supplier to withdraw, we would need a backup plan.": {
+            "en": "Was changes the requested formal hypothetical were construction.",
+            "ru": "Was изменяет требуемую формальную гипотетическую конструкцию с were.",
+            "kk": "Was талап етілген ресми болжалды were құрылымын өзгертеді."
+          },
+          "Were to the supplier withdraw, we would need a backup plan.": {
+            "en": "The subject must follow were before the to-infinitive.",
+            "ru": "Подлежащее должно идти после were перед инфинитивом с to.",
+            "kk": "Бастауыш were сөзінен кейін, to-инфинитивтен бұрын келуі керек."
+          },
+          "Were the supplier withdrew, we would need a backup plan.": {
+            "en": "The structure requires to plus a base verb, not a past verb after were and subject.",
+            "ru": "После were и подлежащего требуется инфинитив с to, а не прошедшая форма глагола.",
+            "kk": "Were мен бастауыштан кейін өткен шақ емес, to-инфинитив қажет."
+          }
+        }
+      }
+    }
+  ]
+}
