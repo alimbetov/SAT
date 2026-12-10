@@ -338,6 +338,27 @@ class SimulatorTests(unittest.TestCase):
         expect(trace.locator("tbody tr")).to_have_count(4)
         expect(trace.locator("tbody tr.active")).to_contain_text("11")
 
+    def test_geometry_localization_and_probability_context(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dg", "PV2-DR-GEO-area_volume-1-01")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#stem")).to_contain_text("см²")
+        expect(self.page.locator("#options button").nth(1)).to_contain_text("Аудан")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.change_bank("dp", "PV2-DR-PSD-observational_studies_experiments-1-01")
+        for _ in range(70):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("PV2-DR-PSD-probability_conditional_probability-2-01")
+        expect(self.page.locator("#stem")).to_contain_text("Барлығы 40 оқушы")
+        self.page.locator("#lang").select_option("ru")
+        expect(self.page.locator("#stem")).to_contain_text("Всего 40 учеников")
+        self.answer_math("0.5")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.page.locator("#lang").select_option("en")
+        expect(self.page.locator("#stem")).to_contain_text("40 students total")
+
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
         self.select_hero("Iron Man")
