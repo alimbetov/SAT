@@ -56,3 +56,6 @@ EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 35
 
 ## RELEASE-R3C — Advanced and Algebra Diagnostic closure
 45 existing records gain item-specific EN/RU/KK H1–H3. Prior keys, question fields, transfers and hints retained. Diagnostic 65/120, global guided 1246/1301. Independent semantic and leakage review and CI pending.
+
+## RELEASE-R3C — Diagnostic PSD closure
+35 existing PSD records gain item-specific EN/RU/KK H1–H3; original data and keys preserved. Diagnostic 100/120; global guided 1281/1301. Independent semantic and leakage review and CI pending.
