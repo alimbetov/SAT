@@ -4212,7 +4212,7 @@
       "source_blob": "2d69f29d46dfb7674e2831cad07bc6da1b515530",
       "skill": "EN-A2-04",
       "type": "multiple_choice",
-      "stem_en": "This year there are ___ students in the class than last year.",
+      "stem_en": "In standard edited English, choose the preferred form: This year there are ___ students in the class than last year.",
       "options_en": [
         "less",
         "fewer",
@@ -4222,9 +4222,9 @@
       "key": "B",
       "answer_en": "fewer",
       "explanation": {
-        "en": "'Students' is countable plural, so 'fewer' compares numbers; 'less' normally compares uncountable amounts.",
-        "ru": "Students — исчисляемое множественное существительное. Fewer сравнивает число учеников; less обычно относится к неисчисляемому количеству.",
-        "kk": "Students — саналатын көпше зат есім. Fewer оқушылар санын салыстырады; less әдетте саналмайтын мөлшерге қатысты."
+        "ru": "Students — исчисляемое множественное число; в нормативном письменном английском предпочтительно fewer. Less встречается в разговорной речи.",
+        "kk": "Students — саналатын көпше түр; нормативті жазба тілде fewer қолайлы. Less ауызекі тілде кездеседі.",
+        "en": "Students is a plural count noun; fewer is preferred in standard edited English. Less occurs informally."
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
@@ -4233,9 +4233,9 @@
         "version": "extra/1",
         "status": "author_reviewed_candidate",
         "concept": {
-          "ru": "Fewer сравнивает число отдельных предметов, less — количество вещества.",
-          "kk": "Fewer жеке заттардың санын, less заттың мөлшерін салыстырады.",
-          "en": "Fewer compares counts; less generally compares mass amounts."
+          "ru": "В нормативном письменном английском fewer предпочтительно для исчисляемых множественных существительных.",
+          "kk": "Нормативті жазба ағылшын тілінде саналатын көпше зат есімдермен fewer қолайлы.",
+          "en": "In standard edited English, fewer is preferred for plural count nouns."
         },
         "hint": {
           "ru": "Students — отдельные люди, которых можно пересчитать.",
@@ -5001,7 +5001,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Continuous описывает действие в процессе в прошлом.",
+          "kk": "Past Continuous өткен шақта жүріп жатқан әрекетті білдіреді.",
+          "en": "Past continuous describes an ongoing past action."
+        },
+        "hint": {
+          "ru": "Первая фраза говорит, что ужин уже готовился.",
+          "kk": "Бірінші сөйлемде кешкі ас әзірленіп жатқаны айтылған.",
+          "en": "The first sentence establishes ongoing dinner preparation."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Первая фраза говорит, что ужин уже готовился.",
+            "kk": "Бірінші сөйлемде кешкі ас әзірленіп жатқаны айтылған.",
+            "en": "The first sentence establishes ongoing dinner preparation."
+          },
+          {
+            "ru": "Звонок — короткое событие, приготовление — фон.",
+            "kk": "Қоңырау — қысқа оқиға, ас әзірлеу — фон.",
+            "en": "The ring is the interruption; cooking is the background."
+          },
+          {
+            "ru": "Past Continuous описывает действие в процессе в прошлом.",
+            "kk": "Past Continuous өткен шақта жүріп жатқан әрекетті білдіреді.",
+            "en": "Past continuous describes an ongoing past action."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Первая фраза говорит, что ужин уже готовился.",
+            "kk": "Бірінші сөйлемде кешкі ас әзірленіп жатқаны айтылған.",
+            "en": "The first sentence establishes ongoing dinner preparation."
+          },
+          {
+            "ru": "Звонок — короткое событие, приготовление — фон.",
+            "kk": "Қоңырау — қысқа оқиға, ас әзірлеу — фон.",
+            "en": "The ring is the interruption; cooking is the background."
+          },
+          {
+            "ru": "I + was + cooking; rang interrupts the action.",
+            "kk": "I + was + cooking; rang interrupts the action.",
+            "en": "I + was + cooking; rang interrupts the action."
+          }
+        ],
+        "check": {
+          "ru": "I + was + cooking; rang interrupts the action.",
+          "kk": "I + was + cooking; rang interrupts the action.",
+          "en": "I + was + cooking; rang interrupts the action."
+        },
+        "trap": {
+          "ru": "Cooked не подчёркивает процесс.",
+          "kk": "Cooked жүріп жатқан әрекетті көрсетпейді.",
+          "en": "Cooked does not mark ongoing background."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: I was already reading. I ___ when he knocked. (read) ",
+            "kk": "Толтыр: I was already reading. I ___ when he knocked. (read)",
+            "en": "Complete: I was already reading. I ___ when he knocked. (read)"
+          },
+          "answer": "was reading",
+          "solution": {
+            "ru": "I + was + reading",
+            "kk": "I + was + reading",
+            "en": "I + was + reading"
+          }
+        },
+        "option_rationales": {
+          "cooked": {
+            "ru": "Cooked не подчёркивает процесс.",
+            "kk": "Cooked жүріп жатқан әрекетті көрсетпейді.",
+            "en": "Cooked does not mark ongoing background."
+          },
+          "was cooking": {
+            "ru": "Was cooking передаёт процесс.",
+            "kk": "Was cooking үдерісті білдіреді.",
+            "en": "Was cooking marks the ongoing action."
+          },
+          "am cooking": {
+            "ru": "Am cooking — настоящее время.",
+            "kk": "Am cooking — осы шақ.",
+            "en": "Am cooking is present."
+          },
+          "have cooked": {
+            "ru": "Have cooked связывает с настоящим.",
+            "kk": "Have cooked осы шақпен байланысты.",
+            "en": "Have cooked links to the present."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-02-Q2",
@@ -5010,7 +5109,7 @@
       "source_blob": "ca7875c45aa1a7c5a003d779a84036154159e610",
       "skill": "EN-B1-02",
       "type": "multiple_choice",
-      "stem_en": "At exactly 7 p.m. yesterday, they ___ football.",
+      "stem_en": "At exactly 7 p.m. yesterday, they were in the middle of a football game. They ___ football.",
       "options_en": [
         "play",
         "played",
@@ -5026,7 +5125,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Continuous показывает действие в конкретный момент прошлого.",
+          "kk": "Past Continuous өткен шақтың белгілі сәтіндегі әрекетті көрсетеді.",
+          "en": "Past continuous depicts an action in progress at a past moment."
+        },
+        "hint": {
+          "ru": "At exactly 7 p.m. yesterday — ориентир времени.",
+          "kk": "At exactly 7 p.m. yesterday — уақыт белгісі.",
+          "en": "At exactly 7 p.m. yesterday sets the past reference."
+        },
+        "progressive_hints": [
+          {
+            "ru": "At exactly 7 p.m. yesterday — ориентир времени.",
+            "kk": "At exactly 7 p.m. yesterday — уақыт белгісі.",
+            "en": "At exactly 7 p.m. yesterday sets the past reference."
+          },
+          {
+            "ru": "Для they форма be в прошлом — were.",
+            "kk": "They үшін be өткен шақта were болады.",
+            "en": "They takes were in the past."
+          },
+          {
+            "ru": "Past Continuous показывает действие в конкретный момент прошлого.",
+            "kk": "Past Continuous өткен шақтың белгілі сәтіндегі әрекетті көрсетеді.",
+            "en": "Past continuous depicts an action in progress at a past moment."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "At exactly 7 p.m. yesterday — ориентир времени.",
+            "kk": "At exactly 7 p.m. yesterday — уақыт белгісі.",
+            "en": "At exactly 7 p.m. yesterday sets the past reference."
+          },
+          {
+            "ru": "Для they форма be в прошлом — were.",
+            "kk": "They үшін be өткен шақта were болады.",
+            "en": "They takes were in the past."
+          },
+          {
+            "ru": "They were playing (ongoing reading of the situation).",
+            "kk": "They were playing (ongoing reading of the situation).",
+            "en": "They were playing (ongoing reading of the situation)."
+          }
+        ],
+        "check": {
+          "ru": "They were playing (ongoing reading of the situation).",
+          "kk": "They were playing (ongoing reading of the situation).",
+          "en": "They were playing (ongoing reading of the situation)."
+        },
+        "trap": {
+          "ru": "Play — настоящее время.",
+          "kk": "Play — осы шақ.",
+          "en": "Play is present."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни, подчёркивая процесс: At 8 yesterday, they ___ dinner. (eat)",
+            "kk": "Үдерісті көрсетіп толтыр: At 8 yesterday, they ___ dinner. (eat)",
+            "en": "Complete to emphasize an ongoing action: At 8 yesterday, they ___ dinner. (eat)"
+          },
+          "answer": "were eating",
+          "solution": {
+            "ru": "They + were + eating",
+            "kk": "They + were + eating",
+            "en": "They + were + eating"
+          }
+        },
+        "option_rationales": {
+          "play": {
+            "ru": "Play — настоящее время.",
+            "kk": "Play — осы шақ.",
+            "en": "Play is present."
+          },
+          "played": {
+            "ru": "Played не подчёркивает уже явно указанный процесс.",
+            "kk": "Played нақты көрсетілген үдерісті білдірмейді.",
+            "en": "Played does not express the explicitly established ongoing action."
+          },
+          "were playing": {
+            "ru": "Were playing подчёркивает процесс.",
+            "kk": "Were playing үдерісті көрсетеді.",
+            "en": "Were playing emphasizes ongoing action."
+          },
+          "have played": {
+            "ru": "Have played не сочетается с указанным завершённым временем.",
+            "kk": "Have played нақты аяқталған уақытпен үйлеспейді.",
+            "en": "Have played conflicts with the finished past time."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B1-02-Q3",
@@ -5051,7 +5248,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Simple передаёт завершённое событие на фоне процесса.",
+          "kk": "Past Simple үдеріс аясындағы аяқталған оқиғаны білдіреді.",
+          "en": "Past simple marks a completed event during a background action."
+        },
+        "hint": {
+          "ru": "While I was walking задаёт фон.",
+          "kk": "While I was walking фонды белгілейді.",
+          "en": "While I was walking sets the background."
+        },
+        "progressive_hints": [
+          {
+            "ru": "While I was walking задаёт фон.",
+            "kk": "While I was walking фонды белгілейді.",
+            "en": "While I was walking sets the background."
+          },
+          {
+            "ru": "Встреча — отдельное событие; meet имеет форму met.",
+            "kk": "Кездесу — жеке оқиға; meet өткен түрі met.",
+            "en": "Meeting is an event; meet has past form met."
+          },
+          {
+            "ru": "Past Simple передаёт завершённое событие на фоне процесса.",
+            "kk": "Past Simple үдеріс аясындағы аяқталған оқиғаны білдіреді.",
+            "en": "Past simple marks a completed event during a background action."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "While I was walking задаёт фон.",
+            "kk": "While I was walking фонды белгілейді.",
+            "en": "While I was walking sets the background."
+          },
+          {
+            "ru": "Встреча — отдельное событие; meet имеет форму met.",
+            "kk": "Кездесу — жеке оқиға; meet өткен түрі met.",
+            "en": "Meeting is an event; meet has past form met."
+          },
+          {
+            "ru": "While I was walking home, I met an old friend.",
+            "kk": "While I was walking home, I met an old friend.",
+            "en": "While I was walking home, I met an old friend."
+          }
+        ],
+        "check": {
+          "ru": "While I was walking home, I met an old friend.",
+          "kk": "While I was walking home, I met an old friend.",
+          "en": "While I was walking home, I met an old friend."
+        },
+        "trap": {
+          "ru": "Meet — настоящее или базовая форма.",
+          "kk": "Meet — осы шақ не бастапқы түр.",
+          "en": "Meet is present/base."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: While I was walking, I suddenly ___ my keys. (find)",
+            "kk": "Толтыр: While I was walking, I suddenly ___ my keys. (find)",
+            "en": "Complete: While I was walking, I suddenly ___ my keys. (find)"
+          },
+          "answer": "found",
+          "solution": {
+            "ru": "find → found",
+            "kk": "find → found",
+            "en": "find → found"
+          }
+        },
+        "option_rationales": {
+          "meet": {
+            "ru": "Meet — настоящее или базовая форма.",
+            "kk": "Meet — осы шақ не бастапқы түр.",
+            "en": "Meet is present/base."
+          },
+          "met": {
+            "ru": "Met — завершённое событие.",
+            "kk": "Met — аяқталған оқиға.",
+            "en": "Met marks the completed event."
+          },
+          "was meeting": {
+            "ru": "Was meeting означает процесс, а не обычную случайную встречу.",
+            "kk": "Was meeting үдерісті білдіреді, кездейсоқ кездесу емес.",
+            "en": "Was meeting suggests a process, not the usual chance encounter."
+          },
+          "have met": {
+            "ru": "Have met не соответствует завершённой прошлой ситуации.",
+            "kk": "Have met аяқталған өткен жағдайға сай емес.",
+            "en": "Have met does not fit the finished past context."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-02-Q4",
@@ -5076,7 +5372,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для фонового действия Past Continuous требует was/were + -ing.",
+          "kk": "Фондық әрекетке Past Continuous was/were + -ing қажет.",
+          "en": "Past continuous requires was/were + -ing."
+        },
+        "hint": {
+          "ru": "Сопоставь подлежащее she с формой was.",
+          "kk": "She бастауышын was түрімен сәйкестендір.",
+          "en": "Match she with was."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сопоставь подлежащее she с формой was.",
+            "kk": "She бастауышын was түрімен сәйкестендір.",
+            "en": "Match she with was."
+          },
+          {
+            "ru": "Rang — Past Simple; sleeping требует вспомогательного be.",
+            "kk": "Rang — Past Simple; sleeping үшін be қажет.",
+            "en": "Rang is past simple; sleeping needs auxiliary be."
+          },
+          {
+            "ru": "Для фонового действия Past Continuous требует was/were + -ing.",
+            "kk": "Фондық әрекетке Past Continuous was/were + -ing қажет.",
+            "en": "Past continuous requires was/were + -ing."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сопоставь подлежащее she с формой was.",
+            "kk": "She бастауышын was түрімен сәйкестендір.",
+            "en": "Match she with was."
+          },
+          {
+            "ru": "Rang — Past Simple; sleeping требует вспомогательного be.",
+            "kk": "Rang — Past Simple; sleeping үшін be қажет.",
+            "en": "Rang is past simple; sleeping needs auxiliary be."
+          },
+          {
+            "ru": "When the phone rang, she was sleeping.",
+            "kk": "When the phone rang, she was sleeping.",
+            "en": "When the phone rang, she was sleeping."
+          }
+        ],
+        "check": {
+          "ru": "When the phone rang, she was sleeping.",
+          "kk": "When the phone rang, she was sleeping.",
+          "en": "When the phone rang, she was sleeping."
+        },
+        "trap": {
+          "ru": "She sleeping не имеет личного глагола.",
+          "kk": "She sleeping жеке баяндауышсыз.",
+          "en": "She sleeping lacks a finite verb."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: When I arrived, he ___ sleeping. (was / were)",
+            "kk": "Толтыр: When I arrived, he ___ sleeping. (was / were)",
+            "en": "Complete: When I arrived, he ___ sleeping. (was / were)"
+          },
+          "answer": "was",
+          "solution": {
+            "ru": "he + was",
+            "kk": "he + was",
+            "en": "he + was"
+          }
+        },
+        "option_rationales": {
+          "When the phone rang, she was sleeping.": {
+            "ru": "Обе части грамматически согласованы.",
+            "kk": "Екі бөлік те грамматикалық үйлеседі.",
+            "en": "Both clauses are well formed."
+          },
+          "When the phone was ringing, she sleeping.": {
+            "ru": "She sleeping не имеет личного глагола.",
+            "kk": "She sleeping жеке баяндауышсыз.",
+            "en": "She sleeping lacks a finite verb."
+          },
+          "When the phone rang, she were sleeping.": {
+            "ru": "She were нарушает согласование в этом контексте.",
+            "kk": "She were бұл контексте қиыспайды.",
+            "en": "She were has incorrect agreement here."
+          },
+          "When the phone rang, she has slept.": {
+            "ru": "Has slept не соответствует прошлому фону.",
+            "kk": "Has slept өткен фонға сай емес.",
+            "en": "Has slept does not fit the past background."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-02-Q5",
@@ -5101,7 +5496,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Continuous обозначает незавершённое действие в момент другого события.",
+          "kk": "Past Continuous басқа оқиға сәтіндегі аяқталмаған әрекетті білдіреді.",
+          "en": "Past continuous marks an unfinished action at another past event."
+        },
+        "hint": {
+          "ru": "Still in the middle of it прямо указывает на процесс.",
+          "kk": "Still in the middle of it үдерісті тікелей көрсетеді.",
+          "en": "Still in the middle of it explicitly marks ongoing action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Still in the middle of it прямо указывает на процесс.",
+            "kk": "Still in the middle of it үдерісті тікелей көрсетеді.",
+            "en": "Still in the middle of it explicitly marks ongoing action."
+          },
+          {
+            "ru": "We требует were; study → studying.",
+            "kk": "We үшін were; study → studying.",
+            "en": "We takes were; study becomes studying."
+          },
+          {
+            "ru": "Past Continuous обозначает незавершённое действие в момент другого события.",
+            "kk": "Past Continuous басқа оқиға сәтіндегі аяқталмаған әрекетті білдіреді.",
+            "en": "Past continuous marks an unfinished action at another past event."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Still in the middle of it прямо указывает на процесс.",
+            "kk": "Still in the middle of it үдерісті тікелей көрсетеді.",
+            "en": "Still in the middle of it explicitly marks ongoing action."
+          },
+          {
+            "ru": "We требует were; study → studying.",
+            "kk": "We үшін were; study → studying.",
+            "en": "We takes were; study becomes studying."
+          },
+          {
+            "ru": "The lights went out while we were studying.",
+            "kk": "The lights went out while we were studying.",
+            "en": "The lights went out while we were studying."
+          }
+        ],
+        "check": {
+          "ru": "The lights went out while we were studying.",
+          "kk": "The lights went out while we were studying.",
+          "en": "The lights went out while we were studying."
+        },
+        "trap": {
+          "ru": "Study не передаёт прошлый процесс.",
+          "kk": "Study өткен үдерісті білдірмейді.",
+          "en": "Study does not express past progress."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: We were still in the middle of dinner when the bell rang. We ___ dinner. (have)",
+            "kk": "Толтыр: We were still in the middle of dinner when the bell rang. We ___ dinner. (have)",
+            "en": "Complete: We were still in the middle of dinner when the bell rang. We ___ dinner. (have)"
+          },
+          "answer": "were having",
+          "solution": {
+            "ru": "we + were + having",
+            "kk": "we + were + having",
+            "en": "we + were + having"
+          }
+        },
+        "option_rationales": {
+          "study": {
+            "ru": "Study не передаёт прошлый процесс.",
+            "kk": "Study өткен үдерісті білдірмейді.",
+            "en": "Study does not express past progress."
+          },
+          "were studying": {
+            "ru": "Were studying соответствует контексту.",
+            "kk": "Were studying контекске сай.",
+            "en": "Were studying fits the context."
+          },
+          "studied yesterday": {
+            "ru": "Studied yesterday не передаёт незавершённый фон.",
+            "kk": "Studied yesterday аяқталмаған фонды бермейді.",
+            "en": "Studied yesterday does not mark ongoing background."
+          },
+          "have studied": {
+            "ru": "Have studied — Present Perfect.",
+            "kk": "Have studied — Present Perfect.",
+            "en": "Have studied is present perfect."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-03-Q1",
@@ -5110,7 +5604,7 @@
       "source_blob": "ca7875c45aa1a7c5a003d779a84036154159e610",
       "skill": "EN-B1-03",
       "type": "multiple_choice",
-      "stem_en": "If it rains tomorrow, we ___ the picnic indoors.",
+      "stem_en": "Choose the standard first-conditional prediction, not a habitual or scheduled action: If it rains tomorrow, we ___ the picnic indoors.",
       "options_en": [
         "move",
         "moved",
@@ -5126,7 +5620,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "First Conditional связывает реальное условие и будущий результат.",
+          "kk": "First Conditional нақты шарт пен болашақ нәтижені байланыстырады.",
+          "en": "First conditional links a real possibility to a future result."
+        },
+        "hint": {
+          "ru": "If it rains tomorrow задаёт возможное будущее условие.",
+          "kk": "If it rains tomorrow ықтимал болашақ шартты көрсетеді.",
+          "en": "If it rains tomorrow establishes a future possibility."
+        },
+        "progressive_hints": [
+          {
+            "ru": "If it rains tomorrow задаёт возможное будущее условие.",
+            "kk": "If it rains tomorrow ықтимал болашақ шартты көрсетеді.",
+            "en": "If it rains tomorrow establishes a future possibility."
+          },
+          {
+            "ru": "В обычном прогнозе результат строится will + base verb.",
+            "kk": "Қалыпты болжамда нәтиже will + бастапқы етістік арқылы жасалады.",
+            "en": "An ordinary prediction uses will + base verb."
+          },
+          {
+            "ru": "First Conditional связывает реальное условие и будущий результат.",
+            "kk": "First Conditional нақты шарт пен болашақ нәтижені байланыстырады.",
+            "en": "First conditional links a real possibility to a future result."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "If it rains tomorrow задаёт возможное будущее условие.",
+            "kk": "If it rains tomorrow ықтимал болашақ шартты көрсетеді.",
+            "en": "If it rains tomorrow establishes a future possibility."
+          },
+          {
+            "ru": "В обычном прогнозе результат строится will + base verb.",
+            "kk": "Қалыпты болжамда нәтиже will + бастапқы етістік арқылы жасалады.",
+            "en": "An ordinary prediction uses will + base verb."
+          },
+          {
+            "ru": "If it rains tomorrow, we will move the picnic indoors.",
+            "kk": "If it rains tomorrow, we will move the picnic indoors.",
+            "en": "If it rains tomorrow, we will move the picnic indoors."
+          }
+        ],
+        "check": {
+          "ru": "If it rains tomorrow, we will move the picnic indoors.",
+          "kk": "If it rains tomorrow, we will move the picnic indoors.",
+          "en": "If it rains tomorrow, we will move the picnic indoors."
+        },
+        "trap": {
+          "ru": "Move может выражать расписание; для однозначности нужен явный прогноз.",
+          "kk": "Move жоспарды білдіруі мүмкін; нақты болжам қажет.",
+          "en": "Move could describe a scheduled policy; specify a prediction."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни прогноз: If it snows tomorrow, we ___ home. (will stay / stayed)",
+            "kk": "Болжамды толтыр: If it snows tomorrow, we ___ home. (will stay / stayed)",
+            "en": "Complete the prediction: If it snows tomorrow, we ___ home. (will stay / stayed)"
+          },
+          "answer": "will stay",
+          "solution": {
+            "ru": "will + stay",
+            "kk": "will + stay",
+            "en": "will + stay"
+          }
+        },
+        "option_rationales": {
+          "move": {
+            "ru": "Move могло бы описывать правило или расписание, но условие требует обычного прогноза.",
+            "kk": "Move ереже не кестені білдіруі мүмкін, бірақ шарт қалыпты болжамды сұрайды.",
+            "en": "Move could express a rule or schedule, but the stem requests an ordinary prediction."
+          },
+          "moved": {
+            "ru": "Moved — прошедшая форма.",
+            "kk": "Moved — өткен шақ.",
+            "en": "Moved is past."
+          },
+          "will move": {
+            "ru": "Will move — обычный будущий результат.",
+            "kk": "Will move — қалыпты болашақ нәтиже.",
+            "en": "Will move is the ordinary future result."
+          },
+          "would moved": {
+            "ru": "Would moved неверно: после would нужна начальная форма.",
+            "kk": "Would moved қате: would-тан кейін бастапқы түр қажет.",
+            "en": "Would moved is ungrammatical."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B1-03-Q2",
@@ -5151,7 +5743,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Second Conditional описывает воображаемое настоящее или будущее.",
+          "kk": "Second Conditional ойша елестетілген қазіргі не болашақ жағдайды сипаттайды.",
+          "en": "Second conditional describes an imagined present or future."
+        },
+        "hint": {
+          "ru": "If I had more free time здесь — гипотеза.",
+          "kk": "If I had more free time мұнда болжалды жағдай.",
+          "en": "If I had more free time is hypothetical here."
+        },
+        "progressive_hints": [
+          {
+            "ru": "If I had more free time здесь — гипотеза.",
+            "kk": "If I had more free time мұнда болжалды жағдай.",
+            "en": "If I had more free time is hypothetical here."
+          },
+          {
+            "ru": "Результат: would + начальная форма.",
+            "kk": "Нәтиже: would + бастапқы түр.",
+            "en": "Result: would + base verb."
+          },
+          {
+            "ru": "Second Conditional описывает воображаемое настоящее или будущее.",
+            "kk": "Second Conditional ойша елестетілген қазіргі не болашақ жағдайды сипаттайды.",
+            "en": "Second conditional describes an imagined present or future."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "If I had more free time здесь — гипотеза.",
+            "kk": "If I had more free time мұнда болжалды жағдай.",
+            "en": "If I had more free time is hypothetical here."
+          },
+          {
+            "ru": "Результат: would + начальная форма.",
+            "kk": "Нәтиже: would + бастапқы түр.",
+            "en": "Result: would + base verb."
+          },
+          {
+            "ru": "If I had more free time, I would learn another language.",
+            "kk": "If I had more free time, I would learn another language.",
+            "en": "If I had more free time, I would learn another language."
+          }
+        ],
+        "check": {
+          "ru": "If I had more free time, I would learn another language.",
+          "kk": "If I had more free time, I would learn another language.",
+          "en": "If I had more free time, I would learn another language."
+        },
+        "trap": {
+          "ru": "Will learn обычно относится к реальному будущему условию.",
+          "kk": "Will learn әдетте нақты болашақ шартқа қатысты.",
+          "en": "Will learn normally fits a real future condition."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: If I had a bike, I ___ to school. (ride)",
+            "kk": "Толтыр: If I had a bike, I ___ to school. (ride)",
+            "en": "Complete: If I had a bike, I ___ to school. (ride)"
+          },
+          "answer": "would ride",
+          "solution": {
+            "ru": "would + ride",
+            "kk": "would + ride",
+            "en": "would + ride"
+          }
+        },
+        "option_rationales": {
+          "will learn": {
+            "ru": "Will learn обычно относится к реальному будущему условию.",
+            "kk": "Will learn әдетте нақты болашақ шартқа қатысты.",
+            "en": "Will learn normally fits a real future condition."
+          },
+          "would learn": {
+            "ru": "Would learn соответствует гипотезе.",
+            "kk": "Would learn болжалды жағдайға сай.",
+            "en": "Would learn fits the hypothetical condition."
+          },
+          "learned": {
+            "ru": "Learned не маркирует гипотетический результат.",
+            "kk": "Learned болжалды нәтижені белгілемейді.",
+            "en": "Learned does not mark a hypothetical result."
+          },
+          "have learned": {
+            "ru": "Have learned — Present Perfect.",
+            "kk": "Have learned — Present Perfect.",
+            "en": "Have learned is present perfect."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-03-Q3",
@@ -5176,7 +5867,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Unless означает if not.",
+          "kk": "Unless if not мағынасын білдіреді.",
+          "en": "Unless means if not."
+        },
+        "hint": {
+          "ru": "Перефразируй условие: if you do not study.",
+          "kk": "Шартты басқаша айт: if you do not study.",
+          "en": "Paraphrase: if you do not study."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Перефразируй условие: if you do not study.",
+            "kk": "Шартты басқаша айт: if you do not study.",
+            "en": "Paraphrase: if you do not study."
+          },
+          {
+            "ru": "Обычный будущий результат — will + verb.",
+            "kk": "Қалыпты болашақ нәтиже — will + етістік.",
+            "en": "Ordinary future result: will + verb."
+          },
+          {
+            "ru": "Unless означает if not.",
+            "kk": "Unless if not мағынасын білдіреді.",
+            "en": "Unless means if not."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Перефразируй условие: if you do not study.",
+            "kk": "Шартты басқаша айт: if you do not study.",
+            "en": "Paraphrase: if you do not study."
+          },
+          {
+            "ru": "Обычный будущий результат — will + verb.",
+            "kk": "Қалыпты болашақ нәтиже — will + етістік.",
+            "en": "Ordinary future result: will + verb."
+          },
+          {
+            "ru": "Unless you study, you will fail the test.",
+            "kk": "Unless you study, you will fail the test.",
+            "en": "Unless you study, you will fail the test."
+          }
+        ],
+        "check": {
+          "ru": "Unless you study, you will fail the test.",
+          "kk": "Unless you study, you will fail the test.",
+          "en": "Unless you study, you will fail the test."
+        },
+        "trap": {
+          "ru": "Yesterday не подходит будущему предупреждению.",
+          "kk": "Yesterday болашақ ескертуге сай емес.",
+          "en": "Yesterday conflicts with the future warning."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: Unless we hurry, we ___ the bus. (will miss / missed)",
+            "kk": "Толтыр: Unless we hurry, we ___ the bus. (will miss / missed)",
+            "en": "Complete: Unless we hurry, we ___ the bus. (will miss / missed)"
+          },
+          "answer": "will miss",
+          "solution": {
+            "ru": "Unless = if not; will miss",
+            "kk": "Unless = if not; will miss",
+            "en": "Unless = if not; will miss"
+          }
+        },
+        "option_rationales": {
+          "would fail yesterday": {
+            "ru": "Yesterday не подходит будущему предупреждению.",
+            "kk": "Yesterday болашақ ескертуге сай емес.",
+            "en": "Yesterday conflicts with the future warning."
+          },
+          "will fail": {
+            "ru": "Will fail — будущий результат.",
+            "kk": "Will fail — болашақ нәтиже.",
+            "en": "Will fail expresses the future result."
+          },
+          "failed yesterday": {
+            "ru": "Failed yesterday — прошедшее событие.",
+            "kk": "Failed yesterday — өткен оқиға.",
+            "en": "Failed yesterday is a past event."
+          },
+          "failing": {
+            "ru": "Failing не личное сказуемое.",
+            "kk": "Failing жеке баяндауыш емес.",
+            "en": "Failing alone is not finite."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-03-Q4",
@@ -5201,7 +5991,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "If I were you — устойчивая форма гипотетического совета.",
+          "kk": "If I were you — болжалды кеңестің тұрақты түрі.",
+          "en": "If I were you is a conventional hypothetical advice form."
+        },
+        "hint": {
+          "ru": "Говорящий не является собеседником буквально.",
+          "kk": "Сөйлеуші шын мәнінде тыңдаушы емес.",
+          "en": "The speaker is not literally the listener."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Говорящий не является собеседником буквально.",
+            "kk": "Сөйлеуші шын мәнінде тыңдаушы емес.",
+            "en": "The speaker is not literally the listener."
+          },
+          {
+            "ru": "Were маркирует нереальное условие; would — результат.",
+            "kk": "Were нақты емес шартты, would нәтижені білдіреді.",
+            "en": "Were marks an unreal condition; would marks the result."
+          },
+          {
+            "ru": "If I were you — устойчивая форма гипотетического совета.",
+            "kk": "If I were you — болжалды кеңестің тұрақты түрі.",
+            "en": "If I were you is a conventional hypothetical advice form."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Говорящий не является собеседником буквально.",
+            "kk": "Сөйлеуші шын мәнінде тыңдаушы емес.",
+            "en": "The speaker is not literally the listener."
+          },
+          {
+            "ru": "Were маркирует нереальное условие; would — результат.",
+            "kk": "Were нақты емес шартты, would нәтижені білдіреді.",
+            "en": "Were marks an unreal condition; would marks the result."
+          },
+          {
+            "ru": "If I were you, I would check the instructions twice.",
+            "kk": "If I were you, I would check the instructions twice.",
+            "en": "If I were you, I would check the instructions twice."
+          }
+        ],
+        "check": {
+          "ru": "If I were you, I would check the instructions twice.",
+          "kk": "If I were you, I would check the instructions twice.",
+          "en": "If I were you, I would check the instructions twice."
+        },
+        "trap": {
+          "ru": "Am выражает реальное настоящее.",
+          "kk": "Am нақты осы шақты білдіреді.",
+          "en": "Am expresses actual present."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: If I ___ you, I would ask a teacher. (am / were)",
+            "kk": "Толтыр: If I ___ you, I would ask a teacher. (am / were)",
+            "en": "Complete: If I ___ you, I would ask a teacher. (am / were)"
+          },
+          "answer": "were",
+          "solution": {
+            "ru": "If I were you",
+            "kk": "If I were you",
+            "en": "If I were you"
+          }
+        },
+        "option_rationales": {
+          "am": {
+            "ru": "Am выражает реальное настоящее.",
+            "kk": "Am нақты осы шақты білдіреді.",
+            "en": "Am expresses actual present."
+          },
+          "was being": {
+            "ru": "Was being означает временное поведение.",
+            "kk": "Was being уақытша мінезді білдіреді.",
+            "en": "Was being expresses temporary behavior."
+          },
+          "were": {
+            "ru": "Were — нормативная форма совета.",
+            "kk": "Were — кеңестің нормативті түрі.",
+            "en": "Were is conventional in this advice pattern."
+          },
+          "will be": {
+            "ru": "Will be не выражает нереальное условие.",
+            "kk": "Will be нақты емес шартты білдірмейді.",
+            "en": "Will be does not mark the unreal condition."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-03-Q5",
@@ -5226,7 +6115,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В First Conditional придаточное if обычно в Present Simple.",
+          "kk": "First Conditional-де if бөлігі әдетте Present Simple-де болады.",
+          "en": "The first conditional normally uses present simple in the if-clause."
+        },
+        "hint": {
+          "ru": "She — третье лицо единственного числа.",
+          "kk": "She — үшінші жақ жекеше.",
+          "en": "She is third-person singular."
+        },
+        "progressive_hints": [
+          {
+            "ru": "She — третье лицо единственного числа.",
+            "kk": "She — үшінші жақ жекеше.",
+            "en": "She is third-person singular."
+          },
+          {
+            "ru": "Practice получает -s; will уже находится в главной части.",
+            "kk": "Practice -s жалғауын алады; will негізгі бөлікте тұр.",
+            "en": "Practice takes -s; will is in the result clause."
+          },
+          {
+            "ru": "В First Conditional придаточное if обычно в Present Simple.",
+            "kk": "First Conditional-де if бөлігі әдетте Present Simple-де болады.",
+            "en": "The first conditional normally uses present simple in the if-clause."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "She — третье лицо единственного числа.",
+            "kk": "She — үшінші жақ жекеше.",
+            "en": "She is third-person singular."
+          },
+          {
+            "ru": "Practice получает -s; will уже находится в главной части.",
+            "kk": "Practice -s жалғауын алады; will негізгі бөлікте тұр.",
+            "en": "Practice takes -s; will is in the result clause."
+          },
+          {
+            "ru": "If she practices regularly, she will improve her vocabulary.",
+            "kk": "If she practices regularly, she will improve her vocabulary.",
+            "en": "If she practices regularly, she will improve her vocabulary."
+          }
+        ],
+        "check": {
+          "ru": "If she practices regularly, she will improve her vocabulary.",
+          "kk": "If she practices regularly, she will improve her vocabulary.",
+          "en": "If she practices regularly, she will improve her vocabulary."
+        },
+        "trap": {
+          "ru": "Practice без -s не согласуется с she.",
+          "kk": "Practice -s жалғауынсыз she-мен қиыспайды.",
+          "en": "Practice lacks singular agreement."
+        },
+        "alternative": {
+          "ru": "Сначала определи смысл и время, затем подставь форму и прочитай предложение целиком.",
+          "kk": "Алдымен мағына мен уақытты анықта, кейін түрін қойып сөйлемді толық оқы.",
+          "en": "Identify meaning and time first, then substitute the form and read the whole sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: If he ___ daily, he will improve. (train)",
+            "kk": "Толтыр: If he ___ daily, he will improve. (train)",
+            "en": "Complete: If he ___ daily, he will improve. (train)"
+          },
+          "answer": "trains",
+          "solution": {
+            "ru": "he + trains",
+            "kk": "he + trains",
+            "en": "he + trains"
+          }
+        },
+        "option_rationales": {
+          "practice": {
+            "ru": "Practice без -s не согласуется с she.",
+            "kk": "Practice -s жалғауынсыз she-мен қиыспайды.",
+            "en": "Practice lacks singular agreement."
+          },
+          "practices": {
+            "ru": "Practices согласуется с she.",
+            "kk": "Practices she-мен қиысады.",
+            "en": "Practices agrees with she."
+          },
+          "will practice": {
+            "ru": "Will practice не обычная форма реального if-условия.",
+            "kk": "Will practice нақты if шартының қалыпты түрі емес.",
+            "en": "Will practice is not the ordinary real if-clause form."
+          },
+          "practiced": {
+            "ru": "Practiced обычно сочетается с would в гипотезе.",
+            "kk": "Practiced болжалды жағдайда would-пен үйлеседі.",
+            "en": "Practiced normally pairs with would in a hypothetical condition."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-04-Q1",
@@ -5251,7 +6239,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Относительное who указывает на человека и может быть подлежащим.",
+          "kk": "Who адамды көрсетеді және бастауыш бола алады.",
+          "en": "Relative who refers to a person and can be the subject."
+        },
+        "hint": {
+          "ru": "Teacher — человек; после пропуска сразу helped.",
+          "kk": "Teacher — адам; бос орыннан кейін helped тұр.",
+          "en": "Teacher is a person; helped follows the blank."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Teacher — человек; после пропуска сразу helped.",
+            "kk": "Teacher — адам; бос орыннан кейін helped тұр.",
+            "en": "Teacher is a person; helped follows the blank."
+          },
+          {
+            "ru": "Нужен подлежащий относительный союз, а не указание места или принадлежности.",
+            "kk": "Мекен не тәуелдік емес, бастауыш қызметіндегі қатыстық есімдік керек.",
+            "en": "Use a subject relative pronoun, not place or possession."
+          },
+          {
+            "ru": "Относительное who указывает на человека и может быть подлежащим.",
+            "kk": "Who адамды көрсетеді және бастауыш бола алады.",
+            "en": "Relative who refers to a person and can be the subject."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Teacher — человек; после пропуска сразу helped.",
+            "kk": "Teacher — адам; бос орыннан кейін helped тұр.",
+            "en": "Teacher is a person; helped follows the blank."
+          },
+          {
+            "ru": "Нужен подлежащий относительный союз, а не указание места или принадлежности.",
+            "kk": "Мекен не тәуелдік емес, бастауыш қызметіндегі қатыстық есімдік керек.",
+            "en": "Use a subject relative pronoun, not place or possession."
+          },
+          {
+            "ru": "The teacher who helped us yesterday is very patient.",
+            "kk": "The teacher who helped us yesterday is very patient.",
+            "en": "The teacher who helped us yesterday is very patient."
+          }
+        ],
+        "check": {
+          "ru": "The teacher who helped us yesterday is very patient.",
+          "kk": "The teacher who helped us yesterday is very patient.",
+          "en": "The teacher who helped us yesterday is very patient."
+        },
+        "trap": {
+          "ru": "Which обычно относится к предмету.",
+          "kk": "Which әдетте затқа қатысты.",
+          "en": "Which normally refers to things."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The nurse ___ helped me was kind. (who / which)",
+            "kk": "The nurse ___ helped me was kind. (who / which)",
+            "en": "The nurse ___ helped me was kind. (who / which)"
+          },
+          "answer": "who",
+          "solution": {
+            "ru": "who = the nurse",
+            "kk": "who = the nurse",
+            "en": "who = the nurse"
+          }
+        },
+        "option_rationales": {
+          "which": {
+            "ru": "Which обычно относится к предмету.",
+            "kk": "Which әдетте затқа қатысты.",
+            "en": "Which normally refers to things."
+          },
+          "who": {
+            "ru": "Who относится к человеку.",
+            "kk": "Who адамға қатысты.",
+            "en": "Who refers to a person."
+          },
+          "where": {
+            "ru": "Where относится к месту.",
+            "kk": "Where мекенге қатысты.",
+            "en": "Where refers to place."
+          },
+          "whose": {
+            "ru": "Whose выражает принадлежность.",
+            "kk": "Whose тәуелділікті білдіреді.",
+            "en": "Whose expresses possession."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-04-Q2",
@@ -5276,7 +6363,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Which вводит определительное придаточное о предмете.",
+          "kk": "Which зат туралы анықтауыш бағыныңқыны енгізеді.",
+          "en": "Which introduces a relative clause about a thing."
+        },
+        "hint": {
+          "ru": "Book — предмет, не человек.",
+          "kk": "Book — зат, адам емес.",
+          "en": "Book is a thing, not a person."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Book — предмет, не человек.",
+            "kk": "Book — зат, адам емес.",
+            "en": "Book is a thing, not a person."
+          },
+          {
+            "ru": "В I borrowed отсутствует дополнение — книгу заменяет относительное местоимение.",
+            "kk": "I borrowed бөлігінде толықтауыш жоқ — кітапты қатыстық есімдік алмастырады.",
+            "en": "I borrowed lacks an object; the relative pronoun supplies it."
+          },
+          {
+            "ru": "Which вводит определительное придаточное о предмете.",
+            "kk": "Which зат туралы анықтауыш бағыныңқыны енгізеді.",
+            "en": "Which introduces a relative clause about a thing."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Book — предмет, не человек.",
+            "kk": "Book — зат, адам емес.",
+            "en": "Book is a thing, not a person."
+          },
+          {
+            "ru": "В I borrowed отсутствует дополнение — книгу заменяет относительное местоимение.",
+            "kk": "I borrowed бөлігінде толықтауыш жоқ — кітапты қатыстық есімдік алмастырады.",
+            "en": "I borrowed lacks an object; the relative pronoun supplies it."
+          },
+          {
+            "ru": "This is the book which I borrowed from the library.",
+            "kk": "This is the book which I borrowed from the library.",
+            "en": "This is the book which I borrowed from the library."
+          }
+        ],
+        "check": {
+          "ru": "This is the book which I borrowed from the library.",
+          "kk": "This is the book which I borrowed from the library.",
+          "en": "This is the book which I borrowed from the library."
+        },
+        "trap": {
+          "ru": "Where требует связи с местом, а не дополнения borrowed.",
+          "kk": "Where мекенді білдіреді, borrowed толықтауышын емес.",
+          "en": "Where indicates location, not the object of borrowed."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "This is the pen ___ I lost. (which / who)",
+            "kk": "This is the pen ___ I lost. (which / who)",
+            "en": "This is the pen ___ I lost. (which / who)"
+          },
+          "answer": "which",
+          "solution": {
+            "ru": "which = the pen",
+            "kk": "which = the pen",
+            "en": "which = the pen"
+          }
+        },
+        "option_rationales": {
+          "where": {
+            "ru": "Where требует связи с местом, а не дополнения borrowed.",
+            "kk": "Where мекенді білдіреді, borrowed толықтауышын емес.",
+            "en": "Where indicates location, not the object of borrowed."
+          },
+          "whose": {
+            "ru": "Whose требует существительного принадлежности.",
+            "kk": "Whose тәуелді зат есімді қажет етеді.",
+            "en": "Whose requires a possessed noun."
+          },
+          "which": {
+            "ru": "Which заменяет book.",
+            "kk": "Which book сөзін алмастырады.",
+            "en": "Which stands for book."
+          },
+          "who": {
+            "ru": "Who относится к людям.",
+            "kk": "Who адамдарға қатысты.",
+            "en": "Who refers to people."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-04-Q3",
@@ -5301,7 +6487,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Simple Passive: was/were + past participle.",
+          "kk": "Past Simple Passive: was/were + past participle.",
+          "en": "Past simple passive: was/were + past participle."
+        },
+        "hint": {
+          "ru": "Мост — объект строительства, 2010 — прошедшее время.",
+          "kk": "Көпір — құрылыс нысаны, 2010 — өткен шақ.",
+          "en": "The bridge receives the action; 2010 is past."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Мост — объект строительства, 2010 — прошедшее время.",
+            "kk": "Көпір — құрылыс нысаны, 2010 — өткен шақ.",
+            "en": "The bridge receives the action; 2010 is past."
+          },
+          {
+            "ru": "Единственное число bridge требует was; причастие build — built.",
+            "kk": "Bridge жекеше, was керек; build есімшесі built.",
+            "en": "Singular bridge takes was; build has participle built."
+          },
+          {
+            "ru": "Past Simple Passive: was/were + past participle.",
+            "kk": "Past Simple Passive: was/were + past participle.",
+            "en": "Past simple passive: was/were + past participle."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Мост — объект строительства, 2010 — прошедшее время.",
+            "kk": "Көпір — құрылыс нысаны, 2010 — өткен шақ.",
+            "en": "The bridge receives the action; 2010 is past."
+          },
+          {
+            "ru": "Единственное число bridge требует was; причастие build — built.",
+            "kk": "Bridge жекеше, was керек; build есімшесі built.",
+            "en": "Singular bridge takes was; build has participle built."
+          },
+          {
+            "ru": "The bridge was built in 2010.",
+            "kk": "The bridge was built in 2010.",
+            "en": "The bridge was built in 2010."
+          }
+        ],
+        "check": {
+          "ru": "The bridge was built in 2010.",
+          "kk": "The bridge was built in 2010.",
+          "en": "The bridge was built in 2010."
+        },
+        "trap": {
+          "ru": "Built без be не образует пассив.",
+          "kk": "Built be-сіз ырықсыз етіс құрмайды.",
+          "en": "Built alone does not form the passive."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The school ___ built in 2005. (was / were)",
+            "kk": "The school ___ built in 2005. (was / were)",
+            "en": "The school ___ built in 2005. (was / were)"
+          },
+          "answer": "was",
+          "solution": {
+            "ru": "school + was + built",
+            "kk": "school + was + built",
+            "en": "school + was + built"
+          }
+        },
+        "option_rationales": {
+          "built": {
+            "ru": "Built без be не образует пассив.",
+            "kk": "Built be-сіз ырықсыз етіс құрмайды.",
+            "en": "Built alone does not form the passive."
+          },
+          "was built": {
+            "ru": "Was built соответствует времени и залогу.",
+            "kk": "Was built шақ пен етіске сай.",
+            "en": "Was built fits tense and voice."
+          },
+          "is build": {
+            "ru": "Is build неверно по времени и форме.",
+            "kk": "Is build шақ пен түр бойынша қате.",
+            "en": "Is build is wrong in tense and form."
+          },
+          "has build": {
+            "ru": "Has build не является корректным perfect.",
+            "kk": "Has build дұрыс perfect түрі емес.",
+            "en": "Has build is not a valid perfect."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-04-Q4",
@@ -5326,7 +6611,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Simple Passive: am/is/are + причастие.",
+          "kk": "Present Simple Passive: am/is/are + есімше.",
+          "en": "Present simple passive: am/is/are + past participle."
+        },
+        "hint": {
+          "ru": "English — язык, на котором говорят; он не выполняет действие.",
+          "kk": "English — сөйлейтін тіл; өзі әрекет етпейді.",
+          "en": "English is the language spoken, not the agent."
+        },
+        "progressive_hints": [
+          {
+            "ru": "English — язык, на котором говорят; он не выполняет действие.",
+            "kk": "English — сөйлейтін тіл; өзі әрекет етпейді.",
+            "en": "English is the language spoken, not the agent."
+          },
+          {
+            "ru": "English грамматически единственное число; speak → spoken.",
+            "kk": "English грамматикалық жекеше; speak → spoken.",
+            "en": "English is singular; speak becomes spoken."
+          },
+          {
+            "ru": "Present Simple Passive: am/is/are + причастие.",
+            "kk": "Present Simple Passive: am/is/are + есімше.",
+            "en": "Present simple passive: am/is/are + past participle."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "English — язык, на котором говорят; он не выполняет действие.",
+            "kk": "English — сөйлейтін тіл; өзі әрекет етпейді.",
+            "en": "English is the language spoken, not the agent."
+          },
+          {
+            "ru": "English грамматически единственное число; speak → spoken.",
+            "kk": "English грамматикалық жекеше; speak → spoken.",
+            "en": "English is singular; speak becomes spoken."
+          },
+          {
+            "ru": "English is spoken in many countries.",
+            "kk": "English is spoken in many countries.",
+            "en": "English is spoken in many countries."
+          }
+        ],
+        "check": {
+          "ru": "English is spoken in many countries.",
+          "kk": "English is spoken in many countries.",
+          "en": "English is spoken in many countries."
+        },
+        "trap": {
+          "ru": "Speaks делает язык исполнителем действия.",
+          "kk": "Speaks тілді әрекет иесі етеді.",
+          "en": "Speaks makes the language the agent."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Spanish ___ spoken in several countries. (is / are)",
+            "kk": "Spanish ___ spoken in several countries. (is / are)",
+            "en": "Spanish ___ spoken in several countries. (is / are)"
+          },
+          "answer": "is",
+          "solution": {
+            "ru": "Spanish + is + spoken",
+            "kk": "Spanish + is + spoken",
+            "en": "Spanish + is + spoken"
+          }
+        },
+        "option_rationales": {
+          "speaks": {
+            "ru": "Speaks делает язык исполнителем действия.",
+            "kk": "Speaks тілді әрекет иесі етеді.",
+            "en": "Speaks makes the language the agent."
+          },
+          "is spoken": {
+            "ru": "Is spoken — правильный пассив.",
+            "kk": "Is spoken дұрыс ырықсыз етіс.",
+            "en": "Is spoken is the passive."
+          },
+          "spoke": {
+            "ru": "Spoke — активное прошедшее.",
+            "kk": "Spoke — өткен белсенді түр.",
+            "en": "Spoke is past active."
+          },
+          "is speaking by": {
+            "ru": "Is speaking by не строит пассив.",
+            "kk": "Is speaking by ырықсыз етіс құрмайды.",
+            "en": "Is speaking by does not form the passive."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-04-Q5",
@@ -5351,7 +6735,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Пассив во множественном числе в прошлом требует were + V3.",
+          "kk": "Өткен шақтағы көпше ырықсыз етіс were + V3 қажет.",
+          "en": "Plural past passive takes were + past participle."
+        },
+        "hint": {
+          "ru": "Letters — множественное число; yesterday задаёт прошлое.",
+          "kk": "Letters көпше; yesterday өткен шақты көрсетеді.",
+          "en": "Letters is plural; yesterday marks past time."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Letters — множественное число; yesterday задаёт прошлое.",
+            "kk": "Letters көпше; yesterday өткен шақты көрсетеді.",
+            "en": "Letters is plural; yesterday marks past time."
+          },
+          {
+            "ru": "Send имеет формы send–sent–sent.",
+            "kk": "Send түрлері send–sent–sent.",
+            "en": "Send has forms send–sent–sent."
+          },
+          {
+            "ru": "Пассив во множественном числе в прошлом требует were + V3.",
+            "kk": "Өткен шақтағы көпше ырықсыз етіс were + V3 қажет.",
+            "en": "Plural past passive takes were + past participle."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Letters — множественное число; yesterday задаёт прошлое.",
+            "kk": "Letters көпше; yesterday өткен шақты көрсетеді.",
+            "en": "Letters is plural; yesterday marks past time."
+          },
+          {
+            "ru": "Send имеет формы send–sent–sent.",
+            "kk": "Send түрлері send–sent–sent.",
+            "en": "Send has forms send–sent–sent."
+          },
+          {
+            "ru": "The letters were sent yesterday.",
+            "kk": "The letters were sent yesterday.",
+            "en": "The letters were sent yesterday."
+          }
+        ],
+        "check": {
+          "ru": "The letters were sent yesterday.",
+          "kk": "The letters were sent yesterday.",
+          "en": "The letters were sent yesterday."
+        },
+        "trap": {
+          "ru": "Was не согласуется с letters.",
+          "kk": "Was letters-пен қиыспайды.",
+          "en": "Was disagrees with letters."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The parcels ___ delivered yesterday. (was / were)",
+            "kk": "The parcels ___ delivered yesterday. (was / were)",
+            "en": "The parcels ___ delivered yesterday. (was / were)"
+          },
+          "answer": "were",
+          "solution": {
+            "ru": "parcels + were + delivered",
+            "kk": "parcels + were + delivered",
+            "en": "parcels + were + delivered"
+          }
+        },
+        "option_rationales": {
+          "The letters were sent yesterday.": {
+            "ru": "Were sent согласовано и грамматично.",
+            "kk": "Were sent дұрыс қиысады.",
+            "en": "Were sent agrees and is grammatical."
+          },
+          "The letters was sent yesterday.": {
+            "ru": "Was не согласуется с letters.",
+            "kk": "Was letters-пен қиыспайды.",
+            "en": "Was disagrees with letters."
+          },
+          "The letters were send yesterday.": {
+            "ru": "Send после were не является причастием.",
+            "kk": "Send were-ден кейін есімше емес.",
+            "en": "Send is not the participle."
+          },
+          "The letters sent by yesterday.": {
+            "ru": "Нет корректного сказуемого пассива.",
+            "kk": "Дұрыс ырықсыз баяндауыш жоқ.",
+            "en": "There is no valid passive predicate."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-05-Q1",
@@ -5360,7 +6843,7 @@
       "source_blob": "ca7875c45aa1a7c5a003d779a84036154159e610",
       "skill": "EN-B1-05",
       "type": "multiple_choice",
-      "stem_en": "Yesterday Anna said, 'I am tired.' Reported later in the past, Anna said she ___ tired.",
+      "stem_en": "Yesterday Anna said, 'I am tired.' Use standard tense backshift in the later report: Anna said she ___ tired.",
       "options_en": [
         "is",
         "was",
@@ -5376,7 +6859,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При сообщении о прошлом am часто меняется на was (backshift).",
+          "kk": "Өткен хабарды жеткізгенде am жиі was-қа ауысады.",
+          "en": "In past reporting, am commonly backshifts to was."
+        },
+        "hint": {
+          "ru": "Отличи момент исходной речи от момента её пересказа.",
+          "kk": "Бастапқы сөз бен оны жеткізу уақытын ажырат.",
+          "en": "Separate original speech from reporting time."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Отличи момент исходной речи от момента её пересказа.",
+            "kk": "Бастапқы сөз бен оны жеткізу уақытын ажырат.",
+            "en": "Separate original speech from reporting time."
+          },
+          {
+            "ru": "Anna = she; в прошлом she was.",
+            "kk": "Anna = she; өткен шақта she was.",
+            "en": "Anna is she; past form is was."
+          },
+          {
+            "ru": "При сообщении о прошлом am часто меняется на was (backshift).",
+            "kk": "Өткен хабарды жеткізгенде am жиі was-қа ауысады.",
+            "en": "In past reporting, am commonly backshifts to was."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Отличи момент исходной речи от момента её пересказа.",
+            "kk": "Бастапқы сөз бен оны жеткізу уақытын ажырат.",
+            "en": "Separate original speech from reporting time."
+          },
+          {
+            "ru": "Anna = she; в прошлом she was.",
+            "kk": "Anna = she; өткен шақта she was.",
+            "en": "Anna is she; past form is was."
+          },
+          {
+            "ru": "Anna said she was tired.",
+            "kk": "Anna said she was tired.",
+            "en": "Anna said she was tired."
+          }
+        ],
+        "check": {
+          "ru": "Anna said she was tired.",
+          "kk": "Anna said she was tired.",
+          "en": "Anna said she was tired."
+        },
+        "trap": {
+          "ru": "Is возможно при сохранении актуальности, но не при требуемом backshift.",
+          "kk": "Is өзектілік сақталса мүмкін, бірақ backshift талап етілсе емес.",
+          "en": "Is can retain current relevance but not a required backshift."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Use backshift: Tom said, 'I am busy.' Tom said he ___ busy. (is / was)",
+            "kk": "Use backshift: Tom said, 'I am busy.' Tom said he ___ busy. (is / was)",
+            "en": "Use backshift: Tom said, 'I am busy.' Tom said he ___ busy. (is / was)"
+          },
+          "answer": "was",
+          "solution": {
+            "ru": "am → was",
+            "kk": "am → was",
+            "en": "am → was"
+          }
+        },
+        "option_rationales": {
+          "is": {
+            "ru": "Is возможно при сохранении актуальности, но не при требуемом backshift.",
+            "kk": "Is өзектілік сақталса мүмкін, бірақ backshift талап етілсе емес.",
+            "en": "Is can retain current relevance but not a required backshift."
+          },
+          "was": {
+            "ru": "Was — стандартный сдвиг в прошлое.",
+            "kk": "Was стандартты өткенге ауысу.",
+            "en": "Was is the standard backshift."
+          },
+          "be": {
+            "ru": "Be не согласованное сказуемое.",
+            "kk": "Be қиысқан баяндауыш емес.",
+            "en": "Be is not a finite predicate."
+          },
+          "has": {
+            "ru": "Has не сочетается с tired в этой структуре.",
+            "kk": "Has tired бұл құрылымға сай емес.",
+            "en": "Has does not fit this structure."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B1-05-Q2",
@@ -5401,7 +6982,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Tell + человек; say + to + человек.",
+          "kk": "Tell + адам; say + to + адам.",
+          "en": "Tell + person; say + to + person."
+        },
+        "hint": {
+          "ru": "После пропуска сразу стоит me, без to.",
+          "kk": "Бос орыннан кейін бірден me тұр, to жоқ.",
+          "en": "Me immediately follows the blank, without to."
+        },
+        "progressive_hints": [
+          {
+            "ru": "После пропуска сразу стоит me, без to.",
+            "kk": "Бос орыннан кейін бірден me тұр, to жоқ.",
+            "en": "Me immediately follows the blank, without to."
+          },
+          {
+            "ru": "В прошлом tell → told; затем that-clause.",
+            "kk": "Өткен шақта tell → told; кейін that-clause.",
+            "en": "Past tell becomes told, followed by a that-clause."
+          },
+          {
+            "ru": "Tell + человек; say + to + человек.",
+            "kk": "Tell + адам; say + to + адам.",
+            "en": "Tell + person; say + to + person."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "После пропуска сразу стоит me, без to.",
+            "kk": "Бос орыннан кейін бірден me тұр, to жоқ.",
+            "en": "Me immediately follows the blank, without to."
+          },
+          {
+            "ru": "В прошлом tell → told; затем that-clause.",
+            "kk": "Өткен шақта tell → told; кейін that-clause.",
+            "en": "Past tell becomes told, followed by a that-clause."
+          },
+          {
+            "ru": "He told me that the meeting was canceled.",
+            "kk": "He told me that the meeting was canceled.",
+            "en": "He told me that the meeting was canceled."
+          }
+        ],
+        "check": {
+          "ru": "He told me that the meeting was canceled.",
+          "kk": "He told me that the meeting was canceled.",
+          "en": "He told me that the meeting was canceled."
+        },
+        "trap": {
+          "ru": "Said me неверно без to.",
+          "kk": "Said me to-сыз қате.",
+          "en": "Said me is invalid without to."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "She ___ us that the shop was closed. (said / told)",
+            "kk": "She ___ us that the shop was closed. (said / told)",
+            "en": "She ___ us that the shop was closed. (said / told)"
+          },
+          "answer": "told",
+          "solution": {
+            "ru": "told + us + that-clause",
+            "kk": "told + us + that-clause",
+            "en": "told + us + that-clause"
+          }
+        },
+        "option_rationales": {
+          "said": {
+            "ru": "Said me неверно без to.",
+            "kk": "Said me to-сыз қате.",
+            "en": "Said me is invalid without to."
+          },
+          "told": {
+            "ru": "Told me — нормативная конструкция.",
+            "kk": "Told me нормативті құрылым.",
+            "en": "Told me is the standard pattern."
+          },
+          "spoke": {
+            "ru": "Spoke требует другой конструкции.",
+            "kk": "Spoke басқа құрылымды қажет етеді.",
+            "en": "Spoke requires a different construction."
+          },
+          "talked": {
+            "ru": "Talked обычно требует to/with.",
+            "kk": "Talked әдетте to/with қажет етеді.",
+            "en": "Talked normally takes to/with."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-05-Q3",
@@ -5426,7 +7106,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Enjoy обычно требует герундий, V-ing.",
+          "kk": "Enjoy әдетте герундийді, V-ing түрін қажет етеді.",
+          "en": "Enjoy normally takes a gerund, V-ing."
+        },
+        "hint": {
+          "ru": "После enjoys названо занятие.",
+          "kk": "Enjoys-тан кейін әрекет аталады.",
+          "en": "An activity follows enjoys."
+        },
+        "progressive_hints": [
+          {
+            "ru": "После enjoys названо занятие.",
+            "kk": "Enjoys-тан кейін әрекет аталады.",
+            "en": "An activity follows enjoys."
+          },
+          {
+            "ru": "Read → reading, форма -ing.",
+            "kk": "Read → reading, -ing түрі.",
+            "en": "Read becomes reading."
+          },
+          {
+            "ru": "Enjoy обычно требует герундий, V-ing.",
+            "kk": "Enjoy әдетте герундийді, V-ing түрін қажет етеді.",
+            "en": "Enjoy normally takes a gerund, V-ing."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "После enjoys названо занятие.",
+            "kk": "Enjoys-тан кейін әрекет аталады.",
+            "en": "An activity follows enjoys."
+          },
+          {
+            "ru": "Read → reading, форма -ing.",
+            "kk": "Read → reading, -ing түрі.",
+            "en": "Read becomes reading."
+          },
+          {
+            "ru": "She enjoys reading books on weekends.",
+            "kk": "She enjoys reading books on weekends.",
+            "en": "She enjoys reading books on weekends."
+          }
+        ],
+        "check": {
+          "ru": "She enjoys reading books on weekends.",
+          "kk": "She enjoys reading books on weekends.",
+          "en": "She enjoys reading books on weekends."
+        },
+        "trap": {
+          "ru": "Read — базовая форма, не герундий.",
+          "kk": "Read бастапқы түр, герундий емес.",
+          "en": "Read is base form, not a gerund."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "He enjoys ___ chess. (play)",
+            "kk": "He enjoys ___ chess. (play)",
+            "en": "He enjoys ___ chess. (play)"
+          },
+          "answer": "playing",
+          "solution": {
+            "ru": "enjoys + playing",
+            "kk": "enjoys + playing",
+            "en": "enjoys + playing"
+          }
+        },
+        "option_rationales": {
+          "read": {
+            "ru": "Read — базовая форма, не герундий.",
+            "kk": "Read бастапқы түр, герундий емес.",
+            "en": "Read is base form, not a gerund."
+          },
+          "to read": {
+            "ru": "To read не стандартное дополнение enjoy.",
+            "kk": "To read enjoy-дың стандартты толықтауышы емес.",
+            "en": "To read is not the standard complement of enjoy."
+          },
+          "reading": {
+            "ru": "Reading — герундий.",
+            "kk": "Reading — герундий.",
+            "en": "Reading is the gerund."
+          },
+          "reads": {
+            "ru": "Reads — личная форма, не дополнение.",
+            "kk": "Reads жеке түр, толықтауыш емес.",
+            "en": "Reads is finite, not the complement."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-05-Q4",
@@ -5451,7 +7230,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Decide обычно требует to-infinitive.",
+          "kk": "Decide әдетте to-инфинитивті қажет етеді.",
+          "en": "Decide normally takes a to-infinitive."
+        },
+        "hint": {
+          "ru": "Речь о принятом решении выполнить действие.",
+          "kk": "Әрекетті орындау туралы шешім айтылған.",
+          "en": "This is a decision to perform an action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Речь о принятом решении выполнить действие.",
+            "kk": "Әрекетті орындау туралы шешім айтылған.",
+            "en": "This is a decision to perform an action."
+          },
+          {
+            "ru": "После decided ставим to + начальный глагол.",
+            "kk": "Decided-тен кейін to + бастапқы етістік.",
+            "en": "After decided, use to + base verb."
+          },
+          {
+            "ru": "Decide обычно требует to-infinitive.",
+            "kk": "Decide әдетте to-инфинитивті қажет етеді.",
+            "en": "Decide normally takes a to-infinitive."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Речь о принятом решении выполнить действие.",
+            "kk": "Әрекетті орындау туралы шешім айтылған.",
+            "en": "This is a decision to perform an action."
+          },
+          {
+            "ru": "После decided ставим to + начальный глагол.",
+            "kk": "Decided-тен кейін to + бастапқы етістік.",
+            "en": "After decided, use to + base verb."
+          },
+          {
+            "ru": "They decided to leave early.",
+            "kk": "They decided to leave early.",
+            "en": "They decided to leave early."
+          }
+        ],
+        "check": {
+          "ru": "They decided to leave early.",
+          "kk": "They decided to leave early.",
+          "en": "They decided to leave early."
+        },
+        "trap": {
+          "ru": "Leave без to не подходит.",
+          "kk": "Leave to-сыз сай емес.",
+          "en": "Leave without to does not fit."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "We decided ___ earlier. (start)",
+            "kk": "We decided ___ earlier. (start)",
+            "en": "We decided ___ earlier. (start)"
+          },
+          "answer": "to start",
+          "solution": {
+            "ru": "decided + to start",
+            "kk": "decided + to start",
+            "en": "decided + to start"
+          }
+        },
+        "option_rationales": {
+          "leave": {
+            "ru": "Leave без to не подходит.",
+            "kk": "Leave to-сыз сай емес.",
+            "en": "Leave without to does not fit."
+          },
+          "leaving": {
+            "ru": "Leaving не стандартное дополнение decide.",
+            "kk": "Leaving decide-дың стандартты толықтауышы емес.",
+            "en": "Leaving is not the standard complement."
+          },
+          "to leave": {
+            "ru": "To leave — нужный инфинитив.",
+            "kk": "To leave қажетті инфинитив.",
+            "en": "To leave is the required infinitive."
+          },
+          "left": {
+            "ru": "Left — прошедшая форма.",
+            "kk": "Left — өткен шақ.",
+            "en": "Left is a past form."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-05-Q5",
@@ -5476,7 +7354,106 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Косвенный вопрос да/нет вводится if или whether.",
+          "kk": "Иә/жоқ жанама сұрағы if не whether арқылы енгізіледі.",
+          "en": "An indirect yes/no question takes if or whether."
+        },
+        "hint": {
+          "ru": "Исходный вопрос: Are you ready?",
+          "kk": "Бастапқы сұрақ: Are you ready?",
+          "en": "Original question: Are you ready?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Исходный вопрос: Are you ready?",
+            "kk": "Бастапқы сұрақ: Are you ready?",
+            "en": "Original question: Are you ready?"
+          },
+          {
+            "ru": "После вводного слова используется прямой порядок I was.",
+            "kk": "Кіріспе сөзден кейін I was тура реті қолданылады.",
+            "en": "Use statement order I was after the connector."
+          },
+          {
+            "ru": "Косвенный вопрос да/нет вводится if или whether.",
+            "kk": "Иә/жоқ жанама сұрағы if не whether арқылы енгізіледі.",
+            "en": "An indirect yes/no question takes if or whether."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Исходный вопрос: Are you ready?",
+            "kk": "Бастапқы сұрақ: Are you ready?",
+            "en": "Original question: Are you ready?"
+          },
+          {
+            "ru": "После вводного слова используется прямой порядок I was.",
+            "kk": "Кіріспе сөзден кейін I was тура реті қолданылады.",
+            "en": "Use statement order I was after the connector."
+          },
+          {
+            "ru": "He asked me whether I was ready.",
+            "kk": "He asked me whether I was ready.",
+            "en": "He asked me whether I was ready."
+          }
+        ],
+        "check": {
+          "ru": "He asked me whether I was ready.",
+          "kk": "He asked me whether I was ready.",
+          "en": "He asked me whether I was ready."
+        },
+        "trap": {
+          "ru": "That вводит утверждение, а не вопрос да/нет.",
+          "kk": "That иә/жоқ сұрағын емес, хабарды енгізеді.",
+          "en": "That introduces a statement, not a yes/no question."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Choose whether or what: She asked me ___ I knew the answer.",
+            "kk": "Choose whether or what: She asked me ___ I knew the answer.",
+            "en": "Choose whether or what: She asked me ___ I knew the answer."
+          },
+          "answer": "whether",
+          "solution": {
+            "ru": "whether + subject + verb",
+            "kk": "whether + subject + verb",
+            "en": "whether + subject + verb"
+          }
+        },
+        "option_rationales": {
+          "that": {
+            "ru": "That вводит утверждение, а не вопрос да/нет.",
+            "kk": "That иә/жоқ сұрағын емес, хабарды енгізеді.",
+            "en": "That introduces a statement, not a yes/no question."
+          },
+          "whether": {
+            "ru": "Whether вводит косвенный вопрос да/нет.",
+            "kk": "Whether жанама иә/жоқ сұрағын енгізеді.",
+            "en": "Whether introduces an indirect yes/no question."
+          },
+          "what": {
+            "ru": "What требует вопроса о содержании.",
+            "kk": "What мазмұн туралы сұрақты қажет етеді.",
+            "en": "What asks about content."
+          },
+          "whose": {
+            "ru": "Whose спрашивает о принадлежности.",
+            "kk": "Whose тиесілікті сұрайды.",
+            "en": "Whose asks about possession."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B2-01-Q1",

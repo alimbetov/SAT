@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(769,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(769,transfers);
+            assertEquals(815,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(815,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -229,6 +229,43 @@ class ExtraLessonTest {
                 assertFalse(bank.checkTransfer(code,n,lang,"wrong answer").orElseThrow().correct());
                 for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint(code,n,lang,h).orElseThrow().isBlank());
             }
+        }
+    }
+    @Test void qualityGazB1TensesAndConditions(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("was reading","were eating","found","was","were having","will stay","would ride","will miss","were","trains");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<keys.size();i++){
+            int n=41+i;
+            assertTrue(bank.checkTransfer("de",n,lang,keys.get(i)).orElseThrow().correct(),"de/"+n);
+            assertFalse(bank.checkTransfer("de",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("de",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void qualityGazB1RelativePassiveReportedAndPerfect(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var legacy=java.util.List.of("who","which","was","is","were","was","told","playing","to start","whether");
+        var pilot=java.util.List.of("have read","went","has lived","ridden","for");
+        for(String lang:new String[]{"ru","kk","en"}){
+            for(int i=0;i<legacy.size();i++){int n=51+i;assertTrue(bank.checkTransfer("de",n,lang,legacy.get(i)).orElseThrow().correct(),"de/"+n);for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("de",n,lang,h).orElseThrow().isBlank());}
+            for(int i=0;i<pilot.size();i++){int n=16+i;assertTrue(bank.checkTransfer("pi",n,lang,pilot.get(i)).orElseThrow().correct(),"pi/"+n);for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("pi",n,lang,h).orElseThrow().isBlank());}
+        }
+    }
+    @Test void qualityGazObservationalStudiesClosure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("observational","random assignment","association","5","school","causation","no","no","no","association");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<keys.size();i++){
+            int n=i+1;assertTrue(bank.checkTransfer("dp",n,lang,keys.get(i)).orElseThrow().correct(),"dp/"+n);
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("dp",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void qualityGazStatisticsNumericTransfers(){
+        var bank=new QuestionBank(new ObjectMapper());
+        int[] positions={23,24,25,26,31,32,33,35,38,39,40};
+        var keys=java.util.List.of("7","4","9","56","11","3","12","15","75","13","20");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<keys.size();i++){
+            int n=positions[i];assertTrue(bank.checkTransfer("dp",n,lang,keys.get(i)).orElseThrow().correct(),"dp/"+n);
+            assertFalse(bank.checkTransfer("dp",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("dp",n,lang,h).orElseThrow().isBlank());
         }
     }
     @Test void transferUsesSeparateAnswer(){

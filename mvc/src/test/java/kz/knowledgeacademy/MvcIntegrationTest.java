@@ -44,12 +44,17 @@ class MvcIntegrationTest {
         assertFalse(bank.check("fm",1,"en","0").correct());
     }
     @Test void profileChoiceOrderPreservesValuesAndRationales() throws Exception {
-        for(String code:new String[]{"de","dp"})for(int i=0;i<5;i++){
-            int n=(code.equals("de")?36:16)+i;
+        var pilot=java.util.Map.of(
+            "de",java.util.List.of(36,37,38,39,40,41,43,44,45,47,48,49,50,51,52,53,54,55,57,58,59,60),
+            "pi",java.util.List.of(16,17,18,19,20),
+            "dp",java.util.List.of(2,3,4,5,6,7,8,9,10,16,17,18,19,20));
+        assertEquals(41,pilot.values().stream().mapToInt(java.util.List::size).sum());
+        for(var entry:pilot.entrySet())for(int n:entry.getValue()){
+            String code=entry.getKey();
             var original=bank.question(code,n,"en").options();
             var orders=new java.util.HashSet<java.util.List<String>>();
             for(int profile=0;profile<20;profile++){
-                String seed="test-profile-"+profile;
+                String seed=java.util.UUID.nameUUIDFromBytes(("test-profile-"+profile).getBytes(StandardCharsets.UTF_8)).toString();
                 var shuffled=bank.question(code,n,"en",seed).options();
                 var values=shuffled.stream().map(QuestionBank.Option::value).toList();
                 orders.add(values);

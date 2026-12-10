@@ -53,7 +53,105 @@
           "kk": "Бақылау әсері"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Наблюдательное исследование измеряет поведение без назначения воздействия.",
+          "kk": "Бақылаулық зерттеу әсер тағайындамай әрекетті өлшейді.",
+          "en": "An observational study measures behavior without assigning treatment."
+        },
+        "hint": {
+          "ru": "Исследователи записывают сон и оценки, но не меняют режим сна.",
+          "kk": "Зерттеушілер ұйқы мен бағаны тіркейді, бірақ ұйқы тәртібін өзгертпейді.",
+          "en": "Researchers record sleep and grades without changing sleep habits."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Исследователи записывают сон и оценки, но не меняют режим сна.",
+            "kk": "Зерттеушілер ұйқы мен бағаны тіркейді, бірақ ұйқы тәртібін өзгертпейді.",
+            "en": "Researchers record sleep and grades without changing sleep habits."
+          },
+          {
+            "ru": "Без назначенного воздействия нельзя считать дизайн экспериментальным.",
+            "kk": "Тағайындалған әсерсіз дизайн эксперименттік емес.",
+            "en": "Without assigned treatment the design is not experimental."
+          },
+          {
+            "ru": "Наблюдательное исследование измеряет поведение без назначения воздействия.",
+            "kk": "Бақылаулық зерттеу әсер тағайындамай әрекетті өлшейді.",
+            "en": "An observational study measures behavior without assigning treatment."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Исследователи записывают сон и оценки, но не меняют режим сна.",
+            "kk": "Зерттеушілер ұйқы мен бағаны тіркейді, бірақ ұйқы тәртібін өзгертпейді.",
+            "en": "Researchers record sleep and grades without changing sleep habits."
+          },
+          {
+            "ru": "Без назначенного воздействия нельзя считать дизайн экспериментальным.",
+            "kk": "Тағайындалған әсерсіз дизайн эксперименттік емес.",
+            "en": "Without assigned treatment the design is not experimental."
+          },
+          {
+            "ru": "Это observational study.",
+            "kk": "Бұл observational study.",
+            "en": "This is an observational study."
+          }
+        ],
+        "check": {
+          "ru": "Это observational study.",
+          "kk": "Бұл observational study.",
+          "en": "This is an observational study."
+        },
+        "trap": {
+          "ru": "Эксперимент требует назначенного воздействия.",
+          "kk": "Эксперимент тағайындалған әсерді қажет етеді.",
+          "en": "An experiment assigns treatment."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Учитель записывает время чтения и оценки, не назначая чтение. Введи observational или experiment.",
+            "kk": "Мұғалім оқу уақытын және бағаны тіркейді, оқуды тағайындамайды. Observational не experiment енгіз.",
+            "en": "A teacher records reading time and grades without assigning reading. Enter observational or experiment."
+          },
+          "answer": "observational",
+          "solution": {
+            "ru": "Нет назначенного воздействия.",
+            "kk": "Тағайындалған әсер жоқ.",
+            "en": "No treatment is assigned."
+          }
+        },
+        "option_rationales": {
+          "experiment": {
+            "ru": "Эксперимент требует назначенного воздействия.",
+            "kk": "Эксперимент тағайындалған әсерді қажет етеді.",
+            "en": "An experiment assigns treatment."
+          },
+          "observational study": {
+            "ru": "Верно: только измерение.",
+            "kk": "Дұрыс: тек өлшеу.",
+            "en": "Correct: measurement only."
+          },
+          "random assignment": {
+            "ru": "Случайное распределение не описано.",
+            "kk": "Кездейсоқ бөлу сипатталмаған.",
+            "en": "Random assignment is not described."
+          },
+          "control treatment": {
+            "ru": "Контрольная группа не назначена.",
+            "kk": "Бақылау тобы тағайындалмаған.",
+            "en": "No control treatment is assigned."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-02",
@@ -105,7 +203,106 @@
           "kk": "Еріктілер сауалнамасы"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайное распределение воздействий помогает оценивать причинный эффект.",
+          "kk": "Әсерлерді кездейсоқ бөлу себептік әсерді бағалауға көмектеседі.",
+          "en": "Random assignment helps estimate causal effects."
+        },
+        "hint": {
+          "ru": "Ищи свойство дизайна, а не вид графика.",
+          "kk": "График түрін емес, дизайн қасиетін ізде.",
+          "en": "Look for a design feature, not a graph feature."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ищи свойство дизайна, а не вид графика.",
+            "kk": "График түрін емес, дизайн қасиетін ізде.",
+            "en": "Look for a design feature, not a graph feature."
+          },
+          {
+            "ru": "Распределение уравновешивает исходные факторы в среднем.",
+            "kk": "Бөлу бастапқы факторларды орта есеппен теңестіреді.",
+            "en": "Assignment balances baseline factors on average."
+          },
+          {
+            "ru": "Случайное распределение воздействий помогает оценивать причинный эффект.",
+            "kk": "Әсерлерді кездейсоқ бөлу себептік әсерді бағалауға көмектеседі.",
+            "en": "Random assignment helps estimate causal effects."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ищи свойство дизайна, а не вид графика.",
+            "kk": "График түрін емес, дизайн қасиетін ізде.",
+            "en": "Look for a design feature, not a graph feature."
+          },
+          {
+            "ru": "Распределение уравновешивает исходные факторы в среднем.",
+            "kk": "Бөлу бастапқы факторларды орта есеппен теңестіреді.",
+            "en": "Assignment balances baseline factors on average."
+          },
+          {
+            "ru": "При хорошем эксперименте это поддерживает причинный вывод.",
+            "kk": "Жақсы экспериментте бұл себептік қорытындыны қолдайды.",
+            "en": "In a sound experiment this supports causal inference."
+          }
+        ],
+        "check": {
+          "ru": "При хорошем эксперименте это поддерживает причинный вывод.",
+          "kk": "Жақсы экспериментте бұл себептік қорытындыны қолдайды.",
+          "en": "In a sound experiment this supports causal inference."
+        },
+        "trap": {
+          "ru": "Размер графика не меняет дизайн.",
+          "kk": "График көлемі дизайнды өзгертпейді.",
+          "en": "Graph size does not change design."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что помогает оценивать эффект метода: random assignment или correlation?",
+            "kk": "Әдіс әсерін бағалауға не көмектеседі: random assignment не correlation?",
+            "en": "Which helps estimate a method effect: random assignment or correlation?"
+          },
+          "answer": "random assignment",
+          "solution": {
+            "ru": "Распределение помогает уменьшить систематическое смешивание.",
+            "kk": "Бөлу жүйелі араласуды азайтуға көмектеседі.",
+            "en": "Assignment helps reduce systematic confounding."
+          }
+        },
+        "option_rationales": {
+          "random assignment": {
+            "ru": "Верно при качественном дизайне.",
+            "kk": "Сапалы дизайнда дұрыс.",
+            "en": "Correct under sound design."
+          },
+          "large graph": {
+            "ru": "Размер графика не меняет дизайн.",
+            "kk": "График көлемі дизайнды өзгертпейді.",
+            "en": "Graph size does not change design."
+          },
+          "high correlation": {
+            "ru": "Корреляция сама не доказывает причину.",
+            "kk": "Корреляция себепті дәлелдемейді.",
+            "en": "Correlation alone does not establish cause."
+          },
+          "volunteer survey": {
+            "ru": "Добровольный опрос не назначает воздействие.",
+            "kk": "Ерікті сауалнама әсер тағайындамайды.",
+            "en": "A volunteer survey does not assign treatment."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-03",
@@ -157,7 +354,106 @@
           "kk": "Эксперимент"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайная выборка поддерживает обобщение связи, но не доказывает причинность.",
+          "kk": "Кездейсоқ іріктеу байланысты жалпылауды қолдайды, бірақ себепті дәлелдемейді.",
+          "en": "Random sampling supports generalizing association, not proving causation."
+        },
+        "hint": {
+          "ru": "Людей отобрали случайно, но упражнения им не назначали.",
+          "kk": "Адамдар кездейсоқ іріктелді, бірақ жаттығу тағайындалмады.",
+          "en": "People were randomly sampled, not assigned exercise."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Людей отобрали случайно, но упражнения им не назначали.",
+            "kk": "Адамдар кездейсоқ іріктелді, бірақ жаттығу тағайындалмады.",
+            "en": "People were randomly sampled, not assigned exercise."
+          },
+          {
+            "ru": "При качественной выборке вывод может относиться к жителям города.",
+            "kk": "Сапалы іріктемеде қорытынды қала тұрғындарына қатысты болуы мүмкін.",
+            "en": "With sound sampling, inference may extend to city residents."
+          },
+          {
+            "ru": "Случайная выборка поддерживает обобщение связи, но не доказывает причинность.",
+            "kk": "Кездейсоқ іріктеу байланысты жалпылауды қолдайды, бірақ себепті дәлелдемейді.",
+            "en": "Random sampling supports generalizing association, not proving causation."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Людей отобрали случайно, но упражнения им не назначали.",
+            "kk": "Адамдар кездейсоқ іріктелді, бірақ жаттығу тағайындалмады.",
+            "en": "People were randomly sampled, not assigned exercise."
+          },
+          {
+            "ru": "При качественной выборке вывод может относиться к жителям города.",
+            "kk": "Сапалы іріктемеде қорытынды қала тұрғындарына қатысты болуы мүмкін.",
+            "en": "With sound sampling, inference may extend to city residents."
+          },
+          {
+            "ru": "Связь можно обобщать осторожно; причинность не установлена.",
+            "kk": "Байланысты сақтықпен жалпылауға болады; себептілік анықталмаған.",
+            "en": "Association may be cautiously generalized; causation is not established."
+          }
+        ],
+        "check": {
+          "ru": "Связь можно обобщать осторожно; причинность не установлена.",
+          "kk": "Байланысты сақтықпен жалпылауға болады; себептілік анықталмаған.",
+          "en": "Association may be cautiously generalized; causation is not established."
+        },
+        "trap": {
+          "ru": "Причина не доказана.",
+          "kk": "Себеп дәлелденбеген.",
+          "en": "Causation is not established."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайная выборка школы показывает связь чтения и оценок. Что лучше обосновано: association или causation?",
+            "kk": "Мектептің кездейсоқ іріктемесі оқу мен баға байланысын көрсетеді. Association не causation?",
+            "en": "A school random sample shows a reading-grade relationship. Which is better supported: association or causation?"
+          },
+          "answer": "association",
+          "solution": {
+            "ru": "Выборка поддерживает обобщение связи.",
+            "kk": "Іріктеу байланысты жалпылауды қолдайды.",
+            "en": "Sampling supports generalizing association."
+          }
+        },
+        "option_rationales": {
+          "exercise definitely causes health": {
+            "ru": "Причина не доказана.",
+            "kk": "Себеп дәлелденбеген.",
+            "en": "Causation is not established."
+          },
+          "association can be generalized more reasonably": {
+            "ru": "Верно при качественной выборке.",
+            "kk": "Сапалы іріктемеде дұрыс.",
+            "en": "Correct with sound sampling."
+          },
+          "all exercisers healthy": {
+            "ru": "Связь не означает, что все одинаковы.",
+            "kk": "Байланыс барлығы бірдей деген емес.",
+            "en": "Association does not imply universality."
+          },
+          "experiment": {
+            "ru": "Воздействие не назначалось.",
+            "kk": "Әсер тағайындалмаған.",
+            "en": "Treatment was not assigned."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-04",
@@ -209,7 +505,106 @@
           "kk": "Корреляцияны күшейту"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Контрольная группа даёт базу для сравнения результатов.",
+          "kk": "Бақылау тобы нәтижелерді салыстыру негізін береді.",
+          "en": "A control group supplies a comparison baseline."
+        },
+        "hint": {
+          "ru": "С чем сравнить результат экспериментальной группы?",
+          "kk": "Эксперименттік топ нәтижесін немен салыстыру керек?",
+          "en": "What should the treatment result be compared with?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "С чем сравнить результат экспериментальной группы?",
+            "kk": "Эксперименттік топ нәтижесін немен салыстыру керек?",
+            "en": "What should the treatment result be compared with?"
+          },
+          {
+            "ru": "Общие изменения могут происходить и без изучаемого воздействия.",
+            "kk": "Ортақ өзгерістер зерттелетін әсерсіз де болуы мүмкін.",
+            "en": "Changes may also occur without the studied treatment."
+          },
+          {
+            "ru": "Контрольная группа даёт базу для сравнения результатов.",
+            "kk": "Бақылау тобы нәтижелерді салыстыру негізін береді.",
+            "en": "A control group supplies a comparison baseline."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "С чем сравнить результат экспериментальной группы?",
+            "kk": "Эксперименттік топ нәтижесін немен салыстыру керек?",
+            "en": "What should the treatment result be compared with?"
+          },
+          {
+            "ru": "Общие изменения могут происходить и без изучаемого воздействия.",
+            "kk": "Ортақ өзгерістер зерттелетін әсерсіз де болуы мүмкін.",
+            "en": "Changes may also occur without the studied treatment."
+          },
+          {
+            "ru": "Сравнение помогает оценить эффект, не устраняя всю ошибку.",
+            "kk": "Салыстыру әсерді бағалауға көмектеседі, барлық қатені жоймайды.",
+            "en": "Comparison helps estimate effect, not eliminate all error."
+          }
+        ],
+        "check": {
+          "ru": "Сравнение помогает оценить эффект, не устраняя всю ошибку.",
+          "kk": "Салыстыру әсерді бағалауға көмектеседі, барлық қатені жоймайды.",
+          "en": "Comparison helps estimate effect, not eliminate all error."
+        },
+        "trap": {
+          "ru": "Выборка определяется отдельно.",
+          "kk": "Іріктеу бөлек анықталады.",
+          "en": "Sampling is separate."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Средний прирост 12 в экспериментальной группе и 7 в контрольной. Найди разницу.",
+            "kk": "Эксперименттік топтың орташа өсімі 12, бақылауда 7. Айырманы тап.",
+            "en": "Mean gain is 12 in treatment and 7 in control. Find the difference."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "12 − 7 = 5",
+            "kk": "12 − 7 = 5",
+            "en": "12 − 7 = 5"
+          }
+        },
+        "option_rationales": {
+          "comparison baseline": {
+            "ru": "Это основная роль контроля.",
+            "kk": "Бұл бақылаудың негізгі рөлі.",
+            "en": "This is the main role of control."
+          },
+          "guarantee random sample": {
+            "ru": "Выборка определяется отдельно.",
+            "kk": "Іріктеу бөлек анықталады.",
+            "en": "Sampling is separate."
+          },
+          "remove all error": {
+            "ru": "Ошибки и изменчивость могут сохраняться.",
+            "kk": "Қате мен өзгергіштік сақталуы мүмкін.",
+            "en": "Error and variability can remain."
+          },
+          "increase correlation": {
+            "ru": "Корреляцию не требуется увеличивать.",
+            "kk": "Корреляцияны арттыру қажет емес.",
+            "en": "Increasing correlation is not the goal."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-05",
@@ -261,7 +656,106 @@
           "kk": "Қай график"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайная выборка определяет основу обобщения на целевую популяцию.",
+          "kk": "Кездейсоқ іріктеу мақсатты популяцияға жалпылаудың негізін анықтайды.",
+          "en": "Random sampling supports generalization to a target population."
+        },
+        "hint": {
+          "ru": "Откуда отобраны участники?",
+          "kk": "Қатысушылар қайдан іріктелді?",
+          "en": "Where were participants sampled from?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Откуда отобраны участники?",
+            "kk": "Қатысушылар қайдан іріктелді?",
+            "en": "Where were participants sampled from?"
+          },
+          {
+            "ru": "Случайное назначение воздействий — другой этап.",
+            "kk": "Әсерлерді кездейсоқ тағайындау — басқа кезең.",
+            "en": "Random assignment is a separate step."
+          },
+          {
+            "ru": "Случайная выборка определяет основу обобщения на целевую популяцию.",
+            "kk": "Кездейсоқ іріктеу мақсатты популяцияға жалпылаудың негізін анықтайды.",
+            "en": "Random sampling supports generalization to a target population."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Откуда отобраны участники?",
+            "kk": "Қатысушылар қайдан іріктелді?",
+            "en": "Where were participants sampled from?"
+          },
+          {
+            "ru": "Случайное назначение воздействий — другой этап.",
+            "kk": "Әсерлерді кездейсоқ тағайындау — басқа кезең.",
+            "en": "Random assignment is a separate step."
+          },
+          {
+            "ru": "Выборка касается того, на кого можно распространить вывод.",
+            "kk": "Іріктеу қорытындының кімге таралатынына қатысты.",
+            "en": "Sampling concerns whom the conclusion can apply to."
+          }
+        ],
+        "check": {
+          "ru": "Выборка касается того, на кого можно распространить вывод.",
+          "kk": "Іріктеу қорытындының кімге таралатынына қатысты.",
+          "en": "Sampling concerns whom the conclusion can apply to."
+        },
+        "trap": {
+          "ru": "Причинность требует иных оснований.",
+          "kk": "Себептілік басқа негіздерді қажет етеді.",
+          "en": "Causation needs separate support."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайно выбрали учеников одной школы. Назови популяцию одним словом: school или world.",
+            "kk": "Бір мектеп оқушылары кездейсоқ іріктелді. Популяцияны ата: school не world.",
+            "en": "Students are randomly sampled from one school. Name the population: school or world."
+          },
+          "answer": "school",
+          "solution": {
+            "ru": "Выборка относится к школе, не ко всему миру.",
+            "kk": "Іріктеме мектепке қатысты, бүкіл әлемге емес.",
+            "en": "The sampling frame is the school, not the world."
+          }
+        },
+        "option_rationales": {
+          "who can results generalize to": {
+            "ru": "Верно: обобщение зависит от рамки выборки.",
+            "kk": "Дұрыс: жалпылау іріктеу шеңберіне байланысты.",
+            "en": "Correct: generalization depends on the sampling frame."
+          },
+          "what caused outcome": {
+            "ru": "Причинность требует иных оснований.",
+            "kk": "Себептілік басқа негіздерді қажет етеді.",
+            "en": "Causation needs separate support."
+          },
+          "how to factor": {
+            "ru": "Разложение на множители не относится к выборке.",
+            "kk": "Көбейткіштерге жіктеу іріктеуге қатысты емес.",
+            "en": "Factoring is unrelated to sampling."
+          },
+          "which graph": {
+            "ru": "Тип графика не определяет популяцию.",
+            "kk": "График түрі популяцияны анықтамайды.",
+            "en": "Graph type does not define the population."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-06",
@@ -313,7 +807,106 @@
           "kk": "Өлшем бірліктерін түрлендіру"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайное распределение по группам поддерживает причинный вывод.",
+          "kk": "Топтарға кездейсоқ бөлу себептік қорытындыны қолдайды.",
+          "en": "Random assignment to groups supports causal inference."
+        },
+        "hint": {
+          "ru": "Раздели назначение воздействия и отбор участников.",
+          "kk": "Әсер тағайындау мен қатысушы іріктеуді ажырат.",
+          "en": "Separate treatment assignment from recruitment."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Раздели назначение воздействия и отбор участников.",
+            "kk": "Әсер тағайындау мен қатысушы іріктеуді ажырат.",
+            "en": "Separate treatment assignment from recruitment."
+          },
+          {
+            "ru": "Случайность назначения уменьшает систематические различия между группами в среднем.",
+            "kk": "Кездейсоқ тағайындау топтардың жүйелі айырмасын орта есеппен азайтады.",
+            "en": "Random assignment reduces systematic group differences on average."
+          },
+          {
+            "ru": "Случайное распределение по группам поддерживает причинный вывод.",
+            "kk": "Топтарға кездейсоқ бөлу себептік қорытындыны қолдайды.",
+            "en": "Random assignment to groups supports causal inference."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Раздели назначение воздействия и отбор участников.",
+            "kk": "Әсер тағайындау мен қатысушы іріктеуді ажырат.",
+            "en": "Separate treatment assignment from recruitment."
+          },
+          {
+            "ru": "Случайность назначения уменьшает систематические различия между группами в среднем.",
+            "kk": "Кездейсоқ тағайындау топтардың жүйелі айырмасын орта есеппен азайтады.",
+            "en": "Random assignment reduces systematic group differences on average."
+          },
+          {
+            "ru": "Это помогает оценить эффект воздействия при качественном эксперименте.",
+            "kk": "Бұл сапалы экспериментте әсерді бағалауға көмектеседі.",
+            "en": "This helps estimate treatment effect in a sound experiment."
+          }
+        ],
+        "check": {
+          "ru": "Это помогает оценить эффект воздействия при качественном эксперименте.",
+          "kk": "Бұл сапалы экспериментте әсерді бағалауға көмектеседі.",
+          "en": "This helps estimate treatment effect in a sound experiment."
+        },
+        "trap": {
+          "ru": "Представительность зависит от отбора.",
+          "kk": "Өкілділік іріктеуге байланысты.",
+          "en": "Representativeness depends on recruitment."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Добровольцев случайно распределили по методам. Что усиливает дизайн: causation или representativeness?",
+            "kk": "Еріктілер әдістерге кездейсоқ бөлінді. Дизайн нені күшейтеді: causation не representativeness?",
+            "en": "Volunteers are randomly assigned to methods. Which does this strengthen: causation or representativeness?"
+          },
+          "answer": "causation",
+          "solution": {
+            "ru": "Назначение воздействий поддерживает причинный вывод.",
+            "kk": "Әсер тағайындау себептік қорытындыны қолдайды.",
+            "en": "Treatment assignment supports causal inference."
+          }
+        },
+        "option_rationales": {
+          "causal inference": {
+            "ru": "Верно с оговоркой о качестве эксперимента.",
+            "kk": "Эксперимент сапасы ескерілсе дұрыс.",
+            "en": "Correct subject to experiment quality."
+          },
+          "representativeness": {
+            "ru": "Представительность зависит от отбора.",
+            "kk": "Өкілділік іріктеуге байланысты.",
+            "en": "Representativeness depends on recruitment."
+          },
+          "margin formula": {
+            "ru": "Формула погрешности не является целью распределения.",
+            "kk": "Қателік формуласы бөлу мақсаты емес.",
+            "en": "A margin formula is not the purpose."
+          },
+          "unit conversion": {
+            "ru": "Единицы измерения не меняют назначение.",
+            "kk": "Өлшем бірліктері тағайындауды өзгертпейді.",
+            "en": "Unit conversion does not change assignment."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-07",
@@ -353,7 +946,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Корреляция сама по себе не доказывает причинность.",
+          "kk": "Корреляция өздігінен себептілікті дәлелдемейді.",
+          "en": "Correlation alone does not establish causation."
+        },
+        "hint": {
+          "ru": "Подумай об общей причине или обратном направлении связи.",
+          "kk": "Ортақ себепті не байланыстың кері бағытын ойла.",
+          "en": "Consider a common cause or reverse direction."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Подумай об общей причине или обратном направлении связи.",
+            "kk": "Ортақ себепті не байланыстың кері бағытын ойла.",
+            "en": "Consider a common cause or reverse direction."
+          },
+          {
+            "ru": "Сильная связь может наблюдаться даже без прямого воздействия.",
+            "kk": "Тікелей әсерсіз де күшті байланыс байқалуы мүмкін.",
+            "en": "A strong association can occur without direct causal effect."
+          },
+          {
+            "ru": "Корреляция сама по себе не доказывает причинность.",
+            "kk": "Корреляция өздігінен себептілікті дәлелдемейді.",
+            "en": "Correlation alone does not establish causation."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Подумай об общей причине или обратном направлении связи.",
+            "kk": "Ортақ себепті не байланыстың кері бағытын ойла.",
+            "en": "Consider a common cause or reverse direction."
+          },
+          {
+            "ru": "Сильная связь может наблюдаться даже без прямого воздействия.",
+            "kk": "Тікелей әсерсіз де күшті байланыс байқалуы мүмкін.",
+            "en": "A strong association can occur without direct causal effect."
+          },
+          {
+            "ru": "Ответ no: нужны дополнительные основания.",
+            "kk": "Жауап no: қосымша негіздер қажет.",
+            "en": "Answer no: further evidence is needed."
+          }
+        ],
+        "check": {
+          "ru": "Ответ no: нужны дополнительные основания.",
+          "kk": "Жауап no: қосымша негіздер қажет.",
+          "en": "Answer no: further evidence is needed."
+        },
+        "trap": {
+          "ru": "Связь не исключает другие объяснения.",
+          "kk": "Байланыс басқа түсіндірмелерді жоққа шығармайды.",
+          "en": "Association does not rule out other explanations."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Продажи мороженого и посещения бассейна растут в жару. Доказывает ли корреляция прямой эффект? yes/no",
+            "kk": "Ыстықта балмұздақ сатылымы мен бассейнге бару өседі. Корреляция тікелей әсерді дәлелдей ме? yes/no",
+            "en": "Ice cream sales and pool visits rise in hot weather. Does correlation prove a direct effect? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "Жара может быть общей причиной.",
+            "kk": "Ыстық ортақ себеп болуы мүмкін.",
+            "en": "Heat may be a common cause."
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Связь не исключает другие объяснения.",
+            "kk": "Байланыс басқа түсіндірмелерді жоққа шығармайды.",
+            "en": "Association does not rule out other explanations."
+          },
+          "no": {
+            "ru": "Верно: причинность требует обоснования.",
+            "kk": "Дұрыс: себептілік негізді қажет етеді.",
+            "en": "Correct: causation needs justification."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-08",
@@ -405,7 +1087,106 @@
           "kk": "Еріктілер — кездейсоқ іріктеме"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рандомизация внутри группы добровольцев и представительность выборки — разные свойства.",
+          "kk": "Еріктілер тобындағы рандомизация мен іріктеменің өкілділігі бөлек қасиеттер.",
+          "en": "Randomization within volunteers and sample representativeness are distinct."
+        },
+        "hint": {
+          "ru": "Добровольцы только из одного клуба.",
+          "kk": "Еріктілер тек бір клубтан.",
+          "en": "Volunteers come from one club."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Добровольцы только из одного клуба.",
+            "kk": "Еріктілер тек бір клубтан.",
+            "en": "Volunteers come from one club."
+          },
+          {
+            "ru": "Случайное назначение помогает оценить эффект внутри участников; отбор ограничивает обобщение.",
+            "kk": "Кездейсоқ тағайындау қатысушылар әсерін бағалауға көмектеседі; іріктеу жалпылауды шектейді.",
+            "en": "Assignment helps estimate effect among participants; recruitment limits generalization."
+          },
+          {
+            "ru": "Рандомизация внутри группы добровольцев и представительность выборки — разные свойства.",
+            "kk": "Еріктілер тобындағы рандомизация мен іріктеменің өкілділігі бөлек қасиеттер.",
+            "en": "Randomization within volunteers and sample representativeness are distinct."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Добровольцы только из одного клуба.",
+            "kk": "Еріктілер тек бір клубтан.",
+            "en": "Volunteers come from one club."
+          },
+          {
+            "ru": "Случайное назначение помогает оценить эффект внутри участников; отбор ограничивает обобщение.",
+            "kk": "Кездейсоқ тағайындау қатысушылар әсерін бағалауға көмектеседі; іріктеу жалпылауды шектейді.",
+            "en": "Assignment helps estimate effect among participants; recruitment limits generalization."
+          },
+          {
+            "ru": "Причинный вывод возможен, широкое обобщение ограничено.",
+            "kk": "Себептік қорытынды мүмкін, кең жалпылау шектеулі.",
+            "en": "Causal inference may be supported; broad generalization is limited."
+          }
+        ],
+        "check": {
+          "ru": "Причинный вывод возможен, широкое обобщение ограничено.",
+          "kk": "Себептік қорытынды мүмкін, кең жалпылау шектеулі.",
+          "en": "Causal inference may be supported; broad generalization is limited."
+        },
+        "trap": {
+          "ru": "Один клуб не представляет всех взрослых автоматически.",
+          "kk": "Бір клуб барлық ересекті автоматты білдірмейді.",
+          "en": "One club does not automatically represent all adults."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Добровольцы одного класса случайно распределены. Гарантирует ли это обобщение на страну? yes/no",
+            "kk": "Бір сынып еріктілері кездейсоқ бөлінді. Бұл елге жалпылауды кепілдей ме? yes/no",
+            "en": "Volunteers in one class are randomly assigned. Does this guarantee nationwide generalization? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "Распределение не делает выборку представительной.",
+            "kk": "Бөлу іріктемені өкілді етпейді.",
+            "en": "Assignment does not make the sample representative."
+          }
+        },
+        "option_rationales": {
+          "causal inference may apply to participants; broad generalization limited": {
+            "ru": "Верно: основания двух выводов различны.",
+            "kk": "Дұрыс: екі қорытындының негізі бөлек.",
+            "en": "Correct: the inferences have different bases."
+          },
+          "applies to all adults": {
+            "ru": "Один клуб не представляет всех взрослых автоматически.",
+            "kk": "Бір клуб барлық ересекті автоматты білдірмейді.",
+            "en": "One club does not automatically represent all adults."
+          },
+          "no causal inference": {
+            "ru": "Рандомизация может поддерживать причинный вывод.",
+            "kk": "Рандомизация себептік қорытындыны қолдай алады.",
+            "en": "Randomization may support causation."
+          },
+          "volunteers are random sample": {
+            "ru": "Добровольный набор не равен случайной выборке.",
+            "kk": "Ерікті іріктеу кездейсоқ іріктемеге тең емес.",
+            "en": "Volunteer recruitment is not random sampling."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-09",
@@ -445,7 +1226,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайное распределение не гарантирует репрезентативность выборки.",
+          "kk": "Кездейсоқ бөлу іріктеменің өкілділігін кепілдемейді.",
+          "en": "Random assignment does not guarantee representative sampling."
+        },
+        "hint": {
+          "ru": "Уточни, как участники попали в исследование.",
+          "kk": "Қатысушылар зерттеуге қалай келгенін анықта.",
+          "en": "Identify how participants entered the study."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Уточни, как участники попали в исследование.",
+            "kk": "Қатысушылар зерттеуге қалай келгенін анықта.",
+            "en": "Identify how participants entered the study."
+          },
+          {
+            "ru": "Назначение групп происходит после отбора; это не исправляет автоматически смещение отбора.",
+            "kk": "Топтарға бөлу іріктеуден кейін; іріктеу ығысуын автоматты түземейді.",
+            "en": "Group assignment follows recruitment; it does not automatically fix selection bias."
+          },
+          {
+            "ru": "Случайное распределение не гарантирует репрезентативность выборки.",
+            "kk": "Кездейсоқ бөлу іріктеменің өкілділігін кепілдемейді.",
+            "en": "Random assignment does not guarantee representative sampling."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Уточни, как участники попали в исследование.",
+            "kk": "Қатысушылар зерттеуге қалай келгенін анықта.",
+            "en": "Identify how participants entered the study."
+          },
+          {
+            "ru": "Назначение групп происходит после отбора; это не исправляет автоматически смещение отбора.",
+            "kk": "Топтарға бөлу іріктеуден кейін; іріктеу ығысуын автоматты түземейді.",
+            "en": "Group assignment follows recruitment; it does not automatically fix selection bias."
+          },
+          {
+            "ru": "Ответ no.",
+            "kk": "Жауап no.",
+            "en": "Answer no."
+          }
+        ],
+        "check": {
+          "ru": "Ответ no.",
+          "kk": "Жауап no.",
+          "en": "Answer no."
+        },
+        "trap": {
+          "ru": "Назначение не определяет, кто вошёл в исследование.",
+          "kk": "Тағайындау зерттеуге кім кіргенін анықтамайды.",
+          "en": "Assignment does not determine recruitment."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Группу добровольцев случайно разделили пополам. Стала ли она случайной выборкой города? yes/no",
+            "kk": "Еріктілерді кездейсоқ екіге бөлді. Олар қаланың кездейсоқ іріктемесі болды ма? yes/no",
+            "en": "Volunteers are randomly split into two groups. Did they become a random sample of the city? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "Отбор и назначение различаются.",
+            "kk": "Іріктеу мен тағайындау бөлек.",
+            "en": "Recruitment and assignment differ."
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Назначение не определяет, кто вошёл в исследование.",
+            "kk": "Тағайындау зерттеуге кім кіргенін анықтамайды.",
+            "en": "Assignment does not determine recruitment."
+          },
+          "no": {
+            "ru": "Верно: представительность требует собственного обоснования.",
+            "kk": "Дұрыс: өкілділік жеке негізді қажет етеді.",
+            "en": "Correct: representativeness needs separate support."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-10",
@@ -497,7 +1367,106 @@
           "kk": "Әсер ету нәтижесі дәлелденген"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Наблюдение случайной выборки позволяет оценивать связь в популяции при качественном дизайне.",
+          "kk": "Кездейсоқ іріктемені бақылау сапалы дизайнда популяция байланысын бағалауға мүмкіндік береді.",
+          "en": "Observation of a random sample can estimate population association under sound design."
+        },
+        "hint": {
+          "ru": "Присутствует случайный отбор, отсутствует назначение воздействия.",
+          "kk": "Кездейсоқ іріктеу бар, әсер тағайындау жоқ.",
+          "en": "Random sampling is present, assignment is absent."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Присутствует случайный отбор, отсутствует назначение воздействия.",
+            "kk": "Кездейсоқ іріктеу бар, әсер тағайындау жоқ.",
+            "en": "Random sampling is present, assignment is absent."
+          },
+          {
+            "ru": "Поэтому обобщение связи возможно, но эффект воздействия не установлен.",
+            "kk": "Сондықтан байланысты жалпылау мүмкін, әсер анықталмаған.",
+            "en": "Thus association may generalize, but a treatment effect is not established."
+          },
+          {
+            "ru": "Наблюдение случайной выборки позволяет оценивать связь в популяции при качественном дизайне.",
+            "kk": "Кездейсоқ іріктемені бақылау сапалы дизайнда популяция байланысын бағалауға мүмкіндік береді.",
+            "en": "Observation of a random sample can estimate population association under sound design."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Присутствует случайный отбор, отсутствует назначение воздействия.",
+            "kk": "Кездейсоқ іріктеу бар, әсер тағайындау жоқ.",
+            "en": "Random sampling is present, assignment is absent."
+          },
+          {
+            "ru": "Поэтому обобщение связи возможно, но эффект воздействия не установлен.",
+            "kk": "Сондықтан байланысты жалпылау мүмкін, әсер анықталмаған.",
+            "en": "Thus association may generalize, but a treatment effect is not established."
+          },
+          {
+            "ru": "Выбери оценку связи, не доказательство причины.",
+            "kk": "Себеп дәлелін емес, байланыс бағасын таңда.",
+            "en": "Choose association estimation, not causal proof."
+          }
+        ],
+        "check": {
+          "ru": "Выбери оценку связи, не доказательство причины.",
+          "kk": "Себеп дәлелін емес, байланыс бағасын таңда.",
+          "en": "Choose association estimation, not causal proof."
+        },
+        "trap": {
+          "ru": "Причинность не доказана.",
+          "kk": "Себептілік дәлелденбеген.",
+          "en": "Causation is not proven."
+        },
+        "alternative": {
+          "ru": "Нарисуй схему: отбор участников → назначение или наблюдение → измерение → допустимый вывод.",
+          "kk": "Сызба жаса: қатысушыларды іріктеу → тағайындау не бақылау → өлшеу → негізді қорытынды.",
+          "en": "Draw a diagram: recruitment → assignment or observation → measurement → justified inference."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайная выборка жителей без вмешательства. Что оценивают: association или treatment effect?",
+            "kk": "Тұрғындардың кездейсоқ іріктемесі, араласу жоқ. Не бағаланады: association не treatment effect?",
+            "en": "A random sample of residents without intervention. What is estimated: association or treatment effect?"
+          },
+          "answer": "association",
+          "solution": {
+            "ru": "Наблюдение оценивает связь; причинность требует отдельной аргументации.",
+            "kk": "Бақылау байланысты бағалайды; себептілік бөлек дәлелді қажет етеді.",
+            "en": "Observation estimates association; causation needs separate support."
+          }
+        },
+        "option_rationales": {
+          "population association may be estimated": {
+            "ru": "Верно при корректном измерении и выборке.",
+            "kk": "Дұрыс өлшеу мен іріктемеде дұрыс.",
+            "en": "Correct with sound measurement and sampling."
+          },
+          "causation is proven": {
+            "ru": "Причинность не доказана.",
+            "kk": "Себептілік дәлелденбеген.",
+            "en": "Causation is not proven."
+          },
+          "nothing can be generalized": {
+            "ru": "Обобщение связи может быть обосновано.",
+            "kk": "Байланысты жалпылау негізді болуы мүмкін.",
+            "en": "Generalizing association may be justified."
+          },
+          "treatment effect proven": {
+            "ru": "Эффект воздействия не установлен автоматически.",
+            "kk": "Әсер автоматты анықталмайды.",
+            "en": "A treatment effect is not automatically established."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-01",
@@ -1133,7 +2102,7 @@
         "kk": "Бұл ықтимал аралас әсер етуші фактор: ол байқалған байланысты тудыруы немесе бұрмалауы мүмкін.",
         "en": "A potential confounder can create or distort an observed association."
       },
-      "stem_en": "A third variable related to both explanatory and response variables is a:",
+      "stem_en": "What is a third variable that may be a common cause of both the explanatory and response variables and distort the estimated causal relationship called?",
       "options_en": [
         "confounder",
         "residual",
@@ -1143,9 +2112,9 @@
       "key": "A",
       "answer_en": "confounder",
       "stem": {
-        "en": "A third variable related to both explanatory and response variables is a:",
-        "ru": "Как называют третью переменную, связанную с объясняющей переменной и откликом?",
-        "kk": "Түсіндіруші айнымалымен және жауап айнымалысымен байланысты үшінші айнымалы қалай аталады?"
+        "ru": "Как называют третью переменную, которая может быть общей причиной объясняющей переменной и отклика и искажать оценку их причинной связи?",
+        "kk": "Түсіндіруші және жауап айнымалыларының ортақ себебі болуы мүмкін әрі олардың себептік байланысын бағалауды бұрмалайтын үшінші айнымалы қалай аталады?",
+        "en": "What is a third variable that may be a common cause of both the explanatory and response variables and distort the estimated causal relationship called?"
       },
       "options_localized": [
         {
@@ -1174,9 +2143,9 @@
         "version": "extra/1",
         "status": "author_reviewed_candidate",
         "concept": {
-          "ru": "Потенциальный смешивающий фактор связан с объясняющей переменной и влияет на отклик.",
-          "kk": "Ықтимал аралас фактор түсіндіруші айнымалымен байланысты және жауапқа әсер етеді.",
-          "en": "A potential confounder is associated with the explanatory variable and influences the response."
+          "ru": "Потенциальный смешивающий фактор может быть общей причиной объясняющей переменной и отклика; одной корреляции недостаточно.",
+          "kk": "Ықтимал аралас фактор екі айнымалының ортақ себебі болуы мүмкін; корреляцияның өзі жеткіліксіз.",
+          "en": "A potential confounder may be a common cause of exposure and outcome; correlation alone is insufficient."
         },
         "hint": {
           "ru": "Ищи третью переменную, способную объяснить наблюдаемую связь.",
@@ -2135,7 +3104,83 @@
         "ru": "Найдите среднее чисел 3,5,7,9.",
         "kk": "3,5,7,9 сандарының арифметикалық ортасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Среднее = сумма / количество.",
+          "kk": "Орташа = қосынды / саны.",
+          "en": "Mean = sum / count."
+        },
+        "hint": {
+          "ru": "Сложи четыре числа, затем раздели на четыре.",
+          "kk": "Төрт санды қосып, төртке бөл.",
+          "en": "Add four values, then divide by four."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сложи четыре числа, затем раздели на четыре.",
+            "kk": "Төрт санды қосып, төртке бөл.",
+            "en": "Add four values, then divide by four."
+          },
+          {
+            "ru": "Среднее = сумма / количество.",
+            "kk": "Орташа = қосынды / саны.",
+            "en": "Mean = sum / count."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сложи четыре числа, затем раздели на четыре.",
+            "kk": "Төрт санды қосып, төртке бөл.",
+            "en": "Add four values, then divide by four."
+          },
+          {
+            "ru": "3+5+7+9=24",
+            "kk": "3+5+7+9=24",
+            "en": "3+5+7+9=24"
+          },
+          {
+            "ru": "24/4=6",
+            "kk": "24/4=6",
+            "en": "24/4=6"
+          }
+        ],
+        "check": {
+          "ru": "24/4=6",
+          "kk": "24/4=6",
+          "en": "24/4=6"
+        },
+        "trap": {
+          "ru": "Не дели на число различных значений: учитывай каждое наблюдение.",
+          "kk": "Әр бақылауды сана, тек әртүрлі мәндерді емес.",
+          "en": "Count every observation, not only distinct values."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди среднее 4,6,8,10.",
+            "kk": "4,6,8,10 орташа мәнін тап.",
+            "en": "Find mean of 4,6,8,10."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "(4+6+8+10)/4=7",
+            "kk": "(4+6+8+10)/4=7",
+            "en": "(4+6+8+10)/4=7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-04",
@@ -2158,7 +3203,83 @@
         "ru": "Найдите медиану 2,4,8,10,20.",
         "kk": "2,4,8,10,20 сандарының медианасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Медиана — средний элемент упорядоченного ряда при нечётном числе значений.",
+          "kk": "Медиана — мәндер саны тақ болса, реттелген қатардың ортаңғы элементі.",
+          "en": "Median is the middle ordered value for an odd count."
+        },
+        "hint": {
+          "ru": "Найди третье из пяти значений.",
+          "kk": "Бесеудің үшінші мәнін тап.",
+          "en": "Locate the third of five values."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди третье из пяти значений.",
+            "kk": "Бесеудің үшінші мәнін тап.",
+            "en": "Locate the third of five values."
+          },
+          {
+            "ru": "Медиана — средний элемент упорядоченного ряда при нечётном числе значений.",
+            "kk": "Медиана — мәндер саны тақ болса, реттелген қатардың ортаңғы элементі.",
+            "en": "Median is the middle ordered value for an odd count."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Найди третье из пяти значений.",
+            "kk": "Бесеудің үшінші мәнін тап.",
+            "en": "Locate the third of five values."
+          },
+          {
+            "ru": "2,4,[8],10,20",
+            "kk": "2,4,[8],10,20",
+            "en": "2,4,[8],10,20"
+          },
+          {
+            "ru": "median=8",
+            "kk": "median=8",
+            "en": "median=8"
+          }
+        ],
+        "check": {
+          "ru": "median=8",
+          "kk": "median=8",
+          "en": "median=8"
+        },
+        "trap": {
+          "ru": "Перед поиском медианы отсортируй данные.",
+          "kk": "Медиананы таппас бұрын деректерді ретте.",
+          "en": "Sort before finding the median."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди медиану 9,2,6,1,4.",
+            "kk": "9,2,6,1,4 медианасын тап.",
+            "en": "Find median of 9,2,6,1,4."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "1,2,[4],6,9",
+            "kk": "1,2,[4],6,9",
+            "en": "1,2,[4],6,9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-05",
@@ -2181,7 +3302,83 @@
         "ru": "Найдите размах 4,5,5,6,30.",
         "kk": "4,5,5,6,30 сандарының өзгеріс ауқымын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Размах — максимум минус минимум.",
+          "kk": "Ауқым — максимум минус минимум.",
+          "en": "Range is maximum minus minimum."
+        },
+        "hint": {
+          "ru": "Найди два крайних значения.",
+          "kk": "Екі шеткі мәнді тап.",
+          "en": "Find the two extremes."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди два крайних значения.",
+            "kk": "Екі шеткі мәнді тап.",
+            "en": "Find the two extremes."
+          },
+          {
+            "ru": "Размах — максимум минус минимум.",
+            "kk": "Ауқым — максимум минус минимум.",
+            "en": "Range is maximum minus minimum."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Найди два крайних значения.",
+            "kk": "Екі шеткі мәнді тап.",
+            "en": "Find the two extremes."
+          },
+          {
+            "ru": "min=4; max=30",
+            "kk": "min=4; max=30",
+            "en": "min=4; max=30"
+          },
+          {
+            "ru": "30−4=26",
+            "kk": "30−4=26",
+            "en": "30−4=26"
+          }
+        ],
+        "check": {
+          "ru": "30−4=26",
+          "kk": "30−4=26",
+          "en": "30−4=26"
+        },
+        "trap": {
+          "ru": "Не вычитай среднее из максимума.",
+          "kk": "Максимумнан орташаны азайтпа.",
+          "en": "Do not subtract the mean from the maximum."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди размах 2,3,8,11.",
+            "kk": "2,3,8,11 ауқымын тап.",
+            "en": "Find range of 2,3,8,11."
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "11−2=9",
+            "kk": "11−2=9",
+            "en": "11−2=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-06",
@@ -2204,7 +3401,83 @@
         "ru": "Среднее пяти чисел равно 12. Найдите их сумму.",
         "kk": "Бес санның арифметикалық ортасы 12. Қосындысын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сумма = среднее × количество.",
+          "kk": "Қосынды = орташа × саны.",
+          "en": "Sum = mean × count."
+        },
+        "hint": {
+          "ru": "Восстанови сумму по среднему 12 и количеству 5.",
+          "kk": "Орташа 12 және саны 5 арқылы қосындыны тап.",
+          "en": "Recover total using mean 12 and count 5."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Восстанови сумму по среднему 12 и количеству 5.",
+            "kk": "Орташа 12 және саны 5 арқылы қосындыны тап.",
+            "en": "Recover total using mean 12 and count 5."
+          },
+          {
+            "ru": "Сумма = среднее × количество.",
+            "kk": "Қосынды = орташа × саны.",
+            "en": "Sum = mean × count."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Восстанови сумму по среднему 12 и количеству 5.",
+            "kk": "Орташа 12 және саны 5 арқылы қосындыны тап.",
+            "en": "Recover total using mean 12 and count 5."
+          },
+          {
+            "ru": "sum/5=12",
+            "kk": "sum/5=12",
+            "en": "sum/5=12"
+          },
+          {
+            "ru": "sum=12×5=60",
+            "kk": "sum=12×5=60",
+            "en": "sum=12×5=60"
+          }
+        ],
+        "check": {
+          "ru": "sum=12×5=60",
+          "kk": "sum=12×5=60",
+          "en": "sum=12×5=60"
+        },
+        "trap": {
+          "ru": "Не дели среднее на количество повторно.",
+          "kk": "Орташаны санына қайта бөлме.",
+          "en": "Do not divide the mean by the count again."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Среднее 8 для 7 значений. Найди сумму.",
+            "kk": "7 мәннің орташа мәні 8. Қосындыны тап.",
+            "en": "Mean 8 for 7 values. Find total."
+          },
+          "answer": "56",
+          "solution": {
+            "ru": "8×7=56",
+            "kk": "8×7=56",
+            "en": "8×7=56"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-07",
@@ -2423,7 +3696,83 @@
         "ru": "К каждому значению прибавили 10. На сколько изменится среднее?",
         "kk": "Әр мәнге 10 қосылды. Орташа мән қаншаға өзгереді?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Прибавление константы ко всем значениям увеличивает среднее на эту константу.",
+          "kk": "Барлық мәнге тұрақты қосу орташаны сол шамаға арттырады.",
+          "en": "Adding a constant to all values shifts mean by that constant."
+        },
+        "hint": {
+          "ru": "Сумма увеличится на 10 для каждого из n значений.",
+          "kk": "Қосынды n мәннің әрқайсысына 10-ға өседі.",
+          "en": "The total increases by 10 for each of n observations."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сумма увеличится на 10 для каждого из n значений.",
+            "kk": "Қосынды n мәннің әрқайсысына 10-ға өседі.",
+            "en": "The total increases by 10 for each of n observations."
+          },
+          {
+            "ru": "Прибавление константы ко всем значениям увеличивает среднее на эту константу.",
+            "kk": "Барлық мәнге тұрақты қосу орташаны сол шамаға арттырады.",
+            "en": "Adding a constant to all values shifts mean by that constant."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сумма увеличится на 10 для каждого из n значений.",
+            "kk": "Қосынды n мәннің әрқайсысына 10-ға өседі.",
+            "en": "The total increases by 10 for each of n observations."
+          },
+          {
+            "ru": "(sum+10n)/n=mean+10",
+            "kk": "(sum+10n)/n=mean+10",
+            "en": "(sum+10n)/n=mean+10"
+          },
+          {
+            "ru": "Δmean=10",
+            "kk": "Δmean=10",
+            "en": "Δmean=10"
+          }
+        ],
+        "check": {
+          "ru": "Δmean=10",
+          "kk": "Δmean=10",
+          "en": "Δmean=10"
+        },
+        "trap": {
+          "ru": "Изменение суммы 10n не равно изменению среднего.",
+          "kk": "Қосындының 10n өзгерісі орташа өзгерісіне тең емес.",
+          "en": "Total change 10n is not mean change."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Среднее 7; к каждому числу прибавили 4. Найди новое среднее.",
+            "kk": "Орташа 7; әр санға 4 қосылды. Жаңа орташаны тап.",
+            "en": "Mean 7; add 4 to every value. Find new mean."
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "7+4=11",
+            "kk": "7+4=11",
+            "en": "7+4=11"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-02",
@@ -2446,7 +3795,83 @@
         "ru": "К каждому значению прибавили 10. На сколько изменится стандартное отклонение?",
         "kk": "Әр мәнге 10 қосылды. Стандартты ауытқу қаншаға өзгереді?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Общий сдвиг всех значений сохраняет стандартное отклонение.",
+          "kk": "Барлық мәннің ортақ ығысуы стандартты ауытқуды сақтайды.",
+          "en": "A common shift preserves standard deviation."
+        },
+        "hint": {
+          "ru": "Среднее сдвигается вместе с каждым наблюдением.",
+          "kk": "Орташа әр бақылаумен бірге ығысады.",
+          "en": "Mean shifts along with every observation."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Среднее сдвигается вместе с каждым наблюдением.",
+            "kk": "Орташа әр бақылаумен бірге ығысады.",
+            "en": "Mean shifts along with every observation."
+          },
+          {
+            "ru": "Общий сдвиг всех значений сохраняет стандартное отклонение.",
+            "kk": "Барлық мәннің ортақ ығысуы стандартты ауытқуды сақтайды.",
+            "en": "A common shift preserves standard deviation."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Среднее сдвигается вместе с каждым наблюдением.",
+            "kk": "Орташа әр бақылаумен бірге ығысады.",
+            "en": "Mean shifts along with every observation."
+          },
+          {
+            "ru": "(x+10)−(mean+10)=x−mean",
+            "kk": "(x+10)−(mean+10)=x−mean",
+            "en": "(x+10)−(mean+10)=x−mean"
+          },
+          {
+            "ru": "ΔSD=0",
+            "kk": "ΔSD=0",
+            "en": "ΔSD=0"
+          }
+        ],
+        "check": {
+          "ru": "ΔSD=0",
+          "kk": "ΔSD=0",
+          "en": "ΔSD=0"
+        },
+        "trap": {
+          "ru": "Не путай сдвиг центра с изменением разброса.",
+          "kk": "Орталық ығысуын шашырау өзгерісімен шатастырма.",
+          "en": "Do not confuse center shift with spread change."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "SD=3; к каждому числу прибавили 8. Найди новое SD.",
+            "kk": "SD=3; әр санға 8 қосылды. Жаңа SD тап.",
+            "en": "SD=3; add 8 to every number. Find new SD."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "SD'=3",
+            "kk": "SD'=3",
+            "en": "SD'=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-03",
@@ -2469,7 +3894,83 @@
         "ru": "Каждое значение умножили на 2. Во сколько раз изменится стандартное отклонение?",
         "kk": "Әр мән 2-ге көбейтілді. Стандартты ауытқу неше есе өзгереді?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение всех значений на положительное k умножает SD на k.",
+          "kk": "Барлық мәнді оң k-ға көбейту SD-ны k есе арттырады.",
+          "en": "Multiplying all values by positive k scales SD by k."
+        },
+        "hint": {
+          "ru": "Отклонения от среднего удваиваются.",
+          "kk": "Орташадан ауытқулар екі еселенеді.",
+          "en": "Deviations from the mean double."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Отклонения от среднего удваиваются.",
+            "kk": "Орташадан ауытқулар екі еселенеді.",
+            "en": "Deviations from the mean double."
+          },
+          {
+            "ru": "Умножение всех значений на положительное k умножает SD на k.",
+            "kk": "Барлық мәнді оң k-ға көбейту SD-ны k есе арттырады.",
+            "en": "Multiplying all values by positive k scales SD by k."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Отклонения от среднего удваиваются.",
+            "kk": "Орташадан ауытқулар екі еселенеді.",
+            "en": "Deviations from the mean double."
+          },
+          {
+            "ru": "variance'=4×variance",
+            "kk": "variance'=4×variance",
+            "en": "variance'=4×variance"
+          },
+          {
+            "ru": "SD'=2×SD",
+            "kk": "SD'=2×SD",
+            "en": "SD'=2×SD"
+          }
+        ],
+        "check": {
+          "ru": "SD'=2×SD",
+          "kk": "SD'=2×SD",
+          "en": "SD'=2×SD"
+        },
+        "trap": {
+          "ru": "Дисперсия увеличивается в четыре раза, а SD — в два.",
+          "kk": "Дисперсия төрт есе, SD екі есе артады.",
+          "en": "Variance quadruples; SD doubles."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "SD=4; все значения умножили на 3. Найди SD.",
+            "kk": "SD=4; барлық мән 3-ке көбейтілді. SD тап.",
+            "en": "SD=4; multiply all values by 3. Find SD."
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "4×3=12",
+            "kk": "4×3=12",
+            "en": "4×3=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-04",
@@ -2544,7 +4045,83 @@
         "ru": "Если Q1=12 и Q3=20, найдите межквартильный размах IQR.",
         "kk": "Q1=12 және Q3=20 болса, квартильаралық ауқым IQR табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "IQR — разность третьего и первого квартилей.",
+          "kk": "IQR — үшінші және бірінші квартиль айырмасы.",
+          "en": "IQR is third quartile minus first quartile."
+        },
+        "hint": {
+          "ru": "Используй Q3 и Q1, а не минимум и максимум.",
+          "kk": "Минимум мен максимумды емес, Q3 және Q1 қолдан.",
+          "en": "Use Q3 and Q1, not min and max."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Используй Q3 и Q1, а не минимум и максимум.",
+            "kk": "Минимум мен максимумды емес, Q3 және Q1 қолдан.",
+            "en": "Use Q3 and Q1, not min and max."
+          },
+          {
+            "ru": "IQR — разность третьего и первого квартилей.",
+            "kk": "IQR — үшінші және бірінші квартиль айырмасы.",
+            "en": "IQR is third quartile minus first quartile."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Используй Q3 и Q1, а не минимум и максимум.",
+            "kk": "Минимум мен максимумды емес, Q3 және Q1 қолдан.",
+            "en": "Use Q3 and Q1, not min and max."
+          },
+          {
+            "ru": "Q1=12; Q3=20",
+            "kk": "Q1=12; Q3=20",
+            "en": "Q1=12; Q3=20"
+          },
+          {
+            "ru": "IQR=20−12=8",
+            "kk": "IQR=20−12=8",
+            "en": "IQR=20−12=8"
+          }
+        ],
+        "check": {
+          "ru": "IQR=20−12=8",
+          "kk": "IQR=20−12=8",
+          "en": "IQR=20−12=8"
+        },
+        "trap": {
+          "ru": "IQR измеряет ширину центральной половины данных.",
+          "kk": "IQR деректердің орталық жартысының енін өлшейді.",
+          "en": "IQR measures the width of the middle half."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Q1=9, Q3=24. Найди IQR.",
+            "kk": "Q1=9, Q3=24. IQR тап.",
+            "en": "Q1=9, Q3=24. Find IQR."
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "24−9=15",
+            "kk": "24−9=15",
+            "en": "24−9=15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-06",
@@ -2659,7 +4236,83 @@
         "ru": "Средний балл 20 учеников равен 70, 30 учеников — 80. Найдите общее среднее.",
         "kk": "20 оқушының орташа балы 70, 30 оқушыныкі 80. Жалпы орташа балды табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Общее среднее взвешивает средние групп по числу участников.",
+          "kk": "Жалпы орташа топтардың орташа мәнін қатысушылар саны бойынша салмақтайды.",
+          "en": "Combined mean weights group means by group sizes."
+        },
+        "hint": {
+          "ru": "Восстанови сумму баллов каждой группы.",
+          "kk": "Әр топтың балл қосындысын тап.",
+          "en": "Recover the total score of each group."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Восстанови сумму баллов каждой группы.",
+            "kk": "Әр топтың балл қосындысын тап.",
+            "en": "Recover the total score of each group."
+          },
+          {
+            "ru": "Общее среднее взвешивает средние групп по числу участников.",
+            "kk": "Жалпы орташа топтардың орташа мәнін қатысушылар саны бойынша салмақтайды.",
+            "en": "Combined mean weights group means by group sizes."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Восстанови сумму баллов каждой группы.",
+            "kk": "Әр топтың балл қосындысын тап.",
+            "en": "Recover the total score of each group."
+          },
+          {
+            "ru": "20×70=1400; 30×80=2400",
+            "kk": "20×70=1400; 30×80=2400",
+            "en": "20×70=1400; 30×80=2400"
+          },
+          {
+            "ru": "(1400+2400)/50=76",
+            "kk": "(1400+2400)/50=76",
+            "en": "(1400+2400)/50=76"
+          }
+        ],
+        "check": {
+          "ru": "(1400+2400)/50=76",
+          "kk": "(1400+2400)/50=76",
+          "en": "(1400+2400)/50=76"
+        },
+        "trap": {
+          "ru": "Простое среднее двух средних неверно при разных размерах групп.",
+          "kk": "Топ көлемдері әртүрлі болса, екі орташаның жай орташа мәні қате.",
+          "en": "Unweighted mean of group means is wrong for unequal group sizes."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "10 учеников имеют среднее 60, 30 — среднее 80. Найди общее среднее.",
+            "kk": "10 оқушының орташа мәні 60, 30-ының 80. Жалпы орташаны тап.",
+            "en": "10 students average 60; 30 average 80. Find combined mean."
+          },
+          "answer": "75",
+          "solution": {
+            "ru": "(10×60+30×80)/40=75",
+            "kk": "(10×60+30×80)/40=75",
+            "en": "(10×60+30×80)/40=75"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-09",
@@ -2682,7 +4335,83 @@
         "ru": "Среднее пяти чисел равно 12. Четыре числа: 10,11,13,14. Найдите пятое.",
         "kk": "Бес санның ортасы 12. Төртеуі 10,11,13,14. Бесіншісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Неизвестное значение = общая сумма − сумма известных.",
+          "kk": "Белгісіз мән = жалпы қосынды − белгілі мәндер қосындысы.",
+          "en": "Missing value = total minus known sum."
+        },
+        "hint": {
+          "ru": "По среднему 12 и пяти наблюдениям найди общую сумму.",
+          "kk": "Орташа 12 және бес бақылау арқылы жалпы қосындыны тап.",
+          "en": "Recover total from mean 12 and five observations."
+        },
+        "progressive_hints": [
+          {
+            "ru": "По среднему 12 и пяти наблюдениям найди общую сумму.",
+            "kk": "Орташа 12 және бес бақылау арқылы жалпы қосындыны тап.",
+            "en": "Recover total from mean 12 and five observations."
+          },
+          {
+            "ru": "Неизвестное значение = общая сумма − сумма известных.",
+            "kk": "Белгісіз мән = жалпы қосынды − белгілі мәндер қосындысы.",
+            "en": "Missing value = total minus known sum."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "По среднему 12 и пяти наблюдениям найди общую сумму.",
+            "kk": "Орташа 12 және бес бақылау арқылы жалпы қосындыны тап.",
+            "en": "Recover total from mean 12 and five observations."
+          },
+          {
+            "ru": "5×12=60; 10+11+13+14=48",
+            "kk": "5×12=60; 10+11+13+14=48",
+            "en": "5×12=60; 10+11+13+14=48"
+          },
+          {
+            "ru": "60−48=12",
+            "kk": "60−48=12",
+            "en": "60−48=12"
+          }
+        ],
+        "check": {
+          "ru": "60−48=12",
+          "kk": "60−48=12",
+          "en": "60−48=12"
+        },
+        "trap": {
+          "ru": "Среднее не обязано совпадать с неизвестным значением.",
+          "kk": "Орташа белгісіз мәнге тең болуға міндетті емес.",
+          "en": "The mean need not equal the missing value."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Четыре числа имеют среднее 10. Три из них 7,9,11. Найди четвёртое.",
+            "kk": "Төрт санның орташа мәні 10. Үшеуі 7,9,11. Төртіншіні тап.",
+            "en": "Four numbers average 10. Three are 7,9,11. Find fourth."
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "4×10−(7+9+11)=13",
+            "kk": "4×10−(7+9+11)=13",
+            "en": "4×10−(7+9+11)=13"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-10",
@@ -2705,7 +4434,83 @@
         "ru": "Среднее пяти значений равно 18. Добавили шестое, новое среднее 20. Найдите добавленное значение.",
         "kk": "Бес мәннің ортасы 18. Алтыншы мән қосылғанда жаңа орта 20. Қосылған мәнді табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При добавлении одного числа разность новой и старой сумм равна этому числу.",
+          "kk": "Бір сан қосылғанда жаңа және ескі қосынды айырмасы сол санға тең.",
+          "en": "When one value is added, new total minus old total gives that value."
+        },
+        "hint": {
+          "ru": "Восстанови суммы до и после добавления.",
+          "kk": "Қосуға дейінгі және кейінгі қосындыларды тап.",
+          "en": "Recover totals before and after addition."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Восстанови суммы до и после добавления.",
+            "kk": "Қосуға дейінгі және кейінгі қосындыларды тап.",
+            "en": "Recover totals before and after addition."
+          },
+          {
+            "ru": "При добавлении одного числа разность новой и старой сумм равна этому числу.",
+            "kk": "Бір сан қосылғанда жаңа және ескі қосынды айырмасы сол санға тең.",
+            "en": "When one value is added, new total minus old total gives that value."
+          },
+          {
+            "ru": "Запиши промежуточный результат, прежде чем вводить ответ.",
+            "kk": "Жауап енгізбес бұрын аралық нәтижені жаз.",
+            "en": "Write an intermediate result before entering the answer."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Восстанови суммы до и после добавления.",
+            "kk": "Қосуға дейінгі және кейінгі қосындыларды тап.",
+            "en": "Recover totals before and after addition."
+          },
+          {
+            "ru": "old=5×18=90; new=6×20=120",
+            "kk": "old=5×18=90; new=6×20=120",
+            "en": "old=5×18=90; new=6×20=120"
+          },
+          {
+            "ru": "120−90=30",
+            "kk": "120−90=30",
+            "en": "120−90=30"
+          }
+        ],
+        "check": {
+          "ru": "120−90=30",
+          "kk": "120−90=30",
+          "en": "120−90=30"
+        },
+        "trap": {
+          "ru": "Разность средних не равна добавленному числу.",
+          "kk": "Орташалар айырмасы қосылған санға тең емес.",
+          "en": "The difference of means is not the added number."
+        },
+        "alternative": {
+          "ru": "Проверь результат обратной операцией или небольшим набором чисел.",
+          "kk": "Нәтижені кері амалмен не шағын сандар жиынымен тексер.",
+          "en": "Verify by reversing the calculation or using a small data set."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Четыре числа имеют среднее 10, после добавления пятого среднее 12. Найди пятое.",
+            "kk": "Төрт санның орташа мәні 10, бесінші қосылған соң 12. Бесіншіні тап.",
+            "en": "Four numbers average 10; after adding a fifth, mean is 12. Find fifth."
+          },
+          "answer": "20",
+          "solution": {
+            "ru": "5×12−4×10=20",
+            "kk": "5×12−4×10=20",
+            "en": "5×12−4×10=20"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-01",

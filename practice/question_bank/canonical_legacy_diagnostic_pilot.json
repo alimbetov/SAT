@@ -2031,7 +2031,106 @@
         "en": "So far links experience to the period up to now. Use Present Perfect, have plus past participle: have seen. No finished past time is specified."
       },
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Perfect связывает прошлый опыт с периодом до настоящего.",
+          "kk": "Present Perfect өткен тәжірибені қазіргіге дейінгі кезеңмен байланыстырады.",
+          "en": "Present perfect links past experience to time up to now."
+        },
+        "hint": {
+          "ru": "So far означает до настоящего момента.",
+          "kk": "So far қазіргі сәтке дейін дегенді білдіреді.",
+          "en": "So far means up to now."
+        },
+        "progressive_hints": [
+          {
+            "ru": "So far означает до настоящего момента.",
+            "kk": "So far қазіргі сәтке дейін дегенді білдіреді.",
+            "en": "So far means up to now."
+          },
+          {
+            "ru": "I + have + past participle; see–saw–seen.",
+            "kk": "I + have + past participle; see–saw–seen.",
+            "en": "I takes have + participle; see–saw–seen."
+          },
+          {
+            "ru": "Present Perfect связывает прошлый опыт с периодом до настоящего.",
+            "kk": "Present Perfect өткен тәжірибені қазіргіге дейінгі кезеңмен байланыстырады.",
+            "en": "Present perfect links past experience to time up to now."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "So far означает до настоящего момента.",
+            "kk": "So far қазіргі сәтке дейін дегенді білдіреді.",
+            "en": "So far means up to now."
+          },
+          {
+            "ru": "I + have + past participle; see–saw–seen.",
+            "kk": "I + have + past participle; see–saw–seen.",
+            "en": "I takes have + participle; see–saw–seen."
+          },
+          {
+            "ru": "I have seen that film three times so far.",
+            "kk": "I have seen that film three times so far.",
+            "en": "I have seen that film three times so far."
+          }
+        ],
+        "check": {
+          "ru": "I have seen that film three times so far.",
+          "kk": "I have seen that film three times so far.",
+          "en": "I have seen that film three times so far."
+        },
+        "trap": {
+          "ru": "Saw — простое прошедшее, не ожидаемая форма с so far.",
+          "kk": "Saw жай өткен шақ, so far үшін күтілетін түр емес.",
+          "en": "Saw is past simple, not the expected form with so far."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "So far, I ___ three chapters. (read)",
+            "kk": "So far, I ___ three chapters. (read)",
+            "en": "So far, I ___ three chapters. (read)"
+          },
+          "answer": "have read",
+          "solution": {
+            "ru": "I + have + read",
+            "kk": "I + have + read",
+            "en": "I + have + read"
+          }
+        },
+        "option_rationales": {
+          "saw": {
+            "ru": "Saw — простое прошедшее, не ожидаемая форма с so far.",
+            "kk": "Saw жай өткен шақ, so far үшін күтілетін түр емес.",
+            "en": "Saw is past simple, not the expected form with so far."
+          },
+          "have seen": {
+            "ru": "Have seen соответствует периоду до настоящего.",
+            "kk": "Have seen қазіргіге дейінгі кезеңге сай.",
+            "en": "Have seen fits the period up to now."
+          },
+          "was seeing": {
+            "ru": "Was seeing выражает прошлый процесс.",
+            "kk": "Was seeing өткен үдерісті білдіреді.",
+            "en": "Was seeing marks past progress."
+          },
+          "see": {
+            "ru": "See — настоящее простое.",
+            "kk": "See — жай осы шақ.",
+            "en": "See is present simple."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-01-Q2",
@@ -2056,7 +2155,106 @@
         "en": "In 2024 identifies a specific completed past period. Choose traveled. Had traveled would require an additional past reference point."
       },
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Simple употребляется с явно завершённым временем прошлого.",
+          "kk": "Past Simple өткен шақтағы нақты аяқталған уақытпен қолданылады.",
+          "en": "Past simple is used with a finished past time."
+        },
+        "hint": {
+          "ru": "In 2024 указывает на завершённый год.",
+          "kk": "In 2024 аяқталған жылды көрсетеді.",
+          "en": "In 2024 identifies a finished year."
+        },
+        "progressive_hints": [
+          {
+            "ru": "In 2024 указывает на завершённый год.",
+            "kk": "In 2024 аяқталған жылды көрсетеді.",
+            "en": "In 2024 identifies a finished year."
+          },
+          {
+            "ru": "Travel → traveled (US spelling).",
+            "kk": "Travel → traveled (US spelling).",
+            "en": "Travel becomes traveled (US spelling)."
+          },
+          {
+            "ru": "Past Simple употребляется с явно завершённым временем прошлого.",
+            "kk": "Past Simple өткен шақтағы нақты аяқталған уақытпен қолданылады.",
+            "en": "Past simple is used with a finished past time."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "In 2024 указывает на завершённый год.",
+            "kk": "In 2024 аяқталған жылды көрсетеді.",
+            "en": "In 2024 identifies a finished year."
+          },
+          {
+            "ru": "Travel → traveled (US spelling).",
+            "kk": "Travel → traveled (US spelling).",
+            "en": "Travel becomes traveled (US spelling)."
+          },
+          {
+            "ru": "We traveled to Astana in 2024.",
+            "kk": "We traveled to Astana in 2024.",
+            "en": "We traveled to Astana in 2024."
+          }
+        ],
+        "check": {
+          "ru": "We traveled to Astana in 2024.",
+          "kk": "We traveled to Astana in 2024.",
+          "en": "We traveled to Astana in 2024."
+        },
+        "trap": {
+          "ru": "Have traveled не стандартно с завершённым in 2024.",
+          "kk": "Have traveled аяқталған in 2024-пен стандартты емес.",
+          "en": "Have traveled does not normally take finished in 2024."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "We ___ to the museum last Saturday. (go)",
+            "kk": "We ___ to the museum last Saturday. (go)",
+            "en": "We ___ to the museum last Saturday. (go)"
+          },
+          "answer": "went",
+          "solution": {
+            "ru": "go → went",
+            "kk": "go → went",
+            "en": "go → went"
+          }
+        },
+        "option_rationales": {
+          "have traveled": {
+            "ru": "Have traveled не стандартно с завершённым in 2024.",
+            "kk": "Have traveled аяқталған in 2024-пен стандартты емес.",
+            "en": "Have traveled does not normally take finished in 2024."
+          },
+          "travel": {
+            "ru": "Travel — настоящее время.",
+            "kk": "Travel — осы шақ.",
+            "en": "Travel is present."
+          },
+          "traveled": {
+            "ru": "Traveled соответствует завершённому периоду.",
+            "kk": "Traveled аяқталған кезеңге сай.",
+            "en": "Traveled fits the finished period."
+          },
+          "had traveled": {
+            "ru": "Had traveled требует более позднего прошлого ориентира.",
+            "kk": "Had traveled кейінгі өткен бағдарды қажет етеді.",
+            "en": "Had traveled needs a later past reference."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-01-Q3",
@@ -2081,7 +2279,106 @@
         "en": "Since 2022 marks the starting point, and still indicates continuation. Use Present Perfect: has worked."
       },
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Perfect может описывать действие, начавшееся в прошлом и продолжающееся сейчас.",
+          "kk": "Present Perfect өткенде басталып, қазір жалғасатын әрекетті сипаттай алады.",
+          "en": "Present perfect can describe activity continuing from the past."
+        },
+        "hint": {
+          "ru": "Since 2022 задаёт начало, still — продолжение.",
+          "kk": "Since 2022 басталуын, still жалғасуын көрсетеді.",
+          "en": "Since 2022 marks the start; still signals continuation."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Since 2022 задаёт начало, still — продолжение.",
+            "kk": "Since 2022 басталуын, still жалғасуын көрсетеді.",
+            "en": "Since 2022 marks the start; still signals continuation."
+          },
+          {
+            "ru": "She требует has; work → worked.",
+            "kk": "She үшін has; work → worked.",
+            "en": "She takes has; work becomes worked."
+          },
+          {
+            "ru": "Present Perfect может описывать действие, начавшееся в прошлом и продолжающееся сейчас.",
+            "kk": "Present Perfect өткенде басталып, қазір жалғасатын әрекетті сипаттай алады.",
+            "en": "Present perfect can describe activity continuing from the past."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Since 2022 задаёт начало, still — продолжение.",
+            "kk": "Since 2022 басталуын, still жалғасуын көрсетеді.",
+            "en": "Since 2022 marks the start; still signals continuation."
+          },
+          {
+            "ru": "She требует has; work → worked.",
+            "kk": "She үшін has; work → worked.",
+            "en": "She takes has; work becomes worked."
+          },
+          {
+            "ru": "She has worked here since 2022.",
+            "kk": "She has worked here since 2022.",
+            "en": "She has worked here since 2022."
+          }
+        ],
+        "check": {
+          "ru": "She has worked here since 2022.",
+          "kk": "She has worked here since 2022.",
+          "en": "She has worked here since 2022."
+        },
+        "trap": {
+          "ru": "Worked не выражает продолжающийся интервал до сейчас.",
+          "kk": "Worked қазіргіге дейін жалғасқан кезеңді білдірмейді.",
+          "en": "Worked does not mark the interval continuing to now."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "He ___ here since 2020 and still lives here. (live)",
+            "kk": "He ___ here since 2020 and still lives here. (live)",
+            "en": "He ___ here since 2020 and still lives here. (live)"
+          },
+          "answer": "has lived",
+          "solution": {
+            "ru": "he + has + lived",
+            "kk": "he + has + lived",
+            "en": "he + has + lived"
+          }
+        },
+        "option_rationales": {
+          "worked": {
+            "ru": "Worked не выражает продолжающийся интервал до сейчас.",
+            "kk": "Worked қазіргіге дейін жалғасқан кезеңді білдірмейді.",
+            "en": "Worked does not mark the interval continuing to now."
+          },
+          "has worked": {
+            "ru": "Has worked связывает начало и настоящее.",
+            "kk": "Has worked басталу мен қазіргі уақытты байланыстырады.",
+            "en": "Has worked links the start to now."
+          },
+          "works": {
+            "ru": "Works обычно не сочетается с since 2022 в таком значении.",
+            "kk": "Works бұл мағынада since 2022-пен әдетте үйлеспейді.",
+            "en": "Works does not normally fit since 2022 here."
+          },
+          "had worked": {
+            "ru": "Had worked требует прошлого ориентира.",
+            "kk": "Had worked өткен шақ бағдарын қажет етеді.",
+            "en": "Had worked requires a past reference."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-01-Q4",
@@ -2106,7 +2403,106 @@
         "en": "After auxiliary have, use the past participle: eat–ate–eaten. The correct question is Have you ever eaten sushi?"
       },
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Have + past participle образует Present Perfect.",
+          "kk": "Have + past participle Present Perfect жасайды.",
+          "en": "Have + past participle forms present perfect."
+        },
+        "hint": {
+          "ru": "Have уже находится перед you.",
+          "kk": "Have you-дың алдында тұр.",
+          "en": "Have already precedes you."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Have уже находится перед you.",
+            "kk": "Have you-дың алдында тұр.",
+            "en": "Have already precedes you."
+          },
+          {
+            "ru": "Eat–ate–eaten: нужна третья форма.",
+            "kk": "Eat–ate–eaten: үшінші түр керек.",
+            "en": "Eat–ate–eaten: use the third form."
+          },
+          {
+            "ru": "Have + past participle образует Present Perfect.",
+            "kk": "Have + past participle Present Perfect жасайды.",
+            "en": "Have + past participle forms present perfect."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Have уже находится перед you.",
+            "kk": "Have you-дың алдында тұр.",
+            "en": "Have already precedes you."
+          },
+          {
+            "ru": "Eat–ate–eaten: нужна третья форма.",
+            "kk": "Eat–ate–eaten: үшінші түр керек.",
+            "en": "Eat–ate–eaten: use the third form."
+          },
+          {
+            "ru": "Have you ever eaten sushi?",
+            "kk": "Have you ever eaten sushi?",
+            "en": "Have you ever eaten sushi?"
+          }
+        ],
+        "check": {
+          "ru": "Have you ever eaten sushi?",
+          "kk": "Have you ever eaten sushi?",
+          "en": "Have you ever eaten sushi?"
+        },
+        "trap": {
+          "ru": "Eat — начальная форма.",
+          "kk": "Eat — бастапқы түр.",
+          "en": "Eat is base form."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Have you ever ___ a horse? (ride)",
+            "kk": "Have you ever ___ a horse? (ride)",
+            "en": "Have you ever ___ a horse? (ride)"
+          },
+          "answer": "ridden",
+          "solution": {
+            "ru": "ride–rode–ridden",
+            "kk": "ride–rode–ridden",
+            "en": "ride–rode–ridden"
+          }
+        },
+        "option_rationales": {
+          "eat": {
+            "ru": "Eat — начальная форма.",
+            "kk": "Eat — бастапқы түр.",
+            "en": "Eat is base form."
+          },
+          "ate": {
+            "ru": "Ate — Past Simple.",
+            "kk": "Ate — Past Simple.",
+            "en": "Ate is past simple."
+          },
+          "eaten": {
+            "ru": "Eaten — past participle.",
+            "kk": "Eaten — өткен есімше.",
+            "en": "Eaten is past participle."
+          },
+          "eating": {
+            "ru": "Eating — -ing, не V3.",
+            "kk": "Eating — -ing, V3 емес.",
+            "en": "Eating is -ing, not V3."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B1-01-Q5",
@@ -2131,7 +2527,106 @@
         "en": "For introduces a duration: for five years. Since introduces a starting point: since 2021. Five years is a duration."
       },
       "level": "B1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "For вводит длительность, since — начальную точку.",
+          "kk": "For ұзақтықты, since бастапқы нүктені білдіреді.",
+          "en": "For introduces duration; since introduces a starting point."
+        },
+        "hint": {
+          "ru": "Five years отвечает на how long, а не since when.",
+          "kk": "Five years since when емес, how long сұрағына жауап береді.",
+          "en": "Five years answers how long, not since when."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Five years отвечает на how long, а не since when.",
+            "kk": "Five years since when емес, how long сұрағына жауап береді.",
+            "en": "Five years answers how long, not since when."
+          },
+          {
+            "ru": "Период выражаем for + длительность.",
+            "kk": "Кезеңді for + ұзақтық арқылы береміз.",
+            "en": "Use for + duration."
+          },
+          {
+            "ru": "For вводит длительность, since — начальную точку.",
+            "kk": "For ұзақтықты, since бастапқы нүктені білдіреді.",
+            "en": "For introduces duration; since introduces a starting point."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Five years отвечает на how long, а не since when.",
+            "kk": "Five years since when емес, how long сұрағына жауап береді.",
+            "en": "Five years answers how long, not since when."
+          },
+          {
+            "ru": "Период выражаем for + длительность.",
+            "kk": "Кезеңді for + ұзақтық арқылы береміз.",
+            "en": "Use for + duration."
+          },
+          {
+            "ru": "We have lived in this city for five years.",
+            "kk": "We have lived in this city for five years.",
+            "en": "We have lived in this city for five years."
+          }
+        ],
+        "check": {
+          "ru": "We have lived in this city for five years.",
+          "kk": "We have lived in this city for five years.",
+          "en": "We have lived in this city for five years."
+        },
+        "trap": {
+          "ru": "Since требует начальную точку.",
+          "kk": "Since бастапқы нүктені қажет етеді.",
+          "en": "Since takes a starting point."
+        },
+        "alternative": {
+          "ru": "Переформулируй исходное предложение, сохраняя его смысл, и проверь выбранную грамматическую конструкцию.",
+          "kk": "Бастапқы сөйлемді мағынасын сақтап қайта құрып, таңдалған грамматикалық құрылымды тексер.",
+          "en": "Paraphrase the original sentence without changing its meaning and check the grammatical construction."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "They have worked here ___ three months. (for / since)",
+            "kk": "They have worked here ___ three months. (for / since)",
+            "en": "They have worked here ___ three months. (for / since)"
+          },
+          "answer": "for",
+          "solution": {
+            "ru": "for + three months",
+            "kk": "for + three months",
+            "en": "for + three months"
+          }
+        },
+        "option_rationales": {
+          "since": {
+            "ru": "Since требует начальную точку.",
+            "kk": "Since бастапқы нүктені қажет етеді.",
+            "en": "Since takes a starting point."
+          },
+          "during": {
+            "ru": "During указывает период, внутри которого происходит событие, не эту длительность.",
+            "kk": "During оқиға өтетін кезеңді көрсетеді, бұл ұзақтықты емес.",
+            "en": "During locates an event within a period, not this duration."
+          },
+          "for": {
+            "ru": "For вводит длительность.",
+            "kk": "For ұзақтықты білдіреді.",
+            "en": "For introduces duration."
+          },
+          "from": {
+            "ru": "From требует начальную границу.",
+            "kk": "From бастапқы шекараны қажет етеді.",
+            "en": "From requires a starting boundary."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "D1-EN-B2-04-Q1",
