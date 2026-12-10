@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(571,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(571,transfers);
+            assertEquals(631,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(631,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -119,6 +119,18 @@ class ExtraLessonTest {
             var lesson=bank.extra("dg",n,lang).orElseThrow();
             assertEquals(3,lesson.steps().size());
             assertTrue(bank.checkTransfer("dg",n,lang,expected.get(n-1)).orElseThrow().correct(),"dg/"+n);
+            assertFalse(bank.checkTransfer("dg",n,lang,"wrong answer").orElseThrow().correct());
+            assertEquals(bank.question("dg",n,lang).options().size(),lesson.options().size());
+        }
+    }
+    @Test void remainingGeometryExtraTransferKeys(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var expected=java.util.List.of("18","16","36","1/4","2","7","4","70","90","2","150","6","16","5","10","15","5","3","36","4","107","127","80","109","76","21","52","10","2","90","43","63","81","42","21","70","76","24","-3","28","13","17","7/25","9","18","0.75","66","12","15/17","8/17","25","12","8/17","13","22","41","3/5","21","62","15");
+        assertEquals(60,expected.size());
+        for(String lang:new String[]{"ru","kk","en"})for(int n=21;n<=80;n++){
+            var lesson=bank.extra("dg",n,lang).orElseThrow();
+            assertEquals(3,lesson.steps().size());
+            assertTrue(bank.checkTransfer("dg",n,lang,expected.get(n-21)).orElseThrow().correct(),"dg/"+n);
             assertFalse(bank.checkTransfer("dg",n,lang,"wrong answer").orElseThrow().correct());
             assertEquals(bank.question("dg",n,lang).options().size(),lesson.options().size());
         }

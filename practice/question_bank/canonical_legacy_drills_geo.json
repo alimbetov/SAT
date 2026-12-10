@@ -1919,7 +1919,66 @@
         "ru": "Радиус окружности 7. Найдите диаметр.",
         "kk": "Шеңбер радиусы 7. Диаметрін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Диаметр равен двум радиусам.",
+          "kk": "Диаметр екі радиусқа тең.",
+          "en": "Diameter equals twice the radius."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "d=2r",
+            "kk": "d=2r",
+            "en": "d=2r"
+          },
+          {
+            "ru": "d=2×7",
+            "kk": "d=2×7",
+            "en": "d=2×7"
+          },
+          {
+            "ru": "d=14",
+            "kk": "d=14",
+            "en": "d=14"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: d=14",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: d=14",
+          "en": "Check the result against the original relation: d=14"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус 9. Найди диаметр.",
+            "kk": "Радиус 9. Диаметрді тап.",
+            "en": "Radius 9. Find diameter."
+          },
+          "answer": "18",
+          "solution": {
+            "ru": "2×9=18",
+            "kk": "2×9=18",
+            "en": "2×9=18"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-02",
@@ -1942,7 +2001,66 @@
         "ru": "Длина окружности радиуса 5 равна kπ. Найдите k.",
         "kk": "Радиусы 5 шеңбердің ұзындығы kπ. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Длина окружности равна 2πr.",
+          "kk": "Шеңбер ұзындығы 2πr-ге тең.",
+          "en": "Circumference equals 2πr."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "C=2πr",
+            "kk": "C=2πr",
+            "en": "C=2πr"
+          },
+          {
+            "ru": "C=2π×5",
+            "kk": "C=2π×5",
+            "en": "C=2π×5"
+          },
+          {
+            "ru": "C=10π; k=10",
+            "kk": "C=10π; k=10",
+            "en": "C=10π; k=10"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: C=10π; k=10",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: C=10π; k=10",
+          "en": "Check the result against the original relation: C=10π; k=10"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус 8, длина окружности C=kπ. Найди k.",
+            "kk": "Радиус 8, шеңбер ұзындығы C=kπ. k тап.",
+            "en": "Radius 8, circumference C=kπ. Find k."
+          },
+          "answer": "16",
+          "solution": {
+            "ru": "2×8=16",
+            "kk": "2×8=16",
+            "en": "2×8=16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-03",
@@ -1965,7 +2083,66 @@
         "ru": "Площадь круга радиуса 5 равна kπ. Найдите k.",
         "kk": "Радиусы 5 дөңгелектің ауданы kπ. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь круга равна πr².",
+          "kk": "Дөңгелек ауданы πr²-ге тең.",
+          "en": "Disk area equals πr²."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "A=πr²",
+            "kk": "A=πr²",
+            "en": "A=πr²"
+          },
+          {
+            "ru": "A=π×5²",
+            "kk": "A=π×5²",
+            "en": "A=π×5²"
+          },
+          {
+            "ru": "A=25π; k=25",
+            "kk": "A=25π; k=25",
+            "en": "A=25π; k=25"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: A=25π; k=25",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: A=25π; k=25",
+          "en": "Check the result against the original relation: A=25π; k=25"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус 6, площадь A=kπ. Найди k.",
+            "kk": "Радиус 6, аудан A=kπ. k тап.",
+            "en": "Radius 6, area A=kπ. Find k."
+          },
+          "answer": "36",
+          "solution": {
+            "ru": "6²=36",
+            "kk": "6²=36",
+            "en": "6²=36"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-04",
@@ -2017,7 +2194,88 @@
           "kk": "3π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Полный оборот равен 360° или 2π радиан.",
+          "kk": "Толық айналым 360° немесе 2π радианға тең.",
+          "en": "A full turn is 360° or 2π radians."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "180°=π rad",
+            "kk": "180°=π rad",
+            "en": "180°=π rad"
+          },
+          {
+            "ru": "60/180=1/3",
+            "kk": "60/180=1/3",
+            "en": "60/180=1/3"
+          },
+          {
+            "ru": "60°=π/3 rad",
+            "kk": "60°=π/3 rad",
+            "en": "60°=π/3 rad"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: 60°=π/3 rad",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: 60°=π/3 rad",
+          "en": "Check the result against the original relation: 60°=π/3 rad"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "θ=45°; θ=kπ rad; k=?",
+            "kk": "θ=45°; θ=kπ rad; k=?",
+            "en": "θ=45°; θ=kπ rad; k=?"
+          },
+          "answer": "1/4",
+          "solution": {
+            "ru": "45/180=1/4",
+            "kk": "45/180=1/4",
+            "en": "45/180=1/4"
+          }
+        },
+        "option_rationales": {
+          "π/6": {
+            "ru": "π/6=30°",
+            "kk": "π/6=30°",
+            "en": "π/6=30°"
+          },
+          "π/3": {
+            "ru": "π/3=60°",
+            "kk": "π/3=60°",
+            "en": "π/3=60°"
+          },
+          "2π/3": {
+            "ru": "2π/3=120°",
+            "kk": "2π/3=120°",
+            "en": "2π/3=120°"
+          },
+          "3π": {
+            "ru": "3π=540°",
+            "kk": "3π=540°",
+            "en": "3π=540°"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-05",
@@ -2069,7 +2327,88 @@
           "kk": "(-3,-2)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В стандартном уравнении окружности (x−h)²+(y−k)²=r² центр (h,k).",
+          "kk": "(x−h)²+(y−k)²=r² стандарт теңдеуінде центр (h,k).",
+          "en": "In standard circle form (x−h)²+(y−k)²=r², the center is (h,k)."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "x−3=x−h",
+            "kk": "x−3=x−h",
+            "en": "x−3=x−h"
+          },
+          {
+            "ru": "y+2=y−(−2)",
+            "kk": "y+2=y−(−2)",
+            "en": "y+2=y−(−2)"
+          },
+          {
+            "ru": "(h,k)=(3,−2)",
+            "kk": "(h,k)=(3,−2)",
+            "en": "(h,k)=(3,−2)"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: (h,k)=(3,−2)",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: (h,k)=(3,−2)",
+          "en": "Check the result against the original relation: (h,k)=(3,−2)"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "(x+4)²+(y−6)²=9; h+k=?",
+            "kk": "(x+4)²+(y−6)²=9; h+k=?",
+            "en": "(x+4)²+(y−6)²=9; h+k=?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "h=−4; k=6; −4+6=2",
+            "kk": "h=−4; k=6; −4+6=2",
+            "en": "h=−4; k=6; −4+6=2"
+          }
+        },
+        "option_rationales": {
+          "(3,2)": {
+            "ru": "y+2=y−(−2) ≠ y−2",
+            "kk": "y+2=y−(−2) ≠ y−2",
+            "en": "y+2=y−(−2) ≠ y−2"
+          },
+          "(-3,2)": {
+            "ru": "x−3 ≠ x+3",
+            "kk": "x−3 ≠ x+3",
+            "en": "x−3 ≠ x+3"
+          },
+          "(3,-2)": {
+            "ru": "(h,k)=(3,−2)",
+            "kk": "(h,k)=(3,−2)",
+            "en": "(h,k)=(3,−2)"
+          },
+          "(-3,-2)": {
+            "ru": "x−3 ≠ x+3",
+            "kk": "x−3 ≠ x+3",
+            "en": "x−3 ≠ x+3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-06",
@@ -2092,7 +2431,66 @@
         "ru": "Найдите радиус окружности (x−3)²+(y+2)²=25.",
         "kk": "(x−3)²+(y+2)²=25 шеңберінің радиусын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В стандартном уравнении окружности (x−h)²+(y−k)²=r² центр (h,k).",
+          "kk": "(x−h)²+(y−k)²=r² стандарт теңдеуінде центр (h,k).",
+          "en": "In standard circle form (x−h)²+(y−k)²=r², the center is (h,k)."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "r²=25",
+            "kk": "r²=25",
+            "en": "r²=25"
+          },
+          {
+            "ru": "r=√25",
+            "kk": "r=√25",
+            "en": "r=√25"
+          },
+          {
+            "ru": "r=5",
+            "kk": "r=5",
+            "en": "r=5"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: r=5",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: r=5",
+          "en": "Check the result against the original relation: r=5"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "(x−1)²+(y+3)²=49; r=?",
+            "kk": "(x−1)²+(y+3)²=49; r=?",
+            "en": "(x−1)²+(y+3)²=49; r=?"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "√49=7",
+            "kk": "√49=7",
+            "en": "√49=7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-07",
@@ -2115,7 +2513,66 @@
         "ru": "Радиус 10, центральный угол 72°. Длина дуги kπ. Найдите k.",
         "kk": "Радиус 10, центрлік бұрыш 72°. Доға ұзындығы kπ. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Длина дуги равна доле окружности или rθ при θ в радианах.",
+          "kk": "Доға ұзындығы шеңбер ұзындығының үлесіне немесе θ радиан болса rθ-ға тең.",
+          "en": "Arc length is a fraction of circumference, or rθ for radians."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "s=(72/360)×2π×10",
+            "kk": "s=(72/360)×2π×10",
+            "en": "s=(72/360)×2π×10"
+          },
+          {
+            "ru": "s=(1/5)×20π",
+            "kk": "s=(1/5)×20π",
+            "en": "s=(1/5)×20π"
+          },
+          {
+            "ru": "s=4π; k=4",
+            "kk": "s=4π; k=4",
+            "en": "s=4π; k=4"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: s=4π; k=4",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: s=4π; k=4",
+          "en": "Check the result against the original relation: s=4π; k=4"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "r=12; θ=60°; s=kπ; k=?",
+            "kk": "r=12; θ=60°; s=kπ; k=?",
+            "en": "r=12; θ=60°; s=kπ; k=?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "60/360×24=4",
+            "kk": "60/360×24=4",
+            "en": "60/360×24=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-08",
@@ -2138,7 +2595,66 @@
         "ru": "Центральный угол 100° и вписанный угол опираются на одну дугу. Найдите вписанный угол.",
         "kk": "100° центрлік бұрыш пен іштей сызылған бұрыш бір доғаға тіреледі. Іштей сызылған бұрышты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вписанный угол равен половине центрального угла, опирающегося на ту же дугу.",
+          "kk": "Іштей сызылған бұрыш сол доғаға тірелетін центрлік бұрыштың жартысына тең.",
+          "en": "An inscribed angle is half the central angle subtending the same arc."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "α=100°",
+            "kk": "α=100°",
+            "en": "α=100°"
+          },
+          {
+            "ru": "β=α/2",
+            "kk": "β=α/2",
+            "en": "β=α/2"
+          },
+          {
+            "ru": "β=50°",
+            "kk": "β=50°",
+            "en": "β=50°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: β=50°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: β=50°",
+          "en": "Check the result against the original relation: β=50°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=140°; β=?",
+            "kk": "α=140°; β=?",
+            "en": "α=140°; β=?"
+          },
+          "answer": "70",
+          "solution": {
+            "ru": "140/2=70",
+            "kk": "140/2=70",
+            "en": "140/2=70"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-09",
@@ -2190,7 +2706,88 @@
           "kk": "Байланыс жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Касательная перпендикулярна радиусу в точке касания.",
+          "kk": "Жанама жанасу нүктесіндегі радиусқа перпендикуляр.",
+          "en": "A tangent is perpendicular to the radius at tangency."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "OT=r",
+            "kk": "OT=r",
+            "en": "OT=r"
+          },
+          {
+            "ru": "T ∈ tangent",
+            "kk": "T ∈ tangent",
+            "en": "T ∈ tangent"
+          },
+          {
+            "ru": "OT ⟂ tangent",
+            "kk": "OT ⟂ tangent",
+            "en": "OT ⟂ tangent"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: OT ⟂ tangent",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: OT ⟂ tangent",
+          "en": "Check the result against the original relation: OT ⟂ tangent"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "r=8; ∠(radius,tangent)=? (°)",
+            "kk": "r=8; ∠(radius,tangent)=? (°)",
+            "en": "r=8; ∠(radius,tangent)=? (°)"
+          },
+          "answer": "90",
+          "solution": {
+            "ru": "OT ⟂ tangent ⇒ 90°",
+            "kk": "OT ⟂ tangent ⇒ 90°",
+            "en": "OT ⟂ tangent ⇒ 90°"
+          }
+        },
+        "option_rationales": {
+          "parallel to tangent": {
+            "ru": "Радиус и касательная образуют прямой угол, не параллельны.",
+            "kk": "Радиус пен жанама тік бұрыш құрайды, параллель емес.",
+            "en": "Radius and tangent form a right angle, not parallel."
+          },
+          "perpendicular to tangent": {
+            "ru": "∠OTP=90°",
+            "kk": "∠OTP=90°",
+            "en": "∠OTP=90°"
+          },
+          "same line": {
+            "ru": "Они пересекаются в точке касания, но не совпадают.",
+            "kk": "Олар жанасу нүктесінде қиылысады, бірақ беттеспейді.",
+            "en": "They intersect at tangency but are not the same line."
+          },
+          "unrelated": {
+            "ru": "Перпендикулярность следует из свойства касательной.",
+            "kk": "Перпендикулярлық жанама қасиетінен шығады.",
+            "en": "Perpendicularity follows from the tangent theorem."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-10",
@@ -2213,7 +2810,66 @@
         "ru": "На единичной окружности θ=π/3. Ордината равна √3/2. Введите число под корнем.",
         "kk": "Бірлік шеңберде θ=π/3. Ордината √3/2-ге тең. Түбір астындағы санды енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "На единичной окружности координаты точки равны (cos θ, sin θ).",
+          "kk": "Бірлік шеңбердегі нүктенің координаталары (cos θ, sin θ).",
+          "en": "A unit-circle point has coordinates (cos θ, sin θ)."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "θ=π/3=60°",
+            "kk": "θ=π/3=60°",
+            "en": "θ=π/3=60°"
+          },
+          {
+            "ru": "y=sin60°=√3/2",
+            "kk": "y=sin60°=√3/2",
+            "en": "y=sin60°=√3/2"
+          },
+          {
+            "ru": "n=3",
+            "kk": "n=3",
+            "en": "n=3"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: n=3",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: n=3",
+          "en": "Check the result against the original relation: n=3"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "θ=π/4; y=√n/2; n=?",
+            "kk": "θ=π/4; y=√n/2; n=?",
+            "en": "θ=π/4; y=√n/2; n=?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "sin45°=√2/2",
+            "kk": "sin45°=√2/2",
+            "en": "sin45°=√2/2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-01",
@@ -2236,7 +2892,66 @@
         "ru": "Переведите 3π/4 радиан в градусы.",
         "kk": "3π/4 радианды градусқа айналдырыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Полный оборот равен 360° или 2π радиан.",
+          "kk": "Толық айналым 360° немесе 2π радианға тең.",
+          "en": "A full turn is 360° or 2π radians."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "180°/π rad",
+            "kk": "180°/π rad",
+            "en": "180°/π rad"
+          },
+          {
+            "ru": "(3π/4)×180/π",
+            "kk": "(3π/4)×180/π",
+            "en": "(3π/4)×180/π"
+          },
+          {
+            "ru": "135°",
+            "kk": "135°",
+            "en": "135°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: 135°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: 135°",
+          "en": "Check the result against the original relation: 135°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "θ=5π/6 rad; θ=? (°)",
+            "kk": "θ=5π/6 rad; θ=? (°)",
+            "en": "θ=5π/6 rad; θ=? (°)"
+          },
+          "answer": "150",
+          "solution": {
+            "ru": "5×180/6=150",
+            "kk": "5×180/6=150",
+            "en": "5×180/6=150"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-02",
@@ -2259,7 +2974,66 @@
         "ru": "Длина дуги s=rθ, r=6, θ=π/3. Если s=kπ, найдите k.",
         "kk": "Доға ұзындығы s=rθ, r=6, θ=π/3. s=kπ болса, k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Длина дуги равна доле окружности или rθ при θ в радианах.",
+          "kk": "Доға ұзындығы шеңбер ұзындығының үлесіне немесе θ радиан болса rθ-ға тең.",
+          "en": "Arc length is a fraction of circumference, or rθ for radians."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "s=rθ",
+            "kk": "s=rθ",
+            "en": "s=rθ"
+          },
+          {
+            "ru": "s=6×π/3",
+            "kk": "s=6×π/3",
+            "en": "s=6×π/3"
+          },
+          {
+            "ru": "s=2π; k=2",
+            "kk": "s=2π; k=2",
+            "en": "s=2π; k=2"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: s=2π; k=2",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: s=2π; k=2",
+          "en": "Check the result against the original relation: s=2π; k=2"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "r=9; θ=2π/3; s=kπ; k=?",
+            "kk": "r=9; θ=2π/3; s=kπ; k=?",
+            "en": "r=9; θ=2π/3; s=kπ; k=?"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "9×2/3=6",
+            "kk": "9×2/3=6",
+            "en": "9×2/3=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-03",
@@ -2282,7 +3056,66 @@
         "ru": "Радиус сектора 6, угол 90°. Площадь kπ. Найдите k.",
         "kk": "Сектор радиусы 6, бұрышы 90°. Ауданы kπ. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь сектора равна доле площади круга.",
+          "kk": "Сектор ауданы дөңгелек ауданының үлесіне тең.",
+          "en": "Sector area is a fraction of disk area."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "A=(90/360)πr²",
+            "kk": "A=(90/360)πr²",
+            "en": "A=(90/360)πr²"
+          },
+          {
+            "ru": "A=(1/4)×36π",
+            "kk": "A=(1/4)×36π",
+            "en": "A=(1/4)×36π"
+          },
+          {
+            "ru": "A=9π; k=9",
+            "kk": "A=9π; k=9",
+            "en": "A=9π; k=9"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: A=9π; k=9",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: A=9π; k=9",
+          "en": "Check the result against the original relation: A=9π; k=9"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "r=8; θ=90°; A=kπ; k=?",
+            "kk": "r=8; θ=90°; A=kπ; k=?",
+            "en": "r=8; θ=90°; A=kπ; k=?"
+          },
+          "answer": "16",
+          "solution": {
+            "ru": "64/4=16",
+            "kk": "64/4=16",
+            "en": "64/4=16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-04",
@@ -2305,7 +3138,66 @@
         "ru": "Найдите радиус x²+y²−6x+4y−12=0.",
         "kk": "x²+y²−6x+4y−12=0 шеңберінің радиусын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выделение полных квадратов переводит уравнение в стандартный вид.",
+          "kk": "Толық квадраттарды бөліп алу теңдеуді стандарт түрге келтіреді.",
+          "en": "Completing squares converts the equation to standard form."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "x²−6x+y²+4y=12",
+            "kk": "x²−6x+y²+4y=12",
+            "en": "x²−6x+y²+4y=12"
+          },
+          {
+            "ru": "(x−3)²+(y+2)²=12+9+4",
+            "kk": "(x−3)²+(y+2)²=12+9+4",
+            "en": "(x−3)²+(y+2)²=12+9+4"
+          },
+          {
+            "ru": "r²=25 ⇒ r=5",
+            "kk": "r²=25 ⇒ r=5",
+            "en": "r²=25 ⇒ r=5"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: r²=25 ⇒ r=5",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: r²=25 ⇒ r=5",
+          "en": "Check the result against the original relation: r²=25 ⇒ r=5"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "x²+y²−8x+6y=0; r=?",
+            "kk": "x²+y²−8x+6y=0; r=?",
+            "en": "x²+y²−8x+6y=0; r=?"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "(x−4)²+(y+3)²=25",
+            "kk": "(x−4)²+(y+3)²=25",
+            "en": "(x−4)²+(y+3)²=25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-05",
@@ -2357,7 +3249,88 @@
           "kk": "Центрде"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сравни квадрат расстояния до центра с квадратом радиуса.",
+          "kk": "Центрге дейінгі қашықтық квадратын радиус квадратімен салыстыр.",
+          "en": "Compare squared distance to the center with squared radius."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "d²=3²+4²",
+            "kk": "d²=3²+4²",
+            "en": "d²=3²+4²"
+          },
+          {
+            "ru": "d²=25=r²",
+            "kk": "d²=25=r²",
+            "en": "d²=25=r²"
+          },
+          {
+            "ru": "d=r",
+            "kk": "d=r",
+            "en": "d=r"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: d=r",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: d=r",
+          "en": "Check the result against the original relation: d=r"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "x²+y²=100; P=(6,8); d=?",
+            "kk": "x²+y²=100; P=(6,8); d=?",
+            "en": "x²+y²=100; P=(6,8); d=?"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "√(36+64)=10",
+            "kk": "√(36+64)=10",
+            "en": "√(36+64)=10"
+          }
+        },
+        "option_rationales": {
+          "on": {
+            "ru": "3²+4²=25",
+            "kk": "3²+4²=25",
+            "en": "3²+4²=25"
+          },
+          "inside": {
+            "ru": "3²+4²=25 ≮ 25",
+            "kk": "3²+4²=25 ≮ 25",
+            "en": "3²+4²=25 ≮ 25"
+          },
+          "outside": {
+            "ru": "3²+4²=25 ≯ 25",
+            "kk": "3²+4²=25 ≯ 25",
+            "en": "3²+4²=25 ≯ 25"
+          },
+          "center": {
+            "ru": "(3,4) ≠ (0,0)",
+            "kk": "(3,4) ≠ (0,0)",
+            "en": "(3,4) ≠ (0,0)"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-06",
@@ -2380,7 +3353,66 @@
         "ru": "Радиус окружности 5. Внешняя точка удалена от центра на 13. Найдите длину отрезка касательной от точки до касания.",
         "kk": "Шеңбер радиусы 5. Сыртқы нүкте центрден 13 қашықтықта. Нүктеден жанасуға дейінгі жанама кесіндісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Касательная перпендикулярна радиусу в точке касания.",
+          "kk": "Жанама жанасу нүктесіндегі радиусқа перпендикуляр.",
+          "en": "A tangent is perpendicular to the radius at tangency."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "OT ⟂ PT",
+            "kk": "OT ⟂ PT",
+            "en": "OT ⟂ PT"
+          },
+          {
+            "ru": "PT²=13²−5²=144",
+            "kk": "PT²=13²−5²=144",
+            "en": "PT²=13²−5²=144"
+          },
+          {
+            "ru": "PT=12",
+            "kk": "PT=12",
+            "en": "PT=12"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: PT=12",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: PT=12",
+          "en": "Check the result against the original relation: PT=12"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "OP=17; OT=8; PT=?",
+            "kk": "OP=17; OT=8; PT=?",
+            "en": "OP=17; OT=8; PT=?"
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "√(289−64)=15",
+            "kk": "√(289−64)=15",
+            "en": "√(289−64)=15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-07",
@@ -2432,7 +3464,88 @@
           "kk": "Бұрыштық коэффициент"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Длина дуги равна доле окружности или rθ при θ в радианах.",
+          "kk": "Доға ұзындығы шеңбер ұзындығының үлесіне немесе θ радиан болса rθ-ға тең.",
+          "en": "Arc length is a fraction of circumference, or rθ for radians."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "s=rθ",
+            "kk": "s=rθ",
+            "en": "s=rθ"
+          },
+          {
+            "ru": "θ=s/r",
+            "kk": "θ=s/r",
+            "en": "θ=s/r"
+          },
+          {
+            "ru": "θ: rad",
+            "kk": "θ: rad",
+            "en": "θ: rad"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: θ: rad",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: θ: rad",
+          "en": "Check the result against the original relation: θ: rad"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "r=10; θ=90°; s=kπ; k=?",
+            "kk": "r=10; θ=90°; s=kπ; k=?",
+            "en": "r=10; θ=90°; s=kπ; k=?"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "θ=π/2; 10×1/2=5",
+            "kk": "θ=π/2; 10×1/2=5",
+            "en": "θ=π/2; 10×1/2=5"
+          }
+        },
+        "option_rationales": {
+          "degrees only": {
+            "ru": "Градусы требуют множителя π/180.",
+            "kk": "Градус үшін π/180 көбейткіші қажет.",
+            "en": "Degrees require a factor π/180."
+          },
+          "radians": {
+            "ru": "θ=s/r (rad)",
+            "kk": "θ=s/r (rad)",
+            "en": "θ=s/r (rad)"
+          },
+          "percent": {
+            "ru": "Процент не является угловой единицей.",
+            "kk": "Пайыз бұрыш бірлігі емес.",
+            "en": "Percent is not an angular unit."
+          },
+          "slope": {
+            "ru": "Наклон не является мерой угла в этой формуле.",
+            "kk": "Көлбеулік бұл формуладағы бұрыш өлшемі емес.",
+            "en": "Slope is not the angle measure in this formula."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-08",
@@ -2484,7 +3597,88 @@
           "kk": "1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "На единичной окружности координаты точки равны (cos θ, sin θ).",
+          "kk": "Бірлік шеңбердегі нүктенің координаталары (cos θ, sin θ).",
+          "en": "A unit-circle point has coordinates (cos θ, sin θ)."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "θ=π/4=45°",
+            "kk": "θ=π/4=45°",
+            "en": "θ=π/4=45°"
+          },
+          {
+            "ru": "x=cos45°",
+            "kk": "x=cos45°",
+            "en": "x=cos45°"
+          },
+          {
+            "ru": "x=√2/2",
+            "kk": "x=√2/2",
+            "en": "x=√2/2"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: x=√2/2",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: x=√2/2",
+          "en": "Check the result against the original relation: x=√2/2"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "θ=π/6; x=√n/2; n=?",
+            "kk": "θ=π/6; x=√n/2; n=?",
+            "en": "θ=π/6; x=√n/2; n=?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "cos30°=√3/2",
+            "kk": "cos30°=√3/2",
+            "en": "cos30°=√3/2"
+          }
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "cos0°=1",
+            "kk": "cos0°=1",
+            "en": "cos0°=1"
+          },
+          "1/2": {
+            "ru": "cos60°=1/2",
+            "kk": "cos60°=1/2",
+            "en": "cos60°=1/2"
+          },
+          "√2/2": {
+            "ru": "cos45°=√2/2",
+            "kk": "cos45°=√2/2",
+            "en": "cos45°=√2/2"
+          },
+          "√3/2": {
+            "ru": "cos30°=√3/2",
+            "kk": "cos30°=√3/2",
+            "en": "cos30°=√3/2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-09",
@@ -2536,7 +3730,88 @@
           "kk": "x²+y²=16"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В стандартном уравнении окружности (x−h)²+(y−k)²=r² центр (h,k).",
+          "kk": "(x−h)²+(y−k)²=r² стандарт теңдеуінде центр (h,k).",
+          "en": "In standard circle form (x−h)²+(y−k)²=r², the center is (h,k)."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "h=−2; k=3; r=4",
+            "kk": "h=−2; k=3; r=4",
+            "en": "h=−2; k=3; r=4"
+          },
+          {
+            "ru": "r²=16",
+            "kk": "r²=16",
+            "en": "r²=16"
+          },
+          {
+            "ru": "(x+2)²+(y−3)²=16",
+            "kk": "(x+2)²+(y−3)²=16",
+            "en": "(x+2)²+(y−3)²=16"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: (x+2)²+(y−3)²=16",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: (x+2)²+(y−3)²=16",
+          "en": "Check the result against the original relation: (x+2)²+(y−3)²=16"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "h=4; k=−1; r=6; r²=?",
+            "kk": "h=4; k=−1; r=6; r²=?",
+            "en": "h=4; k=−1; r=6; r²=?"
+          },
+          "answer": "36",
+          "solution": {
+            "ru": "6²=36",
+            "kk": "6²=36",
+            "en": "6²=36"
+          }
+        },
+        "option_rationales": {
+          "(x+2)²+(y-3)²=16": {
+            "ru": "h=−2; k=3; r²=16",
+            "kk": "h=−2; k=3; r²=16",
+            "en": "h=−2; k=3; r²=16"
+          },
+          "(x-2)²+(y+3)²=16": {
+            "ru": "h=2; k=−3",
+            "kk": "h=2; k=−3",
+            "en": "h=2; k=−3"
+          },
+          "(x+2)²+(y-3)²=4": {
+            "ru": "r²=4 ⇒ r=2",
+            "kk": "r²=4 ⇒ r=2",
+            "en": "r²=4 ⇒ r=2"
+          },
+          "x²+y²=16": {
+            "ru": "h=k=0",
+            "kk": "h=k=0",
+            "en": "h=k=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-2-10",
@@ -2559,7 +3834,66 @@
         "ru": "Центр x²+y²+4x−6y−12=0 равен (h,k). Найдите h+k.",
         "kk": "x²+y²+4x−6y−12=0 шеңберінің центрі (h,k). h+k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Выделение полных квадратов переводит уравнение в стандартный вид.",
+          "kk": "Толық квадраттарды бөліп алу теңдеуді стандарт түрге келтіреді.",
+          "en": "Completing squares converts the equation to standard form."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "x²+4x+y²−6y=12",
+            "kk": "x²+4x+y²−6y=12",
+            "en": "x²+4x+y²−6y=12"
+          },
+          {
+            "ru": "(x+2)²+(y−3)²=25",
+            "kk": "(x+2)²+(y−3)²=25",
+            "en": "(x+2)²+(y−3)²=25"
+          },
+          {
+            "ru": "h+k=−2+3=1",
+            "kk": "h+k=−2+3=1",
+            "en": "h+k=−2+3=1"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: h+k=−2+3=1",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: h+k=−2+3=1",
+          "en": "Check the result against the original relation: h+k=−2+3=1"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "x²+y²−10x+2y=0; h+k=?",
+            "kk": "x²+y²−10x+2y=0; h+k=?",
+            "en": "x²+y²−10x+2y=0; h+k=?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "h=5; k=−1; 5−1=4",
+            "kk": "h=5; k=−1; 5−1=4",
+            "en": "h=5; k=−1; 5−1=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-01",
@@ -2582,7 +3916,66 @@
         "ru": "Сумма углов 65° и x° равна 180°. Найдите x.",
         "kk": "65° және x° бұрыштарының қосындысы 180°. x табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Смежные углы на прямой в сумме дают 180°.",
+          "kk": "Түзу бойындағы сыбайлас бұрыштардың қосындысы 180°.",
+          "en": "A linear pair sums to 180°."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "65+x=180",
+            "kk": "65+x=180",
+            "en": "65+x=180"
+          },
+          {
+            "ru": "x=180−65",
+            "kk": "x=180−65",
+            "en": "x=180−65"
+          },
+          {
+            "ru": "x=115°",
+            "kk": "x=115°",
+            "en": "x=115°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: x=115°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: x=115°",
+          "en": "Check the result against the original relation: x=115°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=73°; α+β=180°; β=?",
+            "kk": "α=73°; α+β=180°; β=?",
+            "en": "α=73°; α+β=180°; β=?"
+          },
+          "answer": "107",
+          "solution": {
+            "ru": "180−73=107",
+            "kk": "180−73=107",
+            "en": "180−73=107"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-02",
@@ -2605,7 +3998,66 @@
         "ru": "Один из вертикальных углов 112°. Найдите противоположный вертикальный угол.",
         "kk": "Вертикаль бұрыштардың біреуі 112°. Оған қарсы вертикаль бұрышты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вертикальные углы равны.",
+          "kk": "Вертикаль бұрыштар тең.",
+          "en": "Vertical angles are equal."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "α=112°",
+            "kk": "α=112°",
+            "en": "α=112°"
+          },
+          {
+            "ru": "β=α",
+            "kk": "β=α",
+            "en": "β=α"
+          },
+          {
+            "ru": "β=112°",
+            "kk": "β=112°",
+            "en": "β=112°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: β=112°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: β=112°",
+          "en": "Check the result against the original relation: β=112°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=127°; β vertical; β=?",
+            "kk": "α=127°; β vertical; β=?",
+            "en": "α=127°; β vertical; β=?"
+          },
+          "answer": "127",
+          "solution": {
+            "ru": "β=α=127",
+            "kk": "β=α=127",
+            "en": "β=α=127"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-03",
@@ -2628,7 +4080,66 @@
         "ru": "Углы треугольника 45°,55°,x°. Найдите x.",
         "kk": "Үшбұрыш бұрыштары 45°,55°,x°. x табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сумма внутренних углов треугольника равна 180°.",
+          "kk": "Үшбұрыштың ішкі бұрыштарының қосындысы 180°.",
+          "en": "Triangle interior angles sum to 180°."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "45+55+x=180",
+            "kk": "45+55+x=180",
+            "en": "45+55+x=180"
+          },
+          {
+            "ru": "100+x=180",
+            "kk": "100+x=180",
+            "en": "100+x=180"
+          },
+          {
+            "ru": "x=80°",
+            "kk": "x=80°",
+            "en": "x=80°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: x=80°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: x=80°",
+          "en": "Check the result against the original relation: x=80°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=38°; β=62°; γ=?",
+            "kk": "α=38°; β=62°; γ=?",
+            "en": "α=38°; β=62°; γ=?"
+          },
+          "answer": "80",
+          "solution": {
+            "ru": "180−38−62=80",
+            "kk": "180−38−62=80",
+            "en": "180−38−62=80"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-04",
@@ -2651,7 +4162,66 @@
         "ru": "Два внутренних угла треугольника, несмежных с внешним, равны 40° и 65°. Найдите внешний угол.",
         "kk": "Үшбұрыштың сыртқы бұрышымен сыбайлас емес ішкі бұрыштары 40° және 65°. Сыртқы бұрышты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Внешний угол треугольника равен сумме двух удалённых внутренних углов.",
+          "kk": "Үшбұрыштың сыртқы бұрышы оған сыбайлас емес екі ішкі бұрыштың қосындысына тең.",
+          "en": "An exterior angle equals the sum of the two remote interior angles."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "α=40°; β=65°",
+            "kk": "α=40°; β=65°",
+            "en": "α=40°; β=65°"
+          },
+          {
+            "ru": "e=α+β",
+            "kk": "e=α+β",
+            "en": "e=α+β"
+          },
+          {
+            "ru": "e=105°",
+            "kk": "e=105°",
+            "en": "e=105°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: e=105°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: e=105°",
+          "en": "Check the result against the original relation: e=105°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=37°; β=72°; e=?",
+            "kk": "α=37°; β=72°; e=?",
+            "en": "α=37°; β=72°; e=?"
+          },
+          "answer": "109",
+          "solution": {
+            "ru": "37+72=109",
+            "kk": "37+72=109",
+            "en": "37+72=109"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-05",
@@ -2703,7 +4273,88 @@
           "kk": "Байланыс жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При параллельных прямых соответственные и накрест лежащие внутренние углы равны.",
+          "kk": "Параллель түзулерде сәйкес және ішкі айқыш бұрыштар тең.",
+          "en": "For parallel lines, corresponding and alternate interior angles are equal."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "l₁ ∥ l₂",
+            "kk": "l₁ ∥ l₂",
+            "en": "l₁ ∥ l₂"
+          },
+          {
+            "ru": "α corresponding β",
+            "kk": "α corresponding β",
+            "en": "α corresponding β"
+          },
+          {
+            "ru": "α=β",
+            "kk": "α=β",
+            "en": "α=β"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: α=β",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: α=β",
+          "en": "Check the result against the original relation: α=β"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=76°; β corresponding; β=?",
+            "kk": "α=76°; β corresponding; β=?",
+            "en": "α=76°; β corresponding; β=?"
+          },
+          "answer": "76",
+          "solution": {
+            "ru": "β=α=76",
+            "kk": "β=α=76",
+            "en": "β=α=76"
+          }
+        },
+        "option_rationales": {
+          "equal": {
+            "ru": "α=β",
+            "kk": "α=β",
+            "en": "α=β"
+          },
+          "always90": {
+            "ru": "Прямой угол не задан.",
+            "kk": "Тік бұрыш берілмеген.",
+            "en": "No right angle is given."
+          },
+          "supplementary only": {
+            "ru": "Сумма 180° относится к другой паре.",
+            "kk": "180° қосындысы басқа жұпқа қатысты.",
+            "en": "A sum of 180° applies to a different angle pair."
+          },
+          "unrelated": {
+            "ru": "Параллельность задаёт связь.",
+            "kk": "Параллельдік байланыс береді.",
+            "en": "Parallelism supplies the relation."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-06",
@@ -2726,7 +4377,66 @@
         "ru": "У подобных треугольников соответственные стороны 3 и 9. Другая сторона меньшего 5. Найдите соответствующую сторону большего.",
         "kk": "Ұқсас үшбұрыштардың сәйкес қабырғалары 3 және 9. Кішісінің басқа қабырғасы 5. Үлкенінің сәйкес қабырғасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У подобных треугольников соответствующие углы равны, а стороны пропорциональны.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес бұрыштары тең, қабырғалары пропорционал.",
+          "en": "Similar triangles have equal corresponding angles and proportional sides."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "k=9/3",
+            "kk": "k=9/3",
+            "en": "k=9/3"
+          },
+          {
+            "ru": "k=3",
+            "kk": "k=3",
+            "en": "k=3"
+          },
+          {
+            "ru": "5×3=15",
+            "kk": "5×3=15",
+            "en": "5×3=15"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: 5×3=15",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: 5×3=15",
+          "en": "Check the result against the original relation: 5×3=15"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=4→12; b=7→?",
+            "kk": "a=4→12; b=7→?",
+            "en": "a=4→12; b=7→?"
+          },
+          "answer": "21",
+          "solution": {
+            "ru": "12/4×7=21",
+            "kk": "12/4×7=21",
+            "en": "12/4×7=21"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-07",
@@ -2766,7 +4476,78 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У подобных треугольников соответствующие углы равны, а стороны пропорциональны.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес бұрыштары тең, қабырғалары пропорционал.",
+          "en": "Similar triangles have equal corresponding angles and proportional sides."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "k>0",
+            "kk": "k>0",
+            "en": "k>0"
+          },
+          {
+            "ru": "α₁=α₂",
+            "kk": "α₁=α₂",
+            "en": "α₁=α₂"
+          },
+          {
+            "ru": "β₁=β₂",
+            "kk": "β₁=β₂",
+            "en": "β₁=β₂"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: β₁=β₂",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: β₁=β₂",
+          "en": "Check the result against the original relation: β₁=β₂"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α₁=52°; α₂ corresponding; α₂=?",
+            "kk": "α₁=52°; α₂ corresponding; α₂=?",
+            "en": "α₁=52°; α₂ corresponding; α₂=?"
+          },
+          "answer": "52",
+          "solution": {
+            "ru": "α₂=52",
+            "kk": "α₂=52",
+            "en": "α₂=52"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Масштаб меняет длины, не углы.",
+            "kk": "Масштаб ұзындықтарды өзгертеді, бұрыштарды емес.",
+            "en": "Scaling changes lengths, not angles."
+          },
+          "no": {
+            "ru": "α₁=α₂",
+            "kk": "α₁=α₂",
+            "en": "α₁=α₂"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-08",
@@ -2818,7 +4599,88 @@
           "kk": "Ешқайсысы"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство треугольников требует достаточных данных о сторонах и углах.",
+          "kk": "Үшбұрыштардың теңдігі үшін қабырғалар мен бұрыштар туралы жеткілікті дерек керек.",
+          "en": "Triangle congruence requires sufficient side and angle evidence."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a₁=a₂; b₁=b₂",
+            "kk": "a₁=a₂; b₁=b₂",
+            "en": "a₁=a₂; b₁=b₂"
+          },
+          {
+            "ru": "∠(a₁,b₁)=∠(a₂,b₂)",
+            "kk": "∠(a₁,b₁)=∠(a₂,b₂)",
+            "en": "∠(a₁,b₁)=∠(a₂,b₂)"
+          },
+          {
+            "ru": "SAS",
+            "kk": "SAS",
+            "en": "SAS"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: SAS",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: SAS",
+          "en": "Check the result against the original relation: SAS"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=6; b=8; ∠(a,b)=90°; c=?",
+            "kk": "a=6; b=8; ∠(a,b)=90°; c=?",
+            "en": "a=6; b=8; ∠(a,b)=90°; c=?"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "√(36+64)=10",
+            "kk": "√(36+64)=10",
+            "en": "√(36+64)=10"
+          }
+        },
+        "option_rationales": {
+          "SSS": {
+            "ru": "SSS требует три стороны.",
+            "kk": "SSS үш қабырғаны қажет етеді.",
+            "en": "SSS requires three sides."
+          },
+          "SAS": {
+            "ru": "Две стороны и угол между ними — SAS.",
+            "kk": "Екі қабырға және олардың арасындағы бұрыш — SAS.",
+            "en": "Two sides and included angle give SAS."
+          },
+          "AAA congruence": {
+            "ru": "AAA доказывает подобие, не равенство.",
+            "kk": "AAA ұқсастықты дәлелдейді, теңдікті емес.",
+            "en": "AAA proves similarity, not congruence."
+          },
+          "none": {
+            "ru": "Данных SAS достаточно.",
+            "kk": "SAS деректері жеткілікті.",
+            "en": "SAS evidence is sufficient."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-09",
@@ -2858,7 +4720,78 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Внешний вид чертежа не является доказательством равенства.",
+          "kk": "Сызбаның сыртқы көрінісі теңдіктің дәлелі емес.",
+          "en": "A diagram's appearance does not establish equality."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "AB≈AC (appearance)",
+            "kk": "AB≈AC (appearance)",
+            "en": "AB≈AC (appearance)"
+          },
+          {
+            "ru": "AB=AC not given",
+            "kk": "AB=AC not given",
+            "en": "AB=AC not given"
+          },
+          {
+            "ru": "AB=AC not established",
+            "kk": "AB=AC not established",
+            "en": "AB=AC not established"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: AB=AC not established",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: AB=AC not established",
+          "en": "Check the result against the original relation: AB=AC not established"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "AB=5; AC=7; |AB−AC|=?",
+            "kk": "AB=5; AC=7; |AB−AC|=?",
+            "en": "AB=5; AC=7; |AB−AC|=?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "|5−7|=2",
+            "kk": "|5−7|=2",
+            "en": "|5−7|=2"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Внешний вид не доказывает равенство.",
+            "kk": "Сыртқы көрініс теңдікті дәлелдемейді.",
+            "en": "Appearance does not prove equality."
+          },
+          "no": {
+            "ru": "Нужны условие, отметки или доказательство.",
+            "kk": "Шарт, белгі немесе дәлел қажет.",
+            "en": "Given data, markings or proof are required."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-10",
@@ -2881,7 +4814,66 @@
         "ru": "Углы треугольника 2x,3x,4x. Найдите наибольший.",
         "kk": "Үшбұрыш бұрыштары 2x,3x,4x. Ең үлкенін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сумма внутренних углов треугольника равна 180°.",
+          "kk": "Үшбұрыштың ішкі бұрыштарының қосындысы 180°.",
+          "en": "Triangle interior angles sum to 180°."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "2x+3x+4x=180",
+            "kk": "2x+3x+4x=180",
+            "en": "2x+3x+4x=180"
+          },
+          {
+            "ru": "9x=180 ⇒ x=20",
+            "kk": "9x=180 ⇒ x=20",
+            "en": "9x=180 ⇒ x=20"
+          },
+          {
+            "ru": "4x=80°",
+            "kk": "4x=80°",
+            "en": "4x=80°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: 4x=80°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: 4x=80°",
+          "en": "Check the result against the original relation: 4x=80°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "x+2x+3x=180°; max=?",
+            "kk": "x+2x+3x=180°; max=?",
+            "en": "x+2x+3x=180°; max=?"
+          },
+          "answer": "90",
+          "solution": {
+            "ru": "x=30; 3x=90",
+            "kk": "x=30; 3x=90",
+            "en": "x=30; 3x=90"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-01",
@@ -2904,7 +4896,66 @@
         "ru": "Один накрест лежащий внутренний угол при параллельных прямых равен 68°. Найдите другой.",
         "kk": "Параллель түзулердегі ішкі айқыш бұрыштың біреуі 68°. Екіншісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При параллельных прямых соответственные и накрест лежащие внутренние углы равны.",
+          "kk": "Параллель түзулерде сәйкес және ішкі айқыш бұрыштар тең.",
+          "en": "For parallel lines, corresponding and alternate interior angles are equal."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "l₁ ∥ l₂",
+            "kk": "l₁ ∥ l₂",
+            "en": "l₁ ∥ l₂"
+          },
+          {
+            "ru": "α=68°",
+            "kk": "α=68°",
+            "en": "α=68°"
+          },
+          {
+            "ru": "β=α=68°",
+            "kk": "β=α=68°",
+            "en": "β=α=68°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: β=α=68°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: β=α=68°",
+          "en": "Check the result against the original relation: β=α=68°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=43°; β alternate interior; β=?",
+            "kk": "α=43°; β alternate interior; β=?",
+            "en": "α=43°; β alternate interior; β=?"
+          },
+          "answer": "43",
+          "solution": {
+            "ru": "β=43",
+            "kk": "β=43",
+            "en": "β=43"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-02",
@@ -2927,7 +4978,66 @@
         "ru": "Угол при вершине равнобедренного треугольника 40°. Найдите каждый угол при основании.",
         "kk": "Теңбүйірлі үшбұрыштың төбе бұрышы 40°. Табандағы әр бұрышты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У равнобедренного треугольника углы при основании равны.",
+          "kk": "Теңбүйірлі үшбұрыштың табан бұрыштары тең.",
+          "en": "An isosceles triangle has equal base angles."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "40+2b=180",
+            "kk": "40+2b=180",
+            "en": "40+2b=180"
+          },
+          {
+            "ru": "2b=140",
+            "kk": "2b=140",
+            "en": "2b=140"
+          },
+          {
+            "ru": "b=70°",
+            "kk": "b=70°",
+            "en": "b=70°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: b=70°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: b=70°",
+          "en": "Check the result against the original relation: b=70°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "vertex=54°; base angle=?",
+            "kk": "vertex=54°; base angle=?",
+            "en": "vertex=54°; base angle=?"
+          },
+          "answer": "63",
+          "solution": {
+            "ru": "(180−54)/2=63",
+            "kk": "(180−54)/2=63",
+            "en": "(180−54)/2=63"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-03",
@@ -2950,7 +5060,66 @@
         "ru": "Внешний угол 130°, один несмежный внутренний 50°. Найдите другой.",
         "kk": "Сыртқы бұрыш 130°, сыбайлас емес ішкі бұрыштың бірі 50°. Екіншісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Внешний угол треугольника равен сумме двух удалённых внутренних углов.",
+          "kk": "Үшбұрыштың сыртқы бұрышы оған сыбайлас емес екі ішкі бұрыштың қосындысына тең.",
+          "en": "An exterior angle equals the sum of the two remote interior angles."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "130=50+x",
+            "kk": "130=50+x",
+            "en": "130=50+x"
+          },
+          {
+            "ru": "x=130−50",
+            "kk": "x=130−50",
+            "en": "x=130−50"
+          },
+          {
+            "ru": "x=80°",
+            "kk": "x=80°",
+            "en": "x=80°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: x=80°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: x=80°",
+          "en": "Check the result against the original relation: x=80°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "e=142°; α=61°; β=?",
+            "kk": "e=142°; α=61°; β=?",
+            "en": "e=142°; α=61°; β=?"
+          },
+          "answer": "81",
+          "solution": {
+            "ru": "142−61=81",
+            "kk": "142−61=81",
+            "en": "142−61=81"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-04",
@@ -2973,7 +5142,66 @@
         "ru": "Коэффициент подобия треугольников 2,5. Периметр меньшего 24. Найдите периметр большего.",
         "kk": "Үшбұрыштардың ұқсастық коэффициенті 2,5. Кішісінің периметрі 24. Үлкенінің периметрін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У подобных треугольников соответствующие углы равны, а стороны пропорциональны.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес бұрыштары тең, қабырғалары пропорционал.",
+          "en": "Similar triangles have equal corresponding angles and proportional sides."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "k=2.5",
+            "kk": "k=2.5",
+            "en": "k=2.5"
+          },
+          {
+            "ru": "P₂=kP₁",
+            "kk": "P₂=kP₁",
+            "en": "P₂=kP₁"
+          },
+          {
+            "ru": "P₂=2.5×24=60",
+            "kk": "P₂=2.5×24=60",
+            "en": "P₂=2.5×24=60"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: P₂=2.5×24=60",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: P₂=2.5×24=60",
+          "en": "Check the result against the original relation: P₂=2.5×24=60"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "k=1.5; P₁=28; P₂=?",
+            "kk": "k=1.5; P₁=28; P₂=?",
+            "en": "k=1.5; P₁=28; P₂=?"
+          },
+          "answer": "42",
+          "solution": {
+            "ru": "1.5×28=42",
+            "kk": "1.5×28=42",
+            "en": "1.5×28=42"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-05",
@@ -3025,7 +5253,88 @@
           "kk": "Тек ұқсастық"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство треугольников требует достаточных данных о сторонах и углах.",
+          "kk": "Үшбұрыштардың теңдігі үшін қабырғалар мен бұрыштар туралы жеткілікті дерек керек.",
+          "en": "Triangle congruence requires sufficient side and angle evidence."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a₁=a₂; b₁=b₂",
+            "kk": "a₁=a₂; b₁=b₂",
+            "en": "a₁=a₂; b₁=b₂"
+          },
+          {
+            "ru": "c₁=c₂",
+            "kk": "c₁=c₂",
+            "en": "c₁=c₂"
+          },
+          {
+            "ru": "SSS",
+            "kk": "SSS",
+            "en": "SSS"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: SSS",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: SSS",
+          "en": "Check the result against the original relation: SSS"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=5; b=7; c=9; P=?",
+            "kk": "a=5; b=7; c=9; P=?",
+            "en": "a=5; b=7; c=9; P=?"
+          },
+          "answer": "21",
+          "solution": {
+            "ru": "5+7+9=21",
+            "kk": "5+7+9=21",
+            "en": "5+7+9=21"
+          }
+        },
+        "option_rationales": {
+          "SSS": {
+            "ru": "Три пары равных сторон — SSS.",
+            "kk": "Үш жұп тең қабырға — SSS.",
+            "en": "Three equal side pairs give SSS."
+          },
+          "SAS": {
+            "ru": "SAS требует угол между сторонами.",
+            "kk": "SAS қабырғалар арасындағы бұрышты қажет етеді.",
+            "en": "SAS requires an included angle."
+          },
+          "AAA": {
+            "ru": "AAA использует углы.",
+            "kk": "AAA бұрыштарды қолданады.",
+            "en": "AAA uses angles."
+          },
+          "similarity only": {
+            "ru": "Три равные стороны дают не только подобие, но и равенство.",
+            "kk": "Үш тең қабырға ұқсастықпен қатар теңдікті береді.",
+            "en": "Three equal sides give congruence, not merely similarity."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-06",
@@ -3077,7 +5386,88 @@
           "kk": "Қабырғалар ұзындығының теңдігі"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У подобных треугольников соответствующие углы равны, а стороны пропорциональны.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес бұрыштары тең, қабырғалары пропорционал.",
+          "en": "Similar triangles have equal corresponding angles and proportional sides."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "α₁=α₂; β₁=β₂",
+            "kk": "α₁=α₂; β₁=β₂",
+            "en": "α₁=α₂; β₁=β₂"
+          },
+          {
+            "ru": "γ₁=γ₂",
+            "kk": "γ₁=γ₂",
+            "en": "γ₁=γ₂"
+          },
+          {
+            "ru": "AAA ⇒ similarity",
+            "kk": "AAA ⇒ similarity",
+            "en": "AAA ⇒ similarity"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: AAA ⇒ similarity",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: AAA ⇒ similarity",
+          "en": "Check the result against the original relation: AAA ⇒ similarity"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=47°; β=63°; γ=?",
+            "kk": "α=47°; β=63°; γ=?",
+            "en": "α=47°; β=63°; γ=?"
+          },
+          "answer": "70",
+          "solution": {
+            "ru": "180−47−63=70",
+            "kk": "180−47−63=70",
+            "en": "180−47−63=70"
+          }
+        },
+        "option_rationales": {
+          "congruence": {
+            "ru": "Масштаб сторон не определён.",
+            "kk": "Қабырғалар масштабы анықталмаған.",
+            "en": "Side scale is undetermined."
+          },
+          "similarity": {
+            "ru": "Равные углы обеспечивают подобие.",
+            "kk": "Тең бұрыштар ұқсастықты қамтамасыз етеді.",
+            "en": "Equal angles establish similarity."
+          },
+          "perpendicularity": {
+            "ru": "Прямой угол не следует из AAA.",
+            "kk": "AAA-дан тік бұрыш шықпайды.",
+            "en": "AAA does not imply perpendicularity."
+          },
+          "equal side lengths": {
+            "ru": "Длины могут отличаться в k раз.",
+            "kk": "Ұзындықтар k есе өзгеше болуы мүмкін.",
+            "en": "Lengths may differ by factor k."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-07",
@@ -3100,7 +5490,66 @@
         "ru": "Односторонние внутренние углы при параллельных прямых: один 117°. Найдите второй.",
         "kk": "Параллель түзулердегі ішкі тұстас бұрыштардың біреуі 117°. Екіншісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Односторонние внутренние углы при параллельных прямых дают 180°.",
+          "kk": "Параллель түзулердегі ішкі тұстас бұрыштардың қосындысы 180°.",
+          "en": "Same-side interior angles of parallel lines sum to 180°."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "117+x=180",
+            "kk": "117+x=180",
+            "en": "117+x=180"
+          },
+          {
+            "ru": "x=180−117",
+            "kk": "x=180−117",
+            "en": "x=180−117"
+          },
+          {
+            "ru": "x=63°",
+            "kk": "x=63°",
+            "en": "x=63°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: x=63°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: x=63°",
+          "en": "Check the result against the original relation: x=63°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "α=104°; β same-side interior; β=?",
+            "kk": "α=104°; β same-side interior; β=?",
+            "en": "α=104°; β same-side interior; β=?"
+          },
+          "answer": "76",
+          "solution": {
+            "ru": "180−104=76",
+            "kk": "180−104=76",
+            "en": "180−104=76"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-08",
@@ -3127,7 +5576,66 @@
         "ru": "У меньшего из подобных треугольников стороны 4,6,8. Сторона большего, соответствующая 4, равна 14. Найдите сторону, соответствующую 6.",
         "kk": "Ұқсас үшбұрыштардың кішісінің қабырғалары 4,6,8. 4-ке сәйкес үлкен қабырға 14. 6-ға сәйкес қабырғаны табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У подобных треугольников соответствующие углы равны, а стороны пропорциональны.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес бұрыштары тең, қабырғалары пропорционал.",
+          "en": "Similar triangles have equal corresponding angles and proportional sides."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "k=14/4=3.5",
+            "kk": "k=14/4=3.5",
+            "en": "k=14/4=3.5"
+          },
+          {
+            "ru": "b₂=6k",
+            "kk": "b₂=6k",
+            "en": "b₂=6k"
+          },
+          {
+            "ru": "b₂=21",
+            "kk": "b₂=21",
+            "en": "b₂=21"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: b₂=21",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: b₂=21",
+          "en": "Check the result against the original relation: b₂=21"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=5→15; b=8→?",
+            "kk": "a=5→15; b=8→?",
+            "en": "a=5→15; b=8→?"
+          },
+          "answer": "24",
+          "solution": {
+            "ru": "15/5×8=24",
+            "kk": "15/5×8=24",
+            "en": "15/5×8=24"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-09",
@@ -3183,7 +5691,88 @@
           "kk": "Коэффициенттер көбейтіндісі −1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У непересекающихся невертикальных параллельных прямых одинаковый наклон.",
+          "kk": "Тік емес параллель түзулердің көлбеулік коэффициенттері тең.",
+          "en": "Nonvertical parallel lines have equal slopes."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "y=m₁x+b₁",
+            "kk": "y=m₁x+b₁",
+            "en": "y=m₁x+b₁"
+          },
+          {
+            "ru": "y=m₂x+b₂",
+            "kk": "y=m₂x+b₂",
+            "en": "y=m₂x+b₂"
+          },
+          {
+            "ru": "m₁=m₂",
+            "kk": "m₁=m₂",
+            "en": "m₁=m₂"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: m₁=m₂",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: m₁=m₂",
+          "en": "Check the result against the original relation: m₁=m₂"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "y=−3x+7; parallel slope=?",
+            "kk": "y=−3x+7; parallel slope=?",
+            "en": "y=−3x+7; parallel slope=?"
+          },
+          "answer": "-3",
+          "solution": {
+            "ru": "m=−3",
+            "kk": "m=−3",
+            "en": "m=−3"
+          }
+        },
+        "option_rationales": {
+          "equal slopes": {
+            "ru": "m₁=m₂",
+            "kk": "m₁=m₂",
+            "en": "m₁=m₂"
+          },
+          "negative reciprocal slopes": {
+            "ru": "m₁m₂=−1 ⇒ perpendicular",
+            "kk": "m₁m₂=−1 ⇒ perpendicular",
+            "en": "m₁m₂=−1 ⇒ perpendicular"
+          },
+          "equal intercepts always": {
+            "ru": "Свободные члены могут отличаться.",
+            "kk": "Бос мүшелер әртүрлі болуы мүмкін.",
+            "en": "Intercepts may differ."
+          },
+          "slopes product -1": {
+            "ru": "m₁m₂=−1 ⇒ perpendicular",
+            "kk": "m₁m₂=−1 ⇒ perpendicular",
+            "en": "m₁m₂=−1 ⇒ perpendicular"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-10",
@@ -3206,7 +5795,66 @@
         "ru": "Отношение площадей подобных треугольников 25:1. Соответствующая меньшая сторона 7. Найдите большую.",
         "kk": "Ұқсас үшбұрыштар аудандарының қатынасы 25:1. Сәйкес кіші қабырға 7. Үлкенін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отношение площадей подобных фигур равно квадрату линейного масштаба.",
+          "kk": "Ұқсас фигуралар аудандарының қатынасы сызықтық масштабтың квадратына тең.",
+          "en": "Similar figures have area ratio equal to the square of linear scale."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "k²=25",
+            "kk": "k²=25",
+            "en": "k²=25"
+          },
+          {
+            "ru": "k=5",
+            "kk": "k=5",
+            "en": "k=5"
+          },
+          {
+            "ru": "7×5=35",
+            "kk": "7×5=35",
+            "en": "7×5=35"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: 7×5=35",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: 7×5=35",
+          "en": "Check the result against the original relation: 7×5=35"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A₂/A₁=49; a₁=4; a₂=?",
+            "kk": "A₂/A₁=49; a₁=4; a₂=?",
+            "en": "A₂/A₁=49; a₁=4; a₂=?"
+          },
+          "answer": "28",
+          "solution": {
+            "ru": "√49×4=28",
+            "kk": "√49×4=28",
+            "en": "√49×4=28"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-01",
@@ -3258,7 +5906,88 @@
           "kk": "Тік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Гипотенуза лежит напротив прямого угла и является самой длинной стороной.",
+          "kk": "Гипотенуза тік бұрышқа қарсы орналасқан ең ұзын қабырға.",
+          "en": "The hypotenuse lies opposite the right angle and is the longest side."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "∠C=90°",
+            "kk": "∠C=90°",
+            "en": "∠C=90°"
+          },
+          {
+            "ru": "AB opposite ∠C",
+            "kk": "AB opposite ∠C",
+            "en": "AB opposite ∠C"
+          },
+          {
+            "ru": "AB=c",
+            "kk": "AB=c",
+            "en": "AB=c"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: AB=c",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: AB=c",
+          "en": "Check the result against the original relation: AB=c"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=5; b=12; c=?",
+            "kk": "a=5; b=12; c=?",
+            "en": "a=5; b=12; c=?"
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "√(25+144)=13",
+            "kk": "√(25+144)=13",
+            "en": "√(25+144)=13"
+          }
+        },
+        "option_rationales": {
+          "opposite90°": {
+            "ru": "c opposite 90°",
+            "kk": "c opposite 90°",
+            "en": "c opposite 90°"
+          },
+          "shortest side": {
+            "ru": "c>a; c>b",
+            "kk": "c>a; c>b",
+            "en": "c>a; c>b"
+          },
+          "adjacent to every angle": {
+            "ru": "Гипотенуза не касается прямого угла.",
+            "kk": "Гипотенуза тік бұрышқа жанаспайды.",
+            "en": "The hypotenuse does not touch the right angle."
+          },
+          "vertical": {
+            "ru": "Ориентация рисунка не определяет гипотенузу.",
+            "kk": "Сызбаның бағыты гипотенузаны анықтамайды.",
+            "en": "Orientation does not define the hypotenuse."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-02",
@@ -3281,7 +6010,66 @@
         "ru": "Катеты прямоугольного треугольника 3 и 4. Найдите гипотенузу.",
         "kk": "Тікбұрышты үшбұрыш катеттері 3 және 4. Гипотенузасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В прямоугольном треугольнике a²+b²=c², где c — гипотенуза.",
+          "kk": "Тікбұрышты үшбұрышта a²+b²=c², мұнда c — гипотенуза.",
+          "en": "In a right triangle a²+b²=c², where c is the hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "c²=3²+4²",
+            "kk": "c²=3²+4²",
+            "en": "c²=3²+4²"
+          },
+          {
+            "ru": "c²=25",
+            "kk": "c²=25",
+            "en": "c²=25"
+          },
+          {
+            "ru": "c=5",
+            "kk": "c=5",
+            "en": "c=5"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: c=5",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: c=5",
+          "en": "Check the result against the original relation: c=5"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=8; b=15; c=?",
+            "kk": "a=8; b=15; c=?",
+            "en": "a=8; b=15; c=?"
+          },
+          "answer": "17",
+          "solution": {
+            "ru": "√(64+225)=17",
+            "kk": "√(64+225)=17",
+            "en": "√(64+225)=17"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-03",
@@ -3333,7 +6121,88 @@
           "kk": "13/5"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+          "kk": "Сүйір бұрыштың синусы — қарсы катеттің гипотенузаға қатынасы.",
+          "en": "Sine of an acute angle is opposite leg over hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "sinθ=opp/hyp",
+            "kk": "sinθ=opp/hyp",
+            "en": "sinθ=opp/hyp"
+          },
+          {
+            "ru": "sinθ=5/13",
+            "kk": "sinθ=5/13",
+            "en": "sinθ=5/13"
+          },
+          {
+            "ru": "sinθ<1",
+            "kk": "sinθ<1",
+            "en": "sinθ<1"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: sinθ<1",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: sinθ<1",
+          "en": "Check the result against the original relation: sinθ<1"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "opp=7; hyp=25; sinθ=?",
+            "kk": "opp=7; hyp=25; sinθ=?",
+            "en": "opp=7; hyp=25; sinθ=?"
+          },
+          "answer": "7/25",
+          "solution": {
+            "ru": "7/25",
+            "kk": "7/25",
+            "en": "7/25"
+          }
+        },
+        "option_rationales": {
+          "5/12": {
+            "ru": "5/12=tanθ",
+            "kk": "5/12=tanθ",
+            "en": "5/12=tanθ"
+          },
+          "5/13": {
+            "ru": "5/13=sinθ",
+            "kk": "5/13=sinθ",
+            "en": "5/13=sinθ"
+          },
+          "12/13": {
+            "ru": "12/13=cosθ",
+            "kk": "12/13=cosθ",
+            "en": "12/13=cosθ"
+          },
+          "13/5": {
+            "ru": "13/5>1",
+            "kk": "13/5>1",
+            "en": "13/5>1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-04",
@@ -3356,7 +6225,66 @@
         "ru": "В треугольнике 45°–45°–90° катеты 7. Гипотенуза a√2. Найдите a.",
         "kk": "45°–45°–90° үшбұрышының катеттері 7. Гипотенуза a√2. a табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Стороны треугольника 45°–45°–90° относятся как 1:1:√2.",
+          "kk": "45°–45°–90° үшбұрышының қабырғалары 1:1:√2 қатынасында.",
+          "en": "A 45°–45°–90° triangle has side ratio 1:1:√2."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a=b=7",
+            "kk": "a=b=7",
+            "en": "a=b=7"
+          },
+          {
+            "ru": "c²=7²+7²",
+            "kk": "c²=7²+7²",
+            "en": "c²=7²+7²"
+          },
+          {
+            "ru": "c=7√2",
+            "kk": "c=7√2",
+            "en": "c=7√2"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: c=7√2",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: c=7√2",
+          "en": "Check the result against the original relation: c=7√2"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=b=9; c=k√2; k=?",
+            "kk": "a=b=9; c=k√2; k=?",
+            "en": "a=b=9; c=k√2; k=?"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "√(2×81)=9√2",
+            "kk": "√(2×81)=9√2",
+            "en": "√(2×81)=9√2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-05",
@@ -3379,7 +6307,66 @@
         "ru": "В треугольнике 30°–60°–90° короткий катет 4. Найдите гипотенузу.",
         "kk": "30°–60°–90° үшбұрышының қысқа катеті 4. Гипотенузасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Стороны треугольника 30°–60°–90° относятся как 1:√3:2.",
+          "kk": "30°–60°–90° үшбұрышының қабырғалары 1:√3:2 қатынасында.",
+          "en": "A 30°–60°–90° triangle has side ratio 1:√3:2."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a=4",
+            "kk": "a=4",
+            "en": "a=4"
+          },
+          {
+            "ru": "c=2a",
+            "kk": "c=2a",
+            "en": "c=2a"
+          },
+          {
+            "ru": "c=8",
+            "kk": "c=8",
+            "en": "c=8"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: c=8",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: c=8",
+          "en": "Check the result against the original relation: c=8"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "short leg=9; hyp=?",
+            "kk": "short leg=9; hyp=?",
+            "en": "short leg=9; hyp=?"
+          },
+          "answer": "18",
+          "solution": {
+            "ru": "2×9=18",
+            "kk": "2×9=18",
+            "en": "2×9=18"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-06",
@@ -3402,7 +6389,66 @@
         "ru": "Противолежащий θ катет 6, прилежащий 8. Найдите tan θ десятичной дробью.",
         "kk": "θ-ға қарсы катет 6, іргелес катет 8. tan θ ондық бөлшекпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Тангенс острого угла — противолежащий катет, делённый на прилежащий.",
+          "kk": "Сүйір бұрыштың тангенсі — қарсы катеттің іргелес катетке қатынасы.",
+          "en": "Tangent of an acute angle is opposite leg over adjacent leg."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "tanθ=opp/adj",
+            "kk": "tanθ=opp/adj",
+            "en": "tanθ=opp/adj"
+          },
+          {
+            "ru": "tanθ=6/8",
+            "kk": "tanθ=6/8",
+            "en": "tanθ=6/8"
+          },
+          {
+            "ru": "tanθ=0.75",
+            "kk": "tanθ=0.75",
+            "en": "tanθ=0.75"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: tanθ=0.75",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: tanθ=0.75",
+          "en": "Check the result against the original relation: tanθ=0.75"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "opp=9; adj=12; tanθ=?",
+            "kk": "opp=9; adj=12; tanθ=?",
+            "en": "opp=9; adj=12; tanθ=?"
+          },
+          "answer": "0.75",
+          "solution": {
+            "ru": "9/12=0.75",
+            "kk": "9/12=0.75",
+            "en": "9/12=0.75"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-07",
@@ -3454,7 +6500,88 @@
           "kk": "tan58"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Синус угла равен косинусу его дополнения до 90°.",
+          "kk": "Бұрыш синусы оның 90°-қа дейінгі толықтауышының косинусына тең.",
+          "en": "Sine equals cosine of the complementary angle."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "90°−32°=58°",
+            "kk": "90°−32°=58°",
+            "en": "90°−32°=58°"
+          },
+          {
+            "ru": "sin32°=cos(90°−32°)",
+            "kk": "sin32°=cos(90°−32°)",
+            "en": "sin32°=cos(90°−32°)"
+          },
+          {
+            "ru": "k=cos58°",
+            "kk": "k=cos58°",
+            "en": "k=cos58°"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: k=cos58°",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: k=cos58°",
+          "en": "Check the result against the original relation: k=cos58°"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "sin24°=cos x°; x acute; x=?",
+            "kk": "sin24°=cos x°; x acute; x=?",
+            "en": "sin24°=cos x°; x acute; x=?"
+          },
+          "answer": "66",
+          "solution": {
+            "ru": "90−24=66",
+            "kk": "90−24=66",
+            "en": "90−24=66"
+          }
+        },
+        "option_rationales": {
+          "cos32": {
+            "ru": "cos32°=sin58°",
+            "kk": "cos32°=sin58°",
+            "en": "cos32°=sin58°"
+          },
+          "cos58": {
+            "ru": "cos58°=sin32°",
+            "kk": "cos58°=sin32°",
+            "en": "cos58°=sin32°"
+          },
+          "sin58": {
+            "ru": "sin58°=cos32°",
+            "kk": "sin58°=cos32°",
+            "en": "sin58°=cos32°"
+          },
+          "tan58": {
+            "ru": "tan58°=sin58°/cos58° ≠ sin32°",
+            "kk": "tan58°=sin58°/cos58° ≠ sin32°",
+            "en": "tan58°=sin58°/cos58° ≠ sin32°"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-08",
@@ -3477,7 +6604,66 @@
         "ru": "Лестница длиной 13 футов опирается на вертикальную стену; основание в 5 футах от стены. Найдите высоту в футах.",
         "kk": "Ұзындығы 13 фут баспалдақ тік қабырғаға сүйенеді; табаны қабырғадан 5 фут қашық. Биіктікті футпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В прямоугольном треугольнике a²+b²=c², где c — гипотенуза.",
+          "kk": "Тікбұрышты үшбұрышта a²+b²=c², мұнда c — гипотенуза.",
+          "en": "In a right triangle a²+b²=c², where c is the hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "h²+5²=13²",
+            "kk": "h²+5²=13²",
+            "en": "h²+5²=13²"
+          },
+          {
+            "ru": "h²=144",
+            "kk": "h²=144",
+            "en": "h²=144"
+          },
+          {
+            "ru": "h=12",
+            "kk": "h=12",
+            "en": "h=12"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: h=12",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: h=12",
+          "en": "Check the result against the original relation: h=12"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "ladder=15; base=9; h=?",
+            "kk": "ladder=15; base=9; h=?",
+            "en": "ladder=15; base=9; h=?"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "√(225−81)=12",
+            "kk": "√(225−81)=12",
+            "en": "√(225−81)=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-09",
@@ -3529,7 +6715,88 @@
           "kk": "Әрқашан ең ұзын катет"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Прилежащий катет касается выбранного острого угла, но не является гипотенузой.",
+          "kk": "Іргелес катет таңдалған сүйір бұрышқа жанасады, бірақ гипотенуза емес.",
+          "en": "The adjacent leg touches the selected acute angle but is not the hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "θ acute",
+            "kk": "θ acute",
+            "en": "θ acute"
+          },
+          {
+            "ru": "hyp opposite 90°",
+            "kk": "hyp opposite 90°",
+            "en": "hyp opposite 90°"
+          },
+          {
+            "ru": "adj touches θ, adj≠hyp",
+            "kk": "adj touches θ, adj≠hyp",
+            "en": "adj touches θ, adj≠hyp"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: adj touches θ, adj≠hyp",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: adj touches θ, adj≠hyp",
+          "en": "Check the result against the original relation: adj touches θ, adj≠hyp"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "adj=15; hyp=17; cosθ=?",
+            "kk": "adj=15; hyp=17; cosθ=?",
+            "en": "adj=15; hyp=17; cosθ=?"
+          },
+          "answer": "15/17",
+          "solution": {
+            "ru": "15/17",
+            "kk": "15/17",
+            "en": "15/17"
+          }
+        },
+        "option_rationales": {
+          "side next to θ excluding hypotenuse": {
+            "ru": "Катет касается θ и не является гипотенузой.",
+            "kk": "Катет θ-ға жанасады және гипотенуза емес.",
+            "en": "The leg touches θ and is not the hypotenuse."
+          },
+          "hypotenuse always": {
+            "ru": "Гипотенуза исключена из определения катета.",
+            "kk": "Гипотенуза катет анықтамасына кірмейді.",
+            "en": "The hypotenuse is excluded."
+          },
+          "opposite side": {
+            "ru": "Противолежащий катет не касается θ.",
+            "kk": "Қарсы катет θ-ға жанаспайды.",
+            "en": "The opposite leg does not touch θ."
+          },
+          "longest leg always": {
+            "ru": "Прилежащий катет может быть коротким.",
+            "kk": "Іргелес катет қысқа болуы мүмкін.",
+            "en": "The adjacent leg may be shorter."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-10",
@@ -3552,7 +6819,66 @@
         "ru": "Катеты 6 и 8; θ напротив катета 6. Найдите sin θ десятичной дробью.",
         "kk": "Катеттер 6 және 8; θ бұрышы 6 катетіне қарсы. sin θ ондық бөлшекпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+          "kk": "Сүйір бұрыштың синусы — қарсы катеттің гипотенузаға қатынасы.",
+          "en": "Sine of an acute angle is opposite leg over hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "c=√(6²+8²)=10",
+            "kk": "c=√(6²+8²)=10",
+            "en": "c=√(6²+8²)=10"
+          },
+          {
+            "ru": "sinθ=6/10",
+            "kk": "sinθ=6/10",
+            "en": "sinθ=6/10"
+          },
+          {
+            "ru": "sinθ=0.6",
+            "kk": "sinθ=0.6",
+            "en": "sinθ=0.6"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: sinθ=0.6",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: sinθ=0.6",
+          "en": "Check the result against the original relation: sinθ=0.6"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "opp=8; adj=15; sinθ=?",
+            "kk": "opp=8; adj=15; sinθ=?",
+            "en": "opp=8; adj=15; sinθ=?"
+          },
+          "answer": "8/17",
+          "solution": {
+            "ru": "8/√(64+225)=8/17",
+            "kk": "8/√(64+225)=8/17",
+            "en": "8/√(64+225)=8/17"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-01",
@@ -3604,7 +6930,88 @@
           "kk": "Іріктеу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В прямоугольном треугольнике a²+b²=c², где c — гипотенуза.",
+          "kk": "Тікбұрышты үшбұрышта a²+b²=c², мұнда c — гипотенуза.",
+          "en": "In a right triangle a²+b²=c², where c is the hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a,b,c: right triangle",
+            "kk": "a,b,c: right triangle",
+            "en": "a,b,c: right triangle"
+          },
+          {
+            "ru": "a²+b²=c²",
+            "kk": "a²+b²=c²",
+            "en": "a²+b²=c²"
+          },
+          {
+            "ru": "c=√(a²+b²)",
+            "kk": "c=√(a²+b²)",
+            "en": "c=√(a²+b²)"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: c=√(a²+b²)",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: c=√(a²+b²)",
+          "en": "Check the result against the original relation: c=√(a²+b²)"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=7; b=24; c=?",
+            "kk": "a=7; b=24; c=?",
+            "en": "a=7; b=24; c=?"
+          },
+          "answer": "25",
+          "solution": {
+            "ru": "√(49+576)=25",
+            "kk": "√(49+576)=25",
+            "en": "√(49+576)=25"
+          }
+        },
+        "option_rationales": {
+          "Pythagorean": {
+            "ru": "a²+b²=c²",
+            "kk": "a²+b²=c²",
+            "en": "a²+b²=c²"
+          },
+          "percent change": {
+            "ru": "Процентное изменение здесь не требуется.",
+            "kk": "Мұнда пайыздық өзгеріс қажет емес.",
+            "en": "Percent change is not needed."
+          },
+          "discriminant": {
+            "ru": "Дискриминант не является геометрическим правилом для сторон.",
+            "kk": "Дискриминант қабырғаларға арналған геометриялық ереже емес.",
+            "en": "A discriminant is not the geometric side rule."
+          },
+          "sampling": {
+            "ru": "Выборка относится к статистике.",
+            "kk": "Іріктеме статистикаға қатысты.",
+            "en": "Sampling belongs to statistics."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-02",
@@ -3627,7 +7034,66 @@
         "ru": "Гипотенуза 10, один катет 6. Найдите другой катет.",
         "kk": "Гипотенуза 10, бір катет 6. Екінші катетті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В прямоугольном треугольнике a²+b²=c², где c — гипотенуза.",
+          "kk": "Тікбұрышты үшбұрышта a²+b²=c², мұнда c — гипотенуза.",
+          "en": "In a right triangle a²+b²=c², where c is the hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "b²=10²−6²",
+            "kk": "b²=10²−6²",
+            "en": "b²=10²−6²"
+          },
+          {
+            "ru": "b²=64",
+            "kk": "b²=64",
+            "en": "b²=64"
+          },
+          {
+            "ru": "b=8",
+            "kk": "b=8",
+            "en": "b=8"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: b=8",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: b=8",
+          "en": "Check the result against the original relation: b=8"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "c=13; a=5; b=?",
+            "kk": "c=13; a=5; b=?",
+            "en": "c=13; a=5; b=?"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "√(169−25)=12",
+            "kk": "√(169−25)=12",
+            "en": "√(169−25)=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-03",
@@ -3679,7 +7145,88 @@
           "kk": "13/12"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Косинус острого угла — прилежащий катет, делённый на гипотенузу.",
+          "kk": "Сүйір бұрыштың косинусы — іргелес катеттің гипотенузаға қатынасы.",
+          "en": "Cosine of an acute angle is adjacent leg over hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "cosθ=adj/hyp",
+            "kk": "cosθ=adj/hyp",
+            "en": "cosθ=adj/hyp"
+          },
+          {
+            "ru": "cosθ=12/13",
+            "kk": "cosθ=12/13",
+            "en": "cosθ=12/13"
+          },
+          {
+            "ru": "0<cosθ<1",
+            "kk": "0<cosθ<1",
+            "en": "0<cosθ<1"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: 0<cosθ<1",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: 0<cosθ<1",
+          "en": "Check the result against the original relation: 0<cosθ<1"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "adj=8; hyp=17; cosθ=?",
+            "kk": "adj=8; hyp=17; cosθ=?",
+            "en": "adj=8; hyp=17; cosθ=?"
+          },
+          "answer": "8/17",
+          "solution": {
+            "ru": "8/17",
+            "kk": "8/17",
+            "en": "8/17"
+          }
+        },
+        "option_rationales": {
+          "5/13": {
+            "ru": "5/13=sinθ",
+            "kk": "5/13=sinθ",
+            "en": "5/13=sinθ"
+          },
+          "12/13": {
+            "ru": "12/13=cosθ",
+            "kk": "12/13=cosθ",
+            "en": "12/13=cosθ"
+          },
+          "12/5": {
+            "ru": "12/5>1",
+            "kk": "12/5>1",
+            "en": "12/5>1"
+          },
+          "13/12": {
+            "ru": "13/12>1",
+            "kk": "13/12>1",
+            "en": "13/12>1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-04",
@@ -3702,7 +7249,66 @@
         "ru": "Если tan θ=3/4, используйте треугольник 3–4–5. Найдите число в отношении, соответствующее гипотенузе.",
         "kk": "tan θ=3/4 болса, 3–4–5 үшбұрышын қолданыңыз. Гипотенузаға сәйкес қатынас санын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В прямоугольном треугольнике a²+b²=c², где c — гипотенуза.",
+          "kk": "Тікбұрышты үшбұрышта a²+b²=c², мұнда c — гипотенуза.",
+          "en": "In a right triangle a²+b²=c², where c is the hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a:b=3:4",
+            "kk": "a:b=3:4",
+            "en": "a:b=3:4"
+          },
+          {
+            "ru": "c²=3²+4²",
+            "kk": "c²=3²+4²",
+            "en": "c²=3²+4²"
+          },
+          {
+            "ru": "c=5",
+            "kk": "c=5",
+            "en": "c=5"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: c=5",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: c=5",
+          "en": "Check the result against the original relation: c=5"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a:b=5:12; c ratio=?",
+            "kk": "a:b=5:12; c ratio=?",
+            "en": "a:b=5:12; c ratio=?"
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "√(25+144)=13",
+            "kk": "√(25+144)=13",
+            "en": "√(25+144)=13"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-05",
@@ -3725,7 +7331,66 @@
         "ru": "В треугольнике 30°–60°–90° короткий катет 6. Найдите гипотенузу.",
         "kk": "30°–60°–90° үшбұрышының қысқа катеті 6. Гипотенузасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Стороны треугольника 30°–60°–90° относятся как 1:√3:2.",
+          "kk": "30°–60°–90° үшбұрышының қабырғалары 1:√3:2 қатынасында.",
+          "en": "A 30°–60°–90° triangle has side ratio 1:√3:2."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a=6",
+            "kk": "a=6",
+            "en": "a=6"
+          },
+          {
+            "ru": "c=2a",
+            "kk": "c=2a",
+            "en": "c=2a"
+          },
+          {
+            "ru": "c=12",
+            "kk": "c=12",
+            "en": "c=12"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: c=12",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: c=12",
+          "en": "Check the result against the original relation: c=12"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "short leg=11; hyp=?",
+            "kk": "short leg=11; hyp=?",
+            "en": "short leg=11; hyp=?"
+          },
+          "answer": "22",
+          "solution": {
+            "ru": "2×11=22",
+            "kk": "2×11=22",
+            "en": "2×11=22"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-06",
@@ -3777,7 +7442,88 @@
           "kk": "Шеңберлер"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В прямоугольном треугольнике a²+b²=c², где c — гипотенуза.",
+          "kk": "Тікбұрышты үшбұрышта a²+b²=c², мұнда c — гипотенуза.",
+          "en": "In a right triangle a²+b²=c², where c is the hypotenuse."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "∠C=90°",
+            "kk": "∠C=90°",
+            "en": "∠C=90°"
+          },
+          {
+            "ru": "c opposite ∠C",
+            "kk": "c opposite ∠C",
+            "en": "c opposite ∠C"
+          },
+          {
+            "ru": "a²+b²=c²",
+            "kk": "a²+b²=c²",
+            "en": "a²+b²=c²"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: a²+b²=c²",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: a²+b²=c²",
+          "en": "Check the result against the original relation: a²+b²=c²"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=9; b=40; c=?",
+            "kk": "a=9; b=40; c=?",
+            "en": "a=9; b=40; c=?"
+          },
+          "answer": "41",
+          "solution": {
+            "ru": "√(81+1600)=41",
+            "kk": "√(81+1600)=41",
+            "en": "√(81+1600)=41"
+          }
+        },
+        "option_rationales": {
+          "every triangle": {
+            "ru": "Для произвольного треугольника равенство не гарантировано.",
+            "kk": "Кез келген үшбұрыш үшін теңдік кепілденбейді.",
+            "en": "The equality is not guaranteed for arbitrary triangles."
+          },
+          "right triangles": {
+            "ru": "∠C=90° ⇒ a²+b²=c²",
+            "kk": "∠C=90° ⇒ a²+b²=c²",
+            "en": "∠C=90° ⇒ a²+b²=c²"
+          },
+          "only equilateral": {
+            "ru": "Равносторонний невырожденный треугольник не прямоугольный.",
+            "kk": "Теңқабырғалы үшбұрыш тікбұрышты емес.",
+            "en": "A nondegenerate equilateral triangle is not right."
+          },
+          "circles": {
+            "ru": "Окружность не является треугольником.",
+            "kk": "Шеңбер үшбұрыш емес.",
+            "en": "A circle is not a triangle."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-07",
@@ -3829,7 +7575,88 @@
           "kk": "Нөлдік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У подобных треугольников соответствующие углы равны, а стороны пропорциональны.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес бұрыштары тең, қабырғалары пропорционал.",
+          "en": "Similar triangles have equal corresponding angles and proportional sides."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "a₂=ka₁; c₂=kc₁",
+            "kk": "a₂=ka₁; c₂=kc₁",
+            "en": "a₂=ka₁; c₂=kc₁"
+          },
+          {
+            "ru": "a₂/c₂=a₁/c₁",
+            "kk": "a₂/c₂=a₁/c₁",
+            "en": "a₂/c₂=a₁/c₁"
+          },
+          {
+            "ru": "sinθ₂=sinθ₁",
+            "kk": "sinθ₂=sinθ₁",
+            "en": "sinθ₂=sinθ₁"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: sinθ₂=sinθ₁",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: sinθ₂=sinθ₁",
+          "en": "Check the result against the original relation: sinθ₂=sinθ₁"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "opp=6; hyp=10; k=3; sinθ₂=?",
+            "kk": "opp=6; hyp=10; k=3; sinθ₂=?",
+            "en": "opp=6; hyp=10; k=3; sinθ₂=?"
+          },
+          "answer": "3/5",
+          "solution": {
+            "ru": "18/30=3/5",
+            "kk": "18/30=3/5",
+            "en": "18/30=3/5"
+          }
+        },
+        "option_rationales": {
+          "different": {
+            "ru": "Масштаб сокращается в отношениях.",
+            "kk": "Масштаб қатынастарда қысқарады.",
+            "en": "Scale cancels in ratios."
+          },
+          "equal": {
+            "ru": "ka/kc=a/c",
+            "kk": "ka/kc=a/c",
+            "en": "ka/kc=a/c"
+          },
+          "reciprocal only": {
+            "ru": "Обращение отношения не требуется.",
+            "kk": "Қатынасты кері айналдыру қажет емес.",
+            "en": "Reciprocation is not required."
+          },
+          "zero": {
+            "ru": "Для острых углов синус и косинус положительны.",
+            "kk": "Сүйір бұрыштар үшін синус пен косинус оң.",
+            "en": "Sine and cosine are positive for acute angles."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-08",
@@ -3852,7 +7679,66 @@
         "ru": "Угол возвышения θ имеет tan θ=0,75; горизонтальное расстояние 20. Найдите превышение по высоте.",
         "kk": "Көтерілу бұрышы θ үшін tan θ=0,75; көлденең қашықтық 20. Биіктік айырмасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Тангенс острого угла — противолежащий катет, делённый на прилежащий.",
+          "kk": "Сүйір бұрыштың тангенсі — қарсы катеттің іргелес катетке қатынасы.",
+          "en": "Tangent of an acute angle is opposite leg over adjacent leg."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "tanθ=h/20",
+            "kk": "tanθ=h/20",
+            "en": "tanθ=h/20"
+          },
+          {
+            "ru": "h=20×0.75",
+            "kk": "h=20×0.75",
+            "en": "h=20×0.75"
+          },
+          {
+            "ru": "h=15",
+            "kk": "h=15",
+            "en": "h=15"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: h=15",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: h=15",
+          "en": "Check the result against the original relation: h=15"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "tanθ=0.6; horizontal=35; h=?",
+            "kk": "tanθ=0.6; horizontal=35; h=?",
+            "en": "tanθ=0.6; horizontal=35; h=?"
+          },
+          "answer": "21",
+          "solution": {
+            "ru": "35×0.6=21",
+            "kk": "35×0.6=21",
+            "en": "35×0.6=21"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-09",
@@ -3904,7 +7790,88 @@
           "kk": "1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Синус угла равен косинусу его дополнения до 90°.",
+          "kk": "Бұрыш синусы оның 90°-қа дейінгі толықтауышының косинусына тең.",
+          "en": "Sine equals cosine of the complementary angle."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "φ=90°−θ",
+            "kk": "φ=90°−θ",
+            "en": "φ=90°−θ"
+          },
+          {
+            "ru": "sinφ=sin(90°−θ)",
+            "kk": "sinφ=sin(90°−θ)",
+            "en": "sinφ=sin(90°−θ)"
+          },
+          {
+            "ru": "sinφ=cosθ",
+            "kk": "sinφ=cosθ",
+            "en": "sinφ=cosθ"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: sinφ=cosθ",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: sinφ=cosθ",
+          "en": "Check the result against the original relation: sinφ=cosθ"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "θ=28°; φ=? (°)",
+            "kk": "θ=28°; φ=? (°)",
+            "en": "θ=28°; φ=? (°)"
+          },
+          "answer": "62",
+          "solution": {
+            "ru": "90−28=62",
+            "kk": "90−28=62",
+            "en": "90−28=62"
+          }
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "0<sinφ<1",
+            "kk": "0<sinφ<1",
+            "en": "0<sinφ<1"
+          },
+          "sinθ": {
+            "ru": "sinθ=cosφ",
+            "kk": "sinθ=cosφ",
+            "en": "sinθ=cosφ"
+          },
+          "cosθ": {
+            "ru": "sinφ=cosθ",
+            "kk": "sinφ=cosθ",
+            "en": "sinφ=cosθ"
+          },
+          "tanθ": {
+            "ru": "tanθ=sinθ/cosθ",
+            "kk": "tanθ=sinθ/cosθ",
+            "en": "tanθ=sinθ/cosθ"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-10",
@@ -3927,7 +7894,66 @@
         "ru": "В прямоугольном треугольнике sin θ=5/13. φ — другой острый угол. Запишите sin φ дробью и введите числитель сокращённой дроби.",
         "kk": "Тікбұрышты үшбұрышта sin θ=5/13. φ — екінші сүйір бұрыш. sin φ мәнін бөлшекпен жазып, қысқартылған бөлшек алымын енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Синус угла равен косинусу его дополнения до 90°.",
+          "kk": "Бұрыш синусы оның 90°-қа дейінгі толықтауышының косинусына тең.",
+          "en": "Sine equals cosine of the complementary angle."
+        },
+        "hint": {
+          "ru": "Определи известные величины и выбери правило для этой фигуры.",
+          "kk": "Белгілі шамаларды анықтап, осы фигураға сәйкес ережені таңда.",
+          "en": "Identify known quantities and choose the rule for this figure."
+        },
+        "steps": [
+          {
+            "ru": "sinθ=5/13",
+            "kk": "sinθ=5/13",
+            "en": "sinθ=5/13"
+          },
+          {
+            "ru": "cosθ=√(13²−5²)/13=12/13",
+            "kk": "cosθ=√(13²−5²)/13=12/13",
+            "en": "cosθ=√(13²−5²)/13=12/13"
+          },
+          {
+            "ru": "sinφ=12/13",
+            "kk": "sinφ=12/13",
+            "en": "sinφ=12/13"
+          }
+        ],
+        "check": {
+          "ru": "Сверь результат с исходным соотношением: sinφ=12/13",
+          "kk": "Нәтижені бастапқы қатынаспен салыстыр: sinφ=12/13",
+          "en": "Check the result against the original relation: sinφ=12/13"
+        },
+        "trap": {
+          "ru": "Не подменяй соответствующие величины; проверь условия применимости правила.",
+          "kk": "Сәйкес шамаларды алмастырма; ереженің қолданылу шарттарын тексер.",
+          "en": "Do not swap corresponding quantities; verify the rule's assumptions."
+        },
+        "alternative": {
+          "ru": "Сделай схематический чертёж с обозначениями, затем проверь равенство или отношение.",
+          "kk": "Белгіленген сызба жасап, теңдікті немесе қатынасты тексер.",
+          "en": "Sketch and label a diagram, then verify the equality or ratio."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "sinθ=8/17; φ=90°−θ; sinφ=n/17; n=?",
+            "kk": "sinθ=8/17; φ=90°−θ; sinφ=n/17; n=?",
+            "en": "sinθ=8/17; φ=90°−θ; sinφ=n/17; n=?"
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "√(289−64)=15",
+            "kk": "√(289−64)=15",
+            "en": "√(289−64)=15"
+          }
+        }
+      }
     }
   ]
 }
