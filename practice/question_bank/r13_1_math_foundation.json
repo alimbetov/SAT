@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending.",
+  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending. R6.2B: six more EXTRA lessons on signed arithmetic, operations, GCD, LCM and ratios.",
   "questions": [
     {
       "id": "R13-FM-001",
@@ -644,6 +644,65 @@
         "kk": "Амалдарды солдан оңға орындаймыз.",
         "ru": "Выполняем действия слева направо.",
         "en": "Evaluate left to right."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сложение отрицательного числа означает движение влево по числовой прямой, положительного — вправо. Сложение и вычитание имеют одинаковый приоритет.",
+          "kk": "Теріс санды қосу сан түзуінде солға, оң санды қосу оңға жылжуды білдіреді. Қосу мен азайтудың басымдығы бірдей.",
+          "en": "Adding a negative moves left on the number line; adding a positive moves right. Addition and subtraction have equal precedence."
+        },
+        "hint": {
+          "ru": "Начни в −7, сделай 12 шагов вправо.",
+          "kk": "−7 нүктесінен бастап, оңға 12 қадам жаса.",
+          "en": "Start at −7 and move 12 units right."
+        },
+        "steps": [
+          {
+            "ru": "−7+12=5.",
+            "kk": "−7+12=5.",
+            "en": "−7+12=5."
+          },
+          {
+            "ru": "Теперь из 5 вычитаем 9: пересекаем ноль.",
+            "kk": "Енді 5-тен 9-ды азайтамыз: нөлден өтеміз.",
+            "en": "Subtract 9 from 5, crossing zero."
+          },
+          {
+            "ru": "5−9=−4.",
+            "kk": "5−9=−4.",
+            "en": "5−9=−4."
+          }
+        ],
+        "check": {
+          "ru": "Сгруппируй отрицательные: −7−9=−16; −16+12=−4.",
+          "kk": "Теріс сандарды топтастыр: −7−9=−16; −16+12=−4.",
+          "en": "Group negatives: −7−9=−16; −16+12=−4."
+        },
+        "trap": {
+          "ru": "Не заменяй −7+12 на −19: знаки различны, модули вычитаются.",
+          "kk": "−7+12 өрнегін −19 деп алмастырма: таңбалар әртүрлі, модульдер азайтылады.",
+          "en": "Do not turn −7+12 into −19: opposite signs require subtracting magnitudes."
+        },
+        "alternative": {
+          "ru": "Представь долг 7, поступление 12 и расход 9. Баланс −4.",
+          "kk": "7 қарызды, 12 кірісті және 9 шығысты елестет. Қалдық −4.",
+          "en": "Imagine debt 7, income 12 and spending 9. Balance −4."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли −8+13−10.",
+            "kk": "−8+13−10 мәнін есепте.",
+            "en": "Evaluate −8+13−10."
+          },
+          "answer": "-5",
+          "solution": {
+            "ru": "−8+13=5; 5−10=−5.",
+            "kk": "−8+13=5; 5−10=−5.",
+            "en": "−8+13=5; 5−10=−5."
+          }
+        }
       }
     },
     {
@@ -663,6 +722,65 @@
         "kk": "Екі теріс санның көбейтіндісі оң.",
         "ru": "Произведение двух отрицательных чисел положительно.",
         "en": "Two negative factors give a positive product."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При умножении двух чисел с одинаковыми знаками результат положителен. Скобки определяют порядок вычислений.",
+          "kk": "Таңбалары бірдей екі санды көбейткенде нәтиже оң болады. Жақшалар амалдар ретін анықтайды.",
+          "en": "Multiplying two numbers of the same sign gives a positive result. Parentheses determine evaluation order."
+        },
+        "hint": {
+          "ru": "Сначала вычисли 3−8.",
+          "kk": "Алдымен 3−8 мәнін есепте.",
+          "en": "Evaluate 3−8 first."
+        },
+        "steps": [
+          {
+            "ru": "3−8=−5.",
+            "kk": "3−8=−5.",
+            "en": "3−8=−5."
+          },
+          {
+            "ru": "Получаем (−4)·(−5).",
+            "kk": "(−4)·(−5) шығады.",
+            "en": "This gives (−4)·(−5)."
+          },
+          {
+            "ru": "Модули 4·5=20; оба знака отрицательны, поэтому +20.",
+            "kk": "Модульдер 4·5=20; екі таңба да теріс, сондықтан +20.",
+            "en": "Magnitudes multiply to 20; both signs are negative, so +20."
+          }
+        ],
+        "check": {
+          "ru": "Раскрытие скобок даёт −12+32=20.",
+          "kk": "Жақшаны ашсақ −12+32=20.",
+          "en": "Expanding gives −12+32=20."
+        },
+        "trap": {
+          "ru": "Минус перед 4 относится ко всему множителю, а не только к первому слагаемому в скобках.",
+          "kk": "4 алдындағы минус жақшадағы бірінші мүшеге ғана емес, бүкіл көбейткішке қатысты.",
+          "en": "The minus before 4 belongs to the entire factor, not just the first term in parentheses."
+        },
+        "alternative": {
+          "ru": "Распределительный закон: (−4)·3−(−4)·8=−12+32.",
+          "kk": "Үлестірімділік заңы: (−4)·3−(−4)·8=−12+32.",
+          "en": "Distribute: (−4)·3−(−4)·8=−12+32."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли −3(2−9).",
+            "kk": "−3(2−9) мәнін есепте.",
+            "en": "Evaluate −3(2−9)."
+          },
+          "answer": "21",
+          "solution": {
+            "ru": "2−9=−7; (−3)(−7)=21.",
+            "kk": "2−9=−7; (−3)(−7)=21.",
+            "en": "2−9=−7; (−3)(−7)=21."
+          }
+        }
       }
     },
     {
@@ -682,6 +800,65 @@
         "kk": "Алдымен жақша, содан кейін көбейту.",
         "ru": "Сначала скобки, затем умножение.",
         "en": "Parentheses first, then multiplication."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Порядок операций: скобки, затем умножение или деление, затем сложение или вычитание.",
+          "kk": "Амалдар реті: жақшалар, кейін көбейту не бөлу, соңында қосу не азайту.",
+          "en": "Order of operations: parentheses, then multiplication or division, then addition or subtraction."
+        },
+        "hint": {
+          "ru": "Не начинай с 18−2: вычисли содержимое скобок.",
+          "kk": "18−2-ден бастама: жақша ішін есепте.",
+          "en": "Do not start with 18−2: evaluate the parentheses."
+        },
+        "steps": [
+          {
+            "ru": "3+4=7.",
+            "kk": "3+4=7.",
+            "en": "3+4=7."
+          },
+          {
+            "ru": "2·7=14.",
+            "kk": "2·7=14.",
+            "en": "2·7=14."
+          },
+          {
+            "ru": "18−14=4.",
+            "kk": "18−14=4.",
+            "en": "18−14=4."
+          }
+        ],
+        "check": {
+          "ru": "14+4=18, поэтому вычитание верно.",
+          "kk": "14+4=18, демек азайту дұрыс.",
+          "en": "14+4=18, verifying subtraction."
+        },
+        "trap": {
+          "ru": "Ответ 112 получается при ошибочном выполнении (18−2)·7. В исходном выражении таких скобок нет.",
+          "kk": "(18−2)·7 амалын қате орындасаң 112 шығады. Бастапқы өрнекте мұндай жақша жоқ.",
+          "en": "112 comes from incorrectly evaluating (18−2)·7. Those parentheses are not in the original."
+        },
+        "alternative": {
+          "ru": "Раскрой скобки с множителем −2: 18−6−8=4.",
+          "kk": "−2 көбейткішімен жақшаны аш: 18−6−8=4.",
+          "en": "Distribute −2: 18−6−8=4."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 25−3(2+5).",
+            "kk": "25−3(2+5) мәнін есепте.",
+            "en": "Evaluate 25−3(2+5)."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "2+5=7; 3·7=21; 25−21=4.",
+            "kk": "2+5=7; 3·7=21; 25−21=4.",
+            "en": "2+5=7; 3·7=21; 25−21=4."
+          }
+        }
       }
     },
     {
@@ -701,6 +878,65 @@
         "kk": "Ортақ жай көбейткіштердің ең кіші дәрежелерін аламыз.",
         "ru": "Берём общие простые множители с минимальными степенями.",
         "en": "Take common prime factors with minimum exponents."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "НОД — наибольшее положительное число, делящее оба числа без остатка. В разложениях на простые множители берём общие множители в минимальных степенях.",
+          "kk": "ЕҮОБ — екі санды да қалдықсыз бөлетін ең үлкен оң сан. Жай көбейткіштерге жіктегенде ортақ көбейткіштердің ең кіші дәрежелерін аламыз.",
+          "en": "The GCD is the largest positive integer dividing both numbers. In prime factorizations, take shared primes with minimum exponents."
+        },
+        "hint": {
+          "ru": "Разложи 18 и 24 на простые множители.",
+          "kk": "18 және 24 сандарын жай көбейткіштерге жікте.",
+          "en": "Factor 18 and 24 into primes."
+        },
+        "steps": [
+          {
+            "ru": "18=2·3².",
+            "kk": "18=2·3².",
+            "en": "18=2·3²."
+          },
+          {
+            "ru": "24=2³·3.",
+            "kk": "24=2³·3.",
+            "en": "24=2³·3."
+          },
+          {
+            "ru": "Общая часть 2¹·3¹=6.",
+            "kk": "Ортақ бөлігі 2¹·3¹=6.",
+            "en": "The common part is 2¹·3¹=6."
+          }
+        ],
+        "check": {
+          "ru": "18/6=3 и 24/6=4; 3 и 4 взаимно просты.",
+          "kk": "18/6=3 және 24/6=4; 3 пен 4 өзара жай.",
+          "en": "18/6=3 and 24/6=4; 3 and 4 are coprime."
+        },
+        "trap": {
+          "ru": "Не бери максимальные степени: это правило НОК, а не НОД.",
+          "kk": "Ең үлкен дәрежелерді алма: бұл ЕҮОБ емес, ЕКОЕ ережесі.",
+          "en": "Do not use maximum exponents: that is the LCM rule."
+        },
+        "alternative": {
+          "ru": "Алгоритм Евклида: 24=18+6, 18=3·6+0. Последний ненулевой остаток 6.",
+          "kk": "Евклид алгоритмі: 24=18+6, 18=3·6+0. Соңғы нөлден өзге қалдық 6.",
+          "en": "Euclid's algorithm: 24=18+6, 18=3·6+0. The last nonzero remainder is 6."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди НОД 28 и 42.",
+            "kk": "28 және 42 сандарының ЕҮОБ-ын тап.",
+            "en": "Find the GCD of 28 and 42."
+          },
+          "answer": "14",
+          "solution": {
+            "ru": "42=28+14; 28=2·14; НОД=14.",
+            "kk": "42=28+14; 28=2·14; ЕҮОБ=14.",
+            "en": "42=28+14; 28=2·14; GCD=14."
+          }
+        }
       }
     },
     {
@@ -720,6 +956,65 @@
         "kk": "Барлық жай көбейткіштердің ең үлкен дәрежелерін аламыз.",
         "ru": "Берём все простые множители с максимальными степенями.",
         "en": "Take all prime factors with maximum exponents."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "НОК — наименьшее положительное число, кратное обоим числам. Берём все простые множители в максимальных степенях.",
+          "kk": "ЕКОЕ — екі санға да еселік болатын ең кіші оң сан. Барлық жай көбейткіштердің ең үлкен дәрежелерін аламыз.",
+          "en": "The LCM is the smallest positive multiple of both numbers. Use every prime with its maximum exponent."
+        },
+        "hint": {
+          "ru": "6=2·3, 14=2·7. Какой множитель общий?",
+          "kk": "6=2·3, 14=2·7. Қай көбейткіш ортақ?",
+          "en": "6=2·3, 14=2·7. Which factor is shared?"
+        },
+        "steps": [
+          {
+            "ru": "Разложим оба числа: 6=2·3; 14=2·7.",
+            "kk": "Екі санды жіктейміз: 6=2·3; 14=2·7.",
+            "en": "Factor both: 6=2·3; 14=2·7."
+          },
+          {
+            "ru": "Берём 2, 3 и 7 по одному разу.",
+            "kk": "2, 3 және 7-ні бір реттен аламыз.",
+            "en": "Take 2, 3 and 7 once each."
+          },
+          {
+            "ru": "НОК=2·3·7=42.",
+            "kk": "ЕКОЕ=2·3·7=42.",
+            "en": "LCM=2·3·7=42."
+          }
+        ],
+        "check": {
+          "ru": "42/6=7 и 42/14=3. Меньшее общее кратное невозможно, поскольку нужны все три простых множителя.",
+          "kk": "42/6=7 және 42/14=3. Үш жай көбейткіш те қажет болғандықтан, бұдан кіші ортақ еселік жоқ.",
+          "en": "42/6=7 and 42/14=3. All three prime factors are required, so no smaller common multiple exists."
+        },
+        "trap": {
+          "ru": "84=6·14 тоже кратно обоим, но не минимально: общий множитель 2 учтён дважды.",
+          "kk": "84=6·14 екі санға да еселік, бірақ ең кіші емес: ортақ 2 көбейткіші екі рет саналған.",
+          "en": "84=6·14 is a common multiple but not the least: the shared factor 2 was counted twice."
+        },
+        "alternative": {
+          "ru": "НОК(a,b)=a·b/НОД(a,b): 6·14/2=42.",
+          "kk": "ЕКОЕ(a,b)=a·b/ЕҮОБ(a,b): 6·14/2=42.",
+          "en": "LCM(a,b)=a·b/GCD(a,b): 6·14/2=42."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди НОК 8 и 12.",
+            "kk": "8 және 12 сандарының ЕКОЕ-ін тап.",
+            "en": "Find the LCM of 8 and 12."
+          },
+          "answer": "24",
+          "solution": {
+            "ru": "8=2³; 12=2²·3; 2³·3=24.",
+            "kk": "8=2³; 12=2²·3; 2³·3=24.",
+            "en": "8=2³; 12=2²·3; 2³·3=24."
+          }
+        }
       }
     },
     {
@@ -739,6 +1034,65 @@
         "kk": "Екі мүшені де 14-ке бөлеміз.",
         "ru": "Делим обе части на 14.",
         "en": "Divide both terms by 14."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отношение a:b сравнивает две величины. Если обе части разделить на один ненулевой общий делитель, отношение не изменится.",
+          "kk": "a:b қатынасы екі шаманы салыстырады. Екі мүшені бір нөлден өзге ортақ бөлгішке бөлсе, қатынас өзгермейді.",
+          "en": "A ratio a:b compares two quantities. Dividing both by the same nonzero common factor preserves the ratio."
+        },
+        "hint": {
+          "ru": "Найди наибольший общий делитель 28 и 42.",
+          "kk": "28 және 42 сандарының ең үлкен ортақ бөлгішін тап.",
+          "en": "Find the greatest common divisor of 28 and 42."
+        },
+        "steps": [
+          {
+            "ru": "28=2·14, 42=3·14.",
+            "kk": "28=2·14, 42=3·14.",
+            "en": "28=2·14, 42=3·14."
+          },
+          {
+            "ru": "Делим обе части отношения на 14.",
+            "kk": "Қатынастың екі мүшесін 14-ке бөлеміз.",
+            "en": "Divide both terms by 14."
+          },
+          {
+            "ru": "28:42=2:3. Числа 2 и 3 взаимно просты.",
+            "kk": "28:42=2:3. 2 және 3 өзара жай.",
+            "en": "28:42=2:3. The numbers 2 and 3 are coprime."
+          }
+        ],
+        "check": {
+          "ru": "Умножение обеих частей 2:3 на 14 возвращает 28:42.",
+          "kk": "2:3 қатынасының екі мүшесін 14-ке көбейтсек, 28:42 шығады.",
+          "en": "Multiplying both terms of 2:3 by 14 restores 28:42."
+        },
+        "trap": {
+          "ru": "Не вычитай 14 из каждой части: 14:28=1:2 — другое отношение.",
+          "kk": "Әр мүшеден 14-ті азайтпа: 14:28=1:2 — басқа қатынас.",
+          "en": "Do not subtract 14 from both terms: 14:28=1:2 is a different ratio."
+        },
+        "alternative": {
+          "ru": "Последовательное сокращение: 28:42 → 14:21 → 2:3.",
+          "kk": "Кезектеп қысқарту: 28:42 → 14:21 → 2:3.",
+          "en": "Reduce successively: 28:42 → 14:21 → 2:3."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сократи отношение 36:54.",
+            "kk": "36:54 қатынасын қысқарт.",
+            "en": "Simplify 36:54."
+          },
+          "answer": "2:3",
+          "solution": {
+            "ru": "НОД=18; 36/18=2, 54/18=3.",
+            "kk": "ЕҮОБ=18; 36/18=2, 54/18=3.",
+            "en": "GCD=18; 36/18=2, 54/18=3."
+          }
+        }
       }
     },
     {
