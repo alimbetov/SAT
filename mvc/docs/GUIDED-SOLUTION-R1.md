@@ -93,3 +93,6 @@ Added individual trilingual H1–H3 to CS-001, CS-002, CS-003, CS-004, CS-005, C
 
 ## Knowledge Academy R7.4A.2 — Computer Science progressive teaching
 Added individual trilingual H1–H3 to CS-021, CS-022, CS-023, CS-024, CS-025, CS-026, CS-027, CS-028, CS-029, CS-030, CS-031, CS-032, CS-033, CS-034, CS-035, CS-036, CS-037, CS-038, CS-039, CS-040. All other original question and EXTRA fields retained. CS individual hints 40/100. JVM checks for nonblank and distinct levels in each locale. Independent review and exact-SHA CI pending.
+
+## Knowledge Academy R7.4A.3 — Computer Science progressive teaching
+Added individual trilingual H1–H3 to CS-041, CS-042, CS-043, CS-044, CS-045, CS-046, CS-047, CS-048, CS-049, CS-050, CS-051, CS-052, CS-053, CS-054, CS-055, CS-056, CS-057, CS-058, CS-059, CS-060. All other original question and EXTRA fields retained. CS individual hints 60/100. JVM checks for nonblank and distinct levels in each locale. Exact-SHA CI and independent review pending.
