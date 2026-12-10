@@ -62,3 +62,6 @@ EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 35
 
 ## RELEASE-R3C / R3-RQ — canonical structural closure
 20 Geometry Diagnostic records gain item-specific EN/RU/KK H1–H3, preserving existing stems, keys, transfer tasks and prior hints. Math Diagnostic 120/120; global 1301/1301. Python canonical gate now requires EXTRA and all three localized hints for every admitted item; Java test covers all 14 banks in all three locales. Exact-SHA CI and independent semantic, linguistic, duplicate and answer-leakage qualification remain pending. No claim of independent pedagogical acceptance or official SAT score.
+
+## RELEASE-R3-RQ.1 — structural hint depth differentiation
+Full canonical scan found two pre-existing repeated depth texts (R13-FM-008 and R13-FM-012); replaced their H1–H3 with distinct progressive levels in each locale. Global Python and Java regression gates require three different nonblank texts per item/locale. Exact-SHA CI and independent semantic/linguistic review pending.

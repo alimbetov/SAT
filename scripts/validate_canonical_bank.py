@@ -1030,6 +1030,9 @@ def main():
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
     require(metrics["extra"] == len(ids), "EXTRA coverage regression")
     require(all(len(q.get("pedagogy", {}).get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in all_items), "R3-RQ complete canonical H1-H3 coverage regression")
+    for q in all_items:
+        for lang in LANGS:
+            require(len({h[lang].strip() for h in q["pedagogy"]["progressive_hints"]}) == 3, f"{q['id']}/{lang}: repeated progressive hint level")
     require(metrics["trace"] >= 14, "trace coverage regression")
     require(metrics["graph"] >= 23, "graph coverage regression")
     require(metrics["triangle"] >= 5, "triangle coverage regression")

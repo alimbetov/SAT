@@ -138,9 +138,11 @@ class ExtraLessonTest {
         for(String lang:new String[]{"en","ru","kk"}){
             int count=0;
             for(var b:bank.banks())for(int n=1;n<=b.count();n++){
+                var distinct=new java.util.HashSet<String>();
                 for(int d=1;d<=3;d++){
                     var hint=bank.progressiveHint(b.id(),n,lang,d).orElseThrow();
                     assertFalse(hint.isBlank(),b.id()+"/"+n+"/"+d+"/"+lang);
+                    assertTrue(distinct.add(hint.strip()),b.id()+"/"+n+"/"+d+"/"+lang);
                 }
                 count++;
             }
