@@ -405,6 +405,28 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#options button")).to_have_count(4)
         self.change_bank("fm", "R13-FM-001")
 
+    def test_design_memory_cards_post_answer_and_mobile(self):
+        self.page.set_viewport_size({"width": 390, "height": 844})
+        self.select_hero("Iron Man")
+        self.change_bank("ef", "R13-EF-001")
+        self.page.evaluate("state().positions.ef=6;save();render()")
+        expect(self.page.locator("#meta")).to_contain_text("R13-EF-007")
+        expect(self.page.locator("#lessonPath [aria-current=step]")).to_contain_text("1")
+        expect(self.page.locator("#memoryAnchor")).to_have_count(0)
+        answer=self.page.evaluate("current().answer_en")
+        self.page.locator("#options button").filter(has_text=answer).last.click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#feedback")).to_be_visible()
+        expect(self.page.locator("#lessonPath [aria-current=step]")).to_contain_text("2")
+        self.page.locator("#memoryAnchor summary").click()
+        expect(self.page.locator("#memoryDiagram .ka-diagram-cell")).to_have_count(2)
+        expect(self.page.locator("#memoryDiagram")).to_be_visible()
+        self.page.locator("#activeRecall summary").click()
+        expect(self.page.locator("#memoryAnchor")).not_to_have_attribute("open", "")
+        self.page.locator("#recallDraft").fill("He, she and it take a different verb ending.")
+        expect(self.page.locator("#recallDraft")).to_be_visible()
+        self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 391)
+
     def test_extra_lesson_and_transfer_reveal(self):
         self.select_hero("Iron Man")
         expect(self.page.locator("#extraHint")).to_be_visible()

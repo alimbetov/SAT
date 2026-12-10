@@ -31,6 +31,22 @@ class MvcIntegrationTest {
     }
     private String redirect(HttpResponse<String> r){assertEquals(303,r.statusCode());return r.headers().firstValue("location").orElseThrow();}
     private String path(String location){URI u=URI.create(location);return u.getRawPath()+(u.getRawQuery()==null?"":"?"+u.getRawQuery());}
+    @Test void designMemoryCardsArePostAnswerOnly() throws Exception {
+        for(String lang:new String[]{"ru","kk","en"}){
+            var c=browser();String route="/learn/ef/7?lang="+lang;
+            var before=get(c,route);assertEquals(200,before.statusCode());
+            assertTrue(before.body().contains("id=\"lessonPath\""));
+            assertFalse(before.body().contains("id=\"memoryAnchor\""));
+            assertFalse(before.body().contains("id=\"recallDraft\""));
+            var answer=bank.question("ef",7,lang).options().stream().filter(o->bank.check("ef",7,lang,o.value()).correct()).findFirst().orElseThrow().value();
+            var after=get(c,path(redirect(post(c,route,form(before.body(),answer)))));
+            assertEquals(200,after.statusCode());
+            assertTrue(after.body().contains("id=\"memoryAnchor\""));
+            assertTrue(after.body().contains("data-question=\"R13-EF-007\""));
+            assertTrue(after.body().contains("id=\"recallDraft\""));
+            assertTrue(after.body().contains("memory-studio.js"));
+        }
+    }
     @Test void allBanksLoadAndRender() throws Exception {
         var c=browser();assertEquals(14,bank.banks().size());assertEquals(1261,bank.total());
         assertEquals(200,get(c,"/").statusCode());

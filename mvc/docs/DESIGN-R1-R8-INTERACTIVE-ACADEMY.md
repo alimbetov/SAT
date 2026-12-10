@@ -1,0 +1,18 @@
+# Knowledge Academy Design Roadmap — DESIGN-R1–R8
+
+Baseline: existing MVC and Simulator have answer-first UX, tutor, progress, knowledge map and review features. Preserve their semantics, IDs, answers and scoring. This commit implements DESIGN-R1 visual token alignment and DESIGN-R2/R3 pilot, not the full roadmap.
+
+| Increment | Scope | State |
+|---|---|---|
+| R1 | Shared semantic palette, typography/spacing continuity, light/dark, focus | Implemented candidate |
+| R2 | Visible solve/review/practice sequence, post-answer memory/recall disclosure | Pilot |
+| R3 | Curated visual anchors EF-007, 023, 096, 099 | Pilot |
+| R4 | Knowledge Galaxy atop existing evidence-first map; verified prerequisite edges | Planned |
+| R5 | Memory Studio with persistent review state, recall evidence, scheduling | Planned |
+| R6 | Junior/Senior layouts respecting existing tutor modes | Planned |
+| R7 | Mobile 320/390/768 plus desktop, long RU/KK/EN content | Planned qualification |
+| R8 | Keyboard navigation, contrast, screen reader, actual browser acceptance | Planned qualification |
+
+Memory and recall UI is post-answer only. Opening recall collapses the memory anchor; the textarea is an ungraded, non-persistent draft, not a mastery event. Existing H1–H4/transfer and evidence accounting are unchanged. Diagram examples are curated by exact ID and localized labels; no arbitrary generated HTML. Simulator remains single-file, therefore shared CSS/JS is duplicated intentionally; future refactor should add automated parity check or build pipeline. The lesson path describes workflow, not mastery. MVC third step corresponds to a submitted transfer; Simulator remains in review until a future actual transfer submission implementation. No external images, assets, or dependencies.
+
+Acceptance: exact SHA browser and MVC tests, narrow viewport, no memory card before answer, no H4 leak, RU/KK/EN, preserved question count and progress, dark and light contrast and keyboard audit. Full accessibility and browser visual review not claimed until executed. Content development proceeds in parallel.
