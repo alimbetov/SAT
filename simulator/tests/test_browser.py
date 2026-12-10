@@ -468,18 +468,37 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#activeRecall summary").click()
         expect(self.page.locator("#memoryAnchor")).not_to_have_attribute("open", "")
         overflow = self.page.evaluate("""() => {
-            const width = document.documentElement.clientWidth;
-            return [...document.querySelectorAll('body *')].filter(el => {
-                const r = el.getBoundingClientRect();
-                return r.width > 0 && (r.right > width + 0.5 || r.left < -0.5);
-            }).map(el => {
+            const root = document.documentElement, width = root.clientWidth;
+            const describe = el => {
                 const r = el.getBoundingClientRect(), css = getComputedStyle(el);
                 return {tag: el.tagName, id: el.id, className: String(el.className),
                         left: Math.round(r.left), right: Math.round(r.right),
-                        width: Math.round(r.width), scrollWidth: el.scrollWidth,
-                        minWidth: css.minWidth, whiteSpace: css.whiteSpace,
-                        overflowX: css.overflowX};
-            }).slice(0, 25);
+                        width: Math.round(r.width), clientWidth: el.clientWidth,
+                        scrollWidth: el.scrollWidth, minWidth: css.minWidth,
+                        whiteSpace: css.whiteSpace, overflowX: css.overflowX,
+                        before: getComputedStyle(el, '::before').content,
+                        after: getComputedStyle(el, '::after').content};
+            };
+            const boxes = [...document.querySelectorAll('body *')].filter(el => {
+                const r = el.getBoundingClientRect();
+                return r.width > 0 && (r.right > width + 0.5 || r.left < -0.5 ||
+                    (el.clientWidth > 0 && el.scrollWidth > el.clientWidth + 1));
+            }).map(describe).slice(0, 35);
+            const text = [];
+            const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            for(let n; (n = walker.nextNode()) && text.length < 20;) {
+                if(!n.textContent.trim()) continue;
+                const range = document.createRange(); range.selectNodeContents(n);
+                for(const r of range.getClientRects()) {
+                    if(r.width > 0 && (r.right > width + 0.5 || r.left < -0.5)) {
+                        text.push({parent: describe(n.parentElement), text: n.textContent.trim().slice(0,100),
+                            left: Math.round(r.left), right: Math.round(r.right)}); break;
+                    }
+                }
+            }
+            return {viewport: {innerWidth, clientWidth: width, scrollWidth: root.scrollWidth,
+                               scrollX, visualWidth: visualViewport?.width},
+                    root: describe(root), body: describe(document.body), boxes, text};
         }""")
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 320,
                              f"Mobile overflow elements: {overflow}")
