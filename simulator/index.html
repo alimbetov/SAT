@@ -11,7 +11,7 @@
 <body>
 <header><h1>SAT Training</h1><p>Math &amp; English · R13 candidate bank</p></header>
 <p id="notice">Демонстрационные профили, не защищённые аккаунты. Прогресс хранится только в этом браузере. Материалы R13 ожидают полной педагогической квалификации.</p>
-<section id="login"><h2>Выберите героя</h2><div id="profiles" class="grid"></div></section>
+<section id="login"><h2>Выберите героя</h2><p class="small">50 демонстрационных профилей: Мстители и союзники Marvel. Неофициальный учебный проект.</p><div class="row"><label class="grow">Поиск героя <input id="profileSearch" type="search" placeholder="Имя героя" autocomplete="off"></label><label>Группа <select id="profileGroup"><option value="all">Все герои</option><option value="male">Мужские</option><option value="female">Женские</option></select></label></div><p id="profileCount" class="small" aria-live="polite"></p><div id="profiles" class="grid"></div></section>
 <main id="app" hidden>
 <div class="row"><div class="grow"><strong id="who"></strong><div id="summary" class="small"></div></div><button id="logout">Сменить героя</button></div>
 <div class="row panel"><label>Банк <select id="bank"></select></label><label>Язык пояснений <select id="lang"><option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option></select></label></div>
@@ -25,8 +25,407 @@
 <script>
 "use strict";
 const profiles=[
-["iron-man","Iron Man","Тони Старк","IM","#b83c37","male"],["captain-america","Captain America","Стив Роджерс","CA","#416ba5","male"],["thor","Thor","Тор","TH","#637b9b","male"],["hulk","Hulk","Брюс Бэннер","HU","#50834c","male"],["black-panther","Black Panther","Т'Чалла","BP","#645080","male"],
-["black-widow","Black Widow","Наташа Романофф","BW","#67464d","female"],["scarlet-witch","Scarlet Witch","Ванда Максимофф","SW","#9e3869","female"],["captain-marvel","Captain Marvel","Кэрол Дэнверс","CM","#a37e34","female"],["wasp","Wasp","Хоуп ван Дайн","WA","#af8c35","female"],["she-hulk","She-Hulk","Дженнифер Уолтерс","SH","#458b74","female"]];
+  [
+    "iron-man",
+    "Iron Man",
+    "Тони Старк",
+    "IM",
+    "#b83c37",
+    "male"
+  ],
+  [
+    "captain-america",
+    "Captain America",
+    "Стив Роджерс",
+    "CA",
+    "#416ba5",
+    "male"
+  ],
+  [
+    "thor",
+    "Thor",
+    "Тор",
+    "TH",
+    "#637b9b",
+    "male"
+  ],
+  [
+    "hulk",
+    "Hulk",
+    "Брюс Бэннер",
+    "HU",
+    "#50834c",
+    "male"
+  ],
+  [
+    "black-panther",
+    "Black Panther",
+    "Т'Чалла",
+    "BP",
+    "#645080",
+    "male"
+  ],
+  [
+    "black-widow",
+    "Black Widow",
+    "Наташа Романофф",
+    "BW",
+    "#67464d",
+    "female"
+  ],
+  [
+    "scarlet-witch",
+    "Scarlet Witch",
+    "Ванда Максимофф",
+    "SW",
+    "#9e3869",
+    "female"
+  ],
+  [
+    "captain-marvel",
+    "Captain Marvel",
+    "Кэрол Дэнверс",
+    "CM",
+    "#a37e34",
+    "female"
+  ],
+  [
+    "wasp",
+    "Wasp",
+    "Хоуп ван Дайн",
+    "WA",
+    "#af8c35",
+    "female"
+  ],
+  [
+    "she-hulk",
+    "She-Hulk",
+    "Дженнифер Уолтерс",
+    "SH",
+    "#458b74",
+    "female"
+  ],
+  [
+    "hawkeye",
+    "Hawkeye",
+    "Клинт Бартон",
+    "HE",
+    "#645080",
+    "male"
+  ],
+  [
+    "spider-man",
+    "Spider-Man",
+    "Питер Паркер",
+    "SP",
+    "#b83c37",
+    "male"
+  ],
+  [
+    "doctor-strange",
+    "Doctor Strange",
+    "Стивен Стрэндж",
+    "DS",
+    "#315f8d",
+    "male"
+  ],
+  [
+    "ant-man",
+    "Ant-Man",
+    "Скотт Лэнг",
+    "AM",
+    "#9e4343",
+    "male"
+  ],
+  [
+    "sam-wilson",
+    "Captain America — Sam",
+    "Сэм Уилсон",
+    "SA",
+    "#416ba5",
+    "male"
+  ],
+  [
+    "winter-soldier",
+    "Winter Soldier",
+    "Баки Барнс",
+    "WS",
+    "#586477",
+    "male"
+  ],
+  [
+    "war-machine",
+    "War Machine",
+    "Джеймс Роудс",
+    "WM",
+    "#586477",
+    "male"
+  ],
+  [
+    "vision",
+    "Vision",
+    "Вижен",
+    "VI",
+    "#9e3869",
+    "male"
+  ],
+  [
+    "star-lord",
+    "Star-Lord",
+    "Питер Квилл",
+    "SL",
+    "#92653e",
+    "male"
+  ],
+  [
+    "drax",
+    "Drax",
+    "Дракс",
+    "DR",
+    "#50834c",
+    "male"
+  ],
+  [
+    "rocket",
+    "Rocket",
+    "Ракета",
+    "RO",
+    "#92653e",
+    "male"
+  ],
+  [
+    "wong",
+    "Wong",
+    "Вонг",
+    "WO",
+    "#a37e34",
+    "male"
+  ],
+  [
+    "shang-chi",
+    "Shang-Chi",
+    "Шан-Чи",
+    "SC",
+    "#b83c37",
+    "male"
+  ],
+  [
+    "daredevil",
+    "Daredevil",
+    "Мэтт Мёрдок",
+    "DD",
+    "#9e4343",
+    "male"
+  ],
+  [
+    "moon-knight",
+    "Moon Knight",
+    "Марк Спектор",
+    "MK",
+    "#637b9b",
+    "male"
+  ],
+  [
+    "nick-fury",
+    "Nick Fury",
+    "Ник Фьюри",
+    "NF",
+    "#586477",
+    "male"
+  ],
+  [
+    "quicksilver",
+    "Quicksilver",
+    "Пьетро Максимофф",
+    "QS",
+    "#637b9b",
+    "male"
+  ],
+  [
+    "red-guardian",
+    "Red Guardian",
+    "Алексей Шостаков",
+    "RG",
+    "#b83c37",
+    "male"
+  ],
+  [
+    "mbaku",
+    "M’Baku",
+    "М'Баку",
+    "MB",
+    "#92653e",
+    "male"
+  ],
+  [
+    "agent-coulson",
+    "Agent Coulson",
+    "Фил Колсон",
+    "AC",
+    "#416ba5",
+    "male"
+  ],
+  [
+    "gamora",
+    "Gamora",
+    "Гамора",
+    "GA",
+    "#50834c",
+    "female"
+  ],
+  [
+    "nebula",
+    "Nebula",
+    "Небула",
+    "NE",
+    "#645080",
+    "female"
+  ],
+  [
+    "mantis",
+    "Mantis",
+    "Мантис",
+    "MA",
+    "#458b74",
+    "female"
+  ],
+  [
+    "shuri",
+    "Black Panther — Shuri",
+    "Шури",
+    "SU",
+    "#645080",
+    "female"
+  ],
+  [
+    "okoye",
+    "Okoye",
+    "Окойе",
+    "OK",
+    "#b83c37",
+    "female"
+  ],
+  [
+    "nakia",
+    "Nakia",
+    "Накия",
+    "NA",
+    "#50834c",
+    "female"
+  ],
+  [
+    "valkyrie",
+    "Valkyrie",
+    "Валькирия",
+    "VA",
+    "#637b9b",
+    "female"
+  ],
+  [
+    "sif",
+    "Lady Sif",
+    "Сиф",
+    "SI",
+    "#586477",
+    "female"
+  ],
+  [
+    "mighty-thor",
+    "Mighty Thor",
+    "Джейн Фостер",
+    "MT",
+    "#a37e34",
+    "female"
+  ],
+  [
+    "rescue",
+    "Rescue",
+    "Пеппер Поттс",
+    "RE",
+    "#416ba5",
+    "female"
+  ],
+  [
+    "monica-rambeau",
+    "Photon",
+    "Моника Рамбо",
+    "PH",
+    "#637b9b",
+    "female"
+  ],
+  [
+    "ms-marvel",
+    "Ms. Marvel",
+    "Камала Хан",
+    "MM",
+    "#416ba5",
+    "female"
+  ],
+  [
+    "america-chavez",
+    "America Chavez",
+    "Америка Чавес",
+    "CH",
+    "#315f8d",
+    "female"
+  ],
+  [
+    "kate-bishop",
+    "Hawkeye — Kate",
+    "Кейт Бишоп",
+    "KB",
+    "#645080",
+    "female"
+  ],
+  [
+    "yelena-belova",
+    "White Widow",
+    "Елена Белова",
+    "YB",
+    "#586477",
+    "female"
+  ],
+  [
+    "cassie-lang",
+    "Cassie Lang",
+    "Кэсси Лэнг",
+    "CL",
+    "#645080",
+    "female"
+  ],
+  [
+    "ironheart",
+    "Ironheart",
+    "Рири Уильямс",
+    "IH",
+    "#b83c37",
+    "female"
+  ],
+  [
+    "echo",
+    "Echo",
+    "Майя Лопес",
+    "EC",
+    "#92653e",
+    "female"
+  ],
+  [
+    "peggy-carter",
+    "Agent Carter",
+    "Пегги Картер",
+    "PC",
+    "#416ba5",
+    "female"
+  ],
+  [
+    "ayo",
+    "Ayo",
+    "Айо",
+    "AY",
+    "#b83c37",
+    "female"
+  ]
+];
 const sources={
 fm:["Math Foundation","r13_1_math_foundation.json",40],
 sm:["SAT Math","r13_2_sat_math.json",60],
@@ -42,7 +441,7 @@ function state(){return store[active]??(store[active]={bank:"fm",lang:"ru",posit
 function current(){return bankData[state().positions[state().bank]||0];}
 function node(tag,text){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;}
 for(const [id,label] of Object.entries(sources)){const o=node("option",label[0]);o.value=id;$("bank").append(o);}
-function renderProfiles(){$("profiles").replaceChildren();for(const p of profiles){const b=node("button");b.className="profile";const av=node("span",p[3]);av.className="avatar";av.style.setProperty("--avatar",p[4]);const label=node("span");label.append(node("strong",p[1]),node("br"),node("span",p[2]));const done=Object.keys(store[p[0]]?.answers||{}).length;const detail=node("div",done+"/200 выполнено");detail.className="small";label.append(detail);b.append(av,label);b.addEventListener("click",()=>login(p[0]));$("profiles").append(b);}}
+function renderProfiles(){$("profiles").replaceChildren();const query=$("profileSearch").value.trim().toLocaleLowerCase();const group=$("profileGroup").value;const visible=profiles.filter(p=>(group==="all"||p[5]===group)&&[p[0],p[1],p[2]].some(v=>v.toLocaleLowerCase().includes(query)));$("profileCount").textContent=visible.length+" / "+profiles.length+" героев";for(const p of visible){const b=node("button");b.className="profile";const av=node("span",p[3]);av.className="avatar";av.style.setProperty("--avatar",p[4]);const label=node("span");label.append(node("strong",p[1]),node("br"),node("span",p[2]));const done=Object.keys(store[p[0]]?.answers||{}).length;const detail=node("div",done+"/200 выполнено");detail.className="small";label.append(detail);b.append(av,label);b.addEventListener("click",()=>login(p[0]));$("profiles").append(b);}}
 async function login(id){if(!profiles.some(p=>p[0]===id))return;active=id;const st=state();if(!sources[st.bank])st.bank="fm";if(!["ru","kk","en"].includes(st.lang))st.lang="ru";$("login").hidden=true;$("app").hidden=false;$("who").textContent=profiles.find(p=>p[0]===id)[1];$("bank").value=st.bank;$("lang").value=st.lang;await load();}
 async function load(){const version=++loadVersion,st=state(),id=st.bank;bankData=[];$("questionPanel").hidden=true;$("loadStatus").textContent="Загрузка заданий…";try{const response=await fetch("../practice/question_bank/"+sources[id][1]);if(!response.ok)throw Error("HTTP "+response.status);const data=await response.json();if(!Array.isArray(data.questions)||data.questions.length!==sources[id][2])throw Error("Unexpected bank count");if(version!==loadVersion||!active)return;bankData=data.questions;st.positions[id]=Math.max(0,Math.min(bankData.length-1,Number(st.positions[id])||0));$("loadStatus").textContent="";$("questionPanel").hidden=false;render();}catch(e){if(version===loadVersion)$("loadStatus").textContent="Не удалось загрузить банк. Запустите сайт через HTTP из корня репозитория. "+e.message;}}
 function norm(v){return String(v).trim().toLowerCase().replace(/\s+/g,"").replace(/−/g,"-").replace(/π/g,"pi").replace(/,/g,".").replace(/\u00b2/g,"^2").replace(/\u00b3/g,"^3");}
@@ -60,5 +459,7 @@ $("bank").onchange=()=>{state().bank=$("bank").value;save();load();};$("lang").o
 $("logout").onclick=()=>{++loadVersion;active=null;bankData=[];$("app").hidden=true;$("login").hidden=false;renderProfiles();};
 $("reset").onclick=()=>{if(!active||!confirm("Удалить прогресс только выбранного героя?"))return;const st=state();st.answers={};st.positions={};save();render();};
 $("mathInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!$("check").disabled)$("check").click();});
+$("profileSearch").addEventListener("input",renderProfiles);
+$("profileGroup").addEventListener("change",renderProfiles);
 renderProfiles();
 </script></body></html>
