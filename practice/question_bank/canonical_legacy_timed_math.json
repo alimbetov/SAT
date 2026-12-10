@@ -2000,7 +2000,83 @@
         "ru": "Катеты прямоугольного треугольника 9 и 12. Найдите гипотенузу.",
         "kk": "Тікбұрышты үшбұрыш катеттері 9 және 12. Гипотенузасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The hypotenuse of a right triangle is found from the sum of squared legs.",
+          "ru": "Гипотенузу прямоугольного треугольника находят по сумме квадратов катетов.",
+          "kk": "Тікбұрышты үшбұрыштың гипотенузасы катеттер квадраттарының қосындысы арқылы табылады."
+        },
+        "hint": {
+          "en": "Identify the two legs.",
+          "ru": "Определи два катета.",
+          "kk": "Екі катетті анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the two legs.",
+            "ru": "Определи два катета.",
+            "kk": "Екі катетті анықта."
+          },
+          {
+            "en": "Use c²=a²+b².",
+            "ru": "Примени c²=a²+b².",
+            "kk": "c²=a²+b² формуласын қолдан."
+          },
+          {
+            "en": "Take the positive square root of the sum.",
+            "ru": "Извлеки положительный корень из суммы.",
+            "kk": "Қосындының оң квадрат түбірін ал."
+          }
+        ],
+        "steps": [
+          {
+            "en": "c²=9²+12²",
+            "ru": "c²=9²+12²",
+            "kk": "c²=9²+12²"
+          },
+          {
+            "en": "c²=81+144=225",
+            "ru": "c²=81+144=225",
+            "kk": "c²=81+144=225"
+          },
+          {
+            "en": "c=15",
+            "ru": "c=15",
+            "kk": "c=15"
+          }
+        ],
+        "check": {
+          "en": "15²−12²=81=9²",
+          "ru": "15²−12²=81=9²",
+          "kk": "15²−12²=81=9²"
+        },
+        "trap": {
+          "en": "Adding the lengths gives the wrong distance.",
+          "ru": "Сложение длин даёт неверное расстояние.",
+          "kk": "Ұзындықтарды қосу қате қашықтық береді."
+        },
+        "alternative": {
+          "en": "Recognize a 3:4:5 triangle multiplied by 3.",
+          "ru": "Распознай треугольник 3:4:5, увеличенный втрое.",
+          "kk": "Үш есе үлкейтілген 3:4:5 үшбұрышын таны."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A rectangular screen is 20 units wide and 21 units tall. Find its diagonal.",
+            "ru": "Прямоугольный экран шириной 20 и высотой 21. Найди диагональ.",
+            "kk": "Тіктөртбұрышты экранның ені 20, биіктігі 21. Диагоналін тап."
+          },
+          "answer": "29",
+          "solution": {
+            "en": "√(400+441)=29",
+            "ru": "√(400+441)=29",
+            "kk": "√(400+441)=29"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-17",
@@ -2054,7 +2130,105 @@
           "kk": "12"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "In a 30°–60°–90° triangle the hypotenuse is twice the short leg.",
+          "ru": "В треугольнике 30°–60°–90° гипотенуза вдвое длиннее короткого катета.",
+          "kk": "30°–60°–90° үшбұрышында гипотенуза қысқа катеттен екі есе ұзын."
+        },
+        "hint": {
+          "en": "Locate the side opposite 30°.",
+          "ru": "Найди сторону напротив 30°.",
+          "kk": "30°-қа қарсы қабырғаны тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the side opposite 30°.",
+            "ru": "Найди сторону напротив 30°.",
+            "kk": "30°-қа қарсы қабырғаны тап."
+          },
+          {
+            "en": "Recall the ratio 1:√3:2.",
+            "ru": "Вспомни отношение 1:√3:2.",
+            "kk": "1:√3:2 қатынасын еске түсір."
+          },
+          {
+            "en": "Use the first and last terms.",
+            "ru": "Используй первый и последний члены.",
+            "kk": "Бірінші және соңғы мүшелерді қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "a:b:c=1:√3:2",
+            "ru": "a:b:c=1:√3:2",
+            "kk": "a:b:c=1:√3:2"
+          },
+          {
+            "en": "a=6",
+            "ru": "a=6",
+            "kk": "a=6"
+          },
+          {
+            "en": "c=2×6=12",
+            "ru": "c=2×6=12",
+            "kk": "c=2×6=12"
+          }
+        ],
+        "check": {
+          "en": "6/12=1/2",
+          "ru": "6/12=1/2",
+          "kk": "6/12=1/2"
+        },
+        "trap": {
+          "en": "The √3 factor gives the long leg, not the hypotenuse.",
+          "ru": "Множитель √3 даёт длинный катет, а не гипотенузу.",
+          "kk": "√3 көбейткіші гипотенузаны емес, ұзын катетті береді."
+        },
+        "alternative": {
+          "en": "Halve an equilateral triangle with side 12.",
+          "ru": "Раздели пополам равносторонний треугольник со стороной 12.",
+          "kk": "Қабырғасы 12 теңқабырғалы үшбұрышты екіге бөл."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The hypotenuse of a 30°–60°–90° triangle is 26. Find its short leg.",
+            "ru": "Гипотенуза треугольника 30°–60°–90° равна 26. Найди короткий катет.",
+            "kk": "30°–60°–90° үшбұрышының гипотенузасы 26. Қысқа катетін тап."
+          },
+          "answer": "13",
+          "solution": {
+            "en": "26/2=13",
+            "ru": "26/2=13",
+            "kk": "26/2=13"
+          }
+        },
+        "option_rationales": {
+          "6": {
+            "en": "This is the short leg itself.",
+            "ru": "Это сам короткий катет.",
+            "kk": "Бұл қысқа катеттің өзі."
+          },
+          "12": {
+            "en": "Correct hypotenuse: twice the short leg.",
+            "ru": "Верная гипотенуза: удвоенный короткий катет.",
+            "kk": "Дұрыс гипотенуза: қысқа катеттің екі есесі."
+          },
+          "6√2": {
+            "en": "Uses the equal-leg triangle ratio instead.",
+            "ru": "Использовано отношение равнобедренного прямоугольного треугольника.",
+            "kk": "Теңбүйірлі тікбұрышты үшбұрыштың қатынасы қолданылған."
+          },
+          "6√3": {
+            "en": "This is the long leg.",
+            "ru": "Это длинный катет.",
+            "kk": "Бұл ұзын катет."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-18",
@@ -2108,7 +2282,105 @@
           "kk": "50π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Circle area depends on the square of the radius.",
+          "ru": "Площадь круга зависит от квадрата радиуса.",
+          "kk": "Дөңгелек ауданы радиус квадратына тәуелді."
+        },
+        "hint": {
+          "en": "Choose an area formula, not a circumference formula.",
+          "ru": "Выбери формулу площади, а не длины окружности.",
+          "kk": "Шеңбер ұзындығы емес, аудан формуласын таңда."
+        },
+        "progressive_hints": [
+          {
+            "en": "Choose an area formula, not a circumference formula.",
+            "ru": "Выбери формулу площади, а не длины окружности.",
+            "kk": "Шеңбер ұзындығы емес, аудан формуласын таңда."
+          },
+          {
+            "en": "Square the given radius.",
+            "ru": "Данный радиус возведи в квадрат.",
+            "kk": "Берілген радиусты квадратта."
+          },
+          {
+            "en": "Keep π as an exact factor.",
+            "ru": "Сохрани π как точный множитель.",
+            "kk": "π-ді дәл көбейткіш ретінде сақта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "A=πr²",
+            "ru": "A=πr²",
+            "kk": "A=πr²"
+          },
+          {
+            "en": "r²=5²=25",
+            "ru": "r²=5²=25",
+            "kk": "r²=5²=25"
+          },
+          {
+            "en": "A=25π",
+            "ru": "A=25π",
+            "kk": "A=25π"
+          }
+        ],
+        "check": {
+          "en": "A≈78.54",
+          "ru": "A≈78.54",
+          "kk": "A≈78.54"
+        },
+        "trap": {
+          "en": "2πr is circumference, not area.",
+          "ru": "2πr — длина окружности, а не площадь.",
+          "kk": "2πr — шеңбер ұзындығы, аудан емес."
+        },
+        "alternative": {
+          "en": "Use the diameter 10 in A=πd²/4.",
+          "ru": "Используй диаметр 10 в A=πd²/4.",
+          "kk": "A=πd²/4 формуласында 10 диаметрін қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A circle has diameter 18. Its area is kπ. Find k.",
+            "ru": "Диаметр круга 18. Площадь равна kπ. Найди k.",
+            "kk": "Дөңгелектің диаметрі 18. Ауданы kπ. k-ны тап."
+          },
+          "answer": "81",
+          "solution": {
+            "en": "r=9; k=9²=81",
+            "ru": "r=9; k=9²=81",
+            "kk": "r=9; k=9²=81"
+          }
+        },
+        "option_rationales": {
+          "5π": {
+            "en": "Radius multiplied by π without squaring.",
+            "ru": "Радиус умножен на π без квадрата.",
+            "kk": "Радиус квадратталмай π-ге көбейтілген."
+          },
+          "10π": {
+            "en": "This is the circumference.",
+            "ru": "Это длина окружности.",
+            "kk": "Бұл шеңбер ұзындығы."
+          },
+          "25π": {
+            "en": "Correct: π times the square of the radius.",
+            "ru": "Верно: π умножается на квадрат радиуса.",
+            "kk": "Дұрыс: π радиус квадратына көбейтіледі."
+          },
+          "50π": {
+            "en": "Doubles the area.",
+            "ru": "Удваивает площадь.",
+            "kk": "Ауданды екі еселейді."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-19",
@@ -2133,7 +2405,83 @@
         "ru": "Окружность (x−4)²+(y+1)²=49. Найдите радиус.",
         "kk": "(x−4)²+(y+1)²=49 шеңберінің радиусын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The right side of a standard circle equation equals r².",
+          "ru": "Правая часть стандартного уравнения окружности равна r².",
+          "kk": "Шеңбердің стандарт теңдеуінің оң жағы r²-қа тең."
+        },
+        "hint": {
+          "en": "Compare with (x−h)²+(y−k)²=r².",
+          "ru": "Сравни с (x−h)²+(y−k)²=r².",
+          "kk": "(x−h)²+(y−k)²=r² түрімен салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare with (x−h)²+(y−k)²=r².",
+            "ru": "Сравни с (x−h)²+(y−k)²=r².",
+            "kk": "(x−h)²+(y−k)²=r² түрімен салыстыр."
+          },
+          {
+            "en": "Identify the right-side constant.",
+            "ru": "Определи константу справа.",
+            "kk": "Оң жақтағы тұрақтыны анықта."
+          },
+          {
+            "en": "Take the nonnegative square root.",
+            "ru": "Извлеки неотрицательный квадратный корень.",
+            "kk": "Теріс емес квадрат түбірді ал."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(h,k)=(4,−1)",
+            "ru": "(h,k)=(4,−1)",
+            "kk": "(h,k)=(4,−1)"
+          },
+          {
+            "en": "r²=49",
+            "ru": "r²=49",
+            "kk": "r²=49"
+          },
+          {
+            "en": "r=7",
+            "ru": "r=7",
+            "kk": "r=7"
+          }
+        ],
+        "check": {
+          "en": "(11−4)²+(−1+1)²=49",
+          "ru": "(11−4)²+(−1+1)²=49",
+          "kk": "(11−4)²+(−1+1)²=49"
+        },
+        "trap": {
+          "en": "49 is the squared radius, not its length.",
+          "ru": "49 — квадрат радиуса, а не его длина.",
+          "kk": "49 — радиустың ұзындығы емес, квадраты."
+        },
+        "alternative": {
+          "en": "Find the horizontal distance from the center to (11,−1).",
+          "ru": "Найди горизонтальное расстояние от центра до (11,−1).",
+          "kk": "Центрден (11,−1) нүктесіне көлденең қашықтықты тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A circle satisfies (x+3)²+(y−6)²=121. Find its diameter.",
+            "ru": "Окружность задана (x+3)²+(y−6)²=121. Найди диаметр.",
+            "kk": "(x+3)²+(y−6)²=121 шеңберінің диаметрін тап."
+          },
+          "answer": "22",
+          "solution": {
+            "en": "r=√121=11; d=22",
+            "ru": "r=√121=11; d=22",
+            "kk": "r=√121=11; d=22"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-20",
@@ -2187,7 +2535,105 @@
           "kk": "C=6-2.5m"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A linear cost is a fixed charge plus a variable rate times usage.",
+          "ru": "Линейная стоимость — фиксированная плата плюс тариф, умноженный на объём услуги.",
+          "kk": "Сызықтық құн — тұрақты төлем мен тарифтің пайдалану көлеміне көбейтіндісінің қосындысы."
+        },
+        "hint": {
+          "en": "Identify the charge at zero miles.",
+          "ru": "Определи плату при нуле миль.",
+          "kk": "Нөл мильдегі төлемді анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the charge at zero miles.",
+            "ru": "Определи плату при нуле миль.",
+            "kk": "Нөл мильдегі төлемді анықта."
+          },
+          {
+            "en": "Identify the cost of each extra mile.",
+            "ru": "Определи стоимость каждой дополнительной мили.",
+            "kk": "Әр қосымша мильдің құнын анықта."
+          },
+          {
+            "en": "Add fixed cost to rate times distance.",
+            "ru": "Тариф умножь на расстояние и прибавь фиксированную плату.",
+            "kk": "Тарифті қашықтыққа көбейтіп, тұрақты төлемді қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "C(0)=6",
+            "ru": "C(0)=6",
+            "kk": "C(0)=6"
+          },
+          {
+            "en": "variable cost=2.5m",
+            "ru": "variable cost=2.5m",
+            "kk": "variable cost=2.5m"
+          },
+          {
+            "en": "C=2.5m+6",
+            "ru": "C=2.5m+6",
+            "kk": "C=2.5m+6"
+          }
+        ],
+        "check": {
+          "en": "C(2)=2.5×2+6=11",
+          "ru": "C(2)=2.5×2+6=11",
+          "kk": "C(2)=2.5×2+6=11"
+        },
+        "trap": {
+          "en": "Do not interchange the slope and intercept.",
+          "ru": "Не меняй местами наклон и свободный член.",
+          "kk": "Бұрыштық коэффициент пен бос мүшенің орнын ауыстырма."
+        },
+        "alternative": {
+          "en": "Build a table for m=0,1,2: costs 6,8.5,11.",
+          "ru": "Составь таблицу m=0,1,2: стоимости 6,8,5,11.",
+          "kk": "m=0,1,2 үшін құн кестесін құр: 6,8.5,11."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A delivery costs $4 fixed plus $1.75 per kilometer. Find the cost for 8 kilometers in dollars.",
+            "ru": "Доставка стоит $4 фиксированно и $1,75 за километр. Найди цену 8 км в долларах.",
+            "kk": "Жеткізу $4 тұрақты және әр км үшін $1.75. 8 км құнын доллармен тап."
+          },
+          "answer": "18",
+          "solution": {
+            "en": "4+1.75×8=18",
+            "ru": "4+1.75×8=18",
+            "kk": "4+1.75×8=18"
+          }
+        },
+        "option_rationales": {
+          "C=6m+2.5": {
+            "en": "Fixed charge and rate are swapped.",
+            "ru": "Фиксированная плата и тариф перепутаны.",
+            "kk": "Тұрақты төлем мен тариф ауыстырылған."
+          },
+          "C=2.5m+6": {
+            "en": "Correct fixed plus variable cost.",
+            "ru": "Верная сумма фиксированной и переменной платы.",
+            "kk": "Тұрақты және айнымалы төлемнің дұрыс қосындысы."
+          },
+          "C=8.5m": {
+            "en": "Incorrectly charges the fixed fee per mile.",
+            "ru": "Фиксированная плата ошибочно начисляется за каждую милю.",
+            "kk": "Тұрақты төлем әр мильге қате есептеледі."
+          },
+          "C=6-2.5m": {
+            "en": "Cost decreases with distance.",
+            "ru": "Стоимость уменьшается с расстоянием.",
+            "kk": "Құн қашықтық өскенде кемиді."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-21",
@@ -2212,7 +2658,83 @@
         "ru": "При каком k у x²−10x+k=0 ровно один действительный корень?",
         "kk": "Қандай k кезінде x²−10x+k=0 теңдеуінің дәл бір нақты түбірі бар?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A quadratic has one distinct real root when its discriminant is zero.",
+          "ru": "Квадратное уравнение имеет один различный действительный корень при нулевом дискриминанте.",
+          "kk": "Квадрат теңдеудің дискриминанты нөл болса, бір ғана нақты түбірі болады."
+        },
+        "hint": {
+          "en": "Identify a, b and c.",
+          "ru": "a, b и c определены коэффициентами уравнения.",
+          "kk": "a, b және c коэффициенттерін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify a, b and c.",
+            "ru": "a, b и c определены коэффициентами уравнения.",
+            "kk": "a, b және c коэффициенттерін анықта."
+          },
+          {
+            "en": "Set b²−4ac to zero.",
+            "ru": "Приравняй b²−4ac к нулю.",
+            "kk": "b²−4ac өрнегін нөлге теңестір."
+          },
+          {
+            "en": "Solve the resulting linear equation in k.",
+            "ru": "Реши полученное линейное уравнение относительно k.",
+            "kk": "Алынған сызықтық теңдеуді k бойынша шеш."
+          }
+        ],
+        "steps": [
+          {
+            "en": "a=1; b=−10; c=k",
+            "ru": "a=1; b=−10; c=k",
+            "kk": "a=1; b=−10; c=k"
+          },
+          {
+            "en": "D=100−4k=0",
+            "ru": "D=100−4k=0",
+            "kk": "D=100−4k=0"
+          },
+          {
+            "en": "k=25",
+            "ru": "k=25",
+            "kk": "k=25"
+          }
+        ],
+        "check": {
+          "en": "x²−10x+25=(x−5)²",
+          "ru": "x²−10x+25=(x−5)²",
+          "kk": "x²−10x+25=(x−5)²"
+        },
+        "trap": {
+          "en": "One distinct root means D=0, not D>0.",
+          "ru": "Один различный корень означает D=0, а не D>0.",
+          "kk": "Бір ғана түбір D=0 екенін білдіреді, D>0 емес."
+        },
+        "alternative": {
+          "en": "Complete the square: (x−5)²+k−25=0.",
+          "ru": "Выдели квадрат: (x−5)²+k−25=0.",
+          "kk": "Толық квадрат бөл: (x−5)²+k−25=0."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For what k does 2x²−12x+k=0 have one distinct real root?",
+            "ru": "При каком k у 2x²−12x+k=0 один различный действительный корень?",
+            "kk": "Қандай k кезінде 2x²−12x+k=0 теңдеуінің бір ғана нақты түбірі бар?"
+          },
+          "answer": "18",
+          "solution": {
+            "en": "D=144−8k=0; k=18",
+            "ru": "D=144−8k=0; k=18",
+            "kk": "D=144−8k=0; k=18"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-22",
@@ -2266,7 +2788,105 @@
           "kk": "Барлық іріктемелік қатені жояды."
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Random assignment balances potential confounders in expectation and strengthens causal inference.",
+          "ru": "Случайное распределение в среднем уравновешивает потенциальные смешивающие факторы и усиливает причинный вывод.",
+          "kk": "Кездейсоқ тағайындау ықтимал аралас факторларды орта есеппен теңестіреді және себептік қорытындыны күшейтеді."
+        },
+        "hint": {
+          "en": "Separate random assignment from random sampling.",
+          "ru": "Отличи случайное распределение от случайного отбора.",
+          "kk": "Кездейсоқ тағайындауды кездейсоқ іріктеуден ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Separate random assignment from random sampling.",
+            "ru": "Отличи случайное распределение от случайного отбора.",
+            "kk": "Кездейсоқ тағайындауды кездейсоқ іріктеуден ажырат."
+          },
+          {
+            "en": "Consider how preexisting differences could affect results.",
+            "ru": "Подумай, как исходные различия могут влиять на результат.",
+            "kk": "Бастапқы айырмашылықтар нәтижеге қалай әсер ететінін ойла."
+          },
+          {
+            "en": "Reject claims of guarantees or complete elimination of error.",
+            "ru": "Исключи утверждения о гарантиях или полном устранении ошибки.",
+            "kk": "Кепілдік не қатені толық жою туралы тұжырымдарды алып таста."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Participants are randomly placed into groups.",
+            "ru": "Участников случайно распределяют по группам.",
+            "kk": "Қатысушылар топтарға кездейсоқ бөлінеді."
+          },
+          {
+            "en": "Preexisting characteristics tend to be balanced across groups.",
+            "ru": "Исходные характеристики в среднем уравновешиваются между группами.",
+            "kk": "Бастапқы сипаттамалар топтар арасында орта есеппен теңеседі."
+          },
+          {
+            "en": "A well-conducted experiment supports causal comparison.",
+            "ru": "Корректно проведённый эксперимент поддерживает причинное сравнение.",
+            "kk": "Дұрыс жүргізілген эксперимент себептік салыстыруды қолдайды."
+          }
+        ],
+        "check": {
+          "en": "Assignment concerns internal validity; population representativeness needs separate evidence.",
+          "ru": "Распределение относится к внутренней валидности; представительность требует отдельных доказательств.",
+          "kk": "Тағайындау ішкі валидтілікке қатысты; өкілдікке бөлек дәлел керек."
+        },
+        "trap": {
+          "en": "Random assignment does not guarantee identical groups or successful treatment.",
+          "ru": "Случайное распределение не гарантирует идентичные группы или эффективность воздействия.",
+          "kk": "Кездейсоқ тағайындау бірдей топтарға не әсердің тиімділігіне кепілдік бермейді."
+        },
+        "alternative": {
+          "en": "Imagine motivated participants choosing the treatment themselves; motivation could confound the effect.",
+          "ru": "Представь, что мотивированные участники сами выбирают воздействие: мотивация может исказить эффект.",
+          "kk": "Ынталы қатысушылар әсерді өздері таңдасын: ынта әсерді бұрмалауы мүмкін."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Which procedure supports causal inference more directly? A: randomly assigning volunteers to two treatments; B: surveying a random sample without intervention. Enter A or B.",
+            "ru": "Что непосредственно усиливает причинный вывод? A: случайно распределить добровольцев между воздействиями; B: опросить случайную выборку без вмешательства. Введи A или B.",
+            "kk": "Себептік қорытындыны не тікелей күшейтеді? A: еріктілерді екі әсерге кездейсоқ бөлу; B: араласусыз кездейсоқ іріктемені сұрау. A немесе B енгіз."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "A: assignment supports causal comparison; B remains observational.",
+            "ru": "A: распределение поддерживает причинное сравнение; B остаётся наблюдательным.",
+            "kk": "A: тағайындау себептік салыстыруды қолдайды; B бақылаулық зерттеу болып қалады."
+          }
+        },
+        "option_rationales": {
+          "It guarantees a representative sample of the entire population.": {
+            "en": "Representativeness requires sampling evidence.",
+            "ru": "Представительность требует доказательств отбора.",
+            "kk": "Өкілдік іріктеу дәлелін қажет етеді."
+          },
+          "It helps balance lurking variables between treatment groups and strengthens causal inference.": {
+            "en": "Correct: reduces confounding in expectation.",
+            "ru": "Верно: в среднем снижает смешение факторов.",
+            "kk": "Дұрыс: аралас факторларды орта есеппен азайтады."
+          },
+          "It guarantees that the treatment will work.": {
+            "en": "Treatment success is not guaranteed.",
+            "ru": "Успех воздействия не гарантирован.",
+            "kk": "Әсердің сәттілігіне кепілдік жоқ."
+          },
+          "It eliminates all sampling error.": {
+            "en": "Sampling error can remain.",
+            "ru": "Ошибка выборки может сохраняться.",
+            "kk": "Іріктеу қатесі сақталуы мүмкін."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-01",
