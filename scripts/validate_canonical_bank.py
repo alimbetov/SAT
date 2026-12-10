@@ -85,23 +85,29 @@ def main():
                     curves = graph["curves"]
                     require(1 <= len(curves) <= 3 and all(nonempty(c["label"]) and len(c["coefficients"]) == 3 and all(isinstance(v, (int, float)) and -100 <= v <= 100 for v in c["coefficients"]) for c in curves), f"{tag}: graph curves")
                     metrics["graph"] += 1
+                triangle = p.get("triangle")
+                if triangle is not None:
+                    require(localized(triangle.get("title")), f"{tag}: triangle title")
+                    require(0 < triangle["opposite"] < triangle["hypotenuse"] <= 100, f"{tag}: triangle sides")
+                    metrics["triangle"] += 1
                 metrics["extra"] += 1
         if bank_id == "cs":
             grades = Counter(q.get("grade") for q in qs)
             require(grades[6] == grades[9] and sum(grades.values()) == len(qs), "CS grade balance")
             require(all(localized(q["explanation"]) and localized(q["stem"]) for q in qs), "CS localization")
-        if bank_id == "dm":
-            require(all(localized(q["explanation"]) and localized(q["stem"]) and all(localized(o) for o in q["options_localized"]) for q in qs), "math diagnostic localization regression")
+        if bank_id in ("dm", "da"):
+            require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "math diagnostic/algebra localization regression")
         if bank_id == "de":
             require(all(localized(q["explanation"]) for q in qs), "English diagnostic localization regression")
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1103, "inventory regression")
-    require(metrics["trilingual"] >= 479, "trilingual coverage regression")
-    require(metrics["extra"] >= 56, "EXTRA coverage regression")
-    require(metrics["trace"] >= 5, "trace coverage regression")
+    require(len(ids) >= 1105, "inventory regression")
+    require(metrics["trilingual"] >= 581, "trilingual coverage regression")
+    require(metrics["extra"] >= 65, "EXTRA coverage regression")
+    require(metrics["trace"] >= 6, "trace coverage regression")
     require(metrics["graph"] >= 2, "graph coverage regression")
+    require(metrics["triangle"] >= 1, "triangle coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
     print("NOT COVERED: independent correctness, translation quality, semantic duplicates, mastery or official SAT score.")
 
