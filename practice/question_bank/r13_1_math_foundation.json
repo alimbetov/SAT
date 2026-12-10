@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending. R6.2B: six more EXTRA lessons on signed arithmetic, operations, GCD, LCM and ratios. R6.7A: six additional trilingual EXTRA lessons on ratios, rates, and percentages. R6.7B: ten more EXTRA lessons, including line intersection visualization. Independent review pending.",
+  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending. R6.2B: six more EXTRA lessons on signed arithmetic, operations, GCD, LCM and ratios. R6.7A: six additional trilingual EXTRA lessons on ratios, rates, and percentages. R6.7B: ten more EXTRA lessons, including line intersection visualization. Independent review pending. R6.7C: all 40 Foundation questions now contain structured EXTRA candidate lessons. Independent semantic and translation review pending.",
   "questions": [
     {
       "id": "R13-FM-001",
@@ -2390,6 +2390,65 @@
         "kk": "Үш өлшемді көбейтеміз.",
         "ru": "Перемножаем три измерения.",
         "en": "Multiply all three dimensions."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём куба — число единичных кубиков, заполняющих его. При ребре a объём равен a³.",
+          "kk": "Текшенің көлемі — оны толтыратын бірлік текшелердің саны. Қыры a болса, көлемі a³.",
+          "en": "A cube's volume counts unit cubes filling it. With edge a, volume is a³."
+        },
+        "hint": {
+          "ru": "Сколько кубиков в одном слое 4×4? Сколько таких слоёв?",
+          "kk": "4×4 қабатында неше текше бар? Осындай неше қабат бар?",
+          "en": "How many cubes are in a 4×4 layer, and how many layers?"
+        },
+        "steps": [
+          {
+            "ru": "V=a³",
+            "kk": "V=a³",
+            "en": "V=a³"
+          },
+          {
+            "ru": "4·4=16",
+            "kk": "4·4=16",
+            "en": "4·4=16"
+          },
+          {
+            "ru": "16·4=64",
+            "kk": "16·4=64",
+            "en": "16·4=64"
+          }
+        ],
+        "check": {
+          "ru": "В четырёх слоях по 16 кубиков всего 64 см³.",
+          "kk": "Төрт қабаттың әрқайсысында 16 текше, барлығы 64 см³.",
+          "en": "Four layers of 16 unit cubes give 64 cm³."
+        },
+        "trap": {
+          "ru": "16 см² — площадь грани, а не объём. Объём измеряется в кубических единицах.",
+          "kk": "16 см² — жақтың ауданы, көлем емес. Көлем текше бірліктермен өлшенеді.",
+          "en": "16 cm² is face area, not volume. Volume uses cubic units."
+        },
+        "alternative": {
+          "ru": "V=4³=64",
+          "kk": "V=4³=64",
+          "en": "V=4³=64"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди объём куба с ребром 5 см в см³.",
+            "kk": "Қыры 5 см текшенің көлемін см³-пен тап.",
+            "en": "Find the volume of a cube of edge 5 cm in cm³."
+          },
+          "answer": "125",
+          "solution": {
+            "ru": "5³=125",
+            "kk": "5³=125",
+            "en": "5³=125"
+          }
+        }
       }
     },
     {
@@ -2409,6 +2468,65 @@
         "kk": "Толық ауданнан қиылған ауданды азайтамыз.",
         "ru": "Вычитаем площадь вырезанной части.",
         "en": "Subtract the removed area from the original area."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь оставшейся фигуры равна площади исходной фигуры минус площадь полностью вырезанной части.",
+          "kk": "Қалған фигураның ауданы бастапқы фигура ауданынан толық қиылған бөліктің ауданын азайтуға тең.",
+          "en": "Remaining area equals the original area minus the area removed entirely from it."
+        },
+        "hint": {
+          "ru": "Сначала вычисли две площади отдельно.",
+          "kk": "Алдымен екі ауданды бөлек есепте.",
+          "en": "Calculate the two areas separately."
+        },
+        "steps": [
+          {
+            "ru": "8·6=48",
+            "kk": "8·6=48",
+            "en": "8·6=48"
+          },
+          {
+            "ru": "2·3=6",
+            "kk": "2·3=6",
+            "en": "2·3=6"
+          },
+          {
+            "ru": "48−6=42",
+            "kk": "48−6=42",
+            "en": "48−6=42"
+          }
+        ],
+        "check": {
+          "ru": "42+6=48",
+          "kk": "42+6=48",
+          "en": "42+6=48"
+        },
+        "trap": {
+          "ru": "Не вычитай длины и ширины, чтобы получить (8−2)(6−3): оставшаяся фигура не обязана быть прямоугольником.",
+          "kk": "(8−2)(6−3) алу үшін ұзындық пен енді азайтпа: қалған фигура міндетті түрде тіктөртбұрыш емес.",
+          "en": "Do not subtract side lengths to get (8−2)(6−3): the remaining shape need not be a rectangle."
+        },
+        "alternative": {
+          "ru": "На сантиметровой сетке из 48 клеток вычеркни 6; останется 42.",
+          "kk": "Сантиметрлік торда 48 ұяшықтан 6-ны сызып таста; 42 қалады.",
+          "en": "On a centimeter grid, cross out six of 48 squares; 42 remain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из прямоугольника 10×7 см вырезали 3×4 см. Найди остаток в см².",
+            "kk": "10×7 см тіктөртбұрыштан 3×4 см бөлік қиылды. Қалған ауданды см²-пен тап.",
+            "en": "A 3×4 cm rectangle is removed from a 10×7 cm rectangle. Find remaining area in cm²."
+          },
+          "answer": "58",
+          "solution": {
+            "ru": "70−12=58",
+            "kk": "70−12=58",
+            "en": "70−12=58"
+          }
+        }
       }
     },
     {
@@ -2428,6 +2546,65 @@
         "kk": "Теріс x — солға, оң y — жоғары.",
         "ru": "Отрицательный x — влево, положительный y — вверх.",
         "en": "Negative x is left; positive y is up."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Координатные четверти нумеруются против часовой стрелки от верхней правой: I (+,+), II (−,+), III (−,−), IV (+,−).",
+          "kk": "Координаталық ширектер жоғарғы оң жақтан сағат тіліне қарсы нөмірленеді: I (+,+), II (−,+), III (−,−), IV (+,−).",
+          "en": "Quadrants are numbered counterclockwise from the upper right: I (+,+), II (−,+), III (−,−), IV (+,−)."
+        },
+        "hint": {
+          "ru": "От начала координат двигайся на 3 влево и 4 вверх.",
+          "kk": "Координаталар басынан 3 солға және 4 жоғары жылжы.",
+          "en": "Move three units left and four units up from the origin."
+        },
+        "steps": [
+          {
+            "ru": "x=−3 — слева от оси y.",
+            "kk": "x=−3 — y осінің сол жағында.",
+            "en": "x=−3 is left of the y-axis."
+          },
+          {
+            "ru": "y=4 — выше оси x.",
+            "kk": "y=4 — x осінен жоғары.",
+            "en": "y=4 is above the x-axis."
+          },
+          {
+            "ru": "Верхняя левая область — II четверть.",
+            "kk": "Жоғарғы сол аймақ — II ширек.",
+            "en": "The upper-left region is quadrant II."
+          }
+        ],
+        "check": {
+          "ru": "Знаки (−,+) совпадают с определением II четверти.",
+          "kk": "(−,+) таңбалары II ширек анықтамасына сай.",
+          "en": "The sign pair (−,+) matches quadrant II."
+        },
+        "trap": {
+          "ru": "Не меняй местами x и y. Точки на осях не принадлежат ни одной четверти.",
+          "kk": "x пен y-ті ауыстырма. Осьтердегі нүктелер ешбір ширекке жатпайды.",
+          "en": "Do not swap x and y. Points on the axes belong to no quadrant."
+        },
+        "alternative": {
+          "ru": "Можно запомнить порядок I→II→III→IV при обходе от правого верхнего угла против часовой стрелки.",
+          "kk": "Оң жоғарғы аймақтан сағат тіліне қарсы I→II→III→IV ретін есте сақтауға болады.",
+          "en": "Recall I→II→III→IV counterclockwise from upper right."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В какой четверти точка (4,−2)?",
+            "kk": "(4,−2) нүктесі қай ширекте?",
+            "en": "Which quadrant contains (4,−2)?"
+          },
+          "answer": "IV",
+          "solution": {
+            "ru": "x>0, y<0 — IV четверть.",
+            "kk": "x>0, y<0 — IV ширек.",
+            "en": "x>0, y<0 — quadrant IV."
+          }
+        }
       }
     },
     {
@@ -2447,6 +2624,65 @@
         "kk": "y координаталары тең, сондықтан x айырмасын аламыз.",
         "ru": "Координаты y равны, берём модуль разности x.",
         "en": "Equal y-coordinates allow the absolute x-difference."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При одинаковых ординатах расстояние горизонтальное и равно модулю разности абсцисс.",
+          "kk": "Ординаталары бірдей болса, қашықтық көлденең және абсциссалар айырмасының модуліне тең.",
+          "en": "With equal y-coordinates, distance is horizontal and equals the absolute difference of x-coordinates."
+        },
+        "hint": {
+          "ru": "Вычисли 5−(−2), а не 5−2.",
+          "kk": "5−2 емес, 5−(−2) мәнін есепте.",
+          "en": "Compute 5−(−2), not 5−2."
+        },
+        "steps": [
+          {
+            "ru": "Δy=3−3=0",
+            "kk": "Δy=3−3=0",
+            "en": "Δy=3−3=0"
+          },
+          {
+            "ru": "Δx=5−(−2)=7",
+            "kk": "Δx=5−(−2)=7",
+            "en": "Δx=5−(−2)=7"
+          },
+          {
+            "ru": "d=|7|=7",
+            "kk": "d=|7|=7",
+            "en": "d=|7|=7"
+          }
+        ],
+        "check": {
+          "ru": "От −2 до 0 две единицы, от 0 до 5 пять: 2+5=7.",
+          "kk": "−2-ден 0-ге екі бірлік, 0-ден 5-ке бес: 2+5=7.",
+          "en": "Two units from −2 to 0, five from 0 to 5: 2+5=7."
+        },
+        "trap": {
+          "ru": "Расстояние не может быть отрицательным. Порядок вычитания не влияет на модуль.",
+          "kk": "Қашықтық теріс бола алмайды. Азайту реті модульге әсер етпейді.",
+          "en": "Distance cannot be negative. Subtraction order does not change the absolute value."
+        },
+        "alternative": {
+          "ru": "d=√((5−(−2))²+(3−3)²)=√49=7",
+          "kk": "d=√((5−(−2))²+(3−3)²)=√49=7",
+          "en": "d=√((5−(−2))²+(3−3)²)=√49=7"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди расстояние между (−4,1) и (3,1).",
+            "kk": "(−4,1) және (3,1) арақашықтығын тап.",
+            "en": "Find the distance between (−4,1) and (3,1)."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "|3−(−4)|=7",
+            "kk": "|3−(−4)|=7",
+            "en": "|3−(−4)|=7"
+          }
+        }
       }
     },
     {
@@ -2466,6 +2702,65 @@
         "kk": "Айырмасы тұрақты: 5.",
         "ru": "Постоянная разность 5.",
         "en": "The common difference is 5."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В арифметической прогрессии разность соседних членов постоянна: aₙ₊₁=aₙ+d.",
+          "kk": "Арифметикалық прогрессияда көрші мүшелердің айырмасы тұрақты: aₙ₊₁=aₙ+d.",
+          "en": "An arithmetic sequence has constant difference: aₙ₊₁=aₙ+d."
+        },
+        "hint": {
+          "ru": "Сравни каждую пару соседних членов.",
+          "kk": "Әр көрші мүшелер жұбын салыстыр.",
+          "en": "Compare each pair of consecutive terms."
+        },
+        "steps": [
+          {
+            "ru": "9−4=5",
+            "kk": "9−4=5",
+            "en": "9−4=5"
+          },
+          {
+            "ru": "14−9=19−14=5",
+            "kk": "14−9=19−14=5",
+            "en": "14−9=19−14=5"
+          },
+          {
+            "ru": "19+5=24",
+            "kk": "19+5=24",
+            "en": "19+5=24"
+          }
+        ],
+        "check": {
+          "ru": "24−19=5",
+          "kk": "24−19=5",
+          "en": "24−19=5"
+        },
+        "trap": {
+          "ru": "Не умножай на 5: здесь постоянная разность, а не постоянное отношение.",
+          "kk": "5-ке көбейтпе: мұнда тұрақты қатынас емес, тұрақты айырма бар.",
+          "en": "Do not multiply by 5: the pattern is constant difference, not ratio."
+        },
+        "alternative": {
+          "ru": "a₅=a₁+4d=4+4·5=24",
+          "kk": "a₅=a₁+4d=4+4·5=24",
+          "en": "a₅=a₁+4d=4+4·5=24"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди следующий член арифметической прогрессии 18,14,10,6,…",
+            "kk": "18,14,10,6,… арифметикалық прогрессиясының келесі мүшесін тап.",
+            "en": "Find the next arithmetic term: 18,14,10,6,…"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "d=−4; 6−4=2",
+            "kk": "d=−4; 6−4=2",
+            "en": "d=−4; 6−4=2"
+          }
+        }
       }
     },
     {
@@ -2485,6 +2780,87 @@
         "kk": "Әр x мәнін жеке қоямыз.",
         "ru": "Подставляем каждое значение x.",
         "en": "Substitute each x separately."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция связывает каждый допустимый вход x с одним выходом y. Подстановка выполняется независимо для каждого x.",
+          "kk": "Функция әр жарамды x кірісіне бір y шығысын сәйкестендіреді. Әр x үшін орнына қою бөлек орындалады.",
+          "en": "A function maps each allowed input x to one output y. Substitute each input independently."
+        },
+        "hint": {
+          "ru": "Для каждого x сначала умножь его на 2, затем прибавь 3.",
+          "kk": "Әр x-ті алдымен 2-ге көбейт, кейін 3 қос.",
+          "en": "For each x, multiply by 2, then add 3."
+        },
+        "steps": [
+          {
+            "ru": "x=0 ⇒ y=2·0+3=3",
+            "kk": "x=0 ⇒ y=2·0+3=3",
+            "en": "x=0 ⇒ y=2·0+3=3"
+          },
+          {
+            "ru": "x=1 ⇒ y=2·1+3=5",
+            "kk": "x=1 ⇒ y=2·1+3=5",
+            "en": "x=1 ⇒ y=2·1+3=5"
+          },
+          {
+            "ru": "x=2 ⇒ y=2·2+3=7",
+            "kk": "x=2 ⇒ y=2·2+3=7",
+            "en": "x=2 ⇒ y=2·2+3=7"
+          }
+        ],
+        "check": {
+          "ru": "При увеличении x на 1 величина y растёт на 2: 3→5→7.",
+          "kk": "x 1-ге артқанда y 2-ге өседі: 3→5→7.",
+          "en": "Each increase of x by 1 increases y by 2: 3→5→7."
+        },
+        "trap": {
+          "ru": "Не вычисляй 2(x+3): это другая функция. Сохрани порядок ответов 3,5,7.",
+          "kk": "2(x+3) есептеме: бұл басқа функция. Жауаптардың 3,5,7 ретін сақта.",
+          "en": "Do not evaluate 2(x+3): it is a different function. Preserve the output order 3,5,7."
+        },
+        "alternative": {
+          "ru": "Начальное значение 3, шаг 2. Можно последовательно прибавлять 2.",
+          "kk": "Бастапқы мән 3, қадам 2. 2-ні кезекпен қосуға болады.",
+          "en": "Start at 3 and repeatedly add the slope 2."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для y=3x−1 найди y при x=0,1,2. Ответ через запятую.",
+            "kk": "y=3x−1 үшін x=0,1,2 кезінде y тап. Жауапты үтірмен жаз.",
+            "en": "For y=3x−1 find y at x=0,1,2. Separate outputs with commas."
+          },
+          "answer": "-1,2,5",
+          "solution": {
+            "ru": "3·0−1=−1; 3·1−1=2; 3·2−1=5",
+            "kk": "3·0−1=−1; 3·1−1=2; 3·2−1=5",
+            "en": "3·0−1=−1; 3·1−1=2; 3·2−1=5"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Линейная функция: вход и выход",
+            "kk": "Сызықтық функция: кіріс пен шығыс",
+            "en": "Linear function: input and output"
+          },
+          "xMin": -2,
+          "xMax": 5,
+          "yMin": -2,
+          "yMax": 14,
+          "curves": [
+            {
+              "label": "y = 2x + 3",
+              "coefficients": [
+                0,
+                2,
+                3
+              ]
+            }
+          ],
+          "initialX": 0
+        }
       }
     },
     {
@@ -2504,6 +2880,65 @@
         "kk": "Қосындыны сандардың санына бөлеміз.",
         "ru": "Делим сумму на количество чисел.",
         "en": "Divide the sum by the number of values."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Среднее арифметическое равно сумме всех наблюдений, делённой на их количество. Повторяющиеся значения учитываются каждый раз.",
+          "kk": "Арифметикалық орта барлық бақылаулар қосындысын олардың санына бөлуге тең. Қайталанатын мәндер әр жолы есептеледі.",
+          "en": "The mean is the sum of all observations divided by their count. Count repeated values every time."
+        },
+        "hint": {
+          "ru": "Сложи все пять чисел, включая обе семёрки.",
+          "kk": "Екі 7-ні де қоса, бес санды түгел қос.",
+          "en": "Add all five numbers, including both sevens."
+        },
+        "steps": [
+          {
+            "ru": "4+7+7+10+12=40",
+            "kk": "4+7+7+10+12=40",
+            "en": "4+7+7+10+12=40"
+          },
+          {
+            "ru": "n=5",
+            "kk": "n=5",
+            "en": "n=5"
+          },
+          {
+            "ru": "40/5=8",
+            "kk": "40/5=8",
+            "en": "40/5=8"
+          }
+        ],
+        "check": {
+          "ru": "Среднее 8 находится между минимумом 4 и максимумом 12.",
+          "kk": "Орташа 8 минимум 4 пен максимум 12 арасында.",
+          "en": "Mean 8 lies between minimum 4 and maximum 12."
+        },
+        "trap": {
+          "ru": "Не дели на число различных значений 4: всего пять наблюдений.",
+          "kk": "Әртүрлі мәндердің саны 4-ке бөлме: бес бақылау бар.",
+          "en": "Do not divide by the four distinct values: there are five observations."
+        },
+        "alternative": {
+          "ru": "(4−8)+(7−8)+(7−8)+(10−8)+(12−8)=0",
+          "kk": "(4−8)+(7−8)+(7−8)+(10−8)+(12−8)=0",
+          "en": "(4−8)+(7−8)+(7−8)+(10−8)+(12−8)=0"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди среднее 2,6,6,10.",
+            "kk": "2,6,6,10 сандарының арифметикалық ортасын тап.",
+            "en": "Find the mean of 2,6,6,10."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "(2+6+6+10)/4=6",
+            "kk": "(2+6+6+10)/4=6",
+            "en": "(2+6+6+10)/4=6"
+          }
+        }
       }
     },
     {
@@ -2523,6 +2958,65 @@
         "kk": "Реттеп, ортадағы екі санның ортасын табамыз.",
         "ru": "Сортируем и усредняем два средних числа.",
         "en": "Sort and average the two middle values."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Медиана — среднее по позиции значение после сортировки. При чётном числе наблюдений берут среднее двух центральных.",
+          "kk": "Медиана — реттеуден кейінгі ортаңғы мән. Бақылау саны жұп болса, ортадағы екі мәннің арифметикалық ортасы алынады.",
+          "en": "The median is the middle of sorted observations. For an even count, average the two central values."
+        },
+        "hint": {
+          "ru": "Сначала расположи 3,9,5,12 по возрастанию.",
+          "kk": "Алдымен 3,9,5,12 сандарын өсу ретімен орналастыр.",
+          "en": "First sort 3,9,5,12 in ascending order."
+        },
+        "steps": [
+          {
+            "ru": "3,5,9,12",
+            "kk": "3,5,9,12",
+            "en": "3,5,9,12"
+          },
+          {
+            "ru": "Центральные значения — 5 и 9.",
+            "kk": "Ортаңғы мәндер — 5 және 9.",
+            "en": "Middle values are 5 and 9."
+          },
+          {
+            "ru": "(5+9)/2=7",
+            "kk": "(5+9)/2=7",
+            "en": "(5+9)/2=7"
+          }
+        ],
+        "check": {
+          "ru": "Два наблюдения меньше 7 и два больше 7.",
+          "kk": "Екі бақылау 7-ден кіші, екеуі үлкен.",
+          "en": "Two observations are below 7 and two above it."
+        },
+        "trap": {
+          "ru": "Среднее всех четырёх чисел равно 7,25, но это другой показатель.",
+          "kk": "Төрт санның арифметикалық ортасы 7,25, бірақ бұл басқа көрсеткіш.",
+          "en": "The mean of all four is 7.25, a different statistic."
+        },
+        "alternative": {
+          "ru": "Вычёркиваем минимум 3 и максимум 12; середина оставшихся 5 и 9 равна 7.",
+          "kk": "Минимум 3 пен максимум 12-ні сызып тастаймыз; қалған 5 пен 9 ортасы 7.",
+          "en": "Remove minimum 3 and maximum 12; the midpoint of 5 and 9 is 7."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди медиану 8,1,6,4.",
+            "kk": "8,1,6,4 медианасын тап.",
+            "en": "Find the median of 8,1,6,4."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "1,4,6,8 ⇒ (4+6)/2=5",
+            "kk": "1,4,6,8 ⇒ (4+6)/2=5",
+            "en": "1,4,6,8 ⇒ (4+6)/2=5"
+          }
+        }
       }
     },
     {
@@ -2542,6 +3036,65 @@
         "kk": "Қолайлы нәтижелер санын барлық нәтижелер санына бөлеміз.",
         "ru": "Делим число благоприятных исходов на общее число.",
         "en": "Divide favorable outcomes by all equally likely outcomes."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При равновероятном выборе вероятность события равна числу благоприятных исходов, делённому на число всех исходов.",
+          "kk": "Тең ықтималды таңдауда оқиға ықтималдығы қолайлы нәтижелер санын барлық нәтижелер санына бөлуге тең.",
+          "en": "For equally likely outcomes, probability is favorable outcomes divided by total outcomes."
+        },
+        "hint": {
+          "ru": "Всего шаров не 7, а 3+7.",
+          "kk": "Барлық шар саны 7 емес, 3+7.",
+          "en": "There are 3+7 balls, not 7."
+        },
+        "steps": [
+          {
+            "ru": "N=3+7=10",
+            "kk": "N=3+7=10",
+            "en": "N=3+7=10"
+          },
+          {
+            "ru": "Благоприятных исходов 3: синие шары.",
+            "kk": "Қолайлы нәтиже 3: көк шарлар.",
+            "en": "Three favorable outcomes: blue balls."
+          },
+          {
+            "ru": "P=3/10=0.3",
+            "kk": "P=3/10=0.3",
+            "en": "P=3/10=0.3"
+          }
+        ],
+        "check": {
+          "ru": "P(blue)+P(red)=3/10+7/10=1",
+          "kk": "P(blue)+P(red)=3/10+7/10=1",
+          "en": "P(blue)+P(red)=3/10+7/10=1"
+        },
+        "trap": {
+          "ru": "3/7 — отношение синих к красным, не вероятность синего шара.",
+          "kk": "3/7 — көк шарлардың қызылдарға қатынасы, көк шар ықтималдығы емес.",
+          "en": "3/7 is the blue-to-red ratio, not the probability of blue."
+        },
+        "alternative": {
+          "ru": "Используй дополнение: 1−7/10=3/10.",
+          "kk": "Толықтауышты қолдан: 1−7/10=3/10.",
+          "en": "Use the complement: 1−7/10=3/10."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В мешке 4 зелёных и 6 жёлтых шаров. Вероятность зелёного?",
+            "kk": "Қапта 4 жасыл, 6 сары шар бар. Жасыл шар ықтималдығы?",
+            "en": "A bag has 4 green and 6 yellow balls. Probability of green?"
+          },
+          "answer": "2/5",
+          "solution": {
+            "ru": "4/(4+6)=4/10=2/5",
+            "kk": "4/(4+6)=4/10=2/5",
+            "en": "4/(4+6)=4/10=2/5"
+          }
+        }
       }
     },
     {
@@ -2561,6 +3114,65 @@
         "kk": "Квадрат түбір мен дәрежені бөлек есептейміз.",
         "ru": "Отдельно вычисляем корень и степень.",
         "en": "Evaluate the root and power separately."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Арифметический квадратный корень неотрицателен. Степени и корни вычисляют до сложения.",
+          "kk": "Арифметикалық квадрат түбір теріс емес. Дәреже мен түбір қосуға дейін есептеледі.",
+          "en": "The principal square root is nonnegative. Evaluate powers and roots before addition."
+        },
+        "hint": {
+          "ru": "Какое неотрицательное число в квадрате даёт 81?",
+          "kk": "Қандай теріс емес санның квадраты 81 болады?",
+          "en": "Which nonnegative number squared equals 81?"
+        },
+        "steps": [
+          {
+            "ru": "√81=9",
+            "kk": "√81=9",
+            "en": "√81=9"
+          },
+          {
+            "ru": "2³=2·2·2=8",
+            "kk": "2³=2·2·2=8",
+            "en": "2³=2·2·2=8"
+          },
+          {
+            "ru": "9+8=17",
+            "kk": "9+8=17",
+            "en": "9+8=17"
+          }
+        ],
+        "check": {
+          "ru": "9²=81; 2³=8",
+          "kk": "9²=81; 2³=8",
+          "en": "9²=81; 2³=8"
+        },
+        "trap": {
+          "ru": "√81=9, не ±9. Запись ±9 относится к решению x²=81.",
+          "kk": "√81=9, ±9 емес. ±9 жазуы x²=81 теңдеуінің шешіміне қатысты.",
+          "en": "√81=9, not ±9. The ±9 pair solves x²=81."
+        },
+        "alternative": {
+          "ru": "Представь 81 как 9² и 2³ как произведение трёх двоек: результат 17.",
+          "kk": "81-ді 9², 2³-ті үш екінің көбейтіндісі түрінде жаз: нәтиже 17.",
+          "en": "Write 81 as 9² and 2³ as three factors of 2; the result is 17."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли √64+3².",
+            "kk": "√64+3² мәнін есепте.",
+            "en": "Evaluate √64+3²."
+          },
+          "answer": "17",
+          "solution": {
+            "ru": "8+9=17",
+            "kk": "8+9=17",
+            "en": "8+9=17"
+          }
+        }
       }
     }
   ]
