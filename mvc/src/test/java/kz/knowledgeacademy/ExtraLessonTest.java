@@ -163,8 +163,10 @@ class ExtraLessonTest {
             for(int n=11;n<=20;n++){assertTrue(bank.checkTransfer("ef",n,lang,a2.get(n-11)).orElseThrow().correct(),"ef/"+n);assertEquals(4,bank.extra("ef",n,lang).orElseThrow().options().size());}
             var b1=java.util.List.of("have lost","since","had","will stay","would ride","are published","was opened","was","interrupting","to leave");
             for(int n=21;n<=30;n++){assertTrue(bank.checkTransfer("ef",n,lang,b1.get(n-21)).orElseThrow().correct(),"ef/"+n);assertEquals(4,bank.extra("ef",n,lang).orElseThrow().options().size());}
-            var b2=java.util.List.of("whose","which","Although","Nevertheless","would have caught","must have","did we understand","Having finished","manage","be");
+            var b2=java.util.List.of("whose","which","Despite","Nevertheless","would have caught","must have","did we understand","Having finished","manage","be");
             for(int n=31;n<=40;n++){assertTrue(bank.checkTransfer("ef",n,lang,b2.get(n-31)).orElseThrow().correct(),"ef/"+n);assertEquals(4,bank.extra("ef",n,lang).orElseThrow().options().size());}
+            // EXTRA transfer uses a noun phrase, unlike the legacy transfer with a clause.
+            assertFalse(bank.checkTransfer("ef",33,lang,"Although").orElseThrow().correct());
         }
         assertTrue(bank.progressiveHint("sm",3,"en",1).isEmpty());
     }

@@ -12,3 +12,6 @@ R1–R3 exact SHA c87f89b passed Simulator 48501667763 and MVC 48501667764. Auth
 
 ## R6.2A and math pilot
 Added ten diagnostic A1 EXTRA lessons (Present Simple, articles/plurals/demonstratives), ten hint sequences and five pilot linear-equation hint sequences. Global 719/1149; English 52/200, diagnostic 10/100, authored progressive hints 95. Main IDs and keys unchanged. Foundation predecessor CI not yet accepted at creation; successor CI and independent editorial review pending.
+
+## R6.1E recovery
+MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used legacy transfer key Although for an EXTRA transfer whose distinct stem is a noun phrase ('the heavy rain') and whose correct key is Despite. Fixed test reference and added negative Although assertion. Neither main question nor either transfer content was changed. Successor exact-SHA CI pending.
