@@ -97,16 +97,22 @@ def main():
             require(all(localized(q["explanation"]) and localized(q["stem"]) for q in qs), "CS localization")
         if bank_id in ("dm", "da"):
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "math diagnostic/algebra localization regression")
+        if bank_id == "fm":
+            require(all(q.get("pedagogy") is not None for q in qs), "Foundation EXTRA regression")
+        if bank_id == "dv":
+            translated = [q for q in qs if localized(q["explanation"])]
+            require(len(translated) >= 80, "Advanced Math localization regression")
+            require(all(localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in translated), "Advanced Math localized stem/options")
         if bank_id == "de":
             require(all(localized(q["explanation"]) for q in qs), "English diagnostic localization regression")
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1105, "inventory regression")
-    require(metrics["trilingual"] >= 581, "trilingual coverage regression")
-    require(metrics["extra"] >= 65, "EXTRA coverage regression")
-    require(metrics["trace"] >= 6, "trace coverage regression")
-    require(metrics["graph"] >= 2, "graph coverage regression")
+    require(len(ids) >= 1107, "inventory regression")
+    require(metrics["trilingual"] >= 663, "trilingual coverage regression")
+    require(metrics["extra"] >= 87, "EXTRA coverage regression")
+    require(metrics["trace"] >= 7, "trace coverage regression")
+    require(metrics["graph"] >= 4, "graph coverage regression")
     require(metrics["triangle"] >= 1, "triangle coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
     print("NOT COVERED: independent correctness, translation quality, semantic duplicates, mastery or official SAT score.")
