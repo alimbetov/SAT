@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.3A: 40 A1/A2 items have localized KK/RU explanations; English stems/options intentionally preserved. Independent review pending.",
+  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.3A: 40 A1/A2 items have localized KK/RU explanations; English stems/options intentionally preserved. Independent review pending. R5.3B: remaining 40 B1/B2 explanations localized; 80/80 D1 explanations KK/RU/EN. English assessment stems and choices retained; independent review pending.",
   "questions": [
     {
       "id": "D1-EN-A1-02-Q1",
@@ -1020,10 +1020,13 @@
       "key": "B",
       "answer_en": "was cooking",
       "explanation": {
-        "en": "The first sentence explicitly establishes an action in progress when the phone rang. Past Continuous 'was cooking' describes the ongoing activity; the ringing is the interrupting event."
+        "en": "The first sentence explicitly establishes an action in progress when the phone rang. Past Continuous 'was cooking' describes the ongoing activity; the ringing is the interrupting event.",
+        "ru": "Действие уже происходило в момент звонка. Past Continuous: was cooking; rang — краткое событие на его фоне.",
+        "kk": "Телефон шырылдағанда әрекет жүріп жатқан еді. Past Continuous: was cooking; rang — сол әрекет аясындағы қысқа оқиға."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-02-Q2",
@@ -1042,10 +1045,13 @@
       "key": "C",
       "answer_en": "were playing",
       "explanation": {
-        "en": "Action in progress at a specified past time: 'were playing'."
+        "en": "Action in progress at a specified past time: 'were playing'.",
+        "ru": "At exactly 7 p.m. yesterday задаёт момент в прошлом. Were playing описывает действие в процессе в этот момент.",
+        "kk": "At exactly 7 p.m. yesterday өткен шақтағы нақты мезетті көрсетеді. Were playing сол мезетте жүріп жатқан әрекетті білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-02-Q3",
@@ -1064,10 +1070,13 @@
       "key": "B",
       "answer_en": "met",
       "explanation": {
-        "en": "Completed event that occurs during a background action takes Past Simple: 'met'."
+        "en": "Completed event that occurs during a background action takes Past Simple: 'met'.",
+        "ru": "Was walking задаёт фон, а встреча — отдельное завершённое событие. Past Simple от meet: met.",
+        "kk": "Was walking фондық әрекетті, ал кездесу аяқталған жеке оқиғаны білдіреді. Meet етістігінің Past Simple түрі — met."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-02-Q4",
@@ -1086,10 +1095,13 @@
       "key": "A",
       "answer_en": "When the phone rang, she was sleeping.",
       "explanation": {
-        "en": "Past Simple for the interruption 'rang'; Past Continuous for background 'was sleeping'."
+        "en": "Past Simple for the interruption 'rang'; Past Continuous for background 'was sleeping'.",
+        "ru": "Rang — событие, прерывающее сон; was sleeping — продолжающееся действие. С she используется was, не were.",
+        "kk": "Rang — ұйқыны үзген оқиға; was sleeping — жалғасып жатқан әрекет. She есімдігімен were емес, was қолданылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-02-Q5",
@@ -1108,10 +1120,13 @@
       "key": "B",
       "answer_en": "were studying",
       "explanation": {
-        "en": "The context explicitly says the studying was already in progress when the lights went out, so the background action uses Past Continuous 'were studying'."
+        "en": "The context explicitly says the studying was already in progress when the lights went out, so the background action uses Past Continuous 'were studying'.",
+        "ru": "Контекст прямо говорит, что подготовка ещё продолжалась. Were studying — фоновое действие, went out — событие.",
+        "kk": "Мәнмәтінде дайындықтың әлі жалғасқаны анық айтылған. Were studying — фондық әрекет, went out — оқиға."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-03-Q1",
@@ -1130,10 +1145,13 @@
       "key": "C",
       "answer_en": "will move",
       "explanation": {
-        "en": "Real possible future: If + present, will + base verb."
+        "en": "Real possible future: If + present, will + base verb.",
+        "ru": "Первое условное предложение: If + Present Simple, will + базовая форма глагола. Реальная возможность в будущем: will move.",
+        "kk": "Бірінші типті шартты сөйлем: If + Present Simple, will + етістіктің негізгі формасы. Болашақтағы нақты мүмкіндік: will move."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-03-Q2",
@@ -1152,10 +1170,13 @@
       "key": "B",
       "answer_en": "would learn",
       "explanation": {
-        "en": "Imaginary present condition uses second conditional: If + past, would + verb."
+        "en": "Imaginary present condition uses second conditional: If + past, would + verb.",
+        "ru": "Воображаемое условие в настоящем выражено had. Второй тип: If + Past Simple, would + learn.",
+        "kk": "Қазіргі шақтағы қиялдағы шарт had арқылы берілген. Екінші тип: If + Past Simple, would + learn."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-03-Q3",
@@ -1174,10 +1195,13 @@
       "key": "B",
       "answer_en": "will fail",
       "explanation": {
-        "en": "'Unless' means 'if not'; likely future result uses 'will fail'."
+        "en": "'Unless' means 'if not'; likely future result uses 'will fail'.",
+        "ru": "Unless означает if not. Здесь результат относится к будущему: если не заниматься, то will fail.",
+        "kk": "Unless if not дегенді білдіреді. Мұнда нәтиже болашаққа қатысты: оқымасаң, will fail."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-03-Q4",
@@ -1196,10 +1220,13 @@
       "key": "C",
       "answer_en": "were",
       "explanation": {
-        "en": "Hypothetical advice uses the conventional form 'If I were you'."
+        "en": "Hypothetical advice uses the conventional form 'If I were you'.",
+        "ru": "Устойчивое выражение гипотетического совета — If I were you. Это не описание реального прошлого.",
+        "kk": "Болжалды кеңес берудің қалыптасқан тіркесі — If I were you. Бұл нақты өткен шақты сипаттамайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-03-Q5",
@@ -1218,10 +1245,13 @@
       "key": "B",
       "answer_en": "practices",
       "explanation": {
-        "en": "Third-person singular in the first conditional if-clause is 'practices', not 'will practice'."
+        "en": "Third-person singular in the first conditional if-clause is 'practices', not 'will practice'.",
+        "ru": "После if в первом условном предложении используется Present Simple. She требует practices; will improve стоит в главной части.",
+        "kk": "Бірінші типті шартты сөйлемде if-тен кейін Present Simple қолданылады. She үшін practices керек; will improve басыңқы бөлікте тұр."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-04-Q1",
@@ -1240,10 +1270,13 @@
       "key": "B",
       "answer_en": "who",
       "explanation": {
-        "en": "'Who' is a subject relative pronoun referring to a person."
+        "en": "'Who' is a subject relative pronoun referring to a person.",
+        "ru": "Who относится к человеку и выполняет роль подлежащего при helped. Which обычно относится к предметам.",
+        "kk": "Who адамға қатысты және helped етістігінің бастауышы болады. Which әдетте заттарға қатысты."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-04-Q2",
@@ -1262,10 +1295,13 @@
       "key": "C",
       "answer_en": "which",
       "explanation": {
-        "en": "'Which' refers to a thing ('the book') in this defining relative clause."
+        "en": "'Which' refers to a thing ('the book') in this defining relative clause.",
+        "ru": "Which относится к книге и является дополнением в придаточном. В такой конструкции также возможно that или отсутствие местоимения, но среди вариантов подходит which.",
+        "kk": "Which кітапқа қатысты және бағыныңқы сөйлемде толықтауыш болады. Бұл құрылымда that немесе есімдікті түсіру де мүмкін, бірақ берілген нұсқалардан which дұрыс."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-04-Q3",
@@ -1284,10 +1320,13 @@
       "key": "B",
       "answer_en": "was built",
       "explanation": {
-        "en": "Completed past passive is 'was + past participle': 'was built'."
+        "en": "Completed past passive is 'was + past participle': 'was built'.",
+        "ru": "Мост подвергся действию в завершённый момент прошлого. Past Simple Passive: was + built.",
+        "kk": "Көпір аяқталған өткен уақытта салынған. Past Simple Passive: was + built."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-04-Q4",
@@ -1306,10 +1345,13 @@
       "key": "B",
       "answer_en": "is spoken",
       "explanation": {
-        "en": "General present passive: 'is spoken'."
+        "en": "General present passive: 'is spoken'.",
+        "ru": "Язык является объектом действия: на нём говорят. Present Simple Passive: is + spoken.",
+        "kk": "Тіл әрекеттің нысаны: ол тілде сөйлейді. Present Simple Passive: is + spoken."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-04-Q5",
@@ -1328,10 +1370,13 @@
       "key": "A",
       "answer_en": "The letters were sent yesterday.",
       "explanation": {
-        "en": "Plural subject 'letters' requires 'were + past participle sent'."
+        "en": "Plural subject 'letters' requires 'were + past participle sent'.",
+        "ru": "Letters — множественное число, поэтому were; третья форма send — sent. Were sent образует пассив.",
+        "kk": "Letters — көпше түр, сондықтан were; send етістігінің үшінші формасы — sent. Were sent ырықсыз етісті құрайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-05-Q1",
@@ -1350,10 +1395,13 @@
       "key": "B",
       "answer_en": "was",
       "explanation": {
-        "en": "With past reporting verb 'said', present 'am' commonly backshifts to 'was'."
+        "en": "With past reporting verb 'said', present 'am' commonly backshifts to 'was'.",
+        "ru": "При пересказе позднее в прошлом am обычно сдвигается в was. Контекст явно задаёт прошедшую точку отсчёта.",
+        "kk": "Өткен шақта кейінірек жеткізгенде am әдетте was түріне ауысады. Мәнмәтін өткен шақтағы есептеу нүктесін анық көрсетеді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-05-Q2",
@@ -1372,10 +1420,13 @@
       "key": "B",
       "answer_en": "told",
       "explanation": {
-        "en": "Use 'told + person' without 'to'; 'said me' is ungrammatical."
+        "en": "Use 'told + person' without 'to'; 'said me' is ungrammatical.",
+        "ru": "Tell требует прямого дополнения лица: told me. Say употребляется как said that или said to me, но не said me.",
+        "kk": "Tell адамды білдіретін тікелей толықтауышпен қолданылады: told me. Say үшін said that немесе said to me дұрыс, said me емес."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-05-Q3",
@@ -1394,10 +1445,13 @@
       "key": "C",
       "answer_en": "reading",
       "explanation": {
-        "en": "The verb 'enjoy' is followed by a gerund (-ing form)."
+        "en": "The verb 'enjoy' is followed by a gerund (-ing form).",
+        "ru": "После enjoy используется герундий: enjoys reading. Инфинитив to read здесь не соответствует стандартному управлению.",
+        "kk": "Enjoy етістігінен кейін герундий қолданылады: enjoys reading. To read инфинитиві мұнда қалыпты меңгеруге сәйкес емес."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-05-Q4",
@@ -1416,10 +1470,13 @@
       "key": "C",
       "answer_en": "to leave",
       "explanation": {
-        "en": "'Decide' is followed by the to-infinitive: 'decided to leave'."
+        "en": "'Decide' is followed by the to-infinitive: 'decided to leave'.",
+        "ru": "Decide требует инфинитива с to: decided to leave. Форма leaving после decide без другой конструкции не подходит.",
+        "kk": "Decide етістігі to инфинитивін қажет етеді: decided to leave. Басқа құрылымсыз decide-тен кейін leaving сәйкес келмейді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B1-05-Q5",
@@ -1438,10 +1495,13 @@
       "key": "B",
       "answer_en": "whether",
       "explanation": {
-        "en": "A yes/no indirect question after 'asked' takes 'whether' or 'if'; of the choices, 'whether' is correct."
+        "en": "A yes/no indirect question after 'asked' takes 'whether' or 'if'; of the choices, 'whether' is correct.",
+        "ru": "Whether вводит косвенный общий вопрос; возможен также if. После него сохраняется прямой порядок слов I was ready.",
+        "kk": "Whether жанама жалпы сұрақты енгізеді; if те мүмкін. Одан кейін I was ready деген тура сөз тәртібі сақталады."
       },
       "quality": "legacy_import_candidate",
-      "level": "B1"
+      "level": "B1",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-01-Q1",
@@ -1460,10 +1520,13 @@
       "key": "C",
       "answer_en": "had left",
       "explanation": {
-        "en": "The departure happened before another past event (my arrival), so Past Perfect 'had left' marks the earlier event."
+        "en": "The departure happened before another past event (my arrival), so Past Perfect 'had left' marks the earlier event.",
+        "ru": "Отъезд поезда произошёл раньше прибытия говорящего. Past Perfect had left обозначает более раннее из двух прошлых событий.",
+        "kk": "Пойыздың кетуі сөйлеушінің келуінен бұрын болды. Past Perfect had left екі өткен оқиғаның ертерегін білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-01-Q2",
@@ -1482,10 +1545,13 @@
       "key": "A",
       "answer_en": "will have completed",
       "explanation": {
-        "en": "'By next Friday' marks a future deadline, so Future Perfect 'will have completed' expresses completion by then."
+        "en": "'By next Friday' marks a future deadline, so Future Perfect 'will have completed' expresses completion by then.",
+        "ru": "By next Friday — будущий крайний срок. Future Perfect will have completed обозначает завершённость к нему.",
+        "kk": "By next Friday — болашақтағы соңғы мерзім. Future Perfect will have completed сол мерзімге дейін аяқталуды білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-01-Q3",
@@ -1504,10 +1570,13 @@
       "key": "B",
       "answer_en": "had been waiting",
       "explanation": {
-        "en": "Past Perfect Continuous emphasizes the duration leading up to the later past event: 'had been waiting'."
+        "en": "Past Perfect Continuous emphasizes the duration leading up to the later past event: 'had been waiting'.",
+        "ru": "For two hours задаёт длительность до прибытия автобуса. Had been waiting подчёркивает продолжительный процесс до прошлого события.",
+        "kk": "For two hours автобус келгенге дейінгі ұзақтықты көрсетеді. Had been waiting өткен оқиғаға дейін жалғасқан үдерісті айқындайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-01-Q4",
@@ -1526,10 +1595,13 @@
       "key": "C",
       "answer_en": "had completed",
       "explanation": {
-        "en": "Completion before another past reference point (graduation in 2020) takes Past Perfect 'had completed'."
+        "en": "Completion before another past reference point (graduation in 2020) takes Past Perfect 'had completed'.",
+        "ru": "Стажировки завершены до выпуска в 2020 году. Past Perfect had completed устанавливает порядок событий.",
+        "kk": "Тағылымдамалар 2020 жылғы оқу бітіруден бұрын аяқталған. Past Perfect had completed оқиғалардың ретін көрсетеді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-01-Q5",
@@ -1548,10 +1620,13 @@
       "key": "A",
       "answer_en": "had left",
       "explanation": {
-        "en": "Leaving the keys happened before the past realization: 'had left'."
+        "en": "Leaving the keys happened before the past realization: 'had left'.",
+        "ru": "Ключи оставлены раньше осознания ошибки. Had left обозначает предшествующее прошлое действие.",
+        "kk": "Кілттер қателікті түсінгенге дейін қалдырылған. Had left бұрын болған өткен әрекетті білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-02-Q1",
@@ -1570,10 +1645,13 @@
       "key": "C",
       "answer_en": "would have passed",
       "explanation": {
-        "en": "Unreal past condition: If + Past Perfect, would have + past participle."
+        "en": "Unreal past condition: If + Past Perfect, would have + past participle.",
+        "ru": "Третий тип условного предложения: If + had studied, would have + passed. Оба события относятся к нереализованному прошлому.",
+        "kk": "Үшінші типті шартты сөйлем: If + had studied, would have + passed. Екі оқиға да жүзеге аспаған өткен шаққа қатысты."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-02-Q2",
@@ -1592,10 +1670,13 @@
       "key": "C",
       "answer_en": "would have called",
       "explanation": {
-        "en": "Counterfactual past result uses 'would have called' after 'If I had known'."
+        "en": "Counterfactual past result uses 'would have called' after 'If I had known'.",
+        "ru": "Условие had known не осуществилось вчера. Воображаемый прошлый результат: would have called.",
+        "kk": "Had known шарты кеше орындалмады. Өткен шақтағы болжалды нәтиже: would have called."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-02-Q3",
@@ -1614,10 +1695,13 @@
       "key": "A",
       "answer_en": "wouldn't be",
       "explanation": {
-        "en": "Mixed conditional connects an unreal past cause to a present result: would not be tired now."
+        "en": "Mixed conditional connects an unreal past cause to a present result: would not be tired now.",
+        "ru": "Смешанный тип: нереальное прошлое условие had gone влияет на состояние сейчас. Поэтому wouldn't be, без have.",
+        "kk": "Аралас тип: өткен шақтағы орындалмаған had gone шарты қазіргі күйге әсер етеді. Сондықтан have-сіз wouldn't be қолданылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-02-Q4",
@@ -1636,10 +1720,13 @@
       "key": "B",
       "answer_en": "wouldn't have broken",
       "explanation": {
-        "en": "Present unreal trait with a past consequence: If he were more careful, he wouldn't have broken it yesterday."
+        "en": "Present unreal trait with a past consequence: If he were more careful, he wouldn't have broken it yesterday.",
+        "ru": "Постоянная черта в настоящем выражена were more careful, а результат относится ко вчерашнему дню: wouldn't have broken.",
+        "kk": "Қазіргі тұрақты қасиет were more careful арқылы, ал нәтиже кешегі күнге қатысты wouldn't have broken арқылы берілген."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-02-Q5",
@@ -1658,10 +1745,13 @@
       "key": "C",
       "answer_en": "would understand",
       "explanation": {
-        "en": "Unreal past learning history implies unreal present ability: 'would understand ... now'."
+        "en": "Unreal past learning history implies unreal present ability: 'would understand ... now'.",
+        "ru": "Прошлое обучение могло бы обеспечить нынешнее понимание. Смешанный тип: had studied + would understand now.",
+        "kk": "Өткендегі оқу қазіргі түсінікті қамтамасыз етер еді. Аралас тип: had studied + would understand now."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-03-Q1",
@@ -1680,10 +1770,13 @@
       "key": "B",
       "answer_en": "had my hair cut",
       "explanation": {
-        "en": "Causative 'have + object + past participle' means someone else did the service: 'had my hair cut'."
+        "en": "Causative 'have + object + past participle' means someone else did the service: 'had my hair cut'.",
+        "ru": "Causative have + object + past participle: had my hair cut означает, что стрижку выполнил другой человек.",
+        "kk": "Causative have + object + past participle: had my hair cut шашты басқа адамның қиғанын білдіреді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-03-Q2",
@@ -1702,10 +1795,13 @@
       "key": "A",
       "answer_en": "was approved",
       "explanation": {
-        "en": "Past passive is 'was + past participle': was approved."
+        "en": "Past passive is 'was + past participle': was approved.",
+        "ru": "Отчёт был объектом завершённого вчера действия. Past Simple Passive: was approved; by the committee называет исполнителя.",
+        "kk": "Есеп кеше аяқталған әрекеттің нысаны болды. Past Simple Passive: was approved; by the committee орындаушыны атайды."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-03-Q3",
@@ -1724,10 +1820,13 @@
       "key": "A",
       "answer_en": "got her car repaired",
       "explanation": {
-        "en": "Causative 'got + object + past participle' means a mechanic repaired her car for her."
+        "en": "Causative 'got + object + past participle' means a mechanic repaired her car for her.",
+        "ru": "Get + object + past participle описывает услугу: got her car repaired. После car требуется repaired, не repair.",
+        "kk": "Get + object + past participle қызмет көрсетуді білдіреді: got her car repaired. Car сөзінен кейін repair емес, repaired керек."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-03-Q4",
@@ -1746,10 +1845,13 @@
       "key": "C",
       "answer_en": "to apologize",
       "explanation": {
-        "en": "Passive of 'make somebody do something' becomes 'somebody was made to do something'."
+        "en": "Passive of 'make somebody do something' becomes 'somebody was made to do something'.",
+        "ru": "В активе make somebody apologize используется без to. В пассиве возвращается to: was made to apologize.",
+        "kk": "Белсенді түрде make somebody apologize to-сыз қолданылады. Ырықсыз түрде to қайта келеді: was made to apologize."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-03-Q5",
@@ -1768,10 +1870,13 @@
       "key": "B",
       "answer_en": "is being repaired",
       "explanation": {
-        "en": "A passive action happening now uses Present Continuous passive 'is being repaired'."
+        "en": "A passive action happening now uses Present Continuous passive 'is being repaired'.",
+        "ru": "Right now указывает на процесс, мост — объект ремонта. Present Continuous Passive: is being repaired.",
+        "kk": "Right now жүріп жатқан әрекетті көрсетеді, көпір — жөндеу нысаны. Present Continuous Passive: is being repaired."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-05-Q1",
@@ -1790,10 +1895,13 @@
       "key": "A",
       "answer_en": "Although",
       "explanation": {
-        "en": "'Although' introduces a complete subordinate clause; 'despite' and 'in spite of' require a noun phrase or -ing, and 'however' needs independent-clause punctuation."
+        "en": "'Although' introduces a complete subordinate clause; 'despite' and 'in spite of' require a noun phrase or -ing, and 'however' needs independent-clause punctuation.",
+        "ru": "Although вводит полное придаточное it was raining heavily. Despite требует именную группу или -ing; however здесь не подходит по пунктуации.",
+        "kk": "Although it was raining heavily толық бағыныңқы сөйлемін енгізеді. Despite есімдік тіркесті немесе -ing формасын қажет етеді; however мұнда тыныс белгісі жағынан сәйкес емес."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-05-Q2",
@@ -1812,10 +1920,13 @@
       "key": "C",
       "answer_en": "Despite",
       "explanation": {
-        "en": "'Despite' directly precedes the noun phrase 'the heavy rain'; 'although/even though' require a clause."
+        "en": "'Despite' directly precedes the noun phrase 'the heavy rain'; 'although/even though' require a clause.",
+        "ru": "The heavy rain — именная группа, не придаточное предложение. Despite сочетается с ней напрямую; although требует подлежащего и сказуемого.",
+        "kk": "The heavy rain — есімді сөз тіркесі, бағыныңқы сөйлем емес. Despite онымен тікелей тіркеседі; although бастауыш пен баяндауышты қажет етеді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-05-Q3",
@@ -1834,10 +1945,13 @@
       "key": "B",
       "answer_en": "did he",
       "explanation": {
-        "en": "Fronted negative/restrictive adverbial 'Not only' causes subject–auxiliary inversion: 'did he finish'."
+        "en": "Fronted negative/restrictive adverbial 'Not only' causes subject–auxiliary inversion: 'did he finish'.",
+        "ru": "Вынесенное в начало Not only вызывает инверсию: did he finish. После did используется базовая форма finish.",
+        "kk": "Сөйлем басына шығарылған Not only инверсия туғызады: did he finish. Did-тен кейін finish негізгі формасы қолданылады."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-05-Q4",
@@ -1856,10 +1970,13 @@
       "key": "A",
       "answer_en": "had",
       "explanation": {
-        "en": "The inversion pattern 'Hardly had + subject + past participle ... when ...' expresses quick sequence in the past."
+        "en": "The inversion pattern 'Hardly had + subject + past participle ... when ...' expresses quick sequence in the past.",
+        "ru": "Hardly в начале требует инверсии had + subject + past participle; when вводит следующее событие.",
+        "kk": "Сөйлем басындағы Hardly had + subject + past participle инверсиясын қажет етеді; when кейінгі оқиғаны енгізеді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-EN-B2-05-Q5",
@@ -1878,10 +1995,13 @@
       "key": "C",
       "answer_en": "who",
       "explanation": {
-        "en": "Cleft sentence highlights the person who performed the action: 'It was Maria who solved...'."
+        "en": "Cleft sentence highlights the person who performed the action: 'It was Maria who solved...'.",
+        "ru": "Расщеплённое предложение It was Maria who... выделяет исполнителя. Who — подлежащее при solved; whom был бы дополнением.",
+        "kk": "It was Maria who... айқындаушы құрылымы орындаушыны ерекше көрсетеді. Who — solved етістігінің бастауышы; whom толықтауыш болар еді."
       },
       "quality": "legacy_import_candidate",
-      "level": "B2"
+      "level": "B2",
+      "localization_status": "author_reviewed_candidate"
     }
   ]
 }
