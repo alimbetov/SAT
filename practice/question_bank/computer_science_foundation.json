@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending.",
   "questions": [
     {
       "id": "CS-001",
@@ -902,6 +902,942 @@
         "en": "Generative AI can produce plausible errors. Checking the primary source, date and context matters more than confident wording."
       },
       "quality": "candidate"
+    },
+    {
+      "id": "CS-025",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "binary_addition",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сложи 101₂ и 11₂. Запиши ответ в двоичной системе без индекса.",
+        "kk": "101₂ және 11₂ сандарын қос. Жауапты индекссіз екілік жүйеде жаз.",
+        "en": "Add 101₂ and 11₂. Write the binary result without a subscript."
+      },
+      "answer": "1000",
+      "explanation": {
+        "ru": "В двоичной системе каждый разряд имеет вес, вдвое больший предыдущего. При сумме 2 в разряде записывают 0 и переносят 1 в следующий.",
+        "kk": "Екілік жүйеде әр разрядтың салмағы алдыңғысынан екі есе үлкен. Разряд қосындысы 2 болса, 0 жазып, келесі разрядқа 1 тасымалдаймыз.",
+        "en": "Each binary place has twice the weight of the previous one. A sum of 2 in a column produces 0 with a carry of 1."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В двоичной системе каждый разряд имеет вес, вдвое больший предыдущего. При сумме 2 в разряде записывают 0 и переносят 1 в следующий.",
+          "kk": "Екілік жүйеде әр разрядтың салмағы алдыңғысынан екі есе үлкен. Разряд қосындысы 2 болса, 0 жазып, келесі разрядқа 1 тасымалдаймыз.",
+          "en": "Each binary place has twice the weight of the previous one. A sum of 2 in a column produces 0 with a carry of 1."
+        },
+        "hint": {
+          "ru": "Выровняй числа по правому краю: 101 и 011.",
+          "kk": "Сандарды оң жақтан турала: 101 және 011.",
+          "en": "Right-align the numbers: 101 and 011."
+        },
+        "steps": [
+          {
+            "ru": "В младшем разряде 1+1=10₂: пишем 0, переносим 1.",
+            "kk": "Кіші разрядта 1+1=10₂: 0 жазамыз, 1 тасымалдаймыз.",
+            "en": "In the rightmost column 1+1=10₂: write 0, carry 1."
+          },
+          {
+            "ru": "В следующем разряде 0+1+1=10₂: опять 0 и перенос 1.",
+            "kk": "Келесі разрядта 0+1+1=10₂: тағы 0 және 1 тасымалы.",
+            "en": "Next column: 0+1+1=10₂, again write 0 and carry 1."
+          },
+          {
+            "ru": "В старшем разряде 1+0+1=10₂. Записываем 0 и оставшийся перенос 1: 1000₂.",
+            "kk": "Үлкен разрядта 1+0+1=10₂. 0 мен қалған 1 тасымалын жазамыз: 1000₂.",
+            "en": "Leftmost column: 1+0+1=10₂. Write 0 and the final carry 1: 1000₂."
+          }
+        ],
+        "check": {
+          "ru": "101₂=5, 11₂=3, 1000₂=8. Значит 5+3=8.",
+          "kk": "101₂=5, 11₂=3, 1000₂=8. Демек 5+3=8.",
+          "en": "101₂=5, 11₂=3, 1000₂=8, so 5+3=8."
+        },
+        "trap": {
+          "ru": "Не записывай цифру 2 в двоичном ответе. Она означает перенос.",
+          "kk": "Екілік жауапта 2 цифрын жазба. Ол тасымалды білдіреді.",
+          "en": "Do not write a digit 2 in a binary result; it requires a carry."
+        },
+        "alternative": {
+          "ru": "Можно перевести числа в десятичную систему, сложить и перевести обратно.",
+          "kk": "Сандарды ондық жүйеге ауыстырып, қосып, қайта екілік жүйеге айналдыруға болады.",
+          "en": "Alternatively convert to decimal, add, then convert back."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 110₂+101₂.",
+            "kk": "110₂+101₂ мәнін есепте.",
+            "en": "Evaluate 110₂+101₂."
+          },
+          "answer": "1011",
+          "solution": {
+            "ru": "6+5=11; 11=8+2+1, то есть 1011₂.",
+            "kk": "6+5=11; 11=8+2+1, яғни 1011₂.",
+            "en": "6+5=11; 11=8+2+1, or 1011₂."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-026",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "image_storage",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Несжатое изображение содержит 20×10 пикселей, каждый пиксель занимает 8 бит. Сколько байт занимает только массив пикселей?",
+        "kk": "Сығылмаған кескін 20×10 пиксельден тұрады, әр пиксель 8 бит алады. Тек пиксельдер массиві неше байт алады?",
+        "en": "An uncompressed image has 20×10 pixels at 8 bits per pixel. How many bytes does the pixel array alone occupy?"
+      },
+      "answer": "200",
+      "explanation": {
+        "ru": "Размер несжатого массива пикселей равен числу пикселей, умноженному на глубину цвета в битах.",
+        "kk": "Сығылмаған пиксельдер массивінің өлшемі пиксель саны мен битпен берілген түс тереңдігінің көбейтіндісіне тең.",
+        "en": "An uncompressed pixel array size is pixel count times bits per pixel."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Размер несжатого массива пикселей равен числу пикселей, умноженному на глубину цвета в битах.",
+          "kk": "Сығылмаған пиксельдер массивінің өлшемі пиксель саны мен битпен берілген түс тереңдігінің көбейтіндісіне тең.",
+          "en": "An uncompressed pixel array size is pixel count times bits per pixel."
+        },
+        "hint": {
+          "ru": "Сначала посчитай пиксели, затем биты; в конце раздели на 8.",
+          "kk": "Алдымен пиксельдерді, кейін биттерді сана; соңында 8-ге бөл.",
+          "en": "Count pixels first, then bits; divide by 8 at the end."
+        },
+        "steps": [
+          {
+            "ru": "20×10=200 пикселей.",
+            "kk": "20×10=200 пиксель.",
+            "en": "20×10=200 pixels."
+          },
+          {
+            "ru": "200×8=1600 бит.",
+            "kk": "200×8=1600 бит.",
+            "en": "200×8=1600 bits."
+          },
+          {
+            "ru": "1600÷8=200 байт.",
+            "kk": "1600÷8=200 байт.",
+            "en": "1600÷8=200 bytes."
+          }
+        ],
+        "check": {
+          "ru": "8 бит = 1 байт, поэтому каждый пиксель занимает ровно байт.",
+          "kk": "8 бит = 1 байт, сондықтан әр пиксель дәл бір байт алады.",
+          "en": "8 bits = 1 byte, so each pixel occupies exactly one byte."
+        },
+        "trap": {
+          "ru": "Не считай заголовки файла, сжатие или палитру: в условии спрашивают только пиксели.",
+          "kk": "Файл тақырыбын, сығуды немесе палитраны есептеме: шартта тек пиксельдер сұралады.",
+          "en": "Do not include file headers, compression or palette: the question asks only about pixels."
+        },
+        "alternative": {
+          "ru": "При 8 битах на пиксель можно сразу умножить ширину на высоту в байтах.",
+          "kk": "Бір пиксель 8 бит болса, ен мен биіктікті бірден көбейтіп, байтты табуға болады.",
+          "en": "At 8 bits per pixel, multiply width by height directly for bytes."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько байт занимает 10×10 пикселей при 24 битах на пиксель?",
+            "kk": "Бір пиксель 24 бит болса, 10×10 пиксель неше байт алады?",
+            "en": "How many bytes for 10×10 pixels at 24 bits per pixel?"
+          },
+          "answer": "300",
+          "solution": {
+            "ru": "100×24÷8=300 байт.",
+            "kk": "100×24÷8=300 байт.",
+            "en": "100×24÷8=300 bytes."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-027",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_relative_reference",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В B2 записана формула =A2*2. Её копируют на одну строку вниз в B3. Какой номер строки будет в ссылке на столбец A?",
+        "kk": "B2 ұяшығында =A2*2 формуласы бар. Оны бір жол төмен B3-ке көшіреді. A бағанына сілтемедегі жол нөмірі қандай болады?",
+        "en": "B2 contains =A2*2. Copy it one row down to B3. What row number will the reference to column A contain?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Относительные ссылки при копировании сохраняют расстояние между ячейками, а не фиксированный адрес.",
+        "kk": "Салыстырмалы сілтемелер көшіргенде бекітілген мекенжайды емес, ұяшықтар арасындағы ығысуды сақтайды.",
+        "en": "Relative references preserve the offset between cells when copied, not a fixed address."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Относительные ссылки при копировании сохраняют расстояние между ячейками, а не фиксированный адрес.",
+          "kk": "Салыстырмалы сілтемелер көшіргенде бекітілген мекенжайды емес, ұяшықтар арасындағы ығысуды сақтайды.",
+          "en": "Relative references preserve the offset between cells when copied, not a fixed address."
+        },
+        "hint": {
+          "ru": "Ссылка A2 находится на одну колонку левее B2 и в той же строке.",
+          "kk": "A2 сілтемесі B2-ден бір баған солда және сол жолда.",
+          "en": "A2 is one column left of B2 and on the same row."
+        },
+        "steps": [
+          {
+            "ru": "Исходная строка формулы — 2.",
+            "kk": "Формуланың бастапқы жолы — 2.",
+            "en": "The original formula is in row 2."
+          },
+          {
+            "ru": "При копировании вниз смещение составляет +1 строку.",
+            "kk": "Төмен көшіру кезінде ығысу +1 жол.",
+            "en": "Copying down shifts by +1 row."
+          },
+          {
+            "ru": "A2 превращается в A3, формула становится =A3*2.",
+            "kk": "A2 орнына A3 келеді, формула =A3*2 болады.",
+            "en": "A2 becomes A3; the formula is =A3*2."
+          }
+        ],
+        "check": {
+          "ru": "B3 по-прежнему ссылается на ячейку слева в своей строке.",
+          "kk": "B3 әлі де өз жолындағы сол жақ ұяшыққа сілтейді.",
+          "en": "B3 still refers to the cell immediately to its left."
+        },
+        "trap": {
+          "ru": "Не путай A2 и A$2: знак $ перед номером фиксирует строку.",
+          "kk": "A2 мен A$2-ні шатастырма: нөмір алдындағы $ жолды бекітеді.",
+          "en": "Do not confuse A2 with A$2: $ before the row fixes that row."
+        },
+        "alternative": {
+          "ru": "Проверь смещение: B2→A2 и B3→A3 одинаково на один столбец влево.",
+          "kk": "Ығысуды тексер: B2→A2 және B3→A3 бір баған солға.",
+          "en": "Check offsets: B2→A2 and B3→A3 are both one column left."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Формулу =C4+1 копируют из D4 в D6. Какой номер строки станет в ссылке C?",
+            "kk": "=C4+1 формуласын D4-тен D6-ға көшіреді. C сілтемесіндегі жол нөмірі қандай болады?",
+            "en": "Copy =C4+1 from D4 to D6. What row number will the C reference have?"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "Смещение +2: C4→C6.",
+            "kk": "Ығысу +2: C4→C6.",
+            "en": "Offset +2: C4→C6."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-028",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "boolean_truth_table",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Для скольких из четырёх пар булевых значений A,B выражение A or B истинно?",
+        "kk": "A,B логикалық мәндерінің төрт жұбының нешесінде A or B өрнегі ақиқат?",
+        "en": "For how many of the four Boolean input pairs A,B is A or B true?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Логическое ИЛИ (OR) истинно, если хотя бы один операнд истинен; оба истинных тоже подходят.",
+        "kk": "Логикалық НЕМЕСЕ (OR) кемінде бір операнд ақиқат болса ақиқат; екеуі де ақиқат болуы мүмкін.",
+        "en": "Boolean OR is true when at least one input is true, including when both are true."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Логическое ИЛИ (OR) истинно, если хотя бы один операнд истинен; оба истинных тоже подходят.",
+          "kk": "Логикалық НЕМЕСЕ (OR) кемінде бір операнд ақиқат болса ақиқат; екеуі де ақиқат болуы мүмкін.",
+          "en": "Boolean OR is true when at least one input is true, including when both are true."
+        },
+        "hint": {
+          "ru": "Перебери FF, FT, TF, TT.",
+          "kk": "FF, FT, TF, TT жұптарын қара.",
+          "en": "Enumerate FF, FT, TF, TT."
+        },
+        "steps": [
+          {
+            "ru": "False or False = False.",
+            "kk": "False or False = False.",
+            "en": "False or False = False."
+          },
+          {
+            "ru": "False or True и True or False дают True.",
+            "kk": "False or True және True or False нәтижесі True.",
+            "en": "False or True and True or False both give True."
+          },
+          {
+            "ru": "True or True тоже True. Итого три истинных случая.",
+            "kk": "True or True да True. Барлығы үш ақиқат жағдай.",
+            "en": "True or True is also True. There are three true cases."
+          }
+        ],
+        "check": {
+          "ru": "Из четырёх пар только одна даёт False, значит 4−1=3.",
+          "kk": "Төрт жұптың біреуі ғана False береді, демек 4−1=3.",
+          "en": "Only one of four pairs gives False, hence 4−1=3."
+        },
+        "trap": {
+          "ru": "OR не означает «ровно один»: это свойство исключающего ИЛИ (XOR).",
+          "kk": "OR «дәл біреу» дегенді білдірмейді: ол XOR айрықша НЕМЕСЕ қасиеті.",
+          "en": "OR does not mean exactly one; that is exclusive OR (XOR)."
+        },
+        "alternative": {
+          "ru": "Можно посчитать дополнение: единственный ложный случай FF.",
+          "kk": "Толықтауышты санауға болады: жалғыз жалған жағдай FF.",
+          "en": "Count the complement: FF is the only false case."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для скольких пар A,B истинно A and B?",
+            "kk": "A,B жұптарының нешесінде A and B ақиқат?",
+            "en": "For how many pairs A,B is A and B true?"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "AND истинно только для TT.",
+            "kk": "AND тек TT үшін ақиқат.",
+            "en": "AND is true only for TT."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-029",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "integer_division",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Какое значение возвращает выражение 23 // 4 в Python?",
+        "kk": "Python тілінде 23 // 4 өрнегі қандай мән қайтарады?",
+        "en": "What does 23 // 4 return in Python?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Для положительных целых чисел // возвращает целую часть частного; % возвращает остаток.",
+        "kk": "Оң бүтін сандар үшін // бөліндінің бүтін бөлігін, ал % қалдықты қайтарады.",
+        "en": "For positive integers, // gives the integer quotient and % the remainder."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для положительных целых чисел // возвращает целую часть частного; % возвращает остаток.",
+          "kk": "Оң бүтін сандар үшін // бөліндінің бүтін бөлігін, ал % қалдықты қайтарады.",
+          "en": "For positive integers, // gives the integer quotient and % the remainder."
+        },
+        "hint": {
+          "ru": "Сколько полных групп по 4 помещается в 23?",
+          "kk": "23 санына 4-тен неше толық топ сыяды?",
+          "en": "How many complete groups of 4 fit into 23?"
+        },
+        "steps": [
+          {
+            "ru": "4×5=20, а 4×6=24 больше 23.",
+            "kk": "4×5=20, ал 4×6=24 саны 23-тен үлкен.",
+            "en": "4×5=20, while 4×6=24 exceeds 23."
+          },
+          {
+            "ru": "23=4×5+3.",
+            "kk": "23=4×5+3.",
+            "en": "23=4×5+3."
+          },
+          {
+            "ru": "Целое частное 5, остаток 3. Ответ — 5.",
+            "kk": "Бүтін бөлінді 5, қалдық 3. Жауап — 5.",
+            "en": "The quotient is 5, remainder 3. Answer: 5."
+          }
+        ],
+        "check": {
+          "ru": "4×5≤23<4×6.",
+          "kk": "4×5≤23<4×6.",
+          "en": "4×5≤23<4×6."
+        },
+        "trap": {
+          "ru": "Не округляй 5.75 до 6: // округляет вниз, а не к ближайшему целому.",
+          "kk": "5.75-ті 6-ға дөңгелектеме: // ең жақын бүтінге емес, төмен қарай дөңгелектейді.",
+          "en": "Do not round 5.75 to 6: // floors, rather than rounding to the nearest integer."
+        },
+        "alternative": {
+          "ru": "23 / 4 = 5.75; floor(5.75)=5.",
+          "kk": "23 / 4 = 5.75; floor(5.75)=5.",
+          "en": "23 / 4 = 5.75; floor(5.75)=5."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 31 // 6.",
+            "kk": "31 // 6 мәнін есепте.",
+            "en": "Evaluate 31 // 6."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "31=6×5+1, частное 5.",
+            "kk": "31=6×5+1, бөлінді 5.",
+            "en": "31=6×5+1, quotient 5."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-030",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "pixel_coordinates",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Изображение шириной 8 пикселей. При нумерации столбцов с нуля какой индекс имеет последний столбец?",
+        "kk": "Кескіннің ені 8 пиксель. Бағандар нөлден нөмірленсе, соңғы бағанның индексі қандай?",
+        "en": "An image is 8 pixels wide. With zero-based column indices, what is the final column index?"
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "При нумерации с нуля N элементов имеют индексы от 0 до N−1.",
+        "kk": "Нөлден нөмірлегенде N элементтің индекстері 0-ден N−1-ге дейін болады.",
+        "en": "With zero-based indexing, N elements have indices 0 through N−1."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При нумерации с нуля N элементов имеют индексы от 0 до N−1.",
+          "kk": "Нөлден нөмірлегенде N элементтің индекстері 0-ден N−1-ге дейін болады.",
+          "en": "With zero-based indexing, N elements have indices 0 through N−1."
+        },
+        "hint": {
+          "ru": "Начни с 0 и выпиши восемь последовательных целых чисел.",
+          "kk": "0-ден бастап сегіз реттелген бүтін сан жаз.",
+          "en": "Start at 0 and list eight consecutive integers."
+        },
+        "steps": [
+          {
+            "ru": "Первый столбец — 0.",
+            "kk": "Бірінші баған — 0.",
+            "en": "The first column is 0."
+          },
+          {
+            "ru": "Восемь индексов: 0,1,2,3,4,5,6,7.",
+            "kk": "Сегіз индекс: 0,1,2,3,4,5,6,7.",
+            "en": "Eight indices: 0,1,2,3,4,5,6,7."
+          },
+          {
+            "ru": "Последний индекс равен 8−1=7.",
+            "kk": "Соңғы индекс 8−1=7.",
+            "en": "The last index equals 8−1=7."
+          }
+        ],
+        "check": {
+          "ru": "Количество индексов от 0 до 7 включительно равно 8.",
+          "kk": "0-ден 7-ге дейін қоса алғанда 8 индекс бар.",
+          "en": "There are eight indices from 0 to 7 inclusive."
+        },
+        "trap": {
+          "ru": "Индекс 8 уже за границей изображения.",
+          "kk": "8 индексі кескін шегінен тыс.",
+          "en": "Index 8 is outside the image."
+        },
+        "alternative": {
+          "ru": "Последний индекс = длина − 1, если длина положительна.",
+          "kk": "Ұзындық оң болса, соңғы индекс = ұзындық − 1.",
+          "en": "Last index = length − 1, for a positive length."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какой последний индекс у массива из 15 элементов?",
+            "kk": "15 элементтік массивтің соңғы индексі қандай?",
+            "en": "What is the last index of an array of 15 elements?"
+          },
+          "answer": "14",
+          "solution": {
+            "ru": "15−1=14.",
+            "kk": "15−1=14.",
+            "en": "15−1=14."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-031",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "nested_loops",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сколько раз выполнится print?\nfor i in range(3):\n    for j in range(4):\n        print(i, j)",
+        "kk": "print неше рет орындалады?\nfor i in range(3):\n    for j in range(4):\n        print(i, j)",
+        "en": "How many times is print executed?\nfor i in range(3):\n    for j in range(4):\n        print(i, j)"
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "При независимых вложенных циклах внутренний цикл полностью выполняется для каждой итерации внешнего.",
+        "kk": "Тәуелсіз кірістірілген циклдерде ішкі цикл сыртқы циклдің әр итерациясында толық орындалады.",
+        "en": "For independent nested loops, the inner loop runs fully for every outer iteration."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При независимых вложенных циклах внутренний цикл полностью выполняется для каждой итерации внешнего.",
+          "kk": "Тәуелсіз кірістірілген циклдерде ішкі цикл сыртқы циклдің әр итерациясында толық орындалады.",
+          "en": "For independent nested loops, the inner loop runs fully for every outer iteration."
+        },
+        "hint": {
+          "ru": "Сколько значений j приходится на одно значение i?",
+          "kk": "i-дің бір мәніне j-дің неше мәні сәйкес келеді?",
+          "en": "How many j values occur for one i value?"
+        },
+        "steps": [
+          {
+            "ru": "range(3) даёт i=0,1,2.",
+            "kk": "range(3) i=0,1,2 мәндерін береді.",
+            "en": "range(3) yields i=0,1,2."
+          },
+          {
+            "ru": "При каждом i внутренний range(4) даёт j=0,1,2,3.",
+            "kk": "Әр i үшін ішкі range(4) j=0,1,2,3 мәндерін береді.",
+            "en": "For each i, inner range(4) yields j=0,1,2,3."
+          },
+          {
+            "ru": "Всего 3×4=12 вызовов print.",
+            "kk": "Барлығы 3×4=12 print шақыруы.",
+            "en": "Total: 3×4=12 calls to print."
+          }
+        ],
+        "check": {
+          "ru": "Три группы по четыре вызова: 4+4+4=12.",
+          "kk": "Төрт шақырудан үш топ: 4+4+4=12.",
+          "en": "Three groups of four: 4+4+4=12."
+        },
+        "trap": {
+          "ru": "Не складывай 3+4: внутренний цикл повторяется при каждом i.",
+          "kk": "3+4 деп қоспа: ішкі цикл әр i үшін қайталанады.",
+          "en": "Do not add 3+4; the inner loop repeats for every i."
+        },
+        "alternative": {
+          "ru": "Представь таблицу 3 строки × 4 столбца; каждая клетка — один вызов.",
+          "kk": "3 жол × 4 баған кестесін елестет; әр ұяшық — бір шақыру.",
+          "en": "Imagine a 3-row by 4-column table; each cell is one call."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько вызовов print для вложенных range(5) и range(2)?",
+            "kk": "Кірістірілген range(5) және range(2) үшін print неше рет шақырылады?",
+            "en": "How many print calls for nested range(5) and range(2)?"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "5×2=10.",
+            "kk": "5×2=10.",
+            "en": "5×2=10."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-032",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "loop_accumulator",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\ns = 0\nfor n in [2, 5, 8, 11]:\n    if n % 2 == 0:\n        s += n\nprint(s)",
+        "kk": "Python не шығарады?\ns = 0\nfor n in [2, 5, 8, 11]:\n    if n % 2 == 0:\n        s += n\nprint(s)",
+        "en": "What does Python print?\ns = 0\nfor n in [2, 5, 8, 11]:\n    if n % 2 == 0:\n        s += n\nprint(s)"
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Накопитель хранит частичный результат. Условие допускает обновление только для выбранных элементов.",
+        "kk": "Жинақтауыш аралық нәтижені сақтайды. Шарт тек таңдалған элементтер үшін жаңартуға мүмкіндік береді.",
+        "en": "An accumulator stores a partial result. A condition updates it only for selected elements."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Накопитель хранит частичный результат. Условие допускает обновление только для выбранных элементов.",
+          "kk": "Жинақтауыш аралық нәтижені сақтайды. Шарт тек таңдалған элементтер үшін жаңартуға мүмкіндік береді.",
+          "en": "An accumulator stores a partial result. A condition updates it only for selected elements."
+        },
+        "hint": {
+          "ru": "Отметь числа, у которых остаток от деления на 2 равен нулю.",
+          "kk": "2-ге бөлгендегі қалдығы нөл болатын сандарды белгіле.",
+          "en": "Mark values whose remainder modulo 2 is zero."
+        },
+        "steps": [
+          {
+            "ru": "Начинаем с s=0. Число 2 чётное, s=2.",
+            "kk": "s=0-ден бастаймыз. 2 жұп, s=2.",
+            "en": "Start at s=0. 2 is even, so s=2."
+          },
+          {
+            "ru": "5 нечётное — пропускаем. 8 чётное — s=2+8=10.",
+            "kk": "5 тақ — өткіземіз. 8 жұп — s=2+8=10.",
+            "en": "5 is odd: skip it. 8 is even: s=2+8=10."
+          },
+          {
+            "ru": "11 нечётное. После цикла выводится 10.",
+            "kk": "11 тақ. Циклден кейін 10 шығады.",
+            "en": "11 is odd. After the loop, 10 is printed."
+          }
+        ],
+        "check": {
+          "ru": "Сумма выбранных элементов 2+8=10.",
+          "kk": "Таңдалған элементтердің қосындысы 2+8=10.",
+          "en": "The selected elements sum to 2+8=10."
+        },
+        "trap": {
+          "ru": "Не суммируй все числа: s += n находится внутри if.",
+          "kk": "Барлық санды қоспа: s += n if ішінде тұр.",
+          "en": "Do not sum every number: s += n is inside the if."
+        },
+        "alternative": {
+          "ru": "Эквивалентная запись: sum(n for n in [2,5,8,11] if n%2==0).",
+          "kk": "Теңмәнді жазылуы: sum(n for n in [2,5,8,11] if n%2==0).",
+          "en": "Equivalent expression: sum(n for n in [2,5,8,11] if n%2==0)."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какой результат при списке [3,4,6,9]?",
+            "kk": "[3,4,6,9] тізімі үшін нәтиже қандай?",
+            "en": "What is the result for list [3,4,6,9]?"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "Чётные 4 и 6; 4+6=10.",
+            "kk": "Жұп сандар 4 және 6; 4+6=10.",
+            "en": "Even values are 4 and 6; 4+6=10."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-033",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_aggregation",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В таблице students четыре строки со score: 50, 80, 90, 100. Что вернёт SELECT COUNT(*) FROM students WHERE score >= 80?",
+        "kk": "students кестесінде score мәндері 50, 80, 90, 100 болатын төрт жол бар. SELECT COUNT(*) FROM students WHERE score >= 80 не қайтарады?",
+        "en": "A students table has scores 50, 80, 90, 100. What does SELECT COUNT(*) FROM students WHERE score >= 80 return?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "WHERE отбирает подходящие строки, COUNT(*) считает строки результата независимо от их значений.",
+        "kk": "WHERE сәйкес жолдарды таңдайды, COUNT(*) нәтиже жолдарын мәндеріне қарамастан санайды.",
+        "en": "WHERE selects qualifying rows; COUNT(*) counts the resulting rows regardless of their values."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "WHERE отбирает подходящие строки, COUNT(*) считает строки результата независимо от их значений.",
+          "kk": "WHERE сәйкес жолдарды таңдайды, COUNT(*) нәтиже жолдарын мәндеріне қарамастан санайды.",
+          "en": "WHERE selects qualifying rows; COUNT(*) counts the resulting rows regardless of their values."
+        },
+        "hint": {
+          "ru": "Сначала исключи оценки меньше 80.",
+          "kk": "Алдымен 80-нен кіші бағаларды алып таста.",
+          "en": "First exclude scores below 80."
+        },
+        "steps": [
+          {
+            "ru": "50<80, поэтому эта строка исключается.",
+            "kk": "50<80, сондықтан бұл жол алынып тасталады.",
+            "en": "50<80, so this row is excluded."
+          },
+          {
+            "ru": "80, 90 и 100 удовлетворяют >=80.",
+            "kk": "80, 90 және 100 >=80 шартын қанағаттандырады.",
+            "en": "80, 90 and 100 satisfy >=80."
+          },
+          {
+            "ru": "Осталось 3 строки. COUNT(*) возвращает 3.",
+            "kk": "3 жол қалды. COUNT(*) 3 қайтарады.",
+            "en": "Three rows remain. COUNT(*) returns 3."
+          }
+        ],
+        "check": {
+          "ru": "Граничное значение 80 включено, потому что используется >=.",
+          "kk": ">= қолданылғандықтан, 80 шекаралық мәні кіреді.",
+          "en": "The boundary score 80 is included because the operator is >=."
+        },
+        "trap": {
+          "ru": "COUNT — не SUM. Не складывай баллы.",
+          "kk": "COUNT — SUM емес. Балдарды қоспа.",
+          "en": "COUNT is not SUM. Do not add the scores."
+        },
+        "alternative": {
+          "ru": "Можно вручную составить таблицу с отметками false,true,true,true и посчитать true.",
+          "kk": "false,true,true,true белгілерін жазып, true санын санауға болады.",
+          "en": "Mark false,true,true,true and count the true entries."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что вернёт COUNT(*) для того же списка при WHERE score > 80?",
+            "kk": "Сол тізімде WHERE score > 80 болса, COUNT(*) не қайтарады?",
+            "en": "What does COUNT(*) return for the same list with WHERE score > 80?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "Подходят 90 и 100; 80 исключается.",
+            "kk": "90 және 100 сәйкес; 80 кірмейді.",
+            "en": "90 and 100 qualify; 80 is excluded."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-034",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "binary_search_steps",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В отсортированном массиве [2,4,6,8,10,12,14] ищем 12. Двоичный поиск сначала проверяет средний элемент, затем средний оставшейся части. Сколько элементов проверит до нахождения 12?",
+        "kk": "Реттелген [2,4,6,8,10,12,14] массивінен 12 іздейміз. Екілік іздеу алдымен ортаңғы элементті, кейін қалған бөліктің ортасын тексереді. 12 табылғанша неше элемент тексеріледі?",
+        "en": "Search for 12 in sorted [2,4,6,8,10,12,14]. Binary search checks the middle element and then the middle of the remaining interval. How many elements are checked before and including finding 12?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "В отсортированном массиве сравнение со средним элементом определяет, какую половину можно исключить.",
+        "kk": "Реттелген массивте ортаңғы элементпен салыстыру қай жартыны алып тастауға болатынын анықтайды.",
+        "en": "In a sorted array, comparing the middle element tells you which half can be discarded."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В отсортированном массиве сравнение со средним элементом определяет, какую половину можно исключить.",
+          "kk": "Реттелген массивте ортаңғы элементпен салыстыру қай жартыны алып тастауға болатынын анықтайды.",
+          "en": "In a sorted array, comparing the middle element tells you which half can be discarded."
+        },
+        "hint": {
+          "ru": "Первый средний элемент — 8. Где может находиться 12?",
+          "kk": "Алғашқы ортаңғы элемент — 8. 12 қай бөлікте болуы мүмкін?",
+          "en": "The first middle element is 8. Where can 12 be?"
+        },
+        "steps": [
+          {
+            "ru": "Первое сравнение: 12>8.",
+            "kk": "Бірінші салыстыру: 12>8.",
+            "en": "First comparison: 12>8."
+          },
+          {
+            "ru": "Оставляем [10,12,14]; его средний элемент 12.",
+            "kk": "[10,12,14] бөлігін қалдырамыз; ортаңғы элементі 12.",
+            "en": "Keep [10,12,14]; its middle element is 12."
+          },
+          {
+            "ru": "Второе сравнение находит цель. Ответ 2.",
+            "kk": "Екінші салыстыру мақсатты табады. Жауап 2.",
+            "en": "The second comparison finds the target. Answer: 2."
+          }
+        ],
+        "check": {
+          "ru": "Проверены только 8 и 12.",
+          "kk": "Тек 8 және 12 тексерілді.",
+          "en": "Only 8 and 12 were checked."
+        },
+        "trap": {
+          "ru": "Не считай просмотр отброшенных элементов: поиск их не сравнивает с целью.",
+          "kk": "Алып тасталған элементтерді санама: іздеу оларды мақсатпен салыстырмайды.",
+          "en": "Do not count discarded elements; they are not compared with the target."
+        },
+        "alternative": {
+          "ru": "Изобрази дерево решений: корень 8, правая ветвь 12.",
+          "kk": "Шешім ағашын сал: түбір 8, оң тармақ 12.",
+          "en": "Draw a decision tree: root 8, right child 12."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько проверок нужно для поиска 4 в том же массиве?",
+            "kk": "Сол массивтен 4-ті табу үшін неше тексеру қажет?",
+            "en": "How many checks find 4 in the same array?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "Сначала 8, затем средний элемент [2,4,6] — 4.",
+            "kk": "Алдымен 8, кейін [2,4,6] ортасы — 4.",
+            "en": "First 8, then the middle of [2,4,6], which is 4."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-035",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "list_mutation",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\na = [2, 4, 6]\na[1] = a[0] + a[2]\nprint(a[1])",
+        "kk": "Python не шығарады?\na = [2, 4, 6]\na[1] = a[0] + a[2]\nprint(a[1])",
+        "en": "What does Python print?\na = [2, 4, 6]\na[1] = a[0] + a[2]\nprint(a[1])"
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Список Python изменяем: присваивание по индексу заменяет элемент, не увеличивая длину списка.",
+        "kk": "Python тізімі өзгермелі: индекс бойынша меншіктеу элементті ауыстырады, тізім ұзындығын өзгертпейді.",
+        "en": "Python lists are mutable: assignment to an index replaces an element without growing the list."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Список Python изменяем: присваивание по индексу заменяет элемент, не увеличивая длину списка.",
+          "kk": "Python тізімі өзгермелі: индекс бойынша меншіктеу элементті ауыстырады, тізім ұзындығын өзгертпейді.",
+          "en": "Python lists are mutable: assignment to an index replaces an element without growing the list."
+        },
+        "hint": {
+          "ru": "Вычисли правую часть до изменения элемента.",
+          "kk": "Элементті өзгертпес бұрын оң жақ өрнекті есепте.",
+          "en": "Evaluate the right-hand side before changing the element."
+        },
+        "steps": [
+          {
+            "ru": "a[0]=2, a[2]=6.",
+            "kk": "a[0]=2, a[2]=6.",
+            "en": "a[0]=2, a[2]=6."
+          },
+          {
+            "ru": "2+6=8. Присваивание заменяет a[1], ранее равное 4.",
+            "kk": "2+6=8. Меншіктеу бұрын 4 болған a[1] мәнін ауыстырады.",
+            "en": "2+6=8. Assignment replaces a[1], formerly 4."
+          },
+          {
+            "ru": "Список теперь [2,8,6]. print(a[1]) выводит 8.",
+            "kk": "Тізім енді [2,8,6]. print(a[1]) 8 шығарады.",
+            "en": "The list is now [2,8,6]. print(a[1]) outputs 8."
+          }
+        ],
+        "check": {
+          "ru": "Длина списка остаётся 3.",
+          "kk": "Тізім ұзындығы 3 болып қалады.",
+          "en": "The list length stays 3."
+        },
+        "trap": {
+          "ru": "Индекс 1 — второй элемент; присваивание не вставляет новый элемент.",
+          "kk": "1 индексі — екінші элемент; меншіктеу жаңа элемент қоспайды.",
+          "en": "Index 1 is the second element; assignment does not insert a new item."
+        },
+        "alternative": {
+          "ru": "Таблица до/после: индекс 1 меняется 4→8, остальные неизменны.",
+          "kk": "Алдындағы/кейінгі кесте: 1 индексі 4→8 өзгереді, қалғандары өзгермейді.",
+          "en": "Before/after table: index 1 changes 4→8; others remain unchanged."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какое значение a[1] получится для начального списка [3,7,5] при той же операции?",
+            "kk": "Сол амал үшін бастапқы [3,7,5] тізіміндегі a[1] қандай болады?",
+            "en": "What is a[1] for initial list [3,7,5] after the same operation?"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "a[0]+a[2]=3+5=8.",
+            "kk": "a[0]+a[2]=3+5=8.",
+            "en": "a[0]+a[2]=3+5=8."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-036",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "network_transfer",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Передаётся файл размером 12 MB (1 MB=1 000 000 байт) по каналу 24 Mbit/s. Без накладных расходов сколько секунд займёт передача?",
+        "kk": "12 MB файл (1 MB=1 000 000 байт) 24 Mbit/s арнамен беріледі. Қосымша шығынсыз беру неше секунд алады?",
+        "en": "A 12 MB file (1 MB=1,000,000 bytes) is sent over a 24 Mbit/s link. Ignoring overhead, how many seconds does transmission take?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Объём данных и скорость должны быть выражены в совместимых единицах. Сеть обычно измеряет скорость в битах в секунду, а файлы — в байтах.",
+        "kk": "Деректер көлемі мен жылдамдық үйлесімді бірліктерде болуы керек. Желінің жылдамдығы әдетте бит/с, файл көлемі байтпен өлшенеді.",
+        "en": "Data size and rate must use compatible units. Network rates are usually in bits per second, file sizes in bytes."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём данных и скорость должны быть выражены в совместимых единицах. Сеть обычно измеряет скорость в битах в секунду, а файлы — в байтах.",
+          "kk": "Деректер көлемі мен жылдамдық үйлесімді бірліктерде болуы керек. Желінің жылдамдығы әдетте бит/с, файл көлемі байтпен өлшенеді.",
+          "en": "Data size and rate must use compatible units. Network rates are usually in bits per second, file sizes in bytes."
+        },
+        "hint": {
+          "ru": "Переведи 12 мегабайт в мегабиты, используя 1 байт = 8 бит.",
+          "kk": "1 байт = 8 бит екенін қолданып, 12 мегабайтты мегабитке айналдыр.",
+          "en": "Convert 12 megabytes to megabits using 1 byte = 8 bits."
+        },
+        "steps": [
+          {
+            "ru": "12 MB = 96 Mbit.",
+            "kk": "12 MB = 96 Mbit.",
+            "en": "12 MB = 96 Mbit."
+          },
+          {
+            "ru": "Время = объём / скорость.",
+            "kk": "Уақыт = көлем / жылдамдық.",
+            "en": "Time = size / rate."
+          },
+          {
+            "ru": "96 Mbit ÷ 24 Mbit/s = 4 s.",
+            "kk": "96 Mbit ÷ 24 Mbit/s = 4 с.",
+            "en": "96 Mbit ÷ 24 Mbit/s = 4 s."
+          }
+        ],
+        "check": {
+          "ru": "За 4 секунды канал передаёт 24×4=96 Mbit=12 MB.",
+          "kk": "4 секундта арна 24×4=96 Mbit=12 MB береді.",
+          "en": "In 4 seconds the link sends 24×4=96 Mbit=12 MB."
+        },
+        "trap": {
+          "ru": "Не дели 12 на 24 напрямую: MB и Mbit отличаются в 8 раз. Реальная передача может быть дольше из-за протокольных расходов.",
+          "kk": "12-ні 24-ке тікелей бөлме: MB мен Mbit сегіз есе айырмашылық жасайды. Нақты беру хаттама шығындарына байланысты ұзақ болуы мүмкін.",
+          "en": "Do not divide 12 by 24 directly: MB and Mbit differ by a factor of 8. Real transfer may take longer because of overhead."
+        },
+        "alternative": {
+          "ru": "Переведи скорость: 24 Mbit/s = 3 MB/s; 12÷3=4.",
+          "kk": "Жылдамдықты айналдыр: 24 Mbit/s = 3 MB/s; 12÷3=4.",
+          "en": "Convert the rate: 24 Mbit/s = 3 MB/s; 12÷3=4."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько секунд потребуется для 20 MB при 40 Mbit/s без накладных расходов?",
+            "kk": "Қосымша шығынсыз 20 MB файлды 40 Mbit/s жылдамдықпен беру неше секунд алады?",
+            "en": "How many seconds for 20 MB at 40 Mbit/s ignoring overhead?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "20×8÷40=4 с.",
+            "kk": "20×8÷40=4 с.",
+            "en": "20×8÷40=4 s."
+          }
+        }
+      }
     }
   ]
 }
