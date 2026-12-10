@@ -6330,7 +6330,110 @@
           "kk": "(1, 6)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Решение уравнения с двумя переменными — пара (x,y), делающая равенство истинным.",
+          "kk": "Екі айнымалысы бар теңдеудің шешімі — теңдікті ақиқат ететін (x,y) жұбы.",
+          "en": "A solution of a two-variable equation is a pair (x,y) making the equality true."
+        },
+        "hint": {
+          "ru": "В каждой точке подставь первую координату вместо x, вторую вместо y.",
+          "kk": "Әр нүктеде бірінші координатаны x орнына, екіншісін y орнына қой.",
+          "en": "Substitute the first coordinate for x and the second for y."
+        },
+        "steps": [
+          {
+            "ru": "2·2+4=8≠9",
+            "kk": "2·2+4=8≠9",
+            "en": "2·2+4=8≠9"
+          },
+          {
+            "ru": "2·2+5=9",
+            "kk": "2·2+5=9",
+            "en": "2·2+5=9"
+          },
+          {
+            "ru": "(2,5)",
+            "kk": "(2,5)",
+            "en": "(2,5)"
+          }
+        ],
+        "check": {
+          "ru": "9−2·2=5",
+          "kk": "9−2·2=5",
+          "en": "9−2·2=5"
+        },
+        "trap": {
+          "ru": "Порядок координат важен: x и y нельзя переставлять.",
+          "kk": "Координата реті маңызды: x пен y-ті алмастыруға болмайды.",
+          "en": "Coordinate order matters: do not swap x and y."
+        },
+        "alternative": {
+          "ru": "Вырази y=9−2x и сравни с каждой второй координатой.",
+          "kk": "y=9−2x өрнегін шығарып, әр екінші координатамен салыстыр.",
+          "en": "Rearrange y=9−2x and compare each second coordinate."
+        },
+        "option_rationales": {
+          "(2, 4)": {
+            "ru": "2·2+4=8",
+            "kk": "2·2+4=8",
+            "en": "2·2+4=8"
+          },
+          "(2, 5)": {
+            "ru": "2·2+5=9",
+            "kk": "2·2+5=9",
+            "en": "2·2+5=9"
+          },
+          "(3, 4)": {
+            "ru": "2·3+4=10",
+            "kk": "2·3+4=10",
+            "en": "2·3+4=10"
+          },
+          "(1, 6)": {
+            "ru": "2·1+6=8",
+            "kk": "2·1+6=8",
+            "en": "2·1+6=8"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "При x=4 найди y для 3x+y=15.",
+            "kk": "3x+y=15 үшін x=4 кезінде y тап.",
+            "en": "Find y at x=4 for 3x+y=15."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "y=15−12=3",
+            "kk": "y=15−12=3",
+            "en": "y=15−12=3"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Решения на прямой",
+            "kk": "Түзудегі шешімдер",
+            "en": "Solutions on a line"
+          },
+          "xMin": -1,
+          "xMax": 5,
+          "yMin": -2,
+          "yMax": 12,
+          "initialX": 2,
+          "curves": [
+            {
+              "label": "y=9−2x",
+              "coefficients": [
+                0,
+                -2,
+                9
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ALG-02-Q2",
@@ -6381,7 +6484,88 @@
           "kk": "14"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Значение линейной функции y=mx+b находят подстановкой x, затем умножением и прибавлением b.",
+          "kk": "y=mx+b сызықтық функциясының мәнін x-ті қойып, көбейтіп, b-ні қосып табады.",
+          "en": "Evaluate y=mx+b by substituting x, multiplying and adding b."
+        },
+        "hint": {
+          "ru": "Подставь 4 вместо x и сохрани знак −2.",
+          "kk": "x орнына 4 қойып, −2 таңбасын сақта.",
+          "en": "Substitute 4 and keep the sign of −2."
+        },
+        "steps": [
+          {
+            "ru": "y=3·4−2",
+            "kk": "y=3·4−2",
+            "en": "y=3·4−2"
+          },
+          {
+            "ru": "3·4=12",
+            "kk": "3·4=12",
+            "en": "3·4=12"
+          },
+          {
+            "ru": "12−2=10",
+            "kk": "12−2=10",
+            "en": "12−2=10"
+          }
+        ],
+        "check": {
+          "ru": "(4,10): 10=3·4−2",
+          "kk": "(4,10): 10=3·4−2",
+          "en": "(4,10): 10=3·4−2"
+        },
+        "trap": {
+          "ru": "Не забывай свободный член −2.",
+          "kk": "−2 бос мүшені ұмытпа.",
+          "en": "Do not omit the constant −2."
+        },
+        "alternative": {
+          "ru": "От y(0)=−2 прибавь 3 четырежды.",
+          "kk": "y(0)=−2-ден төрт рет 3 қос.",
+          "en": "Start at y(0)=−2 and add 3 four times."
+        },
+        "option_rationales": {
+          "8": {
+            "ru": "8≠12−2",
+            "kk": "8≠12−2",
+            "en": "8≠12−2"
+          },
+          "10": {
+            "ru": "10=12−2",
+            "kk": "10=12−2",
+            "en": "10=12−2"
+          },
+          "12": {
+            "ru": "12 — только произведение.",
+            "kk": "12 — тек көбейтінді.",
+            "en": "12 is the product only."
+          },
+          "14": {
+            "ru": "14=12+2, но знак минус.",
+            "kk": "14=12+2, бірақ таңба минус.",
+            "en": "14 uses addition instead of subtraction."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди y при x=−3, если y=2x+5.",
+            "kk": "y=2x+5 болса, x=−3 кезіндегі y-ті тап.",
+            "en": "Find y at x=−3 for y=2x+5."
+          },
+          "answer": "−1",
+          "solution": {
+            "ru": "2·(−3)+5=−1",
+            "kk": "2·(−3)+5=−1",
+            "en": "2·(−3)+5=−1"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-02-Q3",
@@ -6432,7 +6616,110 @@
           "kk": "y = 2x − 1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Две разные точки определяют прямую. Наклон m=(y₂−y₁)/(x₂−x₁), свободный член b=y₁−mx₁.",
+          "kk": "Екі әртүрлі нүкте түзуді анықтайды. Көлбеулік m=(y₂−y₁)/(x₂−x₁), бос мүше b=y₁−mx₁.",
+          "en": "Two distinct points determine a line; slope m=(y₂−y₁)/(x₂−x₁), intercept b=y₁−mx₁."
+        },
+        "hint": {
+          "ru": "Сначала найди изменение y на единицу x.",
+          "kk": "Алдымен x бірлік өзгергендегі y өзгерісін тап.",
+          "en": "First find the change in y per unit x."
+        },
+        "steps": [
+          {
+            "ru": "m=(7−3)/(3−1)=2",
+            "kk": "m=(7−3)/(3−1)=2",
+            "en": "m=(7−3)/(3−1)=2"
+          },
+          {
+            "ru": "b=3−2·1=1",
+            "kk": "b=3−2·1=1",
+            "en": "b=3−2·1=1"
+          },
+          {
+            "ru": "y=2x+1",
+            "kk": "y=2x+1",
+            "en": "y=2x+1"
+          }
+        ],
+        "check": {
+          "ru": "2·1+1=3; 2·3+1=7",
+          "kk": "2·1+1=3; 2·3+1=7",
+          "en": "2·1+1=3; 2·3+1=7"
+        },
+        "trap": {
+          "ru": "Не перепутай Δy и Δx и не используй только одну точку.",
+          "kk": "Δy мен Δx-ті шатастырма, бір ғана нүктені қолданба.",
+          "en": "Do not reverse Δy and Δx or use only one point."
+        },
+        "alternative": {
+          "ru": "Используй форму y−3=2(x−1).",
+          "kk": "y−3=2(x−1) түрін қолдан.",
+          "en": "Use point-slope form y−3=2(x−1)."
+        },
+        "option_rationales": {
+          "y = x + 2": {
+            "ru": "x=3 ⇒ y=5≠7",
+            "kk": "x=3 ⇒ y=5≠7",
+            "en": "x=3 ⇒ y=5≠7"
+          },
+          "y = 3x": {
+            "ru": "x=3 ⇒ y=9≠7",
+            "kk": "x=3 ⇒ y=9≠7",
+            "en": "x=3 ⇒ y=9≠7"
+          },
+          "y = 2x + 1": {
+            "ru": "y(1)=3, y(3)=7",
+            "kk": "y(1)=3, y(3)=7",
+            "en": "y(1)=3, y(3)=7"
+          },
+          "y = 2x − 1": {
+            "ru": "x=1 ⇒ y=1≠3",
+            "kk": "x=1 ⇒ y=1≠3",
+            "en": "x=1 ⇒ y=1≠3"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди уравнение прямой через (2,5) и (4,11).",
+            "kk": "(2,5) және (4,11) арқылы өтетін түзу теңдеуін тап.",
+            "en": "Find the line through (2,5) and (4,11)."
+          },
+          "answer": "y=3x−1",
+          "solution": {
+            "ru": "m=(11−5)/(4−2)=3; b=5−6=−1",
+            "kk": "m=(11−5)/(4−2)=3; b=5−6=−1",
+            "en": "m=(11−5)/(4−2)=3; b=5−6=−1"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Прямая через две точки",
+            "kk": "Екі нүктеден өтетін түзу",
+            "en": "Line through two points"
+          },
+          "xMin": 0,
+          "xMax": 5,
+          "yMin": 0,
+          "yMax": 12,
+          "initialX": 3,
+          "curves": [
+            {
+              "label": "y=2x+1",
+              "coefficients": [
+                0,
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ALG-02-Q4",
@@ -6483,7 +6770,88 @@
           "kk": "y = 2x − 4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Чтобы привести уравнение к y=mx+b, изолируй y равносильными действиями над обеими частями.",
+          "kk": "Теңдеуді y=mx+b түріне келтіру үшін екі жаққа мәндес амал жасап y-ті оқшаула.",
+          "en": "To obtain y=mx+b, isolate y using equivalent operations on both sides."
+        },
+        "hint": {
+          "ru": "Перенеси 2x, затем раздели каждый член на −3.",
+          "kk": "2x-ті өткізіп, әр мүшені −3-ке бөл.",
+          "en": "Move 2x, then divide each term by −3."
+        },
+        "steps": [
+          {
+            "ru": "−3y=12−2x",
+            "kk": "−3y=12−2x",
+            "en": "−3y=12−2x"
+          },
+          {
+            "ru": "y=(12−2x)/(−3)",
+            "kk": "y=(12−2x)/(−3)",
+            "en": "y=(12−2x)/(−3)"
+          },
+          {
+            "ru": "y=(2/3)x−4",
+            "kk": "y=(2/3)x−4",
+            "en": "y=(2/3)x−4"
+          }
+        ],
+        "check": {
+          "ru": "x=0 ⇒ y=−4; −3·(−4)=12",
+          "kk": "x=0 ⇒ y=−4; −3·(−4)=12",
+          "en": "x=0 ⇒ y=−4; −3·(−4)=12"
+        },
+        "trap": {
+          "ru": "Деление на −3 меняет знак обоих членов.",
+          "kk": "−3-ке бөлу екі мүшенің де таңбасын өзгертеді.",
+          "en": "Dividing by −3 changes the signs of both terms."
+        },
+        "alternative": {
+          "ru": "Сначала перенеси 3y вправо и 12 влево: 3y=2x−12.",
+          "kk": "Алдымен 3y-ті оңға, 12-ні солға өткіз: 3y=2x−12.",
+          "en": "Move 3y right and 12 left: 3y=2x−12."
+        },
+        "option_rationales": {
+          "y = (2/3)x + 4": {
+            "ru": "x=0 ⇒ y=4, −12≠12",
+            "kk": "x=0 ⇒ y=4, −12≠12",
+            "en": "x=0 ⇒ y=4, −12≠12"
+          },
+          "y = −(2/3)x − 4": {
+            "ru": "x=3 ⇒ y=−6, 6+18≠12",
+            "kk": "x=3 ⇒ y=−6, 6+18≠12",
+            "en": "x=3 ⇒ y=−6, 6+18≠12"
+          },
+          "y = (2/3)x − 4": {
+            "ru": "3y=2x−12",
+            "kk": "3y=2x−12",
+            "en": "3y=2x−12"
+          },
+          "y = 2x − 4": {
+            "ru": "x=3 ⇒ y=2, 6−6≠12",
+            "kk": "x=3 ⇒ y=2, 6−6≠12",
+            "en": "x=3 ⇒ y=2, 6−6≠12"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вырази y из 4x−2y=10.",
+            "kk": "4x−2y=10 теңдеуінен y-ті өрнекте.",
+            "en": "Express y from 4x−2y=10."
+          },
+          "answer": "y=2x−5",
+          "solution": {
+            "ru": "2y=4x−10 ⇒ y=2x−5",
+            "kk": "2y=4x−10 ⇒ y=2x−5",
+            "en": "2y=4x−10 ⇒ y=2x−5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-02-Q5",
@@ -6534,7 +6902,88 @@
           "kk": "108"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейная стоимость складывается из разового фиксированного платежа и переменной части, пропорциональной количеству.",
+          "kk": "Сызықтық құн бір реттік тұрақты төлем мен санға пропорционал айнымалы бөліктен тұрады.",
+          "en": "Linear cost combines a one-time fixed fee and a variable amount proportional to quantity."
+        },
+        "hint": {
+          "ru": "Посчитай стоимость девяти посещений и добавь регистрацию один раз.",
+          "kk": "Тоғыз келудің құнын есептеп, тіркелуді бір рет қос.",
+          "en": "Calculate nine visits and add registration once."
+        },
+        "steps": [
+          {
+            "ru": "x=9",
+            "kk": "x=9",
+            "en": "x=9"
+          },
+          {
+            "ru": "5·9=45",
+            "kk": "5·9=45",
+            "en": "5·9=45"
+          },
+          {
+            "ru": "y=12+45=57",
+            "kk": "y=12+45=57",
+            "en": "y=12+45=57"
+          }
+        ],
+        "check": {
+          "ru": "57−12=45=5·9",
+          "kk": "57−12=45=5·9",
+          "en": "57−12=45=5·9"
+        },
+        "trap": {
+          "ru": "Не умножай регистрационный взнос на число посещений.",
+          "kk": "Тіркелу ақысын келу санына көбейтпе.",
+          "en": "Do not multiply the registration fee by visits."
+        },
+        "alternative": {
+          "ru": "Начни с y(0)=12 и прибавь девять платежей по 5.",
+          "kk": "y(0)=12-ден бастап 5-тен тоғыз төлем қос.",
+          "en": "Start at y(0)=12 and add nine payments of 5."
+        },
+        "option_rationales": {
+          "45": {
+            "ru": "45 — без регистрации.",
+            "kk": "45 — тіркелусіз.",
+            "en": "45 omits registration."
+          },
+          "52": {
+            "ru": "52=12+5·8",
+            "kk": "52=12+5·8",
+            "en": "52=12+5·8"
+          },
+          "57": {
+            "ru": "57=12+5·9",
+            "kk": "57=12+5·9",
+            "en": "57=12+5·9"
+          },
+          "108": {
+            "ru": "108=12·9, но регистрация разовая.",
+            "kk": "108=12·9, бірақ тіркелу бір реттік.",
+            "en": "108 multiplies the one-time fee by visits."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Регистрация $15, каждое посещение $4. Сколько стоят 8 посещений?",
+            "kk": "Тіркелу $15, әр келу $4. 8 келу қанша тұрады?",
+            "en": "Registration $15, each visit $4. What do eight visits cost?"
+          },
+          "answer": "47",
+          "solution": {
+            "ru": "15+4·8=47",
+            "kk": "15+4·8=47",
+            "en": "15+4·8=47"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-03-Q1",
@@ -6585,7 +7034,88 @@
           "kk": "8"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Наклон показывает изменение y на одну единицу x; m=Δy/Δx при Δx≠0.",
+          "kk": "Көлбеулік x бір бірлік өзгергендегі y өзгерісін көрсетеді; Δx≠0 кезінде m=Δy/Δx.",
+          "en": "Slope measures change in y per unit x; m=Δy/Δx when Δx≠0."
+        },
+        "hint": {
+          "ru": "Вычти координаты второй точки минус первой в одинаковом порядке.",
+          "kk": "Екінші нүкте координаталарынан біріншісін бірдей ретпен азайт.",
+          "en": "Subtract first-point coordinates from second-point coordinates in the same order."
+        },
+        "steps": [
+          {
+            "ru": "Δy=13−5=8",
+            "kk": "Δy=13−5=8",
+            "en": "Δy=13−5=8"
+          },
+          {
+            "ru": "Δx=6−2=4",
+            "kk": "Δx=6−2=4",
+            "en": "Δx=6−2=4"
+          },
+          {
+            "ru": "m=8/4=2",
+            "kk": "m=8/4=2",
+            "en": "m=8/4=2"
+          }
+        ],
+        "check": {
+          "ru": "y=2x+1 ⇒ y(2)=5, y(6)=13",
+          "kk": "y=2x+1 ⇒ y(2)=5, y(6)=13",
+          "en": "y=2x+1 ⇒ y(2)=5, y(6)=13"
+        },
+        "trap": {
+          "ru": "Не бери только Δy или Δx: нужен их частный результат.",
+          "kk": "Тек Δy не Δx алма: олардың қатынасы керек.",
+          "en": "Do not use just Δy or Δx; take their quotient."
+        },
+        "alternative": {
+          "ru": "Отметь на сетке подъём 8 и движение вправо 4.",
+          "kk": "Торда 8 жоғары және 4 оңға қозғалысты белгіле.",
+          "en": "Mark rise 8 and run 4 on a grid."
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "1≠8/4",
+            "kk": "1≠8/4",
+            "en": "1≠8/4"
+          },
+          "2": {
+            "ru": "2=8/4",
+            "kk": "2=8/4",
+            "en": "2=8/4"
+          },
+          "4": {
+            "ru": "4=Δx, не m.",
+            "kk": "4=Δx, m емес.",
+            "en": "4 is Δx, not m."
+          },
+          "8": {
+            "ru": "8=Δy, не m.",
+            "kk": "8=Δy, m емес.",
+            "en": "8 is Δy, not m."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди наклон через (−1,2) и (3,−6).",
+            "kk": "(−1,2) және (3,−6) арқылы өтетін түзудің көлбеулігін тап.",
+            "en": "Find slope through (−1,2) and (3,−6)."
+          },
+          "answer": "−2",
+          "solution": {
+            "ru": "(−6−2)/(3−(−1))=−8/4=−2",
+            "kk": "(−6−2)/(3−(−1))=−8/4=−2",
+            "en": "(−6−2)/(3−(−1))=−8/4=−2"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-03-Q2",
@@ -6636,7 +7166,88 @@
           "kk": "7"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Пересечение с осью y происходит при x=0. В y=mx+b его y-координата равна b.",
+          "kk": "y осімен қиылысу x=0 кезінде болады. y=mx+b түрінде оның y координатасы b-ге тең.",
+          "en": "The y-intercept occurs at x=0; in y=mx+b its y-coordinate is b."
+        },
+        "hint": {
+          "ru": "Подставь x=0.",
+          "kk": "x=0 қой.",
+          "en": "Substitute x=0."
+        },
+        "steps": [
+          {
+            "ru": "y=−3·0+7",
+            "kk": "y=−3·0+7",
+            "en": "y=−3·0+7"
+          },
+          {
+            "ru": "y=7",
+            "kk": "y=7",
+            "en": "y=7"
+          },
+          {
+            "ru": "(0,7)",
+            "kk": "(0,7)",
+            "en": "(0,7)"
+          }
+        ],
+        "check": {
+          "ru": "(0,7): 7=−3·0+7",
+          "kk": "(0,7): 7=−3·0+7",
+          "en": "(0,7): 7=−3·0+7"
+        },
+        "trap": {
+          "ru": "Не путай наклон −3 с пересечением 7.",
+          "kk": "−3 көлбеулігін 7 қиылысуымен шатастырма.",
+          "en": "Do not confuse slope −3 with intercept 7."
+        },
+        "alternative": {
+          "ru": "Прочитай свободный член в форме y=mx+b.",
+          "kk": "y=mx+b түріндегі бос мүшені оқы.",
+          "en": "Read the constant term in y=mx+b."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "0 — x-координата пересечения.",
+            "kk": "0 — қиылысудың x координатасы.",
+            "en": "0 is the x-coordinate."
+          },
+          "3": {
+            "ru": "3 не равно y(0).",
+            "kk": "3 саны y(0)-ге тең емес.",
+            "en": "3 is not y(0)."
+          },
+          "7": {
+            "ru": "7=y(0)",
+            "kk": "7=y(0)",
+            "en": "7=y(0)"
+          },
+          "−3": {
+            "ru": "−3 — наклон.",
+            "kk": "−3 — көлбеулік.",
+            "en": "−3 is the slope."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди y-пересечение y=5x−9.",
+            "kk": "y=5x−9 түзуінің y осімен қиылысу мәнін тап.",
+            "en": "Find the y-intercept of y=5x−9."
+          },
+          "answer": "−9",
+          "solution": {
+            "ru": "y(0)=−9; (0,−9)",
+            "kk": "y(0)=−9; (0,−9)",
+            "en": "y(0)=−9; (0,−9)"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-03-Q3",
@@ -6687,7 +7298,88 @@
           "kk": "9"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Запись f(a) означает значение функции при x=a, включая знак аргумента.",
+          "kk": "f(a) жазуы аргумент таңбасын қоса x=a кезіндегі функция мәнін білдіреді.",
+          "en": "f(a) means the function value at x=a, including the argument sign."
+        },
+        "hint": {
+          "ru": "Подставь −2 в скобках.",
+          "kk": "−2-ні жақшада қой.",
+          "en": "Substitute −2 in parentheses."
+        },
+        "steps": [
+          {
+            "ru": "f(−2)=4(−2)+1",
+            "kk": "f(−2)=4(−2)+1",
+            "en": "f(−2)=4(−2)+1"
+          },
+          {
+            "ru": "4(−2)=−8",
+            "kk": "4(−2)=−8",
+            "en": "4(−2)=−8"
+          },
+          {
+            "ru": "−8+1=−7",
+            "kk": "−8+1=−7",
+            "en": "−8+1=−7"
+          }
+        ],
+        "check": {
+          "ru": "f(0)=1; 1−2·4=−7",
+          "kk": "f(0)=1; 1−2·4=−7",
+          "en": "f(0)=1; 1−2·4=−7"
+        },
+        "trap": {
+          "ru": "Не меняй +1 на −1 при отрицательном x.",
+          "kk": "x теріс болғанда +1-ді −1-ге өзгертпе.",
+          "en": "Do not change +1 to −1 for negative x."
+        },
+        "alternative": {
+          "ru": "От y-пересечения двигайся на два шага влево, уменьшая y на 4 за шаг.",
+          "kk": "y қиылысуынан екі қадам солға жылжы, әр қадамда y-ті 4-ке кеміт.",
+          "en": "Move two steps left from the intercept, decreasing y by 4 per step."
+        },
+        "option_rationales": {
+          "7": {
+            "ru": "7≠−8+1",
+            "kk": "7≠−8+1",
+            "en": "7≠−8+1"
+          },
+          "9": {
+            "ru": "9=f(2)",
+            "kk": "9=f(2)",
+            "en": "9=f(2)"
+          },
+          "−9": {
+            "ru": "−9=−8−1",
+            "kk": "−9=−8−1",
+            "en": "−9=−8−1"
+          },
+          "−7": {
+            "ru": "−7=−8+1",
+            "kk": "−7=−8+1",
+            "en": "−7=−8+1"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди g(−3) при g(x)=5x+2.",
+            "kk": "g(x)=5x+2 болса, g(−3) тап.",
+            "en": "Find g(−3) for g(x)=5x+2."
+          },
+          "answer": "−13",
+          "solution": {
+            "ru": "5·(−3)+2=−15+2=−13",
+            "kk": "5·(−3)+2=−15+2=−13",
+            "en": "5·(−3)+2=−15+2=−13"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-03-Q4",
@@ -6738,7 +7430,118 @@
           "kk": "Перпендикуляр"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Прямые y=m₁x+b₁ и y=m₂x+b₂ параллельны и различны, если наклоны равны, а свободные члены различны.",
+          "kk": "y=m₁x+b₁ және y=m₂x+b₂ түзулері көлбеуліктері тең, бос мүшелері әртүрлі болса параллель әрі бөлек.",
+          "en": "Lines with equal slopes and different intercepts are parallel and distinct."
+        },
+        "hint": {
+          "ru": "Сравни сначала m, затем b.",
+          "kk": "Алдымен m, кейін b-ны салыстыр.",
+          "en": "Compare slopes first, then intercepts."
+        },
+        "steps": [
+          {
+            "ru": "m₁=m₂=2",
+            "kk": "m₁=m₂=2",
+            "en": "m₁=m₂=2"
+          },
+          {
+            "ru": "b₁=1, b₂=−4",
+            "kk": "b₁=1, b₂=−4",
+            "en": "b₁=1, b₂=−4"
+          },
+          {
+            "ru": "1≠−4",
+            "kk": "1≠−4",
+            "en": "1≠−4"
+          }
+        ],
+        "check": {
+          "ru": "(2x+1)−(2x−4)=5",
+          "kk": "(2x+1)−(2x−4)=5",
+          "en": "(2x+1)−(2x−4)=5"
+        },
+        "trap": {
+          "ru": "Не принимай одинаковые наклоны за совпадение прямых.",
+          "kk": "Бірдей көлбеуліктерді түзулердің беттесуі деп қабылдама.",
+          "en": "Do not treat equal slopes as coincident lines."
+        },
+        "alternative": {
+          "ru": "Приравняй 2x+1=2x−4: получится противоречие 1=−4.",
+          "kk": "2x+1=2x−4 теңестір: 1=−4 қайшылығы шығады.",
+          "en": "Equate 2x+1=2x−4: contradiction 1=−4."
+        },
+        "option_rationales": {
+          "They intersect at one point": {
+            "ru": "Одинаковые наклоны исключают одно пересечение.",
+            "kk": "Бірдей көлбеуліктер бір қиылысуды болдырмайды.",
+            "en": "Equal slopes rule out one intersection."
+          },
+          "They are the same line": {
+            "ru": "Свободные члены различны.",
+            "kk": "Бос мүшелер әртүрлі.",
+            "en": "Intercepts differ."
+          },
+          "They are parallel distinct lines": {
+            "ru": "Равные наклоны и разные пересечения с осью y.",
+            "kk": "Көлбеуліктер тең, y осімен қиылысулары әртүрлі.",
+            "en": "Equal slopes, different y-intercepts."
+          },
+          "They are perpendicular": {
+            "ru": "2·2=4≠−1",
+            "kk": "2·2=4≠−1",
+            "en": "2·2=4≠−1"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Как связаны y=−3x+2 и y=−3x+8?",
+            "kk": "y=−3x+2 және y=−3x+8 қалай орналасады?",
+            "en": "How are y=−3x+2 and y=−3x+8 related?"
+          },
+          "answer": "Parallel distinct lines",
+          "solution": {
+            "ru": "m₁=m₂=−3; 2≠8",
+            "kk": "m₁=m₂=−3; 2≠8",
+            "en": "m₁=m₂=−3; 2≠8"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Параллельные прямые",
+            "kk": "Параллель түзулер",
+            "en": "Parallel lines"
+          },
+          "xMin": -3,
+          "xMax": 4,
+          "yMin": -11,
+          "yMax": 10,
+          "initialX": 1,
+          "curves": [
+            {
+              "label": "y=2x+1",
+              "coefficients": [
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "label": "y=2x−4",
+              "coefficients": [
+                0,
+                2,
+                -4
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ALG-03-Q5",
@@ -6789,7 +7592,88 @@
           "kk": "C(n)=4+10/n"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В модели стоимости C(n)=b+mn свободный член b — разовый взнос, m — стоимость одного занятия.",
+          "kk": "C(n)=b+mn құн моделінде b — бір реттік төлем, m — бір сабақ бағасы.",
+          "en": "In C(n)=b+mn, b is the one-time fee and m is cost per class."
+        },
+        "hint": {
+          "ru": "При n=0 стоимость должна быть 10, а каждое занятие добавляет 4.",
+          "kk": "n=0 кезінде құн 10, әр сабақ 4 қосуы тиіс.",
+          "en": "At n=0 cost must be 10; each class adds 4."
+        },
+        "steps": [
+          {
+            "ru": "b=10",
+            "kk": "b=10",
+            "en": "b=10"
+          },
+          {
+            "ru": "m=4",
+            "kk": "m=4",
+            "en": "m=4"
+          },
+          {
+            "ru": "C(n)=10+4n",
+            "kk": "C(n)=10+4n",
+            "en": "C(n)=10+4n"
+          }
+        ],
+        "check": {
+          "ru": "C(0)=10; C(1)=14; C(2)=18",
+          "kk": "C(0)=10; C(1)=14; C(2)=18",
+          "en": "C(0)=10; C(1)=14; C(2)=18"
+        },
+        "trap": {
+          "ru": "Не умножай разовый взнос на n.",
+          "kk": "Бір реттік төлемді n-ге көбейтпе.",
+          "en": "Do not multiply the one-time fee by n."
+        },
+        "alternative": {
+          "ru": "Запиши рекурсию C(n+1)=C(n)+4, C(0)=10.",
+          "kk": "C(n+1)=C(n)+4, C(0)=10 рекурсиясын жаз.",
+          "en": "Use recurrence C(n+1)=C(n)+4, C(0)=10."
+        },
+        "option_rationales": {
+          "C(n)=14n": {
+            "ru": "C(0)=0≠10",
+            "kk": "C(0)=0≠10",
+            "en": "C(0)=0≠10"
+          },
+          "C(n)=10n+4": {
+            "ru": "C(0)=4≠10",
+            "kk": "C(0)=4≠10",
+            "en": "C(0)=4≠10"
+          },
+          "C(n)=10+4n": {
+            "ru": "C(0)=10, ΔC=4",
+            "kk": "C(0)=10, ΔC=4",
+            "en": "C(0)=10, ΔC=4"
+          },
+          "C(n)=4+10/n": {
+            "ru": "При n=0 выражение не определено.",
+            "kk": "n=0 кезінде өрнек анықталмаған.",
+            "en": "Undefined at n=0."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Взнос $7 и $6 за урок. Запиши C(n).",
+            "kk": "Бір реттік төлем $7, әр сабақ $6. C(n) жаз.",
+            "en": "A $7 fee and $6 per class. Write C(n)."
+          },
+          "answer": "C(n)=7+6n",
+          "solution": {
+            "ru": "C(0)=7; C(n+1)−C(n)=6",
+            "kk": "C(0)=7; C(n+1)−C(n)=6",
+            "en": "C(0)=7; C(n+1)−C(n)=6"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-04-Q1",
@@ -6840,7 +7724,118 @@
           "kk": "(6,2)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В методе сложения уравнения складывают так, чтобы противоположные коэффициенты одной переменной уничтожились.",
+          "kk": "Қосу әдісінде бір айнымалының қарама-қарсы коэффициенттері жойылатындай теңдеулерді қосады.",
+          "en": "Elimination adds equations so opposite coefficients of one variable cancel."
+        },
+        "hint": {
+          "ru": "Сложи x+y=8 и x−y=2.",
+          "kk": "x+y=8 және x−y=2 теңдеулерін қос.",
+          "en": "Add x+y=8 and x−y=2."
+        },
+        "steps": [
+          {
+            "ru": "2x=10",
+            "kk": "2x=10",
+            "en": "2x=10"
+          },
+          {
+            "ru": "x=5",
+            "kk": "x=5",
+            "en": "x=5"
+          },
+          {
+            "ru": "y=8−5=3",
+            "kk": "y=8−5=3",
+            "en": "y=8−5=3"
+          }
+        ],
+        "check": {
+          "ru": "5+3=8; 5−3=2",
+          "kk": "5+3=8; 5−3=2",
+          "en": "5+3=8; 5−3=2"
+        },
+        "trap": {
+          "ru": "Проверь оба уравнения; сумма 8 сама по себе недостаточна.",
+          "kk": "Екі теңдеуді тексер; 8 қосындысы өздігінен жеткіліксіз.",
+          "en": "Check both equations; sum 8 alone is insufficient."
+        },
+        "alternative": {
+          "ru": "Вычти второе уравнение из первого: 2y=6.",
+          "kk": "Бірінші теңдеуден екіншісін азайт: 2y=6.",
+          "en": "Subtract the second from the first: 2y=6."
+        },
+        "option_rationales": {
+          "(3,5)": {
+            "ru": "3−5=−2",
+            "kk": "3−5=−2",
+            "en": "3−5=−2"
+          },
+          "(4,4)": {
+            "ru": "4−4=0",
+            "kk": "4−4=0",
+            "en": "4−4=0"
+          },
+          "(5,3)": {
+            "ru": "5+3=8, 5−3=2",
+            "kk": "5+3=8, 5−3=2",
+            "en": "5+3=8, 5−3=2"
+          },
+          "(6,2)": {
+            "ru": "6−2=4",
+            "kk": "6−2=4",
+            "en": "6−2=4"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши x+y=14, x−y=4.",
+            "kk": "x+y=14, x−y=4 жүйесін шеш.",
+            "en": "Solve x+y=14, x−y=4."
+          },
+          "answer": "(9,5)",
+          "solution": {
+            "ru": "2x=18 ⇒ x=9; y=14−9=5",
+            "kk": "2x=18 ⇒ x=9; y=14−9=5",
+            "en": "2x=18 ⇒ x=9; y=14−9=5"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Решение системы",
+            "kk": "Жүйе шешімі",
+            "en": "System solution"
+          },
+          "xMin": 0,
+          "xMax": 8,
+          "yMin": -2,
+          "yMax": 9,
+          "initialX": 5,
+          "curves": [
+            {
+              "label": "y=8−x",
+              "coefficients": [
+                0,
+                -1,
+                8
+              ]
+            },
+            {
+              "label": "y=x−2",
+              "coefficients": [
+                0,
+                1,
+                -2
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ALG-04-Q2",
@@ -6891,7 +7886,118 @@
           "kk": "(8,4)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В методе подстановки выражение для одной переменной заменяет её в другом уравнении.",
+          "kk": "Орнына қою әдісінде бір айнымалының өрнегі оны екінші теңдеуде алмастырады.",
+          "en": "Substitution replaces one variable in another equation with its expression."
+        },
+        "hint": {
+          "ru": "Замени y на 2x в x+y=12.",
+          "kk": "x+y=12 ішінде y орнына 2x қой.",
+          "en": "Replace y by 2x in x+y=12."
+        },
+        "steps": [
+          {
+            "ru": "x+2x=12",
+            "kk": "x+2x=12",
+            "en": "x+2x=12"
+          },
+          {
+            "ru": "3x=12 ⇒ x=4",
+            "kk": "3x=12 ⇒ x=4",
+            "en": "3x=12 ⇒ x=4"
+          },
+          {
+            "ru": "y=2·4=8",
+            "kk": "y=2·4=8",
+            "en": "y=2·4=8"
+          }
+        ],
+        "check": {
+          "ru": "4+8=12; 8=2·4",
+          "kk": "4+8=12; 8=2·4",
+          "en": "4+8=12; 8=2·4"
+        },
+        "trap": {
+          "ru": "Не подставляй 2x вместо x: выражено именно y.",
+          "kk": "2x-ті x орнына қойма: y өрнектелген.",
+          "en": "Do not substitute 2x for x: y is the expressed variable."
+        },
+        "alternative": {
+          "ru": "Запиши x=12−y, затем  y=2(12−y).",
+          "kk": "x=12−y деп жаз, кейін y=2(12−y).",
+          "en": "Write x=12−y, then y=2(12−y)."
+        },
+        "option_rationales": {
+          "(3,6)": {
+            "ru": "3+6=9≠12",
+            "kk": "3+6=9≠12",
+            "en": "3+6=9≠12"
+          },
+          "(4,8)": {
+            "ru": "4+8=12, 8=2·4",
+            "kk": "4+8=12, 8=2·4",
+            "en": "4+8=12, 8=2·4"
+          },
+          "(6,12)": {
+            "ru": "6+12=18≠12",
+            "kk": "6+12=18≠12",
+            "en": "6+12=18≠12"
+          },
+          "(8,4)": {
+            "ru": "4≠2·8",
+            "kk": "4≠2·8",
+            "en": "4≠2·8"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши y=3x, x+y=20.",
+            "kk": "y=3x, x+y=20 жүйесін шеш.",
+            "en": "Solve y=3x, x+y=20."
+          },
+          "answer": "(5,15)",
+          "solution": {
+            "ru": "4x=20 ⇒ x=5; y=15",
+            "kk": "4x=20 ⇒ x=5; y=15",
+            "en": "4x=20 ⇒ x=5; y=15"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Подстановка и пересечение",
+            "kk": "Орнына қою және қиылысу",
+            "en": "Substitution and intersection"
+          },
+          "xMin": 0,
+          "xMax": 8,
+          "yMin": 0,
+          "yMax": 17,
+          "initialX": 4,
+          "curves": [
+            {
+              "label": "y=2x",
+              "coefficients": [
+                0,
+                2,
+                0
+              ]
+            },
+            {
+              "label": "y=12−x",
+              "coefficients": [
+                0,
+                -1,
+                12
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ALG-04-Q3",
@@ -6942,7 +8048,88 @@
           "kk": "5"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сложение двух уравнений с коэффициентами +1 и −1 при y устраняет y и оставляет линейное уравнение для x.",
+          "kk": "y коэффициенттері +1 және −1 болатын екі теңдеуді қосу y-ті жойып, x үшін сызықтық теңдеу қалдырады.",
+          "en": "Adding equations with y coefficients +1 and −1 eliminates y, leaving a linear equation in x."
+        },
+        "hint": {
+          "ru": "Сложи левые и правые части.",
+          "kk": "Сол және оң жақтарды қос.",
+          "en": "Add both sides."
+        },
+        "steps": [
+          {
+            "ru": "(3x+y)+(x−y)=11+1",
+            "kk": "(3x+y)+(x−y)=11+1",
+            "en": "(3x+y)+(x−y)=11+1"
+          },
+          {
+            "ru": "4x=12",
+            "kk": "4x=12",
+            "en": "4x=12"
+          },
+          {
+            "ru": "x=3",
+            "kk": "x=3",
+            "en": "x=3"
+          }
+        ],
+        "check": {
+          "ru": "y=x−1=2; 3·3+2=11",
+          "kk": "y=x−1=2; 3·3+2=11",
+          "en": "y=x−1=2; 3·3+2=11"
+        },
+        "trap": {
+          "ru": "Не вычитай уравнения, если хочешь уничтожить противоположные y.",
+          "kk": "Қарама-қарсы y мүшелерін жойғың келсе, теңдеулерді азайтпа.",
+          "en": "Do not subtract when opposite y terms should cancel."
+        },
+        "alternative": {
+          "ru": "Подставь y=x−1 в первое уравнение.",
+          "kk": "Бірінші теңдеуге y=x−1 қой.",
+          "en": "Substitute y=x−1 into the first equation."
+        },
+        "option_rationales": {
+          "2": {
+            "ru": "4·2=8≠12",
+            "kk": "4·2=8≠12",
+            "en": "4·2=8≠12"
+          },
+          "3": {
+            "ru": "4·3=12",
+            "kk": "4·3=12",
+            "en": "4·3=12"
+          },
+          "4": {
+            "ru": "4·4=16≠12",
+            "kk": "4·4=16≠12",
+            "en": "4·4=16≠12"
+          },
+          "5": {
+            "ru": "4·5=20≠12",
+            "kk": "4·5=20≠12",
+            "en": "4·5=20≠12"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x из 5x+y=19 и x−y=5.",
+            "kk": "5x+y=19 және x−y=5 жүйесінен x тап.",
+            "en": "Find x from 5x+y=19 and x−y=5."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "6x=24 ⇒ x=4; y=−1; 20−1=19",
+            "kk": "6x=24 ⇒ x=4; y=−1; 20−1=19",
+            "en": "6x=24 ⇒ x=4; y=−1; 20−1=19"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-04-Q4",
@@ -6993,7 +8180,88 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Система двух линейных уравнений имеет столько решений, сколько общих точек у прямых. Параллельные различные прямые не имеют общих точек.",
+          "kk": "Екі сызықтық теңдеу жүйесінің шешім саны түзулердің ортақ нүкте санына тең. Бөлек параллель түзулердің ортақ нүктесі жоқ.",
+          "en": "A linear system has as many solutions as shared points of its lines. Distinct parallel lines have none."
+        },
+        "hint": {
+          "ru": "Приравняй 2x+1 и 2x−4.",
+          "kk": "2x+1 және 2x−4 өрнектерін теңестір.",
+          "en": "Equate 2x+1 and 2x−4."
+        },
+        "steps": [
+          {
+            "ru": "2x+1=2x−4",
+            "kk": "2x+1=2x−4",
+            "en": "2x+1=2x−4"
+          },
+          {
+            "ru": "1=−4",
+            "kk": "1=−4",
+            "en": "1=−4"
+          },
+          {
+            "ru": "∅",
+            "kk": "∅",
+            "en": "∅"
+          }
+        ],
+        "check": {
+          "ru": "Разность y равна 5 для любого x.",
+          "kk": "Кез келген x үшін y айырмасы 5.",
+          "en": "The y difference is 5 for every x."
+        },
+        "trap": {
+          "ru": "Сокращение x не означает бесконечно много решений: проверь оставшееся равенство.",
+          "kk": "x қысқаруы шексіз көп шешімді білдірмейді: қалған теңдікті тексер.",
+          "en": "Cancellation of x does not imply infinitely many solutions: check the remaining equality."
+        },
+        "alternative": {
+          "ru": "Сравни наклоны 2 и 2 и свободные члены 1 и −4.",
+          "kk": "2 және 2 көлбеуліктерін, 1 және −4 бос мүшелерін салыстыр.",
+          "en": "Compare slopes 2 and 2 and intercepts 1 and −4."
+        },
+        "option_rationales": {
+          "No solutions": {
+            "ru": "Противоречие 1=−4.",
+            "kk": "1=−4 қайшылығы.",
+            "en": "Contradiction 1=−4."
+          },
+          "Exactly one": {
+            "ru": "Прямые не пересекаются.",
+            "kk": "Түзулер қиылыспайды.",
+            "en": "The lines do not intersect."
+          },
+          "Exactly two": {
+            "ru": "Две различные прямые не имеют ровно двух общих точек.",
+            "kk": "Екі бөлек түзуде дәл екі ортақ нүкте болмайды.",
+            "en": "Two distinct lines cannot have exactly two shared points."
+          },
+          "Infinitely many": {
+            "ru": "Для бесконечности решений нужно совпадение прямых.",
+            "kk": "Шексіз шешім үшін түзулер беттесуі керек.",
+            "en": "Infinitely many solutions require coincident lines."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько решений у y=3x+2 и y=3x+2?",
+            "kk": "y=3x+2 және y=3x+2 жүйесінің неше шешімі бар?",
+            "en": "How many solutions do y=3x+2 and y=3x+2 have?"
+          },
+          "answer": "Infinitely many",
+          "solution": {
+            "ru": "Обе записи задают одну прямую: любое x даёт общее y.",
+            "kk": "Екі жазу бір түзуді береді: кез келген x ортақ y береді.",
+            "en": "Both equations define the same line: every x gives a shared y."
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-04-Q5",
@@ -7044,7 +8312,88 @@
           "kk": "7"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для задач о двух типах билетов составляют уравнения количества и выручки, затем решают систему.",
+          "kk": "Екі билет түрі туралы есепте сан мен түсім теңдеулерін құрып, жүйені шешеді.",
+          "en": "For two ticket types, write count and revenue equations, then solve the system."
+        },
+        "hint": {
+          "ru": "Обозначь взрослые билеты a, детские c; составь два равенства.",
+          "kk": "Ересек билеттерді a, балалар билеттерін c деп белгілеп, екі теңдік құр.",
+          "en": "Let a be adult tickets and c child tickets; write two equalities."
+        },
+        "steps": [
+          {
+            "ru": "a+c=13, 8a+5c=83",
+            "kk": "a+c=13, 8a+5c=83",
+            "en": "a+c=13, 8a+5c=83"
+          },
+          {
+            "ru": "c=13−a ⇒ 8a+5(13−a)=83",
+            "kk": "c=13−a ⇒ 8a+5(13−a)=83",
+            "en": "c=13−a ⇒ 8a+5(13−a)=83"
+          },
+          {
+            "ru": "3a=18 ⇒ a=6",
+            "kk": "3a=18 ⇒ a=6",
+            "en": "3a=18 ⇒ a=6"
+          }
+        ],
+        "check": {
+          "ru": "c=7; 6+7=13; 8·6+5·7=83",
+          "kk": "c=7; 6+7=13; 8·6+5·7=83",
+          "en": "c=7; 6+7=13; 8·6+5·7=83"
+        },
+        "trap": {
+          "ru": "Не перепутай количество взрослых с количеством детских билетов.",
+          "kk": "Ересек билет санын бала билеті санымен шатастырма.",
+          "en": "Do not confuse adult and child counts."
+        },
+        "alternative": {
+          "ru": "Если все 13 билетов детские, выручка 65. Каждый взрослый добавляет 3: (83−65)/3=6.",
+          "kk": "13 билет түгел бала билеті болса, түсім 65. Әр ересек билет 3 қосады: (83−65)/3=6.",
+          "en": "If all 13 were child tickets, revenue is 65; each adult adds 3: (83−65)/3=6."
+        },
+        "option_rationales": {
+          "4": {
+            "ru": "8·4+5·9=77",
+            "kk": "8·4+5·9=77",
+            "en": "8·4+5·9=77"
+          },
+          "5": {
+            "ru": "8·5+5·8=80",
+            "kk": "8·5+5·8=80",
+            "en": "8·5+5·8=80"
+          },
+          "6": {
+            "ru": "8·6+5·7=83",
+            "kk": "8·6+5·7=83",
+            "en": "8·6+5·7=83"
+          },
+          "7": {
+            "ru": "8·7+5·6=86",
+            "kk": "8·7+5·6=86",
+            "en": "8·7+5·6=86"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "10 билетов по $9 и $4 дали $65. Сколько билетов по $9?",
+            "kk": "$9 және $4 бағалы 10 билеттен $65 түсті. $9 билеті нешеу?",
+            "en": "Ten tickets at $9 and $4 total $65. How many $9 tickets?"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "9a+4(10−a)=65 ⇒ 5a=25 ⇒ a=5",
+            "kk": "9a+4(10−a)=65 ⇒ 5a=25 ⇒ a=5",
+            "en": "9a+4(10−a)=65 ⇒ 5a=25 ⇒ a=5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-05-Q1",
@@ -7095,7 +8444,88 @@
           "kk": "x > 9"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При сложении или вычитании одного числа и делении на положительное число знак неравенства сохраняется.",
+          "kk": "Бір санды қосу не азайту және оң санға бөлу кезінде теңсіздік таңбасы сақталады.",
+          "en": "Adding or subtracting the same number and dividing by a positive number preserves the inequality direction."
+        },
+        "hint": {
+          "ru": "Вычти 2, затем раздели на положительное 3.",
+          "kk": "2-ні азайтып, кейін оң 3-ке бөл.",
+          "en": "Subtract 2, then divide by positive 3."
+        },
+        "steps": [
+          {
+            "ru": "3x+2<11",
+            "kk": "3x+2<11",
+            "en": "3x+2<11"
+          },
+          {
+            "ru": "3x<9",
+            "kk": "3x<9",
+            "en": "3x<9"
+          },
+          {
+            "ru": "x<3",
+            "kk": "x<3",
+            "en": "x<3"
+          }
+        ],
+        "check": {
+          "ru": "x=2: 8<11; x=3: 11<11 ложно.",
+          "kk": "x=2: 8<11; x=3: 11<11 жалған.",
+          "en": "x=2: 8<11; x=3: 11<11 is false."
+        },
+        "trap": {
+          "ru": "Не меняй знак при делении на положительное число; граница не включается.",
+          "kk": "Оң санға бөлгенде таңбаны өзгертпе; шекара кірмейді.",
+          "en": "Do not reverse the sign for positive division; the boundary is excluded."
+        },
+        "alternative": {
+          "ru": "На прямой отметь пустую точку 3 и закрась слева.",
+          "kk": "Түзуде 3 нүктесін ашық белгілеп, сол жағын боя.",
+          "en": "Mark an open endpoint at 3 and shade left."
+        },
+        "option_rationales": {
+          "x < 3": {
+            "ru": "x<3 после деления на 3.",
+            "kk": "3-ке бөлгеннен кейін x<3.",
+            "en": "x<3 after division by 3."
+          },
+          "x > 3": {
+            "ru": "x=4: 14≮11",
+            "kk": "x=4: 14≮11",
+            "en": "x=4: 14≮11"
+          },
+          "x < 9": {
+            "ru": "x=4<9, но 14≮11.",
+            "kk": "x=4<9, бірақ 14≮11.",
+            "en": "x=4<9 but 14≮11."
+          },
+          "x > 9": {
+            "ru": "x=10: 32≮11",
+            "kk": "x=10: 32≮11",
+            "en": "x=10: 32≮11"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 4x−3<17.",
+            "kk": "4x−3<17 теңсіздігін шеш.",
+            "en": "Solve 4x−3<17."
+          },
+          "answer": "x<5",
+          "solution": {
+            "ru": "4x<20 ⇒ x<5",
+            "kk": "4x<20 ⇒ x<5",
+            "en": "4x<20 ⇒ x<5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-05-Q2",
@@ -7146,7 +8576,88 @@
           "kk": "x ≤ 4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При делении или умножении обеих частей неравенства на отрицательное число направление знака меняется.",
+          "kk": "Теңсіздіктің екі жағын теріс санға бөлгенде не көбейткенде таңба бағыты өзгереді.",
+          "en": "Dividing or multiplying both sides of an inequality by a negative number reverses the direction."
+        },
+        "hint": {
+          "ru": "Раздели обе части на −2 и переверни знак ≥.",
+          "kk": "Екі жақты −2-ге бөліп, ≥ таңбасын кері айналдыр.",
+          "en": "Divide both sides by −2 and reverse ≥."
+        },
+        "steps": [
+          {
+            "ru": "−2x≥8",
+            "kk": "−2x≥8",
+            "en": "−2x≥8"
+          },
+          {
+            "ru": "x≤8/(−2)",
+            "kk": "x≤8/(−2)",
+            "en": "x≤8/(−2)"
+          },
+          {
+            "ru": "x≤−4",
+            "kk": "x≤−4",
+            "en": "x≤−4"
+          }
+        ],
+        "check": {
+          "ru": "x=−5: 10≥8; x=−4: 8≥8; x=0: 0≱8",
+          "kk": "x=−5: 10≥8; x=−4: 8≥8; x=0: 0≱8",
+          "en": "x=−5: 10≥8; x=−4: 8≥8; x=0: 0≱8"
+        },
+        "trap": {
+          "ru": "Знак обязательно меняется; равенство остаётся допустимым.",
+          "kk": "Таңба міндетті түрде өзгереді; теңдік рұқсат болып қалады.",
+          "en": "The direction must reverse; equality remains allowed."
+        },
+        "alternative": {
+          "ru": "Добавь 2x к обеим частям: 0≥8+2x ⇒ −8≥2x ⇒ −4≥x.",
+          "kk": "Екі жаққа 2x қос: 0≥8+2x ⇒ −8≥2x ⇒ −4≥x.",
+          "en": "Add 2x to both sides: 0≥8+2x ⇒ −8≥2x ⇒ −4≥x."
+        },
+        "option_rationales": {
+          "x ≥ −4": {
+            "ru": "x=0≥−4, но 0≱8.",
+            "kk": "x=0≥−4, бірақ 0≱8.",
+            "en": "x=0≥−4 but 0≱8."
+          },
+          "x ≤ −4": {
+            "ru": "x≤−4",
+            "kk": "x≤−4",
+            "en": "x≤−4"
+          },
+          "x ≥ 4": {
+            "ru": "x=4: −8≱8",
+            "kk": "x=4: −8≱8",
+            "en": "x=4: −8≱8"
+          },
+          "x ≤ 4": {
+            "ru": "x=0≤4, но 0≱8.",
+            "kk": "x=0≤4, бірақ 0≱8.",
+            "en": "x=0≤4 but 0≱8."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши −3x>12.",
+            "kk": "−3x>12 теңсіздігін шеш.",
+            "en": "Solve −3x>12."
+          },
+          "answer": "x<−4",
+          "solution": {
+            "ru": "12/(−3)=−4; > меняется на <.",
+            "kk": "12/(−3)=−4; > таңбасы <-ға өзгереді.",
+            "en": "12/(−3)=−4; > reverses to <."
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-05-Q3",
@@ -7197,7 +8708,88 @@
           "kk": "(−∞, 2]"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Круглая скобка интервала исключает конечную границу, квадратная включает. Бесконечность всегда обозначается круглой скобкой.",
+          "kk": "Аралықтың дөңгелек жақшасы шекті шекараны алып тастайды, тік жақша қамтиды. Шексіздік әрдайым дөңгелек жақшамен жазылады.",
+          "en": "A parenthesis excludes a finite endpoint; a bracket includes it. Infinity always uses a parenthesis."
+        },
+        "hint": {
+          "ru": "У x>2 правая часть прямой, но сама точка 2 исключена.",
+          "kk": "x>2 үшін түзудің оң жағы алынады, 2 нүктесінің өзі кірмейді.",
+          "en": "x>2 selects the right side, excluding 2."
+        },
+        "steps": [
+          {
+            "ru": "x>2",
+            "kk": "x>2",
+            "en": "x>2"
+          },
+          {
+            "ru": "2 исключено из решения",
+            "kk": "2 шешімге кірмейді",
+            "en": "2 is excluded from the solution"
+          },
+          {
+            "ru": "(2,∞)",
+            "kk": "(2,∞)",
+            "en": "(2,∞)"
+          }
+        ],
+        "check": {
+          "ru": "3∈(2,∞), 2∉(2,∞)",
+          "kk": "3∈(2,∞), 2∉(2,∞)",
+          "en": "3∈(2,∞), 2∉(2,∞)"
+        },
+        "trap": {
+          "ru": "Не используй квадратную скобку при строгом >.",
+          "kk": "Қатаң > кезінде тік жақша қолданба.",
+          "en": "Do not use a bracket for strict >."
+        },
+        "alternative": {
+          "ru": "Нарисуй пустую точку 2 и стрелку вправо.",
+          "kk": "2-де ашық нүкте және оңға көрсеткі сыз.",
+          "en": "Draw an open point at 2 and an arrow to the right."
+        },
+        "option_rationales": {
+          "[2, ∞)": {
+            "ru": "[2,∞) включает 2.",
+            "kk": "[2,∞) 2-ні қамтиды.",
+            "en": "[2,∞) includes 2."
+          },
+          "(−∞, 2)": {
+            "ru": "(−∞,2) идёт влево.",
+            "kk": "(−∞,2) солға бағытталған.",
+            "en": "(−∞,2) extends left."
+          },
+          "(2, ∞)": {
+            "ru": "(2,∞) исключает 2 и идёт вправо.",
+            "kk": "(2,∞) 2-ні қамтымай, оңға бағытталады.",
+            "en": "(2,∞) excludes 2 and extends right."
+          },
+          "(−∞, 2]": {
+            "ru": "(−∞,2] включает 2 и идёт влево.",
+            "kk": "(−∞,2] 2-ні қамтып, солға бағытталады.",
+            "en": "(−∞,2] includes 2 and extends left."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Запиши интервал для x≤−3.",
+            "kk": "x≤−3 үшін аралықты жаз.",
+            "en": "Write the interval for x≤−3."
+          },
+          "answer": "(−∞,−3]",
+          "solution": {
+            "ru": "Граница −3 включена, направление влево.",
+            "kk": "−3 шекарасы кіреді, бағыты солға.",
+            "en": "Endpoint −3 included; extends left."
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-05-Q4",
@@ -7248,7 +8840,88 @@
           "kk": "x > −2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейное неравенство решают изоляцией x, учитывая смену знака при делении на отрицательный коэффициент.",
+          "kk": "Сызықтық теңсіздікті x-ті оқшаулау арқылы, теріс коэффициентке бөлгенде таңба ауысуын ескеріп шешеді.",
+          "en": "Solve a linear inequality by isolating x and reversing the direction when dividing by a negative coefficient."
+        },
+        "hint": {
+          "ru": "Вычти 5, затем раздели на −3 с переворотом знака.",
+          "kk": "5-ті азайтып, кейін −3-ке бөліп таңбаны аудар.",
+          "en": "Subtract 5, then divide by −3 and reverse the sign."
+        },
+        "steps": [
+          {
+            "ru": "5−3x<−1",
+            "kk": "5−3x<−1",
+            "en": "5−3x<−1"
+          },
+          {
+            "ru": "−3x<−6",
+            "kk": "−3x<−6",
+            "en": "−3x<−6"
+          },
+          {
+            "ru": "x>2",
+            "kk": "x>2",
+            "en": "x>2"
+          }
+        ],
+        "check": {
+          "ru": "x=3: 5−9=−4<−1; x=2: −1≮−1",
+          "kk": "x=3: 5−9=−4<−1; x=2: −1≮−1",
+          "en": "x=3: 5−9=−4<−1; x=2: −1≮−1"
+        },
+        "trap": {
+          "ru": "После деления на −3 знак < становится >.",
+          "kk": "−3-ке бөлгеннен кейін < таңбасы > болады.",
+          "en": "After division by −3, < becomes >."
+        },
+        "alternative": {
+          "ru": "Перенеси 3x вправо и −1 влево: 6<3x ⇒ 2<x.",
+          "kk": "3x-ті оңға, −1-ді солға өткіз: 6<3x ⇒ 2<x.",
+          "en": "Move 3x right and −1 left: 6<3x ⇒ 2<x."
+        },
+        "option_rationales": {
+          "x < 2": {
+            "ru": "x=0<2, но 5≮−1.",
+            "kk": "x=0<2, бірақ 5≮−1.",
+            "en": "x=0<2 but 5≮−1."
+          },
+          "x > 2": {
+            "ru": "x>2",
+            "kk": "x>2",
+            "en": "x>2"
+          },
+          "x < −2": {
+            "ru": "x=−3: 14≮−1",
+            "kk": "x=−3: 14≮−1",
+            "en": "x=−3: 14≮−1"
+          },
+          "x > −2": {
+            "ru": "x=0>−2, но 5≮−1.",
+            "kk": "x=0>−2, бірақ 5≮−1.",
+            "en": "x=0>−2 but 5≮−1."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 7−2x<−3.",
+            "kk": "7−2x<−3 теңсіздігін шеш.",
+            "en": "Solve 7−2x<−3."
+          },
+          "answer": "x>5",
+          "solution": {
+            "ru": "−2x<−10 ⇒ x>5",
+            "kk": "−2x<−10 ⇒ x>5",
+            "en": "−2x<−10 ⇒ x>5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ALG-05-Q5",
@@ -7299,7 +8972,88 @@
           "kk": "9"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Слова «не более» задают ≤. Для количества предметов дополнительно требуется неотрицательное целое число.",
+          "kk": "«Аспайды» сөзі ≤ белгісін береді. Зат саны үшін қосымша теріс емес бүтін сан қажет.",
+          "en": "At most means ≤; item count must also be a nonnegative integer."
+        },
+        "hint": {
+          "ru": "Вычти фиксированные $15 из бюджета, затем раздели остаток на 6.",
+          "kk": "Бюджеттен тұрақты $15-ті азайтып, қалдықты 6-ға бөл.",
+          "en": "Subtract the fixed $15 from the budget and divide the remainder by 6."
+        },
+        "steps": [
+          {
+            "ru": "15+6n≤57",
+            "kk": "15+6n≤57",
+            "en": "15+6n≤57"
+          },
+          {
+            "ru": "6n≤42",
+            "kk": "6n≤42",
+            "en": "6n≤42"
+          },
+          {
+            "ru": "n≤7, n∈ℤ, n≥0",
+            "kk": "n≤7, n∈ℤ, n≥0",
+            "en": "n≤7, n∈ℤ, n≥0"
+          }
+        ],
+        "check": {
+          "ru": "n=7: 15+42=57; n=8: 15+48=63>57",
+          "kk": "n=7: 15+42=57; n=8: 15+48=63>57",
+          "en": "n=7: 15+42=57; n=8: 15+48=63>57"
+        },
+        "trap": {
+          "ru": "Нужен максимум, а не просто любое допустимое число.",
+          "kk": "Кез келген жарамды сан емес, ең үлкені қажет.",
+          "en": "Find the maximum, not just any feasible count."
+        },
+        "alternative": {
+          "ru": "Доступно $42 на билеты, то есть ровно семь групп по $6.",
+          "kk": "Билетке $42 бар, яғни $6-дан дәл жеті топ.",
+          "en": "$42 is available for tickets, exactly seven groups of $6."
+        },
+        "option_rationales": {
+          "6": {
+            "ru": "6 допустимо, но не максимум.",
+            "kk": "6 жарамды, бірақ ең үлкені емес.",
+            "en": "6 is feasible but not maximal."
+          },
+          "7": {
+            "ru": "15+6·7=57",
+            "kk": "15+6·7=57",
+            "en": "15+6·7=57"
+          },
+          "8": {
+            "ru": "15+6·8=63>57",
+            "kk": "15+6·8=63>57",
+            "en": "15+6·8=63>57"
+          },
+          "9": {
+            "ru": "15+6·9=69>57",
+            "kk": "15+6·9=69>57",
+            "en": "15+6·9=69>57"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Взнос $9, билет $5, бюджет $43. Сколько билетов максимум?",
+            "kk": "Төлем $9, билет $5, бюджет $43. Ең көп неше билет?",
+            "en": "A $9 fee, $5 per ticket, $43 budget. Maximum tickets?"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "(43−9)/5=6.8; 6 билетов стоят 39, 7 стоят 44.",
+            "kk": "(43−9)/5=6.8; 6 билет 39, 7 билет 44 тұрады.",
+            "en": "(43−9)/5=6.8; six cost 39, seven cost 44."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-01-Q1",
