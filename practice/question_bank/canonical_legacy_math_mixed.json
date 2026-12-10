@@ -4953,7 +4953,83 @@
         "ru": "В кружке отношение мальчиков к девочкам 3:5, всего 40 учеников. Сколько мальчиков?",
         "kk": "Үйірмеде ұлдар мен қыздар қатынасы 3:5, барлығы 40 оқушы. Ұлдар нешеу?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Part-to-part ratios must be converted to part-to-whole fractions.",
+          "ru": "Отношение частей преобразуется в долю целого.",
+          "kk": "Бөліктер қатынасы бүтіннің үлесіне айналады."
+        },
+        "hint": {
+          "en": "Count the total ratio units.",
+          "ru": "Посчитай общее число долей.",
+          "kk": "Үлестердің жалпы санын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Count the total ratio units.",
+            "ru": "Посчитай общее число долей.",
+            "kk": "Үлестердің жалпы санын тап."
+          },
+          {
+            "en": "Divide the total by that count.",
+            "ru": "Раздели общее число на число долей.",
+            "kk": "Жалпы санды үлестер санына бөл."
+          },
+          {
+            "en": "Multiply one unit by the boys' share.",
+            "ru": "Умножь одну долю на число долей мальчиков.",
+            "kk": "Бір үлесті ұлдардың үлестер санына көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "3+5=8",
+            "ru": "3+5=8",
+            "kk": "3+5=8"
+          },
+          {
+            "en": "40/8=5",
+            "ru": "40/8=5",
+            "kk": "40/8=5"
+          },
+          {
+            "en": "3·5=15",
+            "ru": "3·5=15",
+            "kk": "3·5=15"
+          }
+        ],
+        "check": {
+          "en": "15+25=40; 15:25=3:5",
+          "ru": "15+25=40; 15:25=3:5",
+          "kk": "15+25=40; 15:25=3:5"
+        },
+        "trap": {
+          "en": "3/5 compares boys to girls, not to the whole club.",
+          "ru": "3/5 сравнивает мальчиков с девочками, а не со всеми.",
+          "kk": "3/5 ұлдарды барлық оқушымен емес, қыздармен салыстырады."
+        },
+        "alternative": {
+          "en": "40·3/(3+5)=15",
+          "ru": "40·3/(3+5)=15",
+          "kk": "40·3/(3+5)=15"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Red to blue beads are 2:7; total 54. How many red?",
+            "ru": "Красные и синие бусины 2:7; всего 54. Сколько красных?",
+            "kk": "Қызыл және көк моншақтар қатынасы 2:7; барлығы 54. Қызылдары нешеу?"
+          },
+          "answer": "12",
+          "solution": {
+            "en": "54·2/9=12",
+            "ru": "54·2/9=12",
+            "kk": "54·2/9=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-02",
@@ -4976,7 +5052,83 @@
         "ru": "Автомобиль проезжает 180 миль за 3 часа с постоянной скоростью. Найдите скорость в милях в час.",
         "kk": "Автокөлік тұрақты жылдамдықпен 3 сағатта 180 миль жүреді. Жылдамдығын миль/сағ-пен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Speed is distance per unit time.",
+          "ru": "Скорость — путь за единицу времени.",
+          "kk": "Жылдамдық — уақыт бірлігіндегі жол."
+        },
+        "hint": {
+          "en": "Identify distance and time.",
+          "ru": "Определи путь и время.",
+          "kk": "Жол мен уақытты анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify distance and time.",
+            "ru": "Определи путь и время.",
+            "kk": "Жол мен уақытты анықта."
+          },
+          {
+            "en": "Find the distance in one hour by division.",
+            "ru": "Делением найди путь за час.",
+            "kk": "Бөлу арқылы бір сағаттағы жолды тап."
+          },
+          {
+            "en": "Keep miles per hour as the unit.",
+            "ru": "Сохрани единицу миль/час.",
+            "kk": "Миль/сағ бірлігін сақта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "d=180 mi",
+            "ru": "d=180 mi",
+            "kk": "d=180 mi"
+          },
+          {
+            "en": "t=3 h",
+            "ru": "t=3 h",
+            "kk": "t=3 h"
+          },
+          {
+            "en": "v=180/3=60 mi/h",
+            "ru": "v=180/3=60 mi/h",
+            "kk": "v=180/3=60 mi/h"
+          }
+        ],
+        "check": {
+          "en": "60·3=180",
+          "ru": "60·3=180",
+          "kk": "60·3=180"
+        },
+        "trap": {
+          "en": "Multiplication gives the wrong units.",
+          "ru": "Умножение даёт неверные единицы.",
+          "kk": "Көбейту қате бірлік береді."
+        },
+        "alternative": {
+          "en": "180/3=v/1",
+          "ru": "180/3=v/1",
+          "kk": "180/3=v/1"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A train travels 210 miles in 3.5 hours. Find mph.",
+            "ru": "Поезд проезжает 210 миль за 3,5 часа. Найди скорость в милях в час.",
+            "kk": "Пойыз 3,5 сағатта 210 миль жүреді. Жылдамдығын миль/сағ-пен тап."
+          },
+          "answer": "60",
+          "solution": {
+            "en": "210/3.5=60",
+            "ru": "210/3.5=60",
+            "kk": "210/3.5=60"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-03",
@@ -4999,7 +5151,83 @@
         "ru": "Сколько минут в 2,5 часа?",
         "kk": "2,5 сағатта неше минут бар?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "One hour contains 60 minutes.",
+          "ru": "В одном часе 60 минут.",
+          "kk": "Бір сағатта 60 минут бар."
+        },
+        "hint": {
+          "en": "The target unit is smaller.",
+          "ru": "Целевая единица меньше.",
+          "kk": "Қажетті бірлік кішірек."
+        },
+        "progressive_hints": [
+          {
+            "en": "The target unit is smaller.",
+            "ru": "Целевая единица меньше.",
+            "kk": "Қажетті бірлік кішірек."
+          },
+          {
+            "en": "Choose a factor that cancels hours.",
+            "ru": "Выбери коэффициент, сокращающий часы.",
+            "kk": "Сағатты қысқартатын коэффициентті таңда."
+          },
+          {
+            "en": "Multiply by the number of minutes per hour.",
+            "ru": "Умножь на число минут в часе.",
+            "kk": "Бір сағаттағы минут санына көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "1 h=60 min",
+            "ru": "1 h=60 min",
+            "kk": "1 h=60 min"
+          },
+          {
+            "en": "2.5 h·60 min/h",
+            "ru": "2.5 h·60 min/h",
+            "kk": "2.5 h·60 min/h"
+          },
+          {
+            "en": "2.5·60=150 min",
+            "ru": "2.5·60=150 min",
+            "kk": "2.5·60=150 min"
+          }
+        ],
+        "check": {
+          "en": "150/60=2.5",
+          "ru": "150/60=2.5",
+          "kk": "150/60=2.5"
+        },
+        "trap": {
+          "en": "2.5 h is not 2 h 50 min.",
+          "ru": "2,5 часа — не 2 часа 50 минут.",
+          "kk": "2,5 сағат 2 сағат 50 минут емес."
+        },
+        "alternative": {
+          "en": "2·60+0.5·60=150",
+          "ru": "2·60+0.5·60=150",
+          "kk": "2·60+0.5·60=150"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How many minutes are in 1.75 hours?",
+            "ru": "Сколько минут в 1,75 часа?",
+            "kk": "1,75 сағатта неше минут бар?"
+          },
+          "answer": "105",
+          "solution": {
+            "en": "1.75·60=105",
+            "ru": "1.75·60=105",
+            "kk": "1.75·60=105"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-04",
@@ -5022,7 +5250,83 @@
         "ru": "Товар стоит $80. Цена увеличивается на 15%. Найдите новую цену в долларах.",
         "kk": "Тауар $80 тұрады. Бағасы 15%-ға өседі. Жаңа бағасын доллармен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Percentage growth adds a fraction of the initial amount.",
+          "ru": "Процентный рост добавляет долю исходной суммы.",
+          "kk": "Пайыздық өсім бастапқы соманың үлесін қосады."
+        },
+        "hint": {
+          "en": "Identify the original price.",
+          "ru": "Определи исходную цену.",
+          "kk": "Бастапқы бағаны анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the original price.",
+            "ru": "Определи исходную цену.",
+            "kk": "Бастапқы бағаны анықта."
+          },
+          {
+            "en": "Convert the percentage to a decimal.",
+            "ru": "Переведи процент в десятичную дробь.",
+            "kk": "Пайызды ондық бөлшекке айналдыр."
+          },
+          {
+            "en": "Add the calculated increase to the original amount.",
+            "ru": "Прибавь вычисленный прирост к исходной сумме.",
+            "kk": "Есептелген өсімді бастапқы сомаға қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "15/100=0.15",
+            "ru": "15/100=0.15",
+            "kk": "15/100=0.15"
+          },
+          {
+            "en": "80·0.15=12",
+            "ru": "80·0.15=12",
+            "kk": "80·0.15=12"
+          },
+          {
+            "en": "80+12=92",
+            "ru": "80+12=92",
+            "kk": "80+12=92"
+          }
+        ],
+        "check": {
+          "en": "(92−80)/80=0.15",
+          "ru": "(92−80)/80=0.15",
+          "kk": "(92−80)/80=0.15"
+        },
+        "trap": {
+          "en": "15% is not a fixed $15 increase.",
+          "ru": "15% — не фиксированные $15.",
+          "kk": "15% тұрақты $15 өсім емес."
+        },
+        "alternative": {
+          "en": "80·1.15=92",
+          "ru": "80·1.15=92",
+          "kk": "80·1.15=92"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A $140 item increases by 10%. Find the new price.",
+            "ru": "Товар за $140 дорожает на 10%. Найди новую цену.",
+            "kk": "$140 тұратын тауар 10%-ға қымбаттайды. Жаңа бағаны тап."
+          },
+          "answer": "154",
+          "solution": {
+            "en": "140·1.10=154",
+            "ru": "140·1.10=154",
+            "kk": "140·1.10=154"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-05",
@@ -5045,7 +5349,83 @@
         "ru": "После повышения цены на 20% она составила $120. Какова исходная цена?",
         "kk": "Баға 20%-ға өскеннен кейін $120 болды. Бастапқы баға қандай?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Reverse growth requires division by the multiplier.",
+          "ru": "Обратный расчёт требует деления на коэффициент роста.",
+          "kk": "Кері есеп өсу коэффициентіне бөлуді қажет етеді."
+        },
+        "hint": {
+          "en": "Let p be the price before growth.",
+          "ru": "Пусть p — цена до роста.",
+          "kk": "p өсімге дейінгі баға болсын."
+        },
+        "progressive_hints": [
+          {
+            "en": "Let p be the price before growth.",
+            "ru": "Пусть p — цена до роста.",
+            "kk": "p өсімге дейінгі баға болсын."
+          },
+          {
+            "en": "Express the final price as a multiple of p.",
+            "ru": "Вырази итоговую цену через p.",
+            "kk": "Соңғы бағаны p арқылы өрнекте."
+          },
+          {
+            "en": "Divide by the coefficient to isolate p.",
+            "ru": "Раздели на коэффициент, чтобы выразить p.",
+            "kk": "p-ны табу үшін коэффициентке бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "p+0.2p=120",
+            "ru": "p+0.2p=120",
+            "kk": "p+0.2p=120"
+          },
+          {
+            "en": "1.2p=120",
+            "ru": "1.2p=120",
+            "kk": "1.2p=120"
+          },
+          {
+            "en": "p=100",
+            "ru": "p=100",
+            "kk": "p=100"
+          }
+        ],
+        "check": {
+          "en": "100·1.2=120",
+          "ru": "100·1.2=120",
+          "kk": "100·1.2=120"
+        },
+        "trap": {
+          "en": "Subtracting 20% of the final price uses the wrong base.",
+          "ru": "Вычитание 20% конечной цены использует неверную базу.",
+          "kk": "Соңғы бағаның 20%-ын азайту қате бастапқы шаманы қолданады."
+        },
+        "alternative": {
+          "en": "120/120·100=100",
+          "ru": "120/120·100=100",
+          "kk": "120/120·100=100"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "After a 25% increase a price is $150. Find the original price.",
+            "ru": "После роста на 25% цена $150. Найди исходную цену.",
+            "kk": "25% өсімнен кейін баға $150. Бастапқы бағаны тап."
+          },
+          "answer": "120",
+          "solution": {
+            "en": "150/1.25=120",
+            "ru": "150/1.25=120",
+            "kk": "150/1.25=120"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-06",
@@ -5068,7 +5448,83 @@
         "ru": "Величина выросла с 50 до 65. На сколько процентов она увеличилась?",
         "kk": "Шама 50-ден 65-ке өсті. Неше пайызға артты?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Relative increase is the absolute change divided by the starting value.",
+          "ru": "Относительный рост — изменение, делённое на исходную величину.",
+          "kk": "Салыстырмалы өсім — өзгерістің бастапқы шамаға қатынасы."
+        },
+        "hint": {
+          "en": "Find the difference between the values.",
+          "ru": "Найди разность значений.",
+          "kk": "Мәндердің айырмасын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the difference between the values.",
+            "ru": "Найди разность значений.",
+            "kk": "Мәндердің айырмасын тап."
+          },
+          {
+            "en": "Use the starting value as denominator.",
+            "ru": "В знаменатель поставь исходное значение.",
+            "kk": "Бөлімге бастапқы мәнді қой."
+          },
+          {
+            "en": "Convert the ratio to percent.",
+            "ru": "Переведи отношение в проценты.",
+            "kk": "Қатынасты пайызға айналдыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "65−50=15",
+            "ru": "65−50=15",
+            "kk": "65−50=15"
+          },
+          {
+            "en": "15/50=0.30",
+            "ru": "15/50=0.30",
+            "kk": "15/50=0.30"
+          },
+          {
+            "en": "0.30·100%=30%",
+            "ru": "0.30·100%=30%",
+            "kk": "0.30·100%=30%"
+          }
+        ],
+        "check": {
+          "en": "50·1.30=65",
+          "ru": "50·1.30=65",
+          "kk": "50·1.30=65"
+        },
+        "trap": {
+          "en": "Dividing by the final value answers a different question.",
+          "ru": "Деление на конечную величину отвечает на другой вопрос.",
+          "kk": "Соңғы мәнге бөлу басқа сұраққа жауап береді."
+        },
+        "alternative": {
+          "en": "(65/50−1)·100%=30%",
+          "ru": "(65/50−1)·100%=30%",
+          "kk": "(65/50−1)·100%=30%"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A value rises from 80 to 100. Enter percent increase without the % sign.",
+            "ru": "Величина выросла с 80 до 100. Введи процент роста без знака %.",
+            "kk": "Шама 80-нен 100-ге өсті. Өсу пайызын % белгісінсіз енгіз."
+          },
+          "answer": "25",
+          "solution": {
+            "en": "(100−80)/80·100=25",
+            "ru": "(100−80)/80·100=25",
+            "kk": "(100−80)/80·100=25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-07",
@@ -5091,7 +5547,83 @@
         "ru": "Найдите среднее арифметическое 4,7,9,10.",
         "kk": "4,7,9,10 сандарының арифметикалық ортасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The mean is the sum divided by the number of observations.",
+          "ru": "Среднее — сумма, делённая на количество наблюдений.",
+          "kk": "Орта — қосындының бақылау санына қатынасы."
+        },
+        "hint": {
+          "en": "Count all values.",
+          "ru": "Посчитай все значения.",
+          "kk": "Барлық мәндерді сана."
+        },
+        "progressive_hints": [
+          {
+            "en": "Count all values.",
+            "ru": "Посчитай все значения.",
+            "kk": "Барлық мәндерді сана."
+          },
+          {
+            "en": "Add every value.",
+            "ru": "Сложи все значения.",
+            "kk": "Барлық мәндерді қос."
+          },
+          {
+            "en": "Divide the total by the count.",
+            "ru": "Раздели сумму на количество.",
+            "kk": "Қосындыны санына бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "n=4",
+            "ru": "n=4",
+            "kk": "n=4"
+          },
+          {
+            "en": "4+7+9+10=30",
+            "ru": "4+7+9+10=30",
+            "kk": "4+7+9+10=30"
+          },
+          {
+            "en": "30/4=7.5",
+            "ru": "30/4=7.5",
+            "kk": "30/4=7.5"
+          }
+        ],
+        "check": {
+          "en": "4·7.5=30",
+          "ru": "4·7.5=30",
+          "kk": "4·7.5=30"
+        },
+        "trap": {
+          "en": "The mean need not occur in the data.",
+          "ru": "Среднее не обязано входить в набор.",
+          "kk": "Орта мән жиында міндетті түрде болмайды."
+        },
+        "alternative": {
+          "en": "8+(−4−1+1+2)/4=7.5",
+          "ru": "8+(−4−1+1+2)/4=7.5",
+          "kk": "8+(−4−1+1+2)/4=7.5"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the mean of 6,8,11,15.",
+            "ru": "Найди среднее 6,8,11,15.",
+            "kk": "6,8,11,15 сандарының ортасын тап."
+          },
+          "answer": "10",
+          "solution": {
+            "en": "(6+8+11+15)/4=10",
+            "ru": "(6+8+11+15)/4=10",
+            "kk": "(6+8+11+15)/4=10"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-08",
@@ -5114,7 +5646,83 @@
         "ru": "Среднее пяти чисел 12. Сумма четырёх из них 50. Найдите пятое.",
         "kk": "Бес санның ортасы 12. Төртеуінің қосындысы 50. Бесіншісін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Mean times count recovers the total.",
+          "ru": "Среднее, умноженное на количество, даёт сумму.",
+          "kk": "Орта мен санның көбейтіндісі қосындыны береді."
+        },
+        "hint": {
+          "en": "Recover the total from the given mean.",
+          "ru": "Восстанови сумму по среднему.",
+          "kk": "Орта арқылы қосындыны тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Recover the total from the given mean.",
+            "ru": "Восстанови сумму по среднему.",
+            "kk": "Орта арқылы қосындыны тап."
+          },
+          {
+            "en": "Express total as known sum plus an unknown.",
+            "ru": "Запиши сумму как известную часть плюс неизвестное.",
+            "kk": "Қосындыны белгілі бөлік пен белгісіздің қосындысы түрінде жаз."
+          },
+          {
+            "en": "Subtract the known sum from the required total.",
+            "ru": "Вычти известную сумму из требуемой.",
+            "kk": "Қажетті қосындыдан белгілі қосындыны азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "5·12=60",
+            "ru": "5·12=60",
+            "kk": "5·12=60"
+          },
+          {
+            "en": "50+x=60",
+            "ru": "50+x=60",
+            "kk": "50+x=60"
+          },
+          {
+            "en": "x=10",
+            "ru": "x=10",
+            "kk": "x=10"
+          }
+        ],
+        "check": {
+          "en": "(50+10)/5=12",
+          "ru": "(50+10)/5=12",
+          "kk": "(50+10)/5=12"
+        },
+        "trap": {
+          "en": "Do not subtract the known sum from the mean itself.",
+          "ru": "Не вычитай известную сумму из самого среднего.",
+          "kk": "Белгілі қосындыны ортаның өзінен азайтпа."
+        },
+        "alternative": {
+          "en": "(50+x)/5=12 ⇒ x=10",
+          "ru": "(50+x)/5=12 ⇒ x=10",
+          "kk": "(50+x)/5=12 ⇒ x=10"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Six numbers have mean 9; five sum to 41. Find the sixth.",
+            "ru": "Среднее шести чисел 9; сумма пяти 41. Найди шестое.",
+            "kk": "Алты санның ортасы 9; бесеуінің қосындысы 41. Алтыншысын тап."
+          },
+          "answer": "13",
+          "solution": {
+            "en": "6·9−41=13",
+            "ru": "6·9−41=13",
+            "kk": "6·9−41=13"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-09",
@@ -5167,7 +5775,105 @@
           "kk": "20"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For an odd number of ordered values, the median is the middle observation.",
+          "ru": "Для нечётного числа упорядоченных значений медиана — центральное наблюдение.",
+          "kk": "Тақ санды реттелген жиынның медианасы — ортаңғы мән."
+        },
+        "hint": {
+          "en": "Check the ascending order.",
+          "ru": "Проверь порядок возрастания.",
+          "kk": "Өсу ретін тексер."
+        },
+        "progressive_hints": [
+          {
+            "en": "Check the ascending order.",
+            "ru": "Проверь порядок возрастания.",
+            "kk": "Өсу ретін тексер."
+          },
+          {
+            "en": "Find the middle position, not the mean.",
+            "ru": "Найди центральную позицию, а не среднее.",
+            "kk": "Орташа мәнді емес, ортаңғы орынды тап."
+          },
+          {
+            "en": "Read the value at that position.",
+            "ru": "Возьми значение на этой позиции.",
+            "kk": "Сол орындағы мәнді ал."
+          }
+        ],
+        "steps": [
+          {
+            "en": "3,5,8,9,20",
+            "ru": "3,5,8,9,20",
+            "kk": "3,5,8,9,20"
+          },
+          {
+            "en": "n=5 ⇒ (n+1)/2=3",
+            "ru": "n=5 ⇒ (n+1)/2=3",
+            "kk": "n=5 ⇒ (n+1)/2=3"
+          },
+          {
+            "en": "x₃=8",
+            "ru": "x₃=8",
+            "kk": "x₃=8"
+          }
+        ],
+        "check": {
+          "en": "3,5 | 8 | 9,20",
+          "ru": "3,5 | 8 | 9,20",
+          "kk": "3,5 | 8 | 9,20"
+        },
+        "trap": {
+          "en": "An extreme value can change the mean without changing the median.",
+          "ru": "Крайнее значение может изменить среднее, не меняя медиану.",
+          "kk": "Шеткі мән медиананы өзгертпей ортаны өзгертуі мүмкін."
+        },
+        "alternative": {
+          "en": "Remove smallest and largest in pairs until one remains.",
+          "ru": "Удаляй минимум и максимум попарно до одного значения.",
+          "kk": "Бір мән қалғанша ең кіші және ең үлкен мәндерді жұптап алып таста."
+        },
+        "option_rationales": {
+          "5": {
+            "en": "Second, not middle.",
+            "ru": "Второе, не центральное.",
+            "kk": "Екінші, ортаңғы емес."
+          },
+          "8": {
+            "en": "Third of five, two on either side.",
+            "ru": "Третье из пяти, по два с каждой стороны.",
+            "kk": "Бестің үшіншісі, екі жағында екі мән."
+          },
+          "9": {
+            "en": "Fourth, not middle.",
+            "ru": "Четвёртое, не центральное.",
+            "kk": "Төртінші, ортаңғы емес."
+          },
+          "20": {
+            "en": "Maximum, not median.",
+            "ru": "Максимум, не медиана.",
+            "kk": "Максимум, медиана емес."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the median of 12,3,8,5,21.",
+            "ru": "Найди медиану 12,3,8,5,21.",
+            "kk": "12,3,8,5,21 медианасын тап."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "3,5,8,12,21 ⇒ 8",
+            "ru": "3,5,8,12,21 ⇒ 8",
+            "kk": "3,5,8,12,21 ⇒ 8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-10",
@@ -5194,7 +5900,83 @@
         "ru": "Найдите IQR для 2,4,6,8,10,12,14,16, используя медианы нижней и верхней половин.",
         "kk": "Төменгі және жоғарғы жартының медианаларын қолданып, 2,4,6,8,10,12,14,16 үшін IQR табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "IQR is Q3−Q1; use the specified median-of-halves convention.",
+          "ru": "IQR=Q3−Q1; используй указанное правило медиан половин.",
+          "kk": "IQR=Q3−Q1; көрсетілген жарты медианалары ережесін қолдан."
+        },
+        "hint": {
+          "en": "Split the ordered data into two equal halves.",
+          "ru": "Раздели упорядоченные данные пополам.",
+          "kk": "Реттелген деректерді екі тең жартыға бөл."
+        },
+        "progressive_hints": [
+          {
+            "en": "Split the ordered data into two equal halves.",
+            "ru": "Раздели упорядоченные данные пополам.",
+            "kk": "Реттелген деректерді екі тең жартыға бөл."
+          },
+          {
+            "en": "Find each half's median by averaging its two central values.",
+            "ru": "Найди медиану каждой половины, усреднив два центральных значения.",
+            "kk": "Әр жартының екі ортаңғы мәнінің ортасын тап."
+          },
+          {
+            "en": "Subtract the lower quartile from the upper.",
+            "ru": "Вычти нижний квартиль из верхнего.",
+            "kk": "Жоғарғы квартильден төменгі квартильді азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Q1=(4+6)/2=5",
+            "ru": "Q1=(4+6)/2=5",
+            "kk": "Q1=(4+6)/2=5"
+          },
+          {
+            "en": "Q3=(12+14)/2=13",
+            "ru": "Q3=(12+14)/2=13",
+            "kk": "Q3=(12+14)/2=13"
+          },
+          {
+            "en": "IQR=13−5=8",
+            "ru": "IQR=13−5=8",
+            "kk": "IQR=13−5=8"
+          }
+        ],
+        "check": {
+          "en": "2≤5≤13≤16; 0≤8≤14",
+          "ru": "2≤5≤13≤16; 0≤8≤14",
+          "kk": "2≤5≤13≤16; 0≤8≤14"
+        },
+        "trap": {
+          "en": "Full range 16−2 is not IQR.",
+          "ru": "Полный размах 16−2 — не IQR.",
+          "kk": "16−2 толық ауқымы IQR емес."
+        },
+        "alternative": {
+          "en": "Use an ordered number line and measure the distance between the centers of the halves.",
+          "ru": "На числовой прямой измерь расстояние между центрами половин.",
+          "kk": "Сан осінде жартылар ортасының арақашықтығын өлше."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find IQR of 1,3,5,7,9,11,13,15 using medians of halves.",
+            "ru": "Найди IQR для 1,3,5,7,9,11,13,15 по медианам половин.",
+            "kk": "1,3,5,7,9,11,13,15 үшін жартылар медианалары арқылы IQR тап."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "Q1=4; Q3=12; 12−4=8",
+            "ru": "Q1=4; Q3=12; 12−4=8",
+            "kk": "Q1=4; Q3=12; 12−4=8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-11",
@@ -5246,7 +6028,105 @@
           "kk": "Анықтау мүмкін емес"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Standard deviation measures spread around the mean.",
+          "ru": "Стандартное отклонение измеряет разброс вокруг среднего.",
+          "kk": "Стандартты ауытқу орта маңындағы таралуды өлшейді."
+        },
+        "hint": {
+          "en": "Compare the means of both sets.",
+          "ru": "Сравни средние двух наборов.",
+          "kk": "Екі жиынның орталарын салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the means of both sets.",
+            "ru": "Сравни средние двух наборов.",
+            "kk": "Екі жиынның орталарын салыстыр."
+          },
+          {
+            "en": "Compare the deviations from the means.",
+            "ru": "Сравни отклонения от средних.",
+            "kk": "Ортадан ауытқуларды салыстыр."
+          },
+          {
+            "en": "Compare squared deviations, using the same divisor convention.",
+            "ru": "Сравни квадраты отклонений при одинаковом правиле деления.",
+            "kk": "Бірдей бөлу ережесімен ауытқу квадраттарын салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "mean(A)=mean(B)=10",
+            "ru": "mean(A)=mean(B)=10",
+            "kk": "mean(A)=mean(B)=10"
+          },
+          {
+            "en": "A: −1,0,1; B: −10,0,10",
+            "ru": "A: −1,0,1; B: −10,0,10",
+            "kk": "A: −1,0,1; B: −10,0,10"
+          },
+          {
+            "en": "Σd²(A)=2; Σd²(B)=200 ⇒ SD(B)=10·SD(A)",
+            "ru": "Σd²(A)=2; Σd²(B)=200 ⇒ SD(B)=10·SD(A)",
+            "kk": "Σd²(A)=2; Σd²(B)=200 ⇒ SD(B)=10·SD(A)"
+          }
+        ],
+        "check": {
+          "en": "SD_pop(A)=√(2/3); SD_pop(B)=√(200/3)",
+          "ru": "SD_pop(A)=√(2/3); SD_pop(B)=√(200/3)",
+          "kk": "SD_pop(A)=√(2/3); SD_pop(B)=√(200/3)"
+        },
+        "trap": {
+          "en": "Equal means need not imply equal spread.",
+          "ru": "Равные средние не означают равный разброс.",
+          "kk": "Тең орталар тең таралуды білдірмейді."
+        },
+        "alternative": {
+          "en": "Each deviation in B is ten times its counterpart in A.",
+          "ru": "Каждое отклонение B в десять раз больше соответствующего A.",
+          "kk": "B-дегі әр ауытқу A-дағы сәйкес ауытқудан он есе үлкен."
+        },
+        "option_rationales": {
+          "9, 10, 11": {
+            "en": "Σd²=2",
+            "ru": "Σd²=2",
+            "kk": "Σd²=2"
+          },
+          "0, 10, 20": {
+            "en": "Σd²=200 > 2",
+            "ru": "Σd²=200 > 2",
+            "kk": "Σd²=200 > 2"
+          },
+          "They have the same standard deviation": {
+            "en": "Equal centers, unequal spread.",
+            "ru": "Центры равны, разброс разный.",
+            "kk": "Орталар тең, таралу әртүрлі."
+          },
+          "Cannot be determined": {
+            "en": "The values suffice for comparison.",
+            "ru": "Данных достаточно для сравнения.",
+            "kk": "Деректер салыстыруға жеткілікті."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "By what factor is SD of 1,5,9 larger than SD of 4,5,6?",
+            "ru": "Во сколько раз стандартное отклонение 1,5,9 больше, чем 4,5,6?",
+            "kk": "1,5,9 жиынының стандартты ауытқуы 4,5,6 жиынынан неше есе үлкен?"
+          },
+          "answer": "4",
+          "solution": {
+            "en": "SD ratio=√(32/2)=4",
+            "ru": "SD ratio=√(32/2)=4",
+            "kk": "SD ratio=√(32/2)=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-12",
@@ -5298,7 +6178,105 @@
           "kk": "Анықтамасы бойынша себептік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Positive association means both variables tend to increase together, not necessarily causally.",
+          "ru": "Положительная связь означает совместную тенденцию роста, но не обязательно причинность.",
+          "kk": "Оң байланыс бірге өсу үрдісін білдіреді, міндетті түрде себептілік емес."
+        },
+        "hint": {
+          "en": "Identify the two variables.",
+          "ru": "Определи две переменные.",
+          "kk": "Екі айнымалыны анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the two variables.",
+            "ru": "Определи две переменные.",
+            "kk": "Екі айнымалыны анықта."
+          },
+          {
+            "en": "Track the direction of the second as the first increases.",
+            "ru": "Проследи направление второй при росте первой.",
+            "kk": "Біріншісі өскенде екіншісінің бағытын бақыла."
+          },
+          {
+            "en": "Separate direction from causation.",
+            "ru": "Отдели направление от причинности.",
+            "kk": "Бағытты себептіліктен ажырат."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x=study time, y=test score",
+            "ru": "x=время занятий, y=балл",
+            "kk": "x=оқу уақыты, y=тест балы"
+          },
+          {
+            "en": "x↑ ⇒ y tends to ↑",
+            "ru": "x↑ ⇒ y обычно ↑",
+            "kk": "x↑ ⇒ y өсуге бейім"
+          },
+          {
+            "en": "Same-direction trend: positive association.",
+            "ru": "Однонаправленная тенденция: положительная связь.",
+            "kk": "Бір бағыттағы үрдіс: оң байланыс."
+          }
+        ],
+        "check": {
+          "en": "The statement describes a tendency rather than a deterministic law.",
+          "ru": "Условие описывает тенденцию, а не строгий закон.",
+          "kk": "Шарт қатаң заңды емес, үрдісті сипаттайды."
+        },
+        "trap": {
+          "en": "Prior preparation could influence both variables.",
+          "ru": "Предварительная подготовка может влиять на обе переменные.",
+          "kk": "Алдын ала дайындық екі айнымалыға әсер етуі мүмкін."
+        },
+        "alternative": {
+          "en": "Imagine a scatterplot trending upward from left to right.",
+          "ru": "Представь диаграмму рассеяния с восходящим трендом.",
+          "kk": "Солдан оңға жоғарылайтын шашырау диаграммасын елестет."
+        },
+        "option_rationales": {
+          "Positive": {
+            "en": "Both tend to increase.",
+            "ru": "Обе величины обычно растут.",
+            "kk": "Екі шама өсуге бейім."
+          },
+          "Negative": {
+            "en": "Negative would mean scores fall as study time rises.",
+            "ru": "Отрицательная означала бы снижение баллов при росте времени занятий.",
+            "kk": "Теріс байланыста оқу уақыты өскенде балдар кемиді."
+          },
+          "None": {
+            "en": "A direction is specified.",
+            "ru": "Направление задано.",
+            "kk": "Бағыт берілген."
+          },
+          "Causal by definition": {
+            "en": "Association alone does not establish causation.",
+            "ru": "Связь сама по себе не устанавливает причинность.",
+            "kk": "Байланыс өздігінен себептілікті дәлелдемейді."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Temperature falls as distance from a heater increases. A: positive; B: negative.",
+            "ru": "При удалении от обогревателя температура падает. A: положительная; B: отрицательная.",
+            "kk": "Жылытқыштан алыстағанда температура төмендейді. A: оң; B: теріс."
+          },
+          "answer": "B",
+          "solution": {
+            "en": "Opposite directions imply negative association.",
+            "ru": "Противоположные направления означают отрицательную связь.",
+            "kk": "Қарама-қарсы бағыттар теріс байланысты білдіреді."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-13",
@@ -5321,7 +6299,83 @@
         "ru": "Модель y=2,5x+4. Каков прогноз при x=8?",
         "kk": "y=2,5x+4 моделі. x=8 кезінде болжам қандай?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A fitted line predicts y by substitution.",
+          "ru": "Линия приближения прогнозирует y подстановкой.",
+          "kk": "Жуықтау түзуі y мәнін орнына қою арқылы болжайды."
+        },
+        "hint": {
+          "en": "Identify the input x.",
+          "ru": "Определи аргумент x.",
+          "kk": "x аргументін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the input x.",
+            "ru": "Определи аргумент x.",
+            "kk": "x аргументін анықта."
+          },
+          {
+            "en": "Multiply x by the slope.",
+            "ru": "Умножь x на коэффициент наклона.",
+            "kk": "x-ті көлбеулік коэффициентіне көбейт."
+          },
+          {
+            "en": "Add the intercept.",
+            "ru": "Прибавь свободный член.",
+            "kk": "Бос мүшені қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "y=2.5x+4",
+            "ru": "y=2.5x+4",
+            "kk": "y=2.5x+4"
+          },
+          {
+            "en": "x=8 ⇒ y=2.5·8+4",
+            "ru": "x=8 ⇒ y=2.5·8+4",
+            "kk": "x=8 ⇒ y=2.5·8+4"
+          },
+          {
+            "en": "y=24",
+            "ru": "y=24",
+            "kk": "y=24"
+          }
+        ],
+        "check": {
+          "en": "24−4=20=2.5·8",
+          "ru": "24−4=20=2.5·8",
+          "kk": "24−4=20=2.5·8"
+        },
+        "trap": {
+          "en": "A prediction is not necessarily an observation.",
+          "ru": "Прогноз не обязательно совпадает с наблюдением.",
+          "kk": "Болжам бақылаумен міндетті түрде сәйкес емес."
+        },
+        "alternative": {
+          "en": "Start at 4 and add eight increments of 2.5.",
+          "ru": "Начни с 4 и прибавь восемь приращений по 2,5.",
+          "kk": "4-тен бастап 2,5-тен сегіз өсім қос."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Model y=1.5x+7. Predict y at x=6.",
+            "ru": "Модель y=1,5x+7. Найди прогноз при x=6.",
+            "kk": "y=1,5x+7 моделінде x=6 үшін болжамды тап."
+          },
+          "answer": "16",
+          "solution": {
+            "en": "1.5·6+7=16",
+            "ru": "1.5·6+7=16",
+            "kk": "1.5·6+7=16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-14",
@@ -5344,7 +6398,83 @@
         "ru": "При x=8 прогноз 24, наблюдаемое значение 22. Найдите остаток: наблюдаемое минус прогноз.",
         "kk": "x=8 кезінде болжам 24, бақыланған мән 22. Қалдықты табыңыз: бақыланған мән минус болжам."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Residual is observed minus predicted.",
+          "ru": "Остаток равен наблюдаемому минус прогнозному значению.",
+          "kk": "Қалдық бақыланған мәннен болжамды азайтқанға тең."
+        },
+        "hint": {
+          "en": "Identify the observation and prediction.",
+          "ru": "Определи наблюдение и прогноз.",
+          "kk": "Бақылау мен болжамды анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the observation and prediction.",
+            "ru": "Определи наблюдение и прогноз.",
+            "kk": "Бақылау мен болжамды анықта."
+          },
+          {
+            "en": "Subtract prediction from observation.",
+            "ru": "Из наблюдения вычти прогноз.",
+            "kk": "Бақылаудан болжамды азайт."
+          },
+          {
+            "en": "Keep the sign to indicate direction from the fitted line.",
+            "ru": "Сохрани знак, показывающий направление относительно линии.",
+            "kk": "Түзуге қатысты бағытты көрсететін таңбаны сақта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "y=22, ŷ=24",
+            "ru": "y=22, ŷ=24",
+            "kk": "y=22, ŷ=24"
+          },
+          {
+            "en": "e=y−ŷ",
+            "ru": "e=y−ŷ",
+            "kk": "e=y−ŷ"
+          },
+          {
+            "en": "e=−2",
+            "ru": "e=−2",
+            "kk": "e=−2"
+          }
+        ],
+        "check": {
+          "en": "24+(−2)=22",
+          "ru": "24+(−2)=22",
+          "kk": "24+(−2)=22"
+        },
+        "trap": {
+          "en": "Reversing the subtraction reverses the sign.",
+          "ru": "Обратный порядок вычитания меняет знак.",
+          "kk": "Азайту реті өзгерсе, таңба өзгереді."
+        },
+        "alternative": {
+          "en": "The point lies two units below the fitted line.",
+          "ru": "Точка на две единицы ниже линии.",
+          "kk": "Нүкте түзуден екі бірлік төмен."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Observed 31, predicted 28. Find residual.",
+            "ru": "Наблюдение 31, прогноз 28. Найди остаток.",
+            "kk": "Бақылау 31, болжам 28. Қалдықты тап."
+          },
+          "answer": "3",
+          "solution": {
+            "en": "31−28=3",
+            "ru": "31−28=3",
+            "kk": "31−28=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-15",
@@ -5368,7 +6498,83 @@
         "ru": "В мешке 3 красных и 7 синих шаров. Один выбирается случайно. Вероятность красного? Введите дробь или десятичное число.",
         "kk": "Қапта 3 қызыл және 7 көк шар бар. Біреуі кездейсоқ алынады. Қызылдың ықтималдығы қандай? Бөлшек не ондық сан енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For equally likely objects, probability is favorable count divided by total count.",
+          "ru": "При равновероятных объектах вероятность — число благоприятных исходов, делённое на общее число.",
+          "kk": "Тең ықтималды объектілер үшін ықтималдық қолайлы нәтижелер санының жалпы санға қатынасы."
+        },
+        "hint": {
+          "en": "Count every ball.",
+          "ru": "Посчитай все шары.",
+          "kk": "Барлық шарды сана."
+        },
+        "progressive_hints": [
+          {
+            "en": "Count every ball.",
+            "ru": "Посчитай все шары.",
+            "kk": "Барлық шарды сана."
+          },
+          {
+            "en": "Count only the red balls for the event.",
+            "ru": "Для события посчитай красные шары.",
+            "kk": "Оқиға үшін қызыл шарларды сана."
+          },
+          {
+            "en": "Divide favorable count by total count.",
+            "ru": "Раздели благоприятное число на общее.",
+            "kk": "Қолайлы санды жалпы санға бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "N=3+7=10",
+            "ru": "N=3+7=10",
+            "kk": "N=3+7=10"
+          },
+          {
+            "en": "n(red)=3",
+            "ru": "n(red)=3",
+            "kk": "n(red)=3"
+          },
+          {
+            "en": "P(red)=3/10=0.3",
+            "ru": "P(red)=3/10=0.3",
+            "kk": "P(red)=3/10=0.3"
+          }
+        ],
+        "check": {
+          "en": "3/10+7/10=1",
+          "ru": "3/10+7/10=1",
+          "kk": "3/10+7/10=1"
+        },
+        "trap": {
+          "en": "3/7 is a color ratio, not the probability of red.",
+          "ru": "3/7 — отношение цветов, не вероятность красного.",
+          "kk": "3/7 түс қатынасы, қызылдың ықтималдығы емес."
+        },
+        "alternative": {
+          "en": "1−7/10=3/10",
+          "ru": "1−7/10=3/10",
+          "kk": "1−7/10=3/10"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A bag has 4 green and 6 yellow balls. One is chosen uniformly. Find P(green).",
+            "ru": "В мешке 4 зелёных и 6 жёлтых шаров. Один выбирают равновероятно. Найди P(зелёный).",
+            "kk": "Қапта 4 жасыл және 6 сары шар бар. Бірі тең ықтималдықпен таңдалады. P(жасыл) тап."
+          },
+          "answer": "2/5",
+          "solution": {
+            "en": "4/10=2/5",
+            "ru": "4/10=2/5",
+            "kk": "4/10=2/5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-16",
@@ -5391,7 +6597,83 @@
         "ru": "В группе 40 учеников, 24 девушки. Из девушек 10 играют в футбол. Найдите P(футбол | девушка).",
         "kk": "Топта 40 оқушы, 24-і қыз. Қыздардың 10-ы футбол ойнайды. P(футбол | қыз) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Conditional probability restricts the denominator to the conditioning group.",
+          "ru": "Условная вероятность ограничивает знаменатель группой условия.",
+          "kk": "Шартты ықтималдық бөлімді шартқа сәйкес топпен шектейді."
+        },
+        "hint": {
+          "en": "Read the event after the vertical bar.",
+          "ru": "Прочитай событие после вертикальной черты.",
+          "kk": "Тік сызықтан кейінгі оқиғаны оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the event after the vertical bar.",
+            "ru": "Прочитай событие после вертикальной черты.",
+            "kk": "Тік сызықтан кейінгі оқиғаны оқы."
+          },
+          {
+            "en": "Count soccer players within that group.",
+            "ru": "Посчитай футболистов внутри этой группы.",
+            "kk": "Осы топтағы футболшыларды сана."
+          },
+          {
+            "en": "Divide by the size of the restricted group.",
+            "ru": "Раздели на размер ограниченной группы.",
+            "kk": "Шектелген топ санына бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "N(female)=24",
+            "ru": "N(female)=24",
+            "kk": "N(female)=24"
+          },
+          {
+            "en": "N(soccer∩female)=10",
+            "ru": "N(soccer∩female)=10",
+            "kk": "N(soccer∩female)=10"
+          },
+          {
+            "en": "P(soccer|female)=10/24=5/12",
+            "ru": "P(soccer|female)=10/24=5/12",
+            "kk": "P(soccer|female)=10/24=5/12"
+          }
+        ],
+        "check": {
+          "en": "(5/12)·24=10",
+          "ru": "(5/12)·24=10",
+          "kk": "(5/12)·24=10"
+        },
+        "trap": {
+          "en": "Dividing by 40 gives joint probability instead.",
+          "ru": "Деление на 40 даёт совместную вероятность.",
+          "kk": "40-қа бөлу бірлескен ықтималдықты береді."
+        },
+        "alternative": {
+          "en": "(10/40)/(24/40)=5/12",
+          "ru": "(10/40)/(24/40)=5/12",
+          "kk": "(10/40)/(24/40)=5/12"
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Of 30 adults, 18 are employed; 6 employed adults work remotely. Find P(remote | employed).",
+            "ru": "Из 30 взрослых 18 работают; 6 работающих трудятся удалённо. Найди P(удалённо | работает).",
+            "kk": "30 ересектің 18-і жұмыс істейді; жұмыс істейтіндердің 6-ы қашықтан істейді. P(қашықтан | жұмыс істейді) тап."
+          },
+          "answer": "1/3",
+          "solution": {
+            "en": "6/18=1/3",
+            "ru": "6/18=1/3",
+            "kk": "6/18=1/3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-17",
@@ -5443,7 +6725,105 @@
           "kk": "Ерікті онлайн сауалнама жариялап, жауап бергендерді пайдалану"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Random selection from a complete sampling frame reduces selection bias, but nonresponse can remain.",
+          "ru": "Случайный отбор из полного списка снижает смещение отбора, но неответы могут сохраняться.",
+          "kk": "Толық тізімнен кездейсоқ таңдау іріктеу ығысуын азайтады, бірақ жауап бермеу сақталуы мүмкін."
+        },
+        "hint": {
+          "en": "Identify the target population.",
+          "ru": "Определи целевую совокупность.",
+          "kk": "Мақсатты жиынтықты анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the target population.",
+            "ru": "Определи целевую совокупность.",
+            "kk": "Мақсатты жиынтықты анықта."
+          },
+          {
+            "en": "Look for excluded groups or self-selection.",
+            "ru": "Ищи исключённые группы или самоотбор.",
+            "kk": "Қамтылмаған топтар мен өзіндік таңдауды ізде."
+          },
+          {
+            "en": "Prefer complete coverage and random selection.",
+            "ru": "Предпочти полный охват и случайный отбор.",
+            "kk": "Толық қамту мен кездейсоқ таңдауды таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Target: all students.",
+            "ru": "Цель: все ученики.",
+            "kk": "Мақсат: барлық оқушы"
+          },
+          {
+            "en": "The roster covers the population.",
+            "ru": "Список охватывает совокупность.",
+            "kk": "Тізім жиынтықты қамтиды"
+          },
+          {
+            "en": "Randomly select from the complete roster.",
+            "ru": "Случайно отбирай из полного списка.",
+            "kk": "Толық тізімнен кездейсоқ таңда."
+          }
+        ],
+        "check": {
+          "en": "Each roster member has a chance of selection under the random design.",
+          "ru": "При случайном дизайне каждый из списка имеет шанс отбора.",
+          "kk": "Кездейсоқ дизайнда тізімнің әр мүшесінің таңдалу мүмкіндігі бар."
+        },
+        "trap": {
+          "en": "A random sample need not be perfectly representative in any one realization.",
+          "ru": "Конкретная случайная выборка не обязана быть идеально представительной.",
+          "kk": "Нақты кездейсоқ іріктеме мінсіз өкілді болуға міндетті емес."
+        },
+        "alternative": {
+          "en": "Stratify by grade and randomly sample proportionally within each grade.",
+          "ru": "Раздели по классам и случайно отбирай пропорционально внутри каждого класса.",
+          "kk": "Сыныптарға бөліп, әр сыныптан пропорционалды кездейсоқ таңда."
+        },
+        "option_rationales": {
+          "Ask only members of the debate team": {
+            "en": "Debate team excludes most students.",
+            "ru": "Команда дебатов исключает большинство учеников.",
+            "kk": "Пікірсайыс тобы көп оқушыны қамтымайды."
+          },
+          "Ask the first 100 students entering the cafeteria": {
+            "en": "Arrival order may be selective.",
+            "ru": "Порядок прихода может давать смещение.",
+            "kk": "Келу реті ығысу тудыруы мүмкін."
+          },
+          "Randomly select students from the complete school roster": {
+            "en": "Complete roster and random selection.",
+            "ru": "Полный список и случайный отбор.",
+            "kk": "Толық тізім және кездейсоқ таңдау."
+          },
+          "Post an optional online poll and use whoever responds": {
+            "en": "Voluntary response risks self-selection.",
+            "ru": "Добровольный ответ создаёт риск самоотбора.",
+            "kk": "Ерікті жауап өзіндік таңдау қаупін тудырады."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Estimate opinions of all library members. A: random sample from membership list; B: only visitors at opening time.",
+            "ru": "Оцени мнения всех читателей. A: случайно из списка; B: только посетители при открытии.",
+            "kk": "Барлық кітапхана мүшелерінің пікірін бағала. A: тізімнен кездейсоқ таңдау; B: тек ашылу кезіндегі келушілер."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "A covers the membership frame; B risks time-of-visit bias.",
+            "ru": "A охватывает список членов; B рискует смещением по времени посещения.",
+            "kk": "A мүшелер тізімін қамтиды; B келу уақыты бойынша ығысу қаупін тудырады."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-18",
@@ -5495,7 +6875,105 @@
           "kk": "62%–68%"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An estimate plus or minus a margin defines symmetric endpoints in the same units.",
+          "ru": "Оценка плюс-минус погрешность задаёт симметричные границы в одинаковых единицах.",
+          "kk": "Баға плюс-минус қателік бірдей бірліктерде симметриялы шектерді анықтайды."
+        },
+        "hint": {
+          "en": "Distinguish percentage points from relative percentages.",
+          "ru": "Различай процентные пункты и относительные проценты.",
+          "kk": "Пайыздық тармақтарды салыстырмалы пайыздан ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Distinguish percentage points from relative percentages.",
+            "ru": "Различай процентные пункты и относительные проценты.",
+            "kk": "Пайыздық тармақтарды салыстырмалы пайыздан ажырат."
+          },
+          {
+            "en": "Subtract the margin for the lower bound.",
+            "ru": "Вычти погрешность для нижней границы.",
+            "kk": "Төменгі шек үшін қателікті азайт."
+          },
+          {
+            "en": "Add the same margin for the upper bound.",
+            "ru": "Прибавь ту же погрешность для верхней границы.",
+            "kk": "Жоғарғы шек үшін сол қателікті қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "p=62%, m=4 pp",
+            "ru": "p=62%, m=4 pp",
+            "kk": "p=62%, m=4 pp"
+          },
+          {
+            "en": "62−4=58",
+            "ru": "62−4=58",
+            "kk": "62−4=58"
+          },
+          {
+            "en": "62+4=66 ⇒ [58%,66%]",
+            "ru": "62+4=66 ⇒ [58%,66%]",
+            "kk": "62+4=66 ⇒ [58%,66%]"
+          }
+        ],
+        "check": {
+          "en": "(58+66)/2=62; (66−58)/2=4",
+          "ru": "(58+66)/2=62; (66−58)/2=4",
+          "kk": "(58+66)/2=62; (66−58)/2=4"
+        },
+        "trap": {
+          "en": "Do not compute 4% of 62; the margin is in percentage points.",
+          "ru": "Не вычисляй 4% от 62: погрешность дана в процентных пунктах.",
+          "kk": "62-нің 4%-ын есептеме: қателік пайыздық тармақпен берілген."
+        },
+        "alternative": {
+          "en": "Find endpoints symmetric about 62 with total width 8.",
+          "ru": "Найди симметричные относительно 62 границы шириной 8.",
+          "kk": "62-ге қатысты симметриялы, ені 8 болатын шектерді тап."
+        },
+        "option_rationales": {
+          "54%–58%": {
+            "en": "Midpoint=56≠62",
+            "ru": "Midpoint=56≠62",
+            "kk": "Midpoint=56≠62"
+          },
+          "58%–66%": {
+            "en": "Midpoint=62; half-width=4",
+            "ru": "Midpoint=62; half-width=4",
+            "kk": "Midpoint=62; half-width=4"
+          },
+          "60%–64%": {
+            "en": "Half-width=2≠4",
+            "ru": "Half-width=2≠4",
+            "kk": "Half-width=2≠4"
+          },
+          "62%–68%": {
+            "en": "Midpoint=65≠62",
+            "ru": "Midpoint=65≠62",
+            "kk": "Midpoint=65≠62"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Estimate 48% ±3 percentage points. Enter the upper bound without %.",
+            "ru": "Оценка 48% ±3 процентных пункта. Введи верхнюю границу без %.",
+            "kk": "Баға 48% ±3 пайыздық тармақ. Жоғарғы шекті % белгісінсіз енгіз."
+          },
+          "answer": "51",
+          "solution": {
+            "en": "48+3=51",
+            "ru": "48+3=51",
+            "kk": "48+3=51"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-19",
@@ -5547,7 +7025,105 @@
           "kk": "Іріктеме көлеміне тәуелсіз болады"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Under comparable sampling conditions, larger random samples generally reduce sampling uncertainty.",
+          "ru": "При сопоставимых условиях увеличение случайной выборки обычно уменьшает случайную погрешность.",
+          "kk": "Салыстырмалы шарттарда кездейсоқ іріктеме көлемінің өсуі кездейсоқ қателікті азайтады."
+        },
+        "hint": {
+          "en": "Consider variability among repeated random samples.",
+          "ru": "Подумай о разбросе результатов повторных случайных выборок.",
+          "kk": "Қайталанған кездейсоқ іріктемелер нәтижелерінің таралуын ойла."
+        },
+        "progressive_hints": [
+          {
+            "en": "Consider variability among repeated random samples.",
+            "ru": "Подумай о разбросе результатов повторных случайных выборок.",
+            "kk": "Қайталанған кездейсоқ іріктемелер нәтижелерінің таралуын ойла."
+          },
+          {
+            "en": "Recall the square root of sample size in standard error.",
+            "ru": "Вспомни квадратный корень объёма выборки в стандартной ошибке.",
+            "kk": "Стандартты қатедегі іріктеме көлемінің квадрат түбірін еске түсір."
+          },
+          {
+            "en": "Compare the denominator before and after increasing sample size.",
+            "ru": "Сравни знаменатель до и после увеличения выборки.",
+            "kk": "Іріктеме өскенге дейінгі және кейінгі бөлімді салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "SE ∝ 1/√n (typical approximation)",
+            "ru": "SE ∝ 1/√n (типичное приближение)",
+            "kk": "SE ∝ 1/√n (әдеттегі жуықтау)"
+          },
+          {
+            "en": "n↑ ⇒ √n↑",
+            "ru": "n↑ ⇒ √n↑",
+            "kk": "n↑ ⇒ √n↑"
+          },
+          {
+            "en": "SE↓ ⇒ margin usually ↓",
+            "ru": "SE↓ ⇒ погрешность обычно ↓",
+            "kk": "SE↓ ⇒ қателік әдетте ↓"
+          }
+        ],
+        "check": {
+          "en": "n→4n ⇒ SE→SE/2 (same approximation)",
+          "ru": "n→4n ⇒ SE→SE/2 (то же приближение)",
+          "kk": "n→4n ⇒ SE→SE/2 (сол жуықтау)"
+        },
+        "trap": {
+          "en": "Increasing sample size does not automatically remove systematic bias.",
+          "ru": "Увеличение выборки не устраняет автоматически систематическое смещение.",
+          "kk": "Іріктеме көлемін өсіру жүйелі ығысуды автоматты жоймайды."
+        },
+        "alternative": {
+          "en": "Repeated averages tend to stabilize as independent observations accumulate.",
+          "ru": "Средние повторных выборок стабилизируются с накоплением независимых наблюдений.",
+          "kk": "Тәуелсіз бақылаулар көбейгенде қайталама орталар тұрақтанады."
+        },
+        "option_rationales": {
+          "It increases": {
+            "en": "The denominator increases, reducing error.",
+            "ru": "Знаменатель растёт, уменьшая ошибку.",
+            "kk": "Бөлім өсіп, қатені азайтады."
+          },
+          "It decreases": {
+            "en": "Larger n generally improves sampling precision.",
+            "ru": "Больший n обычно повышает точность.",
+            "kk": "Үлкен n әдетте дәлдікті арттырады."
+          },
+          "It always becomes zero": {
+            "en": "Finite samples can still have uncertainty.",
+            "ru": "Конечные выборки сохраняют неопределённость.",
+            "kk": "Шектеулі іріктемеде белгісіздік сақталуы мүмкін."
+          },
+          "It becomes unrelated to sample size": {
+            "en": "Precision generally depends on n.",
+            "ru": "Точность обычно зависит от n.",
+            "kk": "Дәлдік әдетте n-ге тәуелді."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Under 1/√n approximation margin is 6 points at n=100. Find margin in points at n=400.",
+            "ru": "При 1/√n погрешность 6 пунктов при n=100. Найди погрешность в пунктах при n=400.",
+            "kk": "1/√n жуықтауында n=100 кезінде қателік 6 тармақ. n=400 кезінде қателікті тармақпен тап."
+          },
+          "answer": "3",
+          "solution": {
+            "en": "6·√(100/400)=3",
+            "ru": "6·√(100/400)=3",
+            "kk": "6·√(100/400)=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-20",
@@ -5599,7 +7175,105 @@
           "kk": "Нәтиже кез келген жиынтыққа автоматты жалпыланады."
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Random assignment supports causal inference by balancing confounders in expectation; generalization requires separate evidence.",
+          "ru": "Случайное распределение поддерживает причинный вывод, балансируя смешивающие факторы в среднем; обобщение требует отдельных доказательств.",
+          "kk": "Кездейсоқ тағайындау аралас факторларды орта есеппен теңестіріп, себептік қорытындыны қолдайды; жалпылауға бөлек дәлел қажет."
+        },
+        "hint": {
+          "en": "Distinguish random assignment from random sampling.",
+          "ru": "Отличи случайное распределение от случайного отбора.",
+          "kk": "Кездейсоқ тағайындауды кездейсоқ іріктеуден ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Distinguish random assignment from random sampling.",
+            "ru": "Отличи случайное распределение от случайного отбора.",
+            "kk": "Кездейсоқ тағайындауды кездейсоқ іріктеуден ажырат."
+          },
+          {
+            "en": "Identify the feature that reduces confounding between groups.",
+            "ru": "Определи свойство, уменьшающее смешение факторов между группами.",
+            "kk": "Топтар арасындағы аралас факторларды азайтатын қасиетті анықта."
+          },
+          {
+            "en": "Limit the conclusion to the studied treatment; avoid universal claims.",
+            "ru": "Ограничь вывод исследованным воздействием; избегай универсальных утверждений.",
+            "kk": "Қорытындыны зерттелген әсермен шекте; әмбебап тұжырымнан аулақ бол."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Participants are randomly assigned.",
+            "ru": "Участников случайно распределяют.",
+            "kk": "Қатысушылар кездейсоқ бөлінеді"
+          },
+          {
+            "en": "A significant group difference is observed.",
+            "ru": "Наблюдается значимая разница групп.",
+            "kk": "Топтарда мәнді айырма байқалады"
+          },
+          {
+            "en": "Assignment strengthens a causal interpretation under valid design.",
+            "ru": "Распределение усиливает причинную интерпретацию при корректном дизайне.",
+            "kk": "Дұрыс дизайнда тағайындау себептік түсіндірмені күшейтеді."
+          }
+        ],
+        "check": {
+          "en": "Assignment concerns group comparability, not population representativeness.",
+          "ru": "Распределение касается сопоставимости групп, не представительности совокупности.",
+          "kk": "Тағайындау топтардың салыстырмалылығына қатысты, жиынтық өкілдігіне емес."
+        },
+        "trap": {
+          "en": "Statistical significance does not imply every participant benefited.",
+          "ru": "Значимость не означает пользу каждому участнику.",
+          "kk": "Статистикалық мәнділік әр қатысушыға пайда болғанын білдірмейді."
+        },
+        "alternative": {
+          "en": "Contrast with students choosing their method: motivation could confound the difference.",
+          "ru": "Сравни с самостоятельным выбором метода: мотивация может смешивать эффекты.",
+          "kk": "Әдісті өздері таңдаумен салыстыр: ынта әсерлерді араластыруы мүмкін."
+        },
+        "option_rationales": {
+          "The study proves the method works for every student everywhere.": {
+            "en": "Universal individual benefit is not established.",
+            "ru": "Универсальная польза каждому не доказана.",
+            "kk": "Әр адамға әмбебап пайда дәлелденбеген."
+          },
+          "Random assignment strengthens a causal conclusion about the treatment for the studied population.": {
+            "en": "Random assignment strengthens causal inference.",
+            "ru": "Случайное распределение усиливает причинный вывод.",
+            "kk": "Кездейсоқ тағайындау себептік қорытындыны күшейтеді."
+          },
+          "The result shows only correlation because experiments cannot support causation.": {
+            "en": "Well-designed experiments can support causal conclusions.",
+            "ru": "Корректные эксперименты поддерживают причинные выводы.",
+            "kk": "Дұрыс эксперименттер себептік қорытындыны қолдайды."
+          },
+          "The result can automatically be generalized to every population.": {
+            "en": "Generalization needs separate population evidence.",
+            "ru": "Обобщение требует отдельных доказательств о совокупности.",
+            "kk": "Жалпылауға жиынтық туралы бөлек дәлел қажет."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Which design better supports causation? A: students choose a method; B: students randomly assigned to methods.",
+            "ru": "Какой дизайн лучше поддерживает причинный вывод? A: ученики выбирают метод; B: учеников случайно распределяют.",
+            "kk": "Қай дизайн себептілікті жақсы қолдайды? A: оқушылар әдіс таңдайды; B: оқушылар кездейсоқ бөлінеді."
+          },
+          "answer": "B",
+          "solution": {
+            "en": "Random assignment reduces confounding in expectation.",
+            "ru": "Случайное распределение в среднем уменьшает смешение факторов.",
+            "kk": "Кездейсоқ тағайындау аралас факторларды орта есеппен азайтады."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-GEO-01",
