@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1] / "practice" / "question_bank"
 FILES = {
     "r13_1_math_foundation.json": (40, "FM"),
     "r13_2_sat_math.json": (60, "SM"),
-    "r13_3_english_foundation.json": (76, "EF"),
+    "r13_3_english_foundation.json": (84, "EF"),
     "r13_4_sat_reading_writing.json": (60, "RW"),
 }
 LANGS = ("kk", "ru", "en")
@@ -100,7 +100,7 @@ def main():
             tag = q["id"]
             if "mnemonic" in p or "recall_prompt" in p:
                 require(localized(p.get("mnemonic")) and localized(p.get("recall_prompt")), f"{tag}: incomplete memory scaffold")
-            if prefix == "EF" and int(tag.split("-")[-1]) in (1,7,11,23,35,73,74,75,76):
+            if prefix == "EF" and (int(tag.split("-")[-1]) in (1,7,11,23,35,73,74,75,76) or int(tag.split("-")[-1]) >= 77):
                 require(localized(p.get("mnemonic")) and localized(p.get("recall_prompt")), f"{tag}: memory pilot regression")
             require(p.get("version") == "extra/1", f"{tag}: EXTRA version")
             for field in ("concept", "hint", "check", "trap", "alternative"):
@@ -114,15 +114,15 @@ def main():
                 extra_option_count += len(reasons)
             extra_count += 1
     require(extra_count >= 8, "EXTRA pilot regression")
-    print(f"EXTRA structured lessons: {extra_count}/236; localized option rationales: {extra_option_count}")
-    require(len(ids) == 236, "total unique IDs")
+    print(f"EXTRA structured lessons: {extra_count}/244; localized option rationales: {extra_option_count}")
+    require(len(ids) == 244, "total unique IDs")
     for prefix, refs in (("FM", FM), ("SM", SM)):
         require(len(refs) == len(banks[prefix]), f"{prefix}: reference count")
         for q, expected in zip(banks[prefix], refs):
             actual = q["answer"]
             ok = norm(actual) == norm(expected) if isinstance(expected, str) else numeric(actual) == expected
             require(ok, f"{q['id']}: answer mismatch {actual!r} != {expected!r}")
-    require(Counter(q["level"] for q in banks["EF"]) == dict.fromkeys(("A1","A2","B1","B2"), 19), "CEFR counts")
+    require(Counter(q["level"] for q in banks["EF"]) == dict.fromkeys(("A1","A2","B1","B2"), 21), "CEFR counts")
     domains = {"Information and Ideas":16,"Craft and Structure":17,"Expression of Ideas":12,"Standard English Conventions":15}
     require(Counter(q["domain"] for q in banks["RW"]) == domains, "RW domains")
     require(Counter(q["domain"] for q in banks["SM"]) == {"Algebra":21,"Advanced Math":21,"Problem-Solving and Data Analysis":9,"Geometry and Trigonometry":9}, "SM domains")
@@ -130,7 +130,7 @@ def main():
     require(Counter(keys) == dict.fromkeys("ABCD", 15), "RW key balance")
     require(not re.search(r"(.)\1\1", keys), "RW run of three")
     require(not any(keys[i:i+4] == keys[i+4:i+8] for i in range(len(keys)-7)), "RW adjacent repeated four-key block")
-    print("PASS: 236 IDs, 236 localized explanations, 100 math reference checks, 136 MCQ key checks, domain counts and exact in-package duplicate checks.")
+    print("PASS: 244 IDs, 244 localized explanations, 100 math reference checks, 144 MCQ key checks, domain counts and exact in-package duplicate checks.")
     print("NOT COVERED: independent semantic/linguistic review, cross-bank similarity, full transfer coverage, difficulty calibration, canonical admission.")
 
 if __name__ == "__main__":
