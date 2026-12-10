@@ -1009,7 +1009,7 @@ def main():
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) == 1197, "admitted inventory regression")
+    require(len(ids) == 1201, "admitted inventory regression")
     require(metrics["choice_order_pilot"] == 124, "choice-order pilot inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")

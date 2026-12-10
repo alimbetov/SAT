@@ -10840,6 +10840,554 @@
           }
         }
       }
+    },
+    {
+      "id": "R13-EF-085",
+      "level": "A1",
+      "skill": "quantifiers_negative_any",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "There aren't ___ pencils in this box.",
+      "options_en": [
+        "a",
+        "much",
+        "any",
+        "every"
+      ],
+      "key": "C",
+      "answer_en": "any",
+      "explanation": {
+        "en": "Any fits the negative plural construction.",
+        "ru": "Any подходит для отрицательной конструкции во множественном числе.",
+        "kk": "Any көпше болымсыз құрылымға сәйкес келеді."
+      },
+      "transfer": {
+        "stem_en": "There aren't ___ chairs in the empty room. (any/much)",
+        "answer_en": "any"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Negative clauses with plural countable nouns commonly use any to express zero quantity.",
+          "ru": "В отрицательных предложениях с исчисляемыми существительными во множественном числе any обычно обозначает отсутствие количества.",
+          "kk": "Көпше саналатын зат есімдермен болымсыз сөйлемде any әдетте мөлшердің жоқтығын білдіреді."
+        },
+        "hint": {
+          "en": "Find the negative verb.",
+          "ru": "Найди отрицательный глагол.",
+          "kk": "Болымсыз етістікті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the negative verb.",
+            "ru": "Найди отрицательный глагол.",
+            "kk": "Болымсыз етістікті тап."
+          },
+          {
+            "en": "Is pencils singular, plural or uncountable?",
+            "ru": "Pencils в единственном, множественном числе или неисчисляемо?",
+            "kk": "Pencils жекеше, көпше әлде саналмайтын сөз бе?"
+          },
+          {
+            "en": "Choose a determiner for a negative clause with a plural countable noun.",
+            "ru": "Выбери определитель для отрицания с исчисляемым существительным во множественном числе.",
+            "kk": "Болымсыз сөйлем мен көпше саналатын зат есімге сай анықтауышты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the negative verb.",
+            "ru": "Найди отрицательный глагол.",
+            "kk": "Болымсыз етістікті тап."
+          },
+          {
+            "en": "Is pencils singular, plural or uncountable?",
+            "ru": "Pencils в единственном, множественном числе или неисчисляемо?",
+            "kk": "Pencils жекеше, көпше әлде саналмайтын сөз бе?"
+          },
+          {
+            "en": "Any fits the negative plural construction.",
+            "ru": "Any подходит для отрицательной конструкции во множественном числе.",
+            "kk": "Any көпше болымсыз құрылымға сәйкес келеді."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence: There aren't any pencils in this box.",
+          "ru": "Прочитай завершённое предложение: There aren't any pencils in this box.",
+          "kk": "Толық сөйлемді оқы: There aren't any pencils in this box."
+        },
+        "trap": {
+          "en": "Every normally takes a singular noun.",
+          "ru": "После every обычно нужно единственное число.",
+          "kk": "Every сөзінен кейін әдетте жекеше зат есім келеді."
+        },
+        "alternative": {
+          "en": "There are no pencils in the box has the same basic meaning.",
+          "ru": "There are no pencils in the box имеет тот же смысл.",
+          "kk": "There are no pencils in the box сөйлемінің мағынасы бірдей."
+        },
+        "mnemonic": {
+          "en": "Negation + plural noun: check number before choosing a quantifier.",
+          "ru": "Отрицание + множественное число: сначала проверь число, затем определитель.",
+          "kk": "Болымсыздық + көпше түр: алдымен санын, кейін анықтауышты тексер."
+        },
+        "recall_prompt": {
+          "en": "Make a negative sentence about books in an empty bag.",
+          "ru": "Составь отрицательное предложение о книгах в пустой сумке.",
+          "kk": "Бос сөмкедегі кітаптар туралы болымсыз сөйлем құра."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "There aren't ___ chairs in the empty room. (any/much)",
+            "ru": "Вставь подходящий вариант: There aren't ___ chairs in the empty room. (any/much)",
+            "kk": "Дұрыс нұсқаны қой: There aren't ___ chairs in the empty room. (any/much)"
+          },
+          "answer": "any",
+          "solution": {
+            "en": "Chairs is plural and the clause is negative.",
+            "ru": "Chairs во множественном числе, предложение отрицательное.",
+            "kk": "Chairs көпше түрде, сөйлем болымсыз."
+          }
+        },
+        "option_rationales": {
+          "a": {
+            "en": "A needs a singular countable noun.",
+            "ru": "A требует исчисляемого существительного в единственном числе.",
+            "kk": "A жекеше саналатын зат есімді талап етеді."
+          },
+          "much": {
+            "en": "Much modifies uncountable quantities, not plural pencils.",
+            "ru": "Much относится к неисчисляемым количествам, а не pencils.",
+            "kk": "Much саналмайтын мөлшерге қатысты, pencils сөзіне емес."
+          },
+          "any": {
+            "en": "Any fits the negative plural construction.",
+            "ru": "Any подходит для отрицательной конструкции во множественном числе.",
+            "kk": "Any көпше болымсыз құрылымға сәйкес келеді."
+          },
+          "every": {
+            "en": "Every normally takes a singular noun.",
+            "ru": "После every обычно нужно единственное число.",
+            "kk": "Every сөзінен кейін әдетте жекеше зат есім келеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-086",
+      "level": "A2",
+      "skill": "indirect_object_preposition",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The librarian explained the new rule ___ the visitors.",
+      "options_en": [
+        "to",
+        "at",
+        "of",
+        "by"
+      ],
+      "key": "A",
+      "answer_en": "to",
+      "explanation": {
+        "en": "To introduces the recipient after explain something.",
+        "ru": "To вводит адресата после explain something.",
+        "kk": "To explain something тіркесінен кейін адресатты енгізеді."
+      },
+      "transfer": {
+        "stem_en": "Please explain the procedure ___ me. (to/of)",
+        "answer_en": "to"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Explain normally takes the thing explained as its direct object and a to-phrase for the recipient.",
+          "ru": "Explain обычно принимает объясняемый предмет как прямое дополнение и оборот с to для адресата.",
+          "kk": "Explain әдетте түсіндірілетін нәрсені тура толықтауыш, ал адресатты to тіркесі арқылы қабылдайды."
+        },
+        "hint": {
+          "en": "Identify what is explained and who receives the explanation.",
+          "ru": "Определи, что объясняют и кому.",
+          "kk": "Не түсіндірілгенін және кімге екенін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify what is explained and who receives the explanation.",
+            "ru": "Определи, что объясняют и кому.",
+            "kk": "Не түсіндірілгенін және кімге екенін анықта."
+          },
+          {
+            "en": "The new rule is already the direct object.",
+            "ru": "The new rule уже является прямым дополнением.",
+            "kk": "The new rule — тура толықтауыш."
+          },
+          {
+            "en": "Choose the preposition introducing the recipient of an explanation.",
+            "ru": "Выбери предлог, вводящий адресата объяснения.",
+            "kk": "Түсіндіру адресатын енгізетін предлогты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify what is explained and who receives the explanation.",
+            "ru": "Определи, что объясняют и кому.",
+            "kk": "Не түсіндірілгенін және кімге екенін анықта."
+          },
+          {
+            "en": "The new rule is already the direct object.",
+            "ru": "The new rule уже является прямым дополнением.",
+            "kk": "The new rule — тура толықтауыш."
+          },
+          {
+            "en": "To introduces the recipient after explain something.",
+            "ru": "To вводит адресата после explain something.",
+            "kk": "To explain something тіркесінен кейін адресатты енгізеді."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence: The librarian explained the new rule to the visitors.",
+          "ru": "Прочитай завершённое предложение: The librarian explained the new rule to the visitors.",
+          "kk": "Толық сөйлемді оқы: The librarian explained the new rule to the visitors."
+        },
+        "trap": {
+          "en": "At is not the recipient preposition with explain.",
+          "ru": "At не является предлогом адресата с explain.",
+          "kk": "At explain етістігімен адресат предлогы емес."
+        },
+        "alternative": {
+          "en": "The visitors received an explanation of the rule is a paraphrase.",
+          "ru": "The visitors received an explanation of the rule — перефразирование.",
+          "kk": "The visitors received an explanation of the rule — мағынаны басқаша жеткізу."
+        },
+        "mnemonic": {
+          "en": "Explain WHAT → TO WHOM; do not copy the two-object pattern of give.",
+          "ru": "Explain ЧТО → КОМУ через TO; не копируй конструкцию give с двумя дополнениями.",
+          "kk": "Explain НЕНІ → КІМГЕ, TO арқылы; give етістігінің екі толықтауышты үлгісін көшірме."
+        },
+        "recall_prompt": {
+          "en": "Use explain in a sentence about a teacher and a difficult idea.",
+          "ru": "Используй explain в предложении об учителе и сложной идее.",
+          "kk": "Мұғалім мен күрделі ой туралы сөйлемде explain сөзін қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Please explain the procedure ___ me. (to/of)",
+            "ru": "Вставь подходящий вариант: Please explain the procedure ___ me. (to/of)",
+            "kk": "Дұрыс нұсқаны қой: Please explain the procedure ___ me. (to/of)"
+          },
+          "answer": "to",
+          "solution": {
+            "en": "To introduces the recipient me.",
+            "ru": "To вводит адресата me.",
+            "kk": "To me адресатын енгізеді."
+          }
+        },
+        "option_rationales": {
+          "to": {
+            "en": "To introduces the recipient after explain something.",
+            "ru": "To вводит адресата после explain something.",
+            "kk": "To explain something тіркесінен кейін адресатты енгізеді."
+          },
+          "at": {
+            "en": "At is not the recipient preposition with explain.",
+            "ru": "At не является предлогом адресата с explain.",
+            "kk": "At explain етістігімен адресат предлогы емес."
+          },
+          "of": {
+            "en": "Of does not introduce the recipient here.",
+            "ru": "Of здесь не вводит адресата.",
+            "kk": "Of мұнда адресатты енгізбейді."
+          },
+          "by": {
+            "en": "By commonly marks means or a passive agent, not this recipient.",
+            "ru": "By обычно обозначает средство или деятеля в пассиве, а не этого адресата.",
+            "kk": "By әдетте құралды не ырықсыз әрекет иесін білдіреді, бұл адресатты емес."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-087",
+      "level": "B1",
+      "skill": "modal_prohibition_vs_absence_obligation",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Entry is prohibited beyond this sign. You ___ enter the restricted area.",
+      "options_en": [
+        "needn't",
+        "don't have to",
+        "mustn't",
+        "might"
+      ],
+      "key": "C",
+      "answer_en": "mustn't",
+      "explanation": {
+        "en": "Mustn't expresses the prohibition stated in the sign.",
+        "ru": "Mustn't выражает запрет, указанный на знаке.",
+        "kk": "Mustn't белгіде көрсетілген тыйымды білдіреді."
+      },
+      "transfer": {
+        "stem_en": "Photography is forbidden here. You ___ take pictures. (mustn't/needn't)",
+        "answer_en": "mustn't"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Mustn't expresses prohibition; needn't and don't have to express absence of obligation.",
+          "ru": "Mustn't выражает запрет; needn't и don't have to означают отсутствие обязанности.",
+          "kk": "Mustn't тыйымды білдіреді; needn't және don't have to міндеттің жоқтығын білдіреді."
+        },
+        "hint": {
+          "en": "Read the meaning of the first sentence.",
+          "ru": "Прочитай смысл первого предложения.",
+          "kk": "Бірінші сөйлемнің мағынасын оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the meaning of the first sentence.",
+            "ru": "Прочитай смысл первого предложения.",
+            "kk": "Бірінші сөйлемнің мағынасын оқы."
+          },
+          {
+            "en": "Is entering optional, forbidden or merely possible?",
+            "ru": "Вход необязателен, запрещён или просто возможен?",
+            "kk": "Кіру міндетті емес пе, тыйым салынған ба, әлде мүмкін бе?"
+          },
+          {
+            "en": "Choose the modal that expresses a rule against doing the action.",
+            "ru": "Выбери модальный глагол, выражающий запрет действия.",
+            "kk": "Әрекетке тыйым білдіретін модаль етістікті таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read the meaning of the first sentence.",
+            "ru": "Прочитай смысл первого предложения.",
+            "kk": "Бірінші сөйлемнің мағынасын оқы."
+          },
+          {
+            "en": "Is entering optional, forbidden or merely possible?",
+            "ru": "Вход необязателен, запрещён или просто возможен?",
+            "kk": "Кіру міндетті емес пе, тыйым салынған ба, әлде мүмкін бе?"
+          },
+          {
+            "en": "Mustn't expresses the prohibition stated in the sign.",
+            "ru": "Mustn't выражает запрет, указанный на знаке.",
+            "kk": "Mustn't белгіде көрсетілген тыйымды білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence: Entry is prohibited beyond this sign. You mustn't enter the restricted area.",
+          "ru": "Прочитай завершённое предложение: Entry is prohibited beyond this sign. You mustn't enter the restricted area.",
+          "kk": "Толық сөйлемді оқы: Entry is prohibited beyond this sign. You mustn't enter the restricted area."
+        },
+        "trap": {
+          "en": "Might expresses possibility rather than prohibition.",
+          "ru": "Might выражает возможность, а не запрет.",
+          "kk": "Might тыйымды емес, мүмкіндікті білдіреді."
+        },
+        "alternative": {
+          "en": "Entering is not permitted expresses the same restriction.",
+          "ru": "Entering is not permitted выражает тот же запрет.",
+          "kk": "Entering is not permitted сол тыйымды білдіреді."
+        },
+        "mnemonic": {
+          "en": "Red stop sign = prohibition; optional checklist item = no obligation.",
+          "ru": "Красный знак стоп — запрет; необязательный пункт списка — нет обязанности.",
+          "kk": "Қызыл тоқтау белгісі — тыйым; міндетті емес тармақ — міндет жоқ."
+        },
+        "recall_prompt": {
+          "en": "Contrast two rules: one forbids phones and one makes homework optional.",
+          "ru": "Сравни два правила: одно запрещает телефоны, другое делает домашнюю работу необязательной.",
+          "kk": "Екі ережені салыстыр: бірі телефонға тыйым салады, екіншісі үй жұмысын міндетті етпейді."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Photography is forbidden here. You ___ take pictures. (mustn't/needn't)",
+            "ru": "Вставь подходящий вариант: Photography is forbidden here. You ___ take pictures. (mustn't/needn't)",
+            "kk": "Дұрыс нұсқаны қой: Photography is forbidden here. You ___ take pictures. (mustn't/needn't)"
+          },
+          "answer": "mustn't",
+          "solution": {
+            "en": "Forbidden requires a prohibition, not absence of obligation.",
+            "ru": "Forbidden требует запрета, а не отсутствия обязанности.",
+            "kk": "Forbidden міндеттің жоқтығын емес, тыйымды талап етеді."
+          }
+        },
+        "option_rationales": {
+          "needn't": {
+            "en": "Needn't means not necessary, not forbidden.",
+            "ru": "Needn't значит не обязательно, а не запрещено.",
+            "kk": "Needn't міндетті емес дегенді білдіреді, тыйым емес."
+          },
+          "don't have to": {
+            "en": "Don't have to removes obligation but does not forbid the action.",
+            "ru": "Don't have to снимает обязанность, но не запрещает действие.",
+            "kk": "Don't have to міндетті алып тастайды, бірақ әрекетке тыйым салмайды."
+          },
+          "mustn't": {
+            "en": "Mustn't expresses the prohibition stated in the sign.",
+            "ru": "Mustn't выражает запрет, указанный на знаке.",
+            "kk": "Mustn't белгіде көрсетілген тыйымды білдіреді."
+          },
+          "might": {
+            "en": "Might expresses possibility rather than prohibition.",
+            "ru": "Might выражает возможность, а не запрет.",
+            "kk": "Might тыйымды емес, мүмкіндікті білдіреді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-088",
+      "level": "B2",
+      "skill": "passive_reporting_perfect_infinitive",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The archive was destroyed in 1902, according to historians. It is believed ___ in a fire. Choose the passive perfect infinitive.",
+      "options_en": [
+        "to destroy",
+        "to be destroying",
+        "to have destroyed",
+        "to have been destroyed"
+      ],
+      "key": "D",
+      "answer_en": "to have been destroyed",
+      "explanation": {
+        "en": "To have been destroyed is both perfect and passive.",
+        "ru": "To have been destroyed — перфектный пассивный инфинитив.",
+        "kk": "To have been destroyed — перфект ырықсыз инфинитив."
+      },
+      "transfer": {
+        "stem_en": "The documents are thought ___ last century. (to have been lost/to have lost; the documents disappeared)",
+        "answer_en": "to have been lost"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A perfect passive infinitive in a reporting construction locates the event earlier than the reporting time and makes the subject the recipient of the action.",
+          "ru": "Перфектный пассивный инфинитив в конструкции сообщения относит событие к более раннему времени и делает подлежащее объектом действия.",
+          "kk": "Хабарлау құрылымындағы перфект ырықсыз инфинитив оқиғаны хабарлау уақытынан бұрын орналастырып, бастауышты әрекет нысаны етеді."
+        },
+        "hint": {
+          "en": "Identify whether the archive acted or received the action.",
+          "ru": "Определи, действовал архив сам или подвергся действию.",
+          "kk": "Мұрағат өзі әрекет етті ме, әлде әрекетке ұшырады ма?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify whether the archive acted or received the action.",
+            "ru": "Определи, действовал архив сам или подвергся действию.",
+            "kk": "Мұрағат өзі әрекет етті ме, әлде әрекетке ұшырады ма?"
+          },
+          {
+            "en": "Compare the time of the fire with the present reporting time.",
+            "ru": "Сравни время пожара с настоящим временем сообщения.",
+            "kk": "Өрт уақытын қазіргі хабарлау уақытымен салыстыр."
+          },
+          {
+            "en": "Choose the infinitive that combines anterior time and passive voice.",
+            "ru": "Выбери инфинитив, совмещающий предшествование и пассивный залог.",
+            "kk": "Бұрынғы уақыт пен ырықсыз етістікті біріктіретін инфинитивті таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify whether the archive acted or received the action.",
+            "ru": "Определи, действовал архив сам или подвергся действию.",
+            "kk": "Мұрағат өзі әрекет етті ме, әлде әрекетке ұшырады ма?"
+          },
+          {
+            "en": "Compare the time of the fire with the present reporting time.",
+            "ru": "Сравни время пожара с настоящим временем сообщения.",
+            "kk": "Өрт уақытын қазіргі хабарлау уақытымен салыстыр."
+          },
+          {
+            "en": "To have been destroyed is both perfect and passive.",
+            "ru": "To have been destroyed — перфектный пассивный инфинитив.",
+            "kk": "To have been destroyed — перфект ырықсыз инфинитив."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence: The archive was destroyed in 1902, according to historians. It is believed to have been destroyed in a fire. Choose the passive perfect infinitive.",
+          "ru": "Прочитай завершённое предложение: The archive was destroyed in 1902, according to historians. It is believed to have been destroyed in a fire. Choose the passive perfect infinitive.",
+          "kk": "Толық сөйлемді оқы: The archive was destroyed in 1902, according to historians. It is believed to have been destroyed in a fire. Choose the passive perfect infinitive."
+        },
+        "trap": {
+          "en": "To destroy is active and does not mark anteriority.",
+          "ru": "To destroy — активная форма без предшествования.",
+          "kk": "To destroy — бұрынғы уақытты білдірмейтін белсенді түр."
+        },
+        "alternative": {
+          "en": "It is believed that the archive was destroyed in a fire makes time and voice explicit.",
+          "ru": "It is believed that the archive was destroyed in a fire явно показывает время и залог.",
+          "kk": "It is believed that the archive was destroyed in a fire уақыт пен етісті анық көрсетеді."
+        },
+        "mnemonic": {
+          "en": "Two switches: BEFORE → have; RECEIVER → been + past participle.",
+          "ru": "Два переключателя: РАНЬШЕ → have; ОБЪЕКТ ДЕЙСТВИЯ → been + причастие.",
+          "kk": "Екі ауыстырғыш: БҰРЫН → have; ӘРЕКЕТ НЫСАНЫ → been + есімше."
+        },
+        "recall_prompt": {
+          "en": "Rewrite It is thought that the painting was stolen using a perfect passive infinitive.",
+          "ru": "Перепиши It is thought that the painting was stolen с перфектным пассивным инфинитивом.",
+          "kk": "It is thought that the painting was stolen сөйлемін перфект ырықсыз инфинитивпен қайта жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The documents are thought ___ last century. (to have been lost/to have lost; the documents disappeared)",
+            "ru": "Вставь подходящий вариант: The documents are thought ___ last century. (to have been lost/to have lost; the documents disappeared)",
+            "kk": "Дұрыс нұсқаны қой: The documents are thought ___ last century. (to have been lost/to have lost; the documents disappeared)"
+          },
+          "answer": "to have been lost",
+          "solution": {
+            "en": "The documents received the earlier action, so the infinitive is perfect and passive.",
+            "ru": "Документы подверглись более раннему действию, поэтому инфинитив перфектный и пассивный.",
+            "kk": "Құжаттар бұрынғы әрекетке ұшыраған, сондықтан инфинитив перфект әрі ырықсыз."
+          }
+        },
+        "option_rationales": {
+          "to destroy": {
+            "en": "To destroy is active and does not mark anteriority.",
+            "ru": "To destroy — активная форма без предшествования.",
+            "kk": "To destroy — бұрынғы уақытты білдірмейтін белсенді түр."
+          },
+          "to be destroying": {
+            "en": "To be destroying describes an ongoing active process.",
+            "ru": "To be destroying описывает продолжающийся активный процесс.",
+            "kk": "To be destroying жүріп жатқан белсенді әрекетті сипаттайды."
+          },
+          "to have destroyed": {
+            "en": "To have destroyed marks earlier time but uses active voice.",
+            "ru": "To have destroyed обозначает предшествование, но использует активный залог.",
+            "kk": "To have destroyed бұрынғы уақытты білдіреді, бірақ белсенді етістікті қолданады."
+          },
+          "to have been destroyed": {
+            "en": "To have been destroyed is both perfect and passive.",
+            "ru": "To have been destroyed — перфектный пассивный инфинитив.",
+            "kk": "To have been destroyed — перфект ырықсыз инфинитив."
+          }
+        }
+      }
     }
   ]
 }
