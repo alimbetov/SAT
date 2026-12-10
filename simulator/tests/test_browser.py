@@ -207,8 +207,11 @@ class SimulatorTests(unittest.TestCase):
     def test_coach_fallback_localization_and_profile_isolation(self):
         self.select_hero("Iron Man")
         self.change_bank("sm", "R13-SM-001")
-        self.page.evaluate("state().positions.sm=14;save();render()")
-        expect(self.page.locator("#meta")).to_contain_text("R13-SM-015")
+        # Synthetic missing-EXTRA fixture in this isolated page only.
+        # Do not depend on an uncovered production question: coverage can reach 100%.
+        self.assertTrue(self.page.evaluate("Boolean(current().pedagogy?.hint?.en)"))
+        self.page.evaluate("delete current().pedagogy;render()")
+        self.assertFalse(self.page.evaluate("Boolean(current().pedagogy)"))
         self.page.locator("#lang").select_option("kk")
         self.page.locator("#coachHint").click()
         self.page.locator("#coachMore").click()
