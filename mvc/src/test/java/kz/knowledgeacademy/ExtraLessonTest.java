@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1099,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1099,transfers);
+            assertEquals(1105,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1105,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -168,7 +168,7 @@ class ExtraLessonTest {
             // EXTRA transfer uses a noun phrase, unlike the legacy transfer with a clause.
             assertFalse(bank.checkTransfer("ef",33,lang,"Although").orElseThrow().correct());
         }
-        assertTrue(bank.progressiveHint("tm",16,"en",1).isEmpty());
+        assertTrue(bank.progressiveHint("tm",29,"en",1).isEmpty());
     }
     @Test void mixedAlgebraExtraR72A(){
         var bank=new QuestionBank(new ObjectMapper());
@@ -263,6 +263,18 @@ class ExtraLessonTest {
             assertTrue(bank.extra("tm",n,lang).isPresent(),"tm/"+n);
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("tm",n,lang,h).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("tm",n,lang,transfers.get(n-7)).orElseThrow().correct(),"tm/"+n);
+            assertFalse(bank.checkTransfer("tm",n,lang,"wrong answer").orElseThrow().correct());
+        }
+    }
+    @Test void timedMathExtraR72B4(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var answers=java.util.List.of("6","3","12/5","6","25","k=8 or k=-4");
+        var transfers=java.util.List.of("4","-8/5","4","6","22","-2");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=23;n<=28;n++){
+            assertTrue(bank.check("tm",n,lang,answers.get(n-23)).correct(),"tm/"+n);
+            assertTrue(bank.extra("tm",n,lang).isPresent(),"tm/"+n);
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("tm",n,lang,h).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("tm",n,lang,transfers.get(n-23)).orElseThrow().correct(),"tm/"+n);
             assertFalse(bank.checkTransfer("tm",n,lang,"wrong answer").orElseThrow().correct());
         }
     }

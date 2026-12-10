@@ -78,3 +78,6 @@ Mixed Math 80/80 reached by concurrent R7.2A.5 commit. Six original timed items 
 
 ## Knowledge Academy R7.2B.2 — Timed Mathematics expansion
 Nine additional task-specific localized EXTRA and H1–H3 for PV2-TIMED-1-07–15. Timed 15/44; mathematics EXTRA 772/849; global EXTRA 1092/1169 and individual hints 590/1169 based on previous inventory. Original question fields and keys preserved. JVM main/transfer assertions and browser fallback updated. Author checks only; exact SHA CI and independent review pending.
+
+## Knowledge Academy R7.2B.3–4 — Timed Module 1 closure and Module 2 expansion
+Concurrent commit 174f8792 completed module 1 (22/22). Six additional task-specific trilingual EXTRA and H1–H3 for PV2-TIMED-2-01–06; timed total 28/44. Original fields and keys retained. Fixed stale JVM/browser fallback tests to target uncovered item 29. Global EXTRA 1105; author checks only, exact-SHA CI and independent review pending.
