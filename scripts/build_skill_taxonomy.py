@@ -334,6 +334,164 @@ CS_TOPICS = {
     "ai_train_test_leakage": "cs.ai.evaluation",
     "ai_accuracy_imbalance": "cs.ai.evaluation"
 }
+# English grammar candidates preserve level, tense and form as distinct raw groups.
+ENGLISH_FOUNDATION_TOPICS = {
+    "articles": "english.grammar.nouns.articles",
+    "indefinite_article_sound": "english.grammar.nouns.articles",
+    "irregular_plural": "english.grammar.nouns.plurals",
+    "plural_spelling": "english.grammar.nouns.plurals",
+    "plural_es": "english.grammar.nouns.plurals",
+    "possessives": "english.grammar.nouns.possession",
+    "possessive_noun": "english.grammar.nouns.possession",
+    "possessive_pronouns": "english.grammar.nouns.possession",
+    "plural_possessive": "english.grammar.nouns.possession",
+    "demonstratives": "english.grammar.nouns.determiners",
+    "countability": "english.grammar.nouns.determiners",
+    "quantifiers_uncountable": "english.grammar.nouns.determiners",
+    "quantifiers_negative_any": "english.grammar.nouns.determiners",
+    "few_little": "english.grammar.nouns.determiners",
+    "both_neither": "english.grammar.nouns.determiners",
+    "countable_how_many": "english.grammar.nouns.determiners",
+    "pronouns": "english.grammar.nouns.pronouns",
+    "object_pronouns": "english.grammar.nouns.pronouns",
+    "reflexive_pronouns": "english.grammar.nouns.pronouns",
+    "substitute_ones": "english.grammar.nouns.pronouns",
+    "ordinal_numbers": "english.grammar.nouns.numbers",
+    "to_be": "english.grammar.verbs.be",
+    "to_be_question": "english.grammar.verbs.be",
+    "subject_verb_be": "english.grammar.verbs.be",
+    "there_is_are": "english.grammar.verbs.be",
+    "short_answers": "english.grammar.verbs.be",
+    "present_simple": "english.grammar.verbs.present_simple",
+    "present_simple_negative": "english.grammar.verbs.present_simple",
+    "present_simple_question": "english.grammar.verbs.present_simple",
+    "frequency_adverbs": "english.grammar.verbs.present_simple",
+    "frequency_questions": "english.grammar.verbs.present_simple",
+    "stative_verb": "english.grammar.verbs.present_simple",
+    "present_continuous": "english.grammar.verbs.present_continuous",
+    "past_simple": "english.grammar.verbs.past_simple",
+    "past_simple_question": "english.grammar.verbs.past_simple",
+    "past_simple_negative": "english.grammar.verbs.past_simple",
+    "past_simple_irregular": "english.grammar.verbs.past_simple",
+    "past_time_ago": "english.grammar.verbs.past_simple",
+    "past_continuous": "english.grammar.verbs.past_continuous",
+    "future": "english.grammar.verbs.future",
+    "going_to_evidence": "english.grammar.verbs.future",
+    "future_continuous": "english.grammar.verbs.future",
+    "future_perfect": "english.grammar.verbs.future",
+    "present_perfect": "english.grammar.verbs.present_perfect",
+    "present_perfect_since": "english.grammar.verbs.present_perfect",
+    "present_perfect_yet": "english.grammar.verbs.present_perfect",
+    "present_perfect_continuous": "english.grammar.verbs.present_perfect",
+    "past_perfect": "english.grammar.verbs.past_perfect",
+    "past_perfect_continuous": "english.grammar.verbs.past_perfect",
+    "modals": "english.grammar.verbs.modals",
+    "modals_permission": "english.grammar.verbs.modals",
+    "modal_prohibition_vs_absence_obligation": "english.grammar.verbs.modals",
+    "obligation_past": "english.grammar.verbs.modals",
+    "can_ability": "english.grammar.verbs.modals",
+    "modal_perfect": "english.grammar.verbs.modal_perfect",
+    "modal_perfect_unnecessary": "english.grammar.verbs.modal_perfect",
+    "negative_past_deduction": "english.grammar.verbs.modal_perfect",
+    "passive_present": "english.grammar.verbs.passive",
+    "passive_past": "english.grammar.verbs.passive",
+    "modal_passive": "english.grammar.verbs.passive",
+    "passive_reporting_perfect_infinitive": "english.grammar.verbs.passive",
+    "passive_present_perfect": "english.grammar.verbs.passive",
+    "gerund": "english.grammar.verbs.verb_patterns",
+    "infinitive": "english.grammar.verbs.verb_patterns",
+    "gerund_after_preposition": "english.grammar.verbs.verb_patterns",
+    "verb_pattern_stop": "english.grammar.verbs.verb_patterns",
+    "remember_gerund": "english.grammar.verbs.verb_patterns",
+    "be_used_to_gerund": "english.grammar.verbs.verb_patterns",
+    "used_to": "english.grammar.verbs.verb_patterns",
+    "causative_have": "english.grammar.verbs.causative",
+    "imperatives": "english.grammar.verbs.imperatives",
+    "affirmative_imperative": "english.grammar.verbs.imperatives",
+    "first_conditional": "english.grammar.clauses.conditionals",
+    "second_conditional": "english.grammar.clauses.conditionals",
+    "third_conditional": "english.grammar.clauses.conditionals",
+    "mixed_conditional": "english.grammar.clauses.conditionals",
+    "inversion_had_conditional": "english.grammar.clauses.conditionals",
+    "inversion_were_to": "english.grammar.clauses.conditionals",
+    "relative_clause": "english.grammar.clauses.relative",
+    "relative_clauses": "english.grammar.clauses.relative",
+    "nonrestrictive_relative": "english.grammar.clauses.relative",
+    "reduced_relative": "english.grammar.clauses.relative",
+    "relative_adverb_where": "english.grammar.clauses.relative",
+    "formal_preposition_relative": "english.grammar.clauses.relative",
+    "reported_speech": "english.grammar.clauses.reported",
+    "reported_questions": "english.grammar.clauses.reported",
+    "reported_command": "english.grammar.clauses.reported",
+    "nominal_clause": "english.grammar.clauses.nominal",
+    "nominal_what_clause": "english.grammar.clauses.nominal",
+    "concession": "english.grammar.clauses.concession",
+    "contrast_concession": "english.grammar.clauses.concession",
+    "concessive_adverbial_clause": "english.grammar.clauses.concession",
+    "connectors": "english.grammar.clauses.connectors",
+    "future_time_clause": "english.grammar.clauses.time",
+    "purpose_so_that": "english.grammar.clauses.purpose",
+    "participle_clause": "english.grammar.clauses.participle",
+    "participle_perfect": "english.grammar.clauses.participle",
+    "wish_past": "english.grammar.clauses.wish_preference",
+    "wish_present_state": "english.grammar.clauses.wish_preference",
+    "would_rather_other_subject": "english.grammar.clauses.wish_preference",
+    "inversion": "english.grammar.syntax.inversion",
+    "inversion_negative": "english.grammar.syntax.inversion",
+    "not_only_inversion": "english.grammar.syntax.inversion",
+    "no_sooner_inversion": "english.grammar.syntax.inversion",
+    "cleft_sentence": "english.grammar.syntax.emphasis",
+    "parallelism": "english.grammar.syntax.parallelism",
+    "subjunctive": "english.grammar.syntax.subjunctive",
+    "wh_question_place": "english.grammar.syntax.questions",
+    "question_tag": "english.grammar.syntax.questions",
+    "whose_question": "english.grammar.syntax.questions",
+    "embedded_question_order": "english.grammar.syntax.questions",
+    "so_agreement": "english.grammar.syntax.agreement",
+    "comparatives": "english.grammar.modifiers.comparison",
+    "superlatives": "english.grammar.modifiers.comparison",
+    "equal_comparison": "english.grammar.modifiers.comparison",
+    "comparative_adverb": "english.grammar.modifiers.comparison",
+    "comparative_correlative": "english.grammar.modifiers.comparison",
+    "too_enough": "english.grammar.modifiers.degree",
+    "enough_infinitive": "english.grammar.modifiers.degree",
+    "adjectives_ed_ing": "english.grammar.modifiers.adjectives",
+    "adverb_manner": "english.grammar.modifiers.adverbs",
+    "prepositions_time": "english.grammar.prepositions.time",
+    "prepositions_duration": "english.grammar.prepositions.time",
+    "preposition_weekday": "english.grammar.prepositions.time",
+    "prepositions_place": "english.grammar.prepositions.place",
+    "preposition_transport": "english.grammar.prepositions.transport",
+    "indirect_object_preposition": "english.grammar.prepositions.complements"
+}
+ENGLISH_DIAGNOSTIC_TOPICS = {
+    "de": {
+        "EN-A1-02": "english.grammar.verbs.present_simple",
+        "EN-B1-03": "english.grammar.clauses.conditionals",
+        "EN-B2-02": "english.grammar.clauses.conditionals"
+    },
+    "pi": {
+        "EN-A1-01": "english.grammar.verbs.be",
+        "EN-A2-02": "english.grammar.verbs.past_simple"
+    }
+}
+SPLIT_CANDIDATES.update({
+    ("de", "EN-A1-03"): {"D1-EN-A1-03-Q1":"english.grammar.nouns.articles","D1-EN-A1-03-Q2":"english.grammar.nouns.plurals","D1-EN-A1-03-Q3":"english.grammar.nouns.determiners","D1-EN-A1-03-Q4":"english.grammar.nouns.articles","D1-EN-A1-03-Q5":"english.grammar.nouns.articles"},
+    ("de", "EN-A1-04"): {"D1-EN-A1-04-Q1":"english.grammar.verbs.be","D1-EN-A1-04-Q2":"english.grammar.verbs.be","D1-EN-A1-04-Q3":"english.grammar.prepositions.place","D1-EN-A1-04-Q4":"english.grammar.verbs.be","D1-EN-A1-04-Q5":"english.grammar.verbs.be"},
+    ("de", "EN-A1-05"): {"D1-EN-A1-05-Q1":"english.grammar.nouns.possession","D1-EN-A1-05-Q2":"english.grammar.nouns.possession","D1-EN-A1-05-Q3":"english.grammar.verbs.modals","D1-EN-A1-05-Q4":"english.grammar.syntax.questions","D1-EN-A1-05-Q5":"english.grammar.verbs.present_simple"},
+    ("de", "EN-A2-01"): {"D1-EN-A2-01-Q1":"english.grammar.verbs.present_simple","D1-EN-A2-01-Q2":"english.grammar.verbs.present_continuous","D1-EN-A2-01-Q3":"english.grammar.verbs.present_continuous","D1-EN-A2-01-Q4":"english.grammar.verbs.present_simple","D1-EN-A2-01-Q5":"english.grammar.verbs.present_continuous"},
+    ("de", "EN-A2-03"): {"D1-EN-A2-03-Q1":"english.grammar.verbs.future","D1-EN-A2-03-Q2":"english.grammar.verbs.future","D1-EN-A2-03-Q3":"english.grammar.verbs.future","D1-EN-A2-03-Q4":"english.grammar.verbs.future","D1-EN-A2-03-Q5":"english.grammar.clauses.conditionals"},
+    ("de", "EN-A2-04"): {"D1-EN-A2-04-Q1":"english.grammar.nouns.determiners","D1-EN-A2-04-Q2":"english.grammar.nouns.determiners","D1-EN-A2-04-Q3":"english.grammar.modifiers.comparison","D1-EN-A2-04-Q4":"english.grammar.modifiers.comparison","D1-EN-A2-04-Q5":"english.grammar.modifiers.comparison"},
+    ("de", "EN-A2-05"): {"D1-EN-A2-05-Q1":"english.grammar.verbs.modals","D1-EN-A2-05-Q2":"english.grammar.verbs.modals","D1-EN-A2-05-Q3":"english.grammar.verbs.modals","D1-EN-A2-05-Q4":"english.grammar.clauses.conditionals","D1-EN-A2-05-Q5":"english.grammar.clauses.connectors"},
+    ("de", "EN-B1-02"): {"D1-EN-B1-02-Q1":"english.grammar.verbs.past_continuous","D1-EN-B1-02-Q2":"english.grammar.verbs.past_continuous","D1-EN-B1-02-Q3":"english.grammar.verbs.past_simple","D1-EN-B1-02-Q4":"english.grammar.verbs.past_continuous","D1-EN-B1-02-Q5":"english.grammar.verbs.past_continuous"},
+    ("de", "EN-B1-04"): {"D1-EN-B1-04-Q1":"english.grammar.clauses.relative","D1-EN-B1-04-Q2":"english.grammar.clauses.relative","D1-EN-B1-04-Q3":"english.grammar.verbs.passive","D1-EN-B1-04-Q4":"english.grammar.verbs.passive","D1-EN-B1-04-Q5":"english.grammar.clauses.relative"},
+    ("de", "EN-B1-05"): {"D1-EN-B1-05-Q1":"english.grammar.clauses.reported","D1-EN-B1-05-Q2":"english.grammar.clauses.reported","D1-EN-B1-05-Q3":"english.grammar.verbs.verb_patterns","D1-EN-B1-05-Q4":"english.grammar.verbs.verb_patterns","D1-EN-B1-05-Q5":"english.grammar.clauses.reported"},
+    ("de", "EN-B2-01"): {"D1-EN-B2-01-Q1":"english.grammar.verbs.past_perfect","D1-EN-B2-01-Q2":"english.grammar.verbs.future","D1-EN-B2-01-Q3":"english.grammar.verbs.past_perfect","D1-EN-B2-01-Q4":"english.grammar.verbs.past_perfect","D1-EN-B2-01-Q5":"english.grammar.verbs.past_perfect"},
+    ("de", "EN-B2-03"): {"D1-EN-B2-03-Q1":"english.grammar.verbs.causative","D1-EN-B2-03-Q2":"english.grammar.verbs.passive","D1-EN-B2-03-Q3":"english.grammar.verbs.causative","D1-EN-B2-03-Q4":"english.grammar.verbs.passive","D1-EN-B2-03-Q5":"english.grammar.verbs.passive"},
+    ("de", "EN-B2-05"): {"D1-EN-B2-05-Q1":"english.grammar.clauses.concession","D1-EN-B2-05-Q2":"english.grammar.clauses.concession","D1-EN-B2-05-Q3":"english.grammar.syntax.inversion","D1-EN-B2-05-Q4":"english.grammar.syntax.inversion","D1-EN-B2-05-Q5":"english.grammar.syntax.emphasis"},
+    ("pi", "EN-B1-01"): {"D1-EN-B1-01-Q1":"english.grammar.verbs.present_perfect","D1-EN-B1-01-Q2":"english.grammar.verbs.past_simple","D1-EN-B1-01-Q3":"english.grammar.verbs.present_perfect","D1-EN-B1-01-Q4":"english.grammar.verbs.present_perfect","D1-EN-B1-01-Q5":"english.grammar.verbs.present_perfect"},
+    ("pi", "EN-B2-04"): {"D1-EN-B2-04-Q1":"english.grammar.verbs.modals","D1-EN-B2-04-Q2":"english.grammar.verbs.modal_perfect","D1-EN-B2-04-Q3":"english.grammar.verbs.modal_perfect","D1-EN-B2-04-Q4":"english.grammar.verbs.modal_perfect","D1-EN-B2-04-Q5":"english.grammar.verbs.modal_perfect"},
+})
 METRICS = ("extra", "hints", "mnemonic", "recall", "transfer")
 
 
@@ -344,6 +502,10 @@ def raw_id(bank, skill):
 
 
 def topic_candidate(bank, skill):
+    if bank == "ef":
+        return ENGLISH_FOUNDATION_TOPICS.get(skill)
+    if bank in ENGLISH_DIAGNOSTIC_TOPICS and skill in ENGLISH_DIAGNOSTIC_TOPICS[bank]:
+        return ENGLISH_DIAGNOSTIC_TOPICS[bank][skill]
     if bank == "cs":
         return CS_TOPICS.get(skill)
     if bank in MIXED_TIMED_TOPICS:
@@ -491,7 +653,10 @@ def self_test():
     assert len(SAT_MATH_TOPICS) == 48
     assert len(FOUNDATION_TOPICS) == 16
     assert len(set(SPLIT_CANDIDATES[("sm", "inequality_count")].values())) == 2
-    assert topic_candidate("pi", "EN-A1-01") is None
+    assert topic_candidate("pi", "EN-A1-01") == "english.grammar.verbs.be"
+    assert topic_candidate("de", "EN-A1-03") is None
+    assert len(ENGLISH_FOUNDATION_TOPICS) == 127
+    assert len(SPLIT_CANDIDATES[("de", "EN-A1-03")]) == 5
     assert topic_candidate("dm", "ADV-99") is None
     assert raw_id("mm", "Slope") != raw_id("tm", "Slope")
     assert raw_id("mm", "Slope") == raw_id("mm", "Slope")
