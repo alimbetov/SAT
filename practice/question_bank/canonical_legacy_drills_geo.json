@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations. Independent review and translation pending. R5.6B.1: 20 area/volume drills localized; original keys preserved. R5.6B.2: circles and lines/angles/triangles localized, including two documented source corrections (degenerate triangle and nonvertical slopes).",
+  "notes": "Original source questions and key explanations. Independent review and translation pending. R5.6B.1: 20 area/volume drills localized; original keys preserved. R5.6B.2: circles and lines/angles/triangles localized, including two documented source corrections (degenerate triangle and nonvertical slopes). R5.6B.3: right triangles and trigonometry localized; 80/80 geometry drills. Independent review pending.",
   "questions": [
     {
       "id": "PV2-DR-GEO-area_volume-1-01",
@@ -1928,7 +1928,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "identify 90° first."
+        "ru": "Напротив прямого угла. Она является самой длинной стороной прямоугольного треугольника.",
+        "kk": "Тік бұрышқа қарсы. Ол тікбұрышты үшбұрыштың ең ұзын қабырғасы.",
+        "en": "Opposite the right angle; it is the longest side."
       },
       "stem_en": "Hypotenuse is always:",
       "options_en": [
@@ -1938,7 +1940,35 @@
         "vertical"
       ],
       "key": "A",
-      "answer_en": "opposite90°"
+      "answer_en": "opposite90°",
+      "stem": {
+        "en": "Hypotenuse is always:",
+        "ru": "Гипотенуза всегда расположена:",
+        "kk": "Гипотенуза әрқашан қайда орналасады?"
+      },
+      "options_localized": [
+        {
+          "en": "opposite90°",
+          "ru": "Напротив 90°",
+          "kk": "90°-қа қарсы"
+        },
+        {
+          "en": "shortest side",
+          "ru": "Самая короткая сторона",
+          "kk": "Ең қысқа қабырға"
+        },
+        {
+          "en": "adjacent to every angle",
+          "ru": "Прилежит к каждому углу",
+          "kk": "Әр бұрышқа іргелес"
+        },
+        {
+          "en": "vertical",
+          "ru": "Вертикальная",
+          "kk": "Тік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-02",
@@ -1950,10 +1980,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "3-4-5/Pythagorean."
+        "ru": "c=√(3²+4²)=5.",
+        "kk": "c=√(3²+4²)=5.",
+        "en": "c=√(3²+4²)=5."
       },
       "stem_en": "Right triangle legs3 and4. Find hypotenuse.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Right triangle legs3 and4. Find hypotenuse.",
+        "ru": "Катеты прямоугольного треугольника 3 и 4. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыш катеттері 3 және 4. Гипотенузасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-03",
@@ -1965,7 +2003,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "SOH."
+        "ru": "Синус — отношение противолежащего катета к гипотенузе: 5/13.",
+        "kk": "Синус — қарсы катеттің гипотенузаға қатынасы: 5/13.",
+        "en": "Sine = opposite/hypotenuse = 5/13."
       },
       "stem_en": "Opposite=5,hypotenuse=13. sinθ?",
       "options_en": [
@@ -1975,7 +2015,35 @@
         "13/5"
       ],
       "key": "B",
-      "answer_en": "5/13"
+      "answer_en": "5/13",
+      "stem": {
+        "en": "Opposite=5,hypotenuse=13. sinθ?",
+        "ru": "Противолежащий θ катет 5, гипотенуза 13. Найдите sin θ.",
+        "kk": "θ-ға қарсы катет 5, гипотенуза 13. sin θ табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "5/12",
+          "ru": "5/12",
+          "kk": "5/12"
+        },
+        {
+          "en": "5/13",
+          "ru": "5/13",
+          "kk": "5/13"
+        },
+        {
+          "en": "12/13",
+          "ru": "12/13",
+          "kk": "12/13"
+        },
+        {
+          "en": "13/5",
+          "ru": "13/5",
+          "kk": "13/5"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-04",
@@ -1987,10 +2055,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "special triangle ratio."
+        "ru": "c=√(49+49)=7√2, значит a=7.",
+        "kk": "c=√(49+49)=7√2, демек a=7.",
+        "en": "c=√(49+49)=7√2, so a=7."
       },
       "stem_en": "45-45-90 triangle legs7. Hypotenuse=a√2; find a.",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "45-45-90 triangle legs7. Hypotenuse=a√2; find a.",
+        "ru": "В треугольнике 45°–45°–90° катеты 7. Гипотенуза a√2. Найдите a.",
+        "kk": "45°–45°–90° үшбұрышының катеттері 7. Гипотенуза a√2. a табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-05",
@@ -2002,10 +2078,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "hypotenuse2x."
+        "ru": "Отношение сторон 1:√3:2. Гипотенуза 2·4=8.",
+        "kk": "Қабырғалар қатынасы 1:√3:2. Гипотенуза 2·4=8.",
+        "en": "Side ratio 1:√3:2 gives hypotenuse 8."
       },
       "stem_en": "30-60-90 shortest side4. Find hypotenuse.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "30-60-90 shortest side4. Find hypotenuse.",
+        "ru": "В треугольнике 30°–60°–90° короткий катет 4. Найдите гипотенузу.",
+        "kk": "30°–60°–90° үшбұрышының қысқа катеті 4. Гипотенузасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-06",
@@ -2017,10 +2101,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "TOA."
+        "ru": "tan θ=6/8=0,75.",
+        "kk": "tan θ=6/8=0,75.",
+        "en": "tan θ=6/8=0.75."
       },
       "stem_en": "Opposite6, adjacent8. Find tanθ as decimal.",
-      "answer": "0.75"
+      "answer": "0.75",
+      "stem": {
+        "en": "Opposite6, adjacent8. Find tanθ as decimal.",
+        "ru": "Противолежащий θ катет 6, прилежащий 8. Найдите tan θ десятичной дробью.",
+        "kk": "θ-ға қарсы катет 6, іргелес катет 8. tan θ ондық бөлшекпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-07",
@@ -2032,7 +2124,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "complementary angles."
+        "ru": "Для дополнительных до 90° углов sin θ=cos(90°−θ). Поэтому cos 58°=k.",
+        "kk": "Қосындысы 90° болатын бұрыштар үшін sin θ=cos(90°−θ). Сондықтан cos 58°=k.",
+        "en": "sin θ=cos(90°−θ), so cos 58°=k."
       },
       "stem_en": "If sin32°=k, which equals k?",
       "options_en": [
@@ -2042,7 +2136,35 @@
         "tan58"
       ],
       "key": "B",
-      "answer_en": "cos58"
+      "answer_en": "cos58",
+      "stem": {
+        "en": "If sin32°=k, which equals k?",
+        "ru": "Если sin 32°=k, какое выражение также равно k?",
+        "kk": "sin 32°=k болса, қай өрнек те k-ға тең?"
+      },
+      "options_localized": [
+        {
+          "en": "cos32",
+          "ru": "cos32",
+          "kk": "cos32"
+        },
+        {
+          "en": "cos58",
+          "ru": "cos58",
+          "kk": "cos58"
+        },
+        {
+          "en": "sin58",
+          "ru": "sin58",
+          "kk": "sin58"
+        },
+        {
+          "en": "tan58",
+          "ru": "tan58",
+          "kk": "tan58"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-08",
@@ -2054,10 +2176,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "5-12-13."
+        "ru": "На горизонтальной поверхности образуется прямоугольный треугольник. h=√(13²−5²)=12.",
+        "kk": "Көлденең бетте тікбұрышты үшбұрыш пайда болады. h=√(13²−5²)=12.",
+        "en": "The right triangle gives h=√(13²−5²)=12."
       },
       "stem_en": "A 13-ft ladder stands5 ft from wall. Find height reached.",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "A 13-ft ladder stands5 ft from wall. Find height reached.",
+        "ru": "Лестница длиной 13 футов опирается на вертикальную стену; основание в 5 футах от стены. Найдите высоту в футах.",
+        "kk": "Ұзындығы 13 фут баспалдақ тік қабырғаға сүйенеді; табаны қабырғадан 5 фут қашық. Биіктікті футпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-09",
@@ -2069,7 +2199,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "adjacent is not hypotenuse."
+        "ru": "Это сторона, образующая угол θ вместе с гипотенузой, но не сама гипотенуза.",
+        "kk": "Бұл гипотенузамен бірге θ бұрышын құрайтын қабырға, бірақ гипотенузаның өзі емес.",
+        "en": "The leg touching θ, excluding the hypotenuse."
       },
       "stem_en": "Adjacent side relative to θ is:",
       "options_en": [
@@ -2079,7 +2211,35 @@
         "longest leg always"
       ],
       "key": "A",
-      "answer_en": "side next to θ excluding hypotenuse"
+      "answer_en": "side next to θ excluding hypotenuse",
+      "stem": {
+        "en": "Adjacent side relative to θ is:",
+        "ru": "Как определяется прилежащий к острому углу θ катет?",
+        "kk": "θ сүйір бұрышына іргелес катет қалай анықталады?"
+      },
+      "options_localized": [
+        {
+          "en": "side next to θ excluding hypotenuse",
+          "ru": "Сторона рядом с θ, кроме гипотенузы",
+          "kk": "θ-ға іргелес қабырға, гипотенузадан басқа"
+        },
+        {
+          "en": "hypotenuse always",
+          "ru": "Всегда гипотенуза",
+          "kk": "Әрқашан гипотенуза"
+        },
+        {
+          "en": "opposite side",
+          "ru": "Противолежащая сторона",
+          "kk": "Қарсы қабырға"
+        },
+        {
+          "en": "longest leg always",
+          "ru": "Всегда длиннейший катет",
+          "kk": "Әрқашан ең ұзын катет"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-10",
@@ -2091,10 +2251,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "hypotenuse10; 6/10."
+        "ru": "c=√(36+64)=10; sin θ=6/10=0,6.",
+        "kk": "c=√(36+64)=10; sin θ=6/10=0,6.",
+        "en": "c=10; sin θ=6/10=0.6."
       },
       "stem_en": "Right triangle legs6,8; θ opposite side6. Find sinθ as decimal.",
-      "answer": "0.6"
+      "answer": "0.6",
+      "stem": {
+        "en": "Right triangle legs6,8; θ opposite side6. Find sinθ as decimal.",
+        "ru": "Катеты 6 и 8; θ напротив катета 6. Найдите sin θ десятичной дробью.",
+        "kk": "Катеттер 6 және 8; θ бұрышы 6 катетіне қарсы. sin θ ондық бөлшекпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-01",
@@ -2106,7 +2274,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "right-triangle side problem."
+        "ru": "Теорема Пифагора связывает все три стороны: a²+b²=c².",
+        "kk": "Пифагор теоремасы үш қабырғаны байланыстырады: a²+b²=c².",
+        "en": "Pythagorean theorem relates all three sides: a²+b²=c²."
       },
       "stem_en": "Right triangle with two sides known, third side needed. First test?",
       "options_en": [
@@ -2116,7 +2286,35 @@
         "sampling"
       ],
       "key": "A",
-      "answer_en": "Pythagorean"
+      "answer_en": "Pythagorean",
+      "stem": {
+        "en": "Right triangle with two sides known, third side needed. First test?",
+        "ru": "В прямоугольном треугольнике известны две стороны, нужна третья. Какой метод проверить первым?",
+        "kk": "Тікбұрышты үшбұрышта екі қабырға белгілі, үшіншісі қажет. Алдымен қай әдісті тексеру керек?"
+      },
+      "options_localized": [
+        {
+          "en": "Pythagorean",
+          "ru": "Теорема Пифагора",
+          "kk": "Пифагор теоремасы"
+        },
+        {
+          "en": "percent change",
+          "ru": "Процентное изменение",
+          "kk": "Пайыздық өзгеріс"
+        },
+        {
+          "en": "discriminant",
+          "ru": "Дискриминант",
+          "kk": "Дискриминант"
+        },
+        {
+          "en": "sampling",
+          "ru": "Выборка",
+          "kk": "Іріктеу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-02",
@@ -2128,10 +2326,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "6²+b²=10²."
+        "ru": "b=√(10²−6²)=√64=8.",
+        "kk": "b=√(10²−6²)=√64=8.",
+        "en": "b=√(10²−6²)=8."
       },
       "stem_en": "Hypotenuse10, one leg6. Find other leg.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "Hypotenuse10, one leg6. Find other leg.",
+        "ru": "Гипотенуза 10, один катет 6. Найдите другой катет.",
+        "kk": "Гипотенуза 10, бір катет 6. Екінші катетті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-03",
@@ -2143,7 +2349,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "CAH."
+        "ru": "cos θ=прилежащий/гипотенуза=12/13.",
+        "kk": "cos θ=іргелес катет/гипотенуза=12/13.",
+        "en": "cos θ=adjacent/hypotenuse=12/13."
       },
       "stem_en": "Adjacent12,hypotenuse13. cosθ?",
       "options_en": [
@@ -2153,7 +2361,35 @@
         "13/12"
       ],
       "key": "B",
-      "answer_en": "12/13"
+      "answer_en": "12/13",
+      "stem": {
+        "en": "Adjacent12,hypotenuse13. cosθ?",
+        "ru": "Прилежащий катет 12, гипотенуза 13. Найдите cos θ.",
+        "kk": "Іргелес катет 12, гипотенуза 13. cos θ табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "5/13",
+          "ru": "5/13",
+          "kk": "5/13"
+        },
+        {
+          "en": "12/13",
+          "ru": "12/13",
+          "kk": "12/13"
+        },
+        {
+          "en": "12/5",
+          "ru": "12/5",
+          "kk": "12/5"
+        },
+        {
+          "en": "13/12",
+          "ru": "13/12",
+          "kk": "13/12"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-04",
@@ -2165,10 +2401,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "3-4-5 ratio."
+        "ru": "Противолежащая и прилежащая стороны относятся как 3:4; гипотенуза соответствует √(9+16)=5.",
+        "kk": "Қарсы және іргелес катеттер 3:4 қатынасында; гипотенуза √(9+16)=5 санына сәйкес.",
+        "en": "Opposite:adjacent=3:4; hypotenuse ratio √(9+16)=5."
       },
       "stem_en": "If tanθ=3/4, use a 3-4-5 triangle. Find hypotenuse ratio number.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "If tanθ=3/4, use a 3-4-5 triangle. Find hypotenuse ratio number.",
+        "ru": "Если tan θ=3/4, используйте треугольник 3–4–5. Найдите число в отношении, соответствующее гипотенузе.",
+        "kk": "tan θ=3/4 болса, 3–4–5 үшбұрышын қолданыңыз. Гипотенузаға сәйкес қатынас санын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-05",
@@ -2180,10 +2424,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "hypotenuse2x."
+        "ru": "Гипотенуза вдвое больше короткого катета: 12.",
+        "kk": "Гипотенуза қысқа катеттен екі есе үлкен: 12.",
+        "en": "The hypotenuse is twice the shortest leg: 12."
       },
       "stem_en": "In 30-60-90 triangle shortest side6. Find hypotenuse.",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "In 30-60-90 triangle shortest side6. Find hypotenuse.",
+        "ru": "В треугольнике 30°–60°–90° короткий катет 6. Найдите гипотенузу.",
+        "kk": "30°–60°–90° үшбұрышының қысқа катеті 6. Гипотенузасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-06",
@@ -2195,7 +2447,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "90° condition required."
+        "ru": "К прямоугольным: сумма квадратов катетов равна квадрату гипотенузы.",
+        "kk": "Тікбұрышты үшбұрыштарға: катеттер квадраттарының қосындысы гипотенуза квадратына тең.",
+        "en": "Right triangles: the squared legs sum to the squared hypotenuse."
       },
       "stem_en": "Pythagorean theorem applies to:",
       "options_en": [
@@ -2205,7 +2459,35 @@
         "circles"
       ],
       "key": "B",
-      "answer_en": "right triangles"
+      "answer_en": "right triangles",
+      "stem": {
+        "en": "Pythagorean theorem applies to:",
+        "ru": "К каким треугольникам непосредственно применима теорема Пифагора?",
+        "kk": "Пифагор теоремасы тікелей қай үшбұрыштарға қолданылады?"
+      },
+      "options_localized": [
+        {
+          "en": "every triangle",
+          "ru": "Любой треугольник",
+          "kk": "Кез келген үшбұрыш"
+        },
+        {
+          "en": "right triangles",
+          "ru": "Прямоугольные треугольники",
+          "kk": "Тікбұрышты үшбұрыштар"
+        },
+        {
+          "en": "only equilateral",
+          "ru": "Только равносторонние",
+          "kk": "Тек теңқабырғалы"
+        },
+        {
+          "en": "circles",
+          "ru": "Окружности",
+          "kk": "Шеңберлер"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-07",
@@ -2217,7 +2499,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "same angles → same side ratios."
+        "ru": "Равны: масштабирование умножает числитель и знаменатель на одинаковый коэффициент.",
+        "kk": "Тең: масштабтау алым мен бөлімді бірдей коэффициентке көбейтеді.",
+        "en": "Equal: similarity multiplies numerator and denominator by the same factor."
       },
       "stem_en": "Similar right triangles have corresponding trig ratios:",
       "options_en": [
@@ -2227,7 +2511,35 @@
         "zero"
       ],
       "key": "B",
-      "answer_en": "equal"
+      "answer_en": "equal",
+      "stem": {
+        "en": "Similar right triangles have corresponding trig ratios:",
+        "ru": "Как соотносятся тригонометрические отношения соответствующих углов подобных прямоугольных треугольников?",
+        "kk": "Ұқсас тікбұрышты үшбұрыштардың сәйкес бұрыштарының тригонометриялық қатынастары қалай байланысады?"
+      },
+      "options_localized": [
+        {
+          "en": "different",
+          "ru": "Различны",
+          "kk": "Әртүрлі"
+        },
+        {
+          "en": "equal",
+          "ru": "Равны",
+          "kk": "Тең"
+        },
+        {
+          "en": "reciprocal only",
+          "ru": "Только обратные",
+          "kk": "Тек кері"
+        },
+        {
+          "en": "zero",
+          "ru": "Нулевые",
+          "kk": "Нөлдік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-08",
@@ -2239,10 +2551,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "height=.75×20."
+        "ru": "tan θ=h/20. Поэтому h=20·0,75=15.",
+        "kk": "tan θ=h/20. Сондықтан h=20·0,75=15.",
+        "en": "tan θ=h/20; h=15."
       },
       "stem_en": "Angle of elevation θ has tanθ=.75; horizontal distance20. Find height.",
-      "answer": "15"
+      "answer": "15",
+      "stem": {
+        "en": "Angle of elevation θ has tanθ=.75; horizontal distance20. Find height.",
+        "ru": "Угол возвышения θ имеет tan θ=0,75; горизонтальное расстояние 20. Найдите превышение по высоте.",
+        "kk": "Көтерілу бұрышы θ үшін tan θ=0,75; көлденең қашықтық 20. Биіктік айырмасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-09",
@@ -2254,7 +2574,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cofunction identity."
+        "ru": "sin(90°−θ)=cos θ: противолежащий для φ катет прилежит к θ.",
+        "kk": "sin(90°−θ)=cos θ: φ-ға қарсы катет θ-ға іргелес.",
+        "en": "sin(90°−θ)=cos θ; the opposite leg for φ is adjacent to θ."
       },
       "stem_en": "If φ=90°-θ, then sinφ equals:",
       "options_en": [
@@ -2264,7 +2586,35 @@
         "1"
       ],
       "key": "B",
-      "answer_en": "cosθ"
+      "answer_en": "cosθ",
+      "stem": {
+        "en": "If φ=90°-θ, then sinφ equals:",
+        "ru": "Если φ=90°−θ, чему равен sin φ?",
+        "kk": "φ=90°−θ болса, sin φ неге тең?"
+      },
+      "options_localized": [
+        {
+          "en": "sinθ",
+          "ru": "sinθ",
+          "kk": "sinθ"
+        },
+        {
+          "en": "cosθ",
+          "ru": "cosθ",
+          "kk": "cosθ"
+        },
+        {
+          "en": "tanθ",
+          "ru": "tanθ",
+          "kk": "tanθ"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-2-10",
@@ -2276,10 +2626,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "complementary angle sine equals original cosine12/13."
+        "ru": "Другой катет в отношении √(169−25)=12. sin φ=12/13; числитель 12.",
+        "kk": "Екінші катет қатынаста √(169−25)=12. sin φ=12/13; алымы 12.",
+        "en": "The other leg ratio is √(169−25)=12; sin φ=12/13, numerator 12."
       },
       "stem_en": "In a right triangle sinθ=5/13. Let φ be the other acute angle. Write sinφ as a fraction; enter numerator.",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "In a right triangle sinθ=5/13. Let φ be the other acute angle. Write sinφ as a fraction; enter numerator.",
+        "ru": "В прямоугольном треугольнике sin θ=5/13. φ — другой острый угол. Запишите sin φ дробью и введите числитель сокращённой дроби.",
+        "kk": "Тікбұрышты үшбұрышта sin θ=5/13. φ — екінші сүйір бұрыш. sin φ мәнін бөлшекпен жазып, қысқартылған бөлшек алымын енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     }
   ]
 }
