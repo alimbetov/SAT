@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending. R6.2B: six more EXTRA lessons on signed arithmetic, operations, GCD, LCM and ratios.",
+  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending. R6.2B: six more EXTRA lessons on signed arithmetic, operations, GCD, LCM and ratios. R6.7A: six additional trilingual EXTRA lessons on ratios, rates, and percentages.",
   "questions": [
     {
       "id": "R13-FM-001",
@@ -1112,6 +1112,65 @@
         "kk": "Барлығы бес үлес.",
         "ru": "Всего пять долей.",
         "en": "There are five equal shares."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отношение 2:3 задаёт пять одинаковых долей. Меньшая группа содержит две из них.",
+          "kk": "2:3 қатынасы бес бірдей үлесті білдіреді. Кіші топта оның екеуі бар.",
+          "en": "A 2:3 ratio has five equal shares; the smaller group has two."
+        },
+        "hint": {
+          "ru": "Сложи 2 и 3, затем раздели 45 на сумму.",
+          "kk": "2 мен 3-ті қос, кейін 45-ті қосындыға бөл.",
+          "en": "Add 2 and 3, then divide 45 by the sum."
+        },
+        "steps": [
+          {
+            "ru": "2+3=5 долей.",
+            "kk": "2+3=5 үлес.",
+            "en": "2+3=5 shares."
+          },
+          {
+            "ru": "45/5=9 шаров в доле.",
+            "kk": "45/5=9 шар бір үлесте.",
+            "en": "45/5=9 balls per share."
+          },
+          {
+            "ru": "Меньшая группа 2·9=18.",
+            "kk": "Кіші топ 2·9=18.",
+            "en": "Smaller group: 2·9=18."
+          }
+        ],
+        "check": {
+          "ru": "18+27=45 и 18:27=2:3.",
+          "kk": "18+27=45 және 18:27=2:3.",
+          "en": "18+27=45 and 18:27=2:3."
+        },
+        "trap": {
+          "ru": "Не дели 45 на 2 или 3: целое состоит из пяти долей.",
+          "kk": "45-ті 2-ге не 3-ке бөлме: бүтін бес үлестен тұрады.",
+          "en": "Do not divide 45 by 2 or 3: the whole has five shares."
+        },
+        "alternative": {
+          "ru": "Меньшая группа = 45·2/(2+3)=18.",
+          "kk": "Кіші топ =45·2/(2+3)=18.",
+          "en": "Smaller group =45·2/(2+3)=18."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Раздели 56 в отношении 3:4. Найди меньшую часть.",
+            "kk": "56-ны 3:4 қатынасында бөл. Кіші бөлігін тап.",
+            "en": "Split 56 in a 3:4 ratio. Find the smaller part."
+          },
+          "answer": "24",
+          "solution": {
+            "ru": "56/(3+4)=8; 3·8=24.",
+            "kk": "56/(3+4)=8; 3·8=24.",
+            "en": "56/(3+4)=8; 3·8=24."
+          }
+        }
       }
     },
     {
@@ -1131,6 +1190,65 @@
         "kk": "Бір дәптердің бағасын табамыз.",
         "ru": "Находим цену одной тетради.",
         "en": "Find the unit price."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянной цене за единицу стоимость прямо пропорциональна количеству.",
+          "kk": "Бірлік бағасы тұрақты болса, құн санына тура пропорционал.",
+          "en": "With a constant unit price, total cost is proportional to quantity."
+        },
+        "hint": {
+          "ru": "Сколько стоит одна тетрадь?",
+          "kk": "Бір дәптердің бағасы қанша?",
+          "en": "What does one notebook cost?"
+        },
+        "steps": [
+          {
+            "ru": "3 тетради стоят 900 тенге.",
+            "kk": "3 дәптер 900 теңге тұрады.",
+            "en": "Three notebooks cost 900 tenge."
+          },
+          {
+            "ru": "900/3=300 тенге за одну.",
+            "kk": "900/3=300 теңге бір дәптерге.",
+            "en": "900/3=300 tenge each."
+          },
+          {
+            "ru": "7·300=2100 тенге.",
+            "kk": "7·300=2100 теңге.",
+            "en": "7·300=2100 tenge."
+          }
+        ],
+        "check": {
+          "ru": "2100/7=300, как и 900/3.",
+          "kk": "2100/7=300, 900/3 сияқты.",
+          "en": "2100/7=300, matching 900/3."
+        },
+        "trap": {
+          "ru": "Не умножай 900 на 7: 900 — цена трёх, а не одной тетради.",
+          "kk": "900-ді 7-ге көбейтпе: 900 бір емес, үш дәптердің бағасы.",
+          "en": "Do not multiply 900 by 7: 900 buys three notebooks, not one."
+        },
+        "alternative": {
+          "ru": "Пропорция C/900=7/3 даёт C=2100.",
+          "kk": "C/900=7/3 пропорциясы C=2100 береді.",
+          "en": "Proportion C/900=7/3 gives C=2100."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "4 ручки стоят 600 тенге. Сколько стоят 9?",
+            "kk": "4 қалам 600 теңге тұрады. 9 қалам қанша тұрады?",
+            "en": "Four pens cost 600 tenge. What do nine cost?"
+          },
+          "answer": "1350",
+          "solution": {
+            "ru": "600/4·9=1350.",
+            "kk": "600/4·9=1350.",
+            "en": "600/4·9=1350."
+          }
+        }
       }
     },
     {
@@ -1150,6 +1268,65 @@
         "kk": "Жолды уақытқа бөлеміз.",
         "ru": "Делим расстояние на время.",
         "en": "Divide distance by time."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Средняя скорость равна всему пройденному расстоянию, делённому на всё затраченное время.",
+          "kk": "Орташа жылдамдық барлық жүрілген қашықтықты барлық уақытқа бөлу арқылы табылады.",
+          "en": "Average speed equals total distance divided by total elapsed time."
+        },
+        "hint": {
+          "ru": "Подставь 30 км и 2,5 часа в v=s/t.",
+          "kk": "v=s/t формуласына 30 км және 2,5 сағатты қой.",
+          "en": "Use 30 km and 2.5 hours in v=s/t."
+        },
+        "steps": [
+          {
+            "ru": "v=30/2,5 км/ч.",
+            "kk": "v=30/2,5 км/сағ.",
+            "en": "v=30/2.5 km/h."
+          },
+          {
+            "ru": "Умножаем числитель и знаменатель на 2: 60/5.",
+            "kk": "Алым мен бөлімді 2-ге көбейтеміз: 60/5.",
+            "en": "Multiply numerator and denominator by 2: 60/5."
+          },
+          {
+            "ru": "60/5=12 км/ч.",
+            "kk": "60/5=12 км/сағ.",
+            "en": "60/5=12 km/h."
+          }
+        ],
+        "check": {
+          "ru": "12·2,5=30 км.",
+          "kk": "12·2,5=30 км.",
+          "en": "12·2.5=30 km."
+        },
+        "trap": {
+          "ru": "2,5 часа — 2 часа 30 минут, а не 2 часа 5 минут.",
+          "kk": "2,5 сағат — 2 сағат 30 минут, 2 сағат 5 минут емес.",
+          "en": "2.5 hours means 2 hours 30 minutes, not 2 hours 5 minutes."
+        },
+        "alternative": {
+          "ru": "За полчаса в среднем 6 км; за час — 12 км.",
+          "kk": "Жарты сағатта орта есеппен 6 км; бір сағатта 12 км.",
+          "en": "Average distance per half-hour is 6 km, so 12 km per hour."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди среднюю скорость для 42 км за 3,5 часа.",
+            "kk": "3,5 сағатта 42 км үшін орташа жылдамдықты тап.",
+            "en": "Find average speed for 42 km in 3.5 hours."
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "42/3,5=84/7=12.",
+            "kk": "42/3,5=84/7=12.",
+            "en": "42/3.5=84/7=12."
+          }
+        }
       }
     },
     {
@@ -1169,6 +1346,65 @@
         "kk": "Пайызды жүздік бөлшекке айналдырамыз.",
         "ru": "Преобразуем процент в дробь со знаменателем 100.",
         "en": "Convert percent to a fraction over 100."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Процент означает сотую долю. Чтобы найти p процентов от N, умножаем N на p/100.",
+          "kk": "Пайыз жүзден бір үлесті білдіреді. N санының p пайызын табу үшін N-ді p/100-ге көбейтеміз.",
+          "en": "Percent means per hundred. To find p percent of N, multiply N by p/100."
+        },
+        "hint": {
+          "ru": "15%=0,15. Умножь на 240.",
+          "kk": "15%=0,15. 240-қа көбейт.",
+          "en": "15%=0.15. Multiply by 240."
+        },
+        "steps": [
+          {
+            "ru": "15/100=3/20.",
+            "kk": "15/100=3/20.",
+            "en": "15/100=3/20."
+          },
+          {
+            "ru": "240/20=12.",
+            "kk": "240/20=12.",
+            "en": "240/20=12."
+          },
+          {
+            "ru": "12·3=36.",
+            "kk": "12·3=36.",
+            "en": "12·3=36."
+          }
+        ],
+        "check": {
+          "ru": "36/240=0,15=15%.",
+          "kk": "36/240=0,15=15%.",
+          "en": "36/240=0.15=15%."
+        },
+        "trap": {
+          "ru": "Не вычитай 15 из 240: процент — доля, не абсолютное число.",
+          "kk": "240-тан 15-ті азайтпа: пайыз абсолют сан емес, үлес.",
+          "en": "Do not subtract 15 from 240: a percentage is a proportion, not an absolute amount."
+        },
+        "alternative": {
+          "ru": "10% от 240=24, 5%=12; вместе 36.",
+          "kk": "240-тың 10%-ы=24, 5%-ы=12; бірге 36.",
+          "en": "10% of 240=24, 5%=12; together 36."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди 35% от 160.",
+            "kk": "160 санының 35%-ын тап.",
+            "en": "Find 35% of 160."
+          },
+          "answer": "56",
+          "solution": {
+            "ru": "160·35/100=56.",
+            "kk": "160·35/100=56.",
+            "en": "160·35/100=56."
+          }
+        }
       }
     },
     {
@@ -1188,6 +1424,65 @@
         "kk": "Бағаның 75%-ы қалады.",
         "ru": "Остаётся 75% цены.",
         "en": "75% of the price remains."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После скидки p% остаётся (100−p)% первоначальной цены.",
+          "kk": "p% жеңілдіктен кейін бастапқы бағаның (100−p)%-ы қалады.",
+          "en": "After a p% discount, (100−p)% of the original price remains."
+        },
+        "hint": {
+          "ru": "25%=1/4. Сколько составляет четверть от 8000?",
+          "kk": "25%=1/4. 8000-ның төрттен бірі қанша?",
+          "en": "25%=1/4. What is a quarter of 8000?"
+        },
+        "steps": [
+          {
+            "ru": "8000/4=2000 тенге скидки.",
+            "kk": "8000/4=2000 теңге жеңілдік.",
+            "en": "8000/4=2000 tenge discount."
+          },
+          {
+            "ru": "Новая цена =8000−2000.",
+            "kk": "Жаңа баға =8000−2000.",
+            "en": "New price =8000−2000."
+          },
+          {
+            "ru": "Получаем 6000 тенге.",
+            "kk": "6000 теңге шығады.",
+            "en": "Result: 6000 tenge."
+          }
+        ],
+        "check": {
+          "ru": "6000/8000=0,75, осталось 75%.",
+          "kk": "6000/8000=0,75, 75% қалды.",
+          "en": "6000/8000=0.75, so 75% remains."
+        },
+        "trap": {
+          "ru": "2000 — сумма скидки, не цена после неё.",
+          "kk": "2000 — жеңілдік сомасы, жеңілдіктен кейінгі баға емес.",
+          "en": "2000 is the discount amount, not the sale price."
+        },
+        "alternative": {
+          "ru": "Сразу умножаем 8000 на 0,75=6000.",
+          "kk": "8000-ды бірден 0,75-ке көбейтеміз: 6000.",
+          "en": "Multiply 8000 directly by 0.75=6000."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Товар за 12000 тенге уценили на 30%. Найди новую цену.",
+            "kk": "12000 теңгелік тауар 30%-ға арзандады. Жаңа бағасын тап.",
+            "en": "A 12000-tenge item is discounted by 30%. Find the new price."
+          },
+          "answer": "8400",
+          "solution": {
+            "ru": "12000·0,7=8400.",
+            "kk": "12000·0,7=8400.",
+            "en": "12000·0.7=8400."
+          }
+        }
       }
     },
     {
@@ -1207,6 +1502,65 @@
         "kk": "Өсімді бастапқы бағаға бөлеміз.",
         "ru": "Делим прирост на исходную цену.",
         "en": "Divide the increase by the original price."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Процентный рост равен приросту, делённому на первоначальное значение и умноженному на 100%.",
+          "kk": "Пайыздық өсу өсімді бастапқы мәнге бөліп, 100%-ға көбейту арқылы табылады.",
+          "en": "Percentage growth equals the increase divided by the original value, multiplied by 100%."
+        },
+        "hint": {
+          "ru": "Сначала найди разность 650−500.",
+          "kk": "Алдымен 650−500 айырмасын тап.",
+          "en": "First find 650−500."
+        },
+        "steps": [
+          {
+            "ru": "Прирост 150.",
+            "kk": "Өсім 150.",
+            "en": "Increase: 150."
+          },
+          {
+            "ru": "150/500=0,3.",
+            "kk": "150/500=0,3.",
+            "en": "150/500=0.3."
+          },
+          {
+            "ru": "0,3·100%=30%.",
+            "kk": "0,3·100%=30%.",
+            "en": "0.3·100%=30%."
+          }
+        ],
+        "check": {
+          "ru": "500·1,3=650.",
+          "kk": "500·1,3=650.",
+          "en": "500·1.3=650."
+        },
+        "trap": {
+          "ru": "Не дели на 650: процент изменения измеряется от исходных 500.",
+          "kk": "650-ге бөлме: өзгеріс пайызы бастапқы 500-ге қатысты.",
+          "en": "Do not divide by 650: the change is relative to the initial 500."
+        },
+        "alternative": {
+          "ru": "650/500=1,3; сверх исходных 100% получаем 30%.",
+          "kk": "650/500=1,3; бастапқы 100%-дан артық бөлігі 30%.",
+          "en": "650/500=1.3; subtract the original 100% to get 30%."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Цена выросла с 800 до 1000. На сколько процентов?",
+            "kk": "Баға 800-ден 1000-ға өсті. Неше пайызға?",
+            "en": "Price rises from 800 to 1000. By what percentage?"
+          },
+          "answer": "25%",
+          "solution": {
+            "ru": "(1000−800)/800·100%=25%.",
+            "kk": "(1000−800)/800·100%=25%.",
+            "en": "(1000−800)/800·100%=25%."
+          }
+        }
       }
     },
     {
