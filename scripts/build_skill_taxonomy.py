@@ -2444,6 +2444,7 @@ def build():
     question_metrics = {}
     fingerprints = {}
     micro_evidence = {}
+    review_sources = {}
     source_digests = {}
     seen = set()
     for bank, _, filename, expected in banks:
@@ -2461,6 +2462,8 @@ def build():
             skill = q.get("skill", "").strip() or "other"
             question_index[(bank, skill)].append(qid)
             fingerprints[qid] = duplicate_fingerprint(q)
+            review_sources[qid] = {"bank": bank, "sourceFile": str(path.relative_to(ROOT)),
+                "questionSha256": hashlib.sha256(json.dumps(q, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")).hexdigest()}
             if qid in MICROSKILL_PILOT:
                 objective, rationale, stem, given, answer = MICROSKILL_PILOT[qid]
                 actual = [q.get("stem_en") or (q.get("stem") or {}).get("en", ""),
@@ -2631,6 +2634,21 @@ def build():
                          for metric in METRICS},
             "masteryInventory": capacity(ids),
             "qualification": "AUTHOR_PILOT_ONLY"})
+    # Bind review decisions to the full localized question and candidate objective.
+    # Do not pre-fill approvals or promote author evidence to qualified registry.
+    independent_review_items = []
+    for qid, review in sorted(micro_evidence.items()):
+        record = {**review_sources[qid], "questionId": qid,
+                  "rawGroupId": review["rawGroupId"], "candidateTopicId": review["topicId"],
+                  "candidateMicroSkillId": review["microSkillId"],
+                  "objective": review["objective"], "workedKeyCheck": review["workedKeyCheck"]}
+        record["reviewInputSha256"] = hashlib.sha256(json.dumps(record, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")).hexdigest()
+        record.update({"decision": "PENDING", "reviewer": None, "reviewedAt": None,
+                       "checks": {"keyCorrect": None, "localizedMeaningEquivalent": None,
+                                  "objectiveMatchesTask": None, "microSkillEquivalence": None,
+                                  "difficultyConsistent": None, "pedagogicalQuality": None},
+                       "reviewRationale": None})
+        independent_review_items.append(record)
     raw_short = [g for g in groups if g["masteryInventory"]["missingDistinctTasks"]]
     micro_short = [m for m in micro_coverage if m["masteryInventory"]["missingDistinctTasks"]]
     return {
@@ -2665,6 +2683,8 @@ def build():
         "topicCoverage": topic_coverage,
         "microSkillAuthorEvidence": [micro_evidence[qid] for qid in sorted(micro_evidence)],
         "microSkillCoveragePilot": micro_coverage,
+        "independentReviewManifest": {"schemaVersion": "micro-skill-review-input-v1",
+            "status": "PENDING_INDEPENDENT_REVIEW", "items": independent_review_items},
         "masteryInventoryAudit": {"status": "CAPACITY_ONLY_NO_RUNTIME_MIGRATION",
             "duplicateClusters": duplicate_clusters,
             "rawShortGroups": [{"rawGroupId": g["rawGroupId"], **g["masteryInventory"]} for g in raw_short],
