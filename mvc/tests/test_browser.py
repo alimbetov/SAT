@@ -61,6 +61,20 @@ class BrowserAcceptance(unittest.TestCase):
         form.locator('button[type=submit]').click()
         expect(self.page.locator("#extraLesson")).to_be_visible()
 
+    def test_ux_progressive_solution_and_context_lab(self):
+        self.answer("/learn/fm/1?lang=en", "0")
+        expect(self.page.locator("#submittedAnswer")).to_have_text("0")
+        expect(self.page.locator("#expectedAnswer")).to_have_text("7/8")
+        steps = self.page.locator("#extraSteps > li")
+        self.assertGreater(steps.count(), 1)
+        expect(self.page.locator("#extraSteps > li:visible")).to_have_count(1)
+        self.page.locator("#lessonNext").click()
+        expect(self.page.locator("#extraSteps > li:visible")).to_have_count(2)
+        self.page.locator("#lessonAll").click()
+        expect(self.page.locator("#extraSteps > li:visible")).to_have_count(steps.count())
+        self.page.locator("#contextLabLink").click()
+        expect(self.page.locator("#fractionLab")).to_be_focused()
+
     def test_ux_dashboard_start_and_resume(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
         for lang in ("ru", "kk", "en"):

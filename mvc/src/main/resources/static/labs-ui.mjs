@@ -15,7 +15,7 @@ const algebra=panel(tr("Линейное уравнение","Сызықтық �
 let av,bv,cv;const ao=output(algebra);
 function drawAlgebra(){const a=+av.value,b=+bv.value,c=+cv.value,r=equation(a,b,c);ao.textContent="("+a+")x + ("+b+") = "+c+" → "+(r.kind==="one"?"x = "+fmt(r.x):r.kind==="all"?tr("любое x","кез келген x","all x"):tr("нет решений","шешімі жоқ","no solution"));}
 av=slider(algebra,"a",-8,8,3,1,drawAlgebra);bv=slider(algebra,"b",-12,12,4,1,drawAlgebra);cv=slider(algebra,"c",-24,24,19,1,drawAlgebra);drawAlgebra();
-const graph=panel(tr("Квадратичная функция","Квадраттық функция","Quadratic function"),"y = ax² + bx + c");
+const graph=panel(tr("Квадратичная функция","Квадраттық функция","Quadratic function"),"y = ax² + bx + c");graph.id="quadraticLab";
 const gs=svg(graph),go=output(graph);let ga,gb,gc;
 function drawGraph(){const a=+ga.value,b=+gb.value,c=+gc.value,q=quadratic(a,b,c);gs.replaceChildren();
  gs.setAttribute("aria-label","y = "+a+"x² + "+b+"x + "+c);
@@ -27,7 +27,7 @@ function drawGraph(){const a=+ga.value,b=+gb.value,c=+gc.value,q=quadratic(a,b,c
  go.textContent=a===0?tr("Линейная или постоянная функция","Сызықтық не тұрақты функция","Linear or constant function"):"D = "+fmt(q.d)+" · "+tr("вершина","төбе","vertex")+" ("+fmt(q.vertex.x)+", "+fmt(q.vertex.y)+")";
 }
 ga=slider(graph,"a",-3,3,1,.5,drawGraph);gb=slider(graph,"b",-6,6,0,1,drawGraph);gc=slider(graph,"c",-8,8,-4,1,drawGraph);drawGraph();
-const geo=panel(tr("Прямоугольный треугольник","Тікбұрышты үшбұрыш","Right triangle"),tr("Измени гипотенузу и угол.","Гипотенуза мен бұрышты өзгерт.","Change hypotenuse and angle."));const ts=svg(geo),to=output(geo);let th,ta;
+const geo=panel(tr("Прямоугольный треугольник","Тікбұрышты үшбұрыш","Right triangle"),tr("Измени гипотенузу и угол.","Гипотенуза мен бұрышты өзгерт.","Change hypotenuse and angle."));geo.id="triangleLab";const ts=svg(geo),to=output(geo);let th,ta;
 function drawTriangle(){const h=+th.value,angle=+ta.value,t=triangle(h,angle),scale=150/h;ts.replaceChildren();ts.setAttribute("aria-label","h="+h+", angle="+angle+"°");
  shape(ts,"polygon",{points:"40,175 "+(40+t.adjacent*scale)+",175 "+(40+t.adjacent*scale)+","+(175-t.opposite*scale),fill:"#5489bd25",stroke:"#5489bd","stroke-width":2});
  to.textContent="θ = "+angle+"° · sin θ = "+fmt(t.opposite/h)+" · cos θ = "+fmt(t.adjacent/h)+" · S = "+fmt(t.area);}
@@ -68,12 +68,12 @@ button(reg,tr("Оптимальная прямая","Оңтайлы түзу","L
 el("p",tr("Оптимальная прямая вычисляется точно; любое движение ползунка возвращает ручной режим. Это учебная подгонка, не доказательство причинности.","Оңтайлы түзу дәл есептеледі; жүгірткіні жылжыту қол режиміне қайтарады. Бұл оқу сәйкестендіруі, себептілік дәлелі емес.","The best line is calculated without slider rounding; moving either slider returns to manual mode. Model fit is not causal evidence."),reg);
 drawRegression();
 
-const sort=panel("Bubble Sort",tr("Сравнивай соседние элементы и наблюдай обмены.","Көрші элементтерді салыстыр және ауыстыр.","Compare adjacent elements and observe swaps."));
+const sort=panel("Bubble Sort",tr("Сравнивай соседние элементы и наблюдай обмены.","Көрші элементтерді салыстыр және ауыстыр.","Compare adjacent elements and observe swaps."));sort.id="bubbleSortLab";
 const sv=el("div",undefined,sort);sv.className="array-values";const sout=output(sort);
 const kinds={start:tr("Начало","Басы","Start"),compare:tr("Сравнение","Салыстыру","Compare"),swap:tr("Обмен","Ауыстыру","Swap"),keep:tr("Без обмена","Ауыстыру жоқ","Keep"),done:tr("Отсортировано","Сұрыпталды","Sorted"),found:tr("Найдено","Табылды","Found"),left:tr("Левая половина","Сол бөлік","Left half"),right:tr("Правая половина","Оң бөлік","Right half"),missing:tr("Не найдено","Табылмады","Not found")};
 const changeSort=frameControls(sort,bubbleFrames([7,3,5,1,8]),(f,i,n)=>{valuesView(sv,f.values,f.pair);sout.textContent=(i+1)+"/"+n+" · "+kinds[f.kind];});
 button(sort,tr("Другой массив","Басқа массив","New array"),()=>changeSort(bubbleFrames(Array.from({length:5},()=>Math.floor(Math.random()*20)))));
-const search=panel("Binary Search",tr("Выбери число и исследуй половины массива.","Санды таңда және массив бөліктерін зертте.","Choose a target and explore array halves."));const arr=[1,4,7,10,13,16,19,22,25];const bv2=el("div",undefined,search);bv2.className="array-values";const bo=output(search);
+const search=panel("Binary Search",tr("Выбери число и исследуй половины массива.","Санды таңда және массив бөліктерін зертте.","Choose a target and explore array halves."));search.id="binarySearchLab";const arr=[1,4,7,10,13,16,19,22,25];const bv2=el("div",undefined,search);bv2.className="array-values";const bo=output(search);
 let changeSearch;const starget=slider(search,tr("Цель","Мақсат","Target"),0,26,13,1,()=>changeSearch(binaryFrames(arr,+starget.value)));
 changeSearch=frameControls(search,binaryFrames(arr,13),(f,i,n)=>{valuesView(bv2,arr,f.mid<0?[]:[f.mid]);bo.textContent=(i+1)+"/"+n+" · ["+f.lo+", "+f.hi+"] · "+kinds[f.kind];});
 for(const kind of ["stack","queue"]){const p=panel(kind==="stack"?"Stack · LIFO":"Queue · FIFO",kind==="stack"?tr("Последний добавленный выходит первым.","Соңғы қосылған бірінші шығады.","Last in, first out."):tr("Первый добавленный выходит первым.","Бірінші қосылған бірінші шығады.","First in, first out."));
@@ -154,3 +154,10 @@ function mountEquationLab(parent,lang,model){
  next.onclick=()=>{stage++;draw();};reset.onclick=()=>{stage=0;draw();};inputs.forEach(n=>n.addEventListener("input",()=>{stage=0;draw();}));draw();
 }
 const guidedAlgebra=el('section',undefined,root);guidedAlgebra.id='equationLab';guidedAlgebra.className='lab-panel panel';mountEquationLab(guidedAlgebra,lang,guidedEquation);
+
+// Contextual learning link: only known lab IDs, never arbitrary selectors.
+const requestedLab=new URLSearchParams(location.search).get("focus");
+if(["fractionLab","equationLab","quadraticLab","triangleLab","bubbleSortLab","binarySearchLab"].includes(requestedLab)){
+ const target=document.getElementById(requestedLab);
+ if(target){target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView({block:"start"});}
+}

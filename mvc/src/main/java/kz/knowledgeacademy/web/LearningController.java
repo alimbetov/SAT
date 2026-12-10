@@ -104,6 +104,18 @@ public class LearningController {
                 .orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
             var checked=banks.check(bank,number,lang,a.getAnswer());
             model.addAttribute("result",new QuestionBank.Result(a.isCorrect(),checked.expected(),checked.explanation()));
+            model.addAttribute("submittedAnswer",q.options().stream().filter(o->o.value().equals(a.getAnswer())).map(QuestionBank.Option::label).findFirst().orElse(a.getAnswer()));
+            String skill=banks.skillItems(bank).get(number-1).skill();
+            String lab=switch(skill){
+                case "fractions" -> "fractionLab";
+                case "equations","linear_equations" -> "equationLab";
+                case "quadratics" -> "quadraticLab";
+                case "right_triangles_trigonometry" -> "triangleLab";
+                case "binary_search_steps" -> "binarySearchLab";
+                case "bubble_sort_pass" -> "bubbleSortLab";
+                default -> null;
+            };
+            model.addAttribute("contextLab",lab);
             model.addAttribute("extra",banks.extra(bank,number,lang,learner.toString()).orElse(null));
             model.addAttribute("parentAttempt",a.getId());
             model.addAttribute("transferResult",transfers.result(learner,a.getId(),bank,number,lang).orElse(null));
