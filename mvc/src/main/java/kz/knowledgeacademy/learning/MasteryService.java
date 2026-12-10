@@ -22,16 +22,33 @@ public class MasteryService {
     private final QuestionBank bank;
     public MasteryService(AttemptRepository attempts,QuestionBank bank){this.attempts=attempts;this.bank=bank;}
     private static Event event(AttemptRepository.Evidence a){return new Event(a.getBankId(),a.getQuestionId(),a.getQuestionNumber(),a.isCorrect(),a.isFirstAttempt(),a.getAssistance(),a.getSubmittedAt());}
+    // Registered exact duplicate clusters only. This is not a semantic skill merge.
+    // Keep historical IDs; treat repeated exposure to the same exact task as one.
+    private static final Map<String,String> EXACT_TASK_ALIASES=Map.of(
+        "PV2-DR-ADV-absolute_value-2-02","PV2-DR-ADV-absolute_value-1-10",
+        "PV2-MIX-ALG-16","PV2-DR-ALG-linear_inequalities-1-06");
+    private static String exposureKey(String id){return EXACT_TASK_ALIASES.getOrDefault(id,id);}
+    private static Set<String> exposed(List<Event> events){
+        Set<String> keys=new HashSet<>();
+        for(var e:events)keys.add(exposureKey(e.question()));
+        return keys;
+    }
     public static Evidence summarize(Collection<String> ids,List<Event> events){
         Set<String> allowed=new HashSet<>(ids),seen=new HashSet<>();
-        int independent=0,correct=0,assisted=0,unknown=0;
+        Set<String> relevantKeys=new HashSet<>();for(String id:ids)relevantKeys.add(exposureKey(id));
+        int attempted=0,independent=0,correct=0,assisted=0,unknown=0;
+        // Events are chronological (submittedAt, id). An exposure outside this raw
+        // group blocks duplicate credit, but never grants cross-bank mastery.
         for(var e:events){
-            if(!e.first()||!allowed.contains(e.question())||!seen.add(e.question()))continue;
+            String key=exposureKey(e.question());
+            if(!relevantKeys.contains(key)||!seen.add(key))continue;
+            if(!e.first()||!allowed.contains(e.question()))continue;
+            attempted++;
             if(!e.known())unknown++;
             else if(!e.independent())assisted++;
             else {independent++;if(e.correct())correct++;}
         }
-        return new Evidence(seen.size(),independent,correct,assisted,unknown);
+        return new Evidence(attempted,independent,correct,assisted,unknown);
     }
     public static Optional<Rank> rank(String difficulty){
         if(difficulty==null)return Optional.empty();
@@ -51,8 +68,8 @@ public class MasteryService {
         var rank=rank(current.difficulty());
         if(evidence.independent()<3||rank.isEmpty())return Optional.empty();
         int goal=rank.get().value()+(evidence.correct()*5L>=evidence.independent()*4L?1:evidence.correct()*2L<evidence.independent()?-1:0);
-        Set<String> tried=new HashSet<>();for(var e:events)tried.add(e.question());
-        return same.stream().filter(q->q.number()!=number&&!tried.contains(q.id()))
+        Set<String> tried=exposed(events);
+        return same.stream().filter(q->q.number()!=number&&!tried.contains(exposureKey(q.id())))
             .filter(q->rank(q.difficulty()).filter(r->r.scale().equals(rank.get().scale())).isPresent())
             .min(Comparator.comparingInt((QuestionBank.SkillItem q)->Math.abs(rank(q.difficulty()).orElseThrow().value()-goal))
                 .thenComparingInt(q->rank(q.difficulty()).orElseThrow().value()).thenComparingInt(QuestionBank.SkillItem::number))
@@ -60,7 +77,7 @@ public class MasteryService {
     }
     @Transactional(readOnly=true)
     public Optional<Integer> adaptive(UUID learner,String bankId,int number){
-        return adaptive(bank.skillItems(bankId),number,attempts.findProjectedByLearnerIdAndBankIdOrderBySubmittedAtAscIdAsc(learner,bankId).stream().map(MasteryService::event).toList());
+        return adaptive(bank.skillItems(bankId),number,attempts.findProjectedByLearnerIdOrderBySubmittedAtAscIdAsc(learner).stream().map(MasteryService::event).toList());
     }
     @Transactional(readOnly=true)
     public List<SkillRow> map(UUID learner){
@@ -69,10 +86,10 @@ public class MasteryService {
         for(var b:bank.banks()){
             Map<String,List<QuestionBank.SkillItem>> groups=new LinkedHashMap<>();
             for(var item:bank.skillItems(b.id()))groups.computeIfAbsent(item.skill(),k->new ArrayList<>()).add(item);
-            var events=all.stream().filter(e->e.bank().equals(b.id())).toList();
-            Set<String> tried=new HashSet<>();for(var e:events)tried.add(e.question());
+            var events=all;
+            Set<String> tried=exposed(events);
             groups.forEach((skill,items)->{
-                int next=items.stream().filter(q->!tried.contains(q.id())).findFirst().orElse(items.getFirst()).number();
+                int next=items.stream().filter(q->!tried.contains(exposureKey(q.id()))).findFirst().orElse(items.getFirst()).number();
                 rows.add(new SkillRow(b.id(),b.title(),skill,items.size(),next,summarize(items.stream().map(QuestionBank.SkillItem::id).toList(),events)));
             });
         }
