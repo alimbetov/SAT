@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums. R4.4B: two new trilingual EXTRA candidates, average with blanks and stack trace. R6.10A: first four original CS items migrated to EXTRA, including bit/byte and binary conversion. Existing IDs and answers retained.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums. R4.4B: two new trilingual EXTRA candidates, average with blanks and stack trace. R6.10A: first four original CS items migrated to EXTRA, including bit/byte and binary conversion. Existing IDs and answers retained. R4.5A: two new EXTRA candidate lessons, spreadsheet range and queue FIFO with trace.",
   "questions": [
     {
       "id": "CS-001",
@@ -4217,6 +4217,213 @@
               "print(pop())",
               "[4]",
               "2"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-059",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_min_max",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Ячейки B1:B4 содержат 12, −3, 0 и 8. Найди результат =MAX(B1:B4)-MIN(B1:B4).",
+        "kk": "B1:B4 ұяшықтарында 12, −3, 0 және 8 бар. =MAX(B1:B4)-MIN(B1:B4) нәтижесін тап.",
+        "en": "Cells B1:B4 contain 12, −3, 0 and 8. Find =MAX(B1:B4)-MIN(B1:B4)."
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "MAX выбирает наибольшее число, MIN — наименьшее, а их разность показывает размах значений. Отрицательное число меньше нуля.",
+        "kk": "MAX ең үлкен санды, MIN ең кіші санды таңдайды, ал айырмасы мәндердің өзгеріс ауқымын көрсетеді. Теріс сан нөлден кіші.",
+        "en": "MAX selects the largest number, MIN the smallest; their difference is the range. Negative numbers are below zero."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "MAX выбирает наибольшее число, MIN — наименьшее, а их разность показывает размах значений. Отрицательное число меньше нуля.",
+          "kk": "MAX ең үлкен санды, MIN ең кіші санды таңдайды, ал айырмасы мәндердің өзгеріс ауқымын көрсетеді. Теріс сан нөлден кіші.",
+          "en": "MAX selects the largest number, MIN the smallest; their difference is the range. Negative numbers are below zero."
+        },
+        "hint": {
+          "ru": "Отдельно вычисли MAX и MIN, затем вычти минимум с его знаком.",
+          "kk": "MAX пен MIN-ді бөлек есепте, кейін минимумды таңбасымен азайт.",
+          "en": "Evaluate MAX and MIN separately, then subtract the signed minimum."
+        },
+        "steps": [
+          {
+            "ru": "MAX(B1:B4)=12",
+            "kk": "MAX(B1:B4)=12",
+            "en": "MAX(B1:B4)=12"
+          },
+          {
+            "ru": "MIN(B1:B4)=−3",
+            "kk": "MIN(B1:B4)=−3",
+            "en": "MIN(B1:B4)=−3"
+          },
+          {
+            "ru": "12−(−3)=15",
+            "kk": "12−(−3)=15",
+            "en": "12−(−3)=15"
+          }
+        ],
+        "check": {
+          "ru": "На числовой прямой от −3 до 0 три единицы и от 0 до 12 двенадцать. Всего 15.",
+          "kk": "Сан түзуінде −3-тен 0-ге үш, 0-ден 12-ге он екі бірлік. Барлығы 15.",
+          "en": "On a number line, −3 to 0 is 3 units and 0 to 12 is 12, totaling 15."
+        },
+        "trap": {
+          "ru": "Не вычитай модуль минимума: 12−3=9 ошибочно, поскольку минимум −3.",
+          "kk": "Минимумның модулін азайтпа: 12−3=9 қате, себебі минимум −3.",
+          "en": "Do not subtract the absolute value: 12−3=9 is wrong because the minimum is −3."
+        },
+        "alternative": {
+          "ru": "Отсортируй значения: −3,0,8,12. Размах равен разности последнего и первого.",
+          "kk": "Мәндерді ретте: −3,0,8,12. Өзгеріс ауқымы соңғы және бірінші мән айырмасына тең.",
+          "en": "Sort the values: −3,0,8,12. Range is the last minus the first."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди MAX−MIN для −8,−1,4,6.",
+            "kk": "−8,−1,4,6 үшін MAX−MIN тап.",
+            "en": "Find MAX−MIN for −8,−1,4,6."
+          },
+          "answer": "14",
+          "solution": {
+            "ru": "6−(−8)=14",
+            "kk": "6−(−8)=14",
+            "en": "6−(−8)=14"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-060",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "queue_fifo",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\nfrom collections import deque\nq = deque([4,7])\nq.append(2)\nq.popleft()\nq.append(9)\nprint(q.popleft())",
+        "kk": "Python не шығарады?\nfrom collections import deque\nq = deque([4,7])\nq.append(2)\nq.popleft()\nq.append(9)\nprint(q.popleft())",
+        "en": "What does Python print?\nfrom collections import deque\nq = deque([4,7])\nq.append(2)\nq.popleft()\nq.append(9)\nprint(q.popleft())"
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Очередь FIFO извлекает элемент, поступивший раньше других. deque.append добавляет справа, deque.popleft удаляет и возвращает элемент слева.",
+        "kk": "FIFO кезегі ең ерте қосылған элементті шығарады. deque.append оң жақтан қосады, deque.popleft сол жақтағы элементті алып, қайтарады.",
+        "en": "A FIFO queue removes the earliest inserted element. deque.append adds at the right; deque.popleft removes and returns the leftmost item."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Очередь FIFO извлекает элемент, поступивший раньше других. deque.append добавляет справа, deque.popleft удаляет и возвращает элемент слева.",
+          "kk": "FIFO кезегі ең ерте қосылған элементті шығарады. deque.append оң жақтан қосады, deque.popleft сол жақтағы элементті алып, қайтарады.",
+          "en": "A FIFO queue removes the earliest inserted element. deque.append adds at the right; deque.popleft removes and returns the leftmost item."
+        },
+        "hint": {
+          "ru": "Держи начало очереди слева. После popleft первый элемент исчезает.",
+          "kk": "Кезектің басын сол жақта ұста. popleft-тен кейін бірінші элемент жоғалады.",
+          "en": "Keep the front on the left. After popleft, the first item disappears."
+        },
+        "steps": [
+          {
+            "ru": "[4,7] → [4,7,2]",
+            "kk": "[4,7] → [4,7,2]",
+            "en": "[4,7] → [4,7,2]"
+          },
+          {
+            "ru": "Первый popleft() возвращает 4: [7,2]. Затем append(9): [7,2,9].",
+            "kk": "Бірінші popleft() 4 қайтарады: [7,2]. Кейін append(9): [7,2,9].",
+            "en": "First popleft() returns 4: [7,2]. Then append(9): [7,2,9]."
+          },
+          {
+            "ru": "Последний popleft() возвращает 7. Остаётся [2,9].",
+            "kk": "Соңғы popleft() 7 қайтарады. [2,9] қалады.",
+            "en": "The last popleft() returns 7. [2,9] remains."
+          }
+        ],
+        "check": {
+          "ru": "Порядок удаления 4,7 совпадает с порядком их поступления.",
+          "kk": "4,7 шығарылу реті олардың қосылу ретіне сәйкес.",
+          "en": "Removal order 4,7 matches arrival order."
+        },
+        "trap": {
+          "ru": "pop() удалял бы справа, но popleft() работает слева. Не применяй правило LIFO к очереди.",
+          "kk": "pop() оң жақтан алып тастар еді, popleft() сол жақпен жұмыс істейді. Кезекке LIFO ережесін қолданба.",
+          "en": "pop() would remove from the right, but popleft() removes from the left. Do not apply LIFO to a queue."
+        },
+        "alternative": {
+          "ru": "Представь очередь в кассу: новые покупатели занимают конец, обслуживают первого.",
+          "kk": "Касса кезегін елестет: жаңа сатып алушылар соңына тұрады, бірінші адамға қызмет көрсетіледі.",
+          "en": "Imagine a checkout line: new customers join the back, the front customer is served."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В deque([8,3,6]) выполнили popleft(), append(1), затем print(popleft()). Что выведется?",
+            "kk": "deque([8,3,6]) үшін popleft(), append(1), кейін print(popleft()) орындалды. Не шығады?",
+            "en": "For deque([8,3,6]), run popleft(), append(1), then print(popleft()). What is printed?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "[8,3,6]→[3,6]→[3,6,1]→[6,1]; 3",
+            "kk": "[8,3,6]→[3,6]→[3,6,1]→[6,1]; 3",
+            "en": "[8,3,6]→[3,6]→[3,6,1]→[6,1]; 3"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Состояние очереди",
+            "kk": "Кезек күйі",
+            "en": "Queue state"
+          },
+          "columns": [
+            {
+              "ru": "Операция",
+              "kk": "Амал",
+              "en": "Operation"
+            },
+            {
+              "ru": "Очередь",
+              "kk": "Кезек",
+              "en": "Queue"
+            },
+            {
+              "ru": "Возвращено",
+              "kk": "Қайтарылды",
+              "en": "Returned"
+            }
+          ],
+          "rows": [
+            [
+              "deque([4,7])",
+              "[4,7]",
+              "—"
+            ],
+            [
+              "append(2)",
+              "[4,7,2]",
+              "—"
+            ],
+            [
+              "popleft()",
+              "[7,2]",
+              "4"
+            ],
+            [
+              "append(9)",
+              "[7,2,9]",
+              "—"
+            ],
+            [
+              "print(popleft())",
+              "[2,9]",
+              "7"
             ]
           ]
         }
