@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1073")
+        expect(self.page.locator("#summary")).to_contain_text("/1085")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -174,6 +174,33 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#options button")).to_have_count(4)
         self.change_bank("mm", "PV2-MIX-ALG-01")
         expect(self.page.locator("#options button")).to_have_count(4)
+
+    def test_all_historical_banks_and_cs_extra(self):
+        self.select_hero("Iron Man")
+        for bank, prefix, count in [
+            ("da", "PV2-DR-ALG-", 100),
+            ("dv", "PV2-DR-ADV-", 180),
+            ("dp", "PV2-DR-PSD-", 140),
+            ("dg", "PV2-DR-GEO-", 80),
+            ("tm", "PV2-TIMED-", 44),
+            ("pi", "D1-", 25),
+        ]:
+            self.change_bank(bank, prefix)
+            expect(self.page.locator("#questionPanel")).to_be_visible()
+            expect(self.page.locator("#stats")).to_contain_text("/" + str(count))
+        self.page.locator("#lang").select_option("ru")
+        self.page.locator("#options button").first.click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#explanation")).not_to_be_empty()
+        self.change_bank("cs", "CS-001")
+        for _ in range(24):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-025")
+        expect(self.page.locator("#extraHint")).to_be_visible()
+        self.answer_math("1000")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#extraLesson")).to_be_visible()
+        expect(self.page.locator("#extraBody")).to_contain_text("Контрольное упражнение")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
