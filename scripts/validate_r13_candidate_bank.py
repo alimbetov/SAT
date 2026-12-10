@@ -12,7 +12,7 @@ FILES = {
     "r13_1_math_foundation.json": (40, "FM"),
     "r13_2_sat_math.json": (60, "SM"),
     "r13_3_english_foundation.json": (108, "EF"),
-    "r13_4_sat_reading_writing.json": (64, "RW"),
+    "r13_4_sat_reading_writing.json": (84, "RW"),
 }
 LANGS = ("kk", "ru", "en")
 
@@ -117,8 +117,8 @@ def main():
                 extra_option_count += len(reasons)
             extra_count += 1
     require(extra_count >= 8, "EXTRA pilot regression")
-    print(f"EXTRA structured lessons: {extra_count}/272; localized option rationales: {extra_option_count}")
-    require(len(ids) == 272, "total unique IDs")
+    print(f"EXTRA structured lessons: {extra_count}/292; localized option rationales: {extra_option_count}")
+    require(len(ids) == 292, "total unique IDs")
     for prefix, refs in (("FM", FM), ("SM", SM)):
         require(len(refs) == len(banks[prefix]), f"{prefix}: reference count")
         for q, expected in zip(banks[prefix], refs):
@@ -126,14 +126,14 @@ def main():
             ok = norm(actual) == norm(expected) if isinstance(expected, str) else numeric(actual) == expected
             require(ok, f"{q['id']}: answer mismatch {actual!r} != {expected!r}")
     require(Counter(q["level"] for q in banks["EF"]) == dict.fromkeys(("A1","A2","B1","B2"), 27), "CEFR counts")
-    domains = {"Information and Ideas":17,"Craft and Structure":18,"Expression of Ideas":13,"Standard English Conventions":16}
+    domains = {"Information and Ideas":22,"Craft and Structure":23,"Expression of Ideas":18,"Standard English Conventions":21}
     require(Counter(q["domain"] for q in banks["RW"]) == domains, "RW domains")
     require(Counter(q["domain"] for q in banks["SM"]) == {"Algebra":21,"Advanced Math":21,"Problem-Solving and Data Analysis":9,"Geometry and Trigonometry":9}, "SM domains")
     keys = "".join(q["key"] for q in banks["RW"])
-    require(Counter(keys) == dict.fromkeys("ABCD", 16), "RW key balance")
+    require(Counter(keys) == dict.fromkeys("ABCD", 21), "RW key balance")
     require(not re.search(r"(.)\1\1", keys), "RW run of three")
     require(not any(keys[i:i+4] == keys[i+4:i+8] for i in range(len(keys)-7)), "RW adjacent repeated four-key block")
-    print("PASS: 272 IDs, 272 localized explanations, 100 math reference checks, 172 MCQ key checks, domain counts and exact in-package duplicate checks.")
+    print("PASS: 292 IDs, 292 localized explanations, 100 math reference checks, 192 MCQ key checks, domain counts and exact in-package duplicate checks.")
     print("NOT COVERED: independent semantic/linguistic review, cross-bank similarity, full transfer coverage, difficulty calibration, canonical admission.")
 
 if __name__ == "__main__":

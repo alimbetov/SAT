@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1221,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1221,transfers);
+            assertEquals(1241,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1241,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -785,6 +785,20 @@ class ExtraLessonTest {
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("ef",n,lang,h).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("ef",n,lang,transfer.get(n-89)).orElseThrow().correct());
             assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
+        }
+    }
+    @Test void readingWritingReleaseR2E20(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var primary=java.util.List.of("The garden developed social benefits in addition to producing food.","Afternoon conditions were associated with more frequent wilting on hot days.","Wool performed best among the three samples in this test.","The new labels were associated with improved reported understanding without longer visits.","It considered practical long-term factors as well as filtration performance.","subtle","It presents a discovery requiring revision of an earlier representation.","By agreeing with the idea while adding conditions for effective seating.","tentative","To illustrate an economic use of materials carried by postal services.","However","The project chose native plants, which generally require less supplemental watering than many nonnative plants.","As a result","During equal-length surveys, Lina recorded seven more bird species in Park B than in Park A.","Moreover","is",";","the researchers","which","strengthen");
+        var transfer=java.util.List.of("A","A","Y","A","A","subtle","A","A","tentative","A","However","A","As a result","3","Moreover","is",";","the technician","which","label");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=65;n<=84;n++){
+            assertTrue(bank.check("rw",n,lang,primary.get(n-65)).correct(),"rw/"+n);
+            var e=bank.extra("rw",n,lang).orElseThrow();
+            assertEquals(4,e.options().size());
+            assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
+            for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("rw",n,lang,depth).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("rw",n,lang,transfer.get(n-65)).orElseThrow().correct(),"rw/"+n);
+            assertFalse(bank.checkTransfer("rw",n,lang,"wrong answer").orElseThrow().correct());
         }
     }
     @Test void transferUsesSeparateAnswer(){
