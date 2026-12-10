@@ -1621,7 +1621,8 @@
             "en": "A census concerns coverage, not assignment."
           }
         }
-      }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-02",
@@ -1776,7 +1777,8 @@
             "en": "This concerns statistical inference, not just arithmetic."
           }
         }
-      }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-03",
@@ -1931,7 +1933,8 @@
             "en": "Assignment is not sampling."
           }
         }
-      }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-04",
@@ -2086,7 +2089,8 @@
             "en": "Graph shape does not capture these design properties."
           }
         }
-      }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-05",
@@ -3029,7 +3033,106 @@
           "kk": "Стандартты ауытқу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Среднее характеризует центр; размах, IQR и SD — разброс.",
+          "kk": "Орташа мән орталықты; ауқым, IQR және SD шашырауды сипаттайды.",
+          "en": "Mean describes center; range, IQR and SD describe spread."
+        },
+        "hint": {
+          "ru": "Ищем типичное положение или расстояния между значениями?",
+          "kk": "Типтік орынды ма, мәндер аралығын ба іздейміз?",
+          "en": "Are we locating typical position or distances between values?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ищем типичное положение или расстояния между значениями?",
+            "kk": "Типтік орынды ма, мәндер аралығын ба іздейміз?",
+            "en": "Are we locating typical position or distances between values?"
+          },
+          {
+            "ru": "Среднее характеризует центр; размах, IQR и SD — разброс.",
+            "kk": "Орташа мән орталықты; ауқым, IQR және SD шашырауды сипаттайды.",
+            "en": "Mean describes center; range, IQR and SD describe spread."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ищем типичное положение или расстояния между значениями?",
+            "kk": "Типтік орынды ма, мәндер аралығын ба іздейміз?",
+            "en": "Are we locating typical position or distances between values?"
+          },
+          {
+            "ru": "mean=(sum of observations)/n",
+            "kk": "mean=(sum of observations)/n",
+            "en": "mean=(sum of observations)/n"
+          },
+          {
+            "ru": "Среднее — мера центра.",
+            "kk": "Орташа — орталық өлшемі.",
+            "en": "Mean is a measure of center."
+          }
+        ],
+        "check": {
+          "ru": "Среднее — мера центра.",
+          "kk": "Орташа — орталық өлшемі.",
+          "en": "Mean is a measure of center."
+        },
+        "trap": {
+          "ru": "Размах = максимум минус минимум.",
+          "kk": "Ауқым = максимум минус минимум.",
+          "en": "Range is max minus min."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для 2,4,6 найди среднее.",
+            "kk": "2,4,6 үшін орташа мәнді тап.",
+            "en": "Find mean of 2,4,6."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "(2+4+6)/3=4",
+            "kk": "(2+4+6)/3=4",
+            "en": "(2+4+6)/3=4"
+          }
+        },
+        "option_rationales": {
+          "mean": {
+            "ru": "Мера центра.",
+            "kk": "Орталық өлшемі.",
+            "en": "Measure of center."
+          },
+          "range": {
+            "ru": "Размах = максимум минус минимум.",
+            "kk": "Ауқым = максимум минус минимум.",
+            "en": "Range is max minus min."
+          },
+          "IQR": {
+            "ru": "IQR — ширина центральной половины.",
+            "kk": "IQR — орталық жартының ені.",
+            "en": "IQR is middle-half width."
+          },
+          "standard deviation": {
+            "ru": "SD измеряет разброс около среднего.",
+            "kk": "SD орташа маңындағы шашырауды өлшейді.",
+            "en": "SD measures spread about mean."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-02",
@@ -3081,7 +3184,106 @@
           "kk": "Сызықтық график"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Box plot непосредственно показывает медиану и квартили.",
+          "kk": "Box plot медиана мен квартильдерді тікелей көрсетеді.",
+          "en": "A box plot directly shows median and quartiles."
+        },
+        "hint": {
+          "ru": "Ищи границы Q1/Q3 и линию внутри коробки.",
+          "kk": "Q1/Q3 шекараларын және қорап ішіндегі сызықты ізде.",
+          "en": "Look for Q1/Q3 edges and a line inside the box."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ищи границы Q1/Q3 и линию внутри коробки.",
+            "kk": "Q1/Q3 шекараларын және қорап ішіндегі сызықты ізде.",
+            "en": "Look for Q1/Q3 edges and a line inside the box."
+          },
+          {
+            "ru": "Box plot непосредственно показывает медиану и квартили.",
+            "kk": "Box plot медиана мен квартильдерді тікелей көрсетеді.",
+            "en": "A box plot directly shows median and quartiles."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ищи границы Q1/Q3 и линию внутри коробки.",
+            "kk": "Q1/Q3 шекараларын және қорап ішіндегі сызықты ізде.",
+            "en": "Look for Q1/Q3 edges and a line inside the box."
+          },
+          {
+            "ru": "Коробка от Q1 до Q3; внутренняя линия — медиана.",
+            "kk": "Қорап Q1-ден Q3-ке дейін; ішкі сызық — медиана.",
+            "en": "Box spans Q1 to Q3; inner line is median."
+          },
+          {
+            "ru": "Выбери box plot.",
+            "kk": "Box plot таңда.",
+            "en": "Choose box plot."
+          }
+        ],
+        "check": {
+          "ru": "Выбери box plot.",
+          "kk": "Box plot таңда.",
+          "en": "Choose box plot."
+        },
+        "trap": {
+          "ru": "Scatterplot показывает пары x,y.",
+          "kk": "Scatterplot x,y жұптарын көрсетеді.",
+          "en": "Scatterplot shows paired data."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Q1=5, median=8, Q3=12. Найди IQR.",
+            "kk": "Q1=5, median=8, Q3=12. IQR тап.",
+            "en": "Q1=5, median=8, Q3=12. Find IQR."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "12−5=7",
+            "kk": "12−5=7",
+            "en": "12−5=7"
+          }
+        },
+        "option_rationales": {
+          "scatterplot": {
+            "ru": "Scatterplot показывает пары x,y.",
+            "kk": "Scatterplot x,y жұптарын көрсетеді.",
+            "en": "Scatterplot shows paired data."
+          },
+          "box plot": {
+            "ru": "Box plot показывает эти статистики.",
+            "kk": "Box plot осы статистикаларды көрсетеді.",
+            "en": "Box plot displays these statistics."
+          },
+          "pie chart": {
+            "ru": "Pie chart показывает доли.",
+            "kk": "Pie chart үлестерді көрсетеді.",
+            "en": "Pie chart shows shares."
+          },
+          "line graph": {
+            "ru": "Line graph показывает изменение по порядку.",
+            "kk": "Line graph рет бойынша өзгерісті көрсетеді.",
+            "en": "Line graph shows ordered change."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-03",
@@ -3529,7 +3731,106 @@
           "kk": "Өзгеріс ауқымы"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Медиана зависит от порядка, а среднее — от величины наблюдений.",
+          "kk": "Медиана ретке, орташа мән шамасына тәуелді.",
+          "en": "Median depends on ranks; mean depends on magnitudes."
+        },
+        "hint": {
+          "ru": "Замени самое большое число намного большим и сравни центр.",
+          "kk": "Ең үлкен санды әлдеқайда үлкен санға ауыстырып, орталықты салыстыр.",
+          "en": "Replace the largest observation by a huge one and compare centers."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Замени самое большое число намного большим и сравни центр.",
+            "kk": "Ең үлкен санды әлдеқайда үлкен санға ауыстырып, орталықты салыстыр.",
+            "en": "Replace the largest observation by a huge one and compare centers."
+          },
+          {
+            "ru": "Медиана зависит от порядка, а среднее — от величины наблюдений.",
+            "kk": "Медиана ретке, орташа мән шамасына тәуелді.",
+            "en": "Median depends on ranks; mean depends on magnitudes."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Замени самое большое число намного большим и сравни центр.",
+            "kk": "Ең үлкен санды әлдеқайда үлкен санға ауыстырып, орталықты салыстыр.",
+            "en": "Replace the largest observation by a huge one and compare centers."
+          },
+          {
+            "ru": "1,2,3 → 1,2,300; median=2; mean changes.",
+            "kk": "1,2,3 → 1,2,300; median=2; mean changes.",
+            "en": "1,2,3 → 1,2,300; median=2; mean changes."
+          },
+          {
+            "ru": "Медиана обычно устойчивее к экстремальным наблюдениям.",
+            "kk": "Медиана әдетте шеткі бақылауларға тұрақтырақ.",
+            "en": "Median is usually more resistant to extreme observations."
+          }
+        ],
+        "check": {
+          "ru": "Медиана обычно устойчивее к экстремальным наблюдениям.",
+          "kk": "Медиана әдетте шеткі бақылауларға тұрақтырақ.",
+          "en": "Median is usually more resistant to extreme observations."
+        },
+        "trap": {
+          "ru": "Среднее меняется с суммой.",
+          "kk": "Орташа қосындымен өзгереді.",
+          "en": "Mean changes with total."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди медиану 1,2,100.",
+            "kk": "1,2,100 медианасын тап.",
+            "en": "Find median of 1,2,100."
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "1,[2],100",
+            "kk": "1,[2],100",
+            "en": "1,[2],100"
+          }
+        },
+        "option_rationales": {
+          "mean": {
+            "ru": "Среднее меняется с суммой.",
+            "kk": "Орташа қосындымен өзгереді.",
+            "en": "Mean changes with total."
+          },
+          "median": {
+            "ru": "Медиана определяется рангом.",
+            "kk": "Медиана ретпен анықталады.",
+            "en": "Median is rank-based."
+          },
+          "standard deviation": {
+            "ru": "SD чувствительно к удалённым значениям.",
+            "kk": "SD алыс мәндерге сезімтал.",
+            "en": "SD is sensitive to distant values."
+          },
+          "range": {
+            "ru": "Размах зависит от крайних значений.",
+            "kk": "Ауқым шеткі мәндерге тәуелді.",
+            "en": "Range depends on extremes."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-08",
@@ -3581,7 +3882,106 @@
           "kk": "Ешқайда"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Большие значения в правом хвосте тянут среднее к большим значениям.",
+          "kk": "Оң құйрықтағы үлкен мәндер орташаны үлкен мәндерге тартады.",
+          "en": "Large right-tail observations pull the mean toward larger values."
+        },
+        "hint": {
+          "ru": "Правый хвост содержит особенно большие значения.",
+          "kk": "Оң құйрықта ерекше үлкен мәндер бар.",
+          "en": "Right tail contains particularly large values."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Правый хвост содержит особенно большие значения.",
+            "kk": "Оң құйрықта ерекше үлкен мәндер бар.",
+            "en": "Right tail contains particularly large values."
+          },
+          {
+            "ru": "Большие значения в правом хвосте тянут среднее к большим значениям.",
+            "kk": "Оң құйрықтағы үлкен мәндер орташаны үлкен мәндерге тартады.",
+            "en": "Large right-tail observations pull the mean toward larger values."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Правый хвост содержит особенно большие значения.",
+            "kk": "Оң құйрықта ерекше үлкен мәндер бар.",
+            "en": "Right tail contains particularly large values."
+          },
+          {
+            "ru": "1,2,3,14: mean=5; median=2.5",
+            "kk": "1,2,3,14: mean=5; median=2.5",
+            "en": "1,2,3,14: mean=5; median=2.5"
+          },
+          {
+            "ru": "Среднее тянется вправо; это не универсальная теорема о порядке медианы и среднего.",
+            "kk": "Орташа оңға тартылады; бұл медиана мен орташа реті туралы әмбебап теорема емес.",
+            "en": "The mean is pulled right; this is not a universal theorem about mean versus median ordering."
+          }
+        ],
+        "check": {
+          "ru": "Среднее тянется вправо; это не универсальная теорема о порядке медианы и среднего.",
+          "kk": "Орташа оңға тартылады; бұл медиана мен орташа реті туралы әмбебап теорема емес.",
+          "en": "The mean is pulled right; this is not a universal theorem about mean versus median ordering."
+        },
+        "trap": {
+          "ru": "Малые крайние значения тянут влево.",
+          "kk": "Кіші шеткі мәндер солға тартады.",
+          "en": "Small extremes pull left."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди среднее 1,2,3,14.",
+            "kk": "1,2,3,14 орташа мәнін тап.",
+            "en": "Find mean of 1,2,3,14."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "20/4=5",
+            "kk": "20/4=5",
+            "en": "20/4=5"
+          }
+        },
+        "option_rationales": {
+          "left": {
+            "ru": "Малые крайние значения тянут влево.",
+            "kk": "Кіші шеткі мәндер солға тартады.",
+            "en": "Small extremes pull left."
+          },
+          "right": {
+            "ru": "Большие значения тянут вправо.",
+            "kk": "Үлкен мәндер оңға тартады.",
+            "en": "Large values pull right."
+          },
+          "to zero": {
+            "ru": "Ноль не особая цель среднего.",
+            "kk": "Нөл орташаның арнайы мақсаты емес.",
+            "en": "Zero is not a special target."
+          },
+          "nowhere": {
+            "ru": "Среднее чувствительно к хвосту.",
+            "kk": "Орташа құйрыққа сезімтал.",
+            "en": "Mean is sensitive to tails."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-09",
@@ -3621,7 +4021,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Одинаковое среднее не гарантирует одинаковый разброс.",
+          "kk": "Бірдей орташа бірдей шашырауды кепілдемейді.",
+          "en": "Equal means do not guarantee equal spread."
+        },
+        "hint": {
+          "ru": "Построй два симметричных набора вокруг 5.",
+          "kk": "5 маңында екі симметриялы жиын құр.",
+          "en": "Build two symmetric sets around 5."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Построй два симметричных набора вокруг 5.",
+            "kk": "5 маңында екі симметриялы жиын құр.",
+            "en": "Build two symmetric sets around 5."
+          },
+          {
+            "ru": "Одинаковое среднее не гарантирует одинаковый разброс.",
+            "kk": "Бірдей орташа бірдей шашырауды кепілдемейді.",
+            "en": "Equal means do not guarantee equal spread."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Построй два симметричных набора вокруг 5.",
+            "kk": "5 маңында екі симметриялы жиын құр.",
+            "en": "Build two symmetric sets around 5."
+          },
+          {
+            "ru": "A={4,6}: mean=5, range=2; B={0,10}: mean=5, range=10",
+            "kk": "A={4,6}: mean=5, range=2; B={0,10}: mean=5, range=10",
+            "en": "A={4,6}: mean=5, range=2; B={0,10}: mean=5, range=10"
+          },
+          {
+            "ru": "Среднее одинаковое, размах разный.",
+            "kk": "Орташа бірдей, ауқым әртүрлі.",
+            "en": "Means equal, ranges differ."
+          }
+        ],
+        "check": {
+          "ru": "Среднее одинаковое, размах разный.",
+          "kk": "Орташа бірдей, ауқым әртүрлі.",
+          "en": "Means equal, ranges differ."
+        },
+        "trap": {
+          "ru": "Контрпример опровергает гарантию.",
+          "kk": "Қарсы мысал кепілді жоққа шығарады.",
+          "en": "A counterexample refutes the guarantee."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для 0,10 найди размах.",
+            "kk": "0,10 ауқымын тап.",
+            "en": "Find range of 0,10."
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "10−0=10",
+            "kk": "10−0=10",
+            "en": "10−0=10"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Контрпример опровергает гарантию.",
+            "kk": "Қарсы мысал кепілді жоққа шығарады.",
+            "en": "A counterexample refutes the guarantee."
+          },
+          "no": {
+            "ru": "Верно: центр и разброс — разные характеристики.",
+            "kk": "Дұрыс: орталық пен шашырау бөлек сипаттамалар.",
+            "en": "Correct: center and spread are distinct properties."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-10",
@@ -3633,11 +4122,11 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "ru": "При описанном большем разбросе вокруг среднего стандартное отклонение B больше.",
-        "kk": "Орташа мән айналасындағы сипатталған үлкен шашырау кезінде B стандартты ауытқуы үлкен.",
-        "en": "Given the stated greater spread around the mean, B has greater standard deviation."
+        "ru": "Среднее обоих наборов 5; SD(A)=1, SD(B)=5, поэтому B.",
+        "kk": "Екі жиынның орташа мәні 5; SD(A)=1, SD(B)=5, сондықтан B.",
+        "en": "Both means are 5; SD(A)=1 and SD(B)=5, hence B."
       },
-      "stem_en": "Set A is tightly clustered; Set B is widely spread, same mean. Which has larger standard deviation?",
+      "stem_en": "Set A={4,6}, set B={0,10}. Which has the larger population standard deviation?",
       "options_en": [
         "A",
         "B",
@@ -3647,9 +4136,9 @@
       "key": "B",
       "answer_en": "B",
       "stem": {
-        "en": "Set A is tightly clustered; Set B is widely spread, same mean. Which has larger standard deviation?",
-        "ru": "Набор A тесно сгруппирован, B широко рассеян; средние одинаковы. У какого набора больше стандартное отклонение?",
-        "kk": "A жиыны тығыз, B жиыны кең шашыраған; орталары бірдей. Қайсының стандартты ауытқуы үлкен?"
+        "ru": "Набор A={4,6}, набор B={0,10}. У какого набора больше стандартное отклонение совокупности?",
+        "kk": "A={4,6}, B={0,10} жиындары. Қай жиынның бас жиынтық стандартты ауытқуы үлкен?",
+        "en": "Set A={4,6}, set B={0,10}. Which has the larger population standard deviation?"
       },
       "options_localized": [
         {
@@ -3673,7 +4162,106 @@
           "kk": "Анықтау мүмкін емес"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Стандартное отклонение измеряет квадратический разброс относительно среднего.",
+          "kk": "Стандартты ауытқу орташаға қатысты квадраттық шашырауды өлшейді.",
+          "en": "Standard deviation measures root-mean-square spread around the mean."
+        },
+        "hint": {
+          "ru": "Сравни отклонения от общего среднего 5.",
+          "kk": "Ортақ 5 орташа мәнінен ауытқуларды салыстыр.",
+          "en": "Compare deviations from the common mean 5."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни отклонения от общего среднего 5.",
+            "kk": "Ортақ 5 орташа мәнінен ауытқуларды салыстыр.",
+            "en": "Compare deviations from the common mean 5."
+          },
+          {
+            "ru": "Стандартное отклонение измеряет квадратический разброс относительно среднего.",
+            "kk": "Стандартты ауытқу орташаға қатысты квадраттық шашырауды өлшейді.",
+            "en": "Standard deviation measures root-mean-square spread around the mean."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни отклонения от общего среднего 5.",
+            "kk": "Ортақ 5 орташа мәнінен ауытқуларды салыстыр.",
+            "en": "Compare deviations from the common mean 5."
+          },
+          {
+            "ru": "A={4,6}; B={0,10}; mean=5; deviations A=±1, B=±5",
+            "kk": "A={4,6}; B={0,10}; mean=5; deviations A=±1, B=±5",
+            "en": "A={4,6}; B={0,10}; mean=5; deviations A=±1, B=±5"
+          },
+          {
+            "ru": "SD(A)=1; SD(B)=5",
+            "kk": "SD(A)=1; SD(B)=5",
+            "en": "SD(A)=1; SD(B)=5"
+          }
+        ],
+        "check": {
+          "ru": "SD(A)=1; SD(B)=5",
+          "kk": "SD(A)=1; SD(B)=5",
+          "en": "SD(A)=1; SD(B)=5"
+        },
+        "trap": {
+          "ru": "SD(A)=1, меньше 5.",
+          "kk": "SD(A)=1, 5-тен кіші.",
+          "en": "SD(A)=1, smaller than 5."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для C={2,8} найди population SD.",
+            "kk": "C={2,8} үшін population SD тап.",
+            "en": "Find population SD for C={2,8}."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "mean=5; sqrt((9+9)/2)=3",
+            "kk": "mean=5; sqrt((9+9)/2)=3",
+            "en": "mean=5; sqrt((9+9)/2)=3"
+          }
+        },
+        "option_rationales": {
+          "A": {
+            "ru": "SD(A)=1, меньше 5.",
+            "kk": "SD(A)=1, 5-тен кіші.",
+            "en": "SD(A)=1, smaller than 5."
+          },
+          "B": {
+            "ru": "SD(B)=5, больше 1.",
+            "kk": "SD(B)=5, 1-ден үлкен.",
+            "en": "SD(B)=5, larger than 1."
+          },
+          "equal": {
+            "ru": "Равные средние не означают равные SD.",
+            "kk": "Бірдей орташа тең SD білдірмейді.",
+            "en": "Equal means do not imply equal SD."
+          },
+          "impossible": {
+            "ru": "Данные позволяют вычислить оба SD.",
+            "kk": "Деректер екі SD-ны есептеуге мүмкіндік береді.",
+            "en": "Both SDs can be calculated."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-01",
@@ -4022,7 +4610,106 @@
           "kk": "Ешқайсысы"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Среднее чувствительно к величине выброса; медиана зависит от рангов.",
+          "kk": "Орташа шеткі мән шамасына сезімтал; медиана ретке тәуелді.",
+          "en": "Mean is sensitive to outlier magnitude; median depends on ranks."
+        },
+        "hint": {
+          "ru": "Огромное добавленное число резко увеличивает сумму.",
+          "kk": "Өте үлкен қосылған сан қосындыны күрт арттырады.",
+          "en": "A huge added value sharply increases the sum."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Огромное добавленное число резко увеличивает сумму.",
+            "kk": "Өте үлкен қосылған сан қосындыны күрт арттырады.",
+            "en": "A huge added value sharply increases the sum."
+          },
+          {
+            "ru": "Среднее чувствительно к величине выброса; медиана зависит от рангов.",
+            "kk": "Орташа шеткі мән шамасына сезімтал; медиана ретке тәуелді.",
+            "en": "Mean is sensitive to outlier magnitude; median depends on ranks."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Огромное добавленное число резко увеличивает сумму.",
+            "kk": "Өте үлкен қосылған сан қосындыны күрт арттырады.",
+            "en": "A huge added value sharply increases the sum."
+          },
+          {
+            "ru": "1,2,3 → 1,2,3,100: mean 2→26.5; median 2→2.5",
+            "kk": "1,2,3 → 1,2,3,100: mean 2→26.5; median 2→2.5",
+            "en": "1,2,3 → 1,2,3,100: mean 2→26.5; median 2→2.5"
+          },
+          {
+            "ru": "Обычно среднее меняется сильнее.",
+            "kk": "Әдетте орташа көбірек өзгереді.",
+            "en": "Mean usually changes more."
+          }
+        ],
+        "check": {
+          "ru": "Обычно среднее меняется сильнее.",
+          "kk": "Әдетте орташа көбірек өзгереді.",
+          "en": "Mean usually changes more."
+        },
+        "trap": {
+          "ru": "Медиана меняется в зависимости от ранга, не прямо от величины выброса.",
+          "kk": "Медиана ретке тәуелді, шеткі мән шамасына тікелей емес.",
+          "en": "Median changes with rank, not directly with outlier magnitude."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди среднее после добавления 100 к 1,2,3.",
+            "kk": "1,2,3-ке 100 қосқаннан кейін орташаны тап.",
+            "en": "Find mean after adding 100 to 1,2,3."
+          },
+          "answer": "26.5",
+          "solution": {
+            "ru": "106/4=26.5",
+            "kk": "106/4=26.5",
+            "en": "106/4=26.5"
+          }
+        },
+        "option_rationales": {
+          "median": {
+            "ru": "Медиана меняется в зависимости от ранга, не прямо от величины выброса.",
+            "kk": "Медиана ретке тәуелді, шеткі мән шамасына тікелей емес.",
+            "en": "Median changes with rank, not directly with outlier magnitude."
+          },
+          "mean": {
+            "ru": "Среднее зависит от суммы.",
+            "kk": "Орташа қосындыға тәуелді.",
+            "en": "Mean depends on total."
+          },
+          "both exactly same": {
+            "ru": "Изменения не обязаны совпадать.",
+            "kk": "Өзгерістер тең болуға міндетті емес.",
+            "en": "Changes need not match."
+          },
+          "neither": {
+            "ru": "Среднее обычно меняется.",
+            "kk": "Орташа әдетте өзгереді.",
+            "en": "Mean usually changes."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-05",
@@ -4173,7 +4860,106 @@
           "kk": "Тек ықтималдықтар"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Гистограмма группирует числовые наблюдения по интервалам; при равных ширинах высоты отражают частоты.",
+          "kk": "Гистограмма сандық бақылауларды интервалдарға топтайды; тең енде биіктік жиілікті көрсетеді.",
+          "en": "Histogram groups numeric observations into intervals; equal-width bar heights represent frequencies."
+        },
+        "hint": {
+          "ru": "Интервалы числовой оси отличаются от отдельных категорий.",
+          "kk": "Сандық ось интервалдары жеке санаттардан өзгеше.",
+          "en": "Numeric intervals differ from individual categories."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Интервалы числовой оси отличаются от отдельных категорий.",
+            "kk": "Сандық ось интервалдары жеке санаттардан өзгеше.",
+            "en": "Numeric intervals differ from individual categories."
+          },
+          {
+            "ru": "Гистограмма группирует числовые наблюдения по интервалам; при равных ширинах высоты отражают частоты.",
+            "kk": "Гистограмма сандық бақылауларды интервалдарға топтайды; тең енде биіктік жиілікті көрсетеді.",
+            "en": "Histogram groups numeric observations into intervals; equal-width bar heights represent frequencies."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Интервалы числовой оси отличаются от отдельных категорий.",
+            "kk": "Сандық ось интервалдары жеке санаттардан өзгеше.",
+            "en": "Numeric intervals differ from individual categories."
+          },
+          {
+            "ru": "При неравных ширинах площадь столбца пропорциональна частоте.",
+            "kk": "Ендер тең болмаса баған ауданы жиілікке пропорционал.",
+            "en": "For unequal widths, bar area is proportional to frequency."
+          },
+          {
+            "ru": "Выбираем частоты в числовых интервалах.",
+            "kk": "Сандық интервалдардағы жиілікті таңдаймыз.",
+            "en": "Choose frequencies in numeric intervals."
+          }
+        ],
+        "check": {
+          "ru": "Выбираем частоты в числовых интервалах.",
+          "kk": "Сандық интервалдардағы жиілікті таңдаймыз.",
+          "en": "Choose frequencies in numeric intervals."
+        },
+        "trap": {
+          "ru": "Это скорее диаграмма категорий.",
+          "kk": "Бұл санаттар диаграммасы.",
+          "en": "This is a categorical bar chart."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В трёх непересекающихся интервалах частоты 3,5,2. Найди объём выборки.",
+            "kk": "Үш қиылыспайтын интервалда жиілік 3,5,2. Іріктеме көлемін тап.",
+            "en": "Three disjoint bins have counts 3,5,2. Find sample size."
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "3+5+2=10",
+            "kk": "3+5+2=10",
+            "en": "3+5+2=10"
+          }
+        },
+        "option_rationales": {
+          "individual labeled categories only": {
+            "ru": "Это скорее диаграмма категорий.",
+            "kk": "Бұл санаттар диаграммасы.",
+            "en": "This is a categorical bar chart."
+          },
+          "frequencies in numeric intervals": {
+            "ru": "Числовые интервалы — основа гистограммы.",
+            "kk": "Сандық интервалдар — гистограмма негізі.",
+            "en": "Numeric intervals define a histogram."
+          },
+          "two-variable points": {
+            "ru": "Пары переменных отображает scatterplot.",
+            "kk": "Айнымалы жұптарын scatterplot көрсетеді.",
+            "en": "Scatterplot displays paired variables."
+          },
+          "probabilities only": {
+            "ru": "Гистограмма может показывать абсолютные частоты.",
+            "kk": "Гистограмма абсолют жиілікті көрсете алады.",
+            "en": "Histograms can show counts."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-07",
@@ -4213,7 +4999,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Медиана и IQR описывают разные свойства распределения.",
+          "kk": "Медиана мен IQR үлестірімнің бөлек қасиеттерін сипаттайды.",
+          "en": "Median and IQR describe different distribution properties."
+        },
+        "hint": {
+          "ru": "Медиана — центр, IQR = Q3−Q1.",
+          "kk": "Медиана — орталық, IQR = Q3−Q1.",
+          "en": "Median locates center, IQR = Q3−Q1."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Медиана — центр, IQR = Q3−Q1.",
+            "kk": "Медиана — орталық, IQR = Q3−Q1.",
+            "en": "Median locates center, IQR = Q3−Q1."
+          },
+          {
+            "ru": "Медиана и IQR описывают разные свойства распределения.",
+            "kk": "Медиана мен IQR үлестірімнің бөлек қасиеттерін сипаттайды.",
+            "en": "Median and IQR describe different distribution properties."
+          },
+          {
+            "ru": "Запиши промежуточный результат и сравни его с требуемой статистикой.",
+            "kk": "Аралық нәтижені жазып, сұралған статистикамен салыстыр.",
+            "en": "Write an intermediate result and compare it with the requested statistic."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Медиана — центр, IQR = Q3−Q1.",
+            "kk": "Медиана — орталық, IQR = Q3−Q1.",
+            "en": "Median locates center, IQR = Q3−Q1."
+          },
+          {
+            "ru": "A: Q1=4,median=5,Q3=6; B: Q1=1,median=5,Q3=9",
+            "kk": "A: Q1=4,median=5,Q3=6; B: Q1=1,median=5,Q3=9",
+            "en": "A: Q1=4,median=5,Q3=6; B: Q1=1,median=5,Q3=9"
+          },
+          {
+            "ru": "IQR(A)=2; IQR(B)=8",
+            "kk": "IQR(A)=2; IQR(B)=8",
+            "en": "IQR(A)=2; IQR(B)=8"
+          }
+        ],
+        "check": {
+          "ru": "IQR(A)=2; IQR(B)=8",
+          "kk": "IQR(A)=2; IQR(B)=8",
+          "en": "IQR(A)=2; IQR(B)=8"
+        },
+        "trap": {
+          "ru": "Одинаковая медиана не фиксирует квартили.",
+          "kk": "Бірдей медиана квартильдерді бекітпейді.",
+          "en": "Equal medians do not fix quartiles."
+        },
+        "alternative": {
+          "ru": "Проверь на небольшом числовом примере и отметь соответствующие значения на оси.",
+          "kk": "Шағын сандық мысалмен тексеріп, тиісті мәндерді осьте белгіле.",
+          "en": "Check with a small numerical example and mark the relevant values on an axis."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Q1=1, Q3=9. Найди IQR.",
+            "kk": "Q1=1, Q3=9. IQR тап.",
+            "en": "Q1=1, Q3=9. Find IQR."
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "9−1=8",
+            "kk": "9−1=8",
+            "en": "9−1=8"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Одинаковая медиана не фиксирует квартили.",
+            "kk": "Бірдей медиана квартильдерді бекітпейді.",
+            "en": "Equal medians do not fix quartiles."
+          },
+          "no": {
+            "ru": "Верно: IQR может отличаться.",
+            "kk": "Дұрыс: IQR өзгеше болуы мүмкін.",
+            "en": "Correct: IQR can differ."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-08",
@@ -9809,7 +10684,106 @@
           "kk": "Себептік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Положительная связь: при росте x значения y имеют тенденцию расти.",
+          "kk": "Оң байланыс: x өскенде y өсуге бейім.",
+          "en": "Positive association means y tends to increase as x increases."
+        },
+        "hint": {
+          "ru": "Проследи направление облака точек слева направо.",
+          "kk": "Нүктелер бұлтының солдан оңға бағытын бақыла.",
+          "en": "Follow the point cloud from left to right."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Проследи направление облака точек слева направо.",
+            "kk": "Нүктелер бұлтының солдан оңға бағытын бақыла.",
+            "en": "Follow the point cloud from left to right."
+          },
+          {
+            "ru": "Положительная связь: при росте x значения y имеют тенденцию расти.",
+            "kk": "Оң байланыс: x өскенде y өсуге бейім.",
+            "en": "Positive association means y tends to increase as x increases."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Проследи направление облака точек слева направо.",
+            "kk": "Нүктелер бұлтының солдан оңға бағытын бақыла.",
+            "en": "Follow the point cloud from left to right."
+          },
+          {
+            "ru": "(1,2),(2,4),(3,5): x↑, y↑",
+            "kk": "(1,2),(2,4),(3,5): x↑, y↑",
+            "en": "(1,2),(2,4),(3,5): x↑, y↑"
+          },
+          {
+            "ru": "Положительная связь не доказывает причинность.",
+            "kk": "Оң байланыс себептілікті дәлелдемейді.",
+            "en": "Positive association does not establish causation."
+          }
+        ],
+        "check": {
+          "ru": "Положительная связь не доказывает причинность.",
+          "kk": "Оң байланыс себептілікті дәлелдемейді.",
+          "en": "Positive association does not establish causation."
+        },
+        "trap": {
+          "ru": "Отрицательная связь означает тенденцию снижения.",
+          "kk": "Теріс байланыс төмендеу үрдісін білдіреді.",
+          "en": "Negative association means downward tendency."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Точки (1,3),(2,5),(3,7). Введи positive или negative.",
+            "kk": "(1,3),(2,5),(3,7) нүктелері. Positive не negative енгіз.",
+            "en": "Points (1,3),(2,5),(3,7). Enter positive or negative."
+          },
+          "answer": "positive",
+          "solution": {
+            "ru": "y increases with x",
+            "kk": "y increases with x",
+            "en": "y increases with x"
+          }
+        },
+        "option_rationales": {
+          "positive": {
+            "ru": "Рост y соответствует положительной связи.",
+            "kk": "y өсуі оң байланысқа сай.",
+            "en": "Increasing y indicates positive association."
+          },
+          "negative": {
+            "ru": "Отрицательная связь означает тенденцию снижения.",
+            "kk": "Теріс байланыс төмендеу үрдісін білдіреді.",
+            "en": "Negative association means downward tendency."
+          },
+          "none": {
+            "ru": "В условии указана направленная тенденция.",
+            "kk": "Шартта бағытталған үрдіс бар.",
+            "en": "A directional trend is specified."
+          },
+          "causal": {
+            "ru": "Связь не является доказательством причины.",
+            "kk": "Байланыс себеп дәлелі емес.",
+            "en": "Association is not causal proof."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-02",
@@ -9861,7 +10835,106 @@
           "kk": "Кездейсоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "U-образная форма предполагает квадратичную модель как один из кандидатов.",
+          "kk": "U тәрізді пішін квадраттық модельді ықтимал нұсқа етеді.",
+          "en": "A U-shape suggests a quadratic model as a candidate."
+        },
+        "hint": {
+          "ru": "Сначала y убывает, затем возрастает.",
+          "kk": "Алдымен y кемиді, кейін өседі.",
+          "en": "y decreases and then increases."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сначала y убывает, затем возрастает.",
+            "kk": "Алдымен y кемиді, кейін өседі.",
+            "en": "y decreases and then increases."
+          },
+          {
+            "ru": "U-образная форма предполагает квадратичную модель как один из кандидатов.",
+            "kk": "U тәрізді пішін квадраттық модельді ықтимал нұсқа етеді.",
+            "en": "A U-shape suggests a quadratic model as a candidate."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сначала y убывает, затем возрастает.",
+            "kk": "Алдымен y кемиді, кейін өседі.",
+            "en": "y decreases and then increases."
+          },
+          {
+            "ru": "y=x²: (-2,4),(-1,1),(0,0),(1,1),(2,4)",
+            "kk": "y=x²: (-2,4),(-1,1),(0,0),(1,1),(2,4)",
+            "en": "y=x²: (-2,4),(-1,1),(0,0),(1,1),(2,4)"
+          },
+          {
+            "ru": "Парабола подходит по форме; качество модели проверяют отдельно.",
+            "kk": "Парабола пішінге сай; модель сапасы бөлек тексеріледі.",
+            "en": "A parabola fits the shape; model quality must still be checked."
+          }
+        ],
+        "check": {
+          "ru": "Парабола подходит по форме; качество модели проверяют отдельно.",
+          "kk": "Парабола пішінге сай; модель сапасы бөлек тексеріледі.",
+          "en": "A parabola fits the shape; model quality must still be checked."
+        },
+        "trap": {
+          "ru": "Прямая не имеет разворота U-формы.",
+          "kk": "Түзуде U тәрізді бұрылыс жоқ.",
+          "en": "A line has no U-shaped turning point."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для y=x²+2 найди y при x=3.",
+            "kk": "y=x²+2 үшін x=3 болғандағы y тап.",
+            "en": "For y=x²+2, find y when x=3."
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "3²+2=11",
+            "kk": "3²+2=11",
+            "en": "3²+2=11"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Прямая не имеет разворота U-формы.",
+            "kk": "Түзуде U тәрізді бұрылыс жоқ.",
+            "en": "A line has no U-shaped turning point."
+          },
+          "quadratic": {
+            "ru": "Квадратичная модель может иметь минимум.",
+            "kk": "Квадраттық модельдің минимумы болуы мүмкін.",
+            "en": "A quadratic can have a minimum."
+          },
+          "constant": {
+            "ru": "Константа горизонтальна.",
+            "kk": "Тұрақты модель көлденең.",
+            "en": "A constant is horizontal."
+          },
+          "random": {
+            "ru": "Чёткая форма указывает на структуру.",
+            "kk": "Айқын пішін құрылымды көрсетеді.",
+            "en": "A clear shape suggests structure."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-03",
@@ -9884,7 +10957,83 @@
         "ru": "Для модели y=3x+10 найдите прогноз при x=5.",
         "kk": "y=3x+10 моделі үшін x=5 кезіндегі болжамды табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Предсказание линейной модели получается подстановкой x.",
+          "kk": "Сызықтық модель болжамы x-ті қою арқылы табылады.",
+          "en": "A linear prediction is obtained by substituting x."
+        },
+        "hint": {
+          "ru": "Подставь 5 вместо x, сохрани свободный член.",
+          "kk": "x орнына 5 қой, бос мүшені сақта.",
+          "en": "Substitute 5 for x and retain intercept."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Подставь 5 вместо x, сохрани свободный член.",
+            "kk": "x орнына 5 қой, бос мүшені сақта.",
+            "en": "Substitute 5 for x and retain intercept."
+          },
+          {
+            "ru": "Предсказание линейной модели получается подстановкой x.",
+            "kk": "Сызықтық модель болжамы x-ті қою арқылы табылады.",
+            "en": "A linear prediction is obtained by substituting x."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Подставь 5 вместо x, сохрани свободный член.",
+            "kk": "x орнына 5 қой, бос мүшені сақта.",
+            "en": "Substitute 5 for x and retain intercept."
+          },
+          {
+            "ru": "y=3×5+10",
+            "kk": "y=3×5+10",
+            "en": "y=3×5+10"
+          },
+          {
+            "ru": "y=25",
+            "kk": "y=25",
+            "en": "y=25"
+          }
+        ],
+        "check": {
+          "ru": "y=25",
+          "kk": "y=25",
+          "en": "y=25"
+        },
+        "trap": {
+          "ru": "Не меняй местами наблюдение и прогноз; подставляй x в исходную формулу.",
+          "kk": "Бақылау мен болжам орнын алмастырма; x-ті бастапқы формулаға қой.",
+          "en": "Do not reverse observed and predicted; substitute x into the original formula."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для y=4x+7 найди y при x=6.",
+            "kk": "y=4x+7 үшін x=6 болғандағы y тап.",
+            "en": "For y=4x+7 find y at x=6."
+          },
+          "answer": "31",
+          "solution": {
+            "ru": "4×6+7=31",
+            "kk": "4×6+7=31",
+            "en": "4×6+7=31"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-04",
@@ -9896,11 +11045,11 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "ru": "Постоянный множитель при каждом шаге соответствует экспоненциальной модели.",
-        "kk": "Әр қадамдағы тұрақты көбейткіш көрсеткіштік модельге сәйкес.",
-        "en": "A constant multiplier per step suggests an exponential model."
+        "ru": "Постоянный положительный множитель, отличный от 1, соответствует неконстантной экспоненциальной модели.",
+        "kk": "1-ден өзгеше тұрақты оң көбейткіш тұрақты емес экспоненциалдық модельге сәйкес.",
+        "en": "A constant positive multiplier other than 1 suggests a nonconstant exponential model."
       },
-      "stem_en": "Same percentage change per equal x-step suggests:",
+      "stem_en": "Positive y-values change by the same nonzero percentage at equal x-steps. Which model does this suggest?",
       "options_en": [
         "linear",
         "exponential",
@@ -9910,9 +11059,9 @@
       "key": "B",
       "answer_en": "exponential",
       "stem": {
-        "en": "Same percentage change per equal x-step suggests:",
-        "ru": "Одинаковое процентное изменение при равных шагах x предполагает какую модель?",
-        "kk": "x қадамдары бірдей болғанда бірдей пайыздық өзгеріс қай модельді меңзейді?"
+        "ru": "Положительные значения y изменяются на один и тот же ненулевой процент при равных шагах x. Какую модель это предполагает?",
+        "kk": "Оң y мәндері x тең қадамдарында бірдей нөлден өзгеше пайызға өзгереді. Қандай модель болжанады?",
+        "en": "Positive y-values change by the same nonzero percentage at equal x-steps. Which model does this suggest?"
       },
       "options_localized": [
         {
@@ -9936,7 +11085,106 @@
           "kk": "Модульді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Постоянный ненулевой процент при равных шагах означает постоянный множитель r≠1.",
+          "kk": "Тең қадамдардағы тұрақты нөлден өзгеше пайыз r≠1 тұрақты көбейткішті білдіреді.",
+          "en": "A fixed nonzero percentage per equal step gives a fixed multiplier r≠1."
+        },
+        "hint": {
+          "ru": "Сравни умножение и прибавление: 10% роста означает ×1.10.",
+          "kk": "Көбейту мен қосуды салыстыр: 10% өсу ×1.10.",
+          "en": "Contrast multiplication and addition: 10% growth means ×1.10."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни умножение и прибавление: 10% роста означает ×1.10.",
+            "kk": "Көбейту мен қосуды салыстыр: 10% өсу ×1.10.",
+            "en": "Contrast multiplication and addition: 10% growth means ×1.10."
+          },
+          {
+            "ru": "Постоянный ненулевой процент при равных шагах означает постоянный множитель r≠1.",
+            "kk": "Тең қадамдардағы тұрақты нөлден өзгеше пайыз r≠1 тұрақты көбейткішті білдіреді.",
+            "en": "A fixed nonzero percentage per equal step gives a fixed multiplier r≠1."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни умножение и прибавление: 10% роста означает ×1.10.",
+            "kk": "Көбейту мен қосуды салыстыр: 10% өсу ×1.10.",
+            "en": "Contrast multiplication and addition: 10% growth means ×1.10."
+          },
+          {
+            "ru": "100 → 110 → 121: ratio=1.10",
+            "kk": "100 → 110 → 121: ratio=1.10",
+            "en": "100 → 110 → 121: ratio=1.10"
+          },
+          {
+            "ru": "Постоянный множитель предполагает экспоненциальную модель.",
+            "kk": "Тұрақты көбейткіш экспоненциалдық модельді меңзейді.",
+            "en": "A constant multiplier suggests an exponential model."
+          }
+        ],
+        "check": {
+          "ru": "Постоянный множитель предполагает экспоненциальную модель.",
+          "kk": "Тұрақты көбейткіш экспоненциалдық модельді меңзейді.",
+          "en": "A constant multiplier suggests an exponential model."
+        },
+        "trap": {
+          "ru": "Линейная модель имеет постоянную абсолютную разность.",
+          "kk": "Сызықтық модельде абсолют айырма тұрақты.",
+          "en": "Linear models have constant additive differences."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Начальное значение 200 растёт на 5% за шаг. Найди следующее значение.",
+            "kk": "Бастапқы 200 әр қадамда 5% өседі. Келесі мәнді тап.",
+            "en": "Starting value 200 grows 5% per step. Find next value."
+          },
+          "answer": "210",
+          "solution": {
+            "ru": "200×1.05=210",
+            "kk": "200×1.05=210",
+            "en": "200×1.05=210"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Линейная модель имеет постоянную абсолютную разность.",
+            "kk": "Сызықтық модельде абсолют айырма тұрақты.",
+            "en": "Linear models have constant additive differences."
+          },
+          "exponential": {
+            "ru": "Экспонента имеет постоянный множитель.",
+            "kk": "Экспонентада көбейткіш тұрақты.",
+            "en": "Exponential models have constant multiplier."
+          },
+          "constant": {
+            "ru": "Ненулевой процент исключает постоянное значение.",
+            "kk": "Нөлден өзгеше пайыз тұрақты мәнді жоққа шығарады.",
+            "en": "Nonzero percentage excludes a constant."
+          },
+          "absolute": {
+            "ru": "Absolute не является подходящим типом модели здесь.",
+            "kk": "Absolute мұнда лайық модель түрі емес.",
+            "en": "Absolute is not the model type here."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-05",
@@ -9959,7 +11207,83 @@
         "ru": "Модель предсказывает 89, наблюдаемое значение 86. Найдите остаток.",
         "kk": "Модель 89 болжайды, бақыланған мән 86. Қалдықты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Остаток = наблюдаемое значение минус предсказанное.",
+          "kk": "Қалдық = бақыланған мән минус болжанған мән.",
+          "en": "Residual = observed minus predicted."
+        },
+        "hint": {
+          "ru": "Сначала укажи observed=86 и predicted=89.",
+          "kk": "Алдымен observed=86, predicted=89 белгіле.",
+          "en": "Identify observed=86 and predicted=89."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сначала укажи observed=86 и predicted=89.",
+            "kk": "Алдымен observed=86, predicted=89 белгіле.",
+            "en": "Identify observed=86 and predicted=89."
+          },
+          {
+            "ru": "Остаток = наблюдаемое значение минус предсказанное.",
+            "kk": "Қалдық = бақыланған мән минус болжанған мән.",
+            "en": "Residual = observed minus predicted."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сначала укажи observed=86 и predicted=89.",
+            "kk": "Алдымен observed=86, predicted=89 белгіле.",
+            "en": "Identify observed=86 and predicted=89."
+          },
+          {
+            "ru": "e=86−89",
+            "kk": "e=86−89",
+            "en": "e=86−89"
+          },
+          {
+            "ru": "e=−3",
+            "kk": "e=−3",
+            "en": "e=−3"
+          }
+        ],
+        "check": {
+          "ru": "e=−3",
+          "kk": "e=−3",
+          "en": "e=−3"
+        },
+        "trap": {
+          "ru": "Не меняй местами наблюдение и прогноз; подставляй x в исходную формулу.",
+          "kk": "Бақылау мен болжам орнын алмастырма; x-ті бастапқы формулаға қой.",
+          "en": "Do not reverse observed and predicted; substitute x into the original formula."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Модель предсказывает 42, наблюдение 37. Найди остаток.",
+            "kk": "Модель 42 болжайды, бақылау 37. Қалдықты тап.",
+            "en": "Predicted 42, observed 37. Find residual."
+          },
+          "answer": "-5",
+          "solution": {
+            "ru": "37−42=−5",
+            "kk": "37−42=−5",
+            "en": "37−42=−5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-06",
@@ -10011,7 +11335,106 @@
           "kk": "Себептік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Положительный остаток означает observed > predicted.",
+          "kk": "Оң қалдық observed > predicted екенін білдіреді.",
+          "en": "A positive residual means observed exceeds predicted."
+        },
+        "hint": {
+          "ru": "При одном x сравни вертикальные координаты наблюдения и модели.",
+          "kk": "Бір x кезінде бақылау мен модельдің тік координаталарын салыстыр.",
+          "en": "At the same x, compare vertical coordinates of observation and model."
+        },
+        "progressive_hints": [
+          {
+            "ru": "При одном x сравни вертикальные координаты наблюдения и модели.",
+            "kk": "Бір x кезінде бақылау мен модельдің тік координаталарын салыстыр.",
+            "en": "At the same x, compare vertical coordinates of observation and model."
+          },
+          {
+            "ru": "Положительный остаток означает observed > predicted.",
+            "kk": "Оң қалдық observed > predicted екенін білдіреді.",
+            "en": "A positive residual means observed exceeds predicted."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При одном x сравни вертикальные координаты наблюдения и модели.",
+            "kk": "Бір x кезінде бақылау мен модельдің тік координаталарын салыстыр.",
+            "en": "At the same x, compare vertical coordinates of observation and model."
+          },
+          {
+            "ru": "observed=12; predicted=9; residual=3",
+            "kk": "observed=12; predicted=9; residual=3",
+            "en": "observed=12; predicted=9; residual=3"
+          },
+          {
+            "ru": "Точка находится выше модели.",
+            "kk": "Нүкте модельден жоғары.",
+            "en": "Point lies above the model."
+          }
+        ],
+        "check": {
+          "ru": "Точка находится выше модели.",
+          "kk": "Нүкте модельден жоғары.",
+          "en": "Point lies above the model."
+        },
+        "trap": {
+          "ru": "Ниже модели соответствует отрицательному остатку.",
+          "kk": "Модельден төмен теріс қалдыққа сай.",
+          "en": "Below model corresponds to negative residual."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Предсказание 11, остаток +4. Найди наблюдаемое значение.",
+            "kk": "Болжам 11, қалдық +4. Бақыланған мәнді тап.",
+            "en": "Prediction 11, residual +4. Find observed value."
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "11+4=15",
+            "kk": "11+4=15",
+            "en": "11+4=15"
+          }
+        },
+        "option_rationales": {
+          "above model": {
+            "ru": "Observed больше predicted.",
+            "kk": "Observed predicted-тен үлкен.",
+            "en": "Observed exceeds predicted."
+          },
+          "below model": {
+            "ru": "Ниже модели соответствует отрицательному остатку.",
+            "kk": "Модельден төмен теріс қалдыққа сай.",
+            "en": "Below model corresponds to negative residual."
+          },
+          "on x-axis": {
+            "ru": "Остаток не определяет положение относительно оси x.",
+            "kk": "Қалдық x осіне қатысты орынды анықтамайды.",
+            "en": "Residual does not locate the point relative to x-axis."
+          },
+          "causal": {
+            "ru": "Остаток не доказывает причинность.",
+            "kk": "Қалдық себептілікті дәлелдемейді.",
+            "en": "Residual does not establish causation."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-07",
@@ -10063,7 +11486,106 @@
           "kk": "Байланыс жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Остатки без явной структуры вокруг нуля поддерживают пригодность модели, но не доказывают её.",
+          "kk": "Нөл маңындағы айқын құрылымсыз қалдықтар модель жарамдылығын қолдайды, бірақ дәлелдемейді.",
+          "en": "Unpatterned residuals around zero support model adequacy but do not prove it."
+        },
+        "hint": {
+          "ru": "Ищи систематическую кривизну или изменение разброса.",
+          "kk": "Жүйелі қисықтықты немесе шашырау өзгерісін ізде.",
+          "en": "Look for systematic curvature or changing spread."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ищи систематическую кривизну или изменение разброса.",
+            "kk": "Жүйелі қисықтықты немесе шашырау өзгерісін ізде.",
+            "en": "Look for systematic curvature or changing spread."
+          },
+          {
+            "ru": "Остатки без явной структуры вокруг нуля поддерживают пригодность модели, но не доказывают её.",
+            "kk": "Нөл маңындағы айқын құрылымсыз қалдықтар модель жарамдылығын қолдайды, бірақ дәлелдемейді.",
+            "en": "Unpatterned residuals around zero support model adequacy but do not prove it."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ищи систематическую кривизну или изменение разброса.",
+            "kk": "Жүйелі қисықтықты немесе шашырау өзгерісін ізде.",
+            "en": "Look for systematic curvature or changing spread."
+          },
+          {
+            "ru": "e=[−1,2,−2,1]: mixed signs, no obvious trend",
+            "kk": "e=[−1,2,−2,1]: mixed signs, no obvious trend",
+            "en": "e=[−1,2,−2,1]: mixed signs, no obvious trend"
+          },
+          {
+            "ru": "Модель может быть разумной; нужны дополнительные проверки.",
+            "kk": "Модель орынды болуы мүмкін; қосымша тексеру керек.",
+            "en": "The model may be reasonable; further checks are needed."
+          }
+        ],
+        "check": {
+          "ru": "Модель может быть разумной; нужны дополнительные проверки.",
+          "kk": "Модель орынды болуы мүмкін; қосымша тексеру керек.",
+          "en": "The model may be reasonable; further checks are needed."
+        },
+        "trap": {
+          "ru": "Пригодность не доказывает причинность.",
+          "kk": "Жарамдылық себептілікті дәлелдемейді.",
+          "en": "Adequacy does not establish causation."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Остатки −2,0,2. Найди их среднее.",
+            "kk": "−2,0,2 қалдықтарының орташа мәнін тап.",
+            "en": "Residuals −2,0,2. Find their mean."
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "(−2+0+2)/3=0",
+            "kk": "(−2+0+2)/3=0",
+            "en": "(−2+0+2)/3=0"
+          }
+        },
+        "option_rationales": {
+          "model may be reasonable": {
+            "ru": "Нет явного систематического отклонения; модель может подходить.",
+            "kk": "Айқын жүйелі ауытқу жоқ; модель сай болуы мүмкін.",
+            "en": "No obvious systematic deviation; model may fit."
+          },
+          "model is certainly causal": {
+            "ru": "Пригодность не доказывает причинность.",
+            "kk": "Жарамдылық себептілікті дәлелдемейді.",
+            "en": "Adequacy does not establish causation."
+          },
+          "all predictions exact": {
+            "ru": "Ненулевые остатки означают неточные отдельные прогнозы.",
+            "kk": "Нөлден өзгеше қалдықтар жеке болжамдардың дәл еместігін көрсетеді.",
+            "en": "Nonzero residuals imply imperfect predictions."
+          },
+          "no association": {
+            "ru": "Отсутствие структуры остатков не означает отсутствие связи x и y.",
+            "kk": "Қалдық құрылымының жоқтығы x пен y байланысының жоқтығы емес.",
+            "en": "Unpatterned residuals do not mean x and y are unrelated."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-08",
@@ -10115,7 +11637,106 @@
           "kk": "Іріктеме көлемі"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Наклон линейной модели — изменение предсказанного y при росте x на единицу.",
+          "kk": "Сызықтық модель көлбеулігі — x бірлікке өскендегі болжамды y өзгерісі.",
+          "en": "Slope is predicted change in y per one-unit increase in x."
+        },
+        "hint": {
+          "ru": "Определи коэффициент при x, а не свободный член 62.",
+          "kk": "62 бос мүшесін емес, x коэффициентін анықта.",
+          "en": "Identify coefficient of x, not intercept 62."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи коэффициент при x, а не свободный член 62.",
+            "kk": "62 бос мүшесін емес, x коэффициентін анықта.",
+            "en": "Identify coefficient of x, not intercept 62."
+          },
+          {
+            "ru": "Наклон линейной модели — изменение предсказанного y при росте x на единицу.",
+            "kk": "Сызықтық модель көлбеулігі — x бірлікке өскендегі болжамды y өзгерісі.",
+            "en": "Slope is predicted change in y per one-unit increase in x."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Определи коэффициент при x, а не свободный член 62.",
+            "kk": "62 бос мүшесін емес, x коэффициентін анықта.",
+            "en": "Identify coefficient of x, not intercept 62."
+          },
+          {
+            "ru": "y(x+1)−y(x)=4.5",
+            "kk": "y(x+1)−y(x)=4.5",
+            "en": "y(x+1)−y(x)=4.5"
+          },
+          {
+            "ru": "Предсказанный балл растёт на 4.5 за дополнительный час.",
+            "kk": "Болжамды балл қосымша сағатқа 4.5 өседі.",
+            "en": "Predicted score rises 4.5 per additional hour."
+          }
+        ],
+        "check": {
+          "ru": "Предсказанный балл растёт на 4.5 за дополнительный час.",
+          "kk": "Болжамды балл қосымша сағатқа 4.5 өседі.",
+          "en": "Predicted score rises 4.5 per additional hour."
+        },
+        "trap": {
+          "ru": "62 — значение при x=0.",
+          "kk": "62 — x=0 кезіндегі мән.",
+          "en": "62 is predicted value at zero."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для y=3x+60 найди изменение прогноза при росте x на 2.",
+            "kk": "y=3x+60 үшін x 2-ге өскендегі болжам өзгерісін тап.",
+            "en": "For y=3x+60 find prediction change when x increases by 2."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "3×2=6",
+            "kk": "3×2=6",
+            "en": "3×2=6"
+          }
+        },
+        "option_rationales": {
+          "predicted score at 0 hours": {
+            "ru": "62 — значение при x=0.",
+            "kk": "62 — x=0 кезіндегі мән.",
+            "en": "62 is predicted value at zero."
+          },
+          "predicted score increase per hour": {
+            "ru": "4.5 — изменение прогноза на час.",
+            "kk": "4.5 — сағатқа болжам өзгерісі.",
+            "en": "4.5 is predicted change per hour."
+          },
+          "residual": {
+            "ru": "Остаток требует наблюдаемого значения.",
+            "kk": "Қалдық бақыланған мәнді қажет етеді.",
+            "en": "Residual requires an observation."
+          },
+          "sample size": {
+            "ru": "Размер выборки не задан коэффициентом.",
+            "kk": "Іріктеме көлемі коэффициентпен берілмеген.",
+            "en": "Sample size is not the coefficient."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-09",
@@ -10155,7 +11776,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сильная ассоциация не доказывает причинную связь.",
+          "kk": "Күшті байланыс себептік байланысты дәлелдемейді.",
+          "en": "Strong association does not establish causation."
+        },
+        "hint": {
+          "ru": "Рассмотри общую причину и обратную связь.",
+          "kk": "Ортақ себеп пен кері байланысты қарастыр.",
+          "en": "Consider common cause and reverse causation."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Рассмотри общую причину и обратную связь.",
+            "kk": "Ортақ себеп пен кері байланысты қарастыр.",
+            "en": "Consider common cause and reverse causation."
+          },
+          {
+            "ru": "Сильная ассоциация не доказывает причинную связь.",
+            "kk": "Күшті байланыс себептік байланысты дәлелдемейді.",
+            "en": "Strong association does not establish causation."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Рассмотри общую причину и обратную связь.",
+            "kk": "Ортақ себеп пен кері байланысты қарастыр.",
+            "en": "Consider common cause and reverse causation."
+          },
+          {
+            "ru": "Heat → ice cream sales; heat → pool visits",
+            "kk": "Heat → ice cream sales; heat → pool visits",
+            "en": "Heat → ice cream sales; heat → pool visits"
+          },
+          {
+            "ru": "Ответ no: нужен причинный дизайн или иное обоснование.",
+            "kk": "Жауап no: себептік дизайн не басқа негіз қажет.",
+            "en": "Answer no: causal design or other justification is needed."
+          }
+        ],
+        "check": {
+          "ru": "Ответ no: нужен причинный дизайн или иное обоснование.",
+          "kk": "Жауап no: себептік дизайн не басқа негіз қажет.",
+          "en": "Answer no: causal design or other justification is needed."
+        },
+        "trap": {
+          "ru": "Корреляция не исключает альтернативные объяснения.",
+          "kk": "Корреляция балама түсіндірмелерді жоққа шығармайды.",
+          "en": "Correlation does not exclude alternatives."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сильная корреляция r=0.95. Доказывает ли она причину сама по себе? yes/no",
+            "kk": "Күшті корреляция r=0.95. Ол өздігінен себепті дәлелдей ме? yes/no",
+            "en": "Strong correlation r=0.95. Does it alone prove causation? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "confounding and reverse causation remain possible",
+            "kk": "confounding and reverse causation remain possible",
+            "en": "confounding and reverse causation remain possible"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Корреляция не исключает альтернативные объяснения.",
+            "kk": "Корреляция балама түсіндірмелерді жоққа шығармайды.",
+            "en": "Correlation does not exclude alternatives."
+          },
+          "no": {
+            "ru": "Верно: требуется дополнительное обоснование.",
+            "kk": "Дұрыс: қосымша негіз қажет.",
+            "en": "Correct: further evidence is required."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-10",
@@ -10178,7 +11888,83 @@
         "ru": "Модель y=12−0,8x; при x=5 наблюдается y=10. Найдите остаток.",
         "kk": "y=12−0,8x моделі; x=5 кезінде y=10 бақыланады. Қалдықты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала предскажи y при данном x, затем вычти прогноз из наблюдения.",
+          "kk": "Алдымен берілген x үшін y болжа, кейін бақылаудан болжамды азайт.",
+          "en": "First predict y at x, then subtract prediction from observation."
+        },
+        "hint": {
+          "ru": "Подставь x=5 в модель; наблюдаемое y=10.",
+          "kk": "Модельге x=5 қой; бақыланған y=10.",
+          "en": "Substitute x=5; observed y=10."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Подставь x=5 в модель; наблюдаемое y=10.",
+            "kk": "Модельге x=5 қой; бақыланған y=10.",
+            "en": "Substitute x=5; observed y=10."
+          },
+          {
+            "ru": "Сначала предскажи y при данном x, затем вычти прогноз из наблюдения.",
+            "kk": "Алдымен берілген x үшін y болжа, кейін бақылаудан болжамды азайт.",
+            "en": "First predict y at x, then subtract prediction from observation."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Подставь x=5 в модель; наблюдаемое y=10.",
+            "kk": "Модельге x=5 қой; бақыланған y=10.",
+            "en": "Substitute x=5; observed y=10."
+          },
+          {
+            "ru": "predicted=12−0.8×5=8",
+            "kk": "predicted=12−0.8×5=8",
+            "en": "predicted=12−0.8×5=8"
+          },
+          {
+            "ru": "residual=10−8=2",
+            "kk": "residual=10−8=2",
+            "en": "residual=10−8=2"
+          }
+        ],
+        "check": {
+          "ru": "residual=10−8=2",
+          "kk": "residual=10−8=2",
+          "en": "residual=10−8=2"
+        },
+        "trap": {
+          "ru": "Не меняй местами наблюдение и прогноз; подставляй x в исходную формулу.",
+          "kk": "Бақылау мен болжам орнын алмастырма; x-ті бастапқы формулаға қой.",
+          "en": "Do not reverse observed and predicted; substitute x into the original formula."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для y=20−2x, x=4, observed=15. Найди остаток.",
+            "kk": "y=20−2x, x=4, observed=15. Қалдықты тап.",
+            "en": "For y=20−2x, x=4, observed=15, find residual."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "15−(20−8)=3",
+            "kk": "15−(20−8)=3",
+            "en": "15−(20−8)=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-01",
@@ -10230,7 +12016,106 @@
           "kk": "Себептік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отрицательная связь: при росте x значения y имеют тенденцию снижаться.",
+          "kk": "Теріс байланыс: x өскенде y төмендеуге бейім.",
+          "en": "Negative association means y tends to decrease as x increases."
+        },
+        "hint": {
+          "ru": "Проследи наклон облака слева направо.",
+          "kk": "Нүктелер бұлтының солдан оңға көлбеулігін бақыла.",
+          "en": "Follow the cloud from left to right."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Проследи наклон облака слева направо.",
+            "kk": "Нүктелер бұлтының солдан оңға көлбеулігін бақыла.",
+            "en": "Follow the cloud from left to right."
+          },
+          {
+            "ru": "Отрицательная связь: при росте x значения y имеют тенденцию снижаться.",
+            "kk": "Теріс байланыс: x өскенде y төмендеуге бейім.",
+            "en": "Negative association means y tends to decrease as x increases."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Проследи наклон облака слева направо.",
+            "kk": "Нүктелер бұлтының солдан оңға көлбеулігін бақыла.",
+            "en": "Follow the cloud from left to right."
+          },
+          {
+            "ru": "(1,8),(2,6),(3,3): x↑, y↓",
+            "kk": "(1,8),(2,6),(3,3): x↑, y↓",
+            "en": "(1,8),(2,6),(3,3): x↑, y↓"
+          },
+          {
+            "ru": "Тенденция нисходящая, значит negative.",
+            "kk": "Үрдіс төмендейді, демек negative.",
+            "en": "Downward trend means negative association."
+          }
+        ],
+        "check": {
+          "ru": "Тенденция нисходящая, значит negative.",
+          "kk": "Үрдіс төмендейді, демек negative.",
+          "en": "Downward trend means negative association."
+        },
+        "trap": {
+          "ru": "Positive означало бы рост y.",
+          "kk": "Positive y өсуін білдірер еді.",
+          "en": "Positive would mean increasing y."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Точки (1,9),(2,6),(3,2). Введи positive или negative.",
+            "kk": "(1,9),(2,6),(3,2) нүктелері. Positive не negative енгіз.",
+            "en": "Points (1,9),(2,6),(3,2). Enter positive or negative."
+          },
+          "answer": "negative",
+          "solution": {
+            "ru": "y decreases as x rises",
+            "kk": "y decreases as x rises",
+            "en": "y decreases as x rises"
+          }
+        },
+        "option_rationales": {
+          "positive": {
+            "ru": "Positive означало бы рост y.",
+            "kk": "Positive y өсуін білдірер еді.",
+            "en": "Positive would mean increasing y."
+          },
+          "negative": {
+            "ru": "Negative соответствует снижению y.",
+            "kk": "Negative y төмендеуіне сай.",
+            "en": "Negative fits declining y."
+          },
+          "none": {
+            "ru": "Направленная тенденция есть.",
+            "kk": "Бағытталған үрдіс бар.",
+            "en": "A directional trend exists."
+          },
+          "causal": {
+            "ru": "Направление связи не доказывает причинность.",
+            "kk": "Байланыс бағыты себептілікті дәлелдемейді.",
+            "en": "Direction does not establish causation."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-02",
@@ -10253,7 +12138,83 @@
         "ru": "Найдите остаток: наблюдаемое 26, прогноз 30.",
         "kk": "Қалдықты табыңыз: бақыланған мән 26, болжам 30."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Остаток имеет знак: observed − predicted.",
+          "kk": "Қалдықтың таңбасы бар: observed − predicted.",
+          "en": "Residual is signed: observed minus predicted."
+        },
+        "hint": {
+          "ru": "Наблюдение 26 меньше прогноза 30.",
+          "kk": "26 бақылауы 30 болжамынан кіші.",
+          "en": "Observed 26 is less than predicted 30."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Наблюдение 26 меньше прогноза 30.",
+            "kk": "26 бақылауы 30 болжамынан кіші.",
+            "en": "Observed 26 is less than predicted 30."
+          },
+          {
+            "ru": "Остаток имеет знак: observed − predicted.",
+            "kk": "Қалдықтың таңбасы бар: observed − predicted.",
+            "en": "Residual is signed: observed minus predicted."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Наблюдение 26 меньше прогноза 30.",
+            "kk": "26 бақылауы 30 болжамынан кіші.",
+            "en": "Observed 26 is less than predicted 30."
+          },
+          {
+            "ru": "26−30",
+            "kk": "26−30",
+            "en": "26−30"
+          },
+          {
+            "ru": "e=−4",
+            "kk": "e=−4",
+            "en": "e=−4"
+          }
+        ],
+        "check": {
+          "ru": "e=−4",
+          "kk": "e=−4",
+          "en": "e=−4"
+        },
+        "trap": {
+          "ru": "Не меняй местами наблюдение и прогноз; подставляй x в исходную формулу.",
+          "kk": "Бақылау мен болжам орнын алмастырма; x-ті бастапқы формулаға қой.",
+          "en": "Do not reverse observed and predicted; substitute x into the original formula."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Наблюдение 18, прогноз 25. Найди остаток.",
+            "kk": "Бақылау 18, болжам 25. Қалдықты тап.",
+            "en": "Observed 18, predicted 25. Find residual."
+          },
+          "answer": "-7",
+          "solution": {
+            "ru": "18−25=−7",
+            "kk": "18−25=−7",
+            "en": "18−25=−7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-03",
@@ -10305,7 +12266,106 @@
           "kk": "Кездейсоқ бөлу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Экстраполяция — прогноз вне наблюдаемого диапазона x.",
+          "kk": "Экстраполяция — бақыланған x ауқымынан тыс болжам.",
+          "en": "Extrapolation predicts outside the observed x-range."
+        },
+        "hint": {
+          "ru": "Отметь минимум и максимум наблюдавшихся x.",
+          "kk": "Бақыланған x минимумы мен максимумын белгіле.",
+          "en": "Mark minimum and maximum observed x."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Отметь минимум и максимум наблюдавшихся x.",
+            "kk": "Бақыланған x минимумы мен максимумын белгіле.",
+            "en": "Mark minimum and maximum observed x."
+          },
+          {
+            "ru": "Экстраполяция — прогноз вне наблюдаемого диапазона x.",
+            "kk": "Экстраполяция — бақыланған x ауқымынан тыс болжам.",
+            "en": "Extrapolation predicts outside the observed x-range."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Отметь минимум и максимум наблюдавшихся x.",
+            "kk": "Бақыланған x минимумы мен максимумын белгіле.",
+            "en": "Mark minimum and maximum observed x."
+          },
+          {
+            "ru": "observed x∈[1,10]; x=15 is outside",
+            "kk": "observed x∈[1,10]; x=15 is outside",
+            "en": "observed x∈[1,10]; x=15 is outside"
+          },
+          {
+            "ru": "Прогноз за пределами — extrapolation.",
+            "kk": "Шекарадан тыс болжам — extrapolation.",
+            "en": "Prediction beyond the range is extrapolation."
+          }
+        ],
+        "check": {
+          "ru": "Прогноз за пределами — extrapolation.",
+          "kk": "Шекарадан тыс болжам — extrapolation.",
+          "en": "Prediction beyond the range is extrapolation."
+        },
+        "trap": {
+          "ru": "Интерполяция находится внутри диапазона.",
+          "kk": "Интерполяция ауқым ішінде.",
+          "en": "Interpolation is within observed range."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Данные x от 2 до 8. Прогноз при x=12: interpolation или extrapolation?",
+            "kk": "x деректері 2-ден 8-ге дейін. x=12 болжамы: interpolation не extrapolation?",
+            "en": "Observed x from 2 to 8. Prediction at x=12: interpolation or extrapolation?"
+          },
+          "answer": "extrapolation",
+          "solution": {
+            "ru": "12 lies outside [2,8]",
+            "kk": "12 lies outside [2,8]",
+            "en": "12 lies outside [2,8]"
+          }
+        },
+        "option_rationales": {
+          "interpolation": {
+            "ru": "Интерполяция находится внутри диапазона.",
+            "kk": "Интерполяция ауқым ішінде.",
+            "en": "Interpolation is within observed range."
+          },
+          "extrapolation": {
+            "ru": "Экстраполяция выходит за пределы данных.",
+            "kk": "Экстраполяция деректер шегінен шығады.",
+            "en": "Extrapolation goes beyond data."
+          },
+          "residual": {
+            "ru": "Остаток — наблюдение минус прогноз.",
+            "kk": "Қалдық — бақылау минус болжам.",
+            "en": "Residual is observed minus predicted."
+          },
+          "random assignment": {
+            "ru": "Случайное распределение — дизайн эксперимента.",
+            "kk": "Кездейсоқ бөлу — эксперимент дизайны.",
+            "en": "Random assignment is experimental design."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-04",
@@ -10317,11 +12377,11 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "ru": "Постоянная разность соответствует постоянному наклону линейной модели.",
-        "kk": "Тұрақты айырма сызықтық модельдің тұрақты бұрыштық коэффициентіне сәйкес.",
-        "en": "Constant first differences at equal input steps suggest a linear model."
+        "ru": "Постоянная ненулевая разность при одинаковом шаге даёт постоянный ненулевой наклон — линейная модель.",
+        "kk": "Тең қадамдағы тұрақты нөлден өзгеше айырма тұрақты нөлден өзгеше көлбеулік береді — сызықтық модель.",
+        "en": "Constant nonzero differences at equal steps give a constant nonzero slope, suggesting a linear model."
       },
-      "stem_en": "Equal first differences suggest:",
+      "stem_en": "At equal x-steps, the first differences of y are equal and nonzero. Which model does this suggest?",
       "options_en": [
         "linear",
         "exponential",
@@ -10331,9 +12391,9 @@
       "key": "A",
       "answer_en": "linear",
       "stem": {
-        "en": "Equal first differences suggest:",
-        "ru": "Равные первые разности при равных шагах x предполагают какую модель?",
-        "kk": "x қадамдары тең болғанда бірдей бірінші айырмалар қай модельді меңзейді?"
+        "ru": "При равных шагах x первые разности y одинаковы и ненулевые. Какую модель это предполагает?",
+        "kk": "x тең қадамдарында y алғашқы айырмалары бірдей және нөлден өзгеше. Қандай модель болжанады?",
+        "en": "At equal x-steps, the first differences of y are equal and nonzero. Which model does this suggest?"
       },
       "options_localized": [
         {
@@ -10357,7 +12417,106 @@
           "kk": "Кездейсоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равные ненулевые первые разности при равных шагах x соответствуют постоянному наклону.",
+          "kk": "x тең қадамдарындағы бірдей нөлден өзгеше алғашқы айырмалар тұрақты көлбеулікке сай.",
+          "en": "Equal nonzero first differences at equal x-steps give constant slope."
+        },
+        "hint": {
+          "ru": "Убедись, что шаг x одинаковый, затем вычти соседние y.",
+          "kk": "x қадамы бірдей екенін тексер, кейін көршілес y-терді азайт.",
+          "en": "Verify equal x-steps, then subtract consecutive y-values."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Убедись, что шаг x одинаковый, затем вычти соседние y.",
+            "kk": "x қадамы бірдей екенін тексер, кейін көршілес y-терді азайт.",
+            "en": "Verify equal x-steps, then subtract consecutive y-values."
+          },
+          {
+            "ru": "Равные ненулевые первые разности при равных шагах x соответствуют постоянному наклону.",
+            "kk": "x тең қадамдарындағы бірдей нөлден өзгеше алғашқы айырмалар тұрақты көлбеулікке сай.",
+            "en": "Equal nonzero first differences at equal x-steps give constant slope."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Убедись, что шаг x одинаковый, затем вычти соседние y.",
+            "kk": "x қадамы бірдей екенін тексер, кейін көршілес y-терді азайт.",
+            "en": "Verify equal x-steps, then subtract consecutive y-values."
+          },
+          {
+            "ru": "x=0,1,2; y=3,7,11; Δy=4,4",
+            "kk": "x=0,1,2; y=3,7,11; Δy=4,4",
+            "en": "x=0,1,2; y=3,7,11; Δy=4,4"
+          },
+          {
+            "ru": "Линейная модель y=4x+3 подходит этим точкам.",
+            "kk": "y=4x+3 сызықтық моделі осы нүктелерге сай.",
+            "en": "Linear model y=4x+3 fits these points."
+          }
+        ],
+        "check": {
+          "ru": "Линейная модель y=4x+3 подходит этим точкам.",
+          "kk": "y=4x+3 сызықтық моделі осы нүктелерге сай.",
+          "en": "Linear model y=4x+3 fits these points."
+        },
+        "trap": {
+          "ru": "Экспонента имеет постоянное отношение, не постоянную ненулевую разность.",
+          "kk": "Экспонентада қатынас тұрақты, нөлден өзгеше айырма емес.",
+          "en": "Exponential has constant ratio, not constant nonzero difference."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "x=0,1,2; y=5,8,11. Найди следующий y при x=3 по линейной модели.",
+            "kk": "x=0,1,2; y=5,8,11. Сызықтық модель бойынша x=3 кезінде y тап.",
+            "en": "x=0,1,2; y=5,8,11. Find next y at x=3 using linear model."
+          },
+          "answer": "14",
+          "solution": {
+            "ru": "11+3=14",
+            "kk": "11+3=14",
+            "en": "11+3=14"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Постоянная первая разность соответствует линейной модели.",
+            "kk": "Тұрақты алғашқы айырма сызықтық модельге сай.",
+            "en": "Constant first difference supports linear model."
+          },
+          "exponential": {
+            "ru": "Экспонента имеет постоянное отношение, не постоянную ненулевую разность.",
+            "kk": "Экспонентада қатынас тұрақты, нөлден өзгеше айырма емес.",
+            "en": "Exponential has constant ratio, not constant nonzero difference."
+          },
+          "quadratic": {
+            "ru": "Неконстантная квадратичная модель обычно имеет ненулевую вторую разность.",
+            "kk": "Тұрақты емес квадраттық модельде әдетте нөлден өзгеше екінші айырма бар.",
+            "en": "A genuine quadratic has nonzero constant second difference."
+          },
+          "random": {
+            "ru": "Постоянная разность указывает на структуру.",
+            "kk": "Тұрақты айырма құрылымды көрсетеді.",
+            "en": "Constant difference suggests structure."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-05",
@@ -10369,11 +12528,11 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "ru": "Постоянное положительное отношение ненулевых значений соответствует экспоненциальной модели.",
-        "kk": "Нөлден өзге мәндердің тұрақты оң қатынасы көрсеткіштік модельге сәйкес.",
-        "en": "A constant positive ratio between nonzero outputs suggests an exponential model."
+        "ru": "Постоянное отношение r>0, r≠1 даёт неконстантную экспоненциальную модель.",
+        "kk": "r>0, r≠1 тұрақты қатынасы тұрақты емес экспоненциалдық модель береді.",
+        "en": "A constant ratio r>0, r≠1 suggests a nonconstant exponential model."
       },
-      "stem_en": "Equal output ratios suggest:",
+      "stem_en": "At equal x-steps, positive y-values have a constant ratio between consecutive outputs, different from 1. Which model does this suggest?",
       "options_en": [
         "linear",
         "exponential",
@@ -10383,9 +12542,9 @@
       "key": "B",
       "answer_en": "exponential",
       "stem": {
-        "en": "Equal output ratios suggest:",
-        "ru": "Равные отношения выходных значений при равных шагах x предполагают какую модель?",
-        "kk": "x қадамдары тең болғанда шығыс мәндерінің бірдей қатынастары қай модельді меңзейді?"
+        "ru": "При равных шагах x положительные y имеют постоянное отношение соседних значений, отличное от 1. Какую модель это предполагает?",
+        "kk": "x тең қадамдарында оң y көршілес мәндерінің қатынасы тұрақты әрі 1-ден өзгеше. Қандай модель болжанады?",
+        "en": "At equal x-steps, positive y-values have a constant ratio between consecutive outputs, different from 1. Which model does this suggest?"
       },
       "options_localized": [
         {
@@ -10409,7 +12568,106 @@
           "kk": "Қораптық диаграмма"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Постоянное положительное отношение r≠1 при равных шагах x означает умножение на один и тот же коэффициент.",
+          "kk": "x тең қадамдарында r≠1 тұрақты оң қатынас бір көбейткішпен көбейтуді білдіреді.",
+          "en": "Constant positive ratio r≠1 at equal x-steps means repeated multiplication."
+        },
+        "hint": {
+          "ru": "Раздели каждое следующее y на предыдущее.",
+          "kk": "Әр келесі y-ті алдыңғысына бөл.",
+          "en": "Divide each next y by its predecessor."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Раздели каждое следующее y на предыдущее.",
+            "kk": "Әр келесі y-ті алдыңғысына бөл.",
+            "en": "Divide each next y by its predecessor."
+          },
+          {
+            "ru": "Постоянное положительное отношение r≠1 при равных шагах x означает умножение на один и тот же коэффициент.",
+            "kk": "x тең қадамдарында r≠1 тұрақты оң қатынас бір көбейткішпен көбейтуді білдіреді.",
+            "en": "Constant positive ratio r≠1 at equal x-steps means repeated multiplication."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Раздели каждое следующее y на предыдущее.",
+            "kk": "Әр келесі y-ті алдыңғысына бөл.",
+            "en": "Divide each next y by its predecessor."
+          },
+          {
+            "ru": "2,6,18: ratios 3,3",
+            "kk": "2,6,18: ratios 3,3",
+            "en": "2,6,18: ratios 3,3"
+          },
+          {
+            "ru": "Экспоненциальная модель с множителем 3.",
+            "kk": "3 көбейткіші бар экспоненциалдық модель.",
+            "en": "Exponential model with multiplier 3."
+          }
+        ],
+        "check": {
+          "ru": "Экспоненциальная модель с множителем 3.",
+          "kk": "3 көбейткіші бар экспоненциалдық модель.",
+          "en": "Exponential model with multiplier 3."
+        },
+        "trap": {
+          "ru": "Линейная модель использует постоянную разность.",
+          "kk": "Сызықтық модель тұрақты айырманы қолданады.",
+          "en": "Linear uses constant difference."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "При равных шагах y=4,8,16. Найди следующее значение экспоненциальной модели.",
+            "kk": "Тең қадамдарда y=4,8,16. Экспоненциалдық модельдің келесі мәнін тап.",
+            "en": "At equal steps y=4,8,16. Find next exponential value."
+          },
+          "answer": "32",
+          "solution": {
+            "ru": "16×2=32",
+            "kk": "16×2=32",
+            "en": "16×2=32"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Линейная модель использует постоянную разность.",
+            "kk": "Сызықтық модель тұрақты айырманы қолданады.",
+            "en": "Linear uses constant difference."
+          },
+          "exponential": {
+            "ru": "Постоянное отношение соответствует экспоненте.",
+            "kk": "Тұрақты қатынас экспонентаға сай.",
+            "en": "Constant ratio supports exponential."
+          },
+          "constant": {
+            "ru": "Отношение не равно 1, поэтому ряд не постоянный.",
+            "kk": "Қатынас 1 емес, қатар тұрақты емес.",
+            "en": "Ratio differs from one, so values are not constant."
+          },
+          "box plot": {
+            "ru": "Box plot — статистическая диаграмма, не функция роста.",
+            "kk": "Box plot — статистикалық диаграмма, өсу функциясы емес.",
+            "en": "Box plot is a display, not a growth function."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-06",
@@ -10461,7 +12719,106 @@
           "kk": "Іріктеме кездейсоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Систематическая кривизна остатков означает, что модель может пропускать нелинейную структуру.",
+          "kk": "Қалдықтардың жүйелі қисықтығы модель сызықтық емес құрылымды өткізіп алуы мүмкін екенін білдіреді.",
+          "en": "Systematic residual curvature suggests a model may miss nonlinear structure."
+        },
+        "hint": {
+          "ru": "Ищи последовательность знаков и форму, а не только среднее остатков.",
+          "kk": "Тек орташа қалдықты емес, таңба ретін және пішінді ізде.",
+          "en": "Inspect sign sequence and shape, not just residual mean."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ищи последовательность знаков и форму, а не только среднее остатков.",
+            "kk": "Тек орташа қалдықты емес, таңба ретін және пішінді ізде.",
+            "en": "Inspect sign sequence and shape, not just residual mean."
+          },
+          {
+            "ru": "Систематическая кривизна остатков означает, что модель может пропускать нелинейную структуру.",
+            "kk": "Қалдықтардың жүйелі қисықтығы модель сызықтық емес құрылымды өткізіп алуы мүмкін екенін білдіреді.",
+            "en": "Systematic residual curvature suggests a model may miss nonlinear structure."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ищи последовательность знаков и форму, а не только среднее остатков.",
+            "kk": "Тек орташа қалдықты емес, таңба ретін және пішінді ізде.",
+            "en": "Inspect sign sequence and shape, not just residual mean."
+          },
+          {
+            "ru": "residuals: +3,+1,−2,−2,+1,+3",
+            "kk": "residuals: +3,+1,−2,−2,+1,+3",
+            "en": "residuals: +3,+1,−2,−2,+1,+3"
+          },
+          {
+            "ru": "Нужно сравнить альтернативную модель, не объявлять точность гарантированной.",
+            "kk": "Балама модельді салыстыру керек, дәлдікті кепілдемеу керек.",
+            "en": "Compare an alternative model; do not claim guaranteed fit."
+          }
+        ],
+        "check": {
+          "ru": "Нужно сравнить альтернативную модель, не объявлять точность гарантированной.",
+          "kk": "Балама модельді салыстыру керек, дәлдікті кепілдемеу керек.",
+          "en": "Compare an alternative model; do not claim guaranteed fit."
+        },
+        "trap": {
+          "ru": "Идеальная подгонка имела бы нулевые остатки.",
+          "kk": "Мінсіз сәйкестікте қалдықтар нөл болар еді.",
+          "en": "Perfect fit would have zero residuals."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Кривая структура остатков: стоит ли проверить нелинейную модель? yes/no",
+            "kk": "Қалдықтар қисық құрылымды: сызықтық емес модельді тексеру керек пе? yes/no",
+            "en": "Curved residual pattern: should a nonlinear model be checked? yes/no"
+          },
+          "answer": "yes",
+          "solution": {
+            "ru": "systematic curvature is a diagnostic",
+            "kk": "systematic curvature is a diagnostic",
+            "en": "systematic curvature is a diagnostic"
+          }
+        },
+        "option_rationales": {
+          "linear model may miss structure": {
+            "ru": "Кривизна указывает на возможную пропущенную структуру.",
+            "kk": "Қисықтық ықтимал өткізіліп қалған құрылымды көрсетеді.",
+            "en": "Curvature suggests missing structure."
+          },
+          "perfect linear fit": {
+            "ru": "Идеальная подгонка имела бы нулевые остатки.",
+            "kk": "Мінсіз сәйкестікте қалдықтар нөл болар еді.",
+            "en": "Perfect fit would have zero residuals."
+          },
+          "causation": {
+            "ru": "Остатки не доказывают причинность.",
+            "kk": "Қалдықтар себептілікті дәлелдемейді.",
+            "en": "Residuals do not establish causation."
+          },
+          "sample is random": {
+            "ru": "Рисунок остатков не доказывает случайный отбор.",
+            "kk": "Қалдық суреті кездейсоқ іріктеуді дәлелдемейді.",
+            "en": "Residual pattern does not prove random sampling."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-07",
@@ -10513,7 +12870,106 @@
           "kk": "Таңба күшті анықтайды"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сила линейной корреляции определяется модулем r, направление — знаком.",
+          "kk": "Сызықтық корреляция күші r модулімен, бағыты таңбамен анықталады.",
+          "en": "Linear correlation strength is determined by magnitude of r; sign gives direction."
+        },
+        "hint": {
+          "ru": "Сравни расстояния обоих коэффициентов от нуля.",
+          "kk": "Екі коэффициенттің нөлден қашықтығын салыстыр.",
+          "en": "Compare distances of both coefficients from zero."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни расстояния обоих коэффициентов от нуля.",
+            "kk": "Екі коэффициенттің нөлден қашықтығын салыстыр.",
+            "en": "Compare distances of both coefficients from zero."
+          },
+          {
+            "ru": "Сила линейной корреляции определяется модулем r, направление — знаком.",
+            "kk": "Сызықтық корреляция күші r модулімен, бағыты таңбамен анықталады.",
+            "en": "Linear correlation strength is determined by magnitude of r; sign gives direction."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни расстояния обоих коэффициентов от нуля.",
+            "kk": "Екі коэффициенттің нөлден қашықтығын салыстыр.",
+            "en": "Compare distances of both coefficients from zero."
+          },
+          {
+            "ru": "abs(−0.9)=0.9; abs(−0.3)=0.3",
+            "kk": "abs(−0.9)=0.9; abs(−0.3)=0.3",
+            "en": "abs(−0.9)=0.9; abs(−0.3)=0.3"
+          },
+          {
+            "ru": "−0.9 имеет большую силу линейной корреляции.",
+            "kk": "−0.9 сызықтық корреляциясы күштірек.",
+            "en": "−0.9 has stronger linear correlation."
+          }
+        ],
+        "check": {
+          "ru": "−0.9 имеет большую силу линейной корреляции.",
+          "kk": "−0.9 сызықтық корреляциясы күштірек.",
+          "en": "−0.9 has stronger linear correlation."
+        },
+        "trap": {
+          "ru": "Модуль 0.3 меньше.",
+          "kk": "0.3 модулі кіші.",
+          "en": "Magnitude 0.3 is smaller."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какая линейная корреляция сильнее: −0.8 или +0.4? Введи коэффициент.",
+            "kk": "Қай сызықтық корреляция күшті: −0.8 не +0.4? Коэффициентті енгіз.",
+            "en": "Which linear correlation is stronger: −0.8 or +0.4? Enter coefficient."
+          },
+          "answer": "-0.8",
+          "solution": {
+            "ru": "abs(−0.8)=0.8 > 0.4",
+            "kk": "abs(−0.8)=0.8 > 0.4",
+            "en": "abs(−0.8)=0.8 > 0.4"
+          }
+        },
+        "option_rationales": {
+          "-0.9": {
+            "ru": "Модуль 0.9 ближе к 1.",
+            "kk": "0.9 модулі 1-ге жақын.",
+            "en": "Magnitude 0.9 is closer to one."
+          },
+          "-0.3": {
+            "ru": "Модуль 0.3 меньше.",
+            "kk": "0.3 модулі кіші.",
+            "en": "Magnitude 0.3 is smaller."
+          },
+          "equal": {
+            "ru": "Модули различаются.",
+            "kk": "Модульдер әртүрлі.",
+            "en": "Magnitudes differ."
+          },
+          "sign determines strength": {
+            "ru": "Знак задаёт направление, не силу.",
+            "kk": "Таңба бағытты, күшті емес, анықтайды.",
+            "en": "Sign determines direction, not strength."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-08",
@@ -10565,7 +13021,106 @@
           "kk": "Корреляция"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Коэффициент при x в линейной модели показывает изменение прогноза на единицу x.",
+          "kk": "Сызықтық модельдегі x коэффициенті x бірлігіне болжам өзгерісін көрсетеді.",
+          "en": "Coefficient of x gives predicted change per unit x."
+        },
+        "hint": {
+          "ru": "Сравни y при x и x+1.",
+          "kk": "x және x+1 кезіндегі y-ті салыстыр.",
+          "en": "Compare y at x and x+1."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни y при x и x+1.",
+            "kk": "x және x+1 кезіндегі y-ті салыстыр.",
+            "en": "Compare y at x and x+1."
+          },
+          {
+            "ru": "Коэффициент при x в линейной модели показывает изменение прогноза на единицу x.",
+            "kk": "Сызықтық модельдегі x коэффициенті x бірлігіне болжам өзгерісін көрсетеді.",
+            "en": "Coefficient of x gives predicted change per unit x."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни y при x и x+1.",
+            "kk": "x және x+1 кезіндегі y-ті салыстыр.",
+            "en": "Compare y at x and x+1."
+          },
+          {
+            "ru": "y(x+1)−y(x)=2.4",
+            "kk": "y(x+1)−y(x)=2.4",
+            "en": "y(x+1)−y(x)=2.4"
+          },
+          {
+            "ru": "Прогноз возрастает на 2.4 при увеличении x на 1.",
+            "kk": "x 1-ге өскенде болжам 2.4-ке артады.",
+            "en": "Prediction increases by 2.4 per unit x."
+          }
+        ],
+        "check": {
+          "ru": "Прогноз возрастает на 2.4 при увеличении x на 1.",
+          "kk": "x 1-ге өскенде болжам 2.4-ке артады.",
+          "en": "Prediction increases by 2.4 per unit x."
+        },
+        "trap": {
+          "ru": "15 — прогноз при x=0.",
+          "kk": "15 — x=0 кезіндегі болжам.",
+          "en": "15 is prediction at x=0."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для y=2.4x+15 найди изменение прогноза при Δx=5.",
+            "kk": "y=2.4x+15 үшін Δx=5 кезіндегі болжам өзгерісін тап.",
+            "en": "For y=2.4x+15, find prediction change for Δx=5."
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "2.4×5=12",
+            "kk": "2.4×5=12",
+            "en": "2.4×5=12"
+          }
+        },
+        "option_rationales": {
+          "predicted y at x=0": {
+            "ru": "15 — прогноз при x=0.",
+            "kk": "15 — x=0 кезіндегі болжам.",
+            "en": "15 is prediction at x=0."
+          },
+          "predicted y change per +1 x": {
+            "ru": "2.4 — изменение на единицу x.",
+            "kk": "2.4 — x бірлігіне өзгеріс.",
+            "en": "2.4 is change per unit x."
+          },
+          "residual": {
+            "ru": "Остаток требует наблюдения.",
+            "kk": "Қалдық бақылауды қажет етеді.",
+            "en": "Residual requires observed data."
+          },
+          "correlation": {
+            "ru": "Корреляция не равна наклону.",
+            "kk": "Корреляция көлбеулікке тең емес.",
+            "en": "Correlation is not slope."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-09",
@@ -10617,7 +13172,106 @@
           "kk": "Себептік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Экстраполяция обычно менее надёжна, поскольку закономерность за пределами данных может измениться.",
+          "kk": "Экстраполяция әдетте сенімсіздеу, себебі деректерден тыс заңдылық өзгеруі мүмкін.",
+          "en": "Extrapolation is generally less reliable because patterns can change beyond data."
+        },
+        "hint": {
+          "ru": "Сравни прогноз внутри наблюдаемого диапазона и далеко за ним.",
+          "kk": "Бақыланған ауқым ішіндегі және одан алыс болжамды салыстыр.",
+          "en": "Compare prediction within observed range and far outside."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни прогноз внутри наблюдаемого диапазона и далеко за ним.",
+            "kk": "Бақыланған ауқым ішіндегі және одан алыс болжамды салыстыр.",
+            "en": "Compare prediction within observed range and far outside."
+          },
+          {
+            "ru": "Экстраполяция обычно менее надёжна, поскольку закономерность за пределами данных может измениться.",
+            "kk": "Экстраполяция әдетте сенімсіздеу, себебі деректерден тыс заңдылық өзгеруі мүмкін.",
+            "en": "Extrapolation is generally less reliable because patterns can change beyond data."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни прогноз внутри наблюдаемого диапазона и далеко за ним.",
+            "kk": "Бақыланған ауқым ішіндегі және одан алыс болжамды салыстыр.",
+            "en": "Compare prediction within observed range and far outside."
+          },
+          {
+            "ru": "observed x=1…10; x=7 inside; x=100 outside",
+            "kk": "observed x=1…10; x=7 inside; x=100 outside",
+            "en": "observed x=1…10; x=7 inside; x=100 outside"
+          },
+          {
+            "ru": "Вне диапазона модель проверена хуже.",
+            "kk": "Ауқымнан тыс модель нашар тексерілген.",
+            "en": "Outside the range, the model is less supported."
+          }
+        ],
+        "check": {
+          "ru": "Вне диапазона модель проверена хуже.",
+          "kk": "Ауқымнан тыс модель нашар тексерілген.",
+          "en": "Outside the range, the model is less supported."
+        },
+        "trap": {
+          "ru": "За пределами закономерность может измениться.",
+          "kk": "Шектен тыс заңдылық өзгеруі мүмкін.",
+          "en": "Outside the range the pattern may change."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Данные при x=1…10. Какой прогноз обычно менее рискован: x=6 или x=50? Введи x.",
+            "kk": "x=1…10 деректері. Қай болжам әдетте тәуекелі төмен: x=6 не x=50? x енгіз.",
+            "en": "Data at x=1…10. Which prediction is usually less risky, x=6 or x=50? Enter x."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "6 is inside the observed range",
+            "kk": "6 is inside the observed range",
+            "en": "6 is inside the observed range"
+          }
+        },
+        "option_rationales": {
+          "always safer than interpolation": {
+            "ru": "За пределами закономерность может измениться.",
+            "kk": "Шектен тыс заңдылық өзгеруі мүмкін.",
+            "en": "Outside the range the pattern may change."
+          },
+          "more uncertain because it leaves observed range": {
+            "ru": "Это правильная общая оговорка.",
+            "kk": "Бұл дұрыс жалпы ескерту.",
+            "en": "This is the correct general caution."
+          },
+          "exact": {
+            "ru": "Точность не гарантирована даже внутри диапазона.",
+            "kk": "Дәлдік ауқым ішінде де кепілденбейді.",
+            "en": "Accuracy is not guaranteed even inside range."
+          },
+          "causal": {
+            "ru": "Прогноз не устанавливает причину.",
+            "kk": "Болжам себепті анықтамайды.",
+            "en": "Prediction does not establish causation."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-10",
@@ -10669,7 +13323,106 @@
           "kk": "Анықтау мүмкін емес"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для сравнения точности в одной точке используй абсолютный остаток.",
+          "kk": "Бір нүктедегі дәлдікті салыстыру үшін абсолют қалдықты қолдан.",
+          "en": "Compare prediction accuracy at a point using absolute residual."
+        },
+        "hint": {
+          "ru": "Вычти оба прогноза из одного наблюдаемого значения 50.",
+          "kk": "Екі болжамды бір 50 бақыланған мәнінен азайт.",
+          "en": "Subtract both predictions from the same observed 50."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Вычти оба прогноза из одного наблюдаемого значения 50.",
+            "kk": "Екі болжамды бір 50 бақыланған мәнінен азайт.",
+            "en": "Subtract both predictions from the same observed 50."
+          },
+          {
+            "ru": "Для сравнения точности в одной точке используй абсолютный остаток.",
+            "kk": "Бір нүктедегі дәлдікті салыстыру үшін абсолют қалдықты қолдан.",
+            "en": "Compare prediction accuracy at a point using absolute residual."
+          },
+          {
+            "ru": "Сделай промежуточную запись, затем проверь смысл знака, величины или типа модели.",
+            "kk": "Аралық жазба жасап, таңба, шама не модель түрінің мағынасын тексер.",
+            "en": "Write an intermediate result, then check the sign, magnitude or model type."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Вычти оба прогноза из одного наблюдаемого значения 50.",
+            "kk": "Екі болжамды бір 50 бақыланған мәнінен азайт.",
+            "en": "Subtract both predictions from the same observed 50."
+          },
+          {
+            "ru": "linear: abs(50−47)=3; exponential: abs(50−51)=1",
+            "kk": "linear: abs(50−47)=3; exponential: abs(50−51)=1",
+            "en": "linear: abs(50−47)=3; exponential: abs(50−51)=1"
+          },
+          {
+            "ru": "Экспоненциальный прогноз ближе в данной точке, не обязательно на всём наборе.",
+            "kk": "Экспоненциалдық болжам осы нүктеде жақын, бүкіл жиында міндетті емес.",
+            "en": "Exponential is closer at this point, not necessarily overall."
+          }
+        ],
+        "check": {
+          "ru": "Экспоненциальный прогноз ближе в данной точке, не обязательно на всём наборе.",
+          "kk": "Экспоненциалдық болжам осы нүктеде жақын, бүкіл жиында міндетті емес.",
+          "en": "Exponential is closer at this point, not necessarily overall."
+        },
+        "trap": {
+          "ru": "Абсолютный остаток 3 больше 1.",
+          "kk": "3 абсолют қалдық 1-ден үлкен.",
+          "en": "Absolute residual 3 exceeds 1."
+        },
+        "alternative": {
+          "ru": "Проверь на таблице из нескольких пар x,y или на схеме координат.",
+          "kk": "Бірнеше x,y жұбының кестесімен не координата сызбасымен тексер.",
+          "en": "Check using a table of several x,y pairs or a coordinate sketch."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Observed=30; model A=27; model B=31. Введи A или B: какой прогноз ближе?",
+            "kk": "Observed=30; model A=27; model B=31. A не B енгіз: қай болжам жақын?",
+            "en": "Observed=30; model A=27; model B=31. Enter A or B: which prediction is closer?"
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "abs(30−27)=3; abs(30−31)=1",
+            "kk": "abs(30−27)=3; abs(30−31)=1",
+            "en": "abs(30−27)=3; abs(30−31)=1"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Абсолютный остаток 3 больше 1.",
+            "kk": "3 абсолют қалдық 1-ден үлкен.",
+            "en": "Absolute residual 3 exceeds 1."
+          },
+          "exponential": {
+            "ru": "Абсолютный остаток 1 меньше 3.",
+            "kk": "1 абсолют қалдық 3-тен кіші.",
+            "en": "Absolute residual 1 is smaller than 3."
+          },
+          "equal": {
+            "ru": "Ошибки не равны.",
+            "kk": "Қателер тең емес.",
+            "en": "Errors are unequal."
+          },
+          "impossible": {
+            "ru": "Данных достаточно для сравнения в этой точке.",
+            "kk": "Осы нүктеде салыстыруға дерек жеткілікті.",
+            "en": "Enough data for this point comparison."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     }
   ]
 }

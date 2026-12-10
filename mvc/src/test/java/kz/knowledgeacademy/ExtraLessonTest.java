@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(840,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(840,transfers);
+            assertEquals(869,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(869,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -292,6 +292,25 @@ class ExtraLessonTest {
         for(String lang:new String[]{"ru","kk","en"})for(int n=1;n<=20;n++){
             assertTrue(bank.extra("da",n,lang).isPresent());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("da",n,lang,h).orElseThrow().isBlank(),"da/"+n);
+        }
+    }
+    @Test void qualityGazStatisticsChoiceClosure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        int[] positions={21,22,27,28,29,30,34,36,37};
+        var keys=java.util.List.of("4","7","2","5","10","3","26.5","10","8");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<keys.size();i++){
+            int n=positions[i];assertTrue(bank.checkTransfer("dp",n,lang,keys.get(i)).orElseThrow().correct(),"dp/"+n);
+            assertFalse(bank.checkTransfer("dp",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("dp",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void qualityGazTwoVariableClosure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("positive","11","31","210","-5","15","0","6","no","3","negative","-7","extrapolation","14","32","yes","-0.8","12","6","B");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<keys.size();i++){
+            int n=121+i;assertTrue(bank.checkTransfer("dp",n,lang,keys.get(i)).orElseThrow().correct(),"dp/"+n);
+            assertFalse(bank.checkTransfer("dp",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("dp",n,lang,h).orElseThrow().isBlank());
         }
     }
     @Test void transferUsesSeparateAnswer(){

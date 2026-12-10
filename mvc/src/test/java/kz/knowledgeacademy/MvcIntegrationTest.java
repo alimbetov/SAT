@@ -45,10 +45,10 @@ class MvcIntegrationTest {
     }
     @Test void profileChoiceOrderPreservesValuesAndRationales() throws Exception {
         var pilot=java.util.Map.of(
-            "de",java.util.List.of(36,37,38,39,40,41,43,44,45,47,48,49,50,51,52,53,54,55,57,58,59,60),
-            "pi",java.util.List.of(16,17,18,19,20),
-            "dp",java.util.List.of(2,3,4,5,6,7,8,9,10,16,17,18,19,20));
-        assertEquals(41,pilot.values().stream().mapToInt(java.util.List::size).sum());
+            "de",java.util.List.of(31,32,33,34,35,36,37,38,39,40,41,43,44,45,47,48,49,50,51,52,53,54,55,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80),
+            "pi",java.util.List.of(16,17,18,19,20,21,22,23,24,25),
+            "dp",java.util.List.of(2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,22,27,28,29,30,34,36,37,121,122,124,126,127,128,129,131,133,134,135,136,137,138,139,140));
+        assertEquals(100,pilot.values().stream().mapToInt(java.util.List::size).sum());
         for(var entry:pilot.entrySet())for(int n:entry.getValue()){
             String code=entry.getKey();
             var original=bank.question(code,n,"en").options();
