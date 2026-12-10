@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending. R5.6A.1: 20 observational studies and experiments localized; distinction between sampling and assignment and limits of inference explicit. Independent review pending. R5.6A.2: 40 statistics and percentage drills localized; 60/140. Original IDs and keys retained. R5.6A.3: probability and ratios localized, 100/140. Restored shared Q1–Q4 probability context from original source blob 998ee1ca645b0a83890144e133a373da75482d42.",
+  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending. R5.6A.1: 20 observational studies and experiments localized; distinction between sampling and assignment and limits of inference explicit. Independent review pending. R5.6A.2: 40 statistics and percentage drills localized; 60/140. Original IDs and keys retained. R5.6A.3: probability and ratios localized, 100/140. Restored shared Q1–Q4 probability context from original source blob 998ee1ca645b0a83890144e133a373da75482d42. R5.6A.4: sampling and two-variable data localized; 140/140 Data Analysis. Independent semantic review pending.",
   "questions": [
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-01",
@@ -3498,7 +3498,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "target group."
+        "ru": "Все ученики школы — целевая совокупность; опрошенные составляют выборку.",
+        "kk": "Мектептің барлық оқушысы — мақсатты жиынтық; сауалнамаға қатысқандар іріктеме болады.",
+        "en": "All students at the school form the population; surveyed students form the sample."
       },
       "stem_en": "Study estimates average height of all students at a school. Population?",
       "options_en": [
@@ -3508,7 +3510,35 @@
         "all city residents"
       ],
       "key": "B",
-      "answer_en": "all students at school"
+      "answer_en": "all students at school",
+      "stem": {
+        "en": "Study estimates average height of all students at a school. Population?",
+        "ru": "Исследование оценивает средний рост всех учеников школы. Какова генеральная совокупность?",
+        "kk": "Зерттеу мектептің барлық оқушысының орташа бойын бағалайды. Бас жиынтық қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "surveyed students",
+          "ru": "Опрошенные ученики",
+          "kk": "Сауалнамаға қатысқан оқушылар"
+        },
+        {
+          "en": "all students at school",
+          "ru": "Все ученики школы",
+          "kk": "Мектептің барлық оқушысы"
+        },
+        {
+          "en": "tallest students",
+          "ru": "Самые высокие ученики",
+          "kk": "Ең ұзын оқушылар"
+        },
+        {
+          "en": "all city residents",
+          "ru": "Все жители города",
+          "kk": "Қаланың барлық тұрғыны"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-02",
@@ -3520,7 +3550,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "random selection supports representativeness."
+        "ru": "Случайный отбор из целевой совокупности уменьшает риск систематического отбора.",
+        "kk": "Мақсатты жиынтықтан кездейсоқ іріктеу жүйелі іріктеу қаупін азайтады.",
+        "en": "Random sampling from the target population reduces selection bias risk."
       },
       "stem_en": "Best way to support generalization?",
       "options_en": [
@@ -3530,7 +3562,35 @@
         "top scorers"
       ],
       "key": "A",
-      "answer_en": "random sample from target population"
+      "answer_en": "random sample from target population",
+      "stem": {
+        "en": "Best way to support generalization?",
+        "ru": "Как лучше всего обеспечить обоснованность обобщения результатов?",
+        "kk": "Нәтижелерді негізді жалпылауға не жақсы көмектеседі?"
+      },
+      "options_localized": [
+        {
+          "en": "random sample from target population",
+          "ru": "Случайная выборка из целевой совокупности",
+          "kk": "Мақсатты жиынтықтан кездейсоқ іріктеме"
+        },
+        {
+          "en": "volunteers only",
+          "ru": "Только добровольцы",
+          "kk": "Тек еріктілер"
+        },
+        {
+          "en": "largest club",
+          "ru": "Самый большой клуб",
+          "kk": "Ең үлкен үйірме"
+        },
+        {
+          "en": "top scorers",
+          "ru": "Ученики с лучшими баллами",
+          "kk": "Ең жоғары балл алғандар"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-03",
@@ -3542,10 +3602,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "62-3."
+        "ru": "62−3=59%.",
+        "kk": "62−3=59%.",
+        "en": "62−3=59%."
       },
       "stem_en": "Estimate 62% with margin ±3 points. Find lower endpoint.",
-      "answer": "59"
+      "answer": "59",
+      "stem": {
+        "en": "Estimate 62% with margin ±3 points. Find lower endpoint.",
+        "ru": "Оценка 62%, погрешность ±3 процентных пункта. Найдите нижнюю границу.",
+        "kk": "Бағалау 62%, қателік шегі ±3 пайыздық тармақ. Төменгі шекараны табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-04",
@@ -3557,10 +3625,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "54+4."
+        "ru": "54+4=58%.",
+        "kk": "54+4=58%.",
+        "en": "54+4=58%."
       },
       "stem_en": "Estimate 54% with margin ±4 points. Find upper endpoint.",
-      "answer": "58"
+      "answer": "58",
+      "stem": {
+        "en": "Estimate 54% with margin ±4 points. Find upper endpoint.",
+        "ru": "Оценка 54%, погрешность ±4 процентных пункта. Найдите верхнюю границу.",
+        "kk": "Бағалау 54%, қателік шегі ±4 пайыздық тармақ. Жоғарғы шекараны табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-05",
@@ -3572,7 +3648,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "larger n reduces sampling variability."
+        "ru": "Случайная изменчивость уменьшается, поэтому при одинаковом дизайне и уровне доверия погрешность обычно меньше.",
+        "kk": "Кездейсоқ өзгергіштік азаяды, сондықтан тәсіл мен сенімділік деңгейі бірдей болса, қателік шегі әдетте кішірек.",
+        "en": "Sampling variability generally decreases; with the same design and confidence level the margin tends to shrink."
       },
       "stem_en": "Larger random sample usually gives:",
       "options_en": [
@@ -3582,7 +3660,35 @@
         "causation"
       ],
       "key": "B",
-      "answer_en": "smaller margin"
+      "answer_en": "smaller margin",
+      "stem": {
+        "en": "Larger random sample usually gives:",
+        "ru": "Что обычно даёт увеличение случайной выборки при прочих равных?",
+        "kk": "Басқа шарттар бірдей болса, кездейсоқ іріктеме көлемін арттыру әдетте не береді?"
+      },
+      "options_localized": [
+        {
+          "en": "larger margin",
+          "ru": "Большая погрешность",
+          "kk": "Үлкен қателік шегі"
+        },
+        {
+          "en": "smaller margin",
+          "ru": "Меньшая погрешность",
+          "kk": "Кіші қателік шегі"
+        },
+        {
+          "en": "more bias automatically",
+          "ru": "Автоматически больше смещения",
+          "kk": "Автоматты түрде көп ығысу"
+        },
+        {
+          "en": "causation",
+          "ru": "Причинность",
+          "kk": "Себептілік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-06",
@@ -3594,7 +3700,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "size cannot repair systematic bias."
+        "ru": "Нет. Большое количество наблюдений не исправляет систематический перекос отбора.",
+        "kk": "Жоқ. Бақылаулар санының көптігі іріктеудегі жүйелі ығысуды түзетпейді.",
+        "en": "No. More observations do not automatically correct selection bias."
       },
       "stem_en": "A huge but biased sample is automatically representative?",
       "options_en": [
@@ -3602,7 +3710,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "A huge but biased sample is automatically representative?",
+        "ru": "Является ли огромная, но смещённая выборка автоматически представительной?",
+        "kk": "Өте үлкен, бірақ ығысқан іріктеме автоматты түрде өкілді бола ма?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-07",
@@ -3614,7 +3740,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sample→population."
+        "ru": "Обобщению на целевую совокупность. Причинность требует другого обоснования.",
+        "kk": "Мақсатты жиынтыққа жалпылауға. Себептілік басқа негіздемені талап етеді.",
+        "en": "Generalization to the target population, not causal identification by itself."
       },
       "stem_en": "Random selection mainly helps:",
       "options_en": [
@@ -3624,7 +3752,35 @@
         "graphing"
       ],
       "key": "B",
-      "answer_en": "generalization"
+      "answer_en": "generalization",
+      "stem": {
+        "en": "Random selection mainly helps:",
+        "ru": "Чему прежде всего помогает случайный отбор?",
+        "kk": "Кездейсоқ іріктеу ең алдымен неге көмектеседі?"
+      },
+      "options_localized": [
+        {
+          "en": "causation",
+          "ru": "Причинность",
+          "kk": "Себептілік"
+        },
+        {
+          "en": "generalization",
+          "ru": "Обобщение",
+          "kk": "Жалпылау"
+        },
+        {
+          "en": "factoring",
+          "ru": "Разложение на множители",
+          "kk": "Көбейткіштерге жіктеу"
+        },
+        {
+          "en": "graphing",
+          "ru": "Построение графиков",
+          "kk": "График салу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-08",
@@ -3636,7 +3792,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "interval uncertainty."
+        "ru": "Как меру выборочной неопределённости оценки при заданных предпосылках, а не точное отклонение от истинного значения.",
+        "kk": "Берілген алғышарттардағы бағалаудың іріктемелік белгісіздік өлшемі, нақты мәннен дәл ауытқу емес.",
+        "en": "A measure of sampling uncertainty under stated assumptions, not the exact population error."
       },
       "stem_en": "Margin of error is best viewed as:",
       "options_en": [
@@ -3646,7 +3804,35 @@
         "sample size"
       ],
       "key": "B",
-      "answer_en": "uncertainty around estimate"
+      "answer_en": "uncertainty around estimate",
+      "stem": {
+        "en": "Margin of error is best viewed as:",
+        "ru": "Как следует понимать предел погрешности?",
+        "kk": "Қателік шегін қалай түсіну керек?"
+      },
+      "options_localized": [
+        {
+          "en": "number of dishonest respondents",
+          "ru": "Количество нечестных респондентов",
+          "kk": "Адал емес респонденттер саны"
+        },
+        {
+          "en": "uncertainty around estimate",
+          "ru": "Неопределённость оценки",
+          "kk": "Бағалау белгісіздігі"
+        },
+        {
+          "en": "exact population error",
+          "ru": "Точная ошибка относительно совокупности",
+          "kk": "Бас жиынтыққа қатысты дәл қате"
+        },
+        {
+          "en": "sample size",
+          "ru": "Размер выборки",
+          "kk": "Іріктеме көлемі"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-09",
@@ -3658,7 +3844,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "larger random sample, smaller MOE generally."
+        "ru": "При прочих равных B: больший объём обычно снижает стандартную ошибку.",
+        "kk": "Басқа шарттар бірдей болса, B: үлкен көлем стандартты қатені әдетте азайтады.",
+        "en": "All else equal, B: larger samples generally reduce standard error."
       },
       "stem_en": "Sample A n=100, sample B n=1000, same random method. Which usually more precise?",
       "options_en": [
@@ -3668,7 +3856,35 @@
         "neither"
       ],
       "key": "B",
-      "answer_en": "B"
+      "answer_en": "B",
+      "stem": {
+        "en": "Sample A n=100, sample B n=1000, same random method. Which usually more precise?",
+        "ru": "Выборка A: n=100; B: n=1000. Метод случайного отбора одинаков. Какая обычно точнее?",
+        "kk": "A іріктемесі: n=100; B: n=1000. Кездейсоқ іріктеу тәсілі бірдей. Қайсысы әдетте дәлірек?"
+      },
+      "options_localized": [
+        {
+          "en": "A",
+          "ru": "A",
+          "kk": "A"
+        },
+        {
+          "en": "B",
+          "ru": "B",
+          "kk": "B"
+        },
+        {
+          "en": "equal",
+          "ru": "Одинаково",
+          "kk": "Бірдей"
+        },
+        {
+          "en": "neither",
+          "ru": "Ни одна",
+          "kk": "Ешқайсысы"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-10",
@@ -3680,7 +3896,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "interval 43–53."
+        "ru": "Интервал [43%,53%]. Из вариантов подходит 51%.",
+        "kk": "Аралық [43%,53%]. Нұсқалардың ішінде 51% сәйкес.",
+        "en": "Interval [43%,53%]; 51% is inside."
       },
       "stem_en": "48% ±5 points. Which value is consistent?",
       "options_en": [
@@ -3690,7 +3908,35 @@
         "56"
       ],
       "key": "C",
-      "answer_en": "51"
+      "answer_en": "51",
+      "stem": {
+        "en": "48% ±5 points. Which value is consistent?",
+        "ru": "48% ±5 процентных пунктов. Какое значение входит в интервал?",
+        "kk": "48% ±5 пайыздық тармақ. Қай мән аралыққа кіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "39",
+          "ru": "39",
+          "kk": "39"
+        },
+        {
+          "en": "42",
+          "ru": "42",
+          "kk": "42"
+        },
+        {
+          "en": "51",
+          "ru": "51",
+          "kk": "51"
+        },
+        {
+          "en": "56",
+          "ru": "56",
+          "kk": "56"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-01",
@@ -3702,7 +3948,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "convenience/location bias."
+        "ru": "Смещения отбора: посетители спортзала могут систематически отличаться от остальных.",
+        "kk": "Іріктеу ығысуы: спортзалға келушілер басқалардан жүйелі түрде ерекшеленуі мүмкін.",
+        "en": "Selection bias: gym users may differ systematically from other students."
       },
       "stem_en": "Surveying only students leaving the gym is mainly a risk of:",
       "options_en": [
@@ -3712,7 +3960,35 @@
         "arithmetic"
       ],
       "key": "A",
-      "answer_en": "selection bias"
+      "answer_en": "selection bias",
+      "stem": {
+        "en": "Surveying only students leaving the gym is mainly a risk of:",
+        "ru": "Опрос только учеников, выходящих из спортзала, прежде всего создаёт риск чего?",
+        "kk": "Тек спортзалдан шығып келе жатқан оқушыларды сұрау ең алдымен қандай қауіп тудырады?"
+      },
+      "options_localized": [
+        {
+          "en": "selection bias",
+          "ru": "Смещение отбора",
+          "kk": "Іріктеу ығысуы"
+        },
+        {
+          "en": "random assignment",
+          "ru": "Случайное распределение",
+          "kk": "Кездейсоқ бөлу"
+        },
+        {
+          "en": "causation",
+          "ru": "Причинность",
+          "kk": "Себептілік"
+        },
+        {
+          "en": "arithmetic",
+          "ru": "Арифметика",
+          "kk": "Арифметика"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-02",
@@ -3724,7 +4000,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "larger random sample generally smaller MOE."
+        "ru": "При прочих равных n=800 даёт меньшую выборочную неопределённость.",
+        "kk": "Басқа шарттар бірдей болса, n=800 іріктемелік белгісіздікті азайтады.",
+        "en": "All else equal, n=800 has lower sampling uncertainty."
       },
       "stem_en": "Same random method: n=200 vs n=800. Which generally has smaller margin of error?",
       "options_en": [
@@ -3734,7 +4012,35 @@
         "cannot say anything"
       ],
       "key": "B",
-      "answer_en": "800"
+      "answer_en": "800",
+      "stem": {
+        "en": "Same random method: n=200 vs n=800. Which generally has smaller margin of error?",
+        "ru": "Метод случайного отбора одинаков: n=200 или n=800. Где обычно меньше погрешность?",
+        "kk": "Кездейсоқ іріктеу тәсілі бірдей: n=200 немесе n=800. Қайсысында қателік шегі әдетте аз?"
+      },
+      "options_localized": [
+        {
+          "en": "200",
+          "ru": "200",
+          "kk": "200"
+        },
+        {
+          "en": "800",
+          "ru": "800",
+          "kk": "800"
+        },
+        {
+          "en": "equal",
+          "ru": "Одинаково",
+          "kk": "Бірдей"
+        },
+        {
+          "en": "cannot say anything",
+          "ru": "Нельзя ничего сказать",
+          "kk": "Ештеңе айтуға болмайды"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-03",
@@ -3746,10 +4052,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "interval 51–59."
+        "ru": "Границы 51% и 59%; ширина 59−51=8 пунктов.",
+        "kk": "Шекаралар 51% және 59%; ені 59−51=8 тармақ.",
+        "en": "Endpoints 51% and 59%; width 8 percentage points."
       },
       "stem_en": "Estimate 55% ±4 points. Find interval width in percentage points.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "Estimate 55% ±4 points. Find interval width in percentage points.",
+        "ru": "Оценка 55% ±4 процентных пункта. Найдите ширину интервала в процентных пунктах.",
+        "kk": "Бағалау 55% ±4 пайыздық тармақ. Аралық енін пайыздық тармақпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-04",
@@ -3761,7 +4075,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "relationship is not exact halving rule."
+        "ru": "Нет. Для простой случайной выборки при обычных предпосылках зависимость примерно 1/√n, а не 1/n.",
+        "kk": "Жоқ. Қалыпты алғышарттарда қарапайым кездейсоқ іріктеме үшін тәуелділік шамамен 1/n емес, 1/√n.",
+        "en": "No. Under common simple random sampling assumptions the margin scales roughly as 1/√n, not 1/n."
       },
       "stem_en": "Doubling sample size always exactly halves margin of error?",
       "options_en": [
@@ -3769,7 +4085,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Doubling sample size always exactly halves margin of error?",
+        "ru": "Удвоение объёма выборки всегда точно уменьшает погрешность вдвое?",
+        "kk": "Іріктеме көлемін екі еселеу қателік шегін әрқашан дәл екі есе азайта ма?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-05",
@@ -3781,7 +4115,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "responders may differ from nonresponders."
+        "ru": "Смещение из-за отсутствия ответов: ответившие могут отличаться от отказавшихся.",
+        "kk": "Жауап бермеу ығысуы: жауап бергендер бас тартқандардан ерекшеленуі мүмкін.",
+        "en": "Nonresponse bias: respondents may differ systematically from nonrespondents."
       },
       "stem_en": "Many selected people refuse to answer. Potential issue?",
       "options_en": [
@@ -3791,7 +4127,35 @@
         "residual"
       ],
       "key": "A",
-      "answer_en": "nonresponse bias"
+      "answer_en": "nonresponse bias",
+      "stem": {
+        "en": "Many selected people refuse to answer. Potential issue?",
+        "ru": "Многие отобранные люди отказываются отвечать. Какова возможная проблема?",
+        "kk": "Таңдалған адамдардың көбі жауап беруден бас тартады. Қандай мәселе туындауы мүмкін?"
+      },
+      "options_localized": [
+        {
+          "en": "nonresponse bias",
+          "ru": "Смещение из-за отсутствия ответов",
+          "kk": "Жауап бермеу ығысуы"
+        },
+        {
+          "en": "random assignment",
+          "ru": "Случайное распределение",
+          "kk": "Кездейсоқ бөлу"
+        },
+        {
+          "en": "factor theorem",
+          "ru": "Теорема о множителе",
+          "kk": "Көбейткіш теоремасы"
+        },
+        {
+          "en": "residual",
+          "ru": "Остаток",
+          "kk": "Қалдық"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-06",
@@ -3803,7 +4167,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sampling frame mismatch."
+        "ru": "Нет: рамка отбора ограничена 12 классом. Остальные классы не представлены.",
+        "kk": "Жоқ: іріктеу шеңбері 12-сыныппен шектелген. Қалған сыныптар қамтылмаған.",
+        "en": "No; the sampling frame excludes other grades."
       },
       "stem_en": "Random sample only from grade 12 can justify claims about all grades?",
       "options_en": [
@@ -3811,7 +4177,25 @@
         "no, target frame is limited"
       ],
       "key": "B",
-      "answer_en": "no, target frame is limited"
+      "answer_en": "no, target frame is limited",
+      "stem": {
+        "en": "Random sample only from grade 12 can justify claims about all grades?",
+        "ru": "Случайная выборка только из 12 класса обосновывает выводы обо всех классах?",
+        "kk": "Тек 12-сыныптан кездейсоқ іріктеу барлық сынып туралы тұжырымды негіздей ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes automatically",
+          "ru": "Да, автоматически",
+          "kk": "Иә, автоматты түрде"
+        },
+        {
+          "en": "no, target frame is limited",
+          "ru": "Нет, рамка отбора ограничена",
+          "kk": "Жоқ, іріктеу шеңбері шектеулі"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-07",
@@ -3823,7 +4207,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "selection→population."
+        "ru": "Обобщение на совокупность, из которой сделан отбор.",
+        "kk": "Іріктеу жүргізілген жиынтыққа жалпылауды.",
+        "en": "Generalization to the sampled target population."
       },
       "stem_en": "Random sample mainly supports:",
       "options_en": [
@@ -3833,7 +4219,35 @@
         "factoring"
       ],
       "key": "B",
-      "answer_en": "generalization"
+      "answer_en": "generalization",
+      "stem": {
+        "en": "Random sample mainly supports:",
+        "ru": "Что прежде всего поддерживает случайная выборка?",
+        "kk": "Кездейсоқ іріктеме ең алдымен нені қолдайды?"
+      },
+      "options_localized": [
+        {
+          "en": "causation",
+          "ru": "Причинность",
+          "kk": "Себептілік"
+        },
+        {
+          "en": "generalization",
+          "ru": "Обобщение",
+          "kk": "Жалпылау"
+        },
+        {
+          "en": "tangent lines",
+          "ru": "Касательные",
+          "kk": "Жанамалар"
+        },
+        {
+          "en": "factoring",
+          "ru": "Разложение на множители",
+          "kk": "Көбейткіштерге жіктеу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-08",
@@ -3845,7 +4259,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "interval49–55."
+        "ru": "Да: 49≤50≤55.",
+        "kk": "Иә: 49≤50≤55.",
+        "en": "Yes: 49≤50≤55."
       },
       "stem_en": "Is 50% consistent with 52% ±3 points?",
       "options_en": [
@@ -3853,7 +4269,25 @@
         "no"
       ],
       "key": "A",
-      "answer_en": "yes"
+      "answer_en": "yes",
+      "stem": {
+        "en": "Is 50% consistent with 52% ±3 points?",
+        "ru": "Входит ли 50% в интервал 52% ±3 процентных пункта?",
+        "kk": "50% мәні 52% ±3 пайыздық тармақ аралығына кіре ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-09",
@@ -3865,7 +4299,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "MOE describes estimate uncertainty."
+        "ru": "Нет. Погрешность описывает выборочную неопределённость, а не ошибки отдельных респондентов.",
+        "kk": "Жоқ. Қателік шегі жеке респонденттердің қателерін емес, іріктемелік белгісіздікті сипаттайды.",
+        "en": "No. A margin of error describes sampling uncertainty, not individual mistakes."
       },
       "stem_en": "Margin ±5 percentage points means 5% of respondents answered incorrectly?",
       "options_en": [
@@ -3873,7 +4309,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Margin ±5 percentage points means 5% of respondents answered incorrectly?",
+        "ru": "Погрешность ±5 процентных пунктов означает, что 5% опрошенных ответили неправильно?",
+        "kk": "±5 пайыздық тармақ қателік шегі респонденттердің 5%-ы қате жауап берді деген сөз бе?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-10",
@@ -3885,7 +4339,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "more observations → less sampling variability generally."
+        "ru": "При прочих равных n=1600 даёт примерно вдвое меньшую стандартную ошибку.",
+        "kk": "Басқа шарттар бірдей болса, n=1600 стандартты қатені шамамен екі есе азайтады.",
+        "en": "All else equal, n=1600 gives roughly half the standard error."
       },
       "stem_en": "Two well-designed random surveys use same population/method; n=400 vs n=1600. Which estimate is generally more precise?",
       "options_en": [
@@ -3895,7 +4351,35 @@
         "precision unrelated to n"
       ],
       "key": "B",
-      "answer_en": "n=1600"
+      "answer_en": "n=1600",
+      "stem": {
+        "en": "Two well-designed random surveys use same population/method; n=400 vs n=1600. Which estimate is generally more precise?",
+        "ru": "Два корректных случайных опроса одной совокупности одним методом: n=400 и n=1600. Какая оценка обычно точнее?",
+        "kk": "Бір жиынтықта бір тәсілмен дұрыс жүргізілген екі кездейсоқ сауалнама: n=400 және n=1600. Қай бағалау әдетте дәлірек?"
+      },
+      "options_localized": [
+        {
+          "en": "n=400",
+          "ru": "n=400",
+          "kk": "n=400"
+        },
+        {
+          "en": "n=1600",
+          "ru": "n=1600",
+          "kk": "n=1600"
+        },
+        {
+          "en": "always identical",
+          "ru": "Всегда одинаковы",
+          "kk": "Әрқашан бірдей"
+        },
+        {
+          "en": "precision unrelated to n",
+          "ru": "Точность не связана с n",
+          "kk": "Дәлдік n-ге байланысты емес"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-01",
@@ -3907,7 +4391,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "direction."
+        "ru": "При увеличении x величина y обычно растёт: положительная связь.",
+        "kk": "x артқанда y әдетте өседі: оң байланыс.",
+        "en": "As x increases, y tends to increase: positive association."
       },
       "stem_en": "Points rise left-to-right. Association?",
       "options_en": [
@@ -3917,7 +4403,35 @@
         "causal"
       ],
       "key": "A",
-      "answer_en": "positive"
+      "answer_en": "positive",
+      "stem": {
+        "en": "Points rise left-to-right. Association?",
+        "ru": "Точки поднимаются слева направо. Какой тип связи?",
+        "kk": "Нүктелер солдан оңға қарай жоғарылайды. Байланыс түрі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "positive",
+          "ru": "Положительная",
+          "kk": "Оң"
+        },
+        {
+          "en": "negative",
+          "ru": "Отрицательная",
+          "kk": "Теріс"
+        },
+        {
+          "en": "none",
+          "ru": "Нет связи",
+          "kk": "Байланыс жоқ"
+        },
+        {
+          "en": "causal",
+          "ru": "Причинная",
+          "kk": "Себептік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-02",
@@ -3929,7 +4443,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "one-turn/U pattern."
+        "ru": "Квадратичная модель с положительным старшим коэффициентом — разумный кандидат, но её пригодность надо проверить.",
+        "kk": "Оң бас коэффициенті бар квадраттық модель — орынды үміткер, бірақ сәйкестігін тексеру қажет.",
+        "en": "An upward-opening quadratic is a reasonable candidate; check goodness of fit."
       },
       "stem_en": "Clear U-shape suggests:",
       "options_en": [
@@ -3939,7 +4455,35 @@
         "random"
       ],
       "key": "B",
-      "answer_en": "quadratic"
+      "answer_en": "quadratic",
+      "stem": {
+        "en": "Clear U-shape suggests:",
+        "ru": "Чёткая U-образная форма предполагает какую модель?",
+        "kk": "Айқын U тәрізді пішін қай модельді меңзейді?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "quadratic",
+          "ru": "Квадратичная",
+          "kk": "Квадраттық"
+        },
+        {
+          "en": "constant",
+          "ru": "Постоянная",
+          "kk": "Тұрақты"
+        },
+        {
+          "en": "random",
+          "ru": "Случайная",
+          "kk": "Кездейсоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-03",
@@ -3951,10 +4495,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "model evaluation."
+        "ru": "3·5+10=25.",
+        "kk": "3·5+10=25.",
+        "en": "3·5+10=25."
       },
       "stem_en": "For model y=3x+10, find predicted y at x=5.",
-      "answer": "25"
+      "answer": "25",
+      "stem": {
+        "en": "For model y=3x+10, find predicted y at x=5.",
+        "ru": "Для модели y=3x+10 найдите прогноз при x=5.",
+        "kk": "y=3x+10 моделі үшін x=5 кезіндегі болжамды табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-04",
@@ -3966,7 +4518,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "constant ratio/percent."
+        "ru": "Постоянный множитель при каждом шаге соответствует экспоненциальной модели.",
+        "kk": "Әр қадамдағы тұрақты көбейткіш көрсеткіштік модельге сәйкес.",
+        "en": "A constant multiplier per step suggests an exponential model."
       },
       "stem_en": "Same percentage change per equal x-step suggests:",
       "options_en": [
@@ -3976,7 +4530,35 @@
         "absolute"
       ],
       "key": "B",
-      "answer_en": "exponential"
+      "answer_en": "exponential",
+      "stem": {
+        "en": "Same percentage change per equal x-step suggests:",
+        "ru": "Одинаковое процентное изменение при равных шагах x предполагает какую модель?",
+        "kk": "x қадамдары бірдей болғанда бірдей пайыздық өзгеріс қай модельді меңзейді?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "constant",
+          "ru": "Постоянная",
+          "kk": "Тұрақты"
+        },
+        {
+          "en": "absolute",
+          "ru": "С модулем",
+          "kk": "Модульді"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-05",
@@ -3988,10 +4570,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "observed-predicted."
+        "ru": "Остаток = наблюдаемое − прогноз =86−89=−3.",
+        "kk": "Қалдық = бақыланған мән − болжам =86−89=−3.",
+        "en": "Residual = observed − predicted = −3."
       },
       "stem_en": "Model predicts 89; observed value is 86. Find residual.",
-      "answer": "-3"
+      "answer": "-3",
+      "stem": {
+        "en": "Model predicts 89; observed value is 86. Find residual.",
+        "ru": "Модель предсказывает 89, наблюдаемое значение 86. Найдите остаток.",
+        "kk": "Модель 89 болжайды, бақыланған мән 86. Қалдықты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-06",
@@ -4003,7 +4593,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "actual above model."
+        "ru": "Наблюдаемое значение выше прогнозируемого, точка расположена над графиком модели.",
+        "kk": "Бақыланған мән болжамнан үлкен, нүкте модель графигінен жоғары.",
+        "en": "Observed y exceeds predicted y; the point is above the model."
       },
       "stem_en": "Positive residual means point is:",
       "options_en": [
@@ -4013,7 +4605,35 @@
         "causal"
       ],
       "key": "A",
-      "answer_en": "above model"
+      "answer_en": "above model",
+      "stem": {
+        "en": "Positive residual means point is:",
+        "ru": "Что означает положительный остаток?",
+        "kk": "Оң қалдық нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "above model",
+          "ru": "Выше модели",
+          "kk": "Модельден жоғары"
+        },
+        {
+          "en": "below model",
+          "ru": "Ниже модели",
+          "kk": "Модельден төмен"
+        },
+        {
+          "en": "on x-axis",
+          "ru": "На оси x",
+          "kk": "x осінде"
+        },
+        {
+          "en": "causal",
+          "ru": "Причинная",
+          "kk": "Себептік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-07",
@@ -4025,7 +4645,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "residual pattern diagnostic."
+        "ru": "Модель может быть разумной: видимого систематического паттерна нет. Это не доказывает точность всех прогнозов.",
+        "kk": "Модель орынды болуы мүмкін: айқын жүйелі заңдылық жоқ. Бұл барлық болжамның дәлдігін дәлелдемейді.",
+        "en": "The model may be reasonable; there is no obvious systematic residual pattern."
       },
       "stem_en": "Random residuals around 0 generally support:",
       "options_en": [
@@ -4035,7 +4657,35 @@
         "no association"
       ],
       "key": "A",
-      "answer_en": "model may be reasonable"
+      "answer_en": "model may be reasonable",
+      "stem": {
+        "en": "Random residuals around 0 generally support:",
+        "ru": "Случайное рассеяние остатков вокруг нуля обычно поддерживает какой вывод?",
+        "kk": "Қалдықтардың нөл айналасында кездейсоқ шашырауы әдетте қандай қорытындыны қолдайды?"
+      },
+      "options_localized": [
+        {
+          "en": "model may be reasonable",
+          "ru": "Модель может быть подходящей",
+          "kk": "Модель орынды болуы мүмкін"
+        },
+        {
+          "en": "model is certainly causal",
+          "ru": "Модель точно причинная",
+          "kk": "Модель міндетті түрде себептік"
+        },
+        {
+          "en": "all predictions exact",
+          "ru": "Все прогнозы точны",
+          "kk": "Барлық болжам дәл"
+        },
+        {
+          "en": "no association",
+          "ru": "Нет связи",
+          "kk": "Байланыс жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-08",
@@ -4047,7 +4697,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "slope in context."
+        "ru": "Прогнозируемый балл растёт на 4,5 за дополнительный час. Это наклон модели, не доказанный причинный эффект.",
+        "kk": "Әр қосымша сағатқа болжамды балл 4,5-ке өседі. Бұл модельдің коэффициенті, дәлелденген себептік әсер емес.",
+        "en": "Predicted score increases by 4.5 per additional hour; this is model slope, not proof of causation."
       },
       "stem_en": "y=4.5x+62 models score vs hours studied. What does 4.5 represent?",
       "options_en": [
@@ -4057,7 +4709,35 @@
         "sample size"
       ],
       "key": "B",
-      "answer_en": "predicted score increase per hour"
+      "answer_en": "predicted score increase per hour",
+      "stem": {
+        "en": "y=4.5x+62 models score vs hours studied. What does 4.5 represent?",
+        "ru": "Модель y=4,5x+62 описывает балл в зависимости от часов занятий. Что означает 4,5?",
+        "kk": "y=4,5x+62 моделі балдың оқу сағаттарына тәуелділігін сипаттайды. 4,5 нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "predicted score at 0 hours",
+          "ru": "Прогноз балла при 0 часах",
+          "kk": "0 сағаттағы болжамды балл"
+        },
+        {
+          "en": "predicted score increase per hour",
+          "ru": "Прогнозируемый прирост балла за час",
+          "kk": "Бір сағаттағы болжамды балл өсімі"
+        },
+        {
+          "en": "residual",
+          "ru": "Остаток",
+          "kk": "Қалдық"
+        },
+        {
+          "en": "sample size",
+          "ru": "Размер выборки",
+          "kk": "Іріктеме көлемі"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-09",
@@ -4069,7 +4749,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "association ≠ causation."
+        "ru": "Нет. Возможны общие причины и обратная причинность.",
+        "kk": "Жоқ. Ортақ себептер мен кері себептілік болуы мүмкін.",
+        "en": "No. Confounding and reverse causation are possible."
       },
       "stem_en": "Strong association proves causation?",
       "options_en": [
@@ -4077,7 +4759,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Strong association proves causation?",
+        "ru": "Доказывает ли сильная связь причинность?",
+        "kk": "Күшті байланыс себептілікті дәлелдей ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-10",
@@ -4089,10 +4789,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "predicted 8; 10-8."
+        "ru": "Прогноз 12−0,8·5=8. Остаток 10−8=2.",
+        "kk": "Болжам 12−0,8·5=8. Қалдық 10−8=2.",
+        "en": "Prediction 8; residual 10−8=2."
       },
       "stem_en": "Model y=12-0.8x; at x=5 observed y=10. Find residual.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "Model y=12-0.8x; at x=5 observed y=10. Find residual.",
+        "ru": "Модель y=12−0,8x; при x=5 наблюдается y=10. Найдите остаток.",
+        "kk": "y=12−0,8x моделі; x=5 кезінде y=10 бақыланады. Қалдықты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-01",
@@ -4104,7 +4812,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "direction."
+        "ru": "При увеличении x величина y обычно уменьшается: отрицательная связь.",
+        "kk": "x артқанда y әдетте кемиді: теріс байланыс.",
+        "en": "As x increases, y tends to decrease: negative association."
       },
       "stem_en": "Points fall left-to-right. Association?",
       "options_en": [
@@ -4114,7 +4824,35 @@
         "causal"
       ],
       "key": "B",
-      "answer_en": "negative"
+      "answer_en": "negative",
+      "stem": {
+        "en": "Points fall left-to-right. Association?",
+        "ru": "Точки опускаются слева направо. Какой тип связи?",
+        "kk": "Нүктелер солдан оңға қарай төмендейді. Байланыс түрі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "positive",
+          "ru": "Положительная",
+          "kk": "Оң"
+        },
+        {
+          "en": "negative",
+          "ru": "Отрицательная",
+          "kk": "Теріс"
+        },
+        {
+          "en": "none",
+          "ru": "Нет связи",
+          "kk": "Байланыс жоқ"
+        },
+        {
+          "en": "causal",
+          "ru": "Причинная",
+          "kk": "Себептік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-02",
@@ -4126,10 +4864,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "observed-predicted."
+        "ru": "26−30=−4.",
+        "kk": "26−30=−4.",
+        "en": "26−30=−4."
       },
       "stem_en": "Residual = observed 26 - predicted 30. Find residual.",
-      "answer": "-4"
+      "answer": "-4",
+      "stem": {
+        "en": "Residual = observed 26 - predicted 30. Find residual.",
+        "ru": "Найдите остаток: наблюдаемое 26, прогноз 30.",
+        "kk": "Қалдықты табыңыз: бақыланған мән 26, болжам 30."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-03",
@@ -4141,7 +4887,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "outside data range."
+        "ru": "Экстраполяция: прогноз вне области наблюдений. Точность там не подтверждена данными.",
+        "kk": "Экстраполяция: бақылау ауқымынан тыс болжам. Ондағы дәлдік деректермен расталмаған.",
+        "en": "Extrapolation predicts outside the observed range; data do not validate accuracy there."
       },
       "stem_en": "Prediction far outside observed x-range is:",
       "options_en": [
@@ -4151,7 +4899,35 @@
         "random assignment"
       ],
       "key": "B",
-      "answer_en": "extrapolation"
+      "answer_en": "extrapolation",
+      "stem": {
+        "en": "Prediction far outside observed x-range is:",
+        "ru": "Как называется прогноз далеко за пределами наблюдавшихся x?",
+        "kk": "Бақыланған x ауқымынан алыс болжам қалай аталады?"
+      },
+      "options_localized": [
+        {
+          "en": "interpolation",
+          "ru": "Интерполяция",
+          "kk": "Интерполяция"
+        },
+        {
+          "en": "extrapolation",
+          "ru": "Экстраполяция",
+          "kk": "Экстраполяция"
+        },
+        {
+          "en": "residual",
+          "ru": "Остаток",
+          "kk": "Қалдық"
+        },
+        {
+          "en": "random assignment",
+          "ru": "Случайное распределение",
+          "kk": "Кездейсоқ бөлу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-04",
@@ -4163,7 +4939,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "additive pattern."
+        "ru": "Постоянная разность соответствует постоянному наклону линейной модели.",
+        "kk": "Тұрақты айырма сызықтық модельдің тұрақты бұрыштық коэффициентіне сәйкес.",
+        "en": "Constant first differences at equal input steps suggest a linear model."
       },
       "stem_en": "Equal first differences suggest:",
       "options_en": [
@@ -4173,7 +4951,35 @@
         "random"
       ],
       "key": "A",
-      "answer_en": "linear"
+      "answer_en": "linear",
+      "stem": {
+        "en": "Equal first differences suggest:",
+        "ru": "Равные первые разности при равных шагах x предполагают какую модель?",
+        "kk": "x қадамдары тең болғанда бірдей бірінші айырмалар қай модельді меңзейді?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "quadratic",
+          "ru": "Квадратичная",
+          "kk": "Квадраттық"
+        },
+        {
+          "en": "random",
+          "ru": "Случайная",
+          "kk": "Кездейсоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-05",
@@ -4185,7 +4991,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiplicative pattern."
+        "ru": "Постоянное положительное отношение ненулевых значений соответствует экспоненциальной модели.",
+        "kk": "Нөлден өзге мәндердің тұрақты оң қатынасы көрсеткіштік модельге сәйкес.",
+        "en": "A constant positive ratio between nonzero outputs suggests an exponential model."
       },
       "stem_en": "Equal output ratios suggest:",
       "options_en": [
@@ -4195,7 +5003,35 @@
         "box plot"
       ],
       "key": "B",
-      "answer_en": "exponential"
+      "answer_en": "exponential",
+      "stem": {
+        "en": "Equal output ratios suggest:",
+        "ru": "Равные отношения выходных значений при равных шагах x предполагают какую модель?",
+        "kk": "x қадамдары тең болғанда шығыс мәндерінің бірдей қатынастары қай модельді меңзейді?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "constant",
+          "ru": "Постоянная",
+          "kk": "Тұрақты"
+        },
+        {
+          "en": "box plot",
+          "ru": "Диаграмма размаха",
+          "kk": "Қораптық диаграмма"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-06",
@@ -4207,7 +5043,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "systematic residuals indicate missed shape."
+        "ru": "Линейная модель может не учитывать нелинейную структуру данных. Надо сравнить альтернативные модели.",
+        "kk": "Сызықтық модель деректердің сызықтық емес құрылымын ескермеуі мүмкін. Балама модельдерді салыстыру қажет.",
+        "en": "The linear model may miss nonlinear structure; compare alternative models."
       },
       "stem_en": "Residual plot shows clear curved pattern around 0. Best conclusion?",
       "options_en": [
@@ -4217,7 +5055,35 @@
         "sample is random"
       ],
       "key": "A",
-      "answer_en": "linear model may miss structure"
+      "answer_en": "linear model may miss structure",
+      "stem": {
+        "en": "Residual plot shows clear curved pattern around 0. Best conclusion?",
+        "ru": "На графике остатков виден отчётливый изгиб вокруг нуля. Какой вывод лучше?",
+        "kk": "Қалдықтар графигінде нөл айналасындағы айқын қисық байқалады. Қай қорытынды жақсырақ?"
+      },
+      "options_localized": [
+        {
+          "en": "linear model may miss structure",
+          "ru": "Линейная модель может не учитывать структуру",
+          "kk": "Сызықтық модель құрылымды ескермеуі мүмкін"
+        },
+        {
+          "en": "perfect linear fit",
+          "ru": "Идеальное линейное соответствие",
+          "kk": "Мінсіз сызықтық сәйкестік"
+        },
+        {
+          "en": "causation",
+          "ru": "Причинность",
+          "kk": "Себептілік"
+        },
+        {
+          "en": "sample is random",
+          "ru": "Выборка случайная",
+          "kk": "Іріктеме кездейсоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-07",
@@ -4229,7 +5095,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "strength uses absolute correlation."
+        "ru": "Сила линейной корреляции определяется |r|: 0,9>0,3, поэтому −0,9 сильнее.",
+        "kk": "Сызықтық корреляция күші |r| арқылы анықталады: 0,9>0,3, сондықтан −0,9 күштірек.",
+        "en": "Compare |r|: 0.9>0.3, so −0.9 is stronger."
       },
       "stem_en": "Which correlation is stronger?",
       "options_en": [
@@ -4239,7 +5107,35 @@
         "sign determines strength"
       ],
       "key": "A",
-      "answer_en": "-0.9"
+      "answer_en": "-0.9",
+      "stem": {
+        "en": "Which correlation is stronger?",
+        "ru": "Какая корреляция сильнее?",
+        "kk": "Қай корреляция күштірек?"
+      },
+      "options_localized": [
+        {
+          "en": "-0.9",
+          "ru": "-0.9",
+          "kk": "-0.9"
+        },
+        {
+          "en": "-0.3",
+          "ru": "-0.3",
+          "kk": "-0.3"
+        },
+        {
+          "en": "equal",
+          "ru": "Одинаково",
+          "kk": "Бірдей"
+        },
+        {
+          "en": "sign determines strength",
+          "ru": "Знак определяет силу",
+          "kk": "Таңба күшті анықтайды"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-08",
@@ -4251,7 +5147,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "contextual slope."
+        "ru": "Прогноз y увеличивается на 2,4 при увеличении x на 1.",
+        "kk": "x 1-ге артқанда y болжамы 2,4-ке өседі.",
+        "en": "Predicted y increases by 2.4 for each unit increase in x."
       },
       "stem_en": "In y=2.4x+15, slope 2.4 means:",
       "options_en": [
@@ -4261,7 +5159,35 @@
         "correlation"
       ],
       "key": "B",
-      "answer_en": "predicted y change per +1 x"
+      "answer_en": "predicted y change per +1 x",
+      "stem": {
+        "en": "In y=2.4x+15, slope 2.4 means:",
+        "ru": "В модели y=2,4x+15 что означает наклон 2,4?",
+        "kk": "y=2,4x+15 моделінде 2,4 бұрыштық коэффициенті нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "predicted y at x=0",
+          "ru": "Прогноз y при x=0",
+          "kk": "x=0 кезіндегі y болжамы"
+        },
+        {
+          "en": "predicted y change per +1 x",
+          "ru": "Прогноз изменения y при росте x на 1",
+          "kk": "x 1-ге өскендегі y өзгерісінің болжамы"
+        },
+        {
+          "en": "residual",
+          "ru": "Остаток",
+          "kk": "Қалдық"
+        },
+        {
+          "en": "correlation",
+          "ru": "Корреляция",
+          "kk": "Корреляция"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-09",
@@ -4273,7 +5199,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "less evidence outside observed range."
+        "ru": "Большей неопределённостью: за пределами наблюдаемого диапазона закономерность может измениться.",
+        "kk": "Үлкен белгісіздікпен: бақылау ауқымынан тыс заңдылық өзгеруі мүмкін.",
+        "en": "Greater uncertainty because the pattern may change outside the observed range."
       },
       "stem_en": "Extrapolation is generally:",
       "options_en": [
@@ -4283,7 +5211,35 @@
         "causal"
       ],
       "key": "B",
-      "answer_en": "more uncertain because it leaves observed range"
+      "answer_en": "more uncertain because it leaves observed range",
+      "stem": {
+        "en": "Extrapolation is generally:",
+        "ru": "Чем обычно характеризуется экстраполяция?",
+        "kk": "Экстраполяция әдетте немен сипатталады?"
+      },
+      "options_localized": [
+        {
+          "en": "always safer than interpolation",
+          "ru": "Всегда надёжнее интерполяции",
+          "kk": "Интерполяциядан әрқашан сенімді"
+        },
+        {
+          "en": "more uncertain because it leaves observed range",
+          "ru": "Больше неопределённость из-за выхода за диапазон наблюдений",
+          "kk": "Бақылау ауқымынан шыққандықтан белгісіздігі көбірек"
+        },
+        {
+          "en": "exact",
+          "ru": "Точная",
+          "kk": "Дәл"
+        },
+        {
+          "en": "causal",
+          "ru": "Причинная",
+          "kk": "Себептік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-2-10",
@@ -4295,7 +5251,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "absolute residual 1 vs 3."
+        "ru": "Абсолютные остатки |50−47|=3 и |50−51|=1. Экспоненциальная ближе к данной точке, не обязательно ко всему набору.",
+        "kk": "Абсолют қалдықтар |50−47|=3 және |50−51|=1. Көрсеткіштік модель осы нүктеге жақын, бірақ бүкіл жиынтыққа міндетті емес.",
+        "en": "Absolute residuals are 3 and 1. Exponential is closer at this point, not necessarily overall."
       },
       "stem_en": "At x=4, observed y=50. Linear model predicts47; exponential predicts51. Which fits this point more closely?",
       "options_en": [
@@ -4305,7 +5263,35 @@
         "impossible"
       ],
       "key": "B",
-      "answer_en": "exponential"
+      "answer_en": "exponential",
+      "stem": {
+        "en": "At x=4, observed y=50. Linear model predicts47; exponential predicts51. Which fits this point more closely?",
+        "ru": "При x=4 наблюдается y=50. Линейная модель даёт 47, экспоненциальная 51. Какая ближе к этой точке?",
+        "kk": "x=4 кезінде y=50 бақыланады. Сызықтық модель 47, көрсеткіштік модель 51 береді. Қайсысы осы нүктеге жақын?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "equal",
+          "ru": "Одинаково",
+          "kk": "Бірдей"
+        },
+        {
+          "en": "impossible",
+          "ru": "Невозможно определить",
+          "kk": "Анықтау мүмкін емес"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     }
   ]
 }
