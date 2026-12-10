@@ -29,3 +29,6 @@ Twenty original author candidates, five per domain, with individual localized H1
 
 ## RELEASE-R2E.4B — RW 105–120 intermediate milestone
 Sixteen original author candidates, four per domain, with localized H1–H3, EXTRA, four rationales, mnemonic, recall and transfer. Previous 104 records unchanged. RW 120/300; English 328/700; global 1277/1649. Keys balanced at 30 per letter; no triple or adjacent repeated four-letter block. Exact context screen within RW passed. Draft a5480b265383106118deab47a8e95b097c1309e3 integrated atomically. Independent language/semantic review, difficulty calibration, retention and exact-SHA CI pending.
+
+## RELEASE-R2A / R3A.1 — canonical integration and Equivalent Expressions
+Eight EF candidates 109–116 integrated from draft 7a71590166ec3e65d3525340d9b2c05a48d60ee3; clarified EF-111 stem to explicitly express loss of interest. EF 116 (29 per provisional level), RW 120, English 336, global EXTRA 1285. Added individual EN/RU/KK H1–H3 to 20 existing Equivalent Expressions tasks, preserving prior records and keys. Advanced Math guided 40/180, global guided 945/1285. Remaining English milestone 16; existing Math guided debt 340. Author and structural checks only; exact-SHA CI, independent semantic/linguistic review and answer-leakage review pending.

@@ -6,6 +6,33 @@ import tools.jackson.databind.ObjectMapper;
 import static org.junit.jupiter.api.Assertions.*;
 
 class ExtraLessonTest {
+    @Test void releaseR2AEnglishAndEquivalentExpressions(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var primary=java.util.List.of("buses","on","bored","believe","working","locking","did not disclose","Were the supplier to withdraw, we would need a backup plan.");
+        var transfer=java.util.List.of("classes","on","annoyed","know","getting up","meeting","came","Were");
+        for(String lang:new String[]{"ru","kk","en"}){
+            for(int n=109;n<=116;n++){
+                assertTrue(bank.check("ef",n,lang,primary.get(n-109)).correct(),"ef/"+n);
+                var e=bank.extra("ef",n,lang).orElseThrow();
+                assertEquals(4,e.options().size());assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
+                for(int d=1;d<=3;d++)assertFalse(bank.progressiveHint("ef",n,lang,d).orElseThrow().isBlank());
+                assertTrue(bank.checkTransfer("ef",n,lang,transfer.get(n-109)).orElseThrow().correct());
+                assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
+            }
+            for(int n:new int[]{21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40}){
+                var distinct=new java.util.HashSet<String>();
+                for(int d=1;d<=3;d++)assertTrue(distinct.add(bank.progressiveHint("dv",n,lang,d).orElseThrow()),"dv/"+n);
+                assertEquals(3,distinct.size());
+            }
+            int guided=0;
+            for(var b:bank.banks())for(int n=1;n<=b.count();n++){
+                boolean complete=true;
+                for(int d=1;d<=3;d++)complete &= bank.progressiveHint(b.id(),n,lang,d).isPresent();
+                if(complete)guided++;
+            }
+            assertEquals(945,guided);
+        }
+    }
     @Test void entireCanonicalExtraBankMapsInEveryLanguage(){
         var bank=new QuestionBank(new ObjectMapper());
         for(String lang:new String[]{"ru","kk","en"}){
@@ -24,7 +51,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1277,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1277,transfers);
+            assertEquals(1285,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1285,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){

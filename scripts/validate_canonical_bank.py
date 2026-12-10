@@ -980,6 +980,8 @@ def main():
             require(all(q.get("pedagogy") is not None for q in qs), "Foundation EXTRA regression")
             verify_foundation(qs)
         if bank_id == "dv":
+            equivalent = [q for q in qs if "equivalent_expressions" in q["id"]]
+            require(len(equivalent) == 20 and all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in equivalent), "Equivalent Expressions H1-H3 regression")
             translated = [q for q in qs if localized(q["explanation"])]
             require(len(translated) == 180, "Advanced Math localization regression")
             require(all(localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in translated), "Advanced Math localized stem/options")
@@ -1009,7 +1011,7 @@ def main():
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) == 1277, "admitted inventory regression")
+    require(len(ids) == 1285, "admitted inventory regression")
     require(metrics["choice_order_pilot"] == 124, "choice-order pilot inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
