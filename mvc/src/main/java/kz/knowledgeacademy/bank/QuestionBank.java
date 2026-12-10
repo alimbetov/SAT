@@ -78,6 +78,33 @@ public final class QuestionBank {
         return new Question(text(q,"id"),stem,text(q,"passage_en"),text(q,"given"),List.copyOf(options),
             localized(q.path("pedagogy").path("hint"),lang),number,content.get(bank).size());
     }
+    public Optional<ExtraLesson> extra(String bank,int number,String lang){
+        var q=raw(bank,number);var p=q.path("pedagogy");
+        if(!p.isObject())return Optional.empty();
+        List<String> steps=new ArrayList<>();
+        for(var step:p.path("steps"))steps.add(localized(step,lang));
+        List<ExtraLesson.ChoiceRationale> choices=new ArrayList<>();
+        var original=q.path("options_en");
+        for(int i=0;i<original.size();i++){
+            String value=original.get(i).asText();
+            String rationale=localized(p.path("option_rationales").path(value),lang);
+            String label=localized(q.path("options_localized").path(i),lang);
+            if(!rationale.isBlank())choices.add(new ExtraLesson.ChoiceRationale((char)('A'+i)+". "+(label.isBlank()?value:label),rationale));
+        }
+        return Optional.of(new ExtraLesson(localized(p.path("concept"),lang),List.copyOf(steps),
+            localized(p.path("check"),lang),localized(p.path("trap"),lang),localized(p.path("alternative"),lang),
+            List.copyOf(choices),localized(p.path("transfer").path("prompt"),lang),
+            ExtraLesson.visual(p.path("graph")),ExtraLesson.visual(p.path("triangle")),ExtraLesson.visual(p.path("trace"))));
+    }
+    public Optional<ExtraLesson.TransferResult> checkTransfer(String bank,int number,String lang,String answer){
+        if(answer==null||answer.isBlank()||answer.length()>2000)throw new IllegalArgumentException("Invalid answer");
+        var t=raw(bank,number).path("pedagogy").path("transfer");
+        if(!t.isObject())return Optional.empty();
+        String expected=t.path("answer").asText("");
+        // Conservative comparison: do not claim symbolic or program equivalence.
+        boolean correct="cs".equals(bank)?expected.strip().equals(answer.strip()):AnswerComparator.equivalent(answer,expected);
+        return Optional.of(new ExtraLesson.TransferResult(correct,expected,localized(t.path("solution"),lang)));
+    }
     public Result check(String bank,int number,String lang,String answer) {
         var q = raw(bank,number);
         if (answer == null || answer.isBlank() || answer.length() > 2000) throw new IllegalArgumentException("Invalid answer");

@@ -46,6 +46,8 @@ public class LearningController {
                 .orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
             var checked=banks.check(bank,number,lang,a.getAnswer());
             model.addAttribute("result",new QuestionBank.Result(a.isCorrect(),checked.expected(),checked.explanation()));
+            model.addAttribute("extra",banks.extra(bank,number,lang).orElse(null));
+            model.addAttribute("parentAttempt",a.getId());
         }else{learner=browser.getOrCreate(req,res);}
         model.addAttribute("question",q);model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
         model.addAttribute("summary",history.summary(learner));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("submission",UUID.randomUUID());
