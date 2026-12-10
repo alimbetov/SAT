@@ -899,6 +899,7 @@ def main():
             grades = Counter(q.get("grade") for q in qs)
             require(grades[6] == grades[9] and sum(grades.values()) == len(qs), "CS grade balance")
             require(all(localized(q["explanation"]) and localized(q["stem"]) for q in qs), "CS localization")
+            require(len(qs) >= 60 and all(q.get("pedagogy") is not None for q in qs), "CS EXTRA closure regression")
         if bank_id in ("dm", "da", "dv"):
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "math diagnostic/algebra localization regression")
         if bank_id == "fm":
@@ -928,8 +929,8 @@ def main():
     require(len(ids) >= 1109, "inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
-    require(metrics["extra"] >= 93, "EXTRA coverage regression")
-    require(metrics["trace"] >= 9, "trace coverage regression")
+    require(metrics["extra"] >= 113, "EXTRA coverage regression")
+    require(metrics["trace"] >= 14, "trace coverage regression")
     require(metrics["graph"] >= 4, "graph coverage regression")
     require(metrics["triangle"] >= 1, "triangle coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
