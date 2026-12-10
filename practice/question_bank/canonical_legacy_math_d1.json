@@ -3466,7 +3466,88 @@
           "kk": "14"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Главный квадратный корень √a — единственное неотрицательное число, квадрат которого равен a.",
+          "kk": "Бас квадрат түбір √a — квадраты a-ға тең жалғыз теріс емес сан.",
+          "en": "The principal square root √a is the unique nonnegative number whose square is a."
+        },
+        "hint": {
+          "ru": "Ищи неотрицательное число с квадратом 49.",
+          "kk": "Квадраты 49 болатын теріс емес санды ізде.",
+          "en": "Find a nonnegative number with square 49."
+        },
+        "steps": [
+          {
+            "ru": "7·7=49",
+            "kk": "7·7=49",
+            "en": "7·7=49"
+          },
+          {
+            "ru": "7≥0",
+            "kk": "7≥0",
+            "en": "7≥0"
+          },
+          {
+            "ru": "√49=7",
+            "kk": "√49=7",
+            "en": "√49=7"
+          }
+        ],
+        "check": {
+          "ru": "7²=49",
+          "kk": "7²=49",
+          "en": "7²=49"
+        },
+        "trap": {
+          "ru": "Не путай √49 с решениями x²=49.",
+          "kk": "√49-ды x²=49 шешімдерімен шатастырма.",
+          "en": "Do not confuse √49 with the solutions of x²=49."
+        },
+        "alternative": {
+          "ru": "Используй таблицу квадратов от 1 до 10.",
+          "kk": "1-ден 10-ға дейінгі квадраттар кестесін қолдан.",
+          "en": "Use a table of squares from 1 to 10."
+        },
+        "option_rationales": {
+          "7": {
+            "ru": "7≥0, 7²=49",
+            "kk": "7≥0, 7²=49",
+            "en": "7≥0, 7²=49"
+          },
+          "14": {
+            "ru": "14²=196≠49",
+            "kk": "14²=196≠49",
+            "en": "14²=196≠49"
+          },
+          "−7": {
+            "ru": "−7 отрицательно, поэтому не главный корень.",
+            "kk": "−7 теріс, сондықтан бас түбір емес.",
+            "en": "−7 is negative, not the principal root."
+          },
+          "±7": {
+            "ru": "±7 — решения уравнения, не значение корня.",
+            "kk": "±7 — теңдеу шешімдері, түбір мәні емес.",
+            "en": "±7 is the equation's solution set, not the radical value."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди √121.",
+            "kk": "√121 мәнін тап.",
+            "en": "Find √121."
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "11²=121, 11≥0",
+            "kk": "11²=121, 11≥0",
+            "en": "11²=121, 11≥0"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-06-Q2",
@@ -3517,7 +3598,88 @@
           "kk": "17"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При равенстве неотрицательного квадратного корня положительному числу можно возвести обе части в квадрат и проверить результат.",
+          "kk": "Теріс емес квадрат түбір оң санға тең болса, екі жақты квадраттап, нәтижені тексеруге болады.",
+          "en": "When a principal square root equals a positive number, square both sides and verify."
+        },
+        "hint": {
+          "ru": "Сначала запиши условие x+1≥0.",
+          "kk": "Алдымен x+1≥0 шартын жаз.",
+          "en": "First state x+1≥0."
+        },
+        "steps": [
+          {
+            "ru": "x≥−1",
+            "kk": "x≥−1",
+            "en": "x≥−1"
+          },
+          {
+            "ru": "x+1=16",
+            "kk": "x+1=16",
+            "en": "x+1=16"
+          },
+          {
+            "ru": "x=15",
+            "kk": "x=15",
+            "en": "x=15"
+          }
+        ],
+        "check": {
+          "ru": "√(15+1)=4",
+          "kk": "√(15+1)=4",
+          "en": "√(15+1)=4"
+        },
+        "trap": {
+          "ru": "Не возводи в квадрат только часть подкоренного выражения.",
+          "kk": "Түбір астындағы өрнектің тек бір бөлігін квадраттама.",
+          "en": "Do not square only part of the radicand."
+        },
+        "alternative": {
+          "ru": "Подумай, какой подкоренной величине соответствует корень 4: это 16.",
+          "kk": "Түбірі 4 болатын түбір астындағы санды ойла: ол 16.",
+          "en": "Find the radicand whose root is 4: it is 16."
+        },
+        "option_rationales": {
+          "3": {
+            "ru": "√(3+1)=2",
+            "kk": "√(3+1)=2",
+            "en": "√(3+1)=2"
+          },
+          "8": {
+            "ru": "√(8+1)=3",
+            "kk": "√(8+1)=3",
+            "en": "√(8+1)=3"
+          },
+          "15": {
+            "ru": "√(15+1)=4",
+            "kk": "√(15+1)=4",
+            "en": "√(15+1)=4"
+          },
+          "17": {
+            "ru": "√(17+1)=√18≠4",
+            "kk": "√(17+1)=√18≠4",
+            "en": "√(17+1)=√18≠4"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши √(x+4)=6.",
+            "kk": "√(x+4)=6 теңдеуін шеш.",
+            "en": "Solve √(x+4)=6."
+          },
+          "answer": "32",
+          "solution": {
+            "ru": "x+4=36 ⇒ x=32; √36=6",
+            "kk": "x+4=36 ⇒ x=32; √36=6",
+            "en": "x+4=36 ⇒ x=32; √36=6"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-06-Q3",
@@ -3568,7 +3730,88 @@
           "kk": "12"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала устрани квадратный корень, затем реши линейное уравнение; обязательно проверь исходное равенство.",
+          "kk": "Алдымен квадрат түбірді жой, кейін сызықтық теңдеуді шеш; бастапқы теңдікті міндетті түрде тексер.",
+          "en": "Remove the square root, solve the linear equation, and verify the original equality."
+        },
+        "hint": {
+          "ru": "Подкоренное выражение должно быть квадратом числа 5.",
+          "kk": "Түбір астындағы өрнек 5 санының квадраты болуы керек.",
+          "en": "The radicand must be the square of 5."
+        },
+        "steps": [
+          {
+            "ru": "3x+1≥0",
+            "kk": "3x+1≥0",
+            "en": "3x+1≥0"
+          },
+          {
+            "ru": "3x+1=25",
+            "kk": "3x+1=25",
+            "en": "3x+1=25"
+          },
+          {
+            "ru": "3x=24 ⇒ x=8",
+            "kk": "3x=24 ⇒ x=8",
+            "en": "3x=24 ⇒ x=8"
+          }
+        ],
+        "check": {
+          "ru": "√(3·8+1)=√25=5",
+          "kk": "√(3·8+1)=√25=5",
+          "en": "√(3·8+1)=√25=5"
+        },
+        "trap": {
+          "ru": "Не дели 25 на 3 до вычитания 1.",
+          "kk": "1-ді азайтпай тұрып 25-ті 3-ке бөлме.",
+          "en": "Do not divide 25 by 3 before subtracting 1."
+        },
+        "alternative": {
+          "ru": "Подставь варианты и сравни 3x+1 с 25.",
+          "kk": "Нұсқаларды қойып, 3x+1-ді 25-пен салыстыр.",
+          "en": "Test choices by comparing 3x+1 with 25."
+        },
+        "option_rationales": {
+          "6": {
+            "ru": "3·6+1=19≠25",
+            "kk": "3·6+1=19≠25",
+            "en": "3·6+1=19≠25"
+          },
+          "8": {
+            "ru": "3·8+1=25",
+            "kk": "3·8+1=25",
+            "en": "3·8+1=25"
+          },
+          "9": {
+            "ru": "3·9+1=28≠25",
+            "kk": "3·9+1=28≠25",
+            "en": "3·9+1=28≠25"
+          },
+          "12": {
+            "ru": "3·12+1=37≠25",
+            "kk": "3·12+1=37≠25",
+            "en": "3·12+1=37≠25"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши √(2x+7)=5.",
+            "kk": "√(2x+7)=5 теңдеуін шеш.",
+            "en": "Solve √(2x+7)=5."
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "2x+7=25 ⇒ x=9; √25=5",
+            "kk": "2x+7=25 ⇒ x=9; √25=5",
+            "en": "2x+7=25 ⇒ x=9; √25=5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-06-Q4",
@@ -3619,7 +3862,88 @@
           "kk": "x²"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадрат устраняет знак, а главный квадратный корень всегда неотрицателен. Поэтому √(x²)=|x|.",
+          "kk": "Квадрат таңбаны жояды, ал бас квадрат түбір теріс емес. Сондықтан √(x²)=|x|.",
+          "en": "Squaring removes the sign and the principal root is nonnegative, so √(x²)=|x|."
+        },
+        "hint": {
+          "ru": "Проверь положительный и отрицательный x.",
+          "kk": "Оң және теріс x-ті тексер.",
+          "en": "Test both a positive and a negative x."
+        },
+        "steps": [
+          {
+            "ru": "x≥0 ⇒ √(x²)=x",
+            "kk": "x≥0 ⇒ √(x²)=x",
+            "en": "x≥0 ⇒ √(x²)=x"
+          },
+          {
+            "ru": "x<0 ⇒ √(x²)=−x",
+            "kk": "x<0 ⇒ √(x²)=−x",
+            "en": "x<0 ⇒ √(x²)=−x"
+          },
+          {
+            "ru": "√(x²)=|x|",
+            "kk": "√(x²)=|x|",
+            "en": "√(x²)=|x|"
+          }
+        ],
+        "check": {
+          "ru": "x=−3: √9=3=|−3|",
+          "kk": "x=−3: √9=3=|−3|",
+          "en": "x=−3: √9=3=|−3|"
+        },
+        "trap": {
+          "ru": "Сокращение квадрата и корня без учёта знака неверно.",
+          "kk": "Таңбаны ескермей квадрат пен түбірді қысқарту қате.",
+          "en": "Cancelling square and root without a sign check is wrong."
+        },
+        "alternative": {
+          "ru": "Используй кусочное определение модуля: x при x≥0 и −x при x<0.",
+          "kk": "Модульдің бөліктік анықтамасын қолдан: x≥0 болса x, x<0 болса −x.",
+          "en": "Use the piecewise definition: x if x≥0, −x if x<0."
+        },
+        "option_rationales": {
+          "x": {
+            "ru": "При x=−3 получаем 3, не −3.",
+            "kk": "x=−3 кезінде −3 емес, 3 шығады.",
+            "en": "At x=−3 the root is 3, not −3."
+          },
+          "−x": {
+            "ru": "При x=3 получаем 3, не −3.",
+            "kk": "x=3 кезінде −3 емес, 3 шығады.",
+            "en": "At x=3 the root is 3, not −3."
+          },
+          "|x|": {
+            "ru": "Модуль неотрицателен и его квадрат x².",
+            "kk": "Модуль теріс емес және квадраты x².",
+            "en": "Absolute value is nonnegative and squares to x²."
+          },
+          "x²": {
+            "ru": "При x=3 квадрат 9, корень 3.",
+            "kk": "x=3 кезінде квадрат 9, түбір 3.",
+            "en": "At x=3 the square is 9, the root 3."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Упрости √((x−5)²) для всех действительных x.",
+            "kk": "Барлық нақты x үшін √((x−5)²) ықшамда.",
+            "en": "Simplify √((x−5)²) for all real x."
+          },
+          "answer": "|x−5|",
+          "solution": {
+            "ru": "√(u²)=|u|, u=x−5",
+            "kk": "√(u²)=|u|, u=x−5",
+            "en": "√(u²)=|u|, u=x−5"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-06-Q5",
@@ -3670,7 +3994,88 @@
           "kk": "72"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь квадрата s², поэтому положительная сторона равна корню из площади. Для точного ответа выносят квадратный множитель.",
+          "kk": "Квадрат ауданы s², сондықтан оң қабырға ауданның түбіріне тең. Дәл жауап үшін толық квадрат көбейткішті шығарады.",
+          "en": "Square area is s², so positive side is its square root. Extract perfect-square factors for an exact answer."
+        },
+        "hint": {
+          "ru": "Разложи 72 на 36·2.",
+          "kk": "72-ні 36·2 түрінде жікте.",
+          "en": "Factor 72 into 36·2."
+        },
+        "steps": [
+          {
+            "ru": "s²=72, s>0",
+            "kk": "s²=72, s>0",
+            "en": "s²=72, s>0"
+          },
+          {
+            "ru": "s=√72=√(36·2)",
+            "kk": "s=√72=√(36·2)",
+            "en": "s=√72=√(36·2)"
+          },
+          {
+            "ru": "s=6√2",
+            "kk": "s=6√2",
+            "en": "s=6√2"
+          }
+        ],
+        "check": {
+          "ru": "(6√2)²=36·2=72",
+          "kk": "(6√2)²=36·2=72",
+          "en": "(6√2)²=36·2=72"
+        },
+        "trap": {
+          "ru": "Не дели площадь на два и не округляй точный корень.",
+          "kk": "Ауданды екіге бөлме және дәл түбірді дөңгелектеме.",
+          "en": "Do not halve the area or round the exact radical."
+        },
+        "alternative": {
+          "ru": "√72=√(4·18)=2√18=2·3√2",
+          "kk": "√72=√(4·18)=2√18=2·3√2",
+          "en": "√72=√(4·18)=2√18=2·3√2"
+        },
+        "option_rationales": {
+          "36": {
+            "ru": "36²=1296",
+            "kk": "36²=1296",
+            "en": "36²=1296"
+          },
+          "72": {
+            "ru": "72²=5184",
+            "kk": "72²=5184",
+            "en": "72²=5184"
+          },
+          "6√2": {
+            "ru": "(6√2)²=72",
+            "kk": "(6√2)²=72",
+            "en": "(6√2)²=72"
+          },
+          "12√2": {
+            "ru": "(12√2)²=288",
+            "kk": "(12√2)²=288",
+            "en": "(12√2)²=288"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди точную положительную сторону квадрата площадью 98.",
+            "kk": "Ауданы 98 квадраттың дәл оң қабырғасын тап.",
+            "en": "Find the exact positive side of a square of area 98."
+          },
+          "answer": "7√2",
+          "solution": {
+            "ru": "√98=√(49·2)=7√2",
+            "kk": "√98=√(49·2)=7√2",
+            "en": "√98=√(49·2)=7√2"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-07-Q1",
@@ -3721,7 +4126,88 @@
           "kk": "14"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Модуль числа — расстояние от нуля на числовой прямой, поэтому он неотрицателен.",
+          "kk": "Сан модулі — сан түзуіндегі нөлден қашықтық, сондықтан теріс емес.",
+          "en": "Absolute value is distance from zero on the number line, so it is nonnegative."
+        },
+        "hint": {
+          "ru": "Сколько единичных отрезков между −7 и 0?",
+          "kk": "−7 мен 0 арасында неше бірлік кесінді бар?",
+          "en": "How many unit intervals lie between −7 and 0?"
+        },
+        "steps": [
+          {
+            "ru": "−7<0",
+            "kk": "−7<0",
+            "en": "−7<0"
+          },
+          {
+            "ru": "|−7|=−(−7)",
+            "kk": "|−7|=−(−7)",
+            "en": "|−7|=−(−7)"
+          },
+          {
+            "ru": "|−7|=7",
+            "kk": "|−7|=7",
+            "en": "|−7|=7"
+          }
+        ],
+        "check": {
+          "ru": "(−7)²=7²=49",
+          "kk": "(−7)²=7²=49",
+          "en": "(−7)²=7²=49"
+        },
+        "trap": {
+          "ru": "Не сохраняй отрицательный знак внутри модуля.",
+          "kk": "Модуль ішіндегі теріс таңбаны сақтама.",
+          "en": "Do not retain the negative sign inside absolute value."
+        },
+        "alternative": {
+          "ru": "Проверь по √((−7)²)=√49.",
+          "kk": "√((−7)²)=√49 арқылы тексер.",
+          "en": "Check using √((−7)²)=√49."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "Расстояние не равно нулю, поскольку −7≠0.",
+            "kk": "−7≠0 болғандықтан қашықтық нөл емес.",
+            "en": "Distance is not zero because −7≠0."
+          },
+          "7": {
+            "ru": "Расстояние от −7 до 0 равно 7.",
+            "kk": "−7-ден 0-ге дейінгі қашықтық 7.",
+            "en": "Distance from −7 to 0 is 7."
+          },
+          "14": {
+            "ru": "14 — расстояние между −7 и 7.",
+            "kk": "14 — −7 мен 7 арасындағы қашықтық.",
+            "en": "14 is the distance between −7 and 7."
+          },
+          "−7": {
+            "ru": "−7<0",
+            "kk": "−7<0",
+            "en": "−7<0"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли |−13|.",
+            "kk": "|−13| мәнін есепте.",
+            "en": "Evaluate |−13|."
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "−(−13)=13",
+            "kk": "−(−13)=13",
+            "en": "−(−13)=13"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-07-Q2",
@@ -3772,7 +4258,88 @@
           "kk": "0 және 5"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Уравнение |x|=a при a>0 описывает две точки на расстоянии a от нуля.",
+          "kk": "a>0 кезінде |x|=a теңдеуі нөлден a қашықтықтағы екі нүктені сипаттайды.",
+          "en": "For a>0, |x|=a describes two points at distance a from zero."
+        },
+        "hint": {
+          "ru": "Отложи 5 единиц в обе стороны от нуля.",
+          "kk": "Нөлден екі жаққа 5 бірлік белгіле.",
+          "en": "Move five units in both directions from zero."
+        },
+        "steps": [
+          {
+            "ru": "|x|=5",
+            "kk": "|x|=5",
+            "en": "|x|=5"
+          },
+          {
+            "ru": "x=5 ∨ x=−5",
+            "kk": "x=5 ∨ x=−5",
+            "en": "x=5 ∨ x=−5"
+          },
+          {
+            "ru": "|−5|=|5|=5",
+            "kk": "|−5|=|5|=5",
+            "en": "|−5|=|5|=5"
+          }
+        ],
+        "check": {
+          "ru": "Оба значения дают расстояние 5.",
+          "kk": "Екі мән де 5 қашықтық береді.",
+          "en": "Both values have distance 5."
+        },
+        "trap": {
+          "ru": "Не теряй отрицательный корень.",
+          "kk": "Теріс түбірді жоғалтпа.",
+          "en": "Do not omit the negative root."
+        },
+        "alternative": {
+          "ru": "Возведи в квадрат: x²=25; обе ветви допустимы.",
+          "kk": "Квадратта: x²=25; екі тармақ та жарамды.",
+          "en": "Square: x²=25; both branches are valid."
+        },
+        "option_rationales": {
+          "5 only": {
+            "ru": "Пропущен −5.",
+            "kk": "−5 түсіп қалған.",
+            "en": "−5 is omitted."
+          },
+          "−5 only": {
+            "ru": "Пропущен 5.",
+            "kk": "5 түсіп қалған.",
+            "en": "5 is omitted."
+          },
+          "−5 and 5": {
+            "ru": "|−5|=|5|=5",
+            "kk": "|−5|=|5|=5",
+            "en": "|−5|=|5|=5"
+          },
+          "0 and 5": {
+            "ru": "|0|=0≠5",
+            "kk": "|0|=0≠5",
+            "en": "|0|=0≠5"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди все решения |x|=9.",
+            "kk": "|x|=9 барлық шешімдерін тап.",
+            "en": "Find all solutions of |x|=9."
+          },
+          "answer": "−9, 9",
+          "solution": {
+            "ru": "x=±9",
+            "kk": "x=±9",
+            "en": "x=±9"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-07-Q3",
@@ -3823,7 +4390,88 @@
           "kk": "2 және 3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "|x−a|=r при r>0 означает расстояние r от точки a, поэтому x=a−r или x=a+r.",
+          "kk": "r>0 кезінде |x−a|=r a нүктесінен r қашықтықты білдіреді, сондықтан x=a−r немесе x=a+r.",
+          "en": "For r>0, |x−a|=r means distance r from a, so x=a−r or x=a+r."
+        },
+        "hint": {
+          "ru": "Реши две ветви x−2=3 и x−2=−3.",
+          "kk": "x−2=3 және x−2=−3 екі тармағын шеш.",
+          "en": "Solve x−2=3 and x−2=−3."
+        },
+        "steps": [
+          {
+            "ru": "x−2=3 ⇒ x=5",
+            "kk": "x−2=3 ⇒ x=5",
+            "en": "x−2=3 ⇒ x=5"
+          },
+          {
+            "ru": "x−2=−3 ⇒ x=−1",
+            "kk": "x−2=−3 ⇒ x=−1",
+            "en": "x−2=−3 ⇒ x=−1"
+          },
+          {
+            "ru": "x∈{−1,5}",
+            "kk": "x∈{−1,5}",
+            "en": "x∈{−1,5}"
+          }
+        ],
+        "check": {
+          "ru": "|−1−2|=3; |5−2|=3",
+          "kk": "|−1−2|=3; |5−2|=3",
+          "en": "|−1−2|=3; |5−2|=3"
+        },
+        "trap": {
+          "ru": "Центр расстояния — 2, а не 0.",
+          "kk": "Қашықтық орталығы 0 емес, 2.",
+          "en": "The distance is centered at 2, not 0."
+        },
+        "alternative": {
+          "ru": "На прямой отметь 2 и шагни на 3 влево и вправо.",
+          "kk": "Түзуде 2-ні белгіле, солға және оңға 3 қадам жаса.",
+          "en": "Mark 2 on the number line and move three units left and right."
+        },
+        "option_rationales": {
+          "−1 and 5": {
+            "ru": "|−1−2|=|5−2|=3",
+            "kk": "|−1−2|=|5−2|=3",
+            "en": "|−1−2|=|5−2|=3"
+          },
+          "1 and 5": {
+            "ru": "|1−2|=1≠3",
+            "kk": "|1−2|=1≠3",
+            "en": "|1−2|=1≠3"
+          },
+          "−3 and 3": {
+            "ru": "|−3−2|=5, |3−2|=1",
+            "kk": "|−3−2|=5, |3−2|=1",
+            "en": "|−3−2|=5, |3−2|=1"
+          },
+          "2 and 3": {
+            "ru": "|2−2|=0, |3−2|=1",
+            "kk": "|2−2|=0, |3−2|=1",
+            "en": "|2−2|=0, |3−2|=1"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши |x+4|=6.",
+            "kk": "|x+4|=6 теңдеуін шеш.",
+            "en": "Solve |x+4|=6."
+          },
+          "answer": "−10, 2",
+          "solution": {
+            "ru": "x=−4±6 ⇒ x=−10,2",
+            "kk": "x=−4±6 ⇒ x=−10,2",
+            "en": "x=−4±6 ⇒ x=−10,2"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-07-Q4",
@@ -3874,7 +4522,88 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Модуль любого действительного выражения неотрицателен, поэтому уравнение |u|=a при a<0 невозможно.",
+          "kk": "Кез келген нақты өрнек модулі теріс емес, сондықтан a<0 кезінде |u|=a мүмкін емес.",
+          "en": "Absolute value of any real expression is nonnegative, so |u|=a is impossible for a<0."
+        },
+        "hint": {
+          "ru": "Проверь знак правой части до раскрытия модуля.",
+          "kk": "Модульді ашпас бұрын оң жақ таңбасын тексер.",
+          "en": "Check the right-hand sign before splitting cases."
+        },
+        "steps": [
+          {
+            "ru": "|x+1|≥0",
+            "kk": "|x+1|≥0",
+            "en": "|x+1|≥0"
+          },
+          {
+            "ru": "−2<0",
+            "kk": "−2<0",
+            "en": "−2<0"
+          },
+          {
+            "ru": "∅",
+            "kk": "∅",
+            "en": "∅"
+          }
+        ],
+        "check": {
+          "ru": "Ни одно расстояние не может быть −2.",
+          "kk": "Ешбір қашықтық −2 бола алмайды.",
+          "en": "No distance can equal −2."
+        },
+        "trap": {
+          "ru": "Не создавай две ветви при отрицательной правой части.",
+          "kk": "Оң жақ теріс болса, екі тармақ құрма.",
+          "en": "Do not split into two cases when the right side is negative."
+        },
+        "alternative": {
+          "ru": "График y=|x+1| не опускается ниже оси x, линия y=−2 ниже него.",
+          "kk": "y=|x+1| графигі x осінен төмен түспейді, y=−2 түзуі одан төмен.",
+          "en": "The graph y=|x+1| stays above or on the x-axis, while y=−2 lies below."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "Решений нет из-за неотрицательности модуля.",
+            "kk": "Модуль теріс емес болғандықтан шешім жоқ.",
+            "en": "No solutions by nonnegativity."
+          },
+          "1": {
+            "ru": "Один корень возможен при правой части 0, не −2.",
+            "kk": "Бір түбір оң жақ 0 болса мүмкін, −2 емес.",
+            "en": "One root is possible for right side 0, not −2."
+          },
+          "2": {
+            "ru": "Два корня требуют положительной правой части.",
+            "kk": "Екі түбір оң жақ оң болғанда мүмкін.",
+            "en": "Two roots require a positive right side."
+          },
+          "Infinitely many": {
+            "ru": "Ни один x не удовлетворяет равенству.",
+            "kk": "Ешбір x теңдікті қанағаттандырмайды.",
+            "en": "No x satisfies the equation."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько решений у |2x−7|=−1?",
+            "kk": "|2x−7|=−1 теңдеуінің неше шешімі бар?",
+            "en": "How many solutions does |2x−7|=−1 have?"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "|2x−7|≥0>−1",
+            "kk": "|2x−7|≥0>−1",
+            "en": "|2x−7|≥0>−1"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-07-Q5",
@@ -3925,7 +4654,88 @@
           "kk": "−11 және 3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Расстояние от точки a до x равно |x−a|. Для положительного расстояния r есть две симметричные точки.",
+          "kk": "a нүктесінен x-ке дейінгі қашықтық |x−a|-ға тең. Оң r қашықтығында екі симметриялы нүкте бар.",
+          "en": "Distance from a to x is |x−a|. For positive distance r there are two symmetric points."
+        },
+        "hint": {
+          "ru": "Отложи 7 влево и вправо от 4.",
+          "kk": "4-тен солға және оңға 7 бірлік белгіле.",
+          "en": "Move seven units left and right from 4."
+        },
+        "steps": [
+          {
+            "ru": "x=4−7=−3",
+            "kk": "x=4−7=−3",
+            "en": "x=4−7=−3"
+          },
+          {
+            "ru": "x=4+7=11",
+            "kk": "x=4+7=11",
+            "en": "x=4+7=11"
+          },
+          {
+            "ru": "|x−4|=7",
+            "kk": "|x−4|=7",
+            "en": "|x−4|=7"
+          }
+        ],
+        "check": {
+          "ru": "|−3−4|=7; |11−4|=7",
+          "kk": "|−3−4|=7; |11−4|=7",
+          "en": "|−3−4|=7; |11−4|=7"
+        },
+        "trap": {
+          "ru": "Не отмеряй от нуля: центр здесь 4.",
+          "kk": "Нөлден өлшеме: мұндағы орталық 4.",
+          "en": "Do not measure from zero: the center is 4."
+        },
+        "alternative": {
+          "ru": "Среднее двух точек равно 4, а расстояние между ними 14.",
+          "kk": "Екі нүктенің ортасы 4, арақашықтығы 14.",
+          "en": "The midpoint is 4 and the points are 14 apart."
+        },
+        "option_rationales": {
+          "−7 and 7": {
+            "ru": "|−7−4|=11, |7−4|=3",
+            "kk": "|−7−4|=11, |7−4|=3",
+            "en": "|−7−4|=11, |7−4|=3"
+          },
+          "−3 and 11": {
+            "ru": "|−3−4|=|11−4|=7",
+            "kk": "|−3−4|=|11−4|=7",
+            "en": "|−3−4|=|11−4|=7"
+          },
+          "3 and 11": {
+            "ru": "|3−4|=1≠7",
+            "kk": "|3−4|=1≠7",
+            "en": "|3−4|=1≠7"
+          },
+          "−11 and 3": {
+            "ru": "|−11−4|=15≠7",
+            "kk": "|−11−4|=15≠7",
+            "en": "|−11−4|=15≠7"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди точки на расстоянии 6 от −2.",
+            "kk": "−2-ден 6 қашықтықтағы нүктелерді тап.",
+            "en": "Find points six units from −2."
+          },
+          "answer": "−8, 4",
+          "solution": {
+            "ru": "−2−6=−8; −2+6=4",
+            "kk": "−2−6=−8; −2+6=4",
+            "en": "−2−6=−8; −2+6=4"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-08-Q1",
@@ -3976,7 +4786,110 @@
           "kk": "Көлденең түзу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График y=x² — парабола, симметричная относительно оси y, с вершиной в начале координат.",
+          "kk": "y=x² графигі — y осіне симметриялы, төбесі координаталар басындағы парабола.",
+          "en": "The graph y=x² is a parabola symmetric about the y-axis with vertex at the origin."
+        },
+        "hint": {
+          "ru": "Построй точки для x=−2,−1,0,1,2.",
+          "kk": "x=−2,−1,0,1,2 үшін нүктелерді сал.",
+          "en": "Plot points for x=−2,−1,0,1,2."
+        },
+        "steps": [
+          {
+            "ru": "x=−2,−1,0,1,2",
+            "kk": "x=−2,−1,0,1,2",
+            "en": "x=−2,−1,0,1,2"
+          },
+          {
+            "ru": "y=4,1,0,1,4",
+            "kk": "y=4,1,0,1,4",
+            "en": "y=4,1,0,1,4"
+          },
+          {
+            "ru": "(-2,4),(-1,1),(0,0),(1,1),(2,4)",
+            "kk": "(-2,4),(-1,1),(0,0),(1,1),(2,4)",
+            "en": "(-2,4),(-1,1),(0,0),(1,1),(2,4)"
+          }
+        ],
+        "check": {
+          "ru": "f(−x)=f(x); y≥0",
+          "kk": "f(−x)=f(x); y≥0",
+          "en": "f(−x)=f(x); y≥0"
+        },
+        "trap": {
+          "ru": "Не соединяй все точки одной прямой: приращения y различаются.",
+          "kk": "Барлық нүктені бір түзумен қоспа: y өсімдері әртүрлі.",
+          "en": "Do not join all points with a single straight line: y increments differ."
+        },
+        "alternative": {
+          "ru": "Узнай вид по старшей степени 2: это квадратичная функция.",
+          "kk": "Ең үлкен 2 дәрежесінен түрін таны: бұл квадраттық функция.",
+          "en": "Recognize degree 2: it is a quadratic function."
+        },
+        "option_rationales": {
+          "Straight line": {
+            "ru": "Наклон меняется, поэтому не прямая.",
+            "kk": "Көлбеулік өзгереді, сондықтан түзу емес.",
+            "en": "Slope changes, so it is not a line."
+          },
+          "Parabola": {
+            "ru": "Квадратичная функция образует параболу.",
+            "kk": "Квадраттық функция парабола құрайды.",
+            "en": "A quadratic function forms a parabola."
+          },
+          "Circle": {
+            "ru": "Окружность не имеет такого неограниченного графика.",
+            "kk": "Шеңбердің мұндай шексіз графигі жоқ.",
+            "en": "A circle is not unbounded like this graph."
+          },
+          "Horizontal line": {
+            "ru": "Значение y не постоянно.",
+            "kk": "y мәні тұрақты емес.",
+            "en": "y is not constant."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Как называется график y=−2x²+3?",
+            "kk": "y=−2x²+3 графигі қалай аталады?",
+            "en": "What is the graph of y=−2x²+3 called?"
+          },
+          "answer": "Parabola",
+          "solution": {
+            "ru": "Это парабола с ветвями вниз, вершина (0,3).",
+            "kk": "Бұл тармақтары төмен бағытталған парабола, төбесі (0,3).",
+            "en": "It is a downward-opening parabola with vertex (0,3)."
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Парабола",
+            "kk": "Парабола",
+            "en": "Parabola"
+          },
+          "xMin": -4,
+          "xMax": 4,
+          "yMin": -1,
+          "yMax": 17,
+          "initialX": 0,
+          "curves": [
+            {
+              "label": "y=x²",
+              "coefficients": [
+                1,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-08-Q2",
@@ -4027,7 +4940,110 @@
           "kk": "7"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При подстановке отрицательного аргумента возводится в квадрат весь аргумент; затем прибавляется константа.",
+          "kk": "Теріс аргументті қойғанда бүкіл аргумент квадратталады; кейін тұрақты қосылады.",
+          "en": "When substituting a negative argument, square the whole argument before adding the constant."
+        },
+        "hint": {
+          "ru": "Подставь −2 в скобках.",
+          "kk": "−2-ні жақшада қой.",
+          "en": "Substitute −2 in parentheses."
+        },
+        "steps": [
+          {
+            "ru": "f(−2)=(−2)²+3",
+            "kk": "f(−2)=(−2)²+3",
+            "en": "f(−2)=(−2)²+3"
+          },
+          {
+            "ru": "(−2)²=4",
+            "kk": "(−2)²=4",
+            "en": "(−2)²=4"
+          },
+          {
+            "ru": "4+3=7",
+            "kk": "4+3=7",
+            "en": "4+3=7"
+          }
+        ],
+        "check": {
+          "ru": "f(2)=7=f(−2)",
+          "kk": "f(2)=7=f(−2)",
+          "en": "f(2)=7=f(−2)"
+        },
+        "trap": {
+          "ru": "−2² без скобок отличается от (−2)².",
+          "kk": "Жақшасыз −2² және (−2)² әртүрлі.",
+          "en": "−2² without parentheses differs from (−2)²."
+        },
+        "alternative": {
+          "ru": "По симметрии f(−2)=f(2).",
+          "kk": "Симметрия бойынша f(−2)=f(2).",
+          "en": "By symmetry f(−2)=f(2)."
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "1≠4+3",
+            "kk": "1≠4+3",
+            "en": "1≠4+3"
+          },
+          "5": {
+            "ru": "5≠4+3",
+            "kk": "5≠4+3",
+            "en": "5≠4+3"
+          },
+          "7": {
+            "ru": "7=4+3",
+            "kk": "7=4+3",
+            "en": "7=4+3"
+          },
+          "−1": {
+            "ru": "−1=−4+3, но квадрат неотрицателен.",
+            "kk": "−1=−4+3, бірақ квадрат теріс емес.",
+            "en": "−1=−4+3, but the square is nonnegative."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди f(−4) для f(x)=x²+3.",
+            "kk": "f(x)=x²+3 үшін f(−4) тап.",
+            "en": "Find f(−4) for f(x)=x²+3."
+          },
+          "answer": "19",
+          "solution": {
+            "ru": "(−4)²+3=16+3=19",
+            "kk": "(−4)²+3=16+3=19",
+            "en": "(−4)²+3=16+3=19"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Подстановка в параболу",
+            "kk": "Параболаға орнына қою",
+            "en": "Evaluate the parabola"
+          },
+          "xMin": -4,
+          "xMax": 4,
+          "yMin": 0,
+          "yMax": 20,
+          "initialX": -2,
+          "curves": [
+            {
+              "label": "y=x²+3",
+              "coefficients": [
+                1,
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-08-Q3",
@@ -4078,7 +5094,88 @@
           "kk": "y=−x"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейная в школьном смысле функция имеет вид y=mx+b и постоянную скорость изменения, в том числе m=0.",
+          "kk": "Мектептік мағынада сызықтық функция y=mx+b түрінде және тұрақты өзгеру жылдамдығына ие, m=0 да кіреді.",
+          "en": "In school usage, a linear function has form y=mx+b and constant rate of change, including m=0."
+        },
+        "hint": {
+          "ru": "Ищи выражение, где x возводится в степень выше 1.",
+          "kk": "x бірінші дәрежеден жоғары болатын өрнекті ізде.",
+          "en": "Look for x raised above degree one."
+        },
+        "steps": [
+          {
+            "ru": "y=4x−2 ⇒ m=4",
+            "kk": "y=4x−2 ⇒ m=4",
+            "en": "y=4x−2 ⇒ m=4"
+          },
+          {
+            "ru": "y=5 ⇒ m=0, y=−x ⇒ m=−1",
+            "kk": "y=5 ⇒ m=0, y=−x ⇒ m=−1",
+            "en": "y=5 ⇒ m=0, y=−x ⇒ m=−1"
+          },
+          {
+            "ru": "y=x³: f(0)=0, f(1)=1, f(2)=8",
+            "kk": "y=x³: f(0)=0, f(1)=1, f(2)=8",
+            "en": "y=x³: f(0)=0, f(1)=1, f(2)=8"
+          }
+        ],
+        "check": {
+          "ru": "У x³ при равных шагах x приращения 1 и 7 различны.",
+          "kk": "x³ үшін x бірдей қадамында 1 және 7 өсімдері әртүрлі.",
+          "en": "For x³ equal x steps give unequal increments 1 and 7."
+        },
+        "trap": {
+          "ru": "Постоянная функция тоже соответствует y=mx+b при m=0.",
+          "kk": "Тұрақты функция да m=0 кезінде y=mx+b түріне сәйкес.",
+          "en": "A constant function also fits y=mx+b with m=0."
+        },
+        "alternative": {
+          "ru": "Сравни первые разности значений при x=0,1,2.",
+          "kk": "x=0,1,2 кезіндегі алғашқы айырмаларды салыстыр.",
+          "en": "Compare first differences at x=0,1,2."
+        },
+        "option_rationales": {
+          "y=4x−2": {
+            "ru": "m=4, постоянный наклон.",
+            "kk": "m=4, тұрақты көлбеулік.",
+            "en": "m=4, constant slope."
+          },
+          "y=5": {
+            "ru": "m=0, горизонтальная прямая.",
+            "kk": "m=0, көлденең түзу.",
+            "en": "m=0, horizontal line."
+          },
+          "y=x³": {
+            "ru": "x³ имеет непостоянные первые разности.",
+            "kk": "x³ алғашқы айырмалары тұрақты емес.",
+            "en": "x³ has nonconstant first differences."
+          },
+          "y=−x": {
+            "ru": "m=−1, постоянный наклон.",
+            "kk": "m=−1, тұрақты көлбеулік.",
+            "en": "m=−1, constant slope."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Является ли y=2x²+1 линейной функцией?",
+            "kk": "y=2x²+1 сызықтық функция ма?",
+            "en": "Is y=2x²+1 a linear function?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "f(0)=1, f(1)=3, f(2)=9; Δy=2,6 → Δy≠const",
+            "kk": "f(0)=1, f(1)=3, f(2)=9; Δy=2,6 → Δy≠const",
+            "en": "f(0)=1, f(1)=3, f(2)=9; Δy=2,6 → Δy≠const"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-08-Q4",
@@ -4129,7 +5226,118 @@
           "kk": "Тек 2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Пересечения с осью x имеют y=0; для квадратичной функции это её действительные нули.",
+          "kk": "x осімен қиылысқанда y=0; квадраттық функция үшін бұл нақты нөлдер.",
+          "en": "The x-intercepts have y=0; for a quadratic these are its real zeros."
+        },
+        "hint": {
+          "ru": "Приравняй x²−4 к нулю.",
+          "kk": "x²−4 өрнегін нөлге теңестір.",
+          "en": "Set x²−4 equal to zero."
+        },
+        "steps": [
+          {
+            "ru": "x²−4=0",
+            "kk": "x²−4=0",
+            "en": "x²−4=0"
+          },
+          {
+            "ru": "x²=4",
+            "kk": "x²=4",
+            "en": "x²=4"
+          },
+          {
+            "ru": "x=±2",
+            "kk": "x=±2",
+            "en": "x=±2"
+          }
+        ],
+        "check": {
+          "ru": "(−2)²−4=0; 2²−4=0",
+          "kk": "(−2)²−4=0; 2²−4=0",
+          "en": "(−2)²−4=0; 2²−4=0"
+        },
+        "trap": {
+          "ru": "Не перепутай x-пересечения с y-пересечением (0,−4).",
+          "kk": "x осімен қиылысуды y осіндегі (0,−4) нүктесімен шатастырма.",
+          "en": "Do not confuse x-intercepts with the y-intercept (0,−4)."
+        },
+        "alternative": {
+          "ru": "Разложи (x−2)(x+2)=0.",
+          "kk": "(x−2)(x+2)=0 түріне жікте.",
+          "en": "Factor (x−2)(x+2)=0."
+        },
+        "option_rationales": {
+          "−4 and 4": {
+            "ru": "(±4)²−4=12",
+            "kk": "(±4)²−4=12",
+            "en": "(±4)²−4=12"
+          },
+          "−2 and 2": {
+            "ru": "(±2)²−4=0",
+            "kk": "(±2)²−4=0",
+            "en": "(±2)²−4=0"
+          },
+          "0 and 4": {
+            "ru": "f(0)=−4, f(4)=12",
+            "kk": "f(0)=−4, f(4)=12",
+            "en": "f(0)=−4, f(4)=12"
+          },
+          "2 only": {
+            "ru": "Пропущено x=−2.",
+            "kk": "x=−2 түсіп қалған.",
+            "en": "x=−2 is omitted."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x-координаты пересечений y=x²−25 с осью x.",
+            "kk": "y=x²−25 графигінің x осімен қиылысу координаталарын тап.",
+            "en": "Find the x-coordinates of x-intercepts of y=x²−25."
+          },
+          "answer": "−5, 5",
+          "solution": {
+            "ru": "x²=25 ⇒ x=±5",
+            "kk": "x²=25 ⇒ x=±5",
+            "en": "x²=25 ⇒ x=±5"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Нули параболы",
+            "kk": "Параболаның нөлдері",
+            "en": "Quadratic zeros"
+          },
+          "xMin": -4,
+          "xMax": 4,
+          "yMin": -5,
+          "yMax": 13,
+          "initialX": 2,
+          "curves": [
+            {
+              "label": "y=x²−4",
+              "coefficients": [
+                1,
+                0,
+                -4
+              ]
+            },
+            {
+              "label": "y=0",
+              "coefficients": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-08-Q5",
@@ -4180,7 +5388,88 @@
           "kk": "16 см²"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь квадрата — квадрат длины стороны, а не периметр. Сначала вычисляют длину, затем возводят в квадрат.",
+          "kk": "Квадрат ауданы — қабырға ұзындығының квадраты, периметр емес. Алдымен ұзындықты есептеп, кейін квадраттайды.",
+          "en": "Square area is side length squared, not perimeter. Evaluate the side first, then square it."
+        },
+        "hint": {
+          "ru": "Подставь x=3 в выражение стороны x+1.",
+          "kk": "x+1 қабырға өрнегіне x=3 қой.",
+          "en": "Substitute x=3 into the side expression x+1."
+        },
+        "steps": [
+          {
+            "ru": "s=3+1=4 cm",
+            "kk": "s=3+1=4 cm",
+            "en": "s=3+1=4 cm"
+          },
+          {
+            "ru": "A=s²",
+            "kk": "A=s²",
+            "en": "A=s²"
+          },
+          {
+            "ru": "A=4²=16 cm²",
+            "kk": "A=4²=16 cm²",
+            "en": "A=4²=16 cm²"
+          }
+        ],
+        "check": {
+          "ru": "4×4=16",
+          "kk": "4×4=16",
+          "en": "4×4=16"
+        },
+        "trap": {
+          "ru": "Не принимай длину стороны за площадь; единицы площади квадратные.",
+          "kk": "Қабырға ұзындығын аудан деп қабылдама; ауданның өлшемі квадрат бірлік.",
+          "en": "Do not report side length as area; area units are squared."
+        },
+        "alternative": {
+          "ru": "Раскрой A=x²+2x+1 и подставь x=3.",
+          "kk": "A=x²+2x+1 түріне ашып, x=3 қой.",
+          "en": "Expand A=x²+2x+1 and substitute x=3."
+        },
+        "option_rationales": {
+          "4 cm²": {
+            "ru": "4 — числовое значение стороны, а не площади.",
+            "kk": "4 — қабырға ұзындығы, аудан емес.",
+            "en": "4 is the numeric side length, not area."
+          },
+          "8 cm²": {
+            "ru": "8 — удвоенная сторона, не квадрат.",
+            "kk": "8 — екі еселенген қабырға, квадрат емес.",
+            "en": "8 doubles the side, not squares it."
+          },
+          "12 cm²": {
+            "ru": "12≠4²",
+            "kk": "12≠4²",
+            "en": "12≠4²"
+          },
+          "16 cm²": {
+            "ru": "16=4²",
+            "kk": "16=4²",
+            "en": "16=4²"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди площадь квадрата со стороной x+2 см при x=5.",
+            "kk": "x=5 кезінде қабырғасы x+2 см квадраттың ауданын тап.",
+            "en": "Find area of a square with side x+2 cm when x=5."
+          },
+          "answer": "49 cm²",
+          "solution": {
+            "ru": "(5+2)²=49 cm²",
+            "kk": "(5+2)²=49 cm²",
+            "en": "(5+2)²=49 cm²"
+          }
+        }
+      }
     },
     {
       "id": "D1-ADV-09-Q1",
@@ -4231,7 +5520,118 @@
           "kk": "−4 және 4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В точке пересечения двух графиков значения y совпадают при одном и том же x.",
+          "kk": "Екі график қиылысында бір x үшін y мәндері сәйкес келеді.",
+          "en": "At an intersection, both graphs have the same y for the same x."
+        },
+        "hint": {
+          "ru": "Приравняй правые части x² и 4.",
+          "kk": "x² және 4 оң жақтарын теңестір.",
+          "en": "Equate x² and 4."
+        },
+        "steps": [
+          {
+            "ru": "x²=4",
+            "kk": "x²=4",
+            "en": "x²=4"
+          },
+          {
+            "ru": "x=±2",
+            "kk": "x=±2",
+            "en": "x=±2"
+          },
+          {
+            "ru": "y=4",
+            "kk": "y=4",
+            "en": "y=4"
+          }
+        ],
+        "check": {
+          "ru": "(−2)²=2²=4",
+          "kk": "(−2)²=2²=4",
+          "en": "(−2)²=2²=4"
+        },
+        "trap": {
+          "ru": "Не теряй отрицательное решение; нужны x-координаты.",
+          "kk": "Теріс шешімді жоғалтпа; x координаталары қажет.",
+          "en": "Do not omit the negative solution; x-coordinates are requested."
+        },
+        "alternative": {
+          "ru": "На графике горизонтальная линия y=4 пересекает параболу симметрично относительно оси y.",
+          "kk": "Графикте y=4 көлденең түзуі параболаны y осіне симметриялы қияды.",
+          "en": "Graphically y=4 crosses the parabola symmetrically around the y-axis."
+        },
+        "option_rationales": {
+          "0 only": {
+            "ru": "0²=0≠4",
+            "kk": "0²=0≠4",
+            "en": "0²=0≠4"
+          },
+          "2 only": {
+            "ru": "Пропущено x=−2.",
+            "kk": "x=−2 түсіп қалған.",
+            "en": "x=−2 is omitted."
+          },
+          "−2 and 2": {
+            "ru": "(±2)²=4",
+            "kk": "(±2)²=4",
+            "en": "(±2)²=4"
+          },
+          "−4 and 4": {
+            "ru": "(±4)²=16",
+            "kk": "(±4)²=16",
+            "en": "(±4)²=16"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x-координаты пересечений y=x² и y=16.",
+            "kk": "y=x² және y=16 қиылысуларының x координаталарын тап.",
+            "en": "Find x-coordinates where y=x² and y=16 intersect."
+          },
+          "answer": "−4, 4",
+          "solution": {
+            "ru": "x²=16 ⇒ x=±4",
+            "kk": "x²=16 ⇒ x=±4",
+            "en": "x²=16 ⇒ x=±4"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Два пересечения",
+            "kk": "Екі қиылысу",
+            "en": "Two intersections"
+          },
+          "xMin": -4,
+          "xMax": 4,
+          "yMin": -1,
+          "yMax": 17,
+          "initialX": 2,
+          "curves": [
+            {
+              "label": "y=x²",
+              "coefficients": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "label": "y=4",
+              "coefficients": [
+                0,
+                0,
+                4
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-09-Q2",
@@ -4282,7 +5682,118 @@
           "kk": "(0,0) және (2,4)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Решение системы графиков — общая пара (x,y). Сначала исключают y, затем восстанавливают его для каждого корня.",
+          "kk": "Графиктер жүйесінің шешімі — ортақ (x,y) жұбы. Алдымен y-ті жойып, кейін әр түбір үшін қалпына келтіреді.",
+          "en": "A solution of a graph system is a shared pair (x,y). Eliminate y, then recover it for each root."
+        },
+        "hint": {
+          "ru": "Приравняй x²=x+2.",
+          "kk": "x²=x+2 деп теңестір.",
+          "en": "Set x²=x+2."
+        },
+        "steps": [
+          {
+            "ru": "x²−x−2=0",
+            "kk": "x²−x−2=0",
+            "en": "x²−x−2=0"
+          },
+          {
+            "ru": "(x−2)(x+1)=0",
+            "kk": "(x−2)(x+1)=0",
+            "en": "(x−2)(x+1)=0"
+          },
+          {
+            "ru": "x=−1,2 ⇒ (−1,1),(2,4)",
+            "kk": "x=−1,2 ⇒ (−1,1),(2,4)",
+            "en": "x=−1,2 ⇒ (−1,1),(2,4)"
+          }
+        ],
+        "check": {
+          "ru": "−1+2=1=(−1)²; 2+2=4=2²",
+          "kk": "−1+2=1=(−1)²; 2+2=4=2²",
+          "en": "−1+2=1=(−1)²; 2+2=4=2²"
+        },
+        "trap": {
+          "ru": "Пара должна удовлетворять обоим уравнениям, не только параболе.",
+          "kk": "Жұп тек параболаны емес, екі теңдеуді де қанағаттандыруы тиіс.",
+          "en": "A pair must satisfy both equations, not just the parabola."
+        },
+        "alternative": {
+          "ru": "Подставь каждую предложенную точку в обе функции.",
+          "kk": "Әр ұсынылған нүктені екі функцияға да қой.",
+          "en": "Substitute each proposed point in both functions."
+        },
+        "option_rationales": {
+          "(−1,1) and (2,4)": {
+            "ru": "−1+2=1, 2+2=4, оба квадрата совпадают.",
+            "kk": "−1+2=1, 2+2=4, екі квадрат та сәйкес.",
+            "en": "−1+2=1, 2+2=4, both squares match."
+          },
+          "(1,1) and (2,4)": {
+            "ru": "(1,1): 1+2=3≠1",
+            "kk": "(1,1): 1+2=3≠1",
+            "en": "(1,1): 1+2=3≠1"
+          },
+          "(−2,4) and (1,1)": {
+            "ru": "(−2,4): −2+2=0≠4",
+            "kk": "(−2,4): −2+2=0≠4",
+            "en": "(−2,4): −2+2=0≠4"
+          },
+          "(0,0) and (2,4)": {
+            "ru": "(0,0): 0+2=2≠0",
+            "kk": "(0,0): 0+2=2≠0",
+            "en": "(0,0): 0+2=2≠0"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди точки пересечения y=x² и y=x+6.",
+            "kk": "y=x² және y=x+6 қиылысу нүктелерін тап.",
+            "en": "Find intersections of y=x² and y=x+6."
+          },
+          "answer": "(−2,4), (3,9)",
+          "solution": {
+            "ru": "x²−x−6=(x−3)(x+2)=0; x=−2,3; y=4,9",
+            "kk": "x²−x−6=(x−3)(x+2)=0; x=−2,3; y=4,9",
+            "en": "x²−x−6=(x−3)(x+2)=0; x=−2,3; y=4,9"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Прямая и парабола",
+            "kk": "Түзу және парабола",
+            "en": "Line and parabola"
+          },
+          "xMin": -4,
+          "xMax": 4,
+          "yMin": -3,
+          "yMax": 17,
+          "initialX": -1,
+          "curves": [
+            {
+              "label": "y=x²",
+              "coefficients": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "label": "y=x+2",
+              "coefficients": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-09-Q3",
@@ -4333,7 +5844,118 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Парабола y=x² имеет диапазон y≥0; горизонтальная линия ниже нуля не пересекает её.",
+          "kk": "y=x² параболасының мәндер жиыны y≥0; нөлден төмен көлденең түзу оны қимайды.",
+          "en": "The parabola y=x² has range y≥0; a horizontal line below zero cannot intersect it."
+        },
+        "hint": {
+          "ru": "Сравни минимальное значение x² с −1.",
+          "kk": "x² ең кіші мәнін −1-мен салыстыр.",
+          "en": "Compare the minimum of x² with −1."
+        },
+        "steps": [
+          {
+            "ru": "x²=−1",
+            "kk": "x²=−1",
+            "en": "x²=−1"
+          },
+          {
+            "ru": "x²≥0",
+            "kk": "x²≥0",
+            "en": "x²≥0"
+          },
+          {
+            "ru": "∅",
+            "kk": "∅",
+            "en": "∅"
+          }
+        ],
+        "check": {
+          "ru": "0>−1",
+          "kk": "0>−1",
+          "en": "0>−1"
+        },
+        "trap": {
+          "ru": "Не извлекай действительный квадратный корень из отрицательного числа.",
+          "kk": "Теріс саннан нақты квадрат түбір алма.",
+          "en": "Do not take a real square root of a negative number."
+        },
+        "alternative": {
+          "ru": "График параболы находится на оси x и выше, линия y=−1 ниже.",
+          "kk": "Парабола графигі x осінде және жоғары, y=−1 түзуі төмен.",
+          "en": "The parabola lies on or above the x-axis, the line y=−1 lies below."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "Отрицательный уровень недостижим.",
+            "kk": "Теріс деңгейге жету мүмкін емес.",
+            "en": "The negative level is unreachable."
+          },
+          "1": {
+            "ru": "Одна точка была бы при уровне 0.",
+            "kk": "Бір нүкте 0 деңгейінде болар еді.",
+            "en": "One point would occur at level zero."
+          },
+          "2": {
+            "ru": "Две точки требуют положительного уровня.",
+            "kk": "Екі нүктеге оң деңгей керек.",
+            "en": "Two points require a positive level."
+          },
+          "Infinitely many": {
+            "ru": "Графики не совпадают ни в одной точке.",
+            "kk": "Графиктер ешбір нүктеде сәйкес емес.",
+            "en": "The graphs have no shared point."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько действительных пересечений y=x²+3 и y=1?",
+            "kk": "y=x²+3 және y=1 неше нақты нүктеде қиылысады?",
+            "en": "How many real intersections do y=x²+3 and y=1 have?"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "x²=−2, x²≥0 ⇒ ∅",
+            "kk": "x²=−2, x²≥0 ⇒ ∅",
+            "en": "x²=−2, x²≥0 ⇒ ∅"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Нет пересечений",
+            "kk": "Қиылысу жоқ",
+            "en": "No intersections"
+          },
+          "xMin": -3,
+          "xMax": 3,
+          "yMin": -3,
+          "yMax": 10,
+          "initialX": 0,
+          "curves": [
+            {
+              "label": "y=x²",
+              "coefficients": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "label": "y=−1",
+              "coefficients": [
+                0,
+                0,
+                -1
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ADV-09-Q4",
@@ -4546,7 +6168,118 @@
           "kk": "−3 және −1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для пересечения прямой и параболы приравняй их значения y. Полученное квадратное уравнение задаёт x-координаты.",
+          "kk": "Түзу мен параболаның қиылысуы үшін y мәндерін теңестір. Алынған квадрат теңдеу x координаталарын береді.",
+          "en": "For line-parabola intersections, equate y-values; the resulting quadratic determines x-coordinates."
+        },
+        "hint": {
+          "ru": "Перенеси 2x+3 в левую часть и разложи на множители.",
+          "kk": "2x+3-ті сол жаққа өткізіп, көбейткіштерге жікте.",
+          "en": "Move 2x+3 left and factor."
+        },
+        "steps": [
+          {
+            "ru": "x²=2x+3",
+            "kk": "x²=2x+3",
+            "en": "x²=2x+3"
+          },
+          {
+            "ru": "x²−2x−3=(x−3)(x+1)=0",
+            "kk": "x²−2x−3=(x−3)(x+1)=0",
+            "en": "x²−2x−3=(x−3)(x+1)=0"
+          },
+          {
+            "ru": "x=−1,3",
+            "kk": "x=−1,3",
+            "en": "x=−1,3"
+          }
+        ],
+        "check": {
+          "ru": "(−1)²=2(−1)+3=1; 3²=2·3+3=9",
+          "kk": "(−1)²=2(−1)+3=1; 3²=2·3+3=9",
+          "en": "(−1)²=2(−1)+3=1; 3²=2·3+3=9"
+        },
+        "trap": {
+          "ru": "Знаки корней противоположны знакам констант в множителях.",
+          "kk": "Түбір таңбалары көбейткіш тұрақтыларының таңбаларына қарама-қарсы.",
+          "en": "Root signs are opposite the constants in the factors."
+        },
+        "alternative": {
+          "ru": "D=4+12=16; x=(2±4)/2.",
+          "kk": "D=4+12=16; x=(2±4)/2.",
+          "en": "D=4+12=16; x=(2±4)/2."
+        },
+        "option_rationales": {
+          "−3 and 1": {
+            "ru": "x=−3: 9≠−3, x=1: 1≠5",
+            "kk": "x=−3: 9≠−3, x=1: 1≠5",
+            "en": "x=−3: 9≠−3, x=1: 1≠5"
+          },
+          "−1 and 3": {
+            "ru": "−1 и 3 удовлетворяют обоим уравнениям.",
+            "kk": "−1 және 3 екі теңдеуді де қанағаттандырады.",
+            "en": "−1 and 3 satisfy both equations."
+          },
+          "1 and 3": {
+            "ru": "x=1: 1≠5",
+            "kk": "x=1: 1≠5",
+            "en": "x=1: 1≠5"
+          },
+          "−3 and −1": {
+            "ru": "x=−3: 9≠−3",
+            "kk": "x=−3: 9≠−3",
+            "en": "x=−3: 9≠−3"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x-координаты пересечений y=x² и y=3x+4.",
+            "kk": "y=x² және y=3x+4 қиылысуларының x координаталарын тап.",
+            "en": "Find x-coordinates where y=x² and y=3x+4 intersect."
+          },
+          "answer": "−1, 4",
+          "solution": {
+            "ru": "x²−3x−4=(x−4)(x+1)=0 ⇒ x=−1,4",
+            "kk": "x²−3x−4=(x−4)(x+1)=0 ⇒ x=−1,4",
+            "en": "x²−3x−4=(x−4)(x+1)=0 ⇒ x=−1,4"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Два решения системы",
+            "kk": "Жүйенің екі шешімі",
+            "en": "Two system solutions"
+          },
+          "xMin": -4,
+          "xMax": 4,
+          "yMin": -6,
+          "yMax": 17,
+          "initialX": 3,
+          "curves": [
+            {
+              "label": "y=x²",
+              "coefficients": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "label": "y=2x+3",
+              "coefficients": [
+                0,
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "D1-ALG-02-Q1",

@@ -206,6 +206,23 @@ class SimulatorTests(unittest.TestCase):
             expect(self.page.locator("#extraBody")).to_contain_text(phrase)
             expect(self.page.locator("#extraBody li")).to_have_count(7)
 
+    def test_r83b2_nonlinear_intersection_graph(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        for _ in range(44):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-ADV-09-Q5")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator(".graph-values")).to_contain_text("y=x²: 9")
+        expect(self.page.locator(".graph-values")).to_contain_text("y=2x+3: 9")
+        self.page.locator(".graph-x").evaluate("(e) => { e.value = '-1'; e.dispatchEvent(new Event('input')); }")
+        expect(self.page.locator(".graph-values")).to_contain_text("y=x²: 1")
+        expect(self.page.locator(".graph-values")).to_contain_text("y=2x+3: 1")
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("x=−1,4")
+
     def test_r83b1_rational_domain_lesson(self):
         self.select_hero("Iron Man")
         self.change_bank("dm", "D1-ADV-01-Q1")
