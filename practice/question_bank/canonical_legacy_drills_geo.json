@@ -53,7 +53,88 @@
           "kk": "Бірлікке шаққандағы шама"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь измеряет покрытие плоскости.",
+          "kk": "Аудан жазықтықтың қанша бөлігін алып жатқанын өлшейді.",
+          "en": "Area measures how much of a plane is covered."
+        },
+        "hint": {
+          "ru": "Посчитай измерения в единице.",
+          "kk": "Өлшем бірлігіндегі дәреже көрсеткішін қара.",
+          "en": "Look at the exponent in the unit."
+        },
+        "steps": [
+          {
+            "ru": "cm × cm = cm²",
+            "kk": "cm × cm = cm²",
+            "en": "cm × cm = cm²"
+          },
+          {
+            "ru": "² → 2",
+            "kk": "² → 2",
+            "en": "² → 2"
+          },
+          {
+            "ru": "A",
+            "kk": "A",
+            "en": "A"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: A",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: A",
+          "en": "Check the result against the original formula and units: A"
+        },
+        "trap": {
+          "ru": "Площадь, а не длина или объём.",
+          "kk": "Аудан, ұзындық немесе көлем емес.",
+          "en": "Area, not length or volume."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди площадь квадрата со стороной 6 см.",
+            "kk": "Қабырғасы 6 см шаршының ауданын тап.",
+            "en": "Find the area of a square of side 6 cm."
+          },
+          "answer": "36",
+          "solution": {
+            "ru": "6×6=36 cm²",
+            "kk": "6×6=36 cm²",
+            "en": "6×6=36 cm²"
+          }
+        },
+        "option_rationales": {
+          "length": {
+            "ru": "Длина измеряется в см.",
+            "kk": "Ұзындық см-мен өлшенеді.",
+            "en": "Length uses cm."
+          },
+          "area": {
+            "ru": "Площадь имеет две размерности.",
+            "kk": "Аудан екі өлшемді.",
+            "en": "Area has two dimensions."
+          },
+          "volume": {
+            "ru": "Объём измеряется в см³.",
+            "kk": "Көлем см³-пен өлшенеді.",
+            "en": "Volume uses cm³."
+          },
+          "rate": {
+            "ru": "Удельная величина требует отношения единиц.",
+            "kk": "Меншікті шама бірліктер қатынасын қажет етеді.",
+            "en": "A rate requires a ratio of units."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-02",
@@ -105,7 +186,88 @@
           "kk": "Бұрыш"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём измеряет пространство внутри тела.",
+          "kk": "Көлем дененің ішіндегі кеңістікті өлшейді.",
+          "en": "Volume measures space inside a solid."
+        },
+        "hint": {
+          "ru": "Сколько измерений перемножается?",
+          "kk": "Неше өлшем көбейтіледі?",
+          "en": "How many dimensions are multiplied?"
+        },
+        "steps": [
+          {
+            "ru": "m × m × m = m³",
+            "kk": "m × m × m = m³",
+            "en": "m × m × m = m³"
+          },
+          {
+            "ru": "³ → 3",
+            "kk": "³ → 3",
+            "en": "³ → 3"
+          },
+          {
+            "ru": "V",
+            "kk": "V",
+            "en": "V"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: V",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: V",
+          "en": "Check the result against the original formula and units: V"
+        },
+        "trap": {
+          "ru": "Кубические единицы не измеряют площадь.",
+          "kk": "Куб бірліктері ауданды өлшемейді.",
+          "en": "Cubic units do not measure area."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди объём куба со стороной 4 м.",
+            "kk": "Қыры 4 м текшенің көлемін тап.",
+            "en": "Find the volume of a cube of side 4 m."
+          },
+          "answer": "64",
+          "solution": {
+            "ru": "4³=64 m³",
+            "kk": "4³=64 m³",
+            "en": "4³=64 m³"
+          }
+        },
+        "option_rationales": {
+          "perimeter": {
+            "ru": "Периметр имеет единицу м.",
+            "kk": "Периметр м-мен өлшенеді.",
+            "en": "Perimeter uses m."
+          },
+          "area": {
+            "ru": "Площадь измеряется в м².",
+            "kk": "Аудан м²-пен өлшенеді.",
+            "en": "Area uses m²."
+          },
+          "volume": {
+            "ru": "Объём измеряется в м³.",
+            "kk": "Көлем м³-пен өлшенеді.",
+            "en": "Volume uses m³."
+          },
+          "angle": {
+            "ru": "Угол измеряется в градусах или радианах.",
+            "kk": "Бұрыш градуспен немесе радианмен өлшенеді.",
+            "en": "Angles use degrees or radians."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-03",
@@ -128,7 +290,66 @@
         "ru": "Длина прямоугольника 9, ширина 4. Найдите площадь.",
         "kk": "Тіктөртбұрыштың ұзындығы 9, ені 4. Ауданын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь прямоугольника — число единичных квадратов.",
+          "kk": "Тіктөртбұрыштың ауданы бірлік шаршылар санына тең.",
+          "en": "Rectangle area counts unit squares."
+        },
+        "hint": {
+          "ru": "Умножь длину на ширину.",
+          "kk": "Ұзындығын еніне көбейт.",
+          "en": "Multiply length by width."
+        },
+        "steps": [
+          {
+            "ru": "A=lw",
+            "kk": "A=lw",
+            "en": "A=lw"
+          },
+          {
+            "ru": "A=9×4",
+            "kk": "A=9×4",
+            "en": "A=9×4"
+          },
+          {
+            "ru": "A=36",
+            "kk": "A=36",
+            "en": "A=36"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: A=36",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: A=36",
+          "en": "Check the result against the original formula and units: A=36"
+        },
+        "trap": {
+          "ru": "Не складывай стороны.",
+          "kk": "Қабырғаларды қоспа.",
+          "en": "Do not add the sides."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Прямоугольник 8×6. Найди площадь.",
+            "kk": "8×6 тіктөртбұрыштың ауданын тап.",
+            "en": "Find the area of an 8×6 rectangle."
+          },
+          "answer": "48",
+          "solution": {
+            "ru": "8×6=48",
+            "kk": "8×6=48",
+            "en": "8×6=48"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-04",
@@ -151,7 +372,66 @@
         "ru": "Стороны прямоугольника 7 и 5. Найдите периметр.",
         "kk": "Тіктөртбұрыш қабырғалары 7 және 5. Периметрін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Периметр — длина всей границы.",
+          "kk": "Периметр — барлық шекараның ұзындығы.",
+          "en": "Perimeter is the total boundary length."
+        },
+        "hint": {
+          "ru": "Учти обе пары сторон.",
+          "kk": "Екі жұп қабырғаны есепте.",
+          "en": "Count both pairs of sides."
+        },
+        "steps": [
+          {
+            "ru": "P=l+w+l+w",
+            "kk": "P=l+w+l+w",
+            "en": "P=l+w+l+w"
+          },
+          {
+            "ru": "P=2(7+5)",
+            "kk": "P=2(7+5)",
+            "en": "P=2(7+5)"
+          },
+          {
+            "ru": "P=24",
+            "kk": "P=24",
+            "en": "P=24"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: P=24",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: P=24",
+          "en": "Check the result against the original formula and units: P=24"
+        },
+        "trap": {
+          "ru": "Произведение сторон даёт площадь.",
+          "kk": "Қабырғалардың көбейтіндісі ауданды береді.",
+          "en": "Multiplying sides gives area."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Стороны прямоугольника 8 и 3. Найди периметр.",
+            "kk": "Қабырғалары 8 және 3 тіктөртбұрыштың периметрін тап.",
+            "en": "Find the perimeter of a rectangle with sides 8 and 3."
+          },
+          "answer": "22",
+          "solution": {
+            "ru": "2(8+3)=22",
+            "kk": "2(8+3)=22",
+            "en": "2(8+3)=22"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-05",
@@ -174,7 +454,66 @@
         "ru": "Площадь круга радиусом 5 равна kπ. Найдите k.",
         "kk": "Радиусы 5 дөңгелектің ауданы kπ. k мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь круга пропорциональна квадрату радиуса.",
+          "kk": "Дөңгелек ауданы радиус квадратына пропорционал.",
+          "en": "Circle area scales with the square of the radius."
+        },
+        "hint": {
+          "ru": "Найди множитель перед π.",
+          "kk": "π алдындағы көбейткішті тап.",
+          "en": "Find the multiplier of π."
+        },
+        "steps": [
+          {
+            "ru": "A=πr²",
+            "kk": "A=πr²",
+            "en": "A=πr²"
+          },
+          {
+            "ru": "A=π×5²",
+            "kk": "A=π×5²",
+            "en": "A=π×5²"
+          },
+          {
+            "ru": "A=25π; k=25",
+            "kk": "A=25π; k=25",
+            "en": "A=25π; k=25"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: A=25π; k=25",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: A=25π; k=25",
+          "en": "Check the result against the original formula and units: A=25π; k=25"
+        },
+        "trap": {
+          "ru": "Не используй формулу длины окружности.",
+          "kk": "Шеңбер ұзындығының формуласын қолданба.",
+          "en": "Do not use circumference."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус 7, площадь kπ. Найди k.",
+            "kk": "Радиус 7, аудан kπ. k мәнін тап.",
+            "en": "Radius 7, area kπ. Find k."
+          },
+          "answer": "49",
+          "solution": {
+            "ru": "7²=49",
+            "kk": "7²=49",
+            "en": "7²=49"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-06",
@@ -197,7 +536,66 @@
         "ru": "Размеры прямоугольного параллелепипеда 3×4×10. Найдите объём.",
         "kk": "Тікбұрышты параллелепипедтің өлшемдері 3×4×10. Көлемін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём призмы — площадь основания, умноженная на высоту.",
+          "kk": "Призманың көлемі табан ауданы мен биіктіктің көбейтіндісі.",
+          "en": "Prism volume is base area times height."
+        },
+        "hint": {
+          "ru": "Сначала вычисли площадь основания.",
+          "kk": "Алдымен табан ауданын есепте.",
+          "en": "First calculate the base area."
+        },
+        "steps": [
+          {
+            "ru": "B=3×4=12",
+            "kk": "B=3×4=12",
+            "en": "B=3×4=12"
+          },
+          {
+            "ru": "V=B×10",
+            "kk": "V=B×10",
+            "en": "V=B×10"
+          },
+          {
+            "ru": "V=120",
+            "kk": "V=120",
+            "en": "V=120"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: V=120",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: V=120",
+          "en": "Check the result against the original formula and units: V=120"
+        },
+        "trap": {
+          "ru": "Не складывай три измерения.",
+          "kk": "Үш өлшемді қоспа.",
+          "en": "Do not add the three dimensions."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Призма 2×5×9. Найди объём.",
+            "kk": "2×5×9 призманың көлемін тап.",
+            "en": "Find the volume of a 2×5×9 prism."
+          },
+          "answer": "90",
+          "solution": {
+            "ru": "2×5×9=90",
+            "kk": "2×5×9=90",
+            "en": "2×5×9=90"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-07",
@@ -220,7 +618,66 @@
         "ru": "Цилиндр с r=3 и h=8 имеет объём kπ. Найдите k.",
         "kk": "r=3 және h=8 цилиндрінің көлемі kπ. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Цилиндр состоит из одинаковых круговых сечений.",
+          "kk": "Цилиндр бірдей дөңгелек қималардан тұрады.",
+          "en": "A cylinder has identical circular cross-sections."
+        },
+        "hint": {
+          "ru": "Вычисли площадь круга и умножь на высоту.",
+          "kk": "Дөңгелек ауданын биіктікке көбейт.",
+          "en": "Multiply circle area by height."
+        },
+        "steps": [
+          {
+            "ru": "B=π×3²=9π",
+            "kk": "B=π×3²=9π",
+            "en": "B=π×3²=9π"
+          },
+          {
+            "ru": "V=9π×8",
+            "kk": "V=9π×8",
+            "en": "V=9π×8"
+          },
+          {
+            "ru": "V=72π; k=72",
+            "kk": "V=72π; k=72",
+            "en": "V=72π; k=72"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: V=72π; k=72",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: V=72π; k=72",
+          "en": "Check the result against the original formula and units: V=72π; k=72"
+        },
+        "trap": {
+          "ru": "Радиус надо возвести в квадрат.",
+          "kk": "Радиусты квадраттау керек.",
+          "en": "Square the radius."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Цилиндр r=4, h=5, V=kπ. Найди k.",
+            "kk": "Цилиндр r=4, h=5, V=kπ. k мәнін тап.",
+            "en": "Cylinder r=4, h=5, V=kπ. Find k."
+          },
+          "answer": "80",
+          "solution": {
+            "ru": "4²×5=80",
+            "kk": "4²×5=80",
+            "en": "4²×5=80"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-08",
@@ -272,7 +729,88 @@
           "kk": "Пайыздар"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У призмы и цилиндра площадь параллельных основанию сечений постоянна.",
+          "kk": "Призма мен цилиндрдің табанға параллель қималарының ауданы тұрақты.",
+          "en": "Prisms and cylinders have constant cross-sectional area parallel to the base."
+        },
+        "hint": {
+          "ru": "Ищи тело с одинаковыми слоями.",
+          "kk": "Қабаттары бірдей денені ізде.",
+          "en": "Look for a solid with identical layers."
+        },
+        "steps": [
+          {
+            "ru": "B",
+            "kk": "B",
+            "en": "B"
+          },
+          {
+            "ru": "h",
+            "kk": "h",
+            "en": "h"
+          },
+          {
+            "ru": "V=Bh",
+            "kk": "V=Bh",
+            "en": "V=Bh"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: V=Bh",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: V=Bh",
+          "en": "Check the result against the original formula and units: V=Bh"
+        },
+        "trap": {
+          "ru": "Не применяй эту формулу к любому телу.",
+          "kk": "Бұл формуланы кез келген денеге қолданба.",
+          "en": "Do not apply this formula to every solid."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Площадь основания призмы 11, высота 6. Найди объём.",
+            "kk": "Призманың табан ауданы 11, биіктігі 6. Көлемін тап.",
+            "en": "Prism base area 11, height 6. Find volume."
+          },
+          "answer": "66",
+          "solution": {
+            "ru": "11×6=66",
+            "kk": "11×6=66",
+            "en": "11×6=66"
+          }
+        },
+        "option_rationales": {
+          "prisms/cylinders": {
+            "ru": "Одинаковые сечения дают V=Bh.",
+            "kk": "Бірдей қималар V=Bh формуласын береді.",
+            "en": "Constant sections give V=Bh."
+          },
+          "lines": {
+            "ru": "Прямая не имеет такого объёма.",
+            "kk": "Түзудің мұндай көлемі жоқ.",
+            "en": "A line has no such volume."
+          },
+          "angles": {
+            "ru": "Угол не является телом.",
+            "kk": "Бұрыш кеңістік денесі емес.",
+            "en": "An angle is not a solid."
+          },
+          "percentages": {
+            "ru": "Процент — доля, не объём.",
+            "kk": "Пайыз — үлес, көлем емес.",
+            "en": "A percentage is a proportion, not volume."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-09",
@@ -295,7 +833,66 @@
         "ru": "Диаметр окружности 10. Найдите радиус.",
         "kk": "Шеңбер диаметрі 10. Радиусын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Диаметр проходит через центр и равен двум радиусам.",
+          "kk": "Диаметр центр арқылы өтеді және екі радиусқа тең.",
+          "en": "A diameter passes through the center and equals two radii."
+        },
+        "hint": {
+          "ru": "Раздели диаметр пополам.",
+          "kk": "Диаметрді екіге бөл.",
+          "en": "Halve the diameter."
+        },
+        "steps": [
+          {
+            "ru": "d=2r",
+            "kk": "d=2r",
+            "en": "d=2r"
+          },
+          {
+            "ru": "r=d/2",
+            "kk": "r=d/2",
+            "en": "r=d/2"
+          },
+          {
+            "ru": "r=10/2=5",
+            "kk": "r=10/2=5",
+            "en": "r=10/2=5"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: r=10/2=5",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: r=10/2=5",
+          "en": "Check the result against the original formula and units: r=10/2=5"
+        },
+        "trap": {
+          "ru": "Не принимай диаметр за радиус.",
+          "kk": "Диаметрді радиус деп алма.",
+          "en": "Do not confuse diameter and radius."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Диаметр 18. Найди радиус.",
+            "kk": "Диаметр 18. Радиусты тап.",
+            "en": "Diameter 18. Find radius."
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "18/2=9",
+            "kk": "18/2=9",
+            "en": "18/2=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-10",
@@ -318,7 +915,66 @@
         "ru": "Все линейные размеры тела удвоили. Во сколько раз изменился объём?",
         "kk": "Дененің барлық сызықтық өлшемдері екі еселенді. Көлем неше есе өзгерді?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём подобных тел масштабируется кубом линейного коэффициента.",
+          "kk": "Ұқсас денелердің көлемі сызықтық коэффициенттің кубына сай өзгереді.",
+          "en": "Similar solids scale in volume by the cube of the linear factor."
+        },
+        "hint": {
+          "ru": "Учти все три измерения.",
+          "kk": "Үш өлшемнің бәрін ескер.",
+          "en": "Count all three dimensions."
+        },
+        "steps": [
+          {
+            "ru": "k=2",
+            "kk": "k=2",
+            "en": "k=2"
+          },
+          {
+            "ru": "V₂/V₁=k³",
+            "kk": "V₂/V₁=k³",
+            "en": "V₂/V₁=k³"
+          },
+          {
+            "ru": "2³=8",
+            "kk": "2³=8",
+            "en": "2³=8"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: 2³=8",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: 2³=8",
+          "en": "Check the result against the original formula and units: 2³=8"
+        },
+        "trap": {
+          "ru": "Коэффициент площади здесь не подходит.",
+          "kk": "Аудан коэффициенті мұнда жарамайды.",
+          "en": "Area scaling is not volume scaling."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Все размеры увеличены втрое. Во сколько раз вырос объём?",
+            "kk": "Барлық өлшем үш есе артты. Көлем неше есе артты?",
+            "en": "All dimensions triple. By what factor does volume grow?"
+          },
+          "answer": "27",
+          "solution": {
+            "ru": "3³=27",
+            "kk": "3³=27",
+            "en": "3³=27"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-01",
@@ -370,7 +1026,88 @@
           "kk": "Бұрыштық коэффициент"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Краска покрывает наружные грани, а не внутреннее пространство.",
+          "kk": "Бояу ішкі кеңістікті емес, сыртқы жақтарды жабады.",
+          "en": "Paint covers exterior faces, not interior space."
+        },
+        "hint": {
+          "ru": "Определи, нужна ли площадь или вместимость.",
+          "kk": "Аудан не сыйымдылық қажет екенін анықта.",
+          "en": "Decide whether coverage or capacity is needed."
+        },
+        "steps": [
+          {
+            "ru": "S=ΣA",
+            "kk": "S=ΣA",
+            "en": "S=ΣA"
+          },
+          {
+            "ru": "S=2(lw+lh+wh)",
+            "kk": "S=2(lw+lh+wh)",
+            "en": "S=2(lw+lh+wh)"
+          },
+          {
+            "ru": "S",
+            "kk": "S",
+            "en": "S"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: S",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: S",
+          "en": "Check the result against the original formula and units: S"
+        },
+        "trap": {
+          "ru": "Объём не определяет количество краски.",
+          "kk": "Көлем бояу мөлшерін анықтамайды.",
+          "en": "Volume is not the required coverage."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди площадь поверхности закрытого куба с ребром 3.",
+            "kk": "Қыры 3 жабық текшенің бет ауданын тап.",
+            "en": "Find the surface area of a closed cube of side 3."
+          },
+          "answer": "54",
+          "solution": {
+            "ru": "6×3²=54",
+            "kk": "6×3²=54",
+            "en": "6×3²=54"
+          }
+        },
+        "option_rationales": {
+          "volume": {
+            "ru": "Объём описывает вместимость.",
+            "kk": "Көлем сыйымдылықты сипаттайды.",
+            "en": "Volume describes capacity."
+          },
+          "surface area": {
+            "ru": "Площадь поверхности измеряет покрытие граней.",
+            "kk": "Бет ауданы жақтардың жабылуын өлшейді.",
+            "en": "Surface area measures face coverage."
+          },
+          "perimeter": {
+            "ru": "Периметр измеряет границу плоской фигуры.",
+            "kk": "Периметр жазық фигура шекарасын өлшейді.",
+            "en": "Perimeter measures a planar boundary."
+          },
+          "slope": {
+            "ru": "Наклон описывает изменение координат.",
+            "kk": "Көлбеулік координаталар өзгерісін сипаттайды.",
+            "en": "Slope describes coordinate change."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-02",
@@ -393,7 +1130,66 @@
         "ru": "Основание треугольника 12, перпендикулярная высота 7. Найдите площадь.",
         "kk": "Үшбұрыш табаны 12, перпендикуляр биіктігі 7. Ауданын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Два одинаковых треугольника образуют параллелограмм.",
+          "kk": "Екі бірдей үшбұрыш параллелограмм құрайды.",
+          "en": "Two identical triangles form a parallelogram."
+        },
+        "hint": {
+          "ru": "Возьми половину произведения основания и перпендикулярной высоты.",
+          "kk": "Табан мен перпендикуляр биіктік көбейтіндісінің жартысын ал.",
+          "en": "Take half the base times perpendicular height."
+        },
+        "steps": [
+          {
+            "ru": "A=bh/2",
+            "kk": "A=bh/2",
+            "en": "A=bh/2"
+          },
+          {
+            "ru": "A=12×7/2",
+            "kk": "A=12×7/2",
+            "en": "A=12×7/2"
+          },
+          {
+            "ru": "A=42",
+            "kk": "A=42",
+            "en": "A=42"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: A=42",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: A=42",
+          "en": "Check the result against the original formula and units: A=42"
+        },
+        "trap": {
+          "ru": "Не забудь деление на два.",
+          "kk": "Екіге бөлуді ұмытпа.",
+          "en": "Do not forget the factor one-half."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Основание 10, высота 9. Найди площадь треугольника.",
+            "kk": "Табаны 10, биіктігі 9 үшбұрыштың ауданын тап.",
+            "en": "Triangle base 10, height 9. Find area."
+          },
+          "answer": "45",
+          "solution": {
+            "ru": "10×9/2=45",
+            "kk": "10×9/2=45",
+            "en": "10×9/2=45"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-03",
@@ -416,7 +1212,66 @@
         "ru": "Закрытый цилиндр с r=2, h=5 имеет площадь поверхности kπ. Найдите k.",
         "kk": "r=2, h=5 жабық цилиндрінің бет ауданы kπ. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Поверхность закрытого цилиндра включает два круга и боковую развёртку.",
+          "kk": "Жабық цилиндрдің беті екі дөңгелек пен бүйір жазбасынан тұрады.",
+          "en": "A closed cylinder has two disks and a lateral net."
+        },
+        "hint": {
+          "ru": "Разверни боковую поверхность в прямоугольник.",
+          "kk": "Бүйір бетті тіктөртбұрыш түрінде жаз.",
+          "en": "Unroll the lateral surface into a rectangle."
+        },
+        "steps": [
+          {
+            "ru": "2πr²=8π",
+            "kk": "2πr²=8π",
+            "en": "2πr²=8π"
+          },
+          {
+            "ru": "2πrh=20π",
+            "kk": "2πrh=20π",
+            "en": "2πrh=20π"
+          },
+          {
+            "ru": "S=28π; k=28",
+            "kk": "S=28π; k=28",
+            "en": "S=28π; k=28"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: S=28π; k=28",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: S=28π; k=28",
+          "en": "Check the result against the original formula and units: S=28π; k=28"
+        },
+        "trap": {
+          "ru": "Не пропускай одно из оснований.",
+          "kk": "Табандардың бірін қалдырма.",
+          "en": "Do not omit a base."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Закрытый цилиндр r=3,h=4, S=kπ. Найди k.",
+            "kk": "Жабық цилиндр r=3,h=4, S=kπ. k мәнін тап.",
+            "en": "Closed cylinder r=3,h=4, S=kπ. Find k."
+          },
+          "answer": "42",
+          "solution": {
+            "ru": "2×9+2×3×4=42",
+            "kk": "2×9+2×3×4=42",
+            "en": "2×9+2×3×4=42"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-04",
@@ -439,7 +1294,66 @@
         "ru": "Площадь основания призмы 18, высота 7. Найдите объём.",
         "kk": "Призманың табан ауданы 18, биіктігі 7. Көлемін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У призмы объём равен площади основания, умноженной на перпендикулярную высоту.",
+          "kk": "Призма көлемі табан ауданы мен перпендикуляр биіктіктің көбейтіндісіне тең.",
+          "en": "Prism volume equals base area times perpendicular height."
+        },
+        "hint": {
+          "ru": "Площадь основания уже дана.",
+          "kk": "Табан ауданы берілген.",
+          "en": "The base area is already given."
+        },
+        "steps": [
+          {
+            "ru": "B=18",
+            "kk": "B=18",
+            "en": "B=18"
+          },
+          {
+            "ru": "V=Bh",
+            "kk": "V=Bh",
+            "en": "V=Bh"
+          },
+          {
+            "ru": "V=18×7=126",
+            "kk": "V=18×7=126",
+            "en": "V=18×7=126"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: V=18×7=126",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: V=18×7=126",
+          "en": "Check the result against the original formula and units: V=18×7=126"
+        },
+        "trap": {
+          "ru": "Не возводи готовую площадь в квадрат.",
+          "kk": "Дайын ауданды квадраттама.",
+          "en": "Do not square the given area."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Площадь основания 15, высота 8. Найди объём призмы.",
+            "kk": "Табан ауданы 15, биіктігі 8. Призма көлемін тап.",
+            "en": "Prism base area 15, height 8. Find volume."
+          },
+          "answer": "120",
+          "solution": {
+            "ru": "15×8=120",
+            "kk": "15×8=120",
+            "en": "15×8=120"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-05",
@@ -462,7 +1376,66 @@
         "ru": "Коэффициент линейного подобия 1,5. Найдите коэффициент изменения площади.",
         "kk": "Сызықтық ұқсастық коэффициенті 1,5. Ауданның өзгеру коэффициентін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь подобных фигур меняется в квадрат линейного масштаба.",
+          "kk": "Ұқсас фигуралардың ауданы сызықтық масштабтың квадратына сай өзгереді.",
+          "en": "Area scales by the square of the linear scale factor."
+        },
+        "hint": {
+          "ru": "Масштаб действует в двух измерениях.",
+          "kk": "Масштаб екі өлшемге әсер етеді.",
+          "en": "Scaling acts in two dimensions."
+        },
+        "steps": [
+          {
+            "ru": "k=1.5",
+            "kk": "k=1.5",
+            "en": "k=1.5"
+          },
+          {
+            "ru": "A₂/A₁=k²",
+            "kk": "A₂/A₁=k²",
+            "en": "A₂/A₁=k²"
+          },
+          {
+            "ru": "1.5²=2.25",
+            "kk": "1.5²=2.25",
+            "en": "1.5²=2.25"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: 1.5²=2.25",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: 1.5²=2.25",
+          "en": "Check the result against the original formula and units: 1.5²=2.25"
+        },
+        "trap": {
+          "ru": "Не используй линейный коэффициент напрямую.",
+          "kk": "Сызықтық коэффициентті тікелей қолданба.",
+          "en": "Do not use the linear factor directly."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Линейный масштаб 2.5. Найди коэффициент площади.",
+            "kk": "Сызықтық масштаб 2.5. Аудан коэффициентін тап.",
+            "en": "Linear factor 2.5. Find area factor."
+          },
+          "answer": "6.25",
+          "solution": {
+            "ru": "2.5²=6.25",
+            "kk": "2.5²=6.25",
+            "en": "2.5²=6.25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-06",
@@ -514,7 +1487,88 @@
           "kk": "196"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В формулу площади входит радиус, а не диаметр.",
+          "kk": "Аудан формуласына диаметр емес, радиус кіреді.",
+          "en": "The area formula uses radius, not diameter."
+        },
+        "hint": {
+          "ru": "Раздели диаметр на два до вычисления площади.",
+          "kk": "Ауданды есептемес бұрын диаметрді екіге бөл.",
+          "en": "Halve diameter before computing area."
+        },
+        "steps": [
+          {
+            "ru": "d=14",
+            "kk": "d=14",
+            "en": "d=14"
+          },
+          {
+            "ru": "r=d/2",
+            "kk": "r=d/2",
+            "en": "r=d/2"
+          },
+          {
+            "ru": "r=7",
+            "kk": "r=7",
+            "en": "r=7"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: r=7",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: r=7",
+          "en": "Check the result against the original formula and units: r=7"
+        },
+        "trap": {
+          "ru": "Подстановка диаметра увеличит площадь вчетверо.",
+          "kk": "Диаметрді қою ауданды төрт есе арттырады.",
+          "en": "Using diameter quadruples the area."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Диаметр 12, площадь kπ. Найди k.",
+            "kk": "Диаметр 12, аудан kπ. k мәнін тап.",
+            "en": "Diameter 12, area kπ. Find k."
+          },
+          "answer": "36",
+          "solution": {
+            "ru": "(12/2)²=36",
+            "kk": "(12/2)²=36",
+            "en": "(12/2)²=36"
+          }
+        },
+        "option_rationales": {
+          "7": {
+            "ru": "14/2=7",
+            "kk": "14/2=7",
+            "en": "14/2=7"
+          },
+          "14": {
+            "ru": "14 — диаметр.",
+            "kk": "14 — диаметр.",
+            "en": "14 is the diameter."
+          },
+          "28": {
+            "ru": "28 — удвоенный диаметр.",
+            "kk": "28 — екі еселенген диаметр.",
+            "en": "28 doubles the diameter."
+          },
+          "196": {
+            "ru": "196 — квадрат диаметра.",
+            "kk": "196 — диаметр квадраты.",
+            "en": "196 squares the diameter."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-07",
@@ -537,7 +1591,66 @@
         "ru": "Размеры прямоугольного параллелепипеда 3,4,5. Найдите площадь поверхности.",
         "kk": "Тікбұрышты параллелепипед өлшемдері 3,4,5. Бет ауданын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У прямоугольного параллелепипеда три пары равных граней.",
+          "kk": "Тікбұрышты параллелепипедте үш жұп тең жақ бар.",
+          "en": "A rectangular prism has three pairs of equal faces."
+        },
+        "hint": {
+          "ru": "Найди площадь каждой пары граней.",
+          "kk": "Әр жұп жақтың ауданын тап.",
+          "en": "Find the area of each face pair."
+        },
+        "steps": [
+          {
+            "ru": "3×4=12; 3×5=15; 4×5=20",
+            "kk": "3×4=12; 3×5=15; 4×5=20",
+            "en": "3×4=12; 3×5=15; 4×5=20"
+          },
+          {
+            "ru": "S=2(12+15+20)",
+            "kk": "S=2(12+15+20)",
+            "en": "S=2(12+15+20)"
+          },
+          {
+            "ru": "S=94",
+            "kk": "S=94",
+            "en": "S=94"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: S=94",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: S=94",
+          "en": "Check the result against the original formula and units: S=94"
+        },
+        "trap": {
+          "ru": "Не путай площадь граней с объёмом.",
+          "kk": "Жақтар ауданын көлеммен шатастырма.",
+          "en": "Do not confuse face area and volume."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Закрытая коробка 2×3×6. Найди площадь поверхности.",
+            "kk": "Жабық 2×3×6 қораптың бет ауданын тап.",
+            "en": "Closed box 2×3×6. Find surface area."
+          },
+          "answer": "72",
+          "solution": {
+            "ru": "2(6+12+18)=72",
+            "kk": "2(6+12+18)=72",
+            "en": "2(6+12+18)=72"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-08",
@@ -560,7 +1673,66 @@
         "ru": "Коробка без крышки имеет основание 4×3 и высоту 2. Найдите площадь поверхности без крышки.",
         "kk": "Қақпақсыз қораптың табаны 4×3, биіктігі 2. Қақпақсыз бет ауданын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Открытая коробка имеет дно и четыре боковые грани.",
+          "kk": "Ашық қораптың түбі мен төрт бүйір жағы бар.",
+          "en": "An open-top box has a bottom and four side faces."
+        },
+        "hint": {
+          "ru": "Не включай верхнюю грань.",
+          "kk": "Жоғарғы жақты қоспа.",
+          "en": "Exclude the top face."
+        },
+        "steps": [
+          {
+            "ru": "B=4×3=12",
+            "kk": "B=4×3=12",
+            "en": "B=4×3=12"
+          },
+          {
+            "ru": "Sside=2×4×2+2×3×2=28",
+            "kk": "Sside=2×4×2+2×3×2=28",
+            "en": "Sside=2×4×2+2×3×2=28"
+          },
+          {
+            "ru": "S=12+28=40",
+            "kk": "S=12+28=40",
+            "en": "S=12+28=40"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: S=12+28=40",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: S=12+28=40",
+          "en": "Check the result against the original formula and units: S=12+28=40"
+        },
+        "trap": {
+          "ru": "Формула закрытой коробки добавит лишнее дно.",
+          "kk": "Жабық қорап формуласы артық жоғарғы жақты қосады.",
+          "en": "The closed-box formula adds an unwanted top."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Открытая сверху коробка 5×4×3. Найди площадь поверхности.",
+            "kk": "Үсті ашық 5×4×3 қораптың бет ауданын тап.",
+            "en": "Open-top box 5×4×3. Find surface area."
+          },
+          "answer": "74",
+          "solution": {
+            "ru": "5×4+2×5×3+2×4×3=74",
+            "kk": "5×4+2×5×3+2×4×3=74",
+            "en": "5×4+2×5×3+2×4×3=74"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-09",
@@ -583,7 +1755,66 @@
         "ru": "Отношение объёмов подобных тел 64:1. Найдите соответствующий линейный коэффициент.",
         "kk": "Ұқсас денелердің көлемдері 64:1 қатынасында. Сәйкес сызықтық коэффициентті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейный масштаб — кубический корень из отношения объёмов.",
+          "kk": "Сызықтық масштаб көлемдер қатынасының куб түбіріне тең.",
+          "en": "Linear scale is the cube root of the volume ratio."
+        },
+        "hint": {
+          "ru": "Найди число, куб которого равен 64.",
+          "kk": "Кубы 64 болатын санды тап.",
+          "en": "Find the number whose cube is 64."
+        },
+        "steps": [
+          {
+            "ru": "k³=64",
+            "kk": "k³=64",
+            "en": "k³=64"
+          },
+          {
+            "ru": "k=∛64",
+            "kk": "k=∛64",
+            "en": "k=∛64"
+          },
+          {
+            "ru": "k=4",
+            "kk": "k=4",
+            "en": "k=4"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: k=4",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: k=4",
+          "en": "Check the result against the original formula and units: k=4"
+        },
+        "trap": {
+          "ru": "Квадратный корень относится к площадям.",
+          "kk": "Квадрат түбір аудандарға қатысты.",
+          "en": "Square roots apply to area ratios."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Отношение объёмов подобных тел 125:1. Найди линейный масштаб.",
+            "kk": "Ұқсас денелер көлемдерінің қатынасы 125:1. Сызықтық масштабты тап.",
+            "en": "Similar solids have volume ratio 125:1. Find linear factor."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "∛125=5",
+            "kk": "∛125=5",
+            "en": "∛125=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-10",
@@ -606,7 +1837,66 @@
         "ru": "Объём цилиндра не изменяется. Радиус увеличили с r до 2r, прежняя высота 12. Найдите новую высоту.",
         "kk": "Цилиндр көлемі өзгермейді. Радиус r-ден 2r-ге артты, бастапқы биіктік 12. Жаңа биіктікті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном объёме цилиндра высота обратно пропорциональна квадрату радиуса.",
+          "kk": "Цилиндр көлемі тұрақты болса, биіктік радиус квадратына кері пропорционал.",
+          "en": "At fixed cylinder volume, height is inversely proportional to radius squared."
+        },
+        "hint": {
+          "ru": "При удвоении радиуса площадь основания меняется в квадрат масштаба.",
+          "kk": "Радиус екі есе артса, табан ауданы масштаб квадратына сай өзгереді.",
+          "en": "Doubling radius scales base area by the square of the factor."
+        },
+        "steps": [
+          {
+            "ru": "πr²×12=π(2r)²h",
+            "kk": "πr²×12=π(2r)²h",
+            "en": "πr²×12=π(2r)²h"
+          },
+          {
+            "ru": "12=4h",
+            "kk": "12=4h",
+            "en": "12=4h"
+          },
+          {
+            "ru": "h=3",
+            "kk": "h=3",
+            "en": "h=3"
+          }
+        ],
+        "check": {
+          "ru": "Проверь результат по исходной формуле и единицам: h=3",
+          "kk": "Нәтижені бастапқы формула және өлшем бірліктері бойынша тексер: h=3",
+          "en": "Check the result against the original formula and units: h=3"
+        },
+        "trap": {
+          "ru": "Высоту надо делить на четыре, не на два.",
+          "kk": "Биіктікті екіге емес, төртке бөлу керек.",
+          "en": "Divide height by four, not two."
+        },
+        "alternative": {
+          "ru": "Нарисуй фигуру и подпиши известные размеры и единицы; проверь размерность результата.",
+          "kk": "Фигураны салып, белгілі өлшемдер мен бірліктерді белгіле; нәтиженің өлшем бірлігін тексер.",
+          "en": "Sketch the figure, label known dimensions and units, and check the result's dimension."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус утроен, исходная высота 18, объём неизменен. Найди новую высоту.",
+            "kk": "Радиус үш есе артты, бастапқы биіктік 18, көлем тұрақты. Жаңа биіктікті тап.",
+            "en": "Radius triples, original height 18, volume unchanged. Find new height."
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "18/3²=2",
+            "kk": "18/3²=2",
+            "en": "18/3²=2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-GEO-circles-1-01",
