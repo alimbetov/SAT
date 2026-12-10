@@ -24,7 +24,66 @@
         "ru": "Найдите |−8|.",
         "kk": "|−8| мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Модуль числа — расстояние до нуля, а |x−a| — расстояние между x и a. Расстояние неотрицательно.",
+          "kk": "Санның модулі — нөлге дейінгі қашықтық, ал |x−a| — x пен a арасындағы қашықтық. Қашықтық теріс емес.",
+          "en": "Absolute value is distance from zero; |x−a| is distance between x and a. Distance is nonnegative."
+        },
+        "hint": {
+          "ru": "Отметь нужные точки на числовой прямой и посчитай расстояние.",
+          "kk": "Сан түзуінде қажетті нүктелерді белгілеп, қашықтықты есепте.",
+          "en": "Mark the relevant points on a number line and count the distance."
+        },
+        "steps": [
+          {
+            "ru": "−8<0",
+            "kk": "−8<0",
+            "en": "−8<0"
+          },
+          {
+            "ru": "|−8|=−(−8)",
+            "kk": "|−8|=−(−8)",
+            "en": "|−8|=−(−8)"
+          },
+          {
+            "ru": "|−8|=8",
+            "kk": "|−8|=8",
+            "en": "|−8|=8"
+          }
+        ],
+        "check": {
+          "ru": "8≥0; |8|=|−8|",
+          "kk": "8≥0; |8|=|−8|",
+          "en": "8≥0; |8|=|−8|"
+        },
+        "trap": {
+          "ru": "Модуль не означает смену знака каждого числа: положительное число остаётся положительным.",
+          "kk": "Модуль әр санның таңбасын ауыстырмайды: оң сан оң күйінде қалады.",
+          "en": "Absolute value does not reverse every sign: a positive number stays positive."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли |−13|+|4|.",
+            "kk": "|−13|+|4| мәнін есепте.",
+            "en": "Calculate |−13|+|4|."
+          },
+          "answer": "17",
+          "solution": {
+            "ru": "13+4=17",
+            "kk": "13+4=17",
+            "en": "13+4=17"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-02",
@@ -76,7 +135,88 @@
           "kk": "x"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Модуль числа — расстояние до нуля, а |x−a| — расстояние между x и a. Расстояние неотрицательно.",
+          "kk": "Санның модулі — нөлге дейінгі қашықтық, ал |x−a| — x пен a арасындағы қашықтық. Қашықтық теріс емес.",
+          "en": "Absolute value is distance from zero; |x−a| is distance between x and a. Distance is nonnegative."
+        },
+        "hint": {
+          "ru": "Отметь нужные точки на числовой прямой и посчитай расстояние.",
+          "kk": "Сан түзуінде қажетті нүктелерді белгілеп, қашықтықты есепте.",
+          "en": "Mark the relevant points on a number line and count the distance."
+        },
+        "steps": [
+          {
+            "ru": "Расстояние между двумя точками равно модулю их разности.",
+            "kk": "Екі нүктенің арақашықтығы айырмасының модуліне тең.",
+            "en": "Distance between two points equals the absolute value of their difference."
+          },
+          {
+            "ru": "|x−3|",
+            "kk": "|x−3|",
+            "en": "|x−3|"
+          },
+          {
+            "ru": "a=3",
+            "kk": "a=3",
+            "en": "a=3"
+          }
+        ],
+        "check": {
+          "ru": "|3−3|=0",
+          "kk": "|3−3|=0",
+          "en": "|3−3|=0"
+        },
+        "trap": {
+          "ru": "Модуль не означает смену знака каждого числа: положительное число остаётся положительным.",
+          "kk": "Модуль әр санның таңбасын ауыстырмайды: оң сан оң күйінде қалады.",
+          "en": "Absolute value does not reverse every sign: a positive number stays positive."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "От какой точки измеряется расстояние |x+7|? Введи её координату.",
+            "kk": "|x+7| қашықтығы қай нүктеден өлшенеді? Координатасын енгіз.",
+            "en": "From which point is |x+7| measured? Enter its coordinate."
+          },
+          "answer": "-7",
+          "solution": {
+            "ru": "|x+7|=|x−(−7)|",
+            "kk": "|x+7|=|x−(−7)|",
+            "en": "|x+7|=|x−(−7)|"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "|x−0|=|x|",
+            "kk": "|x−0|=|x|",
+            "en": "|x−0|=|x|"
+          },
+          "3": {
+            "ru": "|3−3|=0",
+            "kk": "|3−3|=0",
+            "en": "|3−3|=0"
+          },
+          "-3": {
+            "ru": "|x−(−3)|=|x+3|",
+            "kk": "|x−(−3)|=|x+3|",
+            "en": "|x−(−3)|=|x+3|"
+          },
+          "x": {
+            "ru": "|x−x|=0",
+            "kk": "|x−x|=0",
+            "en": "|x−x|=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-03",
@@ -99,7 +239,66 @@
         "ru": "Решите |x−3|=5. Введите положительное решение.",
         "kk": "|x−3|=5 теңдеуін шешіңіз. Оң шешімді енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 равенство |u|=d равносильно двум случаям u=d и u=−d. При d=0 остаётся u=0.",
+          "kk": "d>0 болса, |u|=d теңдігі u=d және u=−d екі жағдайына мәндес. d=0 болса, u=0.",
+          "en": "For d>0, |u|=d is equivalent to two branches u=d and u=−d. For d=0 only u=0 remains."
+        },
+        "hint": {
+          "ru": "Запиши оба случая для выражения внутри модуля, затем реши каждый.",
+          "kk": "Модуль ішіндегі өрнектің екі жағдайын жазып, әрқайсын шеш.",
+          "en": "Write both cases for the expression inside the bars, then solve each."
+        },
+        "steps": [
+          {
+            "ru": "x−3=5 ⇒ x=8",
+            "kk": "x−3=5 ⇒ x=8",
+            "en": "x−3=5 ⇒ x=8"
+          },
+          {
+            "ru": "x−3=−5 ⇒ x=−2",
+            "kk": "x−3=−5 ⇒ x=−2",
+            "en": "x−3=−5 ⇒ x=−2"
+          },
+          {
+            "ru": "8>0; −2<0",
+            "kk": "8>0; −2<0",
+            "en": "8>0; −2<0"
+          }
+        ],
+        "check": {
+          "ru": "|8−3|=5; |−2−3|=5",
+          "kk": "|8−3|=5; |−2−3|=5",
+          "en": "|8−3|=5; |−2−3|=5"
+        },
+        "trap": {
+          "ru": "Не пропускай отрицательную ветвь и выбирай корень по требованию задачи.",
+          "kk": "Теріс тармақты ұмытпа және есеп талабына сай түбірді таңда.",
+          "en": "Do not omit the negative branch; select the root requested."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши |x+1|=6. Введи положительный корень.",
+            "kk": "|x+1|=6 теңдеуін шеш. Оң түбірді енгіз.",
+            "en": "Solve |x+1|=6. Enter the positive root."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "x=−1±6 ⇒ x=5,−7",
+            "kk": "x=−1±6 ⇒ x=5,−7",
+            "en": "x=−1±6 ⇒ x=5,−7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-04",
@@ -122,7 +321,66 @@
         "ru": "Решите |2x−5|=9. Введите большее решение.",
         "kk": "|2x−5|=9 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 равенство |u|=d равносильно двум случаям u=d и u=−d. При d=0 остаётся u=0.",
+          "kk": "d>0 болса, |u|=d теңдігі u=d және u=−d екі жағдайына мәндес. d=0 болса, u=0.",
+          "en": "For d>0, |u|=d is equivalent to two branches u=d and u=−d. For d=0 only u=0 remains."
+        },
+        "hint": {
+          "ru": "Запиши оба случая для выражения внутри модуля, затем реши каждый.",
+          "kk": "Модуль ішіндегі өрнектің екі жағдайын жазып, әрқайсын шеш.",
+          "en": "Write both cases for the expression inside the bars, then solve each."
+        },
+        "steps": [
+          {
+            "ru": "2x−5=9 ⇒ x=7",
+            "kk": "2x−5=9 ⇒ x=7",
+            "en": "2x−5=9 ⇒ x=7"
+          },
+          {
+            "ru": "2x−5=−9 ⇒ x=−2",
+            "kk": "2x−5=−9 ⇒ x=−2",
+            "en": "2x−5=−9 ⇒ x=−2"
+          },
+          {
+            "ru": "7>−2",
+            "kk": "7>−2",
+            "en": "7>−2"
+          }
+        ],
+        "check": {
+          "ru": "|14−5|=9; |−4−5|=9",
+          "kk": "|14−5|=9; |−4−5|=9",
+          "en": "|14−5|=9; |−4−5|=9"
+        },
+        "trap": {
+          "ru": "Не пропускай отрицательную ветвь и выбирай корень по требованию задачи.",
+          "kk": "Теріс тармақты ұмытпа және есеп талабына сай түбірді таңда.",
+          "en": "Do not omit the negative branch; select the root requested."
+        },
+        "alternative": {
+          "ru": "Построй V-образный график модуля и сравни его с правой частью.",
+          "kk": "Модульдің V тәрізді графигін салып, оң жақпен салыстыр.",
+          "en": "Plot the V-shaped absolute value graph and compare it with the right side."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши |3x−2|=13. Введи больший корень.",
+            "kk": "|3x−2|=13 теңдеуін шеш. Үлкен түбірді енгіз.",
+            "en": "Solve |3x−2|=13. Enter the larger root."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "3x=15 или −11 ⇒ x=5,−11/3",
+            "kk": "3x=15 немесе −11 ⇒ x=5,−11/3",
+            "en": "3x=15 or −11 ⇒ x=5,−11/3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-05",
@@ -145,7 +403,66 @@
         "ru": "Найдите абсциссу вершины y=|x−4|+2.",
         "kk": "y=|x−4|+2 графигінің төбесінің абсциссасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График y=c|x−h|+k при c≠0 имеет вершину (h,k); знак c определяет направление ветвей.",
+          "kk": "c≠0 кезінде y=c|x−h|+k графигінің төбесі (h,k); c таңбасы тармақтардың бағытын анықтайды.",
+          "en": "For c≠0, y=c|x−h|+k has vertex (h,k); the sign of c determines the opening direction."
+        },
+        "hint": {
+          "ru": "При каком x выражение внутри модуля равно нулю?",
+          "kk": "Қай x кезінде модуль ішіндегі өрнек нөлге тең?",
+          "en": "At what x is the expression inside the absolute value zero?"
+        },
+        "steps": [
+          {
+            "ru": "x−4=0",
+            "kk": "x−4=0",
+            "en": "x−4=0"
+          },
+          {
+            "ru": "x=4",
+            "kk": "x=4",
+            "en": "x=4"
+          },
+          {
+            "ru": "y=|0|+2=2",
+            "kk": "y=|0|+2=2",
+            "en": "y=|0|+2=2"
+          }
+        ],
+        "check": {
+          "ru": "y(3)=3; y(4)=2; y(5)=3",
+          "kk": "y(3)=3; y(4)=2; y(5)=3",
+          "en": "y(3)=3; y(4)=2; y(5)=3"
+        },
+        "trap": {
+          "ru": "Внутренний сдвиг читается с противоположным знаком, внешний — с указанным знаком.",
+          "kk": "Ішкі ығысу қарама-қарсы таңбамен, сыртқы ығысу берілген таңбамен алынады.",
+          "en": "The inner shift uses the opposite sign; the outer shift keeps its sign."
+        },
+        "alternative": {
+          "ru": "Раскрой модуль по определению отдельно там, где внутреннее выражение неотрицательно, и там, где оно отрицательно.",
+          "kk": "Модульді анықтамасы бойынша ішкі өрнек теріс емес және теріс болатын аймақтарда бөлек аш.",
+          "en": "Use the piecewise definition on regions where the inner expression is nonnegative and negative."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди абсциссу вершины y=3|x+6|−1.",
+            "kk": "y=3|x+6|−1 графигінің төбесінің абсциссасын тап.",
+            "en": "Find the x-coordinate of the vertex of y=3|x+6|−1."
+          },
+          "answer": "-6",
+          "solution": {
+            "ru": "x+6=0 ⇒ x=−6",
+            "kk": "x+6=0 ⇒ x=−6",
+            "en": "x+6=0 ⇒ x=−6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-06",
@@ -197,7 +514,88 @@
           "kk": "x<−6 немесе x>6"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 условие |u|<d означает −d<u<d; для ≤ включаются обе границы.",
+          "kk": "d>0 кезінде |u|<d шарты −d<u<d дегенді білдіреді; ≤ болса, екі шекара да кіреді.",
+          "en": "For d>0, |u|<d means −d<u<d; ≤ includes both endpoints."
+        },
+        "hint": {
+          "ru": "Представь все точки внутри заданного расстояния от центра.",
+          "kk": "Орталықтан берілген қашықтық ішінде жатқан барлық нүктені елестет.",
+          "en": "Imagine all points within the specified distance of the center."
+        },
+        "steps": [
+          {
+            "ru": "|x|<6",
+            "kk": "|x|<6",
+            "en": "|x|<6"
+          },
+          {
+            "ru": "x>−6",
+            "kk": "x>−6",
+            "en": "x>−6"
+          },
+          {
+            "ru": "x<6 ⇒ −6<x<6",
+            "kk": "x<6 ⇒ −6<x<6",
+            "en": "x<6 ⇒ −6<x<6"
+          }
+        ],
+        "check": {
+          "ru": "x=0:0<6; x=±6:6≮6",
+          "kk": "x=0:0<6; x=±6:6≮6",
+          "en": "x=0:0<6; x=±6:6≮6"
+        },
+        "trap": {
+          "ru": "Для условия «меньше» нужны оба ограничения одновременно, а не «или».",
+          "kk": "«Кіші» шартында екі шектеу бірге орындалуы керек, «немесе» емес.",
+          "en": "A less-than distance requires both bounds simultaneously, not OR."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько целых x удовлетворяют |x−1|<4?",
+            "kk": "|x−1|<4 шартын неше бүтін x қанағаттандырады?",
+            "en": "How many integer x satisfy |x−1|<4?"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "−3<x<5 ⇒ −2,−1,0,1,2,3,4",
+            "kk": "−3<x<5 ⇒ −2,−1,0,1,2,3,4",
+            "en": "−3<x<5 ⇒ −2,−1,0,1,2,3,4"
+          }
+        },
+        "option_rationales": {
+          "x<6": {
+            "ru": "x=−7: |−7|=7",
+            "kk": "x=−7: |−7|=7",
+            "en": "x=−7: |−7|=7"
+          },
+          "x>-6": {
+            "ru": "x=7: |7|=7",
+            "kk": "x=7: |7|=7",
+            "en": "x=7: |7|=7"
+          },
+          "-6<x<6": {
+            "ru": "−6<x<6",
+            "kk": "−6<x<6",
+            "en": "−6<x<6"
+          },
+          "x<-6 or x>6": {
+            "ru": "x=0:0<6",
+            "kk": "x=0:0<6",
+            "en": "x=0:0<6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-07",
@@ -249,7 +647,88 @@
           "kk": "x<4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 условие |u|>d означает u<−d или u>d: две внешние области.",
+          "kk": "d>0 кезінде |u|>d шарты u<−d немесе u>d деген екі сыртқы аймақты білдіреді.",
+          "en": "For d>0, |u|>d means u<−d or u>d: two exterior regions."
+        },
+        "hint": {
+          "ru": "Какие точки находятся дальше d от центра с каждой стороны?",
+          "kk": "Екі жақта да орталықтан d-дан алыс қандай нүктелер бар?",
+          "en": "Which points lie farther than d from the center on either side?"
+        },
+        "steps": [
+          {
+            "ru": "|x|>4",
+            "kk": "|x|>4",
+            "en": "|x|>4"
+          },
+          {
+            "ru": "x<−4",
+            "kk": "x<−4",
+            "en": "x<−4"
+          },
+          {
+            "ru": "x>4 ⇒ (−∞,−4)∪(4,∞)",
+            "kk": "x>4 ⇒ (−∞,−4)∪(4,∞)",
+            "en": "x>4 ⇒ (−∞,−4)∪(4,∞)"
+          }
+        ],
+        "check": {
+          "ru": "x=−5,5: |x|=5>4; x=4:4≯4",
+          "kk": "x=−5,5: |x|=5>4; x=4:4≯4",
+          "en": "x=−5,5: |x|=5>4; x=4:4≯4"
+        },
+        "trap": {
+          "ru": "Не объединяй две внешние области в один внутренний интервал.",
+          "kk": "Екі сыртқы аймақты бір ішкі аралыққа біріктірме.",
+          "en": "Do not turn the exterior regions into one interior interval."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Удовлетворяет ли x=−6 условию |x+1|>4? Введи 1 (да) или 0 (нет).",
+            "kk": "x=−6 мәні |x+1|>4 шартын қанағаттандыра ма? 1 (иә) немесе 0 (жоқ) енгіз.",
+            "en": "Does x=−6 satisfy |x+1|>4? Enter 1 (yes) or 0 (no)."
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "|−6+1|=5>4",
+            "kk": "|−6+1|=5>4",
+            "en": "|−6+1|=5>4"
+          }
+        },
+        "option_rationales": {
+          "-4<x<4": {
+            "ru": "x=0:0≯4",
+            "kk": "x=0:0≯4",
+            "en": "x=0:0≯4"
+          },
+          "x<-4 or x>4": {
+            "ru": "|−5|=|5|=5>4",
+            "kk": "|−5|=|5|=5>4",
+            "en": "|−5|=|5|=5>4"
+          },
+          "x>4": {
+            "ru": "x=−5:5>4",
+            "kk": "x=−5:5>4",
+            "en": "x=−5:5>4"
+          },
+          "x<4": {
+            "ru": "x=0:0≯4",
+            "kk": "x=0:0≯4",
+            "en": "x=0:0≯4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-08",
@@ -301,7 +780,88 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для любого действительного u верно |u|≥0. Отрицательная правая часть исключает решения.",
+          "kk": "Кез келген нақты u үшін |u|≥0. Теріс оң жақ шешімнің жоқтығын білдіреді.",
+          "en": "For every real u, |u|≥0. A negative right-hand side rules out solutions."
+        },
+        "hint": {
+          "ru": "Проверь знак правой части до раскрытия модуля.",
+          "kk": "Модульді ашпас бұрын оң жақтың таңбасын тексер.",
+          "en": "Check the sign of the right side before splitting into cases."
+        },
+        "steps": [
+          {
+            "ru": "|x+2|≥0",
+            "kk": "|x+2|≥0",
+            "en": "|x+2|≥0"
+          },
+          {
+            "ru": "−3<0",
+            "kk": "−3<0",
+            "en": "−3<0"
+          },
+          {
+            "ru": "|x+2|=−3: ∅",
+            "kk": "|x+2|=−3: ∅",
+            "en": "|x+2|=−3: ∅"
+          }
+        ],
+        "check": {
+          "ru": "|−2+2|=0>−3",
+          "kk": "|−2+2|=0>−3",
+          "en": "|−2+2|=0>−3"
+        },
+        "trap": {
+          "ru": "Правило двух ветвей применимо только при положительной правой части.",
+          "kk": "Екі тармақ ережесі тек оң оң жақ үшін қолданылады.",
+          "en": "The two-branch rule applies only to a positive right side."
+        },
+        "alternative": {
+          "ru": "Построй V-образный график модуля и сравни его с правой частью.",
+          "kk": "Модульдің V тәрізді графигін салып, оң жақпен салыстыр.",
+          "en": "Plot the V-shaped absolute value graph and compare it with the right side."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько действительных решений у |4x−1|=−2?",
+            "kk": "|4x−1|=−2 теңдеуінің неше нақты шешімі бар?",
+            "en": "How many real solutions does |4x−1|=−2 have?"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "|4x−1|≥0>−2",
+            "kk": "|4x−1|≥0>−2",
+            "en": "|4x−1|≥0>−2"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "Отрицательное расстояние невозможно.",
+            "kk": "Теріс қашықтық мүмкін емес.",
+            "en": "Negative distance is impossible."
+          },
+          "1": {
+            "ru": "0>−3",
+            "kk": "0>−3",
+            "en": "0>−3"
+          },
+          "2": {
+            "ru": "|x+2|≥0",
+            "kk": "|x+2|≥0",
+            "en": "|x+2|≥0"
+          },
+          "infinitely many": {
+            "ru": "−3<0",
+            "kk": "−3<0",
+            "en": "−3<0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-09",
@@ -324,7 +884,66 @@
         "ru": "|x−2|=7. Найдите сумму двух решений.",
         "kk": "|x−2|=7. Екі шешімнің қосындысын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Корни |x−a|=d при d>0 симметричны относительно a. Их среднее равно a.",
+          "kk": "d>0 кезінде |x−a|=d түбірлері a-ға қатысты симметриялы. Олардың орташа мәні a.",
+          "en": "For d>0, the roots of |x−a|=d are symmetric about a. Their mean is a."
+        },
+        "hint": {
+          "ru": "Найди середину между двумя симметричными точками.",
+          "kk": "Екі симметриялы нүктенің ортасын тап.",
+          "en": "Find the midpoint between the two symmetric points."
+        },
+        "steps": [
+          {
+            "ru": "x=2+7=9",
+            "kk": "x=2+7=9",
+            "en": "x=2+7=9"
+          },
+          {
+            "ru": "x=2−7=−5",
+            "kk": "x=2−7=−5",
+            "en": "x=2−7=−5"
+          },
+          {
+            "ru": "9+(−5)=4",
+            "kk": "9+(−5)=4",
+            "en": "9+(−5)=4"
+          }
+        ],
+        "check": {
+          "ru": "|9−2|=|−5−2|=7",
+          "kk": "|9−2|=|−5−2|=7",
+          "en": "|9−2|=|−5−2|=7"
+        },
+        "trap": {
+          "ru": "Расстояние между корнями равно 2d, а не d.",
+          "kk": "Түбірлер арасындағы қашықтық d емес, 2d.",
+          "en": "The distance between roots is 2d, not d."
+        },
+        "alternative": {
+          "ru": "x₁+x₂=(2+7)+(2−7)=2·2=4",
+          "kk": "x₁+x₂=(2+7)+(2−7)=2·2=4",
+          "en": "x₁+x₂=(2+7)+(2−7)=2·2=4"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди сумму корней |x+4|=9.",
+            "kk": "|x+4|=9 теңдеуінің түбірлерінің қосындысын тап.",
+            "en": "Find the sum of the roots of |x+4|=9."
+          },
+          "answer": "-8",
+          "solution": {
+            "ru": "x=−4±9 ⇒ 5+(−13)=−8",
+            "kk": "x=−4±9 ⇒ 5+(−13)=−8",
+            "en": "x=−4±9 ⇒ 5+(−13)=−8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-10",
@@ -347,7 +966,66 @@
         "ru": "Решите |3x+1|=10. Введите большее решение.",
         "kk": "|3x+1|=10 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 равенство |u|=d равносильно двум случаям u=d и u=−d. При d=0 остаётся u=0.",
+          "kk": "d>0 болса, |u|=d теңдігі u=d және u=−d екі жағдайына мәндес. d=0 болса, u=0.",
+          "en": "For d>0, |u|=d is equivalent to two branches u=d and u=−d. For d=0 only u=0 remains."
+        },
+        "hint": {
+          "ru": "Запиши оба случая для выражения внутри модуля, затем реши каждый.",
+          "kk": "Модуль ішіндегі өрнектің екі жағдайын жазып, әрқайсын шеш.",
+          "en": "Write both cases for the expression inside the bars, then solve each."
+        },
+        "steps": [
+          {
+            "ru": "3x+1=10 ⇒ 3x=9",
+            "kk": "3x+1=10 ⇒ 3x=9",
+            "en": "3x+1=10 ⇒ 3x=9"
+          },
+          {
+            "ru": "3x+1=−10 ⇒ 3x=−11",
+            "kk": "3x+1=−10 ⇒ 3x=−11",
+            "en": "3x+1=−10 ⇒ 3x=−11"
+          },
+          {
+            "ru": "x=3,−11/3 ⇒ 3",
+            "kk": "x=3,−11/3 ⇒ 3",
+            "en": "x=3,−11/3 ⇒ 3"
+          }
+        ],
+        "check": {
+          "ru": "|3·3+1|=10; |3·(−11/3)+1|=10",
+          "kk": "|3·3+1|=10; |3·(−11/3)+1|=10",
+          "en": "|3·3+1|=10; |3·(−11/3)+1|=10"
+        },
+        "trap": {
+          "ru": "Не пропускай отрицательную ветвь и выбирай корень по требованию задачи.",
+          "kk": "Теріс тармақты ұмытпа және есеп талабына сай түбірді таңда.",
+          "en": "Do not omit the negative branch; select the root requested."
+        },
+        "alternative": {
+          "ru": "Построй V-образный график модуля и сравни его с правой частью.",
+          "kk": "Модульдің V тәрізді графигін салып, оң жақпен салыстыр.",
+          "en": "Plot the V-shaped absolute value graph and compare it with the right side."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши |4x+3|=15. Введи больший корень.",
+            "kk": "|4x+3|=15 теңдеуін шеш. Үлкен түбірді енгіз.",
+            "en": "Solve |4x+3|=15. Enter the larger root."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "4x=12 или −18 ⇒ x=3,−9/2",
+            "kk": "4x=12 немесе −18 ⇒ x=3,−9/2",
+            "en": "4x=12 or −18 ⇒ x=3,−9/2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-01",
@@ -399,7 +1077,88 @@
           "kk": "Ықтималдық"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Модуль числа — расстояние до нуля, а |x−a| — расстояние между x и a. Расстояние неотрицательно.",
+          "kk": "Санның модулі — нөлге дейінгі қашықтық, ал |x−a| — x пен a арасындағы қашықтық. Қашықтық теріс емес.",
+          "en": "Absolute value is distance from zero; |x−a| is distance between x and a. Distance is nonnegative."
+        },
+        "hint": {
+          "ru": "Отметь нужные точки на числовой прямой и посчитай расстояние.",
+          "kk": "Сан түзуінде қажетті нүктелерді белгілеп, қашықтықты есепте.",
+          "en": "Mark the relevant points on a number line and count the distance."
+        },
+        "steps": [
+          {
+            "ru": "Выражение внутри модуля — разность координат.",
+            "kk": "Модуль ішіндегі өрнек — координаталар айырмасы.",
+            "en": "The inner expression is a difference of coordinates."
+          },
+          {
+            "ru": "|x−a|=d; d≥0",
+            "kk": "|x−a|=d; d≥0",
+            "en": "|x−a|=d; d≥0"
+          },
+          {
+            "ru": "x=a±d",
+            "kk": "x=a±d",
+            "en": "x=a±d"
+          }
+        ],
+        "check": {
+          "ru": "|a+d−a|=|a−d−a|=d",
+          "kk": "|a+d−a|=|a−d−a|=d",
+          "en": "|a+d−a|=|a−d−a|=d"
+        },
+        "trap": {
+          "ru": "Модуль не означает смену знака каждого числа: положительное число остаётся положительным.",
+          "kk": "Модуль әр санның таңбасын ауыстырмайды: оң сан оң күйінде қалады.",
+          "en": "Absolute value does not reverse every sign: a positive number stays positive."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Расстояние от x до 8 равно 3. Найди меньшую координату x.",
+            "kk": "x-тен 8-ге дейінгі қашықтық 3. x-тің кіші координатасын тап.",
+            "en": "The distance from x to 8 is 3. Find the smaller coordinate x."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "x=8±3 ⇒ x=5,11",
+            "kk": "x=8±3 ⇒ x=5,11",
+            "en": "x=8±3 ⇒ x=5,11"
+          }
+        },
+        "option_rationales": {
+          "slope": {
+            "ru": "Наклон — отношение приращений, здесь разность координат.",
+            "kk": "Бұрыштық коэффициент — өсімдер қатынасы, мұнда координаталар айырмасы.",
+            "en": "Slope is a ratio of changes; here there is a coordinate difference."
+          },
+          "distance": {
+            "ru": "Модуль измеряет расстояние.",
+            "kk": "Модуль қашықтықты өлшейді.",
+            "en": "Absolute value measures distance."
+          },
+          "area": {
+            "ru": "Площадь измеряет двумерную область.",
+            "kk": "Аудан екі өлшемді аймақты өлшейді.",
+            "en": "Area measures a two-dimensional region."
+          },
+          "probability": {
+            "ru": "Вероятность измеряет шанс события.",
+            "kk": "Ықтималдық оқиға мүмкіндігін өлшейді.",
+            "en": "Probability measures chance."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-02",
@@ -422,7 +1181,66 @@
         "ru": "Решите |3x+1|=10. Введите большее решение.",
         "kk": "|3x+1|=10 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 равенство |u|=d равносильно двум случаям u=d и u=−d. При d=0 остаётся u=0.",
+          "kk": "d>0 болса, |u|=d теңдігі u=d және u=−d екі жағдайына мәндес. d=0 болса, u=0.",
+          "en": "For d>0, |u|=d is equivalent to two branches u=d and u=−d. For d=0 only u=0 remains."
+        },
+        "hint": {
+          "ru": "Запиши оба случая для выражения внутри модуля, затем реши каждый.",
+          "kk": "Модуль ішіндегі өрнектің екі жағдайын жазып, әрқайсын шеш.",
+          "en": "Write both cases for the expression inside the bars, then solve each."
+        },
+        "steps": [
+          {
+            "ru": "3x+1=10 ⇒ x=3",
+            "kk": "3x+1=10 ⇒ x=3",
+            "en": "3x+1=10 ⇒ x=3"
+          },
+          {
+            "ru": "3x+1=−10 ⇒ x=−11/3",
+            "kk": "3x+1=−10 ⇒ x=−11/3",
+            "en": "3x+1=−10 ⇒ x=−11/3"
+          },
+          {
+            "ru": "3>−11/3",
+            "kk": "3>−11/3",
+            "en": "3>−11/3"
+          }
+        ],
+        "check": {
+          "ru": "|−11+1|=10; |9+1|=10",
+          "kk": "|−11+1|=10; |9+1|=10",
+          "en": "|−11+1|=10; |9+1|=10"
+        },
+        "trap": {
+          "ru": "Не пропускай отрицательную ветвь и выбирай корень по требованию задачи.",
+          "kk": "Теріс тармақты ұмытпа және есеп талабына сай түбірді таңда.",
+          "en": "Do not omit the negative branch; select the root requested."
+        },
+        "alternative": {
+          "ru": "Возведи обе неотрицательные части в квадрат: (3x+1)²=100; разложи разность квадратов.",
+          "kk": "Екі теріс емес жақты квадратта: (3x+1)²=100; квадраттар айырмасын жікте.",
+          "en": "Square both nonnegative sides: (3x+1)²=100; factor the difference of squares."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши |5x−4|=11. Введи больший корень.",
+            "kk": "|5x−4|=11 теңдеуін шеш. Үлкен түбірді енгіз.",
+            "en": "Solve |5x−4|=11. Enter the larger root."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "5x=15 или −7 ⇒ x=3,−7/5",
+            "kk": "5x=15 немесе −7 ⇒ x=3,−7/5",
+            "en": "5x=15 or −7 ⇒ x=3,−7/5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-03",
@@ -445,7 +1263,66 @@
         "ru": "Решите |2x−4|≤6. Введите наибольшее допустимое x.",
         "kk": "|2x−4|≤6 теңсіздігін шешіңіз. Ең үлкен жарамды x-ті енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 условие |u|<d означает −d<u<d; для ≤ включаются обе границы.",
+          "kk": "d>0 кезінде |u|<d шарты −d<u<d дегенді білдіреді; ≤ болса, екі шекара да кіреді.",
+          "en": "For d>0, |u|<d means −d<u<d; ≤ includes both endpoints."
+        },
+        "hint": {
+          "ru": "Представь все точки внутри заданного расстояния от центра.",
+          "kk": "Орталықтан берілген қашықтық ішінде жатқан барлық нүктені елестет.",
+          "en": "Imagine all points within the specified distance of the center."
+        },
+        "steps": [
+          {
+            "ru": "|2x−4|≤6",
+            "kk": "|2x−4|≤6",
+            "en": "|2x−4|≤6"
+          },
+          {
+            "ru": "−6≤2x−4≤6",
+            "kk": "−6≤2x−4≤6",
+            "en": "−6≤2x−4≤6"
+          },
+          {
+            "ru": "−1≤x≤5",
+            "kk": "−1≤x≤5",
+            "en": "−1≤x≤5"
+          }
+        ],
+        "check": {
+          "ru": "|2·5−4|=6; |2·6−4|=8>6",
+          "kk": "|2·5−4|=6; |2·6−4|=8>6",
+          "en": "|2·5−4|=6; |2·6−4|=8>6"
+        },
+        "trap": {
+          "ru": "Для условия «меньше» нужны оба ограничения одновременно, а не «или».",
+          "kk": "«Кіші» шартында екі шектеу бірге орындалуы керек, «немесе» емес.",
+          "en": "A less-than distance requires both bounds simultaneously, not OR."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди наибольшее действительное x при |3x−6|≤12.",
+            "kk": "|3x−6|≤12 шартындағы ең үлкен нақты x-ті тап.",
+            "en": "Find the greatest real x satisfying |3x−6|≤12."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "−12≤3x−6≤12 ⇒ −2≤x≤6",
+            "kk": "−12≤3x−6≤12 ⇒ −2≤x≤6",
+            "en": "−12≤3x−6≤12 ⇒ −2≤x≤6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-04",
@@ -497,7 +1374,88 @@
           "kk": "x<3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 условие |u|>d означает u<−d или u>d: две внешние области.",
+          "kk": "d>0 кезінде |u|>d шарты u<−d немесе u>d деген екі сыртқы аймақты білдіреді.",
+          "en": "For d>0, |u|>d means u<−d or u>d: two exterior regions."
+        },
+        "hint": {
+          "ru": "Какие точки находятся дальше d от центра с каждой стороны?",
+          "kk": "Екі жақта да орталықтан d-дан алыс қандай нүктелер бар?",
+          "en": "Which points lie farther than d from the center on either side?"
+        },
+        "steps": [
+          {
+            "ru": "x+2<−5",
+            "kk": "x+2<−5",
+            "en": "x+2<−5"
+          },
+          {
+            "ru": "x+2>5",
+            "kk": "x+2>5",
+            "en": "x+2>5"
+          },
+          {
+            "ru": "x<−7 или x>3",
+            "kk": "x<−7 немесе x>3",
+            "en": "x<−7 or x>3"
+          }
+        ],
+        "check": {
+          "ru": "x=−8,4: |x+2|=6; x=3:5≯5",
+          "kk": "x=−8,4: |x+2|=6; x=3:5≯5",
+          "en": "x=−8,4: |x+2|=6; x=3:5≯5"
+        },
+        "trap": {
+          "ru": "Не объединяй две внешние области в один внутренний интервал.",
+          "kk": "Екі сыртқы аймақты бір ішкі аралыққа біріктірме.",
+          "en": "Do not turn the exterior regions into one interior interval."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Удовлетворяет ли x=−9 условию |x+3|>5? Введи 1 (да) или 0 (нет).",
+            "kk": "x=−9 мәні |x+3|>5 шартын қанағаттандыра ма? 1 (иә) немесе 0 (жоқ) енгіз.",
+            "en": "Does x=−9 satisfy |x+3|>5? Enter 1 (yes) or 0 (no)."
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "|−9+3|=6>5",
+            "kk": "|−9+3|=6>5",
+            "en": "|−9+3|=6>5"
+          }
+        },
+        "option_rationales": {
+          "-7<x<3": {
+            "ru": "x=−2:0≯5",
+            "kk": "x=−2:0≯5",
+            "en": "x=−2:0≯5"
+          },
+          "x<-7 or x>3": {
+            "ru": "x<−7 ∪ x>3",
+            "kk": "x<−7 ∪ x>3",
+            "en": "x<−7 ∪ x>3"
+          },
+          "x>7": {
+            "ru": "x=4:6>5",
+            "kk": "x=4:6>5",
+            "en": "x=4:6>5"
+          },
+          "x<3": {
+            "ru": "x=−2:0≯5",
+            "kk": "x=−2:0≯5",
+            "en": "x=−2:0≯5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-05",
@@ -520,7 +1478,66 @@
         "ru": "Найдите максимум y=−2|x+1|+4.",
         "kk": "y=−2|x+1|+4 функциясының максимумын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График y=c|x−h|+k при c≠0 имеет вершину (h,k); знак c определяет направление ветвей.",
+          "kk": "c≠0 кезінде y=c|x−h|+k графигінің төбесі (h,k); c таңбасы тармақтардың бағытын анықтайды.",
+          "en": "For c≠0, y=c|x−h|+k has vertex (h,k); the sign of c determines the opening direction."
+        },
+        "hint": {
+          "ru": "При каком x выражение внутри модуля равно нулю?",
+          "kk": "Қай x кезінде модуль ішіндегі өрнек нөлге тең?",
+          "en": "At what x is the expression inside the absolute value zero?"
+        },
+        "steps": [
+          {
+            "ru": "|x+1|≥0",
+            "kk": "|x+1|≥0",
+            "en": "|x+1|≥0"
+          },
+          {
+            "ru": "−2|x+1|≤0",
+            "kk": "−2|x+1|≤0",
+            "en": "−2|x+1|≤0"
+          },
+          {
+            "ru": "y≤4; x=−1 ⇒ y=4",
+            "kk": "y≤4; x=−1 ⇒ y=4",
+            "en": "y≤4; x=−1 ⇒ y=4"
+          }
+        ],
+        "check": {
+          "ru": "y(−2)=2; y(−1)=4; y(0)=2",
+          "kk": "y(−2)=2; y(−1)=4; y(0)=2",
+          "en": "y(−2)=2; y(−1)=4; y(0)=2"
+        },
+        "trap": {
+          "ru": "Внутренний сдвиг читается с противоположным знаком, внешний — с указанным знаком.",
+          "kk": "Ішкі ығысу қарама-қарсы таңбамен, сыртқы ығысу берілген таңбамен алынады.",
+          "en": "The inner shift uses the opposite sign; the outer shift keeps its sign."
+        },
+        "alternative": {
+          "ru": "Раскрой модуль по определению отдельно там, где внутреннее выражение неотрицательно, и там, где оно отрицательно.",
+          "kk": "Модульді анықтамасы бойынша ішкі өрнек теріс емес және теріс болатын аймақтарда бөлек аш.",
+          "en": "Use the piecewise definition on regions where the inner expression is nonnegative and negative."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди максимальное значение y=−3|x−2|+7.",
+            "kk": "y=−3|x−2|+7 функциясының ең үлкен мәнін тап.",
+            "en": "Find the maximum value of y=−3|x−2|+7."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "−3|x−2|≤0; x=2 ⇒ y=7",
+            "kk": "−3|x−2|≤0; x=2 ⇒ y=7",
+            "en": "−3|x−2|≤0; x=2 ⇒ y=7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-06",
@@ -572,7 +1589,88 @@
           "kk": "(4,3)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График y=c|x−h|+k при c≠0 имеет вершину (h,k); знак c определяет направление ветвей.",
+          "kk": "c≠0 кезінде y=c|x−h|+k графигінің төбесі (h,k); c таңбасы тармақтардың бағытын анықтайды.",
+          "en": "For c≠0, y=c|x−h|+k has vertex (h,k); the sign of c determines the opening direction."
+        },
+        "hint": {
+          "ru": "При каком x выражение внутри модуля равно нулю?",
+          "kk": "Қай x кезінде модуль ішіндегі өрнек нөлге тең?",
+          "en": "At what x is the expression inside the absolute value zero?"
+        },
+        "steps": [
+          {
+            "ru": "x+4=0",
+            "kk": "x+4=0",
+            "en": "x+4=0"
+          },
+          {
+            "ru": "x=−4",
+            "kk": "x=−4",
+            "en": "x=−4"
+          },
+          {
+            "ru": "y=|0|−3=−3",
+            "kk": "y=|0|−3=−3",
+            "en": "y=|0|−3=−3"
+          }
+        ],
+        "check": {
+          "ru": "y(−5)=−2; y(−4)=−3; y(−3)=−2",
+          "kk": "y(−5)=−2; y(−4)=−3; y(−3)=−2",
+          "en": "y(−5)=−2; y(−4)=−3; y(−3)=−2"
+        },
+        "trap": {
+          "ru": "Внутренний сдвиг читается с противоположным знаком, внешний — с указанным знаком.",
+          "kk": "Ішкі ығысу қарама-қарсы таңбамен, сыртқы ығысу берілген таңбамен алынады.",
+          "en": "The inner shift uses the opposite sign; the outer shift keeps its sign."
+        },
+        "alternative": {
+          "ru": "Раскрой модуль по определению отдельно там, где внутреннее выражение неотрицательно, и там, где оно отрицательно.",
+          "kk": "Модульді анықтамасы бойынша ішкі өрнек теріс емес және теріс болатын аймақтарда бөлек аш.",
+          "en": "Use the piecewise definition on regions where the inner expression is nonnegative and negative."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди ординату вершины y=2|x−5|+6.",
+            "kk": "y=2|x−5|+6 графигінің төбесінің ординатасын тап.",
+            "en": "Find the y-coordinate of the vertex of y=2|x−5|+6."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "x=5 ⇒ y=6",
+            "kk": "x=5 ⇒ y=6",
+            "en": "x=5 ⇒ y=6"
+          }
+        },
+        "option_rationales": {
+          "(4,-3)": {
+            "ru": "y(4)=5≠−3",
+            "kk": "y(4)=5≠−3",
+            "en": "y(4)=5≠−3"
+          },
+          "(-4,-3)": {
+            "ru": "y(−4)=−3",
+            "kk": "y(−4)=−3",
+            "en": "y(−4)=−3"
+          },
+          "(-4,3)": {
+            "ru": "y(−4)=−3≠3",
+            "kk": "y(−4)=−3≠3",
+            "en": "y(−4)=−3≠3"
+          },
+          "(4,3)": {
+            "ru": "y(4)=5≠3",
+            "kk": "y(4)=5≠3",
+            "en": "y(4)=5≠3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-07",
@@ -595,7 +1693,66 @@
         "ru": "|x−a|=4 имеет решения 1 и 9. Найдите a.",
         "kk": "|x−a|=4 теңдеуінің шешімдері 1 және 9. a мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Корни |x−a|=d при d>0 симметричны относительно a. Их среднее равно a.",
+          "kk": "d>0 кезінде |x−a|=d түбірлері a-ға қатысты симметриялы. Олардың орташа мәні a.",
+          "en": "For d>0, the roots of |x−a|=d are symmetric about a. Their mean is a."
+        },
+        "hint": {
+          "ru": "Найди середину между двумя симметричными точками.",
+          "kk": "Екі симметриялы нүктенің ортасын тап.",
+          "en": "Find the midpoint between the two symmetric points."
+        },
+        "steps": [
+          {
+            "ru": "a−4=1",
+            "kk": "a−4=1",
+            "en": "a−4=1"
+          },
+          {
+            "ru": "a+4=9",
+            "kk": "a+4=9",
+            "en": "a+4=9"
+          },
+          {
+            "ru": "a=(1+9)/2=5",
+            "kk": "a=(1+9)/2=5",
+            "en": "a=(1+9)/2=5"
+          }
+        ],
+        "check": {
+          "ru": "|1−5|=|9−5|=4",
+          "kk": "|1−5|=|9−5|=4",
+          "en": "|1−5|=|9−5|=4"
+        },
+        "trap": {
+          "ru": "Расстояние между корнями равно 2d, а не d.",
+          "kk": "Түбірлер арасындағы қашықтық d емес, 2d.",
+          "en": "The distance between roots is 2d, not d."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Уравнение |x−a|=6 имеет корни −3 и 9. Найди a.",
+            "kk": "|x−a|=6 теңдеуінің түбірлері −3 және 9. a-ны тап.",
+            "en": "Equation |x−a|=6 has roots −3 and 9. Find a."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "a=(−3+9)/2=3",
+            "kk": "a=(−3+9)/2=3",
+            "en": "a=(−3+9)/2=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-08",
@@ -647,7 +1804,88 @@
           "kk": "T=20"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При d>0 условие |u|<d означает −d<u<d; для ≤ включаются обе границы.",
+          "kk": "d>0 кезінде |u|<d шарты −d<u<d дегенді білдіреді; ≤ болса, екі шекара да кіреді.",
+          "en": "For d>0, |u|<d means −d<u<d; ≤ includes both endpoints."
+        },
+        "hint": {
+          "ru": "Представь все точки внутри заданного расстояния от центра.",
+          "kk": "Орталықтан берілген қашықтық ішінде жатқан барлық нүктені елестет.",
+          "en": "Imagine all points within the specified distance of the center."
+        },
+        "steps": [
+          {
+            "ru": "|T−20|≤3",
+            "kk": "|T−20|≤3",
+            "en": "|T−20|≤3"
+          },
+          {
+            "ru": "−3≤T−20≤3",
+            "kk": "−3≤T−20≤3",
+            "en": "−3≤T−20≤3"
+          },
+          {
+            "ru": "17≤T≤23",
+            "kk": "17≤T≤23",
+            "en": "17≤T≤23"
+          }
+        ],
+        "check": {
+          "ru": "|17−20|=|23−20|=3",
+          "kk": "|17−20|=|23−20|=3",
+          "en": "|17−20|=|23−20|=3"
+        },
+        "trap": {
+          "ru": "Для условия «меньше» нужны оба ограничения одновременно, а не «или».",
+          "kk": "«Кіші» шартында екі шектеу бірге орындалуы керек, «немесе» емес.",
+          "en": "A less-than distance requires both bounds simultaneously, not OR."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Температура отличается от 25° не более чем на 4°. Найди минимальную температуру.",
+            "kk": "Температура 25°-тан 4°-тан артық ауытқымайды. Ең төменгі температураны тап.",
+            "en": "Temperature is within 4° of 25°. Find the minimum temperature."
+          },
+          "answer": "21",
+          "solution": {
+            "ru": "|T−25|≤4 ⇒ 21≤T≤29",
+            "kk": "|T−25|≤4 ⇒ 21≤T≤29",
+            "en": "|T−25|≤4 ⇒ 21≤T≤29"
+          }
+        },
+        "option_rationales": {
+          "T≥23": {
+            "ru": "T=24: |24−20|=4",
+            "kk": "T=24: |24−20|=4",
+            "en": "T=24: |24−20|=4"
+          },
+          "17≤T≤23": {
+            "ru": "17≤T≤23",
+            "kk": "17≤T≤23",
+            "en": "17≤T≤23"
+          },
+          "T≤17": {
+            "ru": "T=16: |16−20|=4",
+            "kk": "T=16: |16−20|=4",
+            "en": "T=16: |16−20|=4"
+          },
+          "T=20": {
+            "ru": "T=21: |21−20|=1",
+            "kk": "T=21: |21−20|=1",
+            "en": "T=21: |21−20|=1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-09",
@@ -670,7 +1908,66 @@
         "ru": "Решите |2x+3|=|x−1|. Введите большее решение.",
         "kk": "|2x+3|=|x−1| теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для действительных u,v равенство |u|=|v| равносильно u=v или u=−v.",
+          "kk": "Нақты u,v үшін |u|=|v| теңдігі u=v немесе u=−v шартына мәндес.",
+          "en": "For real u,v, |u|=|v| is equivalent to u=v or u=−v."
+        },
+        "hint": {
+          "ru": "Приравняй выражения внутри модулей сначала напрямую, затем с противоположным знаком.",
+          "kk": "Модуль ішіндегі өрнектерді алдымен тікелей, кейін қарама-қарсы таңбамен теңестір.",
+          "en": "Equate the expressions directly, then with opposite signs."
+        },
+        "steps": [
+          {
+            "ru": "2x+3=x−1 ⇒ x=−4",
+            "kk": "2x+3=x−1 ⇒ x=−4",
+            "en": "2x+3=x−1 ⇒ x=−4"
+          },
+          {
+            "ru": "2x+3=−x+1 ⇒ x=−2/3",
+            "kk": "2x+3=−x+1 ⇒ x=−2/3",
+            "en": "2x+3=−x+1 ⇒ x=−2/3"
+          },
+          {
+            "ru": "−2/3>−4",
+            "kk": "−2/3>−4",
+            "en": "−2/3>−4"
+          }
+        ],
+        "check": {
+          "ru": "x=−4: 5=5; x=−2/3: 5/3=5/3",
+          "kk": "x=−4: 5=5; x=−2/3: 5/3=5/3",
+          "en": "x=−4: 5=5; x=−2/3: 5/3=5/3"
+        },
+        "trap": {
+          "ru": "Решение только u=v может потерять второй корень.",
+          "kk": "Тек u=v теңдеуін шешу екінші түбірді жоғалтуы мүмкін.",
+          "en": "Solving only u=v can miss a second root."
+        },
+        "alternative": {
+          "ru": "(2x+3)²−(x−1)²=(x+4)(3x+2)=0",
+          "kk": "(2x+3)²−(x−1)²=(x+4)(3x+2)=0",
+          "en": "(2x+3)²−(x−1)²=(x+4)(3x+2)=0"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши |3x−1|=|x+5|. Введи больший корень.",
+            "kk": "|3x−1|=|x+5| теңдеуін шеш. Үлкен түбірді енгіз.",
+            "en": "Solve |3x−1|=|x+5|. Enter the larger root."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "3x−1=x+5 ⇒ x=3; 3x−1=−x−5 ⇒ x=−1",
+            "kk": "3x−1=x+5 ⇒ x=3; 3x−1=−x−5 ⇒ x=−1",
+            "en": "3x−1=x+5 ⇒ x=3; 3x−1=−x−5 ⇒ x=−1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-10",
@@ -693,7 +1990,66 @@
         "ru": "Сколько целых решений у |x−2|≤3?",
         "kk": "|x−2|≤3 теңсіздігінің неше бүтін шешімі бар?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В замкнутом интервале [a,b] с целыми границами содержится b−a+1 целых чисел.",
+          "kk": "Бүтін шекаралары бар [a,b] тұйық аралығында b−a+1 бүтін сан бар.",
+          "en": "A closed interval [a,b] with integer endpoints contains b−a+1 integers."
+        },
+        "hint": {
+          "ru": "Сначала найди обе включённые границы, затем посчитай целые точки.",
+          "kk": "Алдымен екі кіретін шекараны тап, кейін бүтін нүктелерді сана.",
+          "en": "Find both included endpoints, then count the integer points."
+        },
+        "steps": [
+          {
+            "ru": "−3≤x−2≤3",
+            "kk": "−3≤x−2≤3",
+            "en": "−3≤x−2≤3"
+          },
+          {
+            "ru": "−1≤x≤5",
+            "kk": "−1≤x≤5",
+            "en": "−1≤x≤5"
+          },
+          {
+            "ru": "5−(−1)+1=7",
+            "kk": "5−(−1)+1=7",
+            "en": "5−(−1)+1=7"
+          }
+        ],
+        "check": {
+          "ru": "−1,0,1,2,3,4,5",
+          "kk": "−1,0,1,2,3,4,5",
+          "en": "−1,0,1,2,3,4,5"
+        },
+        "trap": {
+          "ru": "Разность границ не учитывает одну из крайних точек.",
+          "kk": "Шекаралар айырмасы шеткі нүктелердің бірін есептемейді.",
+          "en": "Subtracting the endpoints misses one endpoint."
+        },
+        "alternative": {
+          "ru": "Проверь расстояния на числовой прямой; отметь центр и границы.",
+          "kk": "Сан түзуінде қашықтықтарды тексер; орталық пен шекараларды белгіле.",
+          "en": "Check distances on a number line; mark the center and endpoints."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько целых x удовлетворяют |x+3|≤4?",
+            "kk": "|x+3|≤4 шартын неше бүтін x қанағаттандырады?",
+            "en": "How many integer x satisfy |x+3|≤4?"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "−7≤x≤1 ⇒ 1−(−7)+1=9",
+            "kk": "−7≤x≤1 ⇒ 1−(−7)+1=9",
+            "en": "−7≤x≤1 ⇒ 1−(−7)+1=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-01",

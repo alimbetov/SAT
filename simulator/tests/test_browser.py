@@ -164,7 +164,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_coach_fallback_localization_and_profile_isolation(self):
         self.select_hero("Iron Man")
-        self.change_bank("dv", "PV2-DR-ADV-absolute_value-1-01")
+        self.change_bank("dv", "PV2-DR-ADV-equivalent_expressions-1-01")
         self.page.locator("#lang").select_option("kk")
         self.page.locator("#coachHint").click()
         self.page.locator("#coachMore").click()
@@ -695,6 +695,17 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator(".triangle-values")).to_contain_text("sin θ = 0.6")
         self.page.locator(".triangle-angle").evaluate("(e) => { e.value = '30'; e.dispatchEvent(new Event('input')); }")
         expect(self.page.locator(".triangle-values")).to_contain_text("sin θ = 0.5")
+
+    def test_absolute_value_extra_transfer(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dv", "PV2-DR-ADV-absolute_value-1-01")
+        self.page.locator("#lang").select_option("en")
+        expect(self.page.locator("#extraHint")).to_be_visible()
+        self.answer_math("8")
+        expect(self.page.locator("#extraLesson")).to_be_visible()
+        expect(self.page.locator("#extraBody")).to_contain_text("distance from zero")
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("13+4=17")
 
     def test_advanced_localization_and_foundation_graph(self):
         self.select_hero("Iron Man")

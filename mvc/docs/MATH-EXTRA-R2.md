@@ -1,0 +1,3 @@
+# MATH-EXTRA-GAZ-R2
+
+R1 final exact SHA ea8c011: both simulator and MVC CI succeeded (48493580950 / 48493581063). R2.1: 20/20 absolute value lessons authored, all existing keys and stems preserved. Includes two branches, nonnegative range, strict/closed intervals, vertex and maximum, midpoint, two absolute values and integer count. Separate transfer prompts and per-option rationales, three locale fields. No new graph JSON; number-line and graphical alternatives described in text. Known duplicate original items 10 and 12 retained; different transfers. Structural total math 287/849, overall 391/1149. Independent content review pending. Static fallback fixture moved to still-uncovered equivalent expressions; added authored EXTRA browser test. Exact successor CI required.
