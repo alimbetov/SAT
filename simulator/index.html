@@ -195,6 +195,19 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 #libraryPreview input{max-width:100%}
 #libraryPreview:focus,#heroLibrary:focus{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:520px){#heroLibrary{padding:12px}#libraryControls>*{flex:1 1 100%}}
+/* FAMILY-UX-R4B/C, R5A, R6A */
+.free-lab-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.free-lab-controls label{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-width:0}
+.free-lab-controls input[type=number]{width:80px;max-width:100%}
+.free-lab-cells{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.free-lab-cells span{display:grid;place-items:center;min-width:38px;min-height:38px;border:1px solid var(--border);border-radius:8px;padding:5px;background:var(--paper)}
+.free-lab-cells .selected{border:2px solid var(--accent);background:var(--accent-soft)}
+#familyAnalytics{margin:0 0 14px}
+#familyAnalytics select{max-width:100%;min-width:0}
+#familyAnalytics dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;overflow-wrap:anywhere}
+#familyAnalytics dt,#familyAnalytics dd{margin:0}
+#familyAnalytics dd{font-variant-numeric:tabular-nums;text-align:right}
+#heroEvolution{margin:8px 0 0;color:var(--muted);font-size:.85rem}
 </style>
 </head>
 <body>
@@ -205,11 +218,12 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 <div class="row" id="profileStrip"><div id="heroBadge" class="hero-badge" aria-hidden="true"></div><div class="grow"><strong id="who"></strong><div id="summary" class="small"></div></div><button id="logout">Сменить героя</button></div>
 <section class="mission-grid" aria-label="Личный учебный прогресс" id="missionGrid">
   <div class="mission-card"><p class="eyebrow" id="missionEyebrow">Моя миссия</p><div class="mission-title"><h2 id="missionTitle">Задания сегодня</h2><label><span class="small" id="missionGoalLabel">Цель</span> <select id="missionGoal" aria-labelledby="missionGoalLabel"><option value="5">5</option><option value="10">10</option><option value="15">15</option></select></label></div><div id="missionCount" class="metric">0/5</div><progress id="missionProgress" max="5" value="0" aria-labelledby="missionTitle"></progress><p id="missionMessage" aria-live="polite"></p></div>
-  <div class="xp-card"><p class="eyebrow" id="xpEyebrow">Личный путь</p><div class="mission-title"><h2 id="levelLabel">Уровень 1</h2><span id="xpValue" class="metric">0 XP</span></div><progress id="levelProgress" max="50" value="0" aria-labelledby="levelLabel"></progress><p id="xpDetail"></p><ul id="achievementList" aria-label="Достижения"></ul></div>
+  <div class="xp-card"><p class="eyebrow" id="xpEyebrow">Личный путь</p><div class="mission-title"><h2 id="levelLabel">Уровень 1</h2><span id="xpValue" class="metric">0 XP</span></div><progress id="levelProgress" max="50" value="0" aria-labelledby="levelLabel"></progress><p id="xpDetail"></p><p id="heroEvolution" aria-live="polite"></p><ul id="achievementList" aria-label="Достижения"></ul></div>
 </section>
-<section class="panel" id="heroHome" aria-labelledby="heroHomeTitle"><div class="hero-home-head"><h2 id="heroHomeTitle">Моя академия</h2><p id="heroHomeProgress" class="small" aria-live="polite"></p></div><div class="hero-nav"><button type="button" class="primary" id="heroContinue">Продолжить обучение</button><button type="button" id="heroReview">Повторение</button><button type="button" id="heroProgress">Моя статистика</button><button type="button" id="heroGalaxyOpen" aria-controls="heroGalaxy" aria-expanded="false">Карта знаний</button><button type="button" id="heroMemoryOpen" aria-controls="heroLibrary" aria-expanded="false">Студия памяти</button><button type="button" id="heroLabsOpen" aria-controls="heroLibrary" aria-expanded="false">STEM-лаборатории</button></div><h3 id="heroSubjectsTitle">Учебные направления</h3><div id="heroSubjects" role="group" aria-labelledby="heroSubjectsTitle"></div><p id="heroSubjectsNote" class="small"></p></section>
+<section class="panel" id="heroHome" aria-labelledby="heroHomeTitle"><div class="hero-home-head"><h2 id="heroHomeTitle">Моя академия</h2><p id="heroHomeProgress" class="small" aria-live="polite"></p></div><div class="hero-nav"><button type="button" class="primary" id="heroContinue">Продолжить обучение</button><button type="button" id="heroReview">Повторение</button><button type="button" id="heroProgress">Моя статистика</button><button type="button" id="heroGalaxyOpen" aria-controls="heroGalaxy" aria-expanded="false">Карта знаний</button><button type="button" id="heroMemoryOpen" aria-controls="heroLibrary" aria-expanded="false">Студия памяти</button><button type="button" id="heroLabsOpen" aria-controls="heroLibrary" aria-expanded="false">STEM-лаборатории</button><button type="button" id="heroFamilyOpen" aria-controls="familyAnalytics" aria-expanded="false">Семейная аналитика</button></div><h3 id="heroSubjectsTitle">Учебные направления</h3><div id="heroSubjects" role="group" aria-labelledby="heroSubjectsTitle"></div><p id="heroSubjectsNote" class="small"></p></section>
 <section class="panel" id="heroGalaxy" aria-labelledby="galaxyTitle" hidden><div class="row"><h2 class="grow" id="galaxyTitle">Карта знаний</h2><button type="button" id="galaxyClose">Закрыть</button></div><p id="galaxyNote" class="small"></p><p id="galaxyStatus" role="status"></p><button type="button" id="galaxyRetry" hidden>Повторить загрузку</button><div id="galaxyFilters" hidden><label><span id="galaxyBankLabel">Учебный банк</span><select id="galaxyBank"></select></label><label><span id="galaxySearchLabel">Поиск навыка</span><input type="search" id="galaxySearch" autocomplete="off"></label></div><p id="galaxySummary" class="small"></p><div id="galaxyRows"></div></section>
 <section class="panel" id="heroLibrary" aria-labelledby="libraryTitle" hidden><div class="row"><h2 id="libraryTitle" class="grow"></h2><button type="button" id="libraryClose">Закрыть</button></div><p id="libraryNote" class="small"></p><p id="libraryStatus" role="status"></p><button type="button" id="libraryRetry" hidden>Повторить загрузку</button><div id="libraryControls" hidden><label><span id="libraryBankLabel">Банк</span> <select id="libraryBank"></select></label><label><span id="libraryModeLabel">Режим</span> <select id="libraryMode"></select></label></div><p id="librarySummary" class="small"></p><div id="libraryPreview" class="panel" hidden></div><div id="libraryRows"></div><button type="button" id="libraryMore" hidden>Показать ещё</button></section>
+<section class="panel" id="familyAnalytics" hidden aria-labelledby="familyAnalyticsTitle"><div class="row"><h2 id="familyAnalyticsTitle" class="grow">Семейная аналитика</h2><button type="button" id="familyAnalyticsClose">Закрыть</button></div><p id="familyAnalyticsNote" class="small"></p><label><span id="familyAnalyticsProfileLabel"></span> <select id="familyAnalyticsProfile"></select></label><dl id="familyAnalyticsMetrics"></dl><h3 id="familyAnalyticsDaysTitle"></h3><div id="familyAnalyticsDays"></div></section>
 <section class="panel" id="studySettings"><div class="subject-tabs" role="group" aria-label="Учебные направления" id="subjectTabs"><button type="button" data-track="math" aria-pressed="true" id="trackMath">Математика</button><button type="button" data-track="english" aria-pressed="false" id="trackEnglish">Английский</button><button type="button" data-track="cs" aria-pressed="false" id="trackCS">Информатика</button></div><div class="settings-row"><label><span id="bankLabel">Учебный банк</span><select id="bank"></select></label><label><span id="languageLabel">Язык пояснений</span><select id="lang"><option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option></select></label></div></section>
 <section class="panel" id="familyRoute"><h2 id="familyRouteTitle">Учебный маршрут</h2><label for="familyRouteSelect" id="familyRouteLabel">Выбери класс</label> <select id="familyRouteSelect"><option value="free">Все банки</option><option value="grade6">6 класс · Foundation</option><option value="grade9">9 класс · SAT Bridge</option></select><p id="familyRouteNote" class="small"></p><div class="row" id="familyRouteBanks"></div></section>
 <div id="learningLayout"><div id="studyMain"><div id="questionProgress"><div id="stats" aria-live="polite"></div><progress id="progress" value="0" max="1" aria-label="Прогресс учебного банка"></progress></div>
@@ -829,7 +843,7 @@ function renderLibraryPreview(){
  const host=$("libraryPreview");host.replaceChildren();host.hidden=true;
  if(!librarySelected||!active||!libraryType)return;
  const l=libraryText(),lang=state().lang;
- if(librarySelected.free){host.hidden=false;const name=librarySelected.free;if(name==="fraction")mountFractionLab(host,lang,fractionModel);else mountEquationLab(host,lang,guidedEquation);return;}
+ if(librarySelected.free){host.hidden=false;const name=librarySelected.free;if(name==="fraction")mountFractionLab(host,lang,fractionModel);else if(name==="equation")mountEquationLab(host,lang,guidedEquation);else mountFreeStem(host,lang,name);return;}
  const row=libraryItems().find(x=>x.id===librarySelected.id);if(!row||!state().answers[row.id])return;
  host.hidden=false;host.append(node("h3",row.id+" · "+row.skill.replace(/_/g," ")));
  if(libraryType==="memory"&&row.memory){
@@ -847,7 +861,7 @@ function renderLibrary(){
  for(const o of $("libraryMode").options)o.textContent=l[o.value];$("libraryMore").textContent=l.more;
  $("libraryStatus").textContent=galaxyCatalog?"":galaxyError?l.error:l.loading;$("libraryRetry").hidden=!galaxyError;$("libraryControls").hidden=!galaxyCatalog;
  const host=$("libraryRows");host.replaceChildren();$("librarySummary").textContent="";$("libraryMore").hidden=true;
- if(libraryType==="labs"){const free=node("article");free.className="library-card";free.append(node("strong",l.standalone));for(const name of ["fraction","equation"]){const b=node("button",l[name]);b.type="button";b.dataset.freeLab=name;b.onclick=()=>{librarySelected={free:name};renderLibraryPreview();focusHeroSection("libraryPreview");};free.append(b);}host.append(free);}
+ if(libraryType==="labs"){const free=node("article");free.className="library-card";free.append(node("strong",l.standalone));for(const name of ["fraction","equation","quadratic","probability","statistics","bubble","binary","stackQueue"]){const b=node("button",l[name]||stemLabels[state().lang]?.[name]||stemLabels.ru[name]);b.type="button";b.dataset.freeLab=name;b.onclick=()=>{librarySelected={free:name};renderLibraryPreview();focusHeroSection("libraryPreview");};free.append(b);}host.append(free);}
  if(!galaxyCatalog){renderLibraryPreview();return;}
  const st=state(),bank=$("libraryBank").value,mode=$("libraryMode").value,items=libraryItems(),now=Date.now();
  let rows=[];
@@ -874,6 +888,82 @@ $("libraryClose").onclick=()=>{const id=libraryType==="memory"?"heroMemoryOpen":
 $("libraryRetry").onclick=()=>{void ensureGalaxy();};
 $("libraryBank").onchange=$("libraryMode").onchange=()=>{libraryLimit=20;librarySelected=null;renderLibrary();};
 $("libraryMore").onclick=()=>{libraryLimit+=20;renderLibrary();};
+
+const stemLabels={
+ ru:{quadratic:"Квадратичная функция",probability:"Вероятность: две кости",statistics:"Описательная статистика",bubble:"Пузырьковая сортировка",binary:"Бинарный поиск",stackQueue:"Стек и очередь",next:"Следующий шаг",reset:"Сначала",mean:"Среднее",median:"Медиана",range:"Размах",sum:"Сумма",favorable:"Подходящие исходы",total:"Всего исходов",target:"Цель",found:"Найдено",absent:"Не найдено",compare:"Сравнение",swap:"Обмен",keep:"Без обмена",done:"Готово",add:"Добавить",remove:"Извлечь",stack:"Стек LIFO",queue:"Очередь FIFO",empty:"Пусто",removed:"Извлечено",invalid:"Введите допустимые целые значения.",note:"Эксперимент не влияет на XP и историю.",vertex:"Вершина",roots:"Действительные корни",none:"Нет",interval:"Интервал поиска"},
+ kk:{quadratic:"Квадраттық функция",probability:"Ықтималдық: екі текше",statistics:"Сипаттамалық статистика",bubble:"Көпіршікті сұрыптау",binary:"Екілік іздеу",stackQueue:"Стек және кезек",next:"Келесі қадам",reset:"Басынан",mean:"Орташа",median:"Медиана",range:"Ауқым",sum:"Қосынды",favorable:"Қолайлы нәтижелер",total:"Барлық нәтижелер",target:"Мақсат",found:"Табылды",absent:"Табылмады",compare:"Салыстыру",swap:"Алмастыру",keep:"Алмастырусыз",done:"Дайын",add:"Қосу",remove:"Алу",stack:"Стек LIFO",queue:"Кезек FIFO",empty:"Бос",removed:"Алынды",invalid:"Рұқсат етілген бүтін мәндерді енгіз.",note:"Тәжірибе XP мен тарихқа әсер етпейді.",vertex:"Төбе",roots:"Нақты түбірлер",none:"Жоқ",interval:"Іздеу аралығы"},
+ en:{quadratic:"Quadratic function",probability:"Probability: two dice",statistics:"Descriptive statistics",bubble:"Bubble sort",binary:"Binary search",stackQueue:"Stack and queue",next:"Next step",reset:"Restart",mean:"Mean",median:"Median",range:"Range",sum:"Sum",favorable:"Favorable outcomes",total:"Total outcomes",target:"Target",found:"Found",absent:"Not found",compare:"Compare",swap:"Swap",keep:"No swap",done:"Done",add:"Add",remove:"Remove",stack:"Stack LIFO",queue:"Queue FIFO",empty:"Empty",removed:"Removed",invalid:"Enter valid integers.",note:"Experiments do not change XP or history.",vertex:"Vertex",roots:"Real roots",none:"None",interval:"Search interval"}
+};
+function quadraticFacts(a,b,c){
+ if(![a,b,c].every(Number.isFinite)||a===0)throw Error("quadratic");
+ const d=b*b-4*a*c,x=-b/(2*a);return {vertex:[x,a*x*x+b*x+c],roots:d<0?[]:d===0?[x]:[(-b-Math.sqrt(d))/(2*a),(-b+Math.sqrt(d))/(2*a)].sort((u,v)=>u-v)};
+}
+function diceOutcomes(target){const all=[];for(let a=1;a<=6;a++)for(let b=1;b<=6;b++)all.push({a,b,hit:a+b===target});return all;}
+function descriptiveFacts(values){if(!values.length||!values.every(Number.isFinite))throw Error("values");const sorted=[...values].sort((a,b)=>a-b),n=sorted.length;return {mean:sorted.reduce((a,b)=>a+b,0)/n,median:(sorted[Math.floor((n-1)/2)]+sorted[Math.floor(n/2)])/2,range:sorted[n-1]-sorted[0]};}
+function bubbleFrames(values){const a=[...values],out=[{values:[...a],pair:[],swap:null}];for(let end=a.length-1;end>0;end--)for(let i=0;i<end;i++){const swap=a[i]>a[i+1];if(swap)[a[i],a[i+1]]=[a[i+1],a[i]];out.push({values:[...a],pair:[i,i+1],swap});}return out;}
+function binaryFrames(values,target){let lo=0,hi=values.length-1;const frames=[];while(lo<=hi){const mid=Math.floor((lo+hi)/2);frames.push({lo,hi,mid,found:values[mid]===target});if(values[mid]===target)return frames;if(values[mid]<target)lo=mid+1;else hi=mid-1;}frames.push({lo,hi,mid:-1,found:false});return frames;}
+function mountFreeStem(host,lang,kind){
+ const l=stemLabels[lang]||stemLabels.ru;
+ host.replaceChildren(node("h3",l[kind]),node("p",l.note));const controls=node("div");controls.className="free-lab-controls";host.append(controls);
+ const output=node("div");output.setAttribute("role","status");output.dataset.labOutput=kind;host.append(output);
+ const number=(title,v,min,max)=>{const lab=node("label",title+" ");const input=node("input");input.type="number";input.min=min;input.max=max;input.step=1;input.value=v;lab.append(input);controls.append(lab);return input;};
+ const button=(label,cb)=>{const b=node("button",label);b.type="button";b.onclick=cb;controls.append(b);return b;};
+ const cells=(values,selected=[])=>{const box=node("div");box.className="free-lab-cells";values.forEach((value,i)=>{const cell=node("span",String(value));if(selected.includes(i))cell.className="selected";box.append(cell);});output.append(box);};
+ const fmt=n=>String(Number(n.toFixed(4))),valid=(x,min,max)=>x.value.trim()!==""&&Number.isInteger(Number(x.value))&&Number(x.value)>=min&&Number(x.value)<=max;
+ if(kind==="quadratic"){
+  const a=number("a",1,-3,3),b=number("b",-2,-6,6),c=number("c",-3,-6,6);
+  const draw=()=>{output.replaceChildren();if(!valid(a,-3,3)||!valid(b,-6,6)||!valid(c,-6,6)||Number(a.value)===0){output.append(node("p",l.invalid+" a ≠ 0"));return;}
+   const coeff=[a,b,c].map(x=>Number(x.value)),f=quadraticFacts(...coeff);output.append(node("p",l.vertex+": ("+f.vertex.map(fmt).join(", ")+") · "+l.roots+": "+(f.roots.length?f.roots.map(fmt).join(", "):l.none)));
+   renderGraph(output,{title:{ru:"y = ax² + bx + c",kk:"y = ax² + bx + c",en:"y = ax² + bx + c"},xMin:-5,xMax:5,yMin:-20,yMax:20,initialX:0,curves:[{label:"y",coefficients:coeff}]},lang);
+  };[a,b,c].forEach(x=>x.oninput=draw);draw();return;
+ }
+ if(kind==="probability"){
+  const target=number(l.sum,7,2,12);const draw=()=>{output.replaceChildren();if(!valid(target,2,12)){output.append(node("p",l.invalid));return;}const outcomes=diceOutcomes(Number(target.value)),hits=outcomes.filter(o=>o.hit).length;output.append(node("p",l.favorable+": "+hits+" / "+outcomes.length+" · P = "+fmt(hits/36)));cells(outcomes.map(o=>o.a+"+"+o.b),outcomes.flatMap((o,i)=>o.hit?[i]:[]));};target.oninput=draw;draw();return;
+ }
+ if(kind==="statistics"){
+  const inputs=[2,4,4,7,8].map((v,i)=>number("x"+(i+1),v,-99,99));const draw=()=>{output.replaceChildren();if(!inputs.every(x=>valid(x,-99,99))){output.append(node("p",l.invalid));return;}const vals=inputs.map(x=>Number(x.value)),f=descriptiveFacts(vals);output.append(node("p",l.mean+": "+fmt(f.mean)+" · "+l.median+": "+fmt(f.median)+" · "+l.range+": "+fmt(f.range)));cells([...vals].sort((a,b)=>a-b));};inputs.forEach(x=>x.oninput=draw);draw();return;
+ }
+ if(kind==="bubble"){
+  const frames=bubbleFrames([5,1,4,2,3]);let i=0;const next=button(l.next,()=>{i=Math.min(i+1,frames.length-1);draw();});button(l.reset,()=>{i=0;draw();});
+  function draw(){const f=frames[i];output.replaceChildren();output.append(node("p",i+"/"+(frames.length-1)+" · "+(i===frames.length-1?l.done:f.swap===null?l.compare:f.swap?l.swap:l.keep)));cells(f.values,f.pair);next.disabled=i===frames.length-1;}draw();return;
+ }
+ if(kind==="binary"){
+  const values=[2,5,8,11,14,17,20],target=number(l.target,14,-99,99);let i=0;const next=button(l.next,()=>{i++;draw();});button(l.reset,()=>{i=0;draw();});target.oninput=()=>{i=0;draw();};
+  function draw(){output.replaceChildren();if(!valid(target,-99,99)){output.append(node("p",l.invalid));next.disabled=true;return;}const frames=binaryFrames(values,Number(target.value));i=Math.min(i,frames.length-1);const f=frames[i];output.append(node("p",f.found?l.found+" · index "+f.mid:f.mid<0?l.absent:l.interval+": ["+f.lo+", "+f.hi+"] · mid = "+f.mid));cells(values,f.mid<0?[]:[f.mid]);next.disabled=i===frames.length-1;}draw();return;
+ }
+ if(kind==="stackQueue"){
+  const input=number("x",4,-99,99);let stack=[1,2,3],queue=[1,2,3],last="";
+  const add=button(l.add,()=>{if(!valid(input,-99,99)||stack.length>=10)return;stack.push(Number(input.value));queue.push(Number(input.value));last="";draw();});
+  const remove=button(l.remove,()=>{if(!stack.length)return;last=l.removed+": LIFO "+stack.pop()+" · FIFO "+queue.shift();draw();});
+  button(l.reset,()=>{stack=[1,2,3];queue=[1,2,3];last="";draw();});input.oninput=draw;
+  function draw(){output.replaceChildren();output.append(node("p",l.stack));cells(stack,stack.length?[stack.length-1]:[]);output.append(node("p",l.queue));cells(queue,queue.length?[0]:[]);output.append(node("p",last||(!stack.length?l.empty:"")));add.disabled=stack.length>=10||!valid(input,-99,99);remove.disabled=!stack.length;}draw();
+ }
+}
+const familyAnalyticsLabels={
+ ru:{title:"Семейная аналитика",close:"Закрыть",note:"Локальный обзор выбранного героя, без пароля и синхронизации. Это не оценка SAT и не подтверждённое мастерство.",profile:"Герой",days:"Последние 7 календарных дней",attempted:"Уникальных заданий",first:"Первые ответы верно",independent:"Самостоятельные первые ответы верно",assisted:"Первые ответы с помощью",unknown:"Помощь неизвестна",attempts:"Попыток",active:"Активных дней за 7 дней",tier:"Этап героя",tiers:["Новичок","Исследователь","Практик","Наставник"],next:"До следующего этапа XP",max:"Последний этап"},
+ kk:{title:"Отбасылық талдау",close:"Жабу",note:"Таңдалған кейіпкердің жергілікті шолуы, құпиясөз бен синхрондау жоқ. SAT балы немесе расталған меңгеру емес.",profile:"Кейіпкер",days:"Соңғы 7 күн",attempted:"Бірегей тапсырмалар",first:"Алғашқы дұрыс жауаптар",independent:"Алғашқы дербес дұрыс жауаптар",assisted:"Көмекпен алғашқы жауаптар",unknown:"Көмек белгісіз",attempts:"Талпыныстар",active:"7 күндегі белсенді күндер",tier:"Кейіпкер кезеңі",tiers:["Бастаушы","Зерттеуші","Тәжірибеші","Тәлімгер"],next:"Келесі кезеңге дейін XP",max:"Соңғы кезең"},
+ en:{title:"Family analytics",close:"Close",note:"Local view of the selected hero, without passwords or sync. Not an SAT score or validated mastery.",profile:"Hero",days:"Last 7 calendar days",attempted:"Unique questions",first:"Correct first answers",independent:"Correct independent first answers",assisted:"Assisted first answers",unknown:"Help unknown",attempts:"Attempts",active:"Active days out of 7",tier:"Hero stage",tiers:["Beginner","Explorer","Practitioner","Mentor"],next:"XP to next stage",max:"Final stage"}
+};
+function heroStage(xp){const gates=[0,100,300,1000];let index=0;for(let i=1;i<gates.length;i++)if(xp>=gates[i])index=i;return {index,next:index===gates.length-1?null:gates[index+1]-xp};}
+function familyReport(st,now=new Date()){
+ const first=Object.values(firstRecords(st)),ind=first.filter(x=>knownHelp(x)&&x.assistance===0&&!x.self),assisted=first.filter(x=>knownHelp(x)&&x.assistance>0),days=[];
+ for(let i=6;i>=0;i--){const d=new Date(now);d.setDate(d.getDate()-i);const day=localDay(d),events=(st.history||[]).filter(e=>localDay(e.at)===day);days.push({day,attempts:events.length,unique:new Set(events.map(e=>e.id)).size});}
+ return {done:first.length,firstCorrect:first.filter(x=>x.correct&&!x.self).length,ind:ind.length,indCorrect:ind.filter(x=>x.correct).length,assisted:assisted.length,unknown:first.length-ind.length-assisted.length,attempts:(st.history||[]).length,active:days.filter(x=>x.attempts>0).length,days};
+}
+for(const p of profiles){const o=node("option",p[1]);o.value=p[0];$("familyAnalyticsProfile").append(o);}
+function closeFamilyAnalytics(){$("familyAnalytics").hidden=true;$("heroFamilyOpen").setAttribute("aria-expanded","false");$("familyAnalyticsMetrics").replaceChildren();$("familyAnalyticsDays").replaceChildren();}
+function renderFamilyAnalytics(){
+ if(!active)return;const l=familyAnalyticsLabels[state().lang]||familyAnalyticsLabels.ru;
+ $("heroFamilyOpen").textContent=l.title;const stage=heroStage(academyMetrics(state(),localDay(new Date())).xp);
+ $("heroEvolution").textContent=l.tier+": "+l.tiers[stage.index]+" · "+(stage.next===null?l.max:l.next+": "+stage.next);
+ if($("familyAnalytics").hidden)return;
+ $("familyAnalyticsTitle").textContent=l.title;$("familyAnalyticsClose").textContent=l.close;$("familyAnalyticsNote").textContent=l.note;$("familyAnalyticsProfileLabel").textContent=l.profile;$("familyAnalyticsDaysTitle").textContent=l.days;
+ const report=familyReport(store[$("familyAnalyticsProfile").value]||{}),metrics=$("familyAnalyticsMetrics");metrics.replaceChildren();
+ for(const [name,value] of [[l.attempted,report.done+"/"+totalQuestions],[l.first,report.firstCorrect+"/"+report.done],[l.independent,report.indCorrect+"/"+report.ind],[l.assisted,report.assisted],[l.unknown,report.unknown],[l.attempts,report.attempts],[l.active,report.active+"/7"]])metrics.append(node("dt",name),node("dd",String(value)));
+ const host=$("familyAnalyticsDays");host.replaceChildren();for(const d of report.days)host.append(node("p",d.day+" · "+l.attempts+": "+d.attempts+" · "+l.attempted+": "+d.unique));
+}
+$("heroFamilyOpen").onclick=()=>{if(!active)return;if(!$("familyAnalytics").hidden){closeFamilyAnalytics();return;}$("familyAnalyticsProfile").value=active;$("familyAnalytics").hidden=false;$("heroFamilyOpen").setAttribute("aria-expanded","true");renderFamilyAnalytics();focusHeroSection("familyAnalytics");};
+$("familyAnalyticsClose").onclick=()=>{closeFamilyAnalytics();$("heroFamilyOpen").focus();};$("familyAnalyticsProfile").onchange=renderFamilyAnalytics;
 
 const englishBanks=new Set(["ef","rw","de"]);
 function academyTrack(id){return id==="cs"?"cs":englishBanks.has(id)?"english":"math";}
@@ -913,7 +1003,7 @@ function renderAcademy(){
  for(const button of $("subjectTabs").querySelectorAll("button"))button.setAttribute("aria-pressed",String(button.dataset.track===academyTrack(st.bank)));
  renderFamilyRoute();
  renderHeroHome(st,p);
- renderGalaxy();renderLibrary();
+ renderGalaxy();renderLibrary();renderFamilyAnalytics();
 }
 $("missionGoal").onchange=()=>{if(!active)return;const value=Number($("missionGoal").value);if([5,10,15].includes(value)){state().missionGoal=value;save();renderAcademy();}};
 for(const button of $("subjectTabs").querySelectorAll("button"))button.onclick=()=>{if(!active)return;const track=button.dataset.track;if(academyTrack(state().bank)===track)return;const id={math:"fm",english:"ef",cs:"cs"}[track];$("bank").value=id;$("bank").dispatchEvent(new Event("change"));};
@@ -1228,7 +1318,7 @@ $("weakNext").onclick=()=>{const st=state(),i=weakTarget(bankData,firstRecords(s
 function move(delta){retrying=null;const st=state(),i=(st.positions[st.bank]||0)+delta;if(i>=0&&i<bankData.length){st.positions[st.bank]=i;save();render();}}
 $("next").onclick=()=>move(1);$("prev").onclick=()=>move(-1);
 $("bank").onchange=()=>{state().bank=$("bank").value;save();load();};$("lang").onchange=()=>{state().lang=$("lang").value;save();render();};
-$("logout").onclick=()=>{closeLibrary();closeGalaxy();++loadVersion;active=null;bankData=[];$("app").hidden=true;$("login").hidden=false;$("brandTitle").textContent=academyLabels.ru.brand;$("brandSubtitle").textContent=academyLabels.ru.subtitle;renderProfiles();};
+$("logout").onclick=()=>{closeFamilyAnalytics();closeLibrary();closeGalaxy();++loadVersion;active=null;bankData=[];$("app").hidden=true;$("login").hidden=false;$("brandTitle").textContent=academyLabels.ru.brand;$("brandSubtitle").textContent=academyLabels.ru.subtitle;renderProfiles();};
 $("reset").onclick=()=>{if(!active||!confirm("Удалить прогресс только выбранного героя?"))return;const st=state();st.answers={};st.positions={};st.history=[];st.coachPending={};retrying=null;save();if(bankData.length)render();else renderDashboard();};
 $("mathInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!$("check").disabled)$("check").click();});
 $("extraHint").querySelector("summary").addEventListener("click",()=>{if(active&&current()&&!$("extraHint").hidden&&!$("extraHint").open)tutorMark(state(),current().id,2);});
