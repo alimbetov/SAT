@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(690,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(690,transfers);
+            assertEquals(700,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(700,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -153,7 +153,7 @@ class ExtraLessonTest {
         for(String lang:new String[]{"ru","kk","en"}){
             for(int n=1;n<=40;n++)for(int depth=1;depth<=3;depth++)
                 assertFalse(bank.progressiveHint("fm",n,lang,depth).orElseThrow().isBlank());
-            for(int n=1;n<=20;n++)for(int depth=1;depth<=3;depth++)
+            for(int n=1;n<=30;n++)for(int depth=1;depth<=3;depth++)
                 assertFalse(bank.progressiveHint("ef",n,lang,depth).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("ef",2,lang,"The").orElseThrow().correct());
             assertTrue(bank.checkTransfer("ef",3,lang,"She").orElseThrow().correct());
@@ -161,8 +161,10 @@ class ExtraLessonTest {
             for(int n=4;n<=10;n++)assertTrue(bank.checkTransfer("ef",n,lang,keys.get(n-4)).orElseThrow().correct(),"ef/"+n);
             var a2=java.util.List.of("is running","cleaned","was reading","will","mustn\u0027t","don\u0027t have to","lighter","the smallest","at","for");
             for(int n=11;n<=20;n++){assertTrue(bank.checkTransfer("ef",n,lang,a2.get(n-11)).orElseThrow().correct(),"ef/"+n);assertEquals(4,bank.extra("ef",n,lang).orElseThrow().options().size());}
+            var b1=java.util.List.of("have lost","since","had","will stay","would ride","are published","was opened","was","interrupting","to leave");
+            for(int n=21;n<=30;n++){assertTrue(bank.checkTransfer("ef",n,lang,b1.get(n-21)).orElseThrow().correct(),"ef/"+n);assertEquals(4,bank.extra("ef",n,lang).orElseThrow().options().size());}
         }
-        assertTrue(bank.progressiveHint("ef",21,"en",1).isEmpty());
+        assertTrue(bank.progressiveHint("ef",31,"en",1).isEmpty());
     }
     @Test void transferUsesSeparateAnswer(){
         var bank=new QuestionBank(new ObjectMapper());

@@ -2570,6 +2570,104 @@
       "transfer": {
         "stem_en": "Use the present perfect: I ___ my glasses, so I cannot read now. (lose)",
         "answer_en": "have lost"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Perfect: have/has + V3; связывает прошлое событие с настоящим.",
+          "kk": "Present Perfect: have/has + V3; өткен оқиғаны қазіргі сәтпен байланыстырады.",
+          "en": "Present perfect: have/has + past participle links a past event to now."
+        },
+        "hint": {
+          "ru": "Cannot unlock the door now показывает нынешнее последствие.",
+          "kk": "Cannot unlock the door now қазіргі салдарды көрсетеді.",
+          "en": "Cannot unlock the door now signals a present consequence."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Cannot unlock the door now показывает нынешнее последствие.",
+            "kk": "Cannot unlock the door now қазіргі салдарды көрсетеді.",
+            "en": "Cannot unlock the door now signals a present consequence."
+          },
+          {
+            "ru": "Present Perfect: have/has + V3; связывает прошлое событие с настоящим.",
+            "kk": "Present Perfect: have/has + V3; өткен оқиғаны қазіргі сәтпен байланыстырады.",
+            "en": "Present perfect: have/has + past participle links a past event to now."
+          },
+          {
+            "ru": "Сравни I have broken my glasses и I broke them yesterday.",
+            "kk": "I have broken my glasses және I broke them yesterday салыстыр.",
+            "en": "Contrast I have broken my glasses with I broke them yesterday."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Cannot unlock the door now показывает нынешнее последствие.",
+            "kk": "Cannot unlock the door now қазіргі салдарды көрсетеді.",
+            "en": "Cannot unlock the door now signals a present consequence."
+          },
+          {
+            "ru": "Present Perfect: have/has + V3; связывает прошлое событие с настоящим.",
+            "kk": "Present Perfect: have/has + V3; өткен оқиғаны қазіргі сәтпен байланыстырады.",
+            "en": "Present perfect: have/has + past participle links a past event to now."
+          },
+          {
+            "ru": "I требует have, третья форма lose — lost. Я потерял ключи и сейчас не могу открыть дверь.",
+            "kk": "I үшін have қажет, lose үшінші формасы lost. Кілттерімді жоғалтып, қазір есікті аша алмаймын.",
+            "en": "I takes have; the participle of lose is lost. The loss has a present consequence."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: I have lost my keys, so I cannot unlock the door now.",
+          "kk": "Толық сөйлем: I have lost my keys, so I cannot unlock the door now.",
+          "en": "Complete sentence: I have lost my keys, so I cannot unlock the door now."
+        },
+        "trap": {
+          "ru": "Lose yesterday смешивает настоящее с прошедшим временем.",
+          "kk": "Lose yesterday осы шақ пен өткен уақытты араластырады.",
+          "en": "Lose yesterday mixes present form with past time."
+        },
+        "alternative": {
+          "ru": "Сравни I have broken my glasses и I broke them yesterday.",
+          "kk": "I have broken my glasses және I broke them yesterday салыстыр.",
+          "en": "Contrast I have broken my glasses with I broke them yesterday."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Use the present perfect: I ___ my glasses, so I cannot read now. (lose)",
+            "kk": "Бос орынды толтыр: Use the present perfect: I ___ my glasses, so I cannot read now. (lose)",
+            "en": "Complete: Use the present perfect: I ___ my glasses, so I cannot read now. (lose)"
+          },
+          "answer": "have lost",
+          "solution": {
+            "ru": "I + have + lost; очки потеряны, чтение сейчас невозможно.",
+            "kk": "I + have + lost; көзілдірік жоғалған, қазір оқу мүмкін емес.",
+            "en": "I + have + lost; the lost glasses prevent reading now."
+          }
+        },
+        "option_rationales": {
+          "lose yesterday": {
+            "ru": "Lose yesterday смешивает настоящее с прошедшим временем.",
+            "kk": "Lose yesterday осы шақ пен өткен уақытты араластырады.",
+            "en": "Lose yesterday mixes present form with past time."
+          },
+          "am lose": {
+            "ru": "Am lose не образует корректного сказуемого.",
+            "kk": "Am lose дұрыс баяндауыш жасамайды.",
+            "en": "Am lose is not a valid verb phrase."
+          },
+          "lost tomorrow": {
+            "ru": "Lost tomorrow противоречит времени и контексту.",
+            "kk": "Lost tomorrow уақыт пен мәнмәтінге қайшы.",
+            "en": "Lost tomorrow conflicts with the time and context."
+          },
+          "have lost": {
+            "ru": "Have lost выражает результат к настоящему моменту.",
+            "kk": "Have lost қазіргі нәтижені білдіреді.",
+            "en": "Have lost expresses a present consequence."
+          }
+        }
       }
     },
     {
@@ -2599,6 +2697,104 @@
       "transfer": {
         "stem_en": "They have known each other ___ June.",
         "answer_en": "since"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Since + точка начала; for + продолжительность.",
+          "kk": "Since + басталу сәті; for + ұзақтық.",
+          "en": "Since + starting point; for + duration."
+        },
+        "hint": {
+          "ru": "2021 — точка начала, а не количество лет.",
+          "kk": "2021 басталу сәті, жылдар саны емес.",
+          "en": "2021 is a starting point, not a duration."
+        },
+        "progressive_hints": [
+          {
+            "ru": "2021 — точка начала, а не количество лет.",
+            "kk": "2021 басталу сәті, жылдар саны емес.",
+            "en": "2021 is a starting point, not a duration."
+          },
+          {
+            "ru": "Since + точка начала; for + продолжительность.",
+            "kk": "Since + басталу сәті; for + ұзақтық.",
+            "en": "Since + starting point; for + duration."
+          },
+          {
+            "ru": "Сравни since May и for two months.",
+            "kk": "Since May және for two months салыстыр.",
+            "en": "Compare since May and for two months."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "2021 — точка начала, а не количество лет.",
+            "kk": "2021 басталу сәті, жылдар саны емес.",
+            "en": "2021 is a starting point, not a duration."
+          },
+          {
+            "ru": "Since + точка начала; for + продолжительность.",
+            "kk": "Since + басталу сәті; for + ұзақтық.",
+            "en": "Since + starting point; for + duration."
+          },
+          {
+            "ru": "Has lived here since 2021: она живёт здесь с 2021 года.",
+            "kk": "Has lived here since 2021: ол мұнда 2021 жылдан бері тұрады.",
+            "en": "Since 2021 marks the start of the continuing residence."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: She has lived here since 2021.",
+          "kk": "Толық сөйлем: She has lived here since 2021.",
+          "en": "Complete sentence: She has lived here since 2021."
+        },
+        "trap": {
+          "ru": "For требует длительности, например five years.",
+          "kk": "For ұзақтықты қажет етеді, мысалы five years.",
+          "en": "For takes a duration, e.g. five years."
+        },
+        "alternative": {
+          "ru": "Сравни since May и for two months.",
+          "kk": "Since May және for two months салыстыр.",
+          "en": "Compare since May and for two months."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: They have known each other ___ June.",
+            "kk": "Бос орынды толтыр: They have known each other ___ June.",
+            "en": "Complete: They have known each other ___ June."
+          },
+          "answer": "since",
+          "solution": {
+            "ru": "June обозначает начало знакомства, поэтому since.",
+            "kk": "June таныстықтың басталуын көрсетеді, сондықтан since.",
+            "en": "June marks the starting point, so use since."
+          }
+        },
+        "option_rationales": {
+          "for": {
+            "ru": "For требует длительности, например five years.",
+            "kk": "For ұзақтықты қажет етеді, мысалы five years.",
+            "en": "For takes a duration, e.g. five years."
+          },
+          "since": {
+            "ru": "Since обозначает исходную точку.",
+            "kk": "Since бастапқы сәтті білдіреді.",
+            "en": "Since identifies the starting point."
+          },
+          "during": {
+            "ru": "During обозначает период внутри события, не начало продолжающегося состояния.",
+            "kk": "During оқиға ішіндегі кезеңді білдіреді, жалғасқан күйдің басын емес.",
+            "en": "During locates something within a period, not the onset of a continuing state."
+          },
+          "by for": {
+            "ru": "By for не образует подходящего предлога.",
+            "kk": "By for сәйкес предлог жасамайды.",
+            "en": "By for is not a valid preposition here."
+          }
+        }
       }
     },
     {
@@ -2628,6 +2824,104 @@
       "transfer": {
         "stem_en": "By the time I called, she ___ already left.",
         "answer_en": "had"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Perfect: had + V3 обозначает событие до другой точки в прошлом.",
+          "kk": "Past Perfect: had + V3 өткен шақтағы басқа сәттен бұрынғы оқиғаны білдіреді.",
+          "en": "Past perfect: had + participle marks an event before a past reference point."
+        },
+        "hint": {
+          "ru": "Два события в прошлом: фильм начался раньше нашего приезда.",
+          "kk": "Өткен екі оқиға: фильм біз келгенге дейін басталды.",
+          "en": "Two past events: the film began before our arrival."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Два события в прошлом: фильм начался раньше нашего приезда.",
+            "kk": "Өткен екі оқиға: фильм біз келгенге дейін басталды.",
+            "en": "Two past events: the film began before our arrival."
+          },
+          {
+            "ru": "Past Perfect: had + V3 обозначает событие до другой точки в прошлом.",
+            "kk": "Past Perfect: had + V3 өткен шақтағы басқа сәттен бұрынғы оқиғаны білдіреді.",
+            "en": "Past perfect: had + participle marks an event before a past reference point."
+          },
+          {
+            "ru": "Нарисуй линию времени: начало фильма → приезд.",
+            "kk": "Уақыт сызығын сыз: фильмнің басталуы → келу.",
+            "en": "Draw a timeline: film begins → arrival."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Два события в прошлом: фильм начался раньше нашего приезда.",
+            "kk": "Өткен екі оқиға: фильм біз келгенге дейін басталды.",
+            "en": "Two past events: the film began before our arrival."
+          },
+          {
+            "ru": "Past Perfect: had + V3 обозначает событие до другой точки в прошлом.",
+            "kk": "Past Perfect: had + V3 өткен шақтағы басқа сәттен бұрынғы оқиғаны білдіреді.",
+            "en": "Past perfect: had + participle marks an event before a past reference point."
+          },
+          {
+            "ru": "By the time we arrived задаёт прошлую точку отсчёта; had started произошло раньше. К нашему приезду фильм уже начался.",
+            "kk": "By the time we arrived өткен шақтағы межені көрсетеді; had started одан бұрын болды. Біз келгенде фильм басталып кеткен еді.",
+            "en": "By the time we arrived sets a past reference; had started precedes it."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: By the time we arrived, the film had already started.",
+          "kk": "Толық сөйлем: By the time we arrived, the film had already started.",
+          "en": "Complete sentence: By the time we arrived, the film had already started."
+        },
+        "trap": {
+          "ru": "Has связывает с настоящим, не с прошлой точкой.",
+          "kk": "Has қазіргі сәтпен байланыстырады, өткен межемен емес.",
+          "en": "Has links to the present, not the past reference."
+        },
+        "alternative": {
+          "ru": "Нарисуй линию времени: начало фильма → приезд.",
+          "kk": "Уақыт сызығын сыз: фильмнің басталуы → келу.",
+          "en": "Draw a timeline: film begins → arrival."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: By the time I called, she ___ already left.",
+            "kk": "Бос орынды толтыр: By the time I called, she ___ already left.",
+            "en": "Complete: By the time I called, she ___ already left."
+          },
+          "answer": "had",
+          "solution": {
+            "ru": "Уход предшествовал звонку: had + left.",
+            "kk": "Кету қоңыраудан бұрын болды: had + left.",
+            "en": "Leaving preceded the call: had + left."
+          }
+        },
+        "option_rationales": {
+          "had": {
+            "ru": "Had образует Past Perfect.",
+            "kk": "Had Past Perfect жасайды.",
+            "en": "Had forms the past perfect."
+          },
+          "has": {
+            "ru": "Has связывает с настоящим, не с прошлой точкой.",
+            "kk": "Has қазіргі сәтпен байланыстырады, өткен межемен емес.",
+            "en": "Has links to the present, not the past reference."
+          },
+          "is": {
+            "ru": "Is started не выражает требуемую последовательность событий.",
+            "kk": "Is started қажетті оқиға ретін білдірмейді.",
+            "en": "Is started does not express the required sequence."
+          },
+          "will have": {
+            "ru": "Will have относится к будущей точке.",
+            "kk": "Will have келер шақтағы межеге қатысты.",
+            "en": "Will have refers to a future point."
+          }
+        }
       }
     },
     {
@@ -2657,6 +2951,104 @@
       "transfer": {
         "stem_en": "Complete the first conditional using will: If it rains tomorrow, we ___ indoors. (stay)",
         "answer_en": "will stay"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "First Conditional: if + Present Simple, main clause will + V1.",
+          "kk": "First Conditional: if + Present Simple, негізгі сөйлем will + V1.",
+          "en": "First conditional: if + present simple, main clause will + base verb."
+        },
+        "hint": {
+          "ru": "Tomorrow задаёт возможную будущую ситуацию.",
+          "kk": "Tomorrow ықтимал болашақ жағдайды көрсетеді.",
+          "en": "Tomorrow signals a possible future situation."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Tomorrow задаёт возможную будущую ситуацию.",
+            "kk": "Tomorrow ықтимал болашақ жағдайды көрсетеді.",
+            "en": "Tomorrow signals a possible future situation."
+          },
+          {
+            "ru": "First Conditional: if + Present Simple, main clause will + V1.",
+            "kk": "First Conditional: if + Present Simple, негізгі сөйлем will + V1.",
+            "en": "First conditional: if + present simple, main clause will + base verb."
+          },
+          {
+            "ru": "Сравни If it is sunny, we will walk.",
+            "kk": "If it is sunny, we will walk мысалын қара.",
+            "en": "Compare If it is sunny, we will walk."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Tomorrow задаёт возможную будущую ситуацию.",
+            "kk": "Tomorrow ықтимал болашақ жағдайды көрсетеді.",
+            "en": "Tomorrow signals a possible future situation."
+          },
+          {
+            "ru": "First Conditional: if + Present Simple, main clause will + V1.",
+            "kk": "First Conditional: if + Present Simple, негізгі сөйлем will + V1.",
+            "en": "First conditional: if + present simple, main clause will + base verb."
+          },
+          {
+            "ru": "Улучшение погоды — реальное условие; will go — возможный результат. Если погода улучшится, мы пойдём в поход.",
+            "kk": "Ауа райының жақсаруы нақты шарт; will go ықтимал нәтиже. Ауа райы жақсарса, жорыққа шығамыз.",
+            "en": "Improvement is a real future condition; will go is its possible result."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: If the weather improves tomorrow, we will go hiking.",
+          "kk": "Толық сөйлем: If the weather improves tomorrow, we will go hiking.",
+          "en": "Complete sentence: If the weather improves tomorrow, we will go hiking."
+        },
+        "trap": {
+          "ru": "Went относится к прошлому.",
+          "kk": "Went өткен шаққа қатысты.",
+          "en": "Went is past."
+        },
+        "alternative": {
+          "ru": "Сравни If it is sunny, we will walk.",
+          "kk": "If it is sunny, we will walk мысалын қара.",
+          "en": "Compare If it is sunny, we will walk."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Complete the first conditional using will: If it rains tomorrow, we ___ indoors. (stay)",
+            "kk": "Бос орынды толтыр: Complete the first conditional using will: If it rains tomorrow, we ___ indoors. (stay)",
+            "en": "Complete: Complete the first conditional using will: If it rains tomorrow, we ___ indoors. (stay)"
+          },
+          "answer": "will stay",
+          "solution": {
+            "ru": "If it rains — Present Simple; результат will stay.",
+            "kk": "If it rains — Present Simple; нәтиже will stay.",
+            "en": "If it rains uses present simple; result will stay."
+          }
+        },
+        "option_rationales": {
+          "went": {
+            "ru": "Went относится к прошлому.",
+            "kk": "Went өткен шаққа қатысты.",
+            "en": "Went is past."
+          },
+          "would have gone": {
+            "ru": "Would have gone относится к нереализованному прошлому условию.",
+            "kk": "Would have gone орындалмаған өткен шартқа қатысты.",
+            "en": "Would have gone belongs to an unreal past condition."
+          },
+          "will go": {
+            "ru": "Will go соответствует реальному будущему результату.",
+            "kk": "Will go нақты ықтимал болашақ нәтижеге сай.",
+            "en": "Will go matches a possible future result."
+          },
+          "had gone": {
+            "ru": "Had gone обозначает предшествующее прошлое.",
+            "kk": "Had gone алдыңғы өткен оқиғаны білдіреді.",
+            "en": "Had gone is past perfect."
+          }
+        }
       }
     },
     {
@@ -2686,6 +3078,104 @@
       "transfer": {
         "stem_en": "Complete the second conditional using would: If I had a bicycle, I ___ to school. (ride)",
         "answer_en": "would ride"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Second Conditional: if + Past Simple, would + V1 для гипотетического настоящего/будущего.",
+          "kk": "Second Conditional: if + Past Simple, would + V1 болжалды қазіргі не болашақ жағдай үшін.",
+          "en": "Second conditional: if + past simple, would + base verb for hypothetical present/future."
+        },
+        "hint": {
+          "ru": "If I had more free time описывает воображаемое настоящее.",
+          "kk": "If I had more free time қиялдағы қазіргі жағдайды сипаттайды.",
+          "en": "If I had more free time describes an imagined present."
+        },
+        "progressive_hints": [
+          {
+            "ru": "If I had more free time описывает воображаемое настоящее.",
+            "kk": "If I had more free time қиялдағы қазіргі жағдайды сипаттайды.",
+            "en": "If I had more free time describes an imagined present."
+          },
+          {
+            "ru": "Second Conditional: if + Past Simple, would + V1 для гипотетического настоящего/будущего.",
+            "kk": "Second Conditional: if + Past Simple, would + V1 болжалды қазіргі не болашақ жағдай үшін.",
+            "en": "Second conditional: if + past simple, would + base verb for hypothetical present/future."
+          },
+          {
+            "ru": "Сравни If I were rich, I would travel.",
+            "kk": "If I were rich, I would travel мысалын қара.",
+            "en": "Compare If I were rich, I would travel."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "If I had more free time описывает воображаемое настоящее.",
+            "kk": "If I had more free time қиялдағы қазіргі жағдайды сипаттайды.",
+            "en": "If I had more free time describes an imagined present."
+          },
+          {
+            "ru": "Second Conditional: if + Past Simple, would + V1 для гипотетического настоящего/будущего.",
+            "kk": "Second Conditional: if + Past Simple, would + V1 болжалды қазіргі не болашақ жағдай үшін.",
+            "en": "Second conditional: if + past simple, would + base verb for hypothetical present/future."
+          },
+          {
+            "ru": "Would learn обозначает гипотетический результат: будь у меня больше времени, я бы изучал другой язык.",
+            "kk": "Would learn болжалды нәтижені білдіреді: бос уақытым көп болса, басқа тіл үйренер едім.",
+            "en": "Would learn expresses the hypothetical result of having more time."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: If I had more free time, I would learn another language.",
+          "kk": "Толық сөйлем: If I had more free time, I would learn another language.",
+          "en": "Complete sentence: If I had more free time, I would learn another language."
+        },
+        "trap": {
+          "ru": "Learned yesterday — факт прошлого.",
+          "kk": "Learned yesterday өткен шақтағы факт.",
+          "en": "Learned yesterday describes a past event."
+        },
+        "alternative": {
+          "ru": "Сравни If I were rich, I would travel.",
+          "kk": "If I were rich, I would travel мысалын қара.",
+          "en": "Compare If I were rich, I would travel."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Complete the second conditional using would: If I had a bicycle, I ___ to school. (ride)",
+            "kk": "Бос орынды толтыр: Complete the second conditional using would: If I had a bicycle, I ___ to school. (ride)",
+            "en": "Complete: Complete the second conditional using would: If I had a bicycle, I ___ to school. (ride)"
+          },
+          "answer": "would ride",
+          "solution": {
+            "ru": "В воображаемой ситуации if I had a bicycle, результат would ride.",
+            "kk": "If I had a bicycle қиялдағы жағдайда нәтиже would ride.",
+            "en": "An imagined bicycle leads to would ride."
+          }
+        },
+        "option_rationales": {
+          "learned yesterday": {
+            "ru": "Learned yesterday — факт прошлого.",
+            "kk": "Learned yesterday өткен шақтағы факт.",
+            "en": "Learned yesterday describes a past event."
+          },
+          "will have learned": {
+            "ru": "Will have learned обозначает будущее завершение.",
+            "kk": "Will have learned болашақта аяқталуды білдіреді.",
+            "en": "Will have learned is future perfect."
+          },
+          "had learned": {
+            "ru": "Had learned — Past Perfect, не условный результат.",
+            "kk": "Had learned — Past Perfect, шартты нәтиже емес.",
+            "en": "Had learned is past perfect, not a conditional result."
+          },
+          "would learn": {
+            "ru": "Would learn — нужная условная конструкция.",
+            "kk": "Would learn қажетті шартты құрылым.",
+            "en": "Would learn is the required conditional form."
+          }
+        }
       }
     },
     {
@@ -2715,6 +3205,104 @@
       "transfer": {
         "stem_en": "The reports ___ every week. (publish, passive)",
         "answer_en": "are published"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Simple Passive: am/is/are + V3.",
+          "kk": "Present Simple Passive: am/is/are + V3.",
+          "en": "Present simple passive: am/is/are + past participle."
+        },
+        "hint": {
+          "ru": "Certificates получают действие; by the office называет исполнителя.",
+          "kk": "Certificates әрекетті қабылдайды; by the office орындаушыны атайды.",
+          "en": "Certificates receive the action; by the office identifies the agent."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Certificates получают действие; by the office называет исполнителя.",
+            "kk": "Certificates әрекетті қабылдайды; by the office орындаушыны атайды.",
+            "en": "Certificates receive the action; by the office identifies the agent."
+          },
+          {
+            "ru": "Present Simple Passive: am/is/are + V3.",
+            "kk": "Present Simple Passive: am/is/are + V3.",
+            "en": "Present simple passive: am/is/are + past participle."
+          },
+          {
+            "ru": "Преобразуй The office issues certificates в предложение, начинающееся с Certificates.",
+            "kk": "The office issues certificates сөйлемін Certificates деп басталатын сөйлемге айналдыр.",
+            "en": "Transform The office issues certificates into a sentence beginning with Certificates."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Certificates получают действие; by the office называет исполнителя.",
+            "kk": "Certificates әрекетті қабылдайды; by the office орындаушыны атайды.",
+            "en": "Certificates receive the action; by the office identifies the agent."
+          },
+          {
+            "ru": "Present Simple Passive: am/is/are + V3.",
+            "kk": "Present Simple Passive: am/is/are + V3.",
+            "en": "Present simple passive: am/is/are + past participle."
+          },
+          {
+            "ru": "Certificates — множественное число, every month — регулярность; are issued. Сертификаты выдаются офисом ежемесячно.",
+            "kk": "Certificates көпше түрде, every month тұрақтылықты білдіреді; are issued. Сертификаттарды кеңсе ай сайын береді.",
+            "en": "Plural certificates and a monthly routine require are issued."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: These certificates are issued by the office every month.",
+          "kk": "Толық сөйлем: These certificates are issued by the office every month.",
+          "en": "Complete sentence: These certificates are issued by the office every month."
+        },
+        "trap": {
+          "ru": "Issue — активная форма, делает сертификаты исполнителями.",
+          "kk": "Issue белсенді форма, сертификаттарды орындаушы етеді.",
+          "en": "Issue is active and makes certificates the agent."
+        },
+        "alternative": {
+          "ru": "Преобразуй The office issues certificates в предложение, начинающееся с Certificates.",
+          "kk": "The office issues certificates сөйлемін Certificates деп басталатын сөйлемге айналдыр.",
+          "en": "Transform The office issues certificates into a sentence beginning with Certificates."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The reports ___ every week. (publish, passive)",
+            "kk": "Бос орынды толтыр: The reports ___ every week. (publish, passive)",
+            "en": "Complete: The reports ___ every week. (publish, passive)"
+          },
+          "answer": "are published",
+          "solution": {
+            "ru": "Reports множественное число; регулярный пассив are published.",
+            "kk": "Reports көпше түрде; тұрақты ырықсыз етіс are published.",
+            "en": "Plural reports take are published in the habitual passive."
+          }
+        },
+        "option_rationales": {
+          "issue": {
+            "ru": "Issue — активная форма, делает сертификаты исполнителями.",
+            "kk": "Issue белсенді форма, сертификаттарды орындаушы етеді.",
+            "en": "Issue is active and makes certificates the agent."
+          },
+          "are issued": {
+            "ru": "Are issued согласуется и выражает пассив.",
+            "kk": "Are issued қиысып, ырықсыз етісті білдіреді.",
+            "en": "Are issued agrees and expresses passive voice."
+          },
+          "is issued": {
+            "ru": "Is issued не согласуется с множественным числом.",
+            "kk": "Is issued көпше түрмен қиыспайды.",
+            "en": "Is issued disagrees with the plural subject."
+          },
+          "issued": {
+            "ru": "Issued без be не образует нужного пассива.",
+            "kk": "Issued be-сіз қажетті ырықсыз етіс жасамайды.",
+            "en": "Issued alone lacks the passive auxiliary."
+          }
+        }
       }
     },
     {
@@ -2744,6 +3332,104 @@
       "transfer": {
         "stem_en": "The school ___ in 2005. (open, passive)",
         "answer_en": "was opened"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Simple Passive: was/were + V3.",
+          "kk": "Past Simple Passive: was/were + V3.",
+          "en": "Past simple passive: was/were + past participle."
+        },
+        "hint": {
+          "ru": "In 1998 — завершённое прошлое; мост является результатом строительства.",
+          "kk": "In 1998 аяқталған өткен уақыт; көпір құрылыс нәтижесі.",
+          "en": "In 1998 is finished past time; the bridge receives the action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "In 1998 — завершённое прошлое; мост является результатом строительства.",
+            "kk": "In 1998 аяқталған өткен уақыт; көпір құрылыс нәтижесі.",
+            "en": "In 1998 is finished past time; the bridge receives the action."
+          },
+          {
+            "ru": "Past Simple Passive: was/were + V3.",
+            "kk": "Past Simple Passive: was/were + V3.",
+            "en": "Past simple passive: was/were + past participle."
+          },
+          {
+            "ru": "Сравни Workers built a house и A house was built.",
+            "kk": "Workers built a house және A house was built салыстыр.",
+            "en": "Compare Workers built a house and A house was built."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "In 1998 — завершённое прошлое; мост является результатом строительства.",
+            "kk": "In 1998 аяқталған өткен уақыт; көпір құрылыс нәтижесі.",
+            "en": "In 1998 is finished past time; the bridge receives the action."
+          },
+          {
+            "ru": "Past Simple Passive: was/were + V3.",
+            "kk": "Past Simple Passive: was/were + V3.",
+            "en": "Past simple passive: was/were + past participle."
+          },
+          {
+            "ru": "Bridge — единственное число; build → built. Was built: мост был построен в 1998 году.",
+            "kk": "Bridge жекеше; build → built. Was built: көпір 1998 жылы салынды.",
+            "en": "Singular bridge takes was, and build has participle built."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The bridge was built in 1998.",
+          "kk": "Толық сөйлем: The bridge was built in 1998.",
+          "en": "Complete sentence: The bridge was built in 1998."
+        },
+        "trap": {
+          "ru": "Builds — настоящее активное действие.",
+          "kk": "Builds осы шақтағы белсенді әрекет.",
+          "en": "Builds is present active."
+        },
+        "alternative": {
+          "ru": "Сравни Workers built a house и A house was built.",
+          "kk": "Workers built a house және A house was built салыстыр.",
+          "en": "Compare Workers built a house and A house was built."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The school ___ in 2005. (open, passive)",
+            "kk": "Бос орынды толтыр: The school ___ in 2005. (open, passive)",
+            "en": "Complete: The school ___ in 2005. (open, passive)"
+          },
+          "answer": "was opened",
+          "solution": {
+            "ru": "School — единственное число; was + opened.",
+            "kk": "School жекеше; was + opened.",
+            "en": "Singular school takes was + opened."
+          }
+        },
+        "option_rationales": {
+          "was built": {
+            "ru": "Was built — правильный прошедший пассив.",
+            "kk": "Was built дұрыс өткен шақтағы ырықсыз етіс.",
+            "en": "Was built is the correct past passive."
+          },
+          "builds": {
+            "ru": "Builds — настоящее активное действие.",
+            "kk": "Builds осы шақтағы белсенді әрекет.",
+            "en": "Builds is present active."
+          },
+          "has build": {
+            "ru": "Has build использует неверную форму и время.",
+            "kk": "Has build қате форма мен шақты қолданады.",
+            "en": "Has build has incorrect tense and participle."
+          },
+          "were built": {
+            "ru": "Were built требует множественного числа.",
+            "kk": "Were built көпше түрді қажет етеді.",
+            "en": "Were built requires a plural subject."
+          }
+        }
       }
     },
     {
@@ -2773,6 +3459,104 @@
       "transfer": {
         "stem_en": "She said, 'I am ready.' She said she ___ ready. (backshift)",
         "answer_en": "was"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При стандартном backshift am/is → was, are → were; I меняется на he/she по смыслу.",
+          "kk": "Стандартты backshift кезінде am/is → was, are → were; I мағынаға қарай he/she болады.",
+          "en": "Under standard backshift, am/is → was, are → were; pronouns follow the referent."
+        },
+        "hint": {
+          "ru": "Yesterday Leo said задаёт прошлый глагол сообщения; инструкция требует backshift.",
+          "kk": "Yesterday Leo said өткен хабарлау етістігін береді; нұсқау backshift талап етеді.",
+          "en": "Yesterday Leo said sets a past reporting verb; the prompt requires backshift."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Yesterday Leo said задаёт прошлый глагол сообщения; инструкция требует backshift.",
+            "kk": "Yesterday Leo said өткен хабарлау етістігін береді; нұсқау backshift талап етеді.",
+            "en": "Yesterday Leo said sets a past reporting verb; the prompt requires backshift."
+          },
+          {
+            "ru": "При стандартном backshift am/is → was, are → were; I меняется на he/she по смыслу.",
+            "kk": "Стандартты backshift кезінде am/is → was, are → were; I мағынаға қарай he/she болады.",
+            "en": "Under standard backshift, am/is → was, are → were; pronouns follow the referent."
+          },
+          {
+            "ru": "Сравни He said, 'I am happy' и He said he was happy.",
+            "kk": "He said, 'I am happy' және He said he was happy салыстыр.",
+            "en": "Compare direct speech with the backshifted report."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Yesterday Leo said задаёт прошлый глагол сообщения; инструкция требует backshift.",
+            "kk": "Yesterday Leo said өткен хабарлау етістігін береді; нұсқау backshift талап етеді.",
+            "en": "Yesterday Leo said sets a past reporting verb; the prompt requires backshift."
+          },
+          {
+            "ru": "При стандартном backshift am/is → was, are → were; I меняется на he/she по смыслу.",
+            "kk": "Стандартты backshift кезінде am/is → was, are → were; I мағынаға қарай he/she болады.",
+            "en": "Under standard backshift, am/is → was, are → were; pronouns follow the referent."
+          },
+          {
+            "ru": "Leo говорит о себе: I становится he, am становится was. Лео сказал, что устал.",
+            "kk": "Leo өзі туралы айтады: I → he, am → was. Лео шаршағанын айтты.",
+            "en": "I refers to Leo and becomes he; am shifts to was."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: Yesterday Leo said, 'I am tired.' Report his words using standard backshift: Leo said he was tired.",
+          "kk": "Толық сөйлем: Yesterday Leo said, 'I am tired.' Report his words using standard backshift: Leo said he was tired.",
+          "en": "Complete sentence: Yesterday Leo said, 'I am tired.' Report his words using standard backshift: Leo said he was tired."
+        },
+        "trap": {
+          "ru": "Is being меняет конструкцию и не выполняет требуемый backshift.",
+          "kk": "Is being құрылымды өзгертіп, қажетті backshift-ті орындамайды.",
+          "en": "Is being changes aspect and fails the required backshift."
+        },
+        "alternative": {
+          "ru": "Сравни He said, 'I am happy' и He said he was happy.",
+          "kk": "He said, 'I am happy' және He said he was happy салыстыр.",
+          "en": "Compare direct speech with the backshifted report."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: She said, 'I am ready.' She said she ___ ready. (backshift)",
+            "kk": "Бос орынды толтыр: She said, 'I am ready.' She said she ___ ready. (backshift)",
+            "en": "Complete: She said, 'I am ready.' She said she ___ ready. (backshift)"
+          },
+          "answer": "was",
+          "solution": {
+            "ru": "Am ready при требуемом backshift становится was ready.",
+            "kk": "Қажетті backshift кезінде am ready → was ready.",
+            "en": "Am ready becomes was ready under the required backshift."
+          }
+        },
+        "option_rationales": {
+          "is being": {
+            "ru": "Is being меняет конструкцию и не выполняет требуемый backshift.",
+            "kk": "Is being құрылымды өзгертіп, қажетті backshift-ті орындамайды.",
+            "en": "Is being changes aspect and fails the required backshift."
+          },
+          "will be": {
+            "ru": "Will be вводит будущее.",
+            "kk": "Will be болашақты енгізеді.",
+            "en": "Will be introduces future time."
+          },
+          "was": {
+            "ru": "Was соответствует am при backshift.",
+            "kk": "Was backshift кезінде am-ға сәйкес.",
+            "en": "Was is the backshifted form of am."
+          },
+          "has be": {
+            "ru": "Has be грамматически неверно.",
+            "kk": "Has be грамматикалық қате.",
+            "en": "Has be is ungrammatical."
+          }
+        }
       }
     },
     {
@@ -2802,6 +3586,104 @@
       "transfer": {
         "stem_en": "He avoids ___ during meetings. (interrupt)",
         "answer_en": "interrupting"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Глагол avoid требует герундий V-ing, а не to-инфинитив.",
+          "kk": "Avoid етістігі to-инфинитив емес, V-ing герундийін қажет етеді.",
+          "en": "Avoid selects a gerund (-ing), not a to-infinitive."
+        },
+        "hint": {
+          "ru": "После avoids нужно обозначить действие, которого избегают.",
+          "kk": "Avoids-тен кейін аулақ болатын әрекетті көрсету керек.",
+          "en": "After avoids, name the activity being avoided."
+        },
+        "progressive_hints": [
+          {
+            "ru": "После avoids нужно обозначить действие, которого избегают.",
+            "kk": "Avoids-тен кейін аулақ болатын әрекетті көрсету керек.",
+            "en": "After avoids, name the activity being avoided."
+          },
+          {
+            "ru": "Глагол avoid требует герундий V-ing, а не to-инфинитив.",
+            "kk": "Avoid етістігі to-инфинитив емес, V-ing герундийін қажет етеді.",
+            "en": "Avoid selects a gerund (-ing), not a to-infinitive."
+          },
+          {
+            "ru": "Сравни avoid making noise и decide to leave.",
+            "kk": "Avoid making noise және decide to leave салыстыр.",
+            "en": "Compare avoid making noise with decide to leave."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "После avoids нужно обозначить действие, которого избегают.",
+            "kk": "Avoids-тен кейін аулақ болатын әрекетті көрсету керек.",
+            "en": "After avoids, name the activity being avoided."
+          },
+          {
+            "ru": "Глагол avoid требует герундий V-ing, а не to-инфинитив.",
+            "kk": "Avoid етістігі to-инфинитив емес, V-ing герундийін қажет етеді.",
+            "en": "Avoid selects a gerund (-ing), not a to-infinitive."
+          },
+          {
+            "ru": "Drive → driving: конечная e исчезает перед -ing. Она избегает вождения поздно ночью.",
+            "kk": "Drive → driving: соңғы e -ing алдында түседі. Ол түнде кеш көлік жүргізуден аулақ болады.",
+            "en": "Drive becomes driving; the final silent e is dropped before -ing."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: She avoids driving late at night.",
+          "kk": "Толық сөйлем: She avoids driving late at night.",
+          "en": "Complete sentence: She avoids driving late at night."
+        },
+        "trap": {
+          "ru": "To drive не подходит после avoid.",
+          "kk": "To drive avoid-тен кейін сәйкес емес.",
+          "en": "To drive is not selected by avoid."
+        },
+        "alternative": {
+          "ru": "Сравни avoid making noise и decide to leave.",
+          "kk": "Avoid making noise және decide to leave салыстыр.",
+          "en": "Compare avoid making noise with decide to leave."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: He avoids ___ during meetings. (interrupt)",
+            "kk": "Бос орынды толтыр: He avoids ___ during meetings. (interrupt)",
+            "en": "Complete: He avoids ___ during meetings. (interrupt)"
+          },
+          "answer": "interrupting",
+          "solution": {
+            "ru": "Avoids + interrupting (V-ing).",
+            "kk": "Avoids + interrupting (V-ing).",
+            "en": "Avoids selects interrupting."
+          }
+        },
+        "option_rationales": {
+          "to drive": {
+            "ru": "To drive не подходит после avoid.",
+            "kk": "To drive avoid-тен кейін сәйкес емес.",
+            "en": "To drive is not selected by avoid."
+          },
+          "drive": {
+            "ru": "Drive — основная форма, не герундий.",
+            "kk": "Drive негізгі форма, герундий емес.",
+            "en": "Drive is base form, not a gerund."
+          },
+          "drove": {
+            "ru": "Drove — прошедшая форма.",
+            "kk": "Drove өткен шақ формасы.",
+            "en": "Drove is the past form."
+          },
+          "driving": {
+            "ru": "Driving — нужный герундий.",
+            "kk": "Driving қажетті герундий.",
+            "en": "Driving is the required gerund."
+          }
+        }
       }
     },
     {
@@ -2831,6 +3713,104 @@
       "transfer": {
         "stem_en": "We decided ___ early. (leave)",
         "answer_en": "to leave"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Decide + to + V1; после decide не ставится обычный герундий как дополнение.",
+          "kk": "Decide + to + V1; decide-тен кейін кәдімгі герундий толықтауыш болмайды.",
+          "en": "Decide selects to + base verb, not a gerund complement."
+        },
+        "hint": {
+          "ru": "Decided обозначает принятое решение о будущем действии.",
+          "kk": "Decided болашақ әрекет туралы қабылданған шешімді білдіреді.",
+          "en": "Decided signals a decision about a future action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Decided обозначает принятое решение о будущем действии.",
+            "kk": "Decided болашақ әрекет туралы қабылданған шешімді білдіреді.",
+            "en": "Decided signals a decision about a future action."
+          },
+          {
+            "ru": "Decide + to + V1; после decide не ставится обычный герундий как дополнение.",
+            "kk": "Decide + to + V1; decide-тен кейін кәдімгі герундий толықтауыш болмайды.",
+            "en": "Decide selects to + base verb, not a gerund complement."
+          },
+          {
+            "ru": "Сравни decide to study и enjoy studying.",
+            "kk": "Decide to study және enjoy studying салыстыр.",
+            "en": "Compare decide to study and enjoy studying."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Decided обозначает принятое решение о будущем действии.",
+            "kk": "Decided болашақ әрекет туралы қабылданған шешімді білдіреді.",
+            "en": "Decided signals a decision about a future action."
+          },
+          {
+            "ru": "Decide + to + V1; после decide не ставится обычный герундий как дополнение.",
+            "kk": "Decide + to + V1; decide-тен кейін кәдімгі герундий толықтауыш болмайды.",
+            "en": "Decide selects to + base verb, not a gerund complement."
+          },
+          {
+            "ru": "To start соответствует управлению decide: они решили начать проект на следующей неделе.",
+            "kk": "To start decide құрылымына сай: олар жобаны келесі аптада бастауға шешім қабылдады.",
+            "en": "To start is selected by decided; the project is planned for next week."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: They decided to start the project next week.",
+          "kk": "Толық сөйлем: They decided to start the project next week.",
+          "en": "Complete sentence: They decided to start the project next week."
+        },
+        "trap": {
+          "ru": "Starting не является нужным дополнением decide.",
+          "kk": "Starting decide-тің қажетті толықтауышы емес.",
+          "en": "Starting is not the selected complement of decide."
+        },
+        "alternative": {
+          "ru": "Сравни decide to study и enjoy studying.",
+          "kk": "Decide to study және enjoy studying салыстыр.",
+          "en": "Compare decide to study and enjoy studying."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: We decided ___ early. (leave)",
+            "kk": "Бос орынды толтыр: We decided ___ early. (leave)",
+            "en": "Complete: We decided ___ early. (leave)"
+          },
+          "answer": "to leave",
+          "solution": {
+            "ru": "Decided + to leave; leave остаётся основной формой.",
+            "kk": "Decided + to leave; leave негізгі формада қалады.",
+            "en": "Decided selects to leave."
+          }
+        },
+        "option_rationales": {
+          "starting": {
+            "ru": "Starting не является нужным дополнением decide.",
+            "kk": "Starting decide-тің қажетті толықтауышы емес.",
+            "en": "Starting is not the selected complement of decide."
+          },
+          "to start": {
+            "ru": "To start — правильный инфинитив.",
+            "kk": "To start дұрыс инфинитив.",
+            "en": "To start is the correct infinitive."
+          },
+          "started": {
+            "ru": "Started — личная прошедшая форма/причастие.",
+            "kk": "Started өткен шақ формасы не есімше.",
+            "en": "Started is past/participle form."
+          },
+          "start": {
+            "ru": "Start без to здесь не подходит.",
+            "kk": "Start to-сыз мұнда жарамайды.",
+            "en": "Start lacks the required to."
+          }
+        }
       }
     },
     {
