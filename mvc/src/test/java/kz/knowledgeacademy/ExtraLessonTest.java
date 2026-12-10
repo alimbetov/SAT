@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1131,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1131,transfers);
+            assertEquals(1139,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1139,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -592,6 +592,15 @@ class ExtraLessonTest {
         var keys=java.util.List.of("-6","4","7","10","5","2","4");
         for(String lang:new String[]{"ru","kk","en"})for(int n=15;n<=21;n++){
             assertTrue(bank.checkTransfer("sm",n,lang,keys.get(n-15)).orElseThrow().correct(),"sm/"+n);
+            assertFalse(bank.checkTransfer("sm",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void satMathAdvancedQuadraticsR72C3(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("5","17","-11","16","6","-7","5","17");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=22;n<=29;n++){
+            assertTrue(bank.checkTransfer("sm",n,lang,keys.get(n-22)).orElseThrow().correct(),"sm/"+n);
             assertFalse(bank.checkTransfer("sm",n,lang,"wrong answer").orElseThrow().correct());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank());
         }
