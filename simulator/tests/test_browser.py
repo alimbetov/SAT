@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1101")
+        expect(self.page.locator("#summary")).to_contain_text("/1103")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -259,6 +259,28 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator(".graph-x").evaluate("(e) => { e.value = '2'; e.dispatchEvent(new Event('input')); }")
         expect(self.page.locator(".graph-values")).to_contain_text("y = x²: 4")
         expect(self.page.locator(".graph-values")).to_contain_text("y = 2x − 1: 3")
+
+    def test_diagnostic_localization_closure_and_parallel_graph(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        for _ in range(119):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-GEO-04-Q5")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#stem")).to_contain_text("доғасының ұзындығын")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#explanation")).to_contain_text("шеңбердің")
+        self.change_bank("pi", "D1-ALG-01-Q1")
+        for _ in range(3):
+            self.page.locator("#next").click()
+        self.page.locator("#options button").nth(3).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 2x + 6: 6")
+        self.page.locator(".graph-x").evaluate("(e) => { e.value = '2'; e.dispatchEvent(new Event('input')); }")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 2x + 6: 10")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 2x + 7: 11")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
