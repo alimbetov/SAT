@@ -707,16 +707,20 @@ def main():
             translated = [q for q in qs if localized(q["explanation"])]
             require(len(translated) == 180, "Advanced Math localization regression")
             require(all(localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in translated), "Advanced Math localized stem/options")
+        if bank_id == "dp":
+            translated = [q for q in qs if localized(q["explanation"])]
+            require(len(translated) >= 20, "Data Analysis localization regression")
+            require(all(localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in translated), "Data Analysis localized stem/options")
         if bank_id == "de":
             require(all(localized(q["explanation"]) for q in qs), "English diagnostic localization regression")
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1107, "inventory regression")
+    require(len(ids) >= 1109, "inventory regression")
     audit_duplicates(all_items)
-    require(metrics["trilingual"] >= 783, "trilingual coverage regression")
-    require(metrics["extra"] >= 91, "EXTRA coverage regression")
-    require(metrics["trace"] >= 8, "trace coverage regression")
+    require(metrics["trilingual"] >= 785, "trilingual coverage regression")
+    require(metrics["extra"] >= 93, "EXTRA coverage regression")
+    require(metrics["trace"] >= 9, "trace coverage regression")
     require(metrics["graph"] >= 4, "graph coverage regression")
     require(metrics["triangle"] >= 1, "triangle coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
