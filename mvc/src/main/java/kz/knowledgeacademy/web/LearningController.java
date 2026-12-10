@@ -35,7 +35,7 @@ public class LearningController {
         model.addAttribute("lang",language(lang));privatePage(res);
         UUID learner=browser.getOrCreate(req,res);
         model.addAttribute("banks",banks.banks());model.addAttribute("total",banks.total());
-        model.addAttribute("summary",history.summary(learner));model.addAttribute("rewards",progress.rewards(learner));model.addAttribute("csrf",browser.csrf(req));return "home";
+        model.addAttribute("summary",history.summary(learner));model.addAttribute("rewards",progress.rewards(learner));model.addAttribute("missionGoals",List.of(5,10,15));model.addAttribute("csrf",browser.csrf(req));return "home";
     }
     @GetMapping("/review")
     public String review(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){

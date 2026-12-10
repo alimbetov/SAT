@@ -20,8 +20,8 @@ const gs=svg(graph),go=output(graph);let ga,gb,gc;
 function drawGraph(){const a=+ga.value,b=+gb.value,c=+gc.value,q=quadratic(a,b,c);gs.replaceChildren();
  gs.setAttribute("aria-label","y = "+a+"x² + "+b+"x + "+c);
  const defs=shape(gs,"defs",{}),clip=shape(defs,"clipPath",{id:"plotClip"});shape(clip,"rect",{x:10,y:10,width:300,height:180});
- for(let x=-5;x<=5;x++)line(gs,160+x*30,10,160+x*30,190,x===0?"#777":"#8883");
- for(let y=-4;y<=4;y++)line(gs,10,100-y*20,310,100-y*20,y===0?"#777":"#8883");
+ for(let x=-5;x<=5;x++){line(gs,160+x*30,10,160+x*30,190,x===0?"#777":"#8883");if(x!==0){const label=shape(gs,"text",{x:160+x*30,y:113,"font-size":9,"text-anchor":"middle",fill:"currentColor"});label.textContent=String(x);}}
+ for(let y=-8;y<=8;y+=2){line(gs,10,100-y*10,310,100-y*10,y===0?"#777":"#8883");const label=shape(gs,"text",{x:164,y:97-y*10,"font-size":9,fill:"currentColor"});label.textContent=String(y);}
  let d="";for(let i=0;i<=200;i++){const x=-5+i*.05,y=a*x*x+b*x+c;d+=(i?" L":"M")+(160+x*30)+" "+(100-y*10);}
  shape(gs,"path",{d,stroke:"#5489bd","stroke-width":2.5,fill:"none","clip-path":"url(#plotClip)"});
  go.textContent=a===0?tr("Линейная или постоянная функция","Сызықтық не тұрақты функция","Linear or constant function"):"D = "+fmt(q.d)+" · "+tr("вершина","төбе","vertex")+" ("+fmt(q.vertex.x)+", "+fmt(q.vertex.y)+")";

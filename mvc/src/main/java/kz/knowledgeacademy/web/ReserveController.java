@@ -17,7 +17,7 @@ public class ReserveController {
  private RedirectView redirect(String path){var r=new RedirectView(path,true);r.setExposeModelAttributes(false);r.setStatusCode(HttpStatus.SEE_OTHER);return r;}
  @GetMapping
  public String home(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
-  prepare(lang,res);var learner=browser.getOrCreate(req,res);model.addAttribute("lang",lang);model.addAttribute("csrf",browser.csrf(req));model.addAttribute("math",assessment.summary(learner,"math"));model.addAttribute("cs",assessment.summary(learner,"cs"));return "assessment";
+  prepare(lang,res);var learner=browser.getOrCreate(req,res);model.addAttribute("lang",lang);model.addAttribute("subjects",List.of("math","cs"));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("math",assessment.summary(learner,"math"));model.addAttribute("cs",assessment.summary(learner,"cs"));return "assessment";
  }
  @PostMapping("/start")
  public RedirectView start(@RequestParam(defaultValue="ru") String lang,@RequestParam String subject,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
