@@ -59,3 +59,9 @@ python -m pip install playwright==1.51.0
 python -m playwright install chromium
 python simulator/tests/test_browser.py
 ```
+
+## Expanded subject inventory (current)
+
+The previous 200-item R13-only inventory above describes the earlier version. The simulator now exposes **504 candidate questions in eight banks**: 200 R13, 120 D1 Math, 80 D1 English, 80 Practice V2 Math mixed items, and 24 Computer Science questions (12 each suggested for grades 6 and 9). Computer science is school enrichment, not a section of SAT. Its stems, MCQ choices and explanations have KK/RU/EN versions, pending independent review. Historical imported banks are English only and labeled accordingly, with source path and blob provenance. Exact source-key mapping is not independent content qualification. Raw LaTeX in some historical questions is displayed as text until a formula renderer is implemented.
+
+Nominal historical inventory 849: 280 imported; 569 remain (500 drills, 44 timed items, 25 diagnostic pilot questions). Nominal total with new CS: 1073, not semantically deduplicated. All 504 questions are wired into the UI and Docker image definition; runtime CI acceptance is separate. The localStorage key and existing profile/question IDs remain unchanged.
