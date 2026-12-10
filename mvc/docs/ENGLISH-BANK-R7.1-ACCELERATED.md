@@ -47,3 +47,6 @@ EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 35
 
 ## RELEASE-R3B.1–2 — Geometry Area/Volume and Circles
 40 existing Geometry questions receive individual EN/RU/KK H1–H3; prior content preserved. Geometry guided 40/80; global guided 1141/1301. Independent semantic, linguistic, leakage review and exact-SHA CI pending.
+
+## RELEASE-R3B.3–4 — Geometry structural closure
+40 lines/angles/triangles and right-triangle/trigonometry records gain individual EN/RU/KK H1–H3. Geometry 80/80; global guided 1181/1301. Prior records and keys preserved. Math Diagnostic remaining 120. Independent semantic, linguistic and leakage review plus exact-SHA CI pending.

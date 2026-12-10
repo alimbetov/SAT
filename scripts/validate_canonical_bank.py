@@ -995,7 +995,7 @@ def main():
         if bank_id == "dp":
             verify_numeric_drills(qs, REFERENCE_DP, "Data Analysis")
         if bank_id == "dg":
-            for topic in ("area_volume", "circles"):
+            for topic in ("area_volume", "circles", "lines_angles_triangles", "right_triangles_trigonometry"):
                 group = [q for q in qs if f"-{topic}-" in q["id"]]
                 require(len(group) == 20 and all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in group), f"{topic} H1-H3 regression")
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "Geometry localization regression")
