@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums. R4.4B: two new trilingual EXTRA candidates, average with blanks and stack trace.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums. R4.4B: two new trilingual EXTRA candidates, average with blanks and stack trace. R6.10A: first four original CS items migrated to EXTRA, including bit/byte and binary conversion. Existing IDs and answers retained.",
   "questions": [
     {
       "id": "CS-001",
@@ -28,7 +28,66 @@
         },
         "answer": "40"
       },
-      "quality": "candidate"
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Бит — один двоичный разряд. Байт состоит из восьми битов. При переводе байтов в биты умножаем на 8.",
+          "kk": "Бит — бір екілік разряд. Байт сегіз биттен тұрады. Байтты битке ауыстырғанда 8-ге көбейтеміз.",
+          "en": "A bit is one binary digit. A byte contains eight bits. Multiply bytes by 8 to obtain bits."
+        },
+        "hint": {
+          "ru": "Представь три группы по восемь бит.",
+          "kk": "Сегіз биттен үш топты елестет.",
+          "en": "Imagine three groups of eight bits."
+        },
+        "steps": [
+          {
+            "ru": "1 B = 8 bit",
+            "kk": "1 B = 8 bit",
+            "en": "1 B = 8 bit"
+          },
+          {
+            "ru": "3 B = 3 × 8 bit",
+            "kk": "3 B = 3 × 8 bit",
+            "en": "3 B = 3 × 8 bit"
+          },
+          {
+            "ru": "3 × 8 = 24",
+            "kk": "3 × 8 = 24",
+            "en": "3 × 8 = 24"
+          }
+        ],
+        "check": {
+          "ru": "24 ÷ 8 = 3",
+          "kk": "24 ÷ 8 = 3",
+          "en": "24 ÷ 8 = 3"
+        },
+        "trap": {
+          "ru": "Не путай биты с байтами: 3 байта не равны 3 битам.",
+          "kk": "Бит пен байтты шатастырма: 3 байт 3 битке тең емес.",
+          "en": "Do not confuse bits and bytes: 3 bytes are not 3 bits."
+        },
+        "alternative": {
+          "ru": "8 + 8 + 8 = 24",
+          "kk": "8 + 8 + 8 = 24",
+          "en": "8 + 8 + 8 = 24"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько бит в 7 байтах?",
+            "kk": "7 байтта неше бит бар?",
+            "en": "How many bits are in 7 bytes?"
+          },
+          "answer": "56",
+          "solution": {
+            "ru": "7 × 8 = 56",
+            "kk": "7 × 8 = 56",
+            "en": "7 × 8 = 56"
+          }
+        }
+      }
     },
     {
       "id": "CS-002",
@@ -55,7 +114,66 @@
         },
         "answer": "4096"
       },
-      "quality": "candidate"
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Двоичный префикс Ki означает 2¹⁰=1024. Десятичный k означает 1000. KiB и kB различаются.",
+          "kk": "Ki екілік префиксі 2¹⁰=1024 білдіреді. k ондық префиксі 1000 білдіреді. KiB және kB әртүрлі.",
+          "en": "Binary prefix Ki means 2¹⁰=1024. Decimal k means 1000. KiB and kB are different."
+        },
+        "hint": {
+          "ru": "Используй именно 1024, так как дано KiB.",
+          "kk": "KiB берілгендіктен, дәл 1024-ті қолдан.",
+          "en": "Use 1024 specifically because the unit is KiB."
+        },
+        "steps": [
+          {
+            "ru": "1 KiB = 2¹⁰ B",
+            "kk": "1 KiB = 2¹⁰ B",
+            "en": "1 KiB = 2¹⁰ B"
+          },
+          {
+            "ru": "2¹⁰ = 1024",
+            "kk": "2¹⁰ = 1024",
+            "en": "2¹⁰ = 1024"
+          },
+          {
+            "ru": "2 × 1024 = 2048 B",
+            "kk": "2 × 1024 = 2048 B",
+            "en": "2 × 1024 = 2048 B"
+          }
+        ],
+        "check": {
+          "ru": "2048 / 1024 = 2",
+          "kk": "2048 / 1024 = 2",
+          "en": "2048 / 1024 = 2"
+        },
+        "trap": {
+          "ru": "2000 байт было бы верно для 2 kB, но не для 2 KiB.",
+          "kk": "2000 байт 2 kB үшін дұрыс болар еді, 2 KiB үшін емес.",
+          "en": "2000 bytes would be correct for 2 kB, not 2 KiB."
+        },
+        "alternative": {
+          "ru": "2 × 2¹⁰ = 2¹¹ = 2048",
+          "kk": "2 × 2¹⁰ = 2¹¹ = 2048",
+          "en": "2 × 2¹⁰ = 2¹¹ = 2048"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько байт в 3 KiB?",
+            "kk": "3 KiB неше байт?",
+            "en": "How many bytes are in 3 KiB?"
+          },
+          "answer": "3072",
+          "solution": {
+            "ru": "3 × 1024 = 3072",
+            "kk": "3 × 1024 = 3072",
+            "en": "3 × 1024 = 3072"
+          }
+        }
+      }
     },
     {
       "id": "CS-003",
@@ -82,7 +200,112 @@
         },
         "answer": "13"
       },
-      "quality": "candidate"
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В двоичной записи каждый разряд имеет вес 2^i, начиная с i=0 справа. Значение равно сумме весов единичных разрядов.",
+          "kk": "Екілік жазуда әр разрядтың салмағы 2^i, оң жақтан i=0 басталады. Мән бірлік разрядтарының салмақтарының қосындысына тең.",
+          "en": "Each binary digit has weight 2^i, starting at i=0 on the right. Sum the weights of the digits equal to one."
+        },
+        "hint": {
+          "ru": "Подпиши веса 8,4,2,1 под цифрами 1,0,1,1.",
+          "kk": "1,0,1,1 цифрларының астына 8,4,2,1 салмақтарын жаз.",
+          "en": "Write weights 8,4,2,1 under digits 1,0,1,1."
+        },
+        "steps": [
+          {
+            "ru": "1×8 + 0×4",
+            "kk": "1×8 + 0×4",
+            "en": "1×8 + 0×4"
+          },
+          {
+            "ru": "1×2 + 1×1",
+            "kk": "1×2 + 1×1",
+            "en": "1×2 + 1×1"
+          },
+          {
+            "ru": "8 + 0 + 2 + 1 = 11",
+            "kk": "8 + 0 + 2 + 1 = 11",
+            "en": "8 + 0 + 2 + 1 = 11"
+          }
+        ],
+        "check": {
+          "ru": "11=8+2+1, значит веса 8,2,1 включены, 4 выключен.",
+          "kk": "11=8+2+1, демек 8,2,1 салмақтары қосулы, 4 өшірулі.",
+          "en": "11=8+2+1: weights 8,2,1 are on, 4 is off."
+        },
+        "trap": {
+          "ru": "Не считай число единиц: три единицы в разных разрядах имеют разные веса.",
+          "kk": "Бірліктер санын ғана санама: әртүрлі разрядтағы үш бірліктің салмағы әртүрлі.",
+          "en": "Do not merely count ones: three ones in different positions have different weights."
+        },
+        "alternative": {
+          "ru": "(((1×2+0)×2+1)×2+1)=11",
+          "kk": "(((1×2+0)×2+1)×2+1)=11",
+          "en": "(((1×2+0)×2+1)×2+1)=11"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Переведи 1101₂ в десятичную систему.",
+            "kk": "1101₂ санын ондық жүйеге ауыстыр.",
+            "en": "Convert 1101₂ to decimal."
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "8+4+0+1=13",
+            "kk": "8+4+0+1=13",
+            "en": "8+4+0+1=13"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Накопление значения",
+            "kk": "Мәнді жинақтау",
+            "en": "Accumulating value"
+          },
+          "columns": [
+            {
+              "ru": "Разряд",
+              "kk": "Разряд",
+              "en": "Digit"
+            },
+            {
+              "ru": "Вес",
+              "kk": "Салмақ",
+              "en": "Weight"
+            },
+            {
+              "ru": "Сумма",
+              "kk": "Қосынды",
+              "en": "Total"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "8",
+              "8"
+            ],
+            [
+              "0",
+              "4",
+              "8"
+            ],
+            [
+              "1",
+              "2",
+              "10"
+            ],
+            [
+              "1",
+              "1",
+              "11"
+            ]
+          ]
+        }
+      }
     },
     {
       "id": "CS-004",
@@ -109,7 +332,66 @@
         },
         "answer": "10101"
       },
-      "quality": "candidate"
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Двоичная запись целого неотрицательного числа строится из степеней двойки. Каждая степень используется не более одного раза.",
+          "kk": "Теріс емес бүтін санның екілік жазуы екі дәрежелерінен құралады. Әр дәреже ең көбі бір рет қолданылады.",
+          "en": "Binary representation of a nonnegative integer uses powers of two, each at most once."
+        },
+        "hint": {
+          "ru": "Найди наибольшую степень двойки, не превосходящую 18.",
+          "kk": "18-ден аспайтын екінің ең үлкен дәрежесін тап.",
+          "en": "Find the largest power of two not exceeding 18."
+        },
+        "steps": [
+          {
+            "ru": "18 = 16 + 2",
+            "kk": "18 = 16 + 2",
+            "en": "18 = 16 + 2"
+          },
+          {
+            "ru": "16 = 2⁴; 2 = 2¹",
+            "kk": "16 = 2⁴; 2 = 2¹",
+            "en": "16 = 2⁴; 2 = 2¹"
+          },
+          {
+            "ru": "16,8,4,2,1 → 1,0,0,1,0",
+            "kk": "16,8,4,2,1 → 1,0,0,1,0",
+            "en": "16,8,4,2,1 → 1,0,0,1,0"
+          }
+        ],
+        "check": {
+          "ru": "1×16+0×8+0×4+1×2+0×1=18",
+          "kk": "1×16+0×8+0×4+1×2+0×1=18",
+          "en": "1×16+0×8+0×4+1×2+0×1=18"
+        },
+        "trap": {
+          "ru": "Нельзя пропускать нулевые разряды между единицами: 11₂ означает 3, а не 18.",
+          "kk": "Бірліктер арасындағы нөл разрядтарын өткізіп жіберуге болмайды: 11₂ 18 емес, 3.",
+          "en": "Do not omit zero digits between ones: 11₂ means 3, not 18."
+        },
+        "alternative": {
+          "ru": "Последовательно дели на 2: остатки 0,1,0,0,1; прочитай их в обратном порядке.",
+          "kk": "2-ге кезекпен бөл: қалдықтар 0,1,0,0,1; кері ретпен оқы.",
+          "en": "Repeatedly divide by 2: remainders 0,1,0,0,1; read in reverse."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Запиши 25 в двоичной системе без индекса.",
+            "kk": "25 санын екілік жүйеде индекссіз жаз.",
+            "en": "Write 25 in binary, digits only."
+          },
+          "answer": "11001",
+          "solution": {
+            "ru": "25=16+8+1 → 11001",
+            "kk": "25=16+8+1 → 11001",
+            "en": "25=16+8+1 → 11001"
+          }
+        }
+      }
     },
     {
       "id": "CS-005",
