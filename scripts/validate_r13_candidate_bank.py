@@ -88,6 +88,27 @@ def main():
                     identity = (norm(q["passage_en"]), norm(q["prompt_en"]))
             require(identity not in seen_text, f"{tag}: exact duplicate within package")
             seen_text.add(identity)
+    extra_count = 0
+    extra_option_count = 0
+    for prefix, questions in banks.items():
+        for q in questions:
+            p = q.get("pedagogy")
+            if not p:
+                continue
+            tag = q["id"]
+            require(p.get("version") == "extra/1", f"{tag}: EXTRA version")
+            for field in ("concept", "hint", "check", "trap", "alternative"):
+                require(localized(p.get(field)), f"{tag}: missing EXTRA {field}")
+            require(len(p.get("steps", [])) >= 3 and all(localized(x) for x in p["steps"]), f"{tag}: EXTRA steps")
+            transfer = p.get("transfer", {})
+            require(localized(transfer.get("prompt")) and localized(transfer.get("solution")) and bool(transfer.get("answer")), f"{tag}: EXTRA transfer")
+            if "options_en" in q:
+                reasons = p.get("option_rationales", {})
+                require(set(reasons) == set(q["options_en"]) and all(localized(x) for x in reasons.values()), f"{tag}: EXTRA option rationales")
+                extra_option_count += len(reasons)
+            extra_count += 1
+    require(extra_count >= 8, "EXTRA pilot regression")
+    print(f"EXTRA structured lessons: {extra_count}/200; localized option rationales: {extra_option_count}")
     require(len(ids) == 200, "total unique IDs")
     for prefix, refs in (("FM", FM), ("SM", SM)):
         require(len(refs) == len(banks[prefix]), f"{prefix}: reference count")
@@ -101,7 +122,7 @@ def main():
     require(Counter(q["domain"] for q in banks["SM"]) == {"Algebra":21,"Advanced Math":21,"Problem-Solving and Data Analysis":9,"Geometry and Trigonometry":9}, "SM domains")
     keys = "".join(q["key"] for q in banks["RW"])
     require(Counter(keys) == dict.fromkeys("ABCD", 15), "RW key balance")
-    require(not re.search(r"(.)\\1\\1", keys), "RW run of three")
+    require(not re.search(r"(.)\1\1", keys), "RW run of three")
     require(not any(keys[i:i+4] == keys[i+4:i+8] for i in range(len(keys)-7)), "RW adjacent repeated four-key block")
     print("PASS: 200 IDs, 200 localized explanations, 100 math reference checks, 100 MCQ key checks, domain counts and exact in-package duplicate checks.")
     print("NOT COVERED: independent semantic/linguistic review, cross-bank similarity, full transfer coverage, difficulty calibration, canonical admission.")
