@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending.",
   "questions": [
     {
       "id": "CS-001",
@@ -2878,6 +2878,379 @@
             "ru": "20+5=25.",
             "kk": "20+5=25.",
             "en": "20+5=25."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-049",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "compression_ratio",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Исходный файл занимает 800 байт, сжатый — 200 байт. На сколько процентов уменьшился размер? Введи число без %.",
+        "kk": "Бастапқы файл 800 байт, сығылған файл 200 байт. Өлшемі неше пайызға азайды? % таңбасынсыз сан енгіз.",
+        "en": "An original file is 800 bytes and its compressed version is 200 bytes. By what percentage did its size decrease? Enter a number without %."
+      },
+      "answer": "75",
+      "explanation": {
+        "ru": "Процент уменьшения измеряется относительно исходного размера, а не конечного.",
+        "kk": "Азаю пайызы соңғы емес, бастапқы өлшемге қатысты есептеледі.",
+        "en": "Percentage decrease is measured relative to the original size, not the final size."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Процент уменьшения измеряется относительно исходного размера, а не конечного.",
+          "kk": "Азаю пайызы соңғы емес, бастапқы өлшемге қатысты есептеледі.",
+          "en": "Percentage decrease is measured relative to the original size, not the final size."
+        },
+        "hint": {
+          "ru": "Сначала найди число сэкономленных байтов.",
+          "kk": "Алдымен үнемделген байт санын тап.",
+          "en": "First find the bytes saved."
+        },
+        "steps": [
+          {
+            "ru": "800−200=600 байт.",
+            "kk": "800−200=600 байт.",
+            "en": "800−200=600 bytes."
+          },
+          {
+            "ru": "600/800=3/4=0,75.",
+            "kk": "600/800=3/4=0,75.",
+            "en": "600/800=3/4=0.75."
+          },
+          {
+            "ru": "0,75×100=75%.",
+            "kk": "0,75×100=75%.",
+            "en": "0.75×100=75%."
+          }
+        ],
+        "check": {
+          "ru": "После уменьшения на 75% осталось 25%: 800×0,25=200.",
+          "kk": "75% азайғаннан кейін 25% қалды: 800×0,25=200.",
+          "en": "After a 75% decrease, 25% remains: 800×0.25=200."
+        },
+        "trap": {
+          "ru": "200/800=25% — доля оставшегося файла, а не экономия.",
+          "kk": "200/800=25% — қалған файлдың үлесі, үнем емес.",
+          "en": "200/800=25% is the fraction remaining, not the saving."
+        },
+        "alternative": {
+          "ru": "Вычисли 100−(200/800)×100=75.",
+          "kk": "100−(200/800)×100=75 мәнін есепте.",
+          "en": "Compute 100−(200/800)×100=75."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Файл уменьшился с 500 до 300 байт. Процент уменьшения без %?",
+            "kk": "Файл 500-ден 300 байтқа азайды. % таңбасынсыз азаю пайызын тап.",
+            "en": "A file shrinks from 500 to 300 bytes. Percentage decrease, without %?"
+          },
+          "answer": "40",
+          "solution": {
+            "ru": "(500−300)/500×100=40.",
+            "kk": "(500−300)/500×100=40.",
+            "en": "(500−300)/500×100=40."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-050",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_if",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В A1 записано 49. Что вернёт формула =IF(A1>=50,1,0)?",
+        "kk": "A1 ұяшығында 49 жазылған. =IF(A1>=50,1,0) формуласы не қайтарады?",
+        "en": "A1 contains 49. What does =IF(A1>=50,1,0) return?"
+      },
+      "answer": "0",
+      "explanation": {
+        "ru": "IF проверяет условие и возвращает второй аргумент при истине, третий — при лжи.",
+        "kk": "IF шартты тексереді: ақиқат болса екінші, жалған болса үшінші аргументті қайтарады.",
+        "en": "IF evaluates a condition and returns its second argument if true, its third if false."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "IF проверяет условие и возвращает второй аргумент при истине, третий — при лжи.",
+          "kk": "IF шартты тексереді: ақиқат болса екінші, жалған болса үшінші аргументті қайтарады.",
+          "en": "IF evaluates a condition and returns its second argument if true, its third if false."
+        },
+        "hint": {
+          "ru": "Проверь, верно ли 49≥50.",
+          "kk": "49≥50 теңсіздігі дұрыс па, тексер.",
+          "en": "Check whether 49≥50."
+        },
+        "steps": [
+          {
+            "ru": "Подставляем A1=49.",
+            "kk": "A1=49 мәнін қоямыз.",
+            "en": "Substitute A1=49."
+          },
+          {
+            "ru": "49≥50 — ложь.",
+            "kk": "49≥50 — жалған.",
+            "en": "49≥50 is false."
+          },
+          {
+            "ru": "Выбираем третий аргумент: 0.",
+            "kk": "Үшінші аргументті таңдаймыз: 0.",
+            "en": "Select the third argument: 0."
+          }
+        ],
+        "check": {
+          "ru": "При A1=50 условие было бы истинным, но 49 находится ниже порога.",
+          "kk": "A1=50 болса, шарт ақиқат болар еді, бірақ 49 шектен төмен.",
+          "en": "At A1=50 the condition would be true, but 49 is below the threshold."
+        },
+        "trap": {
+          "ru": "Не выбирай второй аргумент автоматически; сначала вычисли логическое условие.",
+          "kk": "Екінші аргументті автоматты таңдама; алдымен логикалық шартты есепте.",
+          "en": "Do not choose the second argument automatically; evaluate the condition first."
+        },
+        "alternative": {
+          "ru": "Эквивалентная логика Python: 1 if 49 >= 50 else 0.",
+          "kk": "Python тіліндегі теңмәнді логика: 1 if 49 >= 50 else 0.",
+          "en": "Equivalent Python logic: 1 if 49 >= 50 else 0."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что вернёт эта же формула при A1=50?",
+            "kk": "A1=50 кезінде осы формула не қайтарады?",
+            "en": "What does the same formula return for A1=50?"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "50≥50 истинно; возвращается 1.",
+            "kk": "50≥50 ақиқат; 1 қайтарылады.",
+            "en": "50≥50 is true; return 1."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-051",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "python_dictionary_count",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\nd = {}\nfor c in 'ABBA':\n    d[c] = d.get(c, 0) + 1\nprint(d['B'])",
+        "kk": "Python не шығарады?\nd = {}\nfor c in 'ABBA':\n    d[c] = d.get(c, 0) + 1\nprint(d['B'])",
+        "en": "What does Python print?\nd = {}\nfor c in 'ABBA':\n    d[c] = d.get(c, 0) + 1\nprint(d['B'])"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Словарь хранит соответствия ключ–значение. get(c,0) возвращает прежний счётчик или 0, если ключа ещё нет.",
+        "kk": "Сөздік кілт–мән жұптарын сақтайды. get(c,0) алдыңғы санауышты немесе кілт жоқ болса 0 қайтарады.",
+        "en": "A dictionary stores key–value pairs. get(c,0) returns the previous count, or 0 for a missing key."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Словарь хранит соответствия ключ–значение. get(c,0) возвращает прежний счётчик или 0, если ключа ещё нет.",
+          "kk": "Сөздік кілт–мән жұптарын сақтайды. get(c,0) алдыңғы санауышты немесе кілт жоқ болса 0 қайтарады.",
+          "en": "A dictionary stores key–value pairs. get(c,0) returns the previous count, or 0 for a missing key."
+        },
+        "hint": {
+          "ru": "Отдельно отслеживай счётчики A и B.",
+          "kk": "A және B санауыштарын бөлек бақыла.",
+          "en": "Track counts for A and B separately."
+        },
+        "steps": [
+          {
+            "ru": "После A: {'A':1}. После первой B: {'A':1,'B':1}.",
+            "kk": "A-дан кейін: {'A':1}. Бірінші B-ден кейін: {'A':1,'B':1}.",
+            "en": "After A: {'A':1}. After the first B: {'A':1,'B':1}."
+          },
+          {
+            "ru": "Вторая B увеличивает d['B'] до 2.",
+            "kk": "Екінші B d['B'] мәнін 2-ге өсіреді.",
+            "en": "The second B increments d['B'] to 2."
+          },
+          {
+            "ru": "Последняя A увеличивает только d['A']. Вывод d['B']=2.",
+            "kk": "Соңғы A тек d['A'] мәнін өсіреді. Шығыс d['B']=2.",
+            "en": "The last A increments only d['A']. Output d['B']=2."
+          }
+        ],
+        "check": {
+          "ru": "В ABBA две буквы B; сумма счётчиков A и B равна 4.",
+          "kk": "ABBA сөзінде екі B бар; A және B санауыштарының қосындысы 4.",
+          "en": "ABBA contains two Bs; both counters sum to 4."
+        },
+        "trap": {
+          "ru": "Не считай число ключей вместо частоты конкретного символа. Здесь len(d)=2 случайно совпадает с d['B'].",
+          "kk": "Нақты таңба жиілігінің орнына кілттер санын санама. Мұнда len(d)=2 кездейсоқ d['B'] мәніне тең.",
+          "en": "Do not count distinct keys instead of a character's frequency. Here len(d)=2 coincidentally equals d['B']."
+        },
+        "alternative": {
+          "ru": "Для одного символа можно использовать 'ABBA'.count('B').",
+          "kk": "Бір таңба үшін 'ABBA'.count('B') қолдануға болады.",
+          "en": "For one character, use 'ABBA'.count('B')."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какой будет вывод, если строку заменить на 'ABBBA'?",
+            "kk": "Жолды 'ABBBA' деп ауыстырса, не шығады?",
+            "en": "What is the output if the string changes to 'ABBBA'?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "B встречается трижды.",
+            "kk": "B үш рет кездеседі.",
+            "en": "B appears three times."
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Счётчики символов",
+            "kk": "Таңба санауыштары",
+            "en": "Character counters"
+          },
+          "columns": [
+            {
+              "ru": "Шаг",
+              "kk": "Қадам",
+              "en": "Step"
+            },
+            {
+              "ru": "Символ",
+              "kk": "Таңба",
+              "en": "Character"
+            },
+            {
+              "ru": "A",
+              "kk": "A",
+              "en": "A"
+            },
+            {
+              "ru": "B",
+              "kk": "B",
+              "en": "B"
+            }
+          ],
+          "rows": [
+            [
+              "0",
+              "—",
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "A",
+              "1",
+              "0"
+            ],
+            [
+              "2",
+              "B",
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "B",
+              "1",
+              "2"
+            ],
+            [
+              "4",
+              "A",
+              "2",
+              "2"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-052",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_join_cardinality",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Таблица customers содержит id 1 и 2. Таблица orders содержит customer_id 1,1,2,3. Сколько строк вернёт INNER JOIN по customers.id=orders.customer_id?",
+        "kk": "customers кестесінде id 1 және 2 бар. orders кестесінде customer_id 1,1,2,3 бар. customers.id=orders.customer_id бойынша INNER JOIN неше жол қайтарады?",
+        "en": "Table customers has ids 1 and 2. Table orders has customer_id values 1,1,2,3. How many rows does an INNER JOIN on customers.id=orders.customer_id return?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "INNER JOIN создаёт строку для каждой пары записей, удовлетворяющей условию соединения.",
+        "kk": "INNER JOIN біріктіру шартына сай әр жазба жұбы үшін жол құрады.",
+        "en": "INNER JOIN produces one row for each pair satisfying the join condition."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "INNER JOIN создаёт строку для каждой пары записей, удовлетворяющей условию соединения.",
+          "kk": "INNER JOIN біріктіру шартына сай әр жазба жұбы үшін жол құрады.",
+          "en": "INNER JOIN produces one row for each pair satisfying the join condition."
+        },
+        "hint": {
+          "ru": "Посчитай совпадения для каждого заказа отдельно.",
+          "kk": "Әр тапсырыс үшін сәйкестіктерді бөлек сана.",
+          "en": "Count matches for each order separately."
+        },
+        "steps": [
+          {
+            "ru": "Два заказа с customer_id=1 совпадают с клиентом 1: две строки.",
+            "kk": "customer_id=1 болатын екі тапсырыс 1-клиентке сәйкес: екі жол.",
+            "en": "Two orders with customer_id=1 match customer 1: two rows."
+          },
+          {
+            "ru": "Один заказ с customer_id=2 даёт ещё одну строку.",
+            "kk": "customer_id=2 болатын бір тапсырыс тағы бір жол береді.",
+            "en": "One order with customer_id=2 contributes another row."
+          },
+          {
+            "ru": "Для customer_id=3 совпадения нет. Всего 2+1=3.",
+            "kk": "customer_id=3 үшін сәйкестік жоқ. Барлығы 2+1=3.",
+            "en": "customer_id=3 has no match. Total 2+1=3."
+          }
+        ],
+        "check": {
+          "ru": "Каждый из трёх совпавших заказов связан ровно с одним клиентом.",
+          "kk": "Сәйкес келген үш тапсырыстың әрқайсысы дәл бір клиентпен байланысты.",
+          "en": "Each of the three matching orders links to exactly one customer."
+        },
+        "trap": {
+          "ru": "Не считай только различных клиентов: один клиент может иметь несколько заказов.",
+          "kk": "Тек әртүрлі клиенттерді санама: бір клиенттің бірнеше тапсырысы болуы мүмкін.",
+          "en": "Do not count only distinct customers: one customer may have multiple orders."
+        },
+        "alternative": {
+          "ru": "При уникальных customers.id можно посчитать заказы, для которых EXISTS соответствующий клиент.",
+          "kk": "customers.id бірегей болса, сәйкес клиенті EXISTS болатын тапсырыстарды санауға болады.",
+          "en": "With unique customers.id, count orders for which a matching customer EXISTS."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Добавили клиента id=3. Сколько строк теперь вернёт INNER JOIN?",
+            "kk": "id=3 клиенті қосылды. INNER JOIN енді неше жол қайтарады?",
+            "en": "Add customer id=3. How many rows does INNER JOIN now return?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "Теперь все четыре заказа имеют совпадение.",
+            "kk": "Енді төрт тапсырыстың бәрі сәйкес келеді.",
+            "en": "All four orders now match."
           }
         }
       }
