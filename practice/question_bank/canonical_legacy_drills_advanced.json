@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending.",
+  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending. R5.5A: 40 absolute-value and equivalent-expression drills localized; English explanations rewritten. Repeated stem absolute_value-1-10 / 2-02 remains for later deduplication.",
   "questions": [
     {
       "id": "PV2-DR-ADV-absolute_value-1-01",
@@ -13,10 +13,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "absolute value is distance."
+        "ru": "Модуль — расстояние до нуля: |−8|=8.",
+        "kk": "Модуль — нөлге дейінгі қашықтық: |−8|=8.",
+        "en": "Absolute value is distance from zero: |−8|=8."
       },
       "stem_en": "Find |-8|.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "Find |-8|.",
+        "ru": "Найдите |−8|.",
+        "kk": "|−8| мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-02",
@@ -28,7 +36,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "center is 3."
+        "ru": "Расстояние между x и 3 равно |x−3|.",
+        "kk": "x пен 3 арасындағы қашықтық |x−3|-ке тең.",
+        "en": "The distance between x and 3 is |x−3|."
       },
       "stem_en": "|x-3| represents distance from:",
       "options_en": [
@@ -38,7 +48,35 @@
         "x"
       ],
       "key": "C",
-      "answer_en": "3"
+      "answer_en": "3",
+      "stem": {
+        "en": "|x-3| represents distance from:",
+        "ru": "Расстояние от какого числа выражает |x−3|?",
+        "kk": "|x−3| қай саннан қашықтықты білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "-3",
+          "ru": "-3",
+          "kk": "-3"
+        },
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "x",
+          "ru": "x",
+          "kk": "x"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-03",
@@ -50,10 +88,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "3±5."
+        "ru": "x−3=±5 ⇒ x=8 или −2. Положительное решение 8.",
+        "kk": "x−3=±5 ⇒ x=8 немесе −2. Оң шешім 8.",
+        "en": "x−3=±5 gives x=8 or −2. Positive solution: 8."
       },
       "stem_en": "Solve |x-3|=5. Enter the positive solution.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "Solve |x-3|=5. Enter the positive solution.",
+        "ru": "Решите |x−3|=5. Введите положительное решение.",
+        "kk": "|x−3|=5 теңдеуін шешіңіз. Оң шешімді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-04",
@@ -65,10 +111,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "two cases."
+        "ru": "2x−5=±9 ⇒ x=7 или −2. Большее 7.",
+        "kk": "2x−5=±9 ⇒ x=7 немесе −2. Үлкені 7.",
+        "en": "2x−5=±9 gives x=7 or −2. Larger: 7."
       },
       "stem_en": "Solve |2x-5|=9. Enter the larger solution.",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "Solve |2x-5|=9. Enter the larger solution.",
+        "ru": "Решите |2x−5|=9. Введите большее решение.",
+        "kk": "|2x−5|=9 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-05",
@@ -80,10 +134,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "vertex form."
+        "ru": "Модуль минимален при x−4=0. Вершина (4,2).",
+        "kk": "Модуль x−4=0 кезінде ең кіші. Төбесі (4,2).",
+        "en": "Absolute value is minimized at x−4=0. Vertex (4,2)."
       },
       "stem_en": "Find the x-coordinate of the vertex of y=|x-4|+2.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Find the x-coordinate of the vertex of y=|x-4|+2.",
+        "ru": "Найдите абсциссу вершины y=|x−4|+2.",
+        "kk": "y=|x−4|+2 графигінің төбесінің абсциссасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-06",
@@ -95,7 +157,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "inside interval."
+        "ru": "Расстояние до нуля меньше 6: −6<x<6. Границы исключены.",
+        "kk": "Нөлге дейінгі қашықтық 6-дан кіші: −6<x<6. Шекаралар кірмейді.",
+        "en": "Distance from zero is less than 6: −6<x<6, endpoints excluded."
       },
       "stem_en": "|x|<6 is:",
       "options_en": [
@@ -105,7 +169,35 @@
         "x<-6 or x>6"
       ],
       "key": "C",
-      "answer_en": "-6<x<6"
+      "answer_en": "-6<x<6",
+      "stem": {
+        "en": "|x|<6 is:",
+        "ru": "Какое неравенство равносильно |x|<6?",
+        "kk": "|x|<6 теңсіздігіне қай теңсіздік мәндес?"
+      },
+      "options_localized": [
+        {
+          "en": "x<6",
+          "ru": "x<6",
+          "kk": "x<6"
+        },
+        {
+          "en": "x>-6",
+          "ru": "x>-6",
+          "kk": "x>-6"
+        },
+        {
+          "en": "-6<x<6",
+          "ru": "-6<x<6",
+          "kk": "-6<x<6"
+        },
+        {
+          "en": "x<-6 or x>6",
+          "ru": "x<−6 или x>6",
+          "kk": "x<−6 немесе x>6"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-07",
@@ -117,7 +209,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "outside interval."
+        "ru": "Расстояние от нуля больше 4: x<−4 или x>4.",
+        "kk": "Нөлден қашықтық 4-тен үлкен: x<−4 немесе x>4.",
+        "en": "Distance from zero exceeds 4: x<−4 or x>4."
       },
       "stem_en": "|x|>4 is:",
       "options_en": [
@@ -127,7 +221,35 @@
         "x<4"
       ],
       "key": "B",
-      "answer_en": "x<-4 or x>4"
+      "answer_en": "x<-4 or x>4",
+      "stem": {
+        "en": "|x|>4 is:",
+        "ru": "Какое неравенство равносильно |x|>4?",
+        "kk": "|x|>4 теңсіздігіне қай теңсіздік мәндес?"
+      },
+      "options_localized": [
+        {
+          "en": "-4<x<4",
+          "ru": "-4<x<4",
+          "kk": "-4<x<4"
+        },
+        {
+          "en": "x<-4 or x>4",
+          "ru": "x<−4 или x>4",
+          "kk": "x<−4 немесе x>4"
+        },
+        {
+          "en": "x>4",
+          "ru": "x>4",
+          "kk": "x>4"
+        },
+        {
+          "en": "x<4",
+          "ru": "x<4",
+          "kk": "x<4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-08",
@@ -139,7 +261,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "distance cannot be negative."
+        "ru": "Модуль неотрицателен. Равенство с −3 невозможно.",
+        "kk": "Модуль теріс емес. −3-ке тең болуы мүмкін емес.",
+        "en": "Absolute value is nonnegative, so equality to −3 is impossible."
       },
       "stem_en": "How many solutions does |x+2|=-3 have?",
       "options_en": [
@@ -149,7 +273,35 @@
         "infinitely many"
       ],
       "key": "A",
-      "answer_en": "0"
+      "answer_en": "0",
+      "stem": {
+        "en": "How many solutions does |x+2|=-3 have?",
+        "ru": "Сколько решений имеет |x+2|=−3?",
+        "kk": "|x+2|=−3 теңдеуінің неше шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-09",
@@ -161,10 +313,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "solutions 9,-5."
+        "ru": "x=2±7: 9 и −5. Сумма 4.",
+        "kk": "x=2±7: 9 және −5. Қосындысы 4.",
+        "en": "x=2±7 gives 9 and −5; sum 4."
       },
       "stem_en": "|x-2|=7. Find the sum of both solutions.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "|x-2|=7. Find the sum of both solutions.",
+        "ru": "|x−2|=7. Найдите сумму двух решений.",
+        "kk": "|x−2|=7. Екі шешімнің қосындысын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-1-10",
@@ -176,10 +336,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cases give 3 and -11/3."
+        "ru": "3x+1=±10 ⇒ x=3 или −11/3. Большее 3.",
+        "kk": "3x+1=±10 ⇒ x=3 немесе −11/3. Үлкені 3.",
+        "en": "3x+1=±10 gives 3 or −11/3; larger 3."
       },
       "stem_en": "Solve |3x+1|=10. Enter the larger solution.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve |3x+1|=10. Enter the larger solution.",
+        "ru": "Решите |3x+1|=10. Введите большее решение.",
+        "kk": "|3x+1|=10 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-01",
@@ -191,7 +359,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "absolute value is distance."
+        "ru": "При d≥0 это расстояние d от точки a. При d>0 решения a−d и a+d.",
+        "kk": "d≥0 болса, бұл a нүктесінен d қашықтық. d>0 болса, шешімдер a−d және a+d.",
+        "en": "For d≥0 this means distance d from a; for d>0 the solutions are a−d and a+d."
       },
       "stem_en": "Best mental model for |x-a|=d?",
       "options_en": [
@@ -201,7 +371,35 @@
         "probability"
       ],
       "key": "B",
-      "answer_en": "distance"
+      "answer_en": "distance",
+      "stem": {
+        "en": "Best mental model for |x-a|=d?",
+        "ru": "Какая модель лучше всего объясняет |x−a|=d?",
+        "kk": "|x−a|=d теңдеуін қай модель жақсы түсіндіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "slope",
+          "ru": "Наклон",
+          "kk": "Бұрыштық коэффициент"
+        },
+        {
+          "en": "distance",
+          "ru": "Расстояние",
+          "kk": "Қашықтық"
+        },
+        {
+          "en": "area",
+          "ru": "Площадь",
+          "kk": "Аудан"
+        },
+        {
+          "en": "probability",
+          "ru": "Вероятность",
+          "kk": "Ықтималдық"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-02",
@@ -213,10 +411,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "two cases."
+        "ru": "3x=9 или −11, значит x=3 или −11/3. Выбираем 3.",
+        "kk": "3x=9 немесе −11, демек x=3 немесе −11/3. 3-ті таңдаймыз.",
+        "en": "3x=9 or −11, so x=3 or −11/3. Choose 3."
       },
       "stem_en": "Solve |3x+1|=10. Enter the larger solution.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve |3x+1|=10. Enter the larger solution.",
+        "ru": "Решите |3x+1|=10. Введите большее решение.",
+        "kk": "|3x+1|=10 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-03",
@@ -228,10 +434,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "divide by 2: |x-2|≤3."
+        "ru": "2|x−2|≤6 ⇒ −1≤x≤5. Максимум 5.",
+        "kk": "2|x−2|≤6 ⇒ −1≤x≤5. Ең үлкен мән 5.",
+        "en": "2|x−2|≤6 gives −1≤x≤5. Maximum 5."
       },
       "stem_en": "Solve |2x-4|≤6. Enter the greatest possible x.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve |2x-4|≤6. Enter the greatest possible x.",
+        "ru": "Решите |2x−4|≤6. Введите наибольшее допустимое x.",
+        "kk": "|2x−4|≤6 теңсіздігін шешіңіз. Ең үлкен жарамды x-ті енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-04",
@@ -243,7 +457,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "outside interval."
+        "ru": "x+2<−5 или x+2>5 ⇒ x<−7 или x>3.",
+        "kk": "x+2<−5 немесе x+2>5 ⇒ x<−7 немесе x>3.",
+        "en": "x+2<−5 or x+2>5 gives x<−7 or x>3."
       },
       "stem_en": "|x+2|>5 means:",
       "options_en": [
@@ -253,7 +469,35 @@
         "x<3"
       ],
       "key": "B",
-      "answer_en": "x<-7 or x>3"
+      "answer_en": "x<-7 or x>3",
+      "stem": {
+        "en": "|x+2|>5 means:",
+        "ru": "Что означает |x+2|>5?",
+        "kk": "|x+2|>5 теңсіздігі нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "-7<x<3",
+          "ru": "-7<x<3",
+          "kk": "-7<x<3"
+        },
+        {
+          "en": "x<-7 or x>3",
+          "ru": "x<−7 или x>3",
+          "kk": "x<−7 немесе x>3"
+        },
+        {
+          "en": "x>7",
+          "ru": "x>7",
+          "kk": "x>7"
+        },
+        {
+          "en": "x<3",
+          "ru": "x<3",
+          "kk": "x<3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-05",
@@ -265,10 +509,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "downward V vertex is maximum."
+        "ru": "−2|x+1|≤0, поэтому y≤4. При x=−1 получаем 4.",
+        "kk": "−2|x+1|≤0, сондықтан y≤4. x=−1 кезінде 4 шығады.",
+        "en": "−2|x+1|≤0, so y≤4; equality occurs at x=−1."
       },
       "stem_en": "What is the maximum value of y=-2|x+1|+4?",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "What is the maximum value of y=-2|x+1|+4?",
+        "ru": "Найдите максимум y=−2|x+1|+4.",
+        "kk": "y=−2|x+1|+4 функциясының максимумын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-06",
@@ -280,7 +532,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "horizontal sign trap."
+        "ru": "x+4=0 ⇒ x=−4, y=−3.",
+        "kk": "x+4=0 ⇒ x=−4, y=−3.",
+        "en": "x+4=0 gives x=−4, y=−3."
       },
       "stem_en": "Vertex of y=|x+4|-3?",
       "options_en": [
@@ -290,7 +544,35 @@
         "(4,3)"
       ],
       "key": "B",
-      "answer_en": "(-4,-3)"
+      "answer_en": "(-4,-3)",
+      "stem": {
+        "en": "Vertex of y=|x+4|-3?",
+        "ru": "Найдите вершину y=|x+4|−3.",
+        "kk": "y=|x+4|−3 графигінің төбесін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(4,-3)",
+          "ru": "(4,-3)",
+          "kk": "(4,-3)"
+        },
+        {
+          "en": "(-4,-3)",
+          "ru": "(-4,-3)",
+          "kk": "(-4,-3)"
+        },
+        {
+          "en": "(-4,3)",
+          "ru": "(-4,3)",
+          "kk": "(-4,3)"
+        },
+        {
+          "en": "(4,3)",
+          "ru": "(4,3)",
+          "kk": "(4,3)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-07",
@@ -302,10 +584,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "center is midpoint of solutions."
+        "ru": "a — середина между решениями: (1+9)/2=5.",
+        "kk": "a — шешімдердің ортасы: (1+9)/2=5.",
+        "en": "a is the midpoint (1+9)/2=5."
       },
       "stem_en": "|x-a|=4 has solutions 1 and 9. Find a.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "|x-a|=4 has solutions 1 and 9. Find a.",
+        "ru": "|x−a|=4 имеет решения 1 и 9. Найдите a.",
+        "kk": "|x−a|=4 теңдеуінің шешімдері 1 және 9. a мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-08",
@@ -317,7 +607,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "distance from 20 at most 3."
+        "ru": "|T−20|≤3 ⇒ 17≤T≤23.",
+        "kk": "|T−20|≤3 ⇒ 17≤T≤23.",
+        "en": "|T−20|≤3 gives 17≤T≤23."
       },
       "stem_en": "“Temperature is within 3° of 20°” means:",
       "options_en": [
@@ -327,7 +619,35 @@
         "T=20"
       ],
       "key": "B",
-      "answer_en": "17≤T≤23"
+      "answer_en": "17≤T≤23",
+      "stem": {
+        "en": "“Temperature is within 3° of 20°” means:",
+        "ru": "Температура отличается от 20° не более чем на 3°. Как это записать?",
+        "kk": "Температура 20°-тан 3°-тан артық ауытқымайды. Қалай жазылады?"
+      },
+      "options_localized": [
+        {
+          "en": "T≥23",
+          "ru": "T≥23",
+          "kk": "T≥23"
+        },
+        {
+          "en": "17≤T≤23",
+          "ru": "17≤T≤23",
+          "kk": "17≤T≤23"
+        },
+        {
+          "en": "T≤17",
+          "ru": "T≤17",
+          "kk": "T≤17"
+        },
+        {
+          "en": "T=20",
+          "ru": "T=20",
+          "kk": "T=20"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-09",
@@ -339,10 +659,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cases give -4 and -2/3."
+        "ru": "2x+3=x−1 ⇒ x=−4; 2x+3=−x+1 ⇒ x=−2/3. Большее −2/3.",
+        "kk": "2x+3=x−1 ⇒ x=−4; 2x+3=−x+1 ⇒ x=−2/3. Үлкені −2/3.",
+        "en": "The two branches give −4 and −2/3. Larger: −2/3."
       },
       "stem_en": "Solve |2x+3|=|x-1|. Enter the larger solution.",
-      "answer": "-2/3"
+      "answer": "-2/3",
+      "stem": {
+        "en": "Solve |2x+3|=|x-1|. Enter the larger solution.",
+        "ru": "Решите |2x+3|=|x−1|. Введите большее решение.",
+        "kk": "|2x+3|=|x−1| теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-absolute_value-2-10",
@@ -354,10 +682,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "integers -1 through 5."
+        "ru": "−1≤x≤5. Целых чисел 5−(−1)+1=7.",
+        "kk": "−1≤x≤5. Бүтін сандар саны 5−(−1)+1=7.",
+        "en": "−1≤x≤5 contains 5−(−1)+1=7 integers."
       },
       "stem_en": "How many integer solutions satisfy |x-2|≤3?",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "How many integer solutions satisfy |x-2|≤3?",
+        "ru": "Сколько целых решений у |x−2|≤3?",
+        "kk": "|x−2|≤3 теңсіздігінің неше бүтін шешімі бар?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-01",
@@ -369,7 +705,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "pattern recognition: difference of squares."
+        "ru": "x²−4²=(x−4)(x+4) — разность квадратов.",
+        "kk": "x²−4²=(x−4)(x+4) — квадраттар айырмасы.",
+        "en": "x²−4²=(x−4)(x+4), a difference of squares."
       },
       "stem_en": "x²-16 is which pattern?",
       "options_en": [
@@ -379,7 +717,35 @@
         "rational"
       ],
       "key": "B",
-      "answer_en": "difference of squares"
+      "answer_en": "difference of squares",
+      "stem": {
+        "en": "x²-16 is which pattern?",
+        "ru": "К какому типу относится x²−16?",
+        "kk": "x²−16 қай түрге жатады?"
+      },
+      "options_localized": [
+        {
+          "en": "perfect square",
+          "ru": "Полный квадрат",
+          "kk": "Толық квадрат"
+        },
+        {
+          "en": "difference of squares",
+          "ru": "Разность квадратов",
+          "kk": "Квадраттар айырмасы"
+        },
+        {
+          "en": "linear",
+          "ru": "Линейное выражение",
+          "kk": "Сызықтық өрнек"
+        },
+        {
+          "en": "rational",
+          "ru": "Рациональное выражение",
+          "kk": "Рационал өрнек"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-02",
@@ -391,7 +757,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factored form exposes factors/zeros."
+        "ru": "Разложение на множители позволяет приравнять каждый множитель к нулю.",
+        "kk": "Көбейткіштерге жіктеу әр көбейткішті нөлге теңестіруге мүмкіндік береді.",
+        "en": "Factored form exposes zeros using the zero-product property."
       },
       "stem_en": "Which form is usually best for reading zeros?",
       "options_en": [
@@ -401,7 +769,35 @@
         "table only"
       ],
       "key": "B",
-      "answer_en": "factored"
+      "answer_en": "factored",
+      "stem": {
+        "en": "Which form is usually best for reading zeros?",
+        "ru": "Какая форма многочлена удобнее для нахождения нулей?",
+        "kk": "Көпмүшенің нөлдерін табуға қай түрі ыңғайлы?"
+      },
+      "options_localized": [
+        {
+          "en": "expanded",
+          "ru": "Раскрытая",
+          "kk": "Ашылған"
+        },
+        {
+          "en": "factored",
+          "ru": "Разложенная на множители",
+          "kk": "Көбейткіштерге жіктелген"
+        },
+        {
+          "en": "decimal",
+          "ru": "Десятичная",
+          "kk": "Ондық"
+        },
+        {
+          "en": "table only",
+          "ru": "Только таблица",
+          "kk": "Тек кесте"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-03",
@@ -413,10 +809,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "expand then combine: 2x+12."
+        "ru": "4x+12−2x=2x+12. Постоянный член 12.",
+        "kk": "4x+12−2x=2x+12. Тұрақты мүше 12.",
+        "en": "4x+12−2x=2x+12. Constant term 12."
       },
       "stem_en": "Simplify 4(x+3)-2x. Enter the constant term.",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "Simplify 4(x+3)-2x. Enter the constant term.",
+        "ru": "Упростите 4(x+3)−2x. Введите постоянный член.",
+        "kk": "4(x+3)−2x өрнегін ықшамдаңыз. Тұрақты мүшені енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-04",
@@ -428,10 +832,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor out GCF 6."
+        "ru": "6x+12=6(x+2), поэтому k=2.",
+        "kk": "6x+12=6(x+2), сондықтан k=2.",
+        "en": "6x+12=6(x+2), so k=2."
       },
       "stem_en": "In 6x+12=6(x+k), find k.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "In 6x+12=6(x+k), find k.",
+        "ru": "В 6x+12=6(x+k) найдите k.",
+        "kk": "6x+12=6(x+k) теңдігінде k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-05",
@@ -443,7 +855,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "a²-b²=(a-b)(a+b)."
+        "ru": "x²−3²=(x−3)(x+3).",
+        "kk": "x²−3²=(x−3)(x+3).",
+        "en": "x²−3²=(x−3)(x+3)."
       },
       "stem_en": "Factor x²-9.",
       "options_en": [
@@ -453,7 +867,35 @@
         "prime"
       ],
       "key": "B",
-      "answer_en": "(x-3)(x+3)"
+      "answer_en": "(x-3)(x+3)",
+      "stem": {
+        "en": "Factor x²-9.",
+        "ru": "Разложите x²−9 на множители.",
+        "kk": "x²−9 өрнегін көбейткіштерге жіктеңіз."
+      },
+      "options_localized": [
+        {
+          "en": "(x-3)²",
+          "ru": "(x-3)²",
+          "kk": "(x-3)²"
+        },
+        {
+          "en": "(x-3)(x+3)",
+          "ru": "(x-3)(x+3)",
+          "kk": "(x-3)(x+3)"
+        },
+        {
+          "en": "(x-9)(x+1)",
+          "ru": "(x-9)(x+1)",
+          "kk": "(x-9)(x+1)"
+        },
+        {
+          "en": "prime",
+          "ru": "Неразложимо",
+          "kk": "Жіктелмейді"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-06",
@@ -465,10 +907,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "perfect-square trinomial."
+        "ru": "2a=10 ⇒ a=5; 5²=25.",
+        "kk": "2a=10 ⇒ a=5; 5²=25.",
+        "en": "Match middle coefficient 2a=10, giving a=5; 5²=25."
       },
       "stem_en": "If x²+10x+25=(x+a)², find a.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "If x²+10x+25=(x+a)², find a.",
+        "ru": "Если x²+10x+25=(x+a)², найдите a.",
+        "kk": "x²+10x+25=(x+a)² болса, a мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-07",
@@ -480,10 +930,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "same-base multiplication adds exponents."
+        "ru": "Показатели одинакового основания складываются: 2+3=5.",
+        "kk": "Негіздері бірдей дәрежелердің көрсеткіштері қосылады: 2+3=5.",
+        "en": "Add exponents for the same base: 2+3=5."
       },
       "stem_en": "Simplify x²·x³ to x^n. Find n.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Simplify x²·x³ to x^n. Find n.",
+        "ru": "Представьте x²·x³ в виде x^n. Найдите n.",
+        "kk": "x²·x³ өрнегін x^n түрінде жазыңыз. n мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-08",
@@ -495,7 +953,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "distributive multiplication."
+        "ru": "(x+2)(x+5)=x²+5x+2x+10=x²+7x+10.",
+        "kk": "(x+2)(x+5)=x²+5x+2x+10=x²+7x+10.",
+        "en": "(x+2)(x+5)=x²+5x+2x+10=x²+7x+10."
       },
       "stem_en": "A rectangle has sides x+2 and x+5. Which expression is its area?",
       "options_en": [
@@ -505,7 +965,35 @@
         "x²+3x+10"
       ],
       "key": "A",
-      "answer_en": "x²+7x+10"
+      "answer_en": "x²+7x+10",
+      "stem": {
+        "en": "A rectangle has sides x+2 and x+5. Which expression is its area?",
+        "ru": "Стороны прямоугольника x+2 и x+5. Каково выражение площади?",
+        "kk": "Тіктөртбұрыш қабырғалары x+2 және x+5. Ауданының өрнегі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "x²+7x+10",
+          "ru": "x²+7x+10",
+          "kk": "x²+7x+10"
+        },
+        {
+          "en": "2x+7",
+          "ru": "2x+7",
+          "kk": "2x+7"
+        },
+        {
+          "en": "x²+10",
+          "ru": "x²+10",
+          "kk": "x²+10"
+        },
+        {
+          "en": "x²+3x+10",
+          "ru": "x²+3x+10",
+          "kk": "x²+3x+10"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-09",
@@ -517,7 +1005,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "trap: missing middle term."
+        "ru": "(a+b)(a+b)=a²+ab+ab+b²=a²+2ab+b².",
+        "kk": "(a+b)(a+b)=a²+ab+ab+b²=a²+2ab+b².",
+        "en": "(a+b)(a+b)=a²+ab+ab+b²=a²+2ab+b²."
       },
       "stem_en": "Which is correct?",
       "options_en": [
@@ -527,7 +1017,35 @@
         "(a+b)²=a²+ab+b²"
       ],
       "key": "B",
-      "answer_en": "(a+b)²=a²+2ab+b²"
+      "answer_en": "(a+b)²=a²+2ab+b²",
+      "stem": {
+        "en": "Which is correct?",
+        "ru": "Какое тождество верно?",
+        "kk": "Қай тепе-теңдік дұрыс?"
+      },
+      "options_localized": [
+        {
+          "en": "(a+b)²=a²+b²",
+          "ru": "(a+b)²=a²+b²",
+          "kk": "(a+b)²=a²+b²"
+        },
+        {
+          "en": "(a+b)²=a²+2ab+b²",
+          "ru": "(a+b)²=a²+2ab+b²",
+          "kk": "(a+b)²=a²+2ab+b²"
+        },
+        {
+          "en": "(a+b)²=2a²+2b²",
+          "ru": "(a+b)²=2a²+2b²",
+          "kk": "(a+b)²=2a²+2b²"
+        },
+        {
+          "en": "(a+b)²=a²+ab+b²",
+          "ru": "(a+b)²=a²+ab+b²",
+          "kk": "(a+b)²=a²+ab+b²"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-10",
@@ -539,10 +1057,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "coefficient match 2a=14."
+        "ru": "2a=14 ⇒ a=7; 7²=49.",
+        "kk": "2a=14 ⇒ a=7; 7²=49.",
+        "en": "2a=14 gives a=7; 7²=49."
       },
       "stem_en": "(x+a)²=x²+14x+49. Find positive a.",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "(x+a)²=x²+14x+49. Find positive a.",
+        "ru": "(x+a)²=x²+14x+49. Найдите положительное a.",
+        "kk": "(x+a)²=x²+14x+49. Оң a мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-01",
@@ -554,7 +1080,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor before canceling."
+        "ru": "Разложить числитель: (x−5)(x+5). Затем сократить ненулевой общий множитель.",
+        "kk": "Алымды жіктеу: (x−5)(x+5). Кейін нөлден өзге ортақ көбейткішті қысқарту.",
+        "en": "Factor the numerator as (x−5)(x+5), then cancel the nonzero common factor."
       },
       "stem_en": "To simplify (x²-25)/(x-5), what should you do first?",
       "options_en": [
@@ -564,7 +1092,35 @@
         "square denominator"
       ],
       "key": "B",
-      "answer_en": "factor numerator"
+      "answer_en": "factor numerator",
+      "stem": {
+        "en": "To simplify (x²-25)/(x-5), what should you do first?",
+        "ru": "Каков первый шаг упрощения (x²−25)/(x−5)?",
+        "kk": "(x²−25)/(x−5) өрнегін ықшамдаудың алғашқы қадамы қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "add 25",
+          "ru": "Прибавить 25",
+          "kk": "25 қосу"
+        },
+        {
+          "en": "factor numerator",
+          "ru": "Разложить числитель",
+          "kk": "Алымды жіктеу"
+        },
+        {
+          "en": "cancel x",
+          "ru": "Сократить x",
+          "kk": "x-ті қысқарту"
+        },
+        {
+          "en": "square denominator",
+          "ru": "Возвести знаменатель в квадрат",
+          "kk": "Бөлімді квадраттау"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-02",
@@ -576,7 +1132,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "middle coefficient from sum."
+        "ru": "Раскрытие даёт x²+(p+q)x+pq. Отсюда p+q=11.",
+        "kk": "Жақшаны ашсақ x²+(p+q)x+pq. Осыдан p+q=11.",
+        "en": "Expand to x²+(p+q)x+pq, so p+q=11."
       },
       "stem_en": "In (x+p)(x+q)=x²+11x+24, what does p+q equal?",
       "options_en": [
@@ -586,7 +1144,35 @@
         "1"
       ],
       "key": "B",
-      "answer_en": "11"
+      "answer_en": "11",
+      "stem": {
+        "en": "In (x+p)(x+q)=x²+11x+24, what does p+q equal?",
+        "ru": "В (x+p)(x+q)=x²+11x+24 чему равно p+q?",
+        "kk": "(x+p)(x+q)=x²+11x+24 теңдігінде p+q неге тең?"
+      },
+      "options_localized": [
+        {
+          "en": "24",
+          "ru": "24",
+          "kk": "24"
+        },
+        {
+          "en": "11",
+          "ru": "11",
+          "kk": "11"
+        },
+        {
+          "en": "35",
+          "ru": "35",
+          "kk": "35"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-03",
@@ -598,10 +1184,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor GCF 2x."
+        "ru": "Выносим 2x: 2x(x+5). k=5.",
+        "kk": "2x-ті жақша сыртына шығарамыз: 2x(x+5). k=5.",
+        "en": "Factor 2x: 2x(x+5). k=5."
       },
       "stem_en": "2x²+10x=2x(x+k). Find k.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "2x²+10x=2x(x+k). Find k.",
+        "ru": "2x²+10x=2x(x+k). Найдите k.",
+        "kk": "2x²+10x=2x(x+k). k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-04",
@@ -613,10 +1207,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "simplifies to x+5."
+        "ru": "(x−5)(x+5)/(x−5)=x+5 при x≠5. Ответ 5.",
+        "kk": "(x−5)(x+5)/(x−5)=x+5, x≠5. Жауап 5.",
+        "en": "(x−5)(x+5)/(x−5)=x+5 for x≠5. Answer 5."
       },
       "stem_en": "Simplify (x²-25)/(x-5) for x≠5. Enter the constant added to x.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Simplify (x²-25)/(x-5) for x≠5. Enter the constant added to x.",
+        "ru": "Упростите (x²−25)/(x−5) при x≠5. Введите постоянное слагаемое при x.",
+        "kk": "x≠5 кезінде (x²−25)/(x−5) өрнегін ықшамдаңыз. x-ке қосылатын тұрақты санды енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-05",
@@ -628,10 +1230,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "(2x)^2-12x+9."
+        "ru": "4x²−12x+9. Коэффициент −12.",
+        "kk": "4x²−12x+9. Коэффициент −12.",
+        "en": "4x²−12x+9. Coefficient −12."
       },
       "stem_en": "Expand (2x-3)². Find the coefficient of x.",
-      "answer": "-12"
+      "answer": "-12",
+      "stem": {
+        "en": "Expand (2x-3)². Find the coefficient of x.",
+        "ru": "Раскройте (2x−3)². Найдите коэффициент при x.",
+        "kk": "(2x−3)² жақшасын ашыңыз. x коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-06",
@@ -643,7 +1253,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "only common factors cancel."
+        "ru": "Нет: x не общий множитель числителя. При x≠0 получаем 1+4/x.",
+        "kk": "Жоқ: x алымның ортақ көбейткіші емес. x≠0 кезінде 1+4/x шығады.",
+        "en": "No: x is not a common factor of the numerator. For x≠0 the expression equals 1+4/x."
       },
       "stem_en": "Can x be canceled in (x+4)/x?",
       "options_en": [
@@ -653,7 +1265,35 @@
         "only in Desmos"
       ],
       "key": "B",
-      "answer_en": "no, numerator is a sum"
+      "answer_en": "no, numerator is a sum",
+      "stem": {
+        "en": "Can x be canceled in (x+4)/x?",
+        "ru": "Можно ли сократить x в (x+4)/x?",
+        "kk": "(x+4)/x өрнегінде x-ті қысқартуға бола ма?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no, numerator is a sum",
+          "ru": "Нет, числитель — сумма",
+          "kk": "Жоқ, алым — қосынды"
+        },
+        {
+          "en": "yes if x>0",
+          "ru": "Да, если x>0",
+          "kk": "Иә, x>0 болса"
+        },
+        {
+          "en": "only in Desmos",
+          "ru": "Только в Desmos",
+          "kk": "Тек Desmos-та"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-07",
@@ -665,7 +1305,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "original domain survives."
+        "ru": "Исходный знаменатель не может быть нулём: x≠5.",
+        "kk": "Бастапқы бөлім нөл болмауы тиіс: x≠5.",
+        "en": "The original denominator cannot vanish: x≠5."
       },
       "stem_en": "After simplifying (x²-25)/(x-5) to x+5, which restriction remains?",
       "options_en": [
@@ -675,7 +1317,35 @@
         "none"
       ],
       "key": "C",
-      "answer_en": "x≠5"
+      "answer_en": "x≠5",
+      "stem": {
+        "en": "After simplifying (x²-25)/(x-5) to x+5, which restriction remains?",
+        "ru": "Какое ограничение сохраняется после упрощения (x²−25)/(x−5) до x+5?",
+        "kk": "(x²−25)/(x−5) өрнегін x+5-ке дейін ықшамдағанда қандай шектеу сақталады?"
+      },
+      "options_localized": [
+        {
+          "en": "x≠-5",
+          "ru": "x≠-5",
+          "kk": "x≠-5"
+        },
+        {
+          "en": "x≠0",
+          "ru": "x≠0",
+          "kk": "x≠0"
+        },
+        {
+          "en": "x≠5",
+          "ru": "x≠5",
+          "kk": "x≠5"
+        },
+        {
+          "en": "none",
+          "ru": "Нет ограничений",
+          "kk": "Шектеу жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-08",
@@ -687,10 +1357,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "coefficient match."
+        "ru": "Правая часть x²+8x+16, поэтому k=8.",
+        "kk": "Оң жағы x²+8x+16, сондықтан k=8.",
+        "en": "Expand the right side to x²+8x+16, so k=8."
       },
       "stem_en": "x²+kx+16=(x+4)². Find k.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "x²+kx+16=(x+4)². Find k.",
+        "ru": "x²+kx+16=(x+4)². Найдите k.",
+        "kk": "x²+kx+16=(x+4)². k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-09",
@@ -702,10 +1380,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "middle term -4ax=-12x."
+        "ru": "4x²−4ax+a². −4a=−12 ⇒ a=3; a²=9.",
+        "kk": "4x²−4ax+a². −4a=−12 ⇒ a=3; a²=9.",
+        "en": "Expand to 4x²−4ax+a². −4a=−12 gives a=3; a²=9."
       },
       "stem_en": "4x²-12x+9=(2x-a)². Find positive a.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "4x²-12x+9=(2x-a)². Find positive a.",
+        "ru": "4x²−12x+9=(2x−a)². Найдите положительное a.",
+        "kk": "4x²−12x+9=(2x−a)². Оң a мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-10",
@@ -717,10 +1403,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "RHS 3x²+12x+12; a=3,b=12."
+        "ru": "3(x²+4x+4)=3x²+12x+12. a+b=3+12=15.",
+        "kk": "3(x²+4x+4)=3x²+12x+12. a+b=3+12=15.",
+        "en": "3(x²+4x+4)=3x²+12x+12. a+b=15."
       },
       "stem_en": "ax²+bx+12=3(x+2)(x+2). Find a+b.",
-      "answer": "15"
+      "answer": "15",
+      "stem": {
+        "en": "ax²+bx+12=3(x+2)(x+2). Find a+b.",
+        "ru": "ax²+bx+12=3(x+2)(x+2). Найдите a+b.",
+        "kk": "ax²+bx+12=3(x+2)(x+2). a+b мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-01",
