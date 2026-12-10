@@ -116,6 +116,19 @@ class MvcIntegrationTest {
         var other=get(b,"/knowledge?lang=en");assertEquals(200,other.statusCode());
         assertFalse(other.body().contains(">1 / 1<"));
     }
+    @Test void gamificationMissionAndReviewArePersonal() throws Exception {
+        var a=browser();var b=browser();String route="/learn/fm/1?lang=en";
+        String page=get(a,route).body();
+        String body=form(page,"0");redirect(post(a,route,body));redirect(post(a,route,body));
+        redirect(post(a,route,form(get(a,route).body(),"7/8")));
+        var home=get(a,"/?lang=en");assertEquals(200,home.statusCode());assertTrue(home.body().contains("id=\"xpValue\">5 XP"));
+        assertTrue(home.body().contains("id=\"missionCount\">1/5"));
+        assertEquals(303,post(a,"/mission?lang=en","goal=10&csrf="+field(home.body(),"csrf")).statusCode());
+        assertEquals(400,post(a,"/mission?lang=en","goal=999&csrf="+field(home.body(),"csrf")).statusCode());
+        assertTrue(get(a,"/?lang=en").body().contains("id=\"missionCount\">1/10"));
+        assertTrue(get(b,"/?lang=en").body().contains("id=\"xpValue\">0 XP"));
+        assertTrue(get(a,"/review?lang=en").body().contains("id=\"dueCount\">0"));
+    }
     @Test void concurrentSubmissionsOnlyOneFirstAttempt() throws Exception {
         var c=browser();String route="/learn/fm/1?lang=en";
         String one=form(get(c,route).body(),"7/8"),two=form(get(c,route).body(),"7/8");

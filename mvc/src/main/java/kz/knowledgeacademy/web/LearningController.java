@@ -6,6 +6,7 @@ import kz.knowledgeacademy.learning.LearningHistory;
 import kz.knowledgeacademy.learning.TransferService;
 import kz.knowledgeacademy.learning.TutorService;
 import kz.knowledgeacademy.learning.MasteryService;
+import kz.knowledgeacademy.learning.LearningProgress;
 import java.util.*;
 import org.springframework.http.*;
 import org.springframework.stereotype.Controller;
@@ -22,7 +23,8 @@ public class LearningController {
     private final TransferService transfers;
     private final TutorService tutor;
     private final MasteryService mastery;
-    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers,TutorService tutor,MasteryService mastery){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;this.tutor=tutor;this.mastery=mastery;}
+    private final LearningProgress progress;
+    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers,TutorService tutor,MasteryService mastery,LearningProgress progress){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;this.tutor=tutor;this.mastery=mastery;this.progress=progress;}
     private static String language(String lang){
         if(!Set.of("ru","kk","en").contains(lang))throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Unknown language");
         return lang;
@@ -33,7 +35,18 @@ public class LearningController {
         model.addAttribute("lang",language(lang));privatePage(res);
         UUID learner=browser.getOrCreate(req,res);
         model.addAttribute("banks",banks.banks());model.addAttribute("total",banks.total());
-        model.addAttribute("summary",history.summary(learner));return "home";
+        model.addAttribute("summary",history.summary(learner));model.addAttribute("rewards",progress.rewards(learner));model.addAttribute("csrf",browser.csrf(req));return "home";
+    }
+    @GetMapping("/review")
+    public String review(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
+        model.addAttribute("lang",language(lang));privatePage(res);
+        UUID learner=browser.getOrCreate(req,res);model.addAttribute("reviews",progress.queue(learner));return "review";
+    }
+    @PostMapping("/mission")
+    public RedirectView mission(@RequestParam(defaultValue="ru") String lang,@RequestParam int goal,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);
+        try{progress.goal(browser.require(req,csrf),goal);}catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid goal");}
+        var redirect=new RedirectView("/?lang="+lang,true);redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
     }
     @GetMapping("/knowledge")
     public String knowledge(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
