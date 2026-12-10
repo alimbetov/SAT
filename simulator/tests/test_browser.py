@@ -1253,12 +1253,29 @@ class SimulatorTests(unittest.TestCase):
         payload["profiles"]={}
         self.page.locator("#backupFile").set_input_files({"name":"valid.json","mimeType":"application/json","buffer":json.dumps(payload).encode()})
         expect(self.page.locator("#backupRestore")).to_be_enabled()
-        self.page.evaluate("Storage.prototype.setItem=function(){throw new Error('quota')}")
+        # Use an explicit block: Playwright otherwise executes the returned
+        # assigned function during evaluate, before the restore is exercised.
+        self.page.evaluate("""() => {
+            window.originalSetItem = Storage.prototype.setItem;
+            Storage.prototype.setItem = function() {
+                throw new DOMException("Simulated quota exhaustion", "QuotaExceededError");
+            };
+        }""")
+        try:
+            self.page.once("dialog",lambda d:d.accept())
+            self.page.locator("#backupRestore").click()
+            expect(self.page.locator("#backupStatus")).to_contain_text("Текущий прогресс не изменён")
+            self.assertEqual(self.page.evaluate("localStorage.getItem(key)"),before)
+            self.assertEqual(self.page.evaluate("Object.keys(store).length"),1)
+            expect(self.page.locator("#backupRestore")).to_be_enabled()
+        finally:
+            self.page.evaluate("() => { Storage.prototype.setItem = window.originalSetItem; delete window.originalSetItem; }")
+        # The same validated backup remains available after storage recovers.
         self.page.once("dialog",lambda d:d.accept())
         self.page.locator("#backupRestore").click()
-        expect(self.page.locator("#backupStatus")).to_contain_text("Текущий прогресс не изменён")
-        self.assertEqual(self.page.evaluate("localStorage.getItem(key)"),before)
-        self.assertEqual(self.page.evaluate("Object.keys(store).length"),1)
+        expect(self.page.locator("#backupStatus")).to_contain_text("Прогресс восстановлен")
+        self.assertEqual(self.page.evaluate("localStorage.getItem(key)"),"{}")
+        self.assertEqual(self.page.evaluate("Object.keys(store).length"),0)
 
     def test_family_release_responsive_language_matrix(self):
         self.select_hero("Iron Man")
