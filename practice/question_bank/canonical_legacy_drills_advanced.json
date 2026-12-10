@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending. R5.5A: 40 absolute-value and equivalent-expression drills localized; English explanations rewritten. Repeated stem absolute_value-1-10 / 2-02 remains for later deduplication. R5.5B: exponential and nonlinear systems, 80/180 trilingual drills. Independent review pending.",
+  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending. R5.5A: 40 absolute-value and equivalent-expression drills localized; English explanations rewritten. Repeated stem absolute_value-1-10 / 2-02 remains for later deduplication. R5.5B: exponential and nonlinear systems, 80/180 trilingual drills. Independent review pending. R5.5C.1: nonlinear functions and polynomial functions localized; 120/180. Original keys preserved.",
   "questions": [
     {
       "id": "PV2-DR-ADV-absolute_value-1-01",
@@ -2810,7 +2810,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "squared variable."
+        "ru": "y=x²+1 имеет ненулевой квадратный член; остальные имеют вид y=mx+b.",
+        "kk": "y=x²+1 өрнегінде нөлден өзге квадрат мүше бар; қалғандары y=mx+b түрінде.",
+        "en": "y=x²+1 has a nonzero quadratic term; the others have form y=mx+b."
       },
       "stem_en": "Which is nonlinear?",
       "options_en": [
@@ -2820,7 +2822,35 @@
         "y=7"
       ],
       "key": "C",
-      "answer_en": "y=x²+1"
+      "answer_en": "y=x²+1",
+      "stem": {
+        "en": "Which is nonlinear?",
+        "ru": "Какое уравнение нелинейное?",
+        "kk": "Қай теңдеу сызықтық емес?"
+      },
+      "options_localized": [
+        {
+          "en": "y=3x+2",
+          "ru": "y=3x+2",
+          "kk": "y=3x+2"
+        },
+        {
+          "en": "y=-5x",
+          "ru": "y=-5x",
+          "kk": "y=-5x"
+        },
+        {
+          "en": "y=x²+1",
+          "ru": "y=x²+1",
+          "kk": "y=x²+1"
+        },
+        {
+          "en": "y=7",
+          "ru": "y=7",
+          "kk": "y=7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-02",
@@ -2832,7 +2862,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "variable in exponent."
+        "ru": "Переменная в показателе степени, основание 1,2>1. Это экспоненциальный рост.",
+        "kk": "Айнымалы дәреже көрсеткішінде, негізі 1,2>1. Бұл көрсеткіштік өсу.",
+        "en": "The variable is in the exponent with base 1.2>1: exponential growth."
       },
       "stem_en": "y=3(1.2)^x belongs to which family?",
       "options_en": [
@@ -2842,7 +2874,35 @@
         "absolute"
       ],
       "key": "B",
-      "answer_en": "exponential"
+      "answer_en": "exponential",
+      "stem": {
+        "en": "y=3(1.2)^x belongs to which family?",
+        "ru": "К какому семейству относится y=3(1,2)^x?",
+        "kk": "y=3(1,2)^x қай функция түріне жатады?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "rational",
+          "ru": "Рациональная",
+          "kk": "Рационал"
+        },
+        {
+          "en": "absolute",
+          "ru": "С модулем",
+          "kk": "Модульді"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-03",
@@ -2854,7 +2914,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "variable in denominator."
+        "ru": "Это отношение многочленов, определённое при x≠0: рациональная функция.",
+        "kk": "Бұл x≠0 кезінде анықталған көпмүшелердің қатынасы: рационал функция.",
+        "en": "It is a ratio of polynomials defined for x≠0: a rational function."
       },
       "stem_en": "y=1/x is:",
       "options_en": [
@@ -2864,7 +2926,35 @@
         "linear"
       ],
       "key": "A",
-      "answer_en": "rational"
+      "answer_en": "rational",
+      "stem": {
+        "en": "y=1/x is:",
+        "ru": "К какому типу относится y=1/x?",
+        "kk": "y=1/x қай функция түріне жатады?"
+      },
+      "options_localized": [
+        {
+          "en": "rational",
+          "ru": "Рациональная",
+          "kk": "Рационал"
+        },
+        {
+          "en": "quadratic",
+          "ru": "Квадратичная",
+          "kk": "Квадраттық"
+        },
+        {
+          "en": "radical",
+          "ru": "С корнем",
+          "kk": "Түбірлі"
+        },
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-04",
@@ -2876,10 +2966,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "evaluate."
+        "ru": "Подставляем 3: 3²+4=9+4=13.",
+        "kk": "3-ті қоямыз: 3²+4=9+4=13.",
+        "en": "Substitute 3: 3²+4=13."
       },
       "stem_en": "If f(x)=x²+4, find f(3).",
-      "answer": "13"
+      "answer": "13",
+      "stem": {
+        "en": "If f(x)=x²+4, find f(3).",
+        "ru": "Если f(x)=x²+4, найдите f(3).",
+        "kk": "f(x)=x²+4 болса, f(3) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-05",
@@ -2891,7 +2989,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "inside opposite, outside same."
+        "ru": "x−4 сдвигает вправо на 4; +1 сдвигает вверх на 1. Вершина (4,1).",
+        "kk": "x−4 оңға 4-ке, +1 жоғары 1-ге жылжытады. Төбесі (4,1).",
+        "en": "x−4 shifts right 4; +1 shifts up 1. Vertex (4,1)."
       },
       "stem_en": "y=(x-4)²+1 shifts y=x²:",
       "options_en": [
@@ -2901,7 +3001,35 @@
         "left1 down4"
       ],
       "key": "B",
-      "answer_en": "right4 up1"
+      "answer_en": "right4 up1",
+      "stem": {
+        "en": "y=(x-4)²+1 shifts y=x²:",
+        "ru": "Как y=(x−4)²+1 сдвигает график y=x²?",
+        "kk": "y=(x−4)²+1 өрнегі y=x² графигін қалай жылжытады?"
+      },
+      "options_localized": [
+        {
+          "en": "left4 up1",
+          "ru": "Влево 4, вверх 1",
+          "kk": "Солға 4, жоғары 1"
+        },
+        {
+          "en": "right4 up1",
+          "ru": "Вправо 4, вверх 1",
+          "kk": "Оңға 4, жоғары 1"
+        },
+        {
+          "en": "right1 up4",
+          "ru": "Вправо 1, вверх 4",
+          "kk": "Оңға 1, жоғары 4"
+        },
+        {
+          "en": "left1 down4",
+          "ru": "Влево 1, вниз 4",
+          "kk": "Солға 1, төмен 4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-06",
@@ -2913,10 +3041,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x=0."
+        "ru": "При x=0 степень равна 1, поэтому начальное значение 10.",
+        "kk": "x=0 кезінде дәреже 1-ге тең, сондықтан бастапқы мән 10.",
+        "en": "At x=0 the exponential factor is 1, so initial value is 10."
       },
       "stem_en": "Find the initial value of 10(1.2)^x.",
-      "answer": "10"
+      "answer": "10",
+      "stem": {
+        "en": "Find the initial value of 10(1.2)^x.",
+        "ru": "Найдите начальное значение 10(1,2)^x.",
+        "kk": "10(1,2)^x функциясының бастапқы мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-07",
@@ -2928,7 +3064,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "|x|."
+        "ru": "y=|x| состоит из лучей y=x при x≥0 и y=−x при x<0.",
+        "kk": "y=|x| графигі x≥0 кезінде y=x, x<0 кезінде y=−x сәулелерінен тұрады.",
+        "en": "y=|x| consists of rays y=x for x≥0 and y=−x for x<0."
       },
       "stem_en": "Which family has a basic V-shaped graph?",
       "options_en": [
@@ -2938,7 +3076,35 @@
         "rational"
       ],
       "key": "A",
-      "answer_en": "absolute value"
+      "answer_en": "absolute value",
+      "stem": {
+        "en": "Which family has a basic V-shaped graph?",
+        "ru": "У какого семейства базовый график V-образный?",
+        "kk": "Қай функцияның негізгі графигі V тәрізді?"
+      },
+      "options_localized": [
+        {
+          "en": "absolute value",
+          "ru": "Модуль",
+          "kk": "Модуль"
+        },
+        {
+          "en": "radical",
+          "ru": "С корнем",
+          "kk": "Түбірлі"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "rational",
+          "ru": "Рациональная",
+          "kk": "Рационал"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-08",
@@ -2950,10 +3116,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "radicand ≥0."
+        "ru": "Подкоренное выражение должно быть неотрицательно: x−2≥0. Минимум 2.",
+        "kk": "Түбір астындағы өрнек теріс емес: x−2≥0. Ең кіші мән 2.",
+        "en": "Require x−2≥0, so the least allowed x is 2."
       },
       "stem_en": "Find the least x in the domain of √(x-2).",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "Find the least x in the domain of √(x-2).",
+        "ru": "Найдите наименьшее x в области определения √(x−2).",
+        "kk": "√(x−2) өрнегінің анықталу облысындағы ең кіші x-ті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-09",
@@ -2965,7 +3139,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "horizontal shift sign trap."
+        "ru": "Чтобы получить прежнее значение f(a), нужно x=a+3. Сдвиг вправо на 3.",
+        "kk": "Бұрынғы f(a) мәнін алу үшін x=a+3 керек. Оңға 3-ке жылжиды.",
+        "en": "To retain f(a), take x=a+3. Shift right 3."
       },
       "stem_en": "f(x-3) shifts the graph:",
       "options_en": [
@@ -2975,7 +3151,35 @@
         "down3"
       ],
       "key": "B",
-      "answer_en": "right3"
+      "answer_en": "right3",
+      "stem": {
+        "en": "f(x-3) shifts the graph:",
+        "ru": "Как f(x−3) сдвигает график?",
+        "kk": "f(x−3) графикті қалай жылжытады?"
+      },
+      "options_localized": [
+        {
+          "en": "left3",
+          "ru": "Влево 3",
+          "kk": "Солға 3"
+        },
+        {
+          "en": "right3",
+          "ru": "Вправо 3",
+          "kk": "Оңға 3"
+        },
+        {
+          "en": "up3",
+          "ru": "Вверх 3",
+          "kk": "Жоғары 3"
+        },
+        {
+          "en": "down3",
+          "ru": "Вниз 3",
+          "kk": "Төмен 3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-10",
@@ -2987,10 +3191,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "substitute point."
+        "ru": "15=4a+7 ⇒ 4a=8 ⇒ a=2.",
+        "kk": "15=4a+7 ⇒ 4a=8 ⇒ a=2.",
+        "en": "15=4a+7, so a=2."
       },
       "stem_en": "f(x)=a(x-2)²+7 passes through (4,15). Find a.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "f(x)=a(x-2)²+7 passes through (4,15). Find a.",
+        "ru": "f(x)=a(x−2)²+7 проходит через (4,15). Найдите a.",
+        "kk": "f(x)=a(x−2)²+7 графигі (4,15) арқылы өтеді. a табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-01",
@@ -3002,7 +3214,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiplicative pattern."
+        "ru": "При равных шагах x и положительном постоянном отношении подходит экспоненциальная модель.",
+        "kk": "x қадамдары бірдей және тұрақты қатынас оң болса, көрсеткіштік модель сәйкеседі.",
+        "en": "With equal input steps and a constant positive ratio, an exponential model fits."
       },
       "stem_en": "A table has constant ratio, not constant difference. Best family?",
       "options_en": [
@@ -3012,7 +3226,35 @@
         "absolute"
       ],
       "key": "B",
-      "answer_en": "exponential"
+      "answer_en": "exponential",
+      "stem": {
+        "en": "A table has constant ratio, not constant difference. Best family?",
+        "ru": "В таблице постоянное отношение, но не постоянная разность. Какое семейство подходит лучше?",
+        "kk": "Кестеде тұрақты айырма емес, тұрақты қатынас бар. Қай функция түрі жақсы сәйкеседі?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "quadratic",
+          "ru": "Квадратичная",
+          "kk": "Квадраттық"
+        },
+        {
+          "en": "absolute",
+          "ru": "С модулем",
+          "kk": "Модульді"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-02",
@@ -3024,7 +3266,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "one turning point/U-shape."
+        "ru": "Парабола y=ax²+bx+c при a>0 имеет U-образный вид. Это характерный признак квадратичной функции, не доказательство по одной форме.",
+        "kk": "a>0 болғанда y=ax²+bx+c параболасы U тәрізді. Бұл квадраттық функцияның белгісі, бірақ пішіннің өзі дәлел емес.",
+        "en": "An upward-opening quadratic is U-shaped; this suggests a quadratic, but shape alone is not proof."
       },
       "stem_en": "A clear U-shaped graph suggests:",
       "options_en": [
@@ -3034,7 +3278,35 @@
         "rational only"
       ],
       "key": "A",
-      "answer_en": "quadratic"
+      "answer_en": "quadratic",
+      "stem": {
+        "en": "A clear U-shaped graph suggests:",
+        "ru": "Какое семейство предполагает U-образный график?",
+        "kk": "U тәрізді график қай функция түрін меңзейді?"
+      },
+      "options_localized": [
+        {
+          "en": "quadratic",
+          "ru": "Квадратичная",
+          "kk": "Квадраттық"
+        },
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "rational only",
+          "ru": "Только рациональная",
+          "kk": "Тек рационал"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-03",
@@ -3046,10 +3318,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "denominator restriction."
+        "ru": "Знаменатель не может равняться нулю: x−5≠0, поэтому x≠5.",
+        "kk": "Бөлім нөлге тең болмауы тиіс: x−5≠0, сондықтан x≠5.",
+        "en": "The denominator cannot vanish: x−5≠0, so exclude 5."
       },
       "stem_en": "For y=1/(x-5), which x is excluded?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "For y=1/(x-5), which x is excluded?",
+        "ru": "Для y=1/(x−5) какое x исключено?",
+        "kk": "y=1/(x−5) үшін қай x жарамсыз?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-04",
@@ -3061,7 +3341,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "inside left3, outside down2."
+        "ru": "x+3 сдвигает влево на 3; −2 вниз на 2. Начало графика (−3,−2).",
+        "kk": "x+3 солға 3-ке, −2 төмен 2-ге жылжытады. График басы (−3,−2).",
+        "en": "Shift left 3 and down 2; endpoint (−3,−2)."
       },
       "stem_en": "y=√(x+3)-2 shifts y=√x:",
       "options_en": [
@@ -3071,7 +3353,35 @@
         "right3 down2"
       ],
       "key": "B",
-      "answer_en": "left3 down2"
+      "answer_en": "left3 down2",
+      "stem": {
+        "en": "y=√(x+3)-2 shifts y=√x:",
+        "ru": "Как y=√(x+3)−2 сдвигает y=√x?",
+        "kk": "y=√(x+3)−2 графигі y=√x графигін қалай жылжытады?"
+      },
+      "options_localized": [
+        {
+          "en": "right3 up2",
+          "ru": "Вправо 3, вверх 2",
+          "kk": "Оңға 3, жоғары 2"
+        },
+        {
+          "en": "left3 down2",
+          "ru": "Влево 3, вниз 2",
+          "kk": "Солға 3, төмен 2"
+        },
+        {
+          "en": "left2 down3",
+          "ru": "Влево 2, вниз 3",
+          "kk": "Солға 2, төмен 3"
+        },
+        {
+          "en": "right3 down2",
+          "ru": "Вправо 3, вниз 2",
+          "kk": "Оңға 3, төмен 2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-05",
@@ -3083,10 +3393,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "vertex minimum."
+        "ru": "Квадрат ≥0, равен нулю при x=1. Минимум 4.",
+        "kk": "Квадрат ≥0, x=1 кезінде нөл. Минимум 4.",
+        "en": "The square is nonnegative and vanishes at x=1, so minimum 4."
       },
       "stem_en": "Find the minimum value of y=(x-1)²+4.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Find the minimum value of y=(x-1)²+4.",
+        "ru": "Найдите минимум y=(x−1)²+4.",
+        "kk": "y=(x−1)²+4 функциясының минимумын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-06",
@@ -3098,7 +3416,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "opens downward."
+        "ru": "a(x−h)²≤0, поэтому y≤k. При x=h достигается максимум k.",
+        "kk": "a(x−h)²≤0, сондықтан y≤k. x=h кезінде максимум k алынады.",
+        "en": "a(x−h)²≤0, so y≤k with maximum k at x=h."
       },
       "stem_en": "If a<0 in a(x-h)²+k, the vertex is generally:",
       "options_en": [
@@ -3108,7 +3428,35 @@
         "undefined"
       ],
       "key": "B",
-      "answer_en": "maximum"
+      "answer_en": "maximum",
+      "stem": {
+        "en": "If a<0 in a(x-h)²+k, the vertex is generally:",
+        "ru": "При a<0 в a(x−h)²+k вершина является чем?",
+        "kk": "a(x−h)²+k өрнегінде a<0 болса, төбе не болады?"
+      },
+      "options_localized": [
+        {
+          "en": "minimum",
+          "ru": "Минимум",
+          "kk": "Минимум"
+        },
+        {
+          "en": "maximum",
+          "ru": "Максимум",
+          "kk": "Максимум"
+        },
+        {
+          "en": "x-intercept",
+          "ru": "Пересечение с осью x",
+          "kk": "x осімен қиылысу"
+        },
+        {
+          "en": "undefined",
+          "ru": "Не определено",
+          "kk": "Анықталмаған"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-07",
@@ -3120,10 +3468,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "f(0)=a."
+        "ru": "f(0)=a·1=a. Коэффициент 1.",
+        "kk": "f(0)=a·1=a. Коэффициент 1.",
+        "en": "f(0)=a·1=a, coefficient 1."
       },
       "stem_en": "For f(x)=a(1.3)^x, express f(0) in terms of a. Enter coefficient multiplying a.",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "For f(x)=a(1.3)^x, express f(0) in terms of a. Enter coefficient multiplying a.",
+        "ru": "Для f(x)=a(1,3)^x выразите f(0) через a. Введите коэффициент при a.",
+        "kk": "f(x)=a(1,3)^x үшін f(0)-ді a арқылы өрнектеңіз. a коэффициентін енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-08",
@@ -3135,7 +3491,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "exponential signature."
+        "ru": "Одинаковый процент за равные интервалы означает постоянный множитель, то есть экспоненциальную модель.",
+        "kk": "Бірдей аралықтардағы бірдей пайыз тұрақты көбейткішті, яғни көрсеткіштік модельді білдіреді.",
+        "en": "The same percentage change over equal intervals gives a constant multiplier: exponential."
       },
       "stem_en": "Constant percentage change suggests:",
       "options_en": [
@@ -3145,7 +3503,35 @@
         "radical"
       ],
       "key": "B",
-      "answer_en": "exponential"
+      "answer_en": "exponential",
+      "stem": {
+        "en": "Constant percentage change suggests:",
+        "ru": "На какое семейство указывает постоянное процентное изменение?",
+        "kk": "Тұрақты пайыздық өзгеріс қай функция түрін көрсетеді?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Көрсеткіштік"
+        },
+        {
+          "en": "absolute",
+          "ru": "С модулем",
+          "kk": "Модульді"
+        },
+        {
+          "en": "radical",
+          "ru": "С корнем",
+          "kk": "Түбірлі"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-09",
@@ -3157,10 +3543,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "vertical shift +5; point moves to (3,8)."
+        "ru": "Сдвиг вправо на 2 и вверх на 5 даёт (3,8). Ответ 8.",
+        "kk": "Оңға 2-ге, жоғары 5-ке жылжыту (3,8) береді. Жауап 8.",
+        "en": "Shift right 2 and up 5 to (3,8); y=8."
       },
       "stem_en": "If point (1,3) lies on y=f(x), what is the y-coordinate of the corresponding point after transformation g(x)=f(x-2)+5?",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "If point (1,3) lies on y=f(x), what is the y-coordinate of the corresponding point after transformation g(x)=f(x-2)+5?",
+        "ru": "Точка (1,3) лежит на y=f(x). Найдите ординату соответствующей точки g(x)=f(x−2)+5.",
+        "kk": "(1,3) нүктесі y=f(x) графигінде жатыр. g(x)=f(x−2)+5 сәйкес нүктесінің ординатасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-10",
@@ -3172,10 +3566,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "10=2a+2."
+        "ru": "10=a|5−3|+2=2a+2 ⇒ a=4.",
+        "kk": "10=a|5−3|+2=2a+2 ⇒ a=4.",
+        "en": "10=2a+2 gives a=4."
       },
       "stem_en": "y=a|x-3|+2 passes through (5,10). Find a.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "y=a|x-3|+2 passes through (5,10). Find a.",
+        "ru": "y=a|x−3|+2 проходит через (5,10). Найдите a.",
+        "kk": "y=a|x−3|+2 графигі (5,10) арқылы өтеді. a табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-01",
@@ -3187,10 +3589,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "highest exponent."
+        "ru": "Наибольший показатель при ненулевом коэффициенте равен 5.",
+        "kk": "Нөлден өзге коэффициенті бар ең үлкен көрсеткіш 5.",
+        "en": "The highest exponent with nonzero coefficient is 5."
       },
       "stem_en": "What is the degree of 4x^5-2x²+7?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "What is the degree of 4x^5-2x²+7?",
+        "ru": "Какова степень 4x^5−2x²+7?",
+        "kk": "4x^5−2x²+7 көпмүшесінің дәрежесі қандай?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-02",
@@ -3202,10 +3612,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "coefficient of highest-degree term."
+        "ru": "Старший член −3x⁴, его коэффициент −3.",
+        "kk": "Бас мүше −3x⁴, оның коэффициенті −3.",
+        "en": "The leading term is −3x⁴, coefficient −3."
       },
       "stem_en": "What is the leading coefficient of -3x^4+x-8?",
-      "answer": "-3"
+      "answer": "-3",
+      "stem": {
+        "en": "What is the leading coefficient of -3x^4+x-8?",
+        "ru": "Найдите старший коэффициент −3x^4+x−8.",
+        "kk": "−3x^4+x−8 көпмүшесінің бас коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-03",
@@ -3217,10 +3635,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor theorem."
+        "ru": "f(x)=(x−3)q(x), значит f(3)=0.",
+        "kk": "f(x)=(x−3)q(x), демек f(3)=0.",
+        "en": "f(x)=(x−3)q(x), so f(3)=0."
       },
       "stem_en": "If (x-3) is a factor of f(x), find f(3).",
-      "answer": "0"
+      "answer": "0",
+      "stem": {
+        "en": "If (x-3) is a factor of f(x), find f(3).",
+        "ru": "Если (x−3) — множитель f(x), найдите f(3).",
+        "kk": "(x−3) f(x) көбейткіші болса, f(3) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-04",
@@ -3232,7 +3658,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factorization (x-3)(x-4)."
+        "ru": "−3 и −4 дают сумму −7 и произведение 12. Разложение (x−3)(x−4).",
+        "kk": "−3 және −4 қосындысы −7, көбейтіндісі 12. Жіктеу (x−3)(x−4).",
+        "en": "−3 and −4 sum to −7 and multiply to 12: (x−3)(x−4)."
       },
       "stem_en": "Which is a factor of x²-7x+12?",
       "options_en": [
@@ -3242,7 +3670,35 @@
         "x-12"
       ],
       "key": "B",
-      "answer_en": "x-3"
+      "answer_en": "x-3",
+      "stem": {
+        "en": "Which is a factor of x²-7x+12?",
+        "ru": "Какой множитель входит в x²−7x+12?",
+        "kk": "x²−7x+12 өрнегінің қай көбейткіші бар?"
+      },
+      "options_localized": [
+        {
+          "en": "x+3",
+          "ru": "x+3",
+          "kk": "x+3"
+        },
+        {
+          "en": "x-3",
+          "ru": "x-3",
+          "kk": "x-3"
+        },
+        {
+          "en": "x+4",
+          "ru": "x+4",
+          "kk": "x+4"
+        },
+        {
+          "en": "x-12",
+          "ru": "x-12",
+          "kk": "x-12"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-05",
@@ -3254,10 +3710,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "remainder theorem: f(2)."
+        "ru": "По теореме об остатке r=f(2)=8−4+5=9.",
+        "kk": "Қалдық теоремасы бойынша r=f(2)=8−4+5=9.",
+        "en": "By the remainder theorem, r=f(2)=8−4+5=9."
       },
       "stem_en": "For f(x)=x³-2x+5, find the remainder when divided by (x-2).",
-      "answer": "9"
+      "answer": "9",
+      "stem": {
+        "en": "For f(x)=x³-2x+5, find the remainder when divided by (x-2).",
+        "ru": "Для f(x)=x³−2x+5 найдите остаток от деления на (x−2).",
+        "kk": "f(x)=x³−2x+5 көпмүшесін (x−2)-ге бөлгендегі қалдықты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-06",
@@ -3269,7 +3733,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "root r ↔ factor (x-r)."
+        "ru": "Корню r соответствует множитель x−r, значит x+4.",
+        "kk": "r түбіріне x−r көбейткіші сәйкес, демек x+4.",
+        "en": "Root r corresponds to factor x−r; hence x+4."
       },
       "stem_en": "Root -4 corresponds to which factor?",
       "options_en": [
@@ -3279,7 +3745,35 @@
         "x²-4"
       ],
       "key": "B",
-      "answer_en": "x+4"
+      "answer_en": "x+4",
+      "stem": {
+        "en": "Root -4 corresponds to which factor?",
+        "ru": "Какому множителю соответствует корень −4?",
+        "kk": "−4 түбіріне қай көбейткіш сәйкес?"
+      },
+      "options_localized": [
+        {
+          "en": "x-4",
+          "ru": "x-4",
+          "kk": "x-4"
+        },
+        {
+          "en": "x+4",
+          "ru": "x+4",
+          "kk": "x+4"
+        },
+        {
+          "en": "4x+1",
+          "ru": "4x+1",
+          "kk": "4x+1"
+        },
+        {
+          "en": "x²-4",
+          "ru": "x²-4",
+          "kk": "x²-4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-07",
@@ -3291,10 +3785,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "expand or use sum of constants."
+        "ru": "Раскрываем: x²+5x+2x+10=x²+7x+10. k=7.",
+        "kk": "Жақшаны ашамыз: x²+5x+2x+10=x²+7x+10. k=7.",
+        "en": "Expand to x²+7x+10; k=7."
       },
       "stem_en": "In (x+2)(x+5)=x²+kx+10, find k.",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "In (x+2)(x+5)=x²+kx+10, find k.",
+        "ru": "В (x+2)(x+5)=x²+kx+10 найдите k.",
+        "kk": "(x+2)(x+5)=x²+kx+10 теңдігінде k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-08",
@@ -3306,7 +3808,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "grouping gives (x²-1)(x-4)."
+        "ru": "Группируем: x²(x−4)−(x−4)=(x−4)(x²−1).",
+        "kk": "Топтаймыз: x²(x−4)−(x−4)=(x−4)(x²−1).",
+        "en": "Group terms: x²(x−4)−(x−4)=(x−4)(x²−1)."
       },
       "stem_en": "Which factor appears in x³-4x²-x+4?",
       "options_en": [
@@ -3316,7 +3820,35 @@
         "none"
       ],
       "key": "A",
-      "answer_en": "x-4"
+      "answer_en": "x-4",
+      "stem": {
+        "en": "Which factor appears in x³-4x²-x+4?",
+        "ru": "Какой множитель входит в x³−4x²−x+4?",
+        "kk": "x³−4x²−x+4 өрнегінің қай көбейткіші бар?"
+      },
+      "options_localized": [
+        {
+          "en": "x-4",
+          "ru": "x-4",
+          "kk": "x-4"
+        },
+        {
+          "en": "x-2",
+          "ru": "x-2",
+          "kk": "x-2"
+        },
+        {
+          "en": "x+4",
+          "ru": "x+4",
+          "kk": "x+4"
+        },
+        {
+          "en": "none",
+          "ru": "Ни один",
+          "kk": "Ешқайсысы"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-09",
@@ -3328,10 +3860,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "add exponents in multiplication."
+        "ru": "x²·x³=x⁵, степень 5.",
+        "kk": "x²·x³=x⁵, дәреже 5.",
+        "en": "x²·x³=x⁵, degree 5."
       },
       "stem_en": "What is the degree of x²·x³?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "What is the degree of x²·x³?",
+        "ru": "Какова степень x²·x³?",
+        "kk": "x²·x³ көпмүшесінің дәрежесі қандай?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-10",
@@ -3343,10 +3883,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "direct evaluation."
+        "ru": "64−96+44−6=6.",
+        "kk": "64−96+44−6=6.",
+        "en": "64−96+44−6=6."
       },
       "stem_en": "For f(x)=x³-6x²+11x-6, find f(4).",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "For f(x)=x³-6x²+11x-6, find f(4).",
+        "ru": "Для f(x)=x³−6x²+11x−6 найдите f(4).",
+        "kk": "f(x)=x³−6x²+11x−6 үшін f(4) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-01",
@@ -3358,7 +3906,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor theorem."
+        "ru": "Вычислить f(2). По теореме о множителе (x−2) делит f тогда и только тогда, когда f(2)=0.",
+        "kk": "f(2)-ні есептеу. Көбейткіш теоремасы бойынша (x−2) f-ті f(2)=0 болғанда ғана бөледі.",
+        "en": "Compute f(2). By the factor theorem, (x−2) divides f exactly when f(2)=0."
       },
       "stem_en": "To test whether (x-2) is a factor, fastest step?",
       "options_en": [
@@ -3368,7 +3918,35 @@
         "differentiate"
       ],
       "key": "B",
-      "answer_en": "compute f(2)"
+      "answer_en": "compute f(2)",
+      "stem": {
+        "en": "To test whether (x-2) is a factor, fastest step?",
+        "ru": "Как быстрее проверить, является ли (x−2) множителем?",
+        "kk": "(x−2) көбейткіш екенін қалай жылдам тексеруге болады?"
+      },
+      "options_localized": [
+        {
+          "en": "expand everything",
+          "ru": "Раскрыть все скобки",
+          "kk": "Барлық жақшаны ашу"
+        },
+        {
+          "en": "compute f(2)",
+          "ru": "Вычислить f(2)",
+          "kk": "f(2)-ні есептеу"
+        },
+        {
+          "en": "graph y=x",
+          "ru": "Построить y=x",
+          "kk": "y=x графигін салу"
+        },
+        {
+          "en": "differentiate",
+          "ru": "Дифференцировать",
+          "kk": "Туынды алу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-02",
@@ -3380,10 +3958,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "f(2)=4+2k-6=0."
+        "ru": "f(2)=4+2k−6=0 ⇒ k=1.",
+        "kk": "f(2)=4+2k−6=0 ⇒ k=1.",
+        "en": "f(2)=4+2k−6=0 gives k=1."
       },
       "stem_en": "(x-2) is a factor of x²+kx-6. Find k.",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "(x-2) is a factor of x²+kx-6. Find k.",
+        "ru": "(x−2) — множитель x²+kx−6. Найдите k.",
+        "kk": "(x−2) — x²+kx−6 көбейткіші. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-03",
@@ -3395,10 +3981,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "remainder theorem: f(3)."
+        "ru": "f(3)=2·27−3+4=55.",
+        "kk": "f(3)=2·27−3+4=55.",
+        "en": "f(3)=2·27−3+4=55."
       },
       "stem_en": "Find the remainder when 2x³-x+4 is divided by (x-3).",
-      "answer": "55"
+      "answer": "55",
+      "stem": {
+        "en": "Find the remainder when 2x³-x+4 is divided by (x-3).",
+        "ru": "Найдите остаток от деления 2x³−x+4 на (x−3).",
+        "kk": "2x³−x+4 өрнегін (x−3)-ке бөлгендегі қалдықты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-04",
@@ -3410,10 +4004,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "constant from (x+2)(x-3)(x-5)."
+        "ru": "f(x)=(x+2)(x−3)(x−5). При x=0 получаем 2·(−3)·(−5)=30.",
+        "kk": "f(x)=(x+2)(x−3)(x−5). x=0 кезінде 2·(−3)·(−5)=30.",
+        "en": "f(x)=(x+2)(x−3)(x−5); f(0)=30."
       },
       "stem_en": "A monic cubic has roots -2,3,5. Find its constant term.",
-      "answer": "30"
+      "answer": "30",
+      "stem": {
+        "en": "A monic cubic has roots -2,3,5. Find its constant term.",
+        "ru": "Приведённый кубический многочлен имеет корни −2,3,5. Найдите свободный член.",
+        "kk": "Бас коэффициенті 1 болатын куб көпмүшенің түбірлері −2,3,5. Бос мүшесін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-05",
@@ -3425,10 +4027,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "coefficient is negative sum of roots."
+        "ru": "Коэффициент при x² равен минус сумме корней: −(1+4−2)=−3.",
+        "kk": "x² коэффициенті түбірлер қосындысының терісіне тең: −(1+4−2)=−3.",
+        "en": "The x² coefficient is the negative sum of roots: −(1+4−2)=−3."
       },
       "stem_en": "A monic cubic has roots 1,4,-2. Find the coefficient of x².",
-      "answer": "-3"
+      "answer": "-3",
+      "stem": {
+        "en": "A monic cubic has roots 1,4,-2. Find the coefficient of x².",
+        "ru": "Приведённый кубический многочлен имеет корни 1,4,−2. Найдите коэффициент при x².",
+        "kk": "Бас коэффициенті 1 болатын куб көпмүшенің түбірлері 1,4,−2. x² коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-06",
@@ -3440,7 +4050,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sign trap."
+        "ru": "x−(−4)=x+4; при x=−4 множитель обнуляется.",
+        "kk": "x−(−4)=x+4; x=−4 кезінде көбейткіш нөлге тең.",
+        "en": "x−(−4)=x+4; this vanishes at x=−4."
       },
       "stem_en": "Root -4 corresponds to:",
       "options_en": [
@@ -3450,7 +4062,35 @@
         "x²+4"
       ],
       "key": "B",
-      "answer_en": "x+4"
+      "answer_en": "x+4",
+      "stem": {
+        "en": "Root -4 corresponds to:",
+        "ru": "Какому множителю соответствует корень −4?",
+        "kk": "−4 түбіріне қай көбейткіш сәйкес?"
+      },
+      "options_localized": [
+        {
+          "en": "x-4",
+          "ru": "x-4",
+          "kk": "x-4"
+        },
+        {
+          "en": "x+4",
+          "ru": "x+4",
+          "kk": "x+4"
+        },
+        {
+          "en": "4x-1",
+          "ru": "4x-1",
+          "kk": "4x-1"
+        },
+        {
+          "en": "x²+4",
+          "ru": "x²+4",
+          "kk": "x²+4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-07",
@@ -3462,10 +4102,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "degrees add in product."
+        "ru": "Старшие ненулевые члены перемножаются, показатели складываются: 2+3=5.",
+        "kk": "Нөлден өзге бас мүшелер көбейтіледі, көрсеткіштер қосылады: 2+3=5.",
+        "en": "Leading nonzero terms multiply, adding degrees: 2+3=5."
       },
       "stem_en": "What is the degree of the product of a degree-2 and degree-3 polynomial?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "What is the degree of the product of a degree-2 and degree-3 polynomial?",
+        "ru": "Какова степень произведения многочленов степеней 2 и 3?",
+        "kk": "Дәрежелері 2 және 3 болатын көпмүшелер көбейтіндісінің дәрежесі қандай?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-08",
@@ -3477,10 +4125,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "roots 1 and -3; multiplicity doesn't create new distinct root."
+        "ru": "Корни 1 и −3. Кратность 1 равна двум, но различных корней два.",
+        "kk": "Түбірлер 1 және −3. 1 түбірінің еселігі екі, бірақ әртүрлі түбір саны екі.",
+        "en": "Roots 1 and −3. Root 1 has multiplicity two, but there are two distinct roots."
       },
       "stem_en": "f(x)=(x-1)²(x+3). How many distinct real roots are shown?",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "f(x)=(x-1)²(x+3). How many distinct real roots are shown?",
+        "ru": "f(x)=(x−1)²(x+3). Сколько различных действительных корней?",
+        "kk": "f(x)=(x−1)²(x+3). Неше әртүрлі нақты түбір бар?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-09",
@@ -3492,10 +4148,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "remainder theorem."
+        "ru": "f(x)=(x−1)q(x)+7. При x=1 получаем f(1)=7.",
+        "kk": "f(x)=(x−1)q(x)+7. x=1 кезінде f(1)=7.",
+        "en": "f(x)=(x−1)q(x)+7, so f(1)=7."
       },
       "stem_en": "The remainder when f(x) is divided by (x-1) is 7. Find f(1).",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "The remainder when f(x) is divided by (x-1) is 7. Find f(1).",
+        "ru": "Остаток от деления f(x) на (x−1) равен 7. Найдите f(1).",
+        "kk": "f(x)-ті (x−1)-ге бөлгендегі қалдық 7. f(1) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-2-10",
@@ -3507,10 +4171,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "expansion gives x³+6x²+11x+6."
+        "ru": "(x+1)(x+2)(x+3)=x³+6x²+11x+6. a+b=6+11=17.",
+        "kk": "(x+1)(x+2)(x+3)=x³+6x²+11x+6. a+b=6+11=17.",
+        "en": "Expand (x+1)(x+2)(x+3)=x³+6x²+11x+6; a+b=17."
       },
       "stem_en": "p(x)=x³+ax²+bx+6 has roots -1,-2,-3. Find a+b.",
-      "answer": "17"
+      "answer": "17",
+      "stem": {
+        "en": "p(x)=x³+ax²+bx+6 has roots -1,-2,-3. Find a+b.",
+        "ru": "p(x)=x³+ax²+bx+6 имеет корни −1,−2,−3. Найдите a+b.",
+        "kk": "p(x)=x³+ax²+bx+6 түбірлері −1,−2,−3. a+b табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-01",
