@@ -5,6 +5,7 @@ import kz.knowledgeacademy.bank.QuestionBank;
 import kz.knowledgeacademy.learning.LearningHistory;
 import kz.knowledgeacademy.learning.TransferService;
 import kz.knowledgeacademy.learning.TutorService;
+import kz.knowledgeacademy.learning.MasteryService;
 import java.util.*;
 import org.springframework.http.*;
 import org.springframework.stereotype.Controller;
@@ -20,7 +21,8 @@ public class LearningController {
     private final BrowserLearner browser;
     private final TransferService transfers;
     private final TutorService tutor;
-    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers,TutorService tutor){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;this.tutor=tutor;}
+    private final MasteryService mastery;
+    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers,TutorService tutor,MasteryService mastery){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;this.tutor=tutor;this.mastery=mastery;}
     private static String language(String lang){
         if(!Set.of("ru","kk","en").contains(lang))throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Unknown language");
         return lang;
@@ -32,6 +34,12 @@ public class LearningController {
         UUID learner=browser.getOrCreate(req,res);
         model.addAttribute("banks",banks.banks());model.addAttribute("total",banks.total());
         model.addAttribute("summary",history.summary(learner));return "home";
+    }
+    @GetMapping("/knowledge")
+    public String knowledge(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
+        model.addAttribute("lang",language(lang));privatePage(res);
+        UUID learner=browser.getOrCreate(req,res);
+        model.addAttribute("skills",mastery.map(learner));return "knowledge";
     }
     @GetMapping("/history")
     public String history(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){

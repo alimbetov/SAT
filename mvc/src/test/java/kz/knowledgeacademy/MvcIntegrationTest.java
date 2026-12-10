@@ -108,6 +108,14 @@ class MvcIntegrationTest {
         assertEquals(303,post(a,"/learn/fm/1/tutor-mode?lang=en","mode=junior&csrf="+field(modePage,"csrf")).statusCode());
         assertTrue(post(a,hint,"depth=1&csrf="+csrf).body().contains("Draw a sketch"));
     }
+    @Test void knowledgeMapIsRenderedAndOwnerScoped() throws Exception {
+        var a=browser();var b=browser();String route="/learn/fm/1?lang=en";
+        redirect(post(a,route,form(get(a,route).body(),"7/8")));
+        var map=get(a,"/knowledge?lang=en");assertEquals(200,map.statusCode());
+        assertTrue(map.body().contains("id=\"skillMap\""));assertTrue(map.body().contains("1 / 1"));
+        var other=get(b,"/knowledge?lang=en");assertEquals(200,other.statusCode());
+        assertFalse(other.body().contains(">1 / 1<"));
+    }
     @Test void concurrentSubmissionsOnlyOneFirstAttempt() throws Exception {
         var c=browser();String route="/learn/fm/1?lang=en";
         String one=form(get(c,route).body(),"7/8"),two=form(get(c,route).body(),"7/8");

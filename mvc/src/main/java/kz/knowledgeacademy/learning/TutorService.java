@@ -11,8 +11,9 @@ public class TutorService {
     private final HintRepository hints;
     private final AttemptRepository attempts;
     private final QuestionBank bank;
-    public TutorService(LearnerRepository profiles,HintRepository hints,AttemptRepository attempts,QuestionBank bank){
-        this.profiles=profiles;this.hints=hints;this.attempts=attempts;this.bank=bank;
+    private final MasteryService mastery;
+    public TutorService(LearnerRepository profiles,HintRepository hints,AttemptRepository attempts,QuestionBank bank,MasteryService mastery){
+        this.profiles=profiles;this.hints=hints;this.attempts=attempts;this.bank=bank;this.mastery=mastery;
     }
     public record Hint(int depth,String text){}
     public record Recommendation(int number,String kind){}
@@ -69,8 +70,10 @@ public class TutorService {
         for(int phase=0;phase<4;phase++)for(var q:items){
             if(q.number()==number)continue;
             var a=latest.get(q.id());boolean same=q.skill().equals(current.skill()),missing=a==null,wrong=a!=null&&!a.isCorrect();
-            if((phase==0&&same&&wrong)||(phase==1&&same&&missing)||(phase==2&&wrong)||(phase==3&&missing))
+            if((phase==0&&same&&wrong)||(phase==1&&same&&missing)||(phase==2&&wrong)||(phase==3&&missing)){
+                if(phase==1){var chosen=mastery.adaptive(learner,bankId,number);if(chosen.isPresent())return Optional.of(new Recommendation(chosen.get(),"adaptive"));}
                 return Optional.of(new Recommendation(q.number(),wrong?"review":same?"related":"new"));
+            }
         }
         return Optional.empty();
     }

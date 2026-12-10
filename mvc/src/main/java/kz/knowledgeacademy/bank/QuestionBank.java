@@ -78,11 +78,11 @@ public final class QuestionBank {
         return new Question(text(q,"id"),stem,text(q,"passage_en"),text(q,"given"),List.copyOf(options),
             localized(q.path("pedagogy").path("hint"),lang),number,content.get(bank).size());
     }
-    public record SkillItem(int number,String id,String skill){}
+    public record SkillItem(int number,String id,String skill,String difficulty){}
     public List<SkillItem> skillItems(String bank){
         var rows=content.get(bank);if(rows==null)throw new NoSuchElementException();
         List<SkillItem> result=new ArrayList<>();
-        for(int i=0;i<rows.size();i++)result.add(new SkillItem(i+1,text(rows.get(i),"id"),text(rows.get(i),"skill")));
+        for(int i=0;i<rows.size();i++){var q=rows.get(i);String difficulty=text(q,"difficulty");if(difficulty.isBlank())difficulty=text(q,"level");String skill=text(q,"skill");result.add(new SkillItem(i+1,text(q,"id"),skill.isBlank()?"other":skill,difficulty));}
         return List.copyOf(result);
     }
     public Optional<String> choiceRationale(String bank,int number,String lang,String answer){

@@ -11,5 +11,17 @@ public interface AttemptRepository extends JpaRepository<LearningAttempt,UUID> {
     long countByLearnerIdAndFirstAttemptTrue(UUID learnerId);
     long countByLearnerIdAndFirstAttemptTrueAndCorrectTrue(UUID learnerId);
     List<LearningAttempt> findByLearnerIdAndBankIdOrderBySubmittedAtDescIdDesc(UUID learnerId,String bankId);
+    interface Evidence {
+        String getBankId();
+        String getQuestionId();
+        int getQuestionNumber();
+        boolean isCorrect();
+        boolean isFirstAttempt();
+        Integer getAssistance();
+        java.time.Instant getSubmittedAt();
+        UUID getId();
+    }
+    List<Evidence> findProjectedByLearnerIdOrderBySubmittedAtAscIdAsc(UUID learnerId);
+    List<Evidence> findProjectedByLearnerIdAndBankIdOrderBySubmittedAtAscIdAsc(UUID learnerId,String bankId);
     List<LearningAttempt> findTop20ByLearnerIdOrderBySubmittedAtDescIdDesc(UUID learnerId);
 }
