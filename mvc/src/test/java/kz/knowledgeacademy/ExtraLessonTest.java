@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(989,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(989,transfers);
+            assertEquals(997,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(997,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -412,6 +412,18 @@ class ExtraLessonTest {
             assertEquals(4,bank.extra("ef",n,lang).orElseThrow().options().size());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("ef",n,lang,h).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("ef",n,lang,transfer.get(n-41)).orElseThrow().correct(),"ef/"+n);
+            assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
+        }
+    }
+    @Test void englishFoundationR71A(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var primary=java.util.List.of("This","There are","much","arrives","themselves","repaired","would be living","whether");
+        var transfer=java.util.List.of("These","There is","much","ends","themselves","shortened","would be","whether");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=53;n<=60;n++){
+            assertTrue(bank.check("ef",n,lang,primary.get(n-53)).correct(),"ef/"+n);
+            assertEquals(4,bank.extra("ef",n,lang).orElseThrow().options().size());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("ef",n,lang,h).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("ef",n,lang,transfer.get(n-53)).orElseThrow().correct(),"ef/"+n);
             assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
         }
     }

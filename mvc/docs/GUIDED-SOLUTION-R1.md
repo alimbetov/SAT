@@ -51,3 +51,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R4.3A Absolute value
 20 individual H1–H3 sequences. H2 retains existing author hint. Existing IDs and keys retained, including known duplicate stems. Independent editorial and leakage review pending.
+
+## Knowledge Academy R7.1A — English Foundation candidate integration
+Eight staged items mapped to EF-053–060 (2 per provisional A1/A2/B1/B2). Existing positions and main keys preserved. EF-052 H2 rewritten to avoid explicit key disclosure. Reviewed new distractors and transfer wording; exact normalized stem comparison against existing English banks passed (not semantic deduplication). EF 60; English 220; global 1169; EXTRA 997; registry and inventory tests updated. Staged draft retained as provenance, not counted twice. Author checks only; independent language review and actual successor CI pending. Existing near-duplicate EF-017/045 remains recorded for review rather than silently altering historical questions.
