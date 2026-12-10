@@ -264,6 +264,16 @@
             "kk": "Some бұрын аталған нақты затты көрсетпейді.",
             "en": "Some does not identify the specific previously mentioned object."
           }
+        },
+        "mnemonic": {
+          "en": "First mention: introduce with a/an; second mention: point back with the.",
+          "ru": "Первое упоминание: знакомим с a/an; второе: указываем на тот же предмет с the.",
+          "kk": "Алғашқы аталымда a/an арқылы таныстыр; екінші аталымда сол затты the арқылы көрсет."
+        },
+        "recall_prompt": {
+          "en": "Fill both gaps and explain: I found ___ key. ___ key was rusty.",
+          "ru": "Заполни оба пропуска и объясни: I found ___ key. ___ key was rusty.",
+          "kk": "Екі бос орынды толтырып, түсіндір: I found ___ key. ___ key was rusty."
         }
       }
     },
@@ -391,6 +401,16 @@
             "kk": "He ер адамға қатысты бастауыш формасы.",
             "en": "He is the male subject form."
           }
+        },
+        "mnemonic": {
+          "en": "Actor = subject pronoun; receiver = object pronoun. He calls him.",
+          "ru": "Действующее лицо — subject pronoun, объект действия — object pronoun. He calls him.",
+          "kk": "Іс-әрекет иесі — subject pronoun, әрекет нысаны — object pronoun. He calls him."
+        },
+        "recall_prompt": {
+          "en": "Replace the names with pronouns: Amir helps Daniyar. Explain the two forms.",
+          "ru": "Замени имена местоимениями: Amir helps Daniyar. Объясни обе формы.",
+          "kk": "Есімдерді есімдіктермен алмастыр: Amir helps Daniyar. Екі форманы түсіндір."
         }
       }
     },
@@ -518,6 +538,16 @@
             "kk": "Ours тұтас есім тобын алмастырады.",
             "en": "Ours replaces an entire noun phrase."
           }
+        },
+        "mnemonic": {
+          "en": "A possessive determiner needs a noun: our room. A possessive pronoun can stand alone: ours.",
+          "ru": "Притяжательному определителю нужно существительное: our room. Притяжательное местоимение может стоять отдельно: ours.",
+          "kk": "Тәуелдік анықтауыштан кейін зат есім керек: our room. Тәуелдік есімдігі жеке тұра алады: ours."
+        },
+        "recall_prompt": {
+          "en": "Complete and contrast: This is ___ room. The room is ___. Use we.",
+          "ru": "Дополни и сравни: This is ___ room. The room is ___. Используй we.",
+          "kk": "We негізінде толықтырып, салыстыр: This is ___ room. The room is ___."
         }
       }
     },
@@ -645,6 +675,16 @@
             "kk": "Be негізгі форма, мұнда жіктелген форма емес.",
             "en": "Be is the base form, not the finite form needed here."
           }
+        },
+        "mnemonic": {
+          "en": "Be has three present forms: I am, he/she/it is, we/you/they are. Find the subject first.",
+          "ru": "У be три формы настоящего времени: I am, he/she/it is, we/you/they are. Сначала найди подлежащее.",
+          "kk": "Be етістігінің осы шақта үш формасы бар: I am, he/she/it is, we/you/they are. Алдымен бастауышты тап."
+        },
+        "recall_prompt": {
+          "en": "Supply be: The door ___ closed; the doors ___ closed. Explain what changes.",
+          "ru": "Вставь be: The door ___ closed; the doors ___ closed. Объясни различие.",
+          "kk": "Be формаларын қой: The door ___ closed; the doors ___ closed. Айырмашылығын түсіндір."
         }
       }
     },
@@ -772,6 +812,16 @@
             "kk": "Do мұнда жоқ мағыналы етістікті қажет етеді.",
             "en": "Do requires a lexical verb, absent here."
           }
+        },
+        "mnemonic": {
+          "en": "In a yes/no question with be, move am/is/are in front of the subject; do not add do.",
+          "ru": "В общем вопросе с be переставь am/is/are перед подлежащим; do не добавляй.",
+          "kk": "Be етістігі бар жалпы сұрақта am/is/are формасын бастауыштың алдына қой; do қоспа."
+        },
+        "recall_prompt": {
+          "en": "Turn The books are on the shelf into a yes/no question.",
+          "ru": "Преврати The books are on the shelf в общий вопрос.",
+          "kk": "The books are on the shelf сөйлемін жалпы сұраққа айналдыр."
         }
       }
     },
@@ -1036,6 +1086,16 @@
             "kk": "Not көмекші етістіксіз жеткіліксіз.",
             "en": "Not alone lacks the auxiliary."
           }
+        },
+        "mnemonic": {
+          "en": "Do not/does not carries the present-simple agreement; the main verb stays in its base form.",
+          "ru": "Do not/does not несёт согласование Present Simple; смысловой глагол остаётся в базовой форме.",
+          "kk": "Present Simple-де қиысу do not/does not арқылы беріледі; негізгі етістік бастапқы формада қалады."
+        },
+        "recall_prompt": {
+          "en": "Make both negative: They play chess. She plays chess.",
+          "ru": "Сделай оба предложения отрицательными: They play chess. She plays chess.",
+          "kk": "Екі сөйлемді болымсыз түрге айналдыр: They play chess. She plays chess."
         }
       }
     },
@@ -1163,6 +1223,16 @@
             "kk": "Has left есімшесін қажет етеді.",
             "en": "Has would require the participle left."
           }
+        },
+        "mnemonic": {
+          "en": "Question scaffold: WH + do/does + subject + base verb. Does carries the third-person marker.",
+          "ru": "Каркас вопроса: WH + do/does + подлежащее + базовый глагол. Does несёт показатель третьего лица.",
+          "kk": "Сұрақ қаңқасы: WH + do/does + бастауыш + бастапқы етістік. Does үшінші жақты білдіреді."
+        },
+        "recall_prompt": {
+          "en": "Ask about the time: The shop opens at nine every day.",
+          "ru": "Задай вопрос о времени: The shop opens at nine every day.",
+          "kk": "Уақыт туралы сұрақ құрастыр: The shop opens at nine every day."
         }
       }
     },
@@ -1290,6 +1360,16 @@
             "kk": "Theirs тиесілілікті білдіреді.",
             "en": "Theirs expresses possession."
           }
+        },
+        "mnemonic": {
+          "en": "After an action verb, ask whom? Use me, you, him, her, it, us, them as objects.",
+          "ru": "После глагола действия спроси «кого?». Объектные формы: me, you, him, her, it, us, them.",
+          "kk": "Іс-әрекет етістігінен кейін «кімді?» деп сұра. Толықтауыш формалары: me, you, him, her, it, us, them."
+        },
+        "recall_prompt": {
+          "en": "Replace the object: We invited Aida and Timur. Explain why they is not the object form.",
+          "ru": "Замени дополнение: We invited Aida and Timur. Объясни, почему they не объектная форма.",
+          "kk": "Толықтауышты алмастыр: We invited Aida and Timur. They неліктен толықтауыш формасы емес екенін түсіндір."
         }
       }
     },
@@ -1554,6 +1634,16 @@
             "kk": "Have visit қате: есімше қажет; аяқталған уақыт Past Simple-ді талап етеді.",
             "en": "Have visit lacks a participle; the finished date favors past simple."
           }
+        },
+        "mnemonic": {
+          "en": "A finished past time anchors Past Simple; regular verbs usually take -ed.",
+          "ru": "Завершённый момент в прошлом — ориентир для Past Simple; правильные глаголы обычно получают -ed.",
+          "kk": "Өткен шақтағы аяқталған уақыт Past Simple-ге тірек болады; дұрыс етістіктерге әдетте -ed жалғанады."
+        },
+        "recall_prompt": {
+          "en": "Use clean in a sentence about yesterday and explain the verb ending.",
+          "ru": "Составь предложение с clean о вчерашнем дне и объясни окончание.",
+          "kk": "Clean етістігімен кешегі күн туралы сөйлем құрап, жалғауын түсіндір."
         }
       }
     },
@@ -1681,6 +1771,16 @@
             "kk": "Was cooking өткен шақтағы үдеріс.",
             "en": "Was cooking is ongoing in the past."
           }
+        },
+        "mnemonic": {
+          "en": "Past continuous is the background film; a past-simple event can interrupt it like a snapshot.",
+          "ru": "Past Continuous — фоновое видео, а событие Past Simple может прервать его как отдельный кадр.",
+          "kk": "Past Continuous — фондағы бейне; Past Simple оқиғасы оны жеке кадр сияқты үзе алады."
+        },
+        "recall_prompt": {
+          "en": "Combine: I was reading. The doorbell rang. Explain which action was in progress.",
+          "ru": "Объедини: I was reading. The doorbell rang. Объясни, какое действие продолжалось.",
+          "kk": "Біріктір: I was reading. The doorbell rang. Қай әрекет жүріп жатқанын түсіндір."
         }
       }
     },
@@ -1808,6 +1908,16 @@
             "kk": "Answers I-мен қиыспайды.",
             "en": "Answers does not agree with I."
           }
+        },
+        "mnemonic": {
+          "en": "Decision made now? Will + base verb often expresses an immediate choice, not a prearranged plan.",
+          "ru": "Решение принято сейчас? Will + базовый глагол часто выражает спонтанный выбор, а не заранее согласованный план.",
+          "kk": "Шешім дәл қазір қабылданды ма? Will + бастапқы етістік көбіне алдын ала жоспар емес, жедел шешімді білдіреді."
+        },
+        "recall_prompt": {
+          "en": "Someone says the room is cold. Respond with a spontaneous offer using close and window.",
+          "ru": "Кто-то говорит, что в комнате холодно. Сделай спонтанное предложение с close и window.",
+          "kk": "Біреу бөлме суық дейді. Close және window сөздерін қолданып, бірден ұсыныс айт."
         }
       }
     },
@@ -1935,6 +2045,16 @@
             "kk": "Need to қажеттілікті білдіреді.",
             "en": "Need to expresses necessity."
           }
+        },
+        "mnemonic": {
+          "en": "Mustn't = STOP: prohibited. Don't have to = OPTIONAL: permitted but not required.",
+          "ru": "Mustn't = СТОП: запрещено. Don't have to = НЕОБЯЗАТЕЛЬНО: можно, но не нужно.",
+          "kk": "Mustn't = ТОҚТА: тыйым салынған. Don't have to = МІНДЕТТІ ЕМЕС: болады, бірақ міндет емес."
+        },
+        "recall_prompt": {
+          "en": "Write one rule forbidding entry and one rule making attendance optional. Use both forms.",
+          "ru": "Напиши правило, запрещающее вход, и правило о необязательном посещении. Используй обе формы.",
+          "kk": "Кіруге тыйым салатын және қатысуды міндеттемейтін екі ереже жаз. Екі форманы қолдан."
         }
       }
     },
