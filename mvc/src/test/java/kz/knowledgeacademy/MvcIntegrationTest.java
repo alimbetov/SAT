@@ -90,7 +90,7 @@ class MvcIntegrationTest {
         assertFalse(get(b,"/galaxy?lang=en&subject=math").body().contains("Independent correct: 1/1"));
     }
     @Test void allBanksLoadAndRender() throws Exception {
-        var c=browser();assertEquals(14,bank.banks().size());assertEquals(1285,bank.total());
+        var c=browser();assertEquals(14,bank.banks().size());assertEquals(1301,bank.total());
         assertEquals(200,get(c,"/").statusCode());
         for(var b:bank.banks())assertEquals(200,get(c,"/learn/"+b.id()+"/1?lang=ru").statusCode(),b.id());
     }

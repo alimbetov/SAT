@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original English foundation exercises; English target sentences intentionally not translated to preserve assessment. Trilingual instructions and explanations. CEFR labels provisional; independent linguistic review and semantic deduplication pending. Transfer responses are model answers. R13.5 author review: clarified immediate decision, explicit prohibition, formal American English register and model-answer transfer instructions. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R7.1B: 12 new English practice items (3 per provisional CEFR level), complete candidate EXTRA/H1–H3; independent review pending. RELEASE-R2A integration: EF 109–116, 2 per provisional level, independent review pending.",
+  "notes": "Original English foundation exercises; English target sentences intentionally not translated to preserve assessment. Trilingual instructions and explanations. CEFR labels provisional; independent linguistic review and semantic deduplication pending. Transfer responses are model answers. R13.5 author review: clarified immediate decision, explicit prohibition, formal American English register and model-answer transfer instructions. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R7.1B: 12 new English practice items (3 per provisional CEFR level), complete candidate EXTRA/H1–H3; independent review pending. RELEASE-R2A integration: EF 109–116, 2 per provisional level, independent review pending. RELEASE-R2B–D: EF 117–132 candidate integration; independent review pending.",
   "questions": [
     {
       "id": "R13-EF-001",
@@ -15261,6 +15261,2278 @@
             "en": "The structure requires to plus a base verb, not a past verb after were and subject.",
             "ru": "После were и подлежащего требуется инфинитив с to, а не прошедшая форма глагола.",
             "kk": "Were мен бастауыштан кейін өткен шақ емес, to-инфинитив қажет."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-117",
+      "level": "A1",
+      "skill": "plural_possessive",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The bags belong to several teachers. They are the ___ bags.",
+      "options_en": [
+        "teachers'",
+        "teacher's",
+        "teachers",
+        "teacher"
+      ],
+      "key": "A",
+      "answer_en": "teachers'",
+      "explanation": {
+        "en": "Plural nouns ending in s take the apostrophe after s.",
+        "ru": "У множественного числа на s апостроф ставится после s.",
+        "kk": "s әрпімен аяқталатын көпше түрге апостроф s-тен кейін қойылады."
+      },
+      "transfer": {
+        "stem_en": "The room belongs to several nurses: the ___ room. (nurse's/nurses')",
+        "answer_en": "nurses'"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Plural nouns ending in s take the apostrophe after s.",
+          "ru": "У множественного числа на s апостроф ставится после s.",
+          "kk": "s әрпімен аяқталатын көпше түрге апостроф s-тен кейін қойылады."
+        },
+        "hint": {
+          "en": "Who owns the bags?",
+          "ru": "Кому принадлежат сумки?",
+          "kk": "Сөмкелер кімдікі?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Who owns the bags?",
+            "ru": "Кому принадлежат сумки?",
+            "kk": "Сөмкелер кімдікі?"
+          },
+          {
+            "en": "The owners are plural.",
+            "ru": "Владельцев несколько.",
+            "kk": "Иелері бірнешеу."
+          },
+          {
+            "en": "Compare singular and plural possessives.",
+            "ru": "Сравни притяжательные формы единственного и множественного числа.",
+            "kk": "Жекеше және көпше тәуелдік түрлерін салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Who owns the bags?",
+            "ru": "Кому принадлежат сумки?",
+            "kk": "Сөмкелер кімдікі?"
+          },
+          {
+            "en": "The owners are plural.",
+            "ru": "Владельцев несколько.",
+            "kk": "Иелері бірнешеу."
+          },
+          {
+            "en": "Compare singular and plural possessives.",
+            "ru": "Сравни притяжательные формы единственного и множественного числа.",
+            "kk": "Жекеше және көпше тәуелдік түрлерін салыстыр."
+          },
+          {
+            "en": "Read the completed sentence with teachers'.",
+            "ru": "Перечитай предложение с teachers'.",
+            "kk": "teachers' сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with teachers'.",
+          "ru": "Перечитай предложение с teachers'.",
+          "kk": "teachers' сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "One owner.",
+          "ru": "Один владелец.",
+          "kk": "Бір ие."
+        },
+        "alternative": {
+          "en": "Compare singular and plural possessives.",
+          "ru": "Сравни притяжательные формы единственного и множественного числа.",
+          "kk": "Жекеше және көпше тәуелдік түрлерін салыстыр."
+        },
+        "mnemonic": {
+          "en": "Plural nouns ending in s take the apostrophe after s.",
+          "ru": "У множественного числа на s апостроф ставится после s.",
+          "kk": "s әрпімен аяқталатын көпше түрге апостроф s-тен кейін қойылады."
+        },
+        "recall_prompt": {
+          "en": "Contrast one student's book with several students' books.",
+          "ru": "Сравни книгу одного ученика с книгами нескольких.",
+          "kk": "Бір оқушының кітабы мен бірнеше оқушының кітаптарын салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: The room belongs to several nurses: the ___ room. (nurse's/nurses')",
+            "ru": "Выполни новый пример: The room belongs to several nurses: the ___ room. (nurse's/nurses')",
+            "kk": "Жаңа мысалды орында: The room belongs to several nurses: the ___ room. (nurse's/nurses')"
+          },
+          "answer": "nurses'",
+          "solution": {
+            "en": "Expected: nurses'. Plural nouns ending in s take the apostrophe after s.",
+            "ru": "Ожидается: nurses'. У множественного числа на s апостроф ставится после s.",
+            "kk": "Күтілетін жауап: nurses'. s әрпімен аяқталатын көпше түрге апостроф s-тен кейін қойылады."
+          }
+        },
+        "option_rationales": {
+          "teachers'": {
+            "en": "Plural nouns ending in s take the apostrophe after s.",
+            "ru": "У множественного числа на s апостроф ставится после s.",
+            "kk": "s әрпімен аяқталатын көпше түрге апостроф s-тен кейін қойылады."
+          },
+          "teacher's": {
+            "en": "One owner.",
+            "ru": "Один владелец.",
+            "kk": "Бір ие."
+          },
+          "teachers": {
+            "en": "No possessive marker.",
+            "ru": "Нет показателя принадлежности.",
+            "kk": "Иелік белгісі жоқ."
+          },
+          "teacher": {
+            "en": "Singular without possession.",
+            "ru": "Единственное число без принадлежности.",
+            "kk": "Иеліксіз жекеше түр."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-118",
+      "level": "A1",
+      "skill": "can_ability",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Mira knows how to swim. She ___ swim without help.",
+      "options_en": [
+        "is",
+        "can",
+        "has",
+        "does"
+      ],
+      "key": "B",
+      "answer_en": "can",
+      "explanation": {
+        "en": "Can + base verb expresses ability.",
+        "ru": "Can + основа глагола выражает способность.",
+        "kk": "Can + негізгі етістік қабілетті білдіреді."
+      },
+      "transfer": {
+        "stem_en": "He knows how to cook: He ___ cook. (can/is)",
+        "answer_en": "can"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Can + base verb expresses ability.",
+          "ru": "Can + основа глагола выражает способность.",
+          "kk": "Can + негізгі етістік қабілетті білдіреді."
+        },
+        "hint": {
+          "en": "Read the first sentence.",
+          "ru": "Прочитай первое предложение.",
+          "kk": "Бірінші сөйлемді оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the first sentence.",
+            "ru": "Прочитай первое предложение.",
+            "kk": "Бірінші сөйлемді оқы."
+          },
+          {
+            "en": "It describes a skill.",
+            "ru": "Речь о навыке.",
+            "kk": "Бұл дағды туралы."
+          },
+          {
+            "en": "Choose a modal expressing ability.",
+            "ru": "Выбери модальный глагол способности.",
+            "kk": "Қабілетті білдіретін модальді етістікті таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read the first sentence.",
+            "ru": "Прочитай первое предложение.",
+            "kk": "Бірінші сөйлемді оқы."
+          },
+          {
+            "en": "It describes a skill.",
+            "ru": "Речь о навыке.",
+            "kk": "Бұл дағды туралы."
+          },
+          {
+            "en": "Choose a modal expressing ability.",
+            "ru": "Выбери модальный глагол способности.",
+            "kk": "Қабілетті білдіретін модальді етістікті таңда."
+          },
+          {
+            "en": "Read the completed sentence with can.",
+            "ru": "Перечитай предложение с can.",
+            "kk": "can сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with can.",
+          "ru": "Перечитай предложение с can.",
+          "kk": "can сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Is needs another verb form here.",
+          "ru": "После is здесь нужна другая форма.",
+          "kk": "Is-тен кейін мұнда басқа тұлға қажет."
+        },
+        "alternative": {
+          "en": "Choose a modal expressing ability.",
+          "ru": "Выбери модальный глагол способности.",
+          "kk": "Қабілетті білдіретін модальді етістікті таңда."
+        },
+        "mnemonic": {
+          "en": "Can + base verb expresses ability.",
+          "ru": "Can + основа глагола выражает способность.",
+          "kk": "Can + негізгі етістік қабілетті білдіреді."
+        },
+        "recall_prompt": {
+          "en": "Describe a skill you have using a modal.",
+          "ru": "Опиши свой навык с модальным глаголом.",
+          "kk": "Өз дағдыңды модальді етістікпен сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: He knows how to cook: He ___ cook. (can/is)",
+            "ru": "Выполни новый пример: He knows how to cook: He ___ cook. (can/is)",
+            "kk": "Жаңа мысалды орында: He knows how to cook: He ___ cook. (can/is)"
+          },
+          "answer": "can",
+          "solution": {
+            "en": "Expected: can. Can + base verb expresses ability.",
+            "ru": "Ожидается: can. Can + основа глагола выражает способность.",
+            "kk": "Күтілетін жауап: can. Can + негізгі етістік қабілетті білдіреді."
+          }
+        },
+        "option_rationales": {
+          "is": {
+            "en": "Is needs another verb form here.",
+            "ru": "После is здесь нужна другая форма.",
+            "kk": "Is-тен кейін мұнда басқа тұлға қажет."
+          },
+          "can": {
+            "en": "Can + base verb expresses ability.",
+            "ru": "Can + основа глагола выражает способность.",
+            "kk": "Can + негізгі етістік қабілетті білдіреді."
+          },
+          "has": {
+            "en": "Has does not express ability here.",
+            "ru": "Has здесь не выражает способность.",
+            "kk": "Has мұнда қабілетті білдірмейді."
+          },
+          "does": {
+            "en": "Does can emphasize action but not encode ability.",
+            "ru": "Does может усиливать действие, но не выражает способность.",
+            "kk": "Does әрекетті күшейте алады, бірақ қабілетті білдірмейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-119",
+      "level": "A1",
+      "skill": "countable_how_many",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "___ chairs are in the classroom? — Twelve.",
+      "options_en": [
+        "How much",
+        "How long",
+        "How many",
+        "How often"
+      ],
+      "key": "C",
+      "answer_en": "How many",
+      "explanation": {
+        "en": "How many asks for a count of plural objects.",
+        "ru": "How many спрашивает число исчисляемых предметов.",
+        "kk": "How many саналатын көпше заттардың санын сұрайды."
+      },
+      "transfer": {
+        "stem_en": "___ books are on the shelf? (How many/How much)",
+        "answer_en": "How many"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "How many asks for a count of plural objects.",
+          "ru": "How many спрашивает число исчисляемых предметов.",
+          "kk": "How many саналатын көпше заттардың санын сұрайды."
+        },
+        "hint": {
+          "en": "What is being counted?",
+          "ru": "Что считают?",
+          "kk": "Нені санайды?"
+        },
+        "progressive_hints": [
+          {
+            "en": "What is being counted?",
+            "ru": "Что считают?",
+            "kk": "Нені санайды?"
+          },
+          {
+            "en": "Chairs are separate objects.",
+            "ru": "Стулья — отдельные предметы.",
+            "kk": "Орындықтар бөлек заттар."
+          },
+          {
+            "en": "Match a number question to plural nouns.",
+            "ru": "Подбери вопрос о числе предметов во множественном числе.",
+            "kk": "Көпше заттарға сан сұрағын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "What is being counted?",
+            "ru": "Что считают?",
+            "kk": "Нені санайды?"
+          },
+          {
+            "en": "Chairs are separate objects.",
+            "ru": "Стулья — отдельные предметы.",
+            "kk": "Орындықтар бөлек заттар."
+          },
+          {
+            "en": "Match a number question to plural nouns.",
+            "ru": "Подбери вопрос о числе предметов во множественном числе.",
+            "kk": "Көпше заттарға сан сұрағын таңда."
+          },
+          {
+            "en": "Read the completed sentence with How many.",
+            "ru": "Перечитай предложение с How many.",
+            "kk": "How many сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with How many.",
+          "ru": "Перечитай предложение с How many.",
+          "kk": "How many сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Amount or price, not count.",
+          "ru": "Количество неисчисляемого или цена, не число предметов.",
+          "kk": "Саналмайтын мөлшер не баға, зат саны емес."
+        },
+        "alternative": {
+          "en": "Match a number question to plural nouns.",
+          "ru": "Подбери вопрос о числе предметов во множественном числе.",
+          "kk": "Көпше заттарға сан сұрағын таңда."
+        },
+        "mnemonic": {
+          "en": "How many asks for a count of plural objects.",
+          "ru": "How many спрашивает число исчисляемых предметов.",
+          "kk": "How many саналатын көпше заттардың санын сұрайды."
+        },
+        "recall_prompt": {
+          "en": "Ask about pencils and water, using different question forms.",
+          "ru": "Спроси о числе карандашей и количестве воды разными формами.",
+          "kk": "Қарындаш саны мен су мөлшерін әртүрлі сұрақпен сұра."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: ___ books are on the shelf? (How many/How much)",
+            "ru": "Выполни новый пример: ___ books are on the shelf? (How many/How much)",
+            "kk": "Жаңа мысалды орында: ___ books are on the shelf? (How many/How much)"
+          },
+          "answer": "How many",
+          "solution": {
+            "en": "Expected: How many. How many asks for a count of plural objects.",
+            "ru": "Ожидается: How many. How many спрашивает число исчисляемых предметов.",
+            "kk": "Күтілетін жауап: How many. How many саналатын көпше заттардың санын сұрайды."
+          }
+        },
+        "option_rationales": {
+          "How much": {
+            "en": "Amount or price, not count.",
+            "ru": "Количество неисчисляемого или цена, не число предметов.",
+            "kk": "Саналмайтын мөлшер не баға, зат саны емес."
+          },
+          "How long": {
+            "en": "Duration or length.",
+            "ru": "Длительность или длина.",
+            "kk": "Ұзақтық не ұзындық."
+          },
+          "How many": {
+            "en": "How many asks for a count of plural objects.",
+            "ru": "How many спрашивает число исчисляемых предметов.",
+            "kk": "How many саналатын көпше заттардың санын сұрайды."
+          },
+          "How often": {
+            "en": "Frequency.",
+            "ru": "Частота.",
+            "kk": "Жиілік."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-120",
+      "level": "A1",
+      "skill": "affirmative_imperative",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the direct instruction on a classroom sign: ___ your name here.",
+      "options_en": [
+        "Writing",
+        "Writes",
+        "To write",
+        "Write"
+      ],
+      "key": "D",
+      "answer_en": "Write",
+      "explanation": {
+        "en": "An affirmative imperative begins with the base verb.",
+        "ru": "Утвердительное повелительное предложение начинается с основы глагола.",
+        "kk": "Болымды бұйрық сөйлем негізгі етістіктен басталады."
+      },
+      "transfer": {
+        "stem_en": "___ the window, please. (Open/Opening)",
+        "answer_en": "Open"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An affirmative imperative begins with the base verb.",
+          "ru": "Утвердительное повелительное предложение начинается с основы глагола.",
+          "kk": "Болымды бұйрық сөйлем негізгі етістіктен басталады."
+        },
+        "hint": {
+          "en": "Identify the sign's purpose.",
+          "ru": "Определи назначение таблички.",
+          "kk": "Белгінің мақсатын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the sign's purpose.",
+            "ru": "Определи назначение таблички.",
+            "kk": "Белгінің мақсатын анықта."
+          },
+          {
+            "en": "It gives a command without a stated subject.",
+            "ru": "Это команда без явного подлежащего.",
+            "kk": "Бұл бастауышы көрсетілмеген бұйрық."
+          },
+          {
+            "en": "Choose the plain verb form.",
+            "ru": "Выбери начальную форму.",
+            "kk": "Негізгі тұлғаны таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the sign's purpose.",
+            "ru": "Определи назначение таблички.",
+            "kk": "Белгінің мақсатын анықта."
+          },
+          {
+            "en": "It gives a command without a stated subject.",
+            "ru": "Это команда без явного подлежащего.",
+            "kk": "Бұл бастауышы көрсетілмеген бұйрық."
+          },
+          {
+            "en": "Choose the plain verb form.",
+            "ru": "Выбери начальную форму.",
+            "kk": "Негізгі тұлғаны таңда."
+          },
+          {
+            "en": "Read the completed sentence with Write.",
+            "ru": "Перечитай предложение с Write.",
+            "kk": "Write сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with Write.",
+          "ru": "Перечитай предложение с Write.",
+          "kk": "Write сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "An -ing form is not the command here.",
+          "ru": "Форма -ing здесь не команда.",
+          "kk": "-ing мұнда бұйрық емес."
+        },
+        "alternative": {
+          "en": "Choose the plain verb form.",
+          "ru": "Выбери начальную форму.",
+          "kk": "Негізгі тұлғаны таңда."
+        },
+        "mnemonic": {
+          "en": "An affirmative imperative begins with the base verb.",
+          "ru": "Утвердительное повелительное предложение начинается с основы глагола.",
+          "kk": "Болымды бұйрық сөйлем негізгі етістіктен басталады."
+        },
+        "recall_prompt": {
+          "en": "Give a short instruction for opening a notebook.",
+          "ru": "Дай инструкцию открыть тетрадь.",
+          "kk": "Дәптерді ашуға қысқа нұсқау бер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: ___ the window, please. (Open/Opening)",
+            "ru": "Выполни новый пример: ___ the window, please. (Open/Opening)",
+            "kk": "Жаңа мысалды орында: ___ the window, please. (Open/Opening)"
+          },
+          "answer": "Open",
+          "solution": {
+            "en": "Expected: Open. An affirmative imperative begins with the base verb.",
+            "ru": "Ожидается: Open. Утвердительное повелительное предложение начинается с основы глагола.",
+            "kk": "Күтілетін жауап: Open. Болымды бұйрық сөйлем негізгі етістіктен басталады."
+          }
+        },
+        "option_rationales": {
+          "Writing": {
+            "en": "An -ing form is not the command here.",
+            "ru": "Форма -ing здесь не команда.",
+            "kk": "-ing мұнда бұйрық емес."
+          },
+          "Writes": {
+            "en": "Third-person form.",
+            "ru": "Форма третьего лица.",
+            "kk": "Үшінші жақ тұлғасы."
+          },
+          "To write": {
+            "en": "To-infinitive, not a direct command.",
+            "ru": "Инфинитив с to, не прямая команда.",
+            "kk": "To-инфинитив, тікелей бұйрық емес."
+          },
+          "Write": {
+            "en": "An affirmative imperative begins with the base verb.",
+            "ru": "Утвердительное повелительное предложение начинается с основы глагола.",
+            "kk": "Болымды бұйрық сөйлем негізгі етістіктен басталады."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-121",
+      "level": "A2",
+      "skill": "substitute_ones",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "I prefer the blue shoes to the red ___.",
+      "options_en": [
+        "one",
+        "ones",
+        "it",
+        "them"
+      ],
+      "key": "B",
+      "answer_en": "ones",
+      "explanation": {
+        "en": "Ones replaces a plural countable noun after a modifier.",
+        "ru": "Ones заменяет исчисляемое существительное во множественном числе после определения.",
+        "kk": "Ones анықтауыштан кейін көпше саналатын зат есімді алмастырады."
+      },
+      "transfer": {
+        "stem_en": "These apples are sweeter than the green ___. (one/ones)",
+        "answer_en": "ones"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Ones replaces a plural countable noun after a modifier.",
+          "ru": "Ones заменяет исчисляемое существительное во множественном числе после определения.",
+          "kk": "Ones анықтауыштан кейін көпше саналатын зат есімді алмастырады."
+        },
+        "hint": {
+          "en": "Identify the omitted noun.",
+          "ru": "Найди пропущенное существительное.",
+          "kk": "Түсірілген зат есімді тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the omitted noun.",
+            "ru": "Найди пропущенное существительное.",
+            "kk": "Түсірілген зат есімді тап."
+          },
+          {
+            "en": "Shoes is plural.",
+            "ru": "Shoes во множественном числе.",
+            "kk": "Shoes көпше түрде."
+          },
+          {
+            "en": "Choose the plural noun substitute after an adjective.",
+            "ru": "Выбери заменитель множественного числа после прилагательного.",
+            "kk": "Сын есімнен кейін көпше алмастырғышты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the omitted noun.",
+            "ru": "Найди пропущенное существительное.",
+            "kk": "Түсірілген зат есімді тап."
+          },
+          {
+            "en": "Shoes is plural.",
+            "ru": "Shoes во множественном числе.",
+            "kk": "Shoes көпше түрде."
+          },
+          {
+            "en": "Choose the plural noun substitute after an adjective.",
+            "ru": "Выбери заменитель множественного числа после прилагательного.",
+            "kk": "Сын есімнен кейін көпше алмастырғышты таңда."
+          },
+          {
+            "en": "Read the completed sentence with ones.",
+            "ru": "Перечитай предложение с ones.",
+            "kk": "ones сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with ones.",
+          "ru": "Перечитай предложение с ones.",
+          "kk": "ones сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "One replaces a singular noun.",
+          "ru": "One заменяет единственное число.",
+          "kk": "One жекеше затты алмастырады."
+        },
+        "alternative": {
+          "en": "Choose the plural noun substitute after an adjective.",
+          "ru": "Выбери заменитель множественного числа после прилагательного.",
+          "kk": "Сын есімнен кейін көпше алмастырғышты таңда."
+        },
+        "mnemonic": {
+          "en": "Ones replaces a plural countable noun after a modifier.",
+          "ru": "Ones заменяет исчисляемое существительное во множественном числе после определения.",
+          "kk": "Ones анықтауыштан кейін көпше саналатын зат есімді алмастырады."
+        },
+        "recall_prompt": {
+          "en": "Compare two groups of pens without repeating the noun.",
+          "ru": "Сравни две группы ручек без повтора существительного.",
+          "kk": "Зат есімді қайталамай екі топ қаламды салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: These apples are sweeter than the green ___. (one/ones)",
+            "ru": "Выполни новый пример: These apples are sweeter than the green ___. (one/ones)",
+            "kk": "Жаңа мысалды орында: These apples are sweeter than the green ___. (one/ones)"
+          },
+          "answer": "ones",
+          "solution": {
+            "en": "Expected: ones. Ones replaces a plural countable noun after a modifier.",
+            "ru": "Ожидается: ones. Ones заменяет исчисляемое существительное во множественном числе после определения.",
+            "kk": "Күтілетін жауап: ones. Ones анықтауыштан кейін көпше саналатын зат есімді алмастырады."
+          }
+        },
+        "option_rationales": {
+          "one": {
+            "en": "One replaces a singular noun.",
+            "ru": "One заменяет единственное число.",
+            "kk": "One жекеше затты алмастырады."
+          },
+          "ones": {
+            "en": "Ones replaces a plural countable noun after a modifier.",
+            "ru": "Ones заменяет исчисляемое существительное во множественном числе после определения.",
+            "kk": "Ones анықтауыштан кейін көпше саналатын зат есімді алмастырады."
+          },
+          "it": {
+            "en": "It is singular and unsuitable after red.",
+            "ru": "It единственного числа и не подходит после red.",
+            "kk": "It жекеше және red-тен кейін жарамайды."
+          },
+          "them": {
+            "en": "Them is an object pronoun, not a noun substitute here.",
+            "ru": "Them — объектное местоимение, не заменитель здесь.",
+            "kk": "Them объектілік есімдік, мұнда алмастырғыш емес."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-122",
+      "level": "A2",
+      "skill": "past_time_ago",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The library opened three years ___.",
+      "options_en": [
+        "since",
+        "for",
+        "ago",
+        "yet"
+      ],
+      "key": "C",
+      "answer_en": "ago",
+      "explanation": {
+        "en": "Ago follows an interval measured backward from now.",
+        "ru": "Ago ставится после интервала, отсчитанного назад от настоящего.",
+        "kk": "Ago қазірден кері есептелетін аралықтан кейін тұрады."
+      },
+      "transfer": {
+        "stem_en": "She arrived two hours ___. (for/ago)",
+        "answer_en": "ago"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Ago follows an interval measured backward from now.",
+          "ru": "Ago ставится после интервала, отсчитанного назад от настоящего.",
+          "kk": "Ago қазірден кері есептелетін аралықтан кейін тұрады."
+        },
+        "hint": {
+          "en": "Locate the completed event.",
+          "ru": "Найди завершённое событие.",
+          "kk": "Аяқталған оқиғаны тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the completed event.",
+            "ru": "Найди завершённое событие.",
+            "kk": "Аяқталған оқиғаны тап."
+          },
+          {
+            "en": "Measure backward from today.",
+            "ru": "Отсчитай назад от сегодня.",
+            "kk": "Бүгіннен кері сана."
+          },
+          {
+            "en": "Choose a marker after the interval.",
+            "ru": "Выбери маркер после интервала.",
+            "kk": "Аралықтан кейінгі белгіні таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Locate the completed event.",
+            "ru": "Найди завершённое событие.",
+            "kk": "Аяқталған оқиғаны тап."
+          },
+          {
+            "en": "Measure backward from today.",
+            "ru": "Отсчитай назад от сегодня.",
+            "kk": "Бүгіннен кері сана."
+          },
+          {
+            "en": "Choose a marker after the interval.",
+            "ru": "Выбери маркер после интервала.",
+            "kk": "Аралықтан кейінгі белгіні таңда."
+          },
+          {
+            "en": "Read the completed sentence with ago.",
+            "ru": "Перечитай предложение с ago.",
+            "kk": "ago сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with ago.",
+          "ru": "Перечитай предложение с ago.",
+          "kk": "ago сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Since introduces a starting point.",
+          "ru": "Since вводит начальную точку.",
+          "kk": "Since бастапқы нүктені енгізеді."
+        },
+        "alternative": {
+          "en": "Choose a marker after the interval.",
+          "ru": "Выбери маркер после интервала.",
+          "kk": "Аралықтан кейінгі белгіні таңда."
+        },
+        "mnemonic": {
+          "en": "Ago follows an interval measured backward from now.",
+          "ru": "Ago ставится после интервала, отсчитанного назад от настоящего.",
+          "kk": "Ago қазірден кері есептелетін аралықтан кейін тұрады."
+        },
+        "recall_prompt": {
+          "en": "Say when you last visited a museum.",
+          "ru": "Скажи, когда последний раз посетил музей.",
+          "kk": "Мұражайға соңғы рет қашан барғаныңды айт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: She arrived two hours ___. (for/ago)",
+            "ru": "Выполни новый пример: She arrived two hours ___. (for/ago)",
+            "kk": "Жаңа мысалды орында: She arrived two hours ___. (for/ago)"
+          },
+          "answer": "ago",
+          "solution": {
+            "en": "Expected: ago. Ago follows an interval measured backward from now.",
+            "ru": "Ожидается: ago. Ago ставится после интервала, отсчитанного назад от настоящего.",
+            "kk": "Күтілетін жауап: ago. Ago қазірден кері есептелетін аралықтан кейін тұрады."
+          }
+        },
+        "option_rationales": {
+          "since": {
+            "en": "Since introduces a starting point.",
+            "ru": "Since вводит начальную точку.",
+            "kk": "Since бастапқы нүктені енгізеді."
+          },
+          "for": {
+            "en": "For precedes a duration.",
+            "ru": "For предшествует длительности.",
+            "kk": "For ұзақтық алдында тұрады."
+          },
+          "ago": {
+            "en": "Ago follows an interval measured backward from now.",
+            "ru": "Ago ставится после интервала, отсчитанного назад от настоящего.",
+            "kk": "Ago қазірден кері есептелетін аралықтан кейін тұрады."
+          },
+          "yet": {
+            "en": "Yet does not locate this event in time.",
+            "ru": "Yet не локализует событие во времени.",
+            "kk": "Yet оқиғаның уақытын бұлай көрсетпейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-123",
+      "level": "A2",
+      "skill": "so_agreement",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "I enjoy puzzles. — So ___ I.",
+      "options_en": [
+        "am",
+        "have",
+        "did",
+        "do"
+      ],
+      "key": "D",
+      "answer_en": "do",
+      "explanation": {
+        "en": "So + matching auxiliary + subject agrees with an affirmative statement.",
+        "ru": "So + подходящий вспомогательный глагол + подлежащее выражает согласие.",
+        "kk": "So + сәйкес көмекші етістік + бастауыш болымды хабармен келісуді білдіреді."
+      },
+      "transfer": {
+        "stem_en": "I work here. — So ___ I. (do/am)",
+        "answer_en": "do"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "So + matching auxiliary + subject agrees with an affirmative statement.",
+          "ru": "So + подходящий вспомогательный глагол + подлежащее выражает согласие.",
+          "kk": "So + сәйкес көмекші етістік + бастауыш болымды хабармен келісуді білдіреді."
+        },
+        "hint": {
+          "en": "Is the statement affirmative?",
+          "ru": "Утверждение положительное?",
+          "kk": "Хабар болымды ма?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Is the statement affirmative?",
+            "ru": "Утверждение положительное?",
+            "kk": "Хабар болымды ма?"
+          },
+          {
+            "en": "Enjoy is in the simple present.",
+            "ru": "Enjoy в Present Simple.",
+            "kk": "Enjoy Present Simple-де."
+          },
+          {
+            "en": "Match the auxiliary to that tense.",
+            "ru": "Подбери вспомогательный глагол этого времени.",
+            "kk": "Осы шаққа сәйкес көмекшіні таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Is the statement affirmative?",
+            "ru": "Утверждение положительное?",
+            "kk": "Хабар болымды ма?"
+          },
+          {
+            "en": "Enjoy is in the simple present.",
+            "ru": "Enjoy в Present Simple.",
+            "kk": "Enjoy Present Simple-де."
+          },
+          {
+            "en": "Match the auxiliary to that tense.",
+            "ru": "Подбери вспомогательный глагол этого времени.",
+            "kk": "Осы шаққа сәйкес көмекшіні таңда."
+          },
+          {
+            "en": "Read the completed sentence with do.",
+            "ru": "Перечитай предложение с do.",
+            "kk": "do сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with do.",
+          "ru": "Перечитай предложение с do.",
+          "kk": "do сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Am matches be, not enjoy.",
+          "ru": "Am соответствует be, а не enjoy.",
+          "kk": "Am enjoy емес, be-ге сәйкес."
+        },
+        "alternative": {
+          "en": "Match the auxiliary to that tense.",
+          "ru": "Подбери вспомогательный глагол этого времени.",
+          "kk": "Осы шаққа сәйкес көмекшіні таңда."
+        },
+        "mnemonic": {
+          "en": "So + matching auxiliary + subject agrees with an affirmative statement.",
+          "ru": "So + подходящий вспомогательный глагол + подлежащее выражает согласие.",
+          "kk": "So + сәйкес көмекші етістік + бастауыш болымды хабармен келісуді білдіреді."
+        },
+        "recall_prompt": {
+          "en": "Respond to I like music and I was tired.",
+          "ru": "Ответь на I like music и I was tired.",
+          "kk": "I like music және I was tired сөйлемдеріне жауап бер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: I work here. — So ___ I. (do/am)",
+            "ru": "Выполни новый пример: I work here. — So ___ I. (do/am)",
+            "kk": "Жаңа мысалды орында: I work here. — So ___ I. (do/am)"
+          },
+          "answer": "do",
+          "solution": {
+            "en": "Expected: do. So + matching auxiliary + subject agrees with an affirmative statement.",
+            "ru": "Ожидается: do. So + подходящий вспомогательный глагол + подлежащее выражает согласие.",
+            "kk": "Күтілетін жауап: do. So + сәйкес көмекші етістік + бастауыш болымды хабармен келісуді білдіреді."
+          }
+        },
+        "option_rationales": {
+          "am": {
+            "en": "Am matches be, not enjoy.",
+            "ru": "Am соответствует be, а не enjoy.",
+            "kk": "Am enjoy емес, be-ге сәйкес."
+          },
+          "have": {
+            "en": "Have does not match this simple-present lexical verb.",
+            "ru": "Have не соответствует этому смысловому глаголу в Present Simple.",
+            "kk": "Have бұл Present Simple мағыналы етістігіне сәйкес емес."
+          },
+          "did": {
+            "en": "Did marks past time.",
+            "ru": "Did обозначает прошлое.",
+            "kk": "Did өткен шақты білдіреді."
+          },
+          "do": {
+            "en": "So + matching auxiliary + subject agrees with an affirmative statement.",
+            "ru": "So + подходящий вспомогательный глагол + подлежащее выражает согласие.",
+            "kk": "So + сәйкес көмекші етістік + бастауыш болымды хабармен келісуді білдіреді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-124",
+      "level": "A2",
+      "skill": "whose_question",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "___ umbrella is this? — It belongs to Dana.",
+      "options_en": [
+        "Whose",
+        "Who",
+        "Which of",
+        "Where"
+      ],
+      "key": "A",
+      "answer_en": "Whose",
+      "explanation": {
+        "en": "Whose asks about ownership before a noun.",
+        "ru": "Whose спрашивает о принадлежности перед существительным.",
+        "kk": "Whose зат есім алдында иелік туралы сұрайды."
+      },
+      "transfer": {
+        "stem_en": "___ keys are these? (Who/Whose)",
+        "answer_en": "Whose"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Whose asks about ownership before a noun.",
+          "ru": "Whose спрашивает о принадлежности перед существительным.",
+          "kk": "Whose зат есім алдында иелік туралы сұрайды."
+        },
+        "hint": {
+          "en": "Read the reply.",
+          "ru": "Прочитай ответ.",
+          "kk": "Жауапты оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the reply.",
+            "ru": "Прочитай ответ.",
+            "kk": "Жауапты оқы."
+          },
+          {
+            "en": "It identifies the owner.",
+            "ru": "Он называет владельца.",
+            "kk": "Ол иесін атайды."
+          },
+          {
+            "en": "Choose the possessive question word before a noun.",
+            "ru": "Выбери притяжательное вопросительное слово перед существительным.",
+            "kk": "Зат есім алдындағы тәуелдік сұрау сөзін таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read the reply.",
+            "ru": "Прочитай ответ.",
+            "kk": "Жауапты оқы."
+          },
+          {
+            "en": "It identifies the owner.",
+            "ru": "Он называет владельца.",
+            "kk": "Ол иесін атайды."
+          },
+          {
+            "en": "Choose the possessive question word before a noun.",
+            "ru": "Выбери притяжательное вопросительное слово перед существительным.",
+            "kk": "Зат есім алдындағы тәуелдік сұрау сөзін таңда."
+          },
+          {
+            "en": "Read the completed sentence with Whose.",
+            "ru": "Перечитай предложение с Whose.",
+            "kk": "Whose сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with Whose.",
+          "ru": "Перечитай предложение с Whose.",
+          "kk": "Whose сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Who cannot modify umbrella here.",
+          "ru": "Who здесь не определяет umbrella.",
+          "kk": "Who мұнда umbrella сөзін анықтамайды."
+        },
+        "alternative": {
+          "en": "Choose the possessive question word before a noun.",
+          "ru": "Выбери притяжательное вопросительное слово перед существительным.",
+          "kk": "Зат есім алдындағы тәуелдік сұрау сөзін таңда."
+        },
+        "mnemonic": {
+          "en": "Whose asks about ownership before a noun.",
+          "ru": "Whose спрашивает о принадлежности перед существительным.",
+          "kk": "Whose зат есім алдында иелік туралы сұрайды."
+        },
+        "recall_prompt": {
+          "en": "Ask who owns a backpack without using belong.",
+          "ru": "Спроси, кому принадлежит рюкзак, без belong.",
+          "kk": "Belong қолданбай рюкзактың иесін сұра."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: ___ keys are these? (Who/Whose)",
+            "ru": "Выполни новый пример: ___ keys are these? (Who/Whose)",
+            "kk": "Жаңа мысалды орында: ___ keys are these? (Who/Whose)"
+          },
+          "answer": "Whose",
+          "solution": {
+            "en": "Expected: Whose. Whose asks about ownership before a noun.",
+            "ru": "Ожидается: Whose. Whose спрашивает о принадлежности перед существительным.",
+            "kk": "Күтілетін жауап: Whose. Whose зат есім алдында иелік туралы сұрайды."
+          }
+        },
+        "option_rationales": {
+          "Whose": {
+            "en": "Whose asks about ownership before a noun.",
+            "ru": "Whose спрашивает о принадлежности перед существительным.",
+            "kk": "Whose зат есім алдында иелік туралы сұрайды."
+          },
+          "Who": {
+            "en": "Who cannot modify umbrella here.",
+            "ru": "Who здесь не определяет umbrella.",
+            "kk": "Who мұнда umbrella сөзін анықтамайды."
+          },
+          "Which of": {
+            "en": "Which of needs a set to choose from.",
+            "ru": "Which of требует множества для выбора.",
+            "kk": "Which of таңдау жиынын қажет етеді."
+          },
+          "Where": {
+            "en": "Where asks location.",
+            "ru": "Where спрашивает место.",
+            "kk": "Where орынды сұрайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-125",
+      "level": "B1",
+      "skill": "embedded_question_order",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Could you tell me where ___?",
+      "options_en": [
+        "is the station",
+        "the station is",
+        "does the station be",
+        "the station does"
+      ],
+      "key": "B",
+      "answer_en": "the station is",
+      "explanation": {
+        "en": "Embedded wh-questions use statement word order.",
+        "ru": "Косвенные wh-вопросы используют порядок слов утверждения.",
+        "kk": "Бағыныңқы wh-сұрақтар хабарлы тәртіпті қолданады."
+      },
+      "transfer": {
+        "stem_en": "Do you know what time ___? (it is/is it)",
+        "answer_en": "it is"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Embedded wh-questions use statement word order.",
+          "ru": "Косвенные wh-вопросы используют порядок слов утверждения.",
+          "kk": "Бағыныңқы wh-сұрақтар хабарлы тәртіпті қолданады."
+        },
+        "hint": {
+          "en": "Find the embedded question.",
+          "ru": "Найди вложенный вопрос.",
+          "kk": "Бағыныңқы сұрақты тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the embedded question.",
+            "ru": "Найди вложенный вопрос.",
+            "kk": "Бағыныңқы сұрақты тап."
+          },
+          {
+            "en": "The main clause already asks a question.",
+            "ru": "Главная часть уже вопросительная.",
+            "kk": "Негізгі бөлік сұраулы."
+          },
+          {
+            "en": "Put the embedded subject before its verb.",
+            "ru": "Поставь вложенное подлежащее перед глаголом.",
+            "kk": "Бағыныңқы бастауышты етістіктен бұрын қой."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the embedded question.",
+            "ru": "Найди вложенный вопрос.",
+            "kk": "Бағыныңқы сұрақты тап."
+          },
+          {
+            "en": "The main clause already asks a question.",
+            "ru": "Главная часть уже вопросительная.",
+            "kk": "Негізгі бөлік сұраулы."
+          },
+          {
+            "en": "Put the embedded subject before its verb.",
+            "ru": "Поставь вложенное подлежащее перед глаголом.",
+            "kk": "Бағыныңқы бастауышты етістіктен бұрын қой."
+          },
+          {
+            "en": "Read the completed sentence with the station is.",
+            "ru": "Перечитай предложение с the station is.",
+            "kk": "the station is сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with the station is.",
+          "ru": "Перечитай предложение с the station is.",
+          "kk": "the station is сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Direct-question inversion.",
+          "ru": "Инверсия прямого вопроса.",
+          "kk": "Тікелей сұрақ инверсиясы."
+        },
+        "alternative": {
+          "en": "Put the embedded subject before its verb.",
+          "ru": "Поставь вложенное подлежащее перед глаголом.",
+          "kk": "Бағыныңқы бастауышты етістіктен бұрын қой."
+        },
+        "mnemonic": {
+          "en": "Embedded wh-questions use statement word order.",
+          "ru": "Косвенные wh-вопросы используют порядок слов утверждения.",
+          "kk": "Бағыныңқы wh-сұрақтар хабарлы тәртіпті қолданады."
+        },
+        "recall_prompt": {
+          "en": "Turn Where does the bus stop? into an embedded question.",
+          "ru": "Преобразуй Where does the bus stop? в косвенный вопрос.",
+          "kk": "Where does the bus stop? сұрағын бағыныңқы сұраққа айналдыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: Do you know what time ___? (it is/is it)",
+            "ru": "Выполни новый пример: Do you know what time ___? (it is/is it)",
+            "kk": "Жаңа мысалды орында: Do you know what time ___? (it is/is it)"
+          },
+          "answer": "it is",
+          "solution": {
+            "en": "Expected: it is. Embedded wh-questions use statement word order.",
+            "ru": "Ожидается: it is. Косвенные wh-вопросы используют порядок слов утверждения.",
+            "kk": "Күтілетін жауап: it is. Бағыныңқы wh-сұрақтар хабарлы тәртіпті қолданады."
+          }
+        },
+        "option_rationales": {
+          "is the station": {
+            "en": "Direct-question inversion.",
+            "ru": "Инверсия прямого вопроса.",
+            "kk": "Тікелей сұрақ инверсиясы."
+          },
+          "the station is": {
+            "en": "Embedded wh-questions use statement word order.",
+            "ru": "Косвенные wh-вопросы используют порядок слов утверждения.",
+            "kk": "Бағыныңқы wh-сұрақтар хабарлы тәртіпті қолданады."
+          },
+          "does the station be": {
+            "en": "Do-support is inappropriate with be here.",
+            "ru": "Do здесь не употребляется с be.",
+            "kk": "Do мұнда be-мен қолданылмайды."
+          },
+          "the station does": {
+            "en": "Does does not supply the locative predicate.",
+            "ru": "Does не образует сказуемое местоположения.",
+            "kk": "Does орынды білдіретін баяндауыш жасамайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-126",
+      "level": "B1",
+      "skill": "future_continuous",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the form emphasizing an action in progress at 10 tomorrow: I ___ an exam then.",
+      "options_en": [
+        "will take",
+        "have taken",
+        "will be taking",
+        "took"
+      ],
+      "key": "C",
+      "answer_en": "will be taking",
+      "explanation": {
+        "en": "Future continuous uses will be + -ing for an ongoing future action.",
+        "ru": "Future Continuous использует will be + -ing для процесса в будущем.",
+        "kk": "Future Continuous болашақтағы процесс үшін will be + -ing қолданады."
+      },
+      "transfer": {
+        "stem_en": "At this time tomorrow, we ___ to Astana. (will be flying/have flown)",
+        "answer_en": "will be flying"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Future continuous uses will be + -ing for an ongoing future action.",
+          "ru": "Future Continuous использует will be + -ing для процесса в будущем.",
+          "kk": "Future Continuous болашақтағы процесс үшін will be + -ing қолданады."
+        },
+        "hint": {
+          "en": "Find the time reference.",
+          "ru": "Найди указание времени.",
+          "kk": "Уақыт көрсеткішін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the time reference.",
+            "ru": "Найди указание времени.",
+            "kk": "Уақыт көрсеткішін тап."
+          },
+          {
+            "en": "The action is ongoing at that point.",
+            "ru": "В этот момент действие идёт.",
+            "kk": "Сол сәтте әрекет жүріп жатады."
+          },
+          {
+            "en": "Combine future and continuous forms.",
+            "ru": "Соедини будущее время и форму процесса.",
+            "kk": "Келешек пен созылыңқы тұлғаны біріктір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the time reference.",
+            "ru": "Найди указание времени.",
+            "kk": "Уақыт көрсеткішін тап."
+          },
+          {
+            "en": "The action is ongoing at that point.",
+            "ru": "В этот момент действие идёт.",
+            "kk": "Сол сәтте әрекет жүріп жатады."
+          },
+          {
+            "en": "Combine future and continuous forms.",
+            "ru": "Соедини будущее время и форму процесса.",
+            "kk": "Келешек пен созылыңқы тұлғаны біріктір."
+          },
+          {
+            "en": "Read the completed sentence with will be taking.",
+            "ru": "Перечитай предложение с will be taking.",
+            "kk": "will be taking сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with will be taking.",
+          "ru": "Перечитай предложение с will be taking.",
+          "kk": "will be taking сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Does not explicitly mark ongoing action.",
+          "ru": "Не обозначает процесс явно.",
+          "kk": "Процесті анық белгілемейді."
+        },
+        "alternative": {
+          "en": "Combine future and continuous forms.",
+          "ru": "Соедини будущее время и форму процесса.",
+          "kk": "Келешек пен созылыңқы тұлғаны біріктір."
+        },
+        "mnemonic": {
+          "en": "Future continuous uses will be + -ing for an ongoing future action.",
+          "ru": "Future Continuous использует will be + -ing для процесса в будущем.",
+          "kk": "Future Continuous болашақтағы процесс үшін will be + -ing қолданады."
+        },
+        "recall_prompt": {
+          "en": "Describe an activity in progress at noon tomorrow.",
+          "ru": "Опиши действие в процессе завтра в полдень.",
+          "kk": "Ертең түсте жүріп жататын әрекетті сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: At this time tomorrow, we ___ to Astana. (will be flying/have flown)",
+            "ru": "Выполни новый пример: At this time tomorrow, we ___ to Astana. (will be flying/have flown)",
+            "kk": "Жаңа мысалды орында: At this time tomorrow, we ___ to Astana. (will be flying/have flown)"
+          },
+          "answer": "will be flying",
+          "solution": {
+            "en": "Expected: will be flying. Future continuous uses will be + -ing for an ongoing future action.",
+            "ru": "Ожидается: will be flying. Future Continuous использует will be + -ing для процесса в будущем.",
+            "kk": "Күтілетін жауап: will be flying. Future Continuous болашақтағы процесс үшін will be + -ing қолданады."
+          }
+        },
+        "option_rationales": {
+          "will take": {
+            "en": "Does not explicitly mark ongoing action.",
+            "ru": "Не обозначает процесс явно.",
+            "kk": "Процесті анық белгілемейді."
+          },
+          "have taken": {
+            "en": "Present perfect, not future.",
+            "ru": "Present Perfect, не будущее.",
+            "kk": "Present Perfect, келешек емес."
+          },
+          "will be taking": {
+            "en": "Future continuous uses will be + -ing for an ongoing future action.",
+            "ru": "Future Continuous использует will be + -ing для процесса в будущем.",
+            "kk": "Future Continuous болашақтағы процесс үшін will be + -ing қолданады."
+          },
+          "took": {
+            "en": "Completed past.",
+            "ru": "Завершённое прошлое.",
+            "kk": "Аяқталған өткен шақ."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-127",
+      "level": "B1",
+      "skill": "purpose_so_that",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "She spoke slowly ___ the visitors could understand every instruction.",
+      "options_en": [
+        "because of",
+        "despite",
+        "unless",
+        "so that"
+      ],
+      "key": "D",
+      "answer_en": "so that",
+      "explanation": {
+        "en": "So that introduces an intended purpose.",
+        "ru": "So that вводит придаточное цели.",
+        "kk": "So that мақсат бағыныңқысын енгізеді."
+      },
+      "transfer": {
+        "stem_en": "He wrote clearly ___ everyone could read it. (so that/unless)",
+        "answer_en": "so that"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "So that introduces an intended purpose.",
+          "ru": "So that вводит придаточное цели.",
+          "kk": "So that мақсат бағыныңқысын енгізеді."
+        },
+        "hint": {
+          "en": "Identify the speaker's goal.",
+          "ru": "Определи цель говорящей.",
+          "kk": "Сөйлеушінің мақсатын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the speaker's goal.",
+            "ru": "Определи цель говорящей.",
+            "kk": "Сөйлеушінің мақсатын анықта."
+          },
+          {
+            "en": "Understanding is the intended result.",
+            "ru": "Понимание — желаемый результат.",
+            "kk": "Түсіну — көзделген нәтиже."
+          },
+          {
+            "en": "Choose a purpose connector before a full clause.",
+            "ru": "Выбери союз цели перед полной частью.",
+            "kk": "Толық сөйлем алдындағы мақсат жалғаулығын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the speaker's goal.",
+            "ru": "Определи цель говорящей.",
+            "kk": "Сөйлеушінің мақсатын анықта."
+          },
+          {
+            "en": "Understanding is the intended result.",
+            "ru": "Понимание — желаемый результат.",
+            "kk": "Түсіну — көзделген нәтиже."
+          },
+          {
+            "en": "Choose a purpose connector before a full clause.",
+            "ru": "Выбери союз цели перед полной частью.",
+            "kk": "Толық сөйлем алдындағы мақсат жалғаулығын таңда."
+          },
+          {
+            "en": "Read the completed sentence with so that.",
+            "ru": "Перечитай предложение с so that.",
+            "kk": "so that сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with so that.",
+          "ru": "Перечитай предложение с so that.",
+          "kk": "so that сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Because of needs a noun phrase.",
+          "ru": "Because of требует именной группы.",
+          "kk": "Because of есімді тіркесті қажет етеді."
+        },
+        "alternative": {
+          "en": "Choose a purpose connector before a full clause.",
+          "ru": "Выбери союз цели перед полной частью.",
+          "kk": "Толық сөйлем алдындағы мақсат жалғаулығын таңда."
+        },
+        "mnemonic": {
+          "en": "So that introduces an intended purpose.",
+          "ru": "So that вводит придаточное цели.",
+          "kk": "So that мақсат бағыныңқысын енгізеді."
+        },
+        "recall_prompt": {
+          "en": "Explain why you leave a note using a purpose clause.",
+          "ru": "Объясни, зачем оставляешь записку, придаточным цели.",
+          "kk": "Жазба қалдыру мақсатын бағыныңқы сөйлеммен түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: He wrote clearly ___ everyone could read it. (so that/unless)",
+            "ru": "Выполни новый пример: He wrote clearly ___ everyone could read it. (so that/unless)",
+            "kk": "Жаңа мысалды орында: He wrote clearly ___ everyone could read it. (so that/unless)"
+          },
+          "answer": "so that",
+          "solution": {
+            "en": "Expected: so that. So that introduces an intended purpose.",
+            "ru": "Ожидается: so that. So that вводит придаточное цели.",
+            "kk": "Күтілетін жауап: so that. So that мақсат бағыныңқысын енгізеді."
+          }
+        },
+        "option_rationales": {
+          "because of": {
+            "en": "Because of needs a noun phrase.",
+            "ru": "Because of требует именной группы.",
+            "kk": "Because of есімді тіркесті қажет етеді."
+          },
+          "despite": {
+            "en": "Despite marks contrast and needs a different complement.",
+            "ru": "Despite обозначает уступку и требует другого дополнения.",
+            "kk": "Despite қарсылықты білдіреді және басқа толықтауыш қажет."
+          },
+          "unless": {
+            "en": "Unless marks a negative condition.",
+            "ru": "Unless вводит отрицательное условие.",
+            "kk": "Unless теріс шарт енгізеді."
+          },
+          "so that": {
+            "en": "So that introduces an intended purpose.",
+            "ru": "So that вводит придаточное цели.",
+            "kk": "So that мақсат бағыныңқысын енгізеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-128",
+      "level": "B1",
+      "skill": "past_perfect_continuous",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the form emphasizing duration before a past event: They ___ for two hours when the rescue team arrived.",
+      "options_en": [
+        "had been waiting",
+        "are waiting",
+        "will wait",
+        "have waited"
+      ],
+      "key": "A",
+      "answer_en": "had been waiting",
+      "explanation": {
+        "en": "Past perfect continuous marks duration before a past reference point.",
+        "ru": "Past Perfect Continuous обозначает длительность до момента в прошлом.",
+        "kk": "Past Perfect Continuous өткен сәтке дейінгі ұзақтықты білдіреді."
+      },
+      "transfer": {
+        "stem_en": "She ___ for an hour before the bus came. (had been walking/is walking)",
+        "answer_en": "had been walking"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Past perfect continuous marks duration before a past reference point.",
+          "ru": "Past Perfect Continuous обозначает длительность до момента в прошлом.",
+          "kk": "Past Perfect Continuous өткен сәтке дейінгі ұзақтықты білдіреді."
+        },
+        "hint": {
+          "en": "Find the later past event.",
+          "ru": "Найди более позднее прошлое событие.",
+          "kk": "Кейінгі өткен оқиғаны тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the later past event.",
+            "ru": "Найди более позднее прошлое событие.",
+            "kk": "Кейінгі өткен оқиғаны тап."
+          },
+          {
+            "en": "Waiting began before that event.",
+            "ru": "Ожидание началось раньше.",
+            "kk": "Күту одан бұрын басталған."
+          },
+          {
+            "en": "Combine earlier past and duration.",
+            "ru": "Соедини предшествование в прошлом и длительность.",
+            "kk": "Өткендегі алдыңғылық пен ұзақтықты біріктір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the later past event.",
+            "ru": "Найди более позднее прошлое событие.",
+            "kk": "Кейінгі өткен оқиғаны тап."
+          },
+          {
+            "en": "Waiting began before that event.",
+            "ru": "Ожидание началось раньше.",
+            "kk": "Күту одан бұрын басталған."
+          },
+          {
+            "en": "Combine earlier past and duration.",
+            "ru": "Соедини предшествование в прошлом и длительность.",
+            "kk": "Өткендегі алдыңғылық пен ұзақтықты біріктір."
+          },
+          {
+            "en": "Read the completed sentence with had been waiting.",
+            "ru": "Перечитай предложение с had been waiting.",
+            "kk": "had been waiting сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with had been waiting.",
+          "ru": "Перечитай предложение с had been waiting.",
+          "kk": "had been waiting сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Current ongoing action.",
+          "ru": "Текущий процесс.",
+          "kk": "Қазіргі процесс."
+        },
+        "alternative": {
+          "en": "Combine earlier past and duration.",
+          "ru": "Соедини предшествование в прошлом и длительность.",
+          "kk": "Өткендегі алдыңғылық пен ұзақтықты біріктір."
+        },
+        "mnemonic": {
+          "en": "Past perfect continuous marks duration before a past reference point.",
+          "ru": "Past Perfect Continuous обозначает длительность до момента в прошлом.",
+          "kk": "Past Perfect Continuous өткен сәтке дейінгі ұзақтықты білдіреді."
+        },
+        "recall_prompt": {
+          "en": "Describe studying for an hour before a friend arrived.",
+          "ru": "Опиши час занятий до прихода друга.",
+          "kk": "Досың келгенге дейін бір сағат оқуды сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: She ___ for an hour before the bus came. (had been walking/is walking)",
+            "ru": "Выполни новый пример: She ___ for an hour before the bus came. (had been walking/is walking)",
+            "kk": "Жаңа мысалды орында: She ___ for an hour before the bus came. (had been walking/is walking)"
+          },
+          "answer": "had been walking",
+          "solution": {
+            "en": "Expected: had been walking. Past perfect continuous marks duration before a past reference point.",
+            "ru": "Ожидается: had been walking. Past Perfect Continuous обозначает длительность до момента в прошлом.",
+            "kk": "Күтілетін жауап: had been walking. Past Perfect Continuous өткен сәтке дейінгі ұзақтықты білдіреді."
+          }
+        },
+        "option_rationales": {
+          "had been waiting": {
+            "en": "Past perfect continuous marks duration before a past reference point.",
+            "ru": "Past Perfect Continuous обозначает длительность до момента в прошлом.",
+            "kk": "Past Perfect Continuous өткен сәтке дейінгі ұзақтықты білдіреді."
+          },
+          "are waiting": {
+            "en": "Current ongoing action.",
+            "ru": "Текущий процесс.",
+            "kk": "Қазіргі процесс."
+          },
+          "will wait": {
+            "en": "Future action.",
+            "ru": "Будущее действие.",
+            "kk": "Келешек әрекет."
+          },
+          "have waited": {
+            "en": "Present reference, not the past arrival.",
+            "ru": "Связь с настоящим, а не прошлым прибытием.",
+            "kk": "Өткен келу сәті емес, қазіргі уақытпен байланыс."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-129",
+      "level": "B2",
+      "skill": "no_sooner_inversion",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the formal past-perfect inversion: No sooner ___ the announcement than the phones began ringing.",
+      "options_en": [
+        "the manager made",
+        "had the manager made",
+        "the manager had made",
+        "did the manager made"
+      ],
+      "key": "B",
+      "answer_en": "had the manager made",
+      "explanation": {
+        "en": "Fronted no sooner commonly uses auxiliary-subject inversion followed by than.",
+        "ru": "Вынесенное no sooner обычно требует инверсии и последующего than.",
+        "kk": "Алға шыққан no sooner әдетте инверсия мен кейінгі than сөзін қажет етеді."
+      },
+      "transfer": {
+        "stem_en": "No sooner ___ the door than the alarm sounded. (had he opened/he had opened)",
+        "answer_en": "had he opened"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Fronted no sooner commonly uses auxiliary-subject inversion followed by than.",
+          "ru": "Вынесенное no sooner обычно требует инверсии и последующего than.",
+          "kk": "Алға шыққан no sooner әдетте инверсия мен кейінгі than сөзін қажет етеді."
+        },
+        "hint": {
+          "en": "Identify the fronted expression.",
+          "ru": "Найди вынесенное выражение.",
+          "kk": "Алға шыққан тіркесті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the fronted expression.",
+            "ru": "Найди вынесенное выражение.",
+            "kk": "Алға шыққан тіркесті тап."
+          },
+          {
+            "en": "The announcement happened first.",
+            "ru": "Объявление произошло первым.",
+            "kk": "Хабарландыру бірінші болды."
+          },
+          {
+            "en": "Check the position of the past-perfect auxiliary.",
+            "ru": "Проверь позицию вспомогательного Past Perfect.",
+            "kk": "Past Perfect көмекшісінің орнын тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the fronted expression.",
+            "ru": "Найди вынесенное выражение.",
+            "kk": "Алға шыққан тіркесті тап."
+          },
+          {
+            "en": "The announcement happened first.",
+            "ru": "Объявление произошло первым.",
+            "kk": "Хабарландыру бірінші болды."
+          },
+          {
+            "en": "Check the position of the past-perfect auxiliary.",
+            "ru": "Проверь позицию вспомогательного Past Perfect.",
+            "kk": "Past Perfect көмекшісінің орнын тексер."
+          },
+          {
+            "en": "Read the completed sentence with had the manager made.",
+            "ru": "Перечитай предложение с had the manager made.",
+            "kk": "had the manager made сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with had the manager made.",
+          "ru": "Перечитай предложение с had the manager made.",
+          "kk": "had the manager made сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Ordinary statement order and simple past.",
+          "ru": "Обычный порядок и Past Simple.",
+          "kk": "Қалыпты тәртіп және Past Simple."
+        },
+        "alternative": {
+          "en": "Check the position of the past-perfect auxiliary.",
+          "ru": "Проверь позицию вспомогательного Past Perfect.",
+          "kk": "Past Perfect көмекшісінің орнын тексер."
+        },
+        "mnemonic": {
+          "en": "Fronted no sooner commonly uses auxiliary-subject inversion followed by than.",
+          "ru": "Вынесенное no sooner обычно требует инверсии и последующего than.",
+          "kk": "Алға шыққан no sooner әдетте инверсия мен кейінгі than сөзін қажет етеді."
+        },
+        "recall_prompt": {
+          "en": "Rewrite As soon as she arrived, the meeting began using No sooner.",
+          "ru": "Перепиши As soon as she arrived, the meeting began с No sooner.",
+          "kk": "As soon as she arrived, the meeting began сөйлемін No sooner арқылы қайта жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: No sooner ___ the door than the alarm sounded. (had he opened/he had opened)",
+            "ru": "Выполни новый пример: No sooner ___ the door than the alarm sounded. (had he opened/he had opened)",
+            "kk": "Жаңа мысалды орында: No sooner ___ the door than the alarm sounded. (had he opened/he had opened)"
+          },
+          "answer": "had he opened",
+          "solution": {
+            "en": "Expected: had he opened. Fronted no sooner commonly uses auxiliary-subject inversion followed by than.",
+            "ru": "Ожидается: had he opened. Вынесенное no sooner обычно требует инверсии и последующего than.",
+            "kk": "Күтілетін жауап: had he opened. Алға шыққан no sooner әдетте инверсия мен кейінгі than сөзін қажет етеді."
+          }
+        },
+        "option_rationales": {
+          "the manager made": {
+            "en": "Ordinary statement order and simple past.",
+            "ru": "Обычный порядок и Past Simple.",
+            "kk": "Қалыпты тәртіп және Past Simple."
+          },
+          "had the manager made": {
+            "en": "Fronted no sooner commonly uses auxiliary-subject inversion followed by than.",
+            "ru": "Вынесенное no sooner обычно требует инверсии и последующего than.",
+            "kk": "Алға шыққан no sooner әдетте инверсия мен кейінгі than сөзін қажет етеді."
+          },
+          "the manager had made": {
+            "en": "No inversion despite past perfect.",
+            "ru": "Past Perfect без инверсии.",
+            "kk": "Past Perfect бар, инверсия жоқ."
+          },
+          "did the manager made": {
+            "en": "Did requires the base form.",
+            "ru": "После did нужна начальная форма.",
+            "kk": "Did-тен кейін негізгі тұлға қажет."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-130",
+      "level": "B2",
+      "skill": "wish_present_state",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "I do not know the answer now. I wish I ___ it.",
+      "options_en": [
+        "know",
+        "will know",
+        "knew",
+        "had known"
+      ],
+      "key": "C",
+      "answer_en": "knew",
+      "explanation": {
+        "en": "Wish about an unreal present state commonly uses a past-form verb.",
+        "ru": "Wish о нереальном настоящем обычно требует прошедшей формы.",
+        "kk": "Қазіргі іске аспаған күй туралы wish әдетте өткен тұлғаны қажет етеді."
+      },
+      "transfer": {
+        "stem_en": "I live far away. I wish I ___ closer. (lived/had lived)",
+        "answer_en": "lived"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Wish about an unreal present state commonly uses a past-form verb.",
+          "ru": "Wish о нереальном настоящем обычно требует прошедшей формы.",
+          "kk": "Қазіргі іске аспаған күй туралы wish әдетте өткен тұлғаны қажет етеді."
+        },
+        "hint": {
+          "en": "Locate the unwanted situation in time.",
+          "ru": "Определи время нежелательной ситуации.",
+          "kk": "Қажетсіз жағдайдың уақытын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the unwanted situation in time.",
+            "ru": "Определи время нежелательной ситуации.",
+            "kk": "Қажетсіз жағдайдың уақытын анықта."
+          },
+          {
+            "en": "It exists right now.",
+            "ru": "Она существует сейчас.",
+            "kk": "Ол қазір бар."
+          },
+          {
+            "en": "Choose a form expressing distance from present reality.",
+            "ru": "Выбери форму отдаления от реальности настоящего.",
+            "kk": "Қазіргі шындықтан алшақтық тұлғасын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Locate the unwanted situation in time.",
+            "ru": "Определи время нежелательной ситуации.",
+            "kk": "Қажетсіз жағдайдың уақытын анықта."
+          },
+          {
+            "en": "It exists right now.",
+            "ru": "Она существует сейчас.",
+            "kk": "Ол қазір бар."
+          },
+          {
+            "en": "Choose a form expressing distance from present reality.",
+            "ru": "Выбери форму отдаления от реальности настоящего.",
+            "kk": "Қазіргі шындықтан алшақтық тұлғасын таңда."
+          },
+          {
+            "en": "Read the completed sentence with knew.",
+            "ru": "Перечитай предложение с knew.",
+            "kk": "knew сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with knew.",
+          "ru": "Перечитай предложение с knew.",
+          "kk": "knew сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Present form does not mark the unreal wish.",
+          "ru": "Настоящая форма не выражает нереальное желание.",
+          "kk": "Осы шақ іске аспаған қалауды білдірмейді."
+        },
+        "alternative": {
+          "en": "Choose a form expressing distance from present reality.",
+          "ru": "Выбери форму отдаления от реальности настоящего.",
+          "kk": "Қазіргі шындықтан алшақтық тұлғасын таңда."
+        },
+        "mnemonic": {
+          "en": "Wish about an unreal present state commonly uses a past-form verb.",
+          "ru": "Wish о нереальном настоящем обычно требует прошедшей формы.",
+          "kk": "Қазіргі іске аспаған күй туралы wish әдетте өткен тұлғаны қажет етеді."
+        },
+        "recall_prompt": {
+          "en": "Express a wish about a skill you lack today.",
+          "ru": "Вырази желание о навыке, которого сейчас не хватает.",
+          "kk": "Қазір жетіспейтін дағды туралы тілек айт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: I live far away. I wish I ___ closer. (lived/had lived)",
+            "ru": "Выполни новый пример: I live far away. I wish I ___ closer. (lived/had lived)",
+            "kk": "Жаңа мысалды орында: I live far away. I wish I ___ closer. (lived/had lived)"
+          },
+          "answer": "lived",
+          "solution": {
+            "en": "Expected: lived. Wish about an unreal present state commonly uses a past-form verb.",
+            "ru": "Ожидается: lived. Wish о нереальном настоящем обычно требует прошедшей формы.",
+            "kk": "Күтілетін жауап: lived. Қазіргі іске аспаған күй туралы wish әдетте өткен тұлғаны қажет етеді."
+          }
+        },
+        "option_rationales": {
+          "know": {
+            "en": "Present form does not mark the unreal wish.",
+            "ru": "Настоящая форма не выражает нереальное желание.",
+            "kk": "Осы шақ іске аспаған қалауды білдірмейді."
+          },
+          "will know": {
+            "en": "Future prediction rather than present wish.",
+            "ru": "Будущий прогноз вместо желания о настоящем.",
+            "kk": "Қазіргі тілек емес, келешек болжам."
+          },
+          "knew": {
+            "en": "Wish about an unreal present state commonly uses a past-form verb.",
+            "ru": "Wish о нереальном настоящем обычно требует прошедшей формы.",
+            "kk": "Қазіргі іске аспаған күй туралы wish әдетте өткен тұлғаны қажет етеді."
+          },
+          "had known": {
+            "en": "Past perfect refers to an earlier regret.",
+            "ru": "Past Perfect относится к сожалениям о прошлом.",
+            "kk": "Past Perfect өткенге өкінішті білдіреді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-131",
+      "level": "B2",
+      "skill": "negative_past_deduction",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The room has only one door. Choose the strongest negative deduction about the past: The visitor ___ entered through another door.",
+      "options_en": [
+        "must have",
+        "should have",
+        "might have",
+        "cannot have"
+      ],
+      "key": "D",
+      "answer_en": "cannot have",
+      "explanation": {
+        "en": "Cannot have + past participle expresses strong negative deduction about the past.",
+        "ru": "Cannot have + причастие прошедшего времени выражает сильный отрицательный вывод о прошлом.",
+        "kk": "Cannot have + өткен шақ есімшесі өткен туралы күшті теріс қорытынды білдіреді."
+      },
+      "transfer": {
+        "stem_en": "The box was never opened. Its contents ___ been removed from it during that time. (cannot have/must have)",
+        "answer_en": "cannot have"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Cannot have + past participle expresses strong negative deduction about the past.",
+          "ru": "Cannot have + причастие прошедшего времени выражает сильный отрицательный вывод о прошлом.",
+          "kk": "Cannot have + өткен шақ есімшесі өткен туралы күшті теріс қорытынды білдіреді."
+        },
+        "hint": {
+          "en": "Separate evidence from obligation.",
+          "ru": "Отдели доказательства от обязанности.",
+          "kk": "Дәлелді міндеттен ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Separate evidence from obligation.",
+            "ru": "Отдели доказательства от обязанности.",
+            "kk": "Дәлелді міндеттен ажырат."
+          },
+          {
+            "en": "The facts rule out another door.",
+            "ru": "Факты исключают другую дверь.",
+            "kk": "Деректер басқа есікті жоққа шығарады."
+          },
+          {
+            "en": "Choose the modal perfect of impossibility.",
+            "ru": "Выбери модальный перфект невозможности.",
+            "kk": "Мүмкін еместіктің модальді перфектін таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Separate evidence from obligation.",
+            "ru": "Отдели доказательства от обязанности.",
+            "kk": "Дәлелді міндеттен ажырат."
+          },
+          {
+            "en": "The facts rule out another door.",
+            "ru": "Факты исключают другую дверь.",
+            "kk": "Деректер басқа есікті жоққа шығарады."
+          },
+          {
+            "en": "Choose the modal perfect of impossibility.",
+            "ru": "Выбери модальный перфект невозможности.",
+            "kk": "Мүмкін еместіктің модальді перфектін таңда."
+          },
+          {
+            "en": "Read the completed sentence with cannot have.",
+            "ru": "Перечитай предложение с cannot have.",
+            "kk": "cannot have сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with cannot have.",
+          "ru": "Перечитай предложение с cannot have.",
+          "kk": "cannot have сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Strong positive deduction.",
+          "ru": "Сильный положительный вывод.",
+          "kk": "Күшті оң қорытынды."
+        },
+        "alternative": {
+          "en": "Choose the modal perfect of impossibility.",
+          "ru": "Выбери модальный перфект невозможности.",
+          "kk": "Мүмкін еместіктің модальді перфектін таңда."
+        },
+        "mnemonic": {
+          "en": "Cannot have + past participle expresses strong negative deduction about the past.",
+          "ru": "Cannot have + причастие прошедшего времени выражает сильный отрицательный вывод о прошлом.",
+          "kk": "Cannot have + өткен шақ есімшесі өткен туралы күшті теріс қорытынды білдіреді."
+        },
+        "recall_prompt": {
+          "en": "Describe evidence that rules out a past event.",
+          "ru": "Опиши доказательство невозможности прошлого события.",
+          "kk": "Өткен оқиғаны жоққа шығаратын дәлелді сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: The box was never opened. Its contents ___ been removed from it during that time. (cannot have/must have)",
+            "ru": "Выполни новый пример: The box was never opened. Its contents ___ been removed from it during that time. (cannot have/must have)",
+            "kk": "Жаңа мысалды орында: The box was never opened. Its contents ___ been removed from it during that time. (cannot have/must have)"
+          },
+          "answer": "cannot have",
+          "solution": {
+            "en": "Expected: cannot have. Cannot have + past participle expresses strong negative deduction about the past.",
+            "ru": "Ожидается: cannot have. Cannot have + причастие прошедшего времени выражает сильный отрицательный вывод о прошлом.",
+            "kk": "Күтілетін жауап: cannot have. Cannot have + өткен шақ есімшесі өткен туралы күшті теріс қорытынды білдіреді."
+          }
+        },
+        "option_rationales": {
+          "must have": {
+            "en": "Strong positive deduction.",
+            "ru": "Сильный положительный вывод.",
+            "kk": "Күшті оң қорытынды."
+          },
+          "should have": {
+            "en": "Expectation or criticism.",
+            "ru": "Ожидание или критика.",
+            "kk": "Күту не сын."
+          },
+          "might have": {
+            "en": "Leaves possibility open.",
+            "ru": "Допускает возможность.",
+            "kk": "Мүмкіндікті ашық қалдырады."
+          },
+          "cannot have": {
+            "en": "Cannot have + past participle expresses strong negative deduction about the past.",
+            "ru": "Cannot have + причастие прошедшего времени выражает сильный отрицательный вывод о прошлом.",
+            "kk": "Cannot have + өткен шақ есімшесі өткен туралы күшті теріс қорытынды білдіреді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-132",
+      "level": "B2",
+      "skill": "comparative_correlative",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the grammatical paired comparative: ___ the instructions are, the fewer errors learners make.",
+      "options_en": [
+        "The clearer",
+        "More clearer",
+        "Clearer than",
+        "The most clear"
+      ],
+      "key": "A",
+      "answer_en": "The clearer",
+      "explanation": {
+        "en": "The comparative correlative uses the + comparative in both clauses.",
+        "ru": "Парная сравнительная конструкция использует the + сравнительную степень в обеих частях.",
+        "kk": "Жұп салыстырмалы құрылым екі бөлікте де the + салыстырмалы шырай қолданады."
+      },
+      "transfer": {
+        "stem_en": "___ we leave, the earlier we arrive. (The sooner/Sooner than)",
+        "answer_en": "The sooner"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The comparative correlative uses the + comparative in both clauses.",
+          "ru": "Парная сравнительная конструкция использует the + сравнительную степень в обеих частях.",
+          "kk": "Жұп салыстырмалы құрылым екі бөлікте де the + салыстырмалы шырай қолданады."
+        },
+        "hint": {
+          "en": "Observe the second clause.",
+          "ru": "Посмотри вторую часть.",
+          "kk": "Екінші бөлікті қара."
+        },
+        "progressive_hints": [
+          {
+            "en": "Observe the second clause.",
+            "ru": "Посмотри вторую часть.",
+            "kk": "Екінші бөлікті қара."
+          },
+          {
+            "en": "The two changes are linked.",
+            "ru": "Два изменения связаны.",
+            "kk": "Екі өзгеріс байланысты."
+          },
+          {
+            "en": "Match the comparative pattern in both clauses.",
+            "ru": "Согласуй сравнительный шаблон обеих частей.",
+            "kk": "Екі бөліктегі салыстыру үлгісін сәйкестендір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Observe the second clause.",
+            "ru": "Посмотри вторую часть.",
+            "kk": "Екінші бөлікті қара."
+          },
+          {
+            "en": "The two changes are linked.",
+            "ru": "Два изменения связаны.",
+            "kk": "Екі өзгеріс байланысты."
+          },
+          {
+            "en": "Match the comparative pattern in both clauses.",
+            "ru": "Согласуй сравнительный шаблон обеих частей.",
+            "kk": "Екі бөліктегі салыстыру үлгісін сәйкестендір."
+          },
+          {
+            "en": "Read the completed sentence with The clearer.",
+            "ru": "Перечитай предложение с The clearer.",
+            "kk": "The clearer сөзі бар сөйлемді қайта оқы."
+          }
+        ],
+        "check": {
+          "en": "Read the completed sentence with The clearer.",
+          "ru": "Перечитай предложение с The clearer.",
+          "kk": "The clearer сөзі бар сөйлемді қайта оқы."
+        },
+        "trap": {
+          "en": "Incorrect double comparative.",
+          "ru": "Ошибочная двойная сравнительная степень.",
+          "kk": "Қате қос салыстырмалы шырай."
+        },
+        "alternative": {
+          "en": "Match the comparative pattern in both clauses.",
+          "ru": "Согласуй сравнительный шаблон обеих частей.",
+          "kk": "Екі бөліктегі салыстыру үлгісін сәйкестендір."
+        },
+        "mnemonic": {
+          "en": "The comparative correlative uses the + comparative in both clauses.",
+          "ru": "Парная сравнительная конструкция использует the + сравнительную степень в обеих частях.",
+          "kk": "Жұп салыстырмалы құрылым екі бөлікте де the + салыстырмалы шырай қолданады."
+        },
+        "recall_prompt": {
+          "en": "Link more practice with better performance using paired comparatives.",
+          "ru": "Свяжи больше практики и лучший результат парной конструкцией.",
+          "kk": "Көп жаттығу мен жақсы нәтижені жұп салыстырумен байланыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Complete the new example: ___ we leave, the earlier we arrive. (The sooner/Sooner than)",
+            "ru": "Выполни новый пример: ___ we leave, the earlier we arrive. (The sooner/Sooner than)",
+            "kk": "Жаңа мысалды орында: ___ we leave, the earlier we arrive. (The sooner/Sooner than)"
+          },
+          "answer": "The sooner",
+          "solution": {
+            "en": "Expected: The sooner. The comparative correlative uses the + comparative in both clauses.",
+            "ru": "Ожидается: The sooner. Парная сравнительная конструкция использует the + сравнительную степень в обеих частях.",
+            "kk": "Күтілетін жауап: The sooner. Жұп салыстырмалы құрылым екі бөлікте де the + салыстырмалы шырай қолданады."
+          }
+        },
+        "option_rationales": {
+          "The clearer": {
+            "en": "The comparative correlative uses the + comparative in both clauses.",
+            "ru": "Парная сравнительная конструкция использует the + сравнительную степень в обеих частях.",
+            "kk": "Жұп салыстырмалы құрылым екі бөлікте де the + салыстырмалы шырай қолданады."
+          },
+          "More clearer": {
+            "en": "Incorrect double comparative.",
+            "ru": "Ошибочная двойная сравнительная степень.",
+            "kk": "Қате қос салыстырмалы шырай."
+          },
+          "Clearer than": {
+            "en": "Than introduces a comparison object.",
+            "ru": "Than вводит объект сравнения.",
+            "kk": "Than салыстыру нысанын енгізеді."
+          },
+          "The most clear": {
+            "en": "Superlative rather than comparative.",
+            "ru": "Превосходная, а не сравнительная степень.",
+            "kk": "Салыстырмалы емес, асырмалы шырай."
           }
         }
       }

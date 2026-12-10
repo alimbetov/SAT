@@ -30,7 +30,7 @@ class ExtraLessonTest {
                 for(int d=1;d<=3;d++)complete &= bank.progressiveHint(b.id(),n,lang,d).isPresent();
                 if(complete)guided++;
             }
-            assertEquals(1005,guided);
+            assertEquals(1021,guided);
         }
     }
     @Test void advancedQuadraticPolynomialExponentialHints(){
@@ -42,6 +42,18 @@ class ExtraLessonTest {
                 assertFalse(hint.isBlank(),"dv/"+n);
                 assertTrue(distinct.add(hint),"dv/"+n);
             }
+        }
+    }
+    @Test void englishFoundationMilestoneR2BD(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var primary=java.util.List.of("teachers'","can","How many","Write","ones","ago","do","Whose","the station is","will be taking","so that","had been waiting","had the manager made","knew","cannot have","The clearer");
+        var transfer=java.util.List.of("nurses'","can","How many","Open","ones","ago","do","Whose","it is","will be flying","so that","had been walking","had he opened","lived","cannot have","The sooner");
+        for(String lang:new String[]{"en","ru","kk"})for(int n=117;n<=132;n++){
+            assertTrue(bank.check("ef",n,lang,primary.get(n-117)).correct(),"ef/"+n);
+            var e=bank.extra("ef",n,lang).orElseThrow();
+            assertEquals(4,e.options().size());assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
+            for(int d=1;d<=3;d++)assertFalse(bank.progressiveHint("ef",n,lang,d).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("ef",n,lang,transfer.get(n-117)).orElseThrow().correct());
         }
     }
     @Test void entireCanonicalExtraBankMapsInEveryLanguage(){
@@ -62,7 +74,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1285,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1285,transfers);
+            assertEquals(1301,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1301,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){

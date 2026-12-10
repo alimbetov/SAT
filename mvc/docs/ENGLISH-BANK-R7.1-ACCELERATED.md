@@ -35,3 +35,6 @@ Eight EF candidates 109–116 integrated from draft 7a71590166ec3e65d3525340d9b2
 
 ## RELEASE-R3A.2–4 — quadratic, polynomial and exponential individual coaching
 60 existing Advanced Math records receive item-specific EN/RU/KK H1–H3. No question, answer, transfer or prior hint replaced. Advanced Math guided 100/180; global guided 1005/1285. Structural author checks only; independent semantic and answer-leakage review and exact-SHA CI pending. Remaining Advanced Math 80, Geometry 80, Math Diagnostic 120; English milestone 16 new items.
+
+## RELEASE-R2B–D — English 350+ milestone
+EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 352, global EXTRA 1301, global H1–H3 1021. Exact normalized stem check across four existing English-related banks passed. Memory fields contain rule anchors; mnemonic quality requires further review. Independent academic review, leakage review, near duplicates and exact-SHA CI pending. Remaining mathematics H1–H3 debt 280.
