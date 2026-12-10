@@ -185,7 +185,12 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 #heroLibrary{margin:0 0 14px;min-width:0}
 #heroLibrary h2{margin:0 0 8px}
 #libraryControls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
-#libraryControls select{max-width:100%;min-width:0}
+#libraryControls label{display:flex;flex-direction:column;flex:1 1 180px;gap:5px;min-width:0;max-width:100%;overflow-wrap:anywhere}
+#libraryControls select{display:block;width:100%;max-width:100%;min-width:0}
+#libraryRows .library-card{max-width:100%}
+#libraryPreview .free-lab-controls,#libraryPreview .free-lab-controls label{max-width:100%;min-width:0}
+#familyAnalytics label{display:flex;flex-direction:column;min-width:0;gap:5px}
+#familyAnalytics select{width:100%}
 #libraryRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px}
 .library-card{padding:12px;border:1px solid var(--border);border-radius:12px;min-width:0;overflow-wrap:anywhere}
 .library-card p{margin:5px 0;font-size:.85rem;color:var(--muted)}
