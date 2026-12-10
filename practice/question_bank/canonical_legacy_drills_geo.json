@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations. Independent review and translation pending.",
+  "notes": "Original source questions and key explanations. Independent review and translation pending. R5.6B.1: 20 area/volume drills localized; original keys preserved.",
   "questions": [
     {
       "id": "PV2-DR-GEO-area_volume-1-01",
@@ -13,7 +13,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "squared units → area."
+        "ru": "Квадратные единицы измеряют площадь: произведение двух длин.",
+        "kk": "Шаршы бірліктер ауданды өлшейді: екі ұзындықтың көбейтіндісі.",
+        "en": "Square units measure area, the product of two lengths."
       },
       "stem_en": "Units cm² usually signal:",
       "options_en": [
@@ -23,7 +25,35 @@
         "rate"
       ],
       "key": "B",
-      "answer_en": "area"
+      "answer_en": "area",
+      "stem": {
+        "en": "Units cm² usually signal:",
+        "ru": "На какую величину обычно указывают единицы см²?",
+        "kk": "см² бірліктері әдетте қай шаманы білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "length",
+          "ru": "Длина",
+          "kk": "Ұзындық"
+        },
+        {
+          "en": "area",
+          "ru": "Площадь",
+          "kk": "Аудан"
+        },
+        {
+          "en": "volume",
+          "ru": "Объём",
+          "kk": "Көлем"
+        },
+        {
+          "en": "rate",
+          "ru": "Удельная величина",
+          "kk": "Бірлікке шаққандағы шама"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-02",
@@ -35,7 +65,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cubic units → volume."
+        "ru": "Кубические единицы измеряют объём, а не площадь.",
+        "kk": "Текше бірліктер ауданды емес, көлемді өлшейді.",
+        "en": "Cubic units measure volume, not area."
       },
       "stem_en": "Units m³ signal:",
       "options_en": [
@@ -45,7 +77,35 @@
         "angle"
       ],
       "key": "C",
-      "answer_en": "volume"
+      "answer_en": "volume",
+      "stem": {
+        "en": "Units m³ signal:",
+        "ru": "На какую величину указывают единицы м³?",
+        "kk": "м³ бірліктері қай шаманы білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "perimeter",
+          "ru": "Периметр",
+          "kk": "Периметр"
+        },
+        {
+          "en": "area",
+          "ru": "Площадь",
+          "kk": "Аудан"
+        },
+        {
+          "en": "volume",
+          "ru": "Объём",
+          "kk": "Көлем"
+        },
+        {
+          "en": "angle",
+          "ru": "Угол",
+          "kk": "Бұрыш"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-03",
@@ -57,10 +117,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "lw."
+        "ru": "A=9·4=36 квадратных единиц.",
+        "kk": "A=9·4=36 шаршы бірлік.",
+        "en": "A=9·4=36 square units."
       },
       "stem_en": "Rectangle length 9, width 4. Find area.",
-      "answer": "36"
+      "answer": "36",
+      "stem": {
+        "en": "Rectangle length 9, width 4. Find area.",
+        "ru": "Длина прямоугольника 9, ширина 4. Найдите площадь.",
+        "kk": "Тіктөртбұрыштың ұзындығы 9, ені 4. Ауданын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-04",
@@ -72,10 +140,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "2l+2w."
+        "ru": "P=2(7+5)=24 линейные единицы.",
+        "kk": "P=2(7+5)=24 ұзындық бірлігі.",
+        "en": "P=2(7+5)=24 linear units."
       },
       "stem_en": "Rectangle sides 7 and 5. Find perimeter.",
-      "answer": "24"
+      "answer": "24",
+      "stem": {
+        "en": "Rectangle sides 7 and 5. Find perimeter.",
+        "ru": "Стороны прямоугольника 7 и 5. Найдите периметр.",
+        "kk": "Тіктөртбұрыш қабырғалары 7 және 5. Периметрін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-05",
@@ -87,10 +163,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "πr²."
+        "ru": "A=πr²=25π, значит k=25.",
+        "kk": "A=πr²=25π, демек k=25.",
+        "en": "A=πr²=25π, so k=25."
       },
       "stem_en": "Circle radius 5 has area kπ. Find k.",
-      "answer": "25"
+      "answer": "25",
+      "stem": {
+        "en": "Circle radius 5 has area kπ. Find k.",
+        "ru": "Площадь круга радиусом 5 равна kπ. Найдите k.",
+        "kk": "Радиусы 5 дөңгелектің ауданы kπ. k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-06",
@@ -102,10 +186,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "lwh."
+        "ru": "V=3·4·10=120 кубических единиц.",
+        "kk": "V=3·4·10=120 текше бірлік.",
+        "en": "V=3·4·10=120 cubic units."
       },
       "stem_en": "Rectangular prism 3×4×10. Find volume.",
-      "answer": "120"
+      "answer": "120",
+      "stem": {
+        "en": "Rectangular prism 3×4×10. Find volume.",
+        "ru": "Размеры прямоугольного параллелепипеда 3×4×10. Найдите объём.",
+        "kk": "Тікбұрышты параллелепипедтің өлшемдері 3×4×10. Көлемін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-07",
@@ -117,10 +209,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "πr²h."
+        "ru": "V=πr²h=π·9·8=72π; k=72.",
+        "kk": "V=πr²h=π·9·8=72π; k=72.",
+        "en": "V=πr²h=72π; k=72."
       },
       "stem_en": "Cylinder r=3,h=8 has volume kπ. Find k.",
-      "answer": "72"
+      "answer": "72",
+      "stem": {
+        "en": "Cylinder r=3,h=8 has volume kπ. Find k.",
+        "ru": "Цилиндр с r=3 и h=8 имеет объём kπ. Найдите k.",
+        "kk": "r=3 және h=8 цилиндрінің көлемі kπ. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-08",
@@ -132,7 +232,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "structural volume pattern."
+        "ru": "Для призм и цилиндров: параллельные основанию сечения имеют постоянную площадь.",
+        "kk": "Призмалар мен цилиндрлер үшін: табанға параллель қималардың ауданы тұрақты.",
+        "en": "Prisms and cylinders have constant cross-sectional area parallel to the base."
       },
       "stem_en": "base area × height is a useful volume pattern for:",
       "options_en": [
@@ -142,7 +244,35 @@
         "percentages"
       ],
       "key": "A",
-      "answer_en": "prisms/cylinders"
+      "answer_en": "prisms/cylinders",
+      "stem": {
+        "en": "base area × height is a useful volume pattern for:",
+        "ru": "Для каких тел объём можно найти по формуле «площадь основания × высота»?",
+        "kk": "Қай денелердің көлемін «табан ауданы × биіктік» формуласымен табуға болады?"
+      },
+      "options_localized": [
+        {
+          "en": "prisms/cylinders",
+          "ru": "Призмы / цилиндры",
+          "kk": "Призмалар / цилиндрлер"
+        },
+        {
+          "en": "lines",
+          "ru": "Прямые",
+          "kk": "Түзулер"
+        },
+        {
+          "en": "angles",
+          "ru": "Углы",
+          "kk": "Бұрыштар"
+        },
+        {
+          "en": "percentages",
+          "ru": "Проценты",
+          "kk": "Пайыздар"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-09",
@@ -154,10 +284,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "diameter/radius trap."
+        "ru": "Радиус равен половине диаметра: 10/2=5.",
+        "kk": "Радиус диаметрдің жартысына тең: 10/2=5.",
+        "en": "Radius is half the diameter: 10/2=5."
       },
       "stem_en": "A circle has diameter 10. Find radius.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "A circle has diameter 10. Find radius.",
+        "ru": "Диаметр окружности 10. Найдите радиус.",
+        "kk": "Шеңбер диаметрі 10. Радиусын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-1-10",
@@ -169,10 +307,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "volume scales as k³."
+        "ru": "Три измерения увеличиваются в 2 раза; объём в 2³=8 раз.",
+        "kk": "Үш өлшем 2 есе артады; көлем 2³=8 есе өседі.",
+        "en": "Three dimensions scale by 2; volume scales by 2³=8."
       },
       "stem_en": "All dimensions of a solid double. By what factor does volume change?",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "All dimensions of a solid double. By what factor does volume change?",
+        "ru": "Все линейные размеры тела удвоили. Во сколько раз изменился объём?",
+        "kk": "Дененің барлық сызықтық өлшемдері екі еселенді. Көлем неше есе өзгерді?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-01",
@@ -184,7 +330,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "“cover outside” → surface area."
+        "ru": "Краска покрывает поверхность, поэтому нужна площадь поверхности, не объём.",
+        "kk": "Бояу бетті жабады, сондықтан көлем емес, бет ауданы қажет.",
+        "en": "Paint covers the surface, so calculate surface area, not volume."
       },
       "stem_en": "Asked for paint needed to cover outside of a box. Need:",
       "options_en": [
@@ -194,7 +342,35 @@
         "slope"
       ],
       "key": "B",
-      "answer_en": "surface area"
+      "answer_en": "surface area",
+      "stem": {
+        "en": "Asked for paint needed to cover outside of a box. Need:",
+        "ru": "Нужно покрасить наружную поверхность закрытой коробки. Какую величину нужно определить?",
+        "kk": "Жабық қораптың сыртқы бетін бояу қажет. Қай шаманы анықтау керек?"
+      },
+      "options_localized": [
+        {
+          "en": "volume",
+          "ru": "Объём",
+          "kk": "Көлем"
+        },
+        {
+          "en": "surface area",
+          "ru": "Площадь поверхности",
+          "kk": "Бет ауданы"
+        },
+        {
+          "en": "perimeter",
+          "ru": "Периметр",
+          "kk": "Периметр"
+        },
+        {
+          "en": "slope",
+          "ru": "Угловой коэффициент",
+          "kk": "Бұрыштық коэффициент"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-02",
@@ -206,10 +382,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1/2 bh."
+        "ru": "A=bh/2=12·7/2=42.",
+        "kk": "A=bh/2=12·7/2=42.",
+        "en": "A=bh/2=42."
       },
       "stem_en": "Triangle base12,height7. Find area.",
-      "answer": "42"
+      "answer": "42",
+      "stem": {
+        "en": "Triangle base12,height7. Find area.",
+        "ru": "Основание треугольника 12, перпендикулярная высота 7. Найдите площадь.",
+        "kk": "Үшбұрыш табаны 12, перпендикуляр биіктігі 7. Ауданын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-03",
@@ -221,10 +405,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "2πr²+2πrh=8π+20π."
+        "ru": "Два основания: 2πr²=8π. Боковая поверхность: 2πrh=20π. Всего 28π.",
+        "kk": "Екі табан: 2πr²=8π. Бүйір беті: 2πrh=20π. Барлығы 28π.",
+        "en": "Two bases contribute 8π and the lateral surface 20π; total 28π."
       },
       "stem_en": "Closed cylinder r=2,h=5 has surface area kπ. Find k.",
-      "answer": "28"
+      "answer": "28",
+      "stem": {
+        "en": "Closed cylinder r=2,h=5 has surface area kπ. Find k.",
+        "ru": "Закрытый цилиндр с r=2, h=5 имеет площадь поверхности kπ. Найдите k.",
+        "kk": "r=2, h=5 жабық цилиндрінің бет ауданы kπ. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-04",
@@ -236,10 +428,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "base area×height."
+        "ru": "V=18·7=126.",
+        "kk": "V=18·7=126.",
+        "en": "V=18·7=126."
       },
       "stem_en": "A prism has base area18 and height7. Find volume.",
-      "answer": "126"
+      "answer": "126",
+      "stem": {
+        "en": "A prism has base area18 and height7. Find volume.",
+        "ru": "Площадь основания призмы 18, высота 7. Найдите объём.",
+        "kk": "Призманың табан ауданы 18, биіктігі 7. Көлемін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-05",
@@ -251,10 +451,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "k²."
+        "ru": "Площадь масштабируется квадратом коэффициента: 1,5²=2,25.",
+        "kk": "Аудан коэффициент квадратымен өзгереді: 1,5²=2,25.",
+        "en": "Area scales by the square of the linear factor: 1.5²=2.25."
       },
       "stem_en": "Linear scale factor is 1.5. Find area scale factor.",
-      "answer": "2.25"
+      "answer": "2.25",
+      "stem": {
+        "en": "Linear scale factor is 1.5. Find area scale factor.",
+        "ru": "Коэффициент линейного подобия 1,5. Найдите коэффициент изменения площади.",
+        "kk": "Сызықтық ұқсастық коэффициенті 1,5. Ауданның өзгеру коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-06",
@@ -266,7 +474,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "radius half diameter."
+        "ru": "r=14/2=7. Подстановка диаметра завысила бы площадь в четыре раза.",
+        "kk": "r=14/2=7. Диаметрді қойсақ, аудан төрт есе артық шығады.",
+        "en": "r=14/2=7; using the diameter would quadruple the area."
       },
       "stem_en": "Circle diameter 14. Which radius belongs in πr²?",
       "options_en": [
@@ -276,7 +486,35 @@
         "196"
       ],
       "key": "B",
-      "answer_en": "7"
+      "answer_en": "7",
+      "stem": {
+        "en": "Circle diameter 14. Which radius belongs in πr²?",
+        "ru": "Диаметр круга 14. Какой радиус подставлять в πr²?",
+        "kk": "Дөңгелек диаметрі 14. πr² формуласына қай радиусты қою керек?"
+      },
+      "options_localized": [
+        {
+          "en": "14",
+          "ru": "14",
+          "kk": "14"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        },
+        {
+          "en": "28",
+          "ru": "28",
+          "kk": "28"
+        },
+        {
+          "en": "196",
+          "ru": "196",
+          "kk": "196"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-07",
@@ -288,10 +526,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "2(12+15+20)."
+        "ru": "S=2(3·4+3·5+4·5)=2(12+15+20)=94.",
+        "kk": "S=2(3·4+3·5+4·5)=2(12+15+20)=94.",
+        "en": "S=2(12+15+20)=94."
       },
       "stem_en": "Rectangular prism dimensions3,4,5. Find surface area.",
-      "answer": "94"
+      "answer": "94",
+      "stem": {
+        "en": "Rectangular prism dimensions3,4,5. Find surface area.",
+        "ru": "Размеры прямоугольного параллелепипеда 3,4,5. Найдите площадь поверхности.",
+        "kk": "Тікбұрышты параллелепипед өлшемдері 3,4,5. Бет ауданын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-08",
@@ -303,10 +549,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "bottom12 + side faces16+12."
+        "ru": "Дно 4·3=12; боковые грани 2·4·2+2·3·2=28. Всего 40.",
+        "kk": "Түбі 4·3=12; бүйір жақтары 2·4·2+2·3·2=28. Барлығы 40.",
+        "en": "Bottom 12; four sides 16+12=28. Total 40."
       },
       "stem_en": "Open-top box dimensions4×3×2. Find surface area excluding top.",
-      "answer": "40"
+      "answer": "40",
+      "stem": {
+        "en": "Open-top box dimensions4×3×2. Find surface area excluding top.",
+        "ru": "Коробка без крышки имеет основание 4×3 и высоту 2. Найдите площадь поверхности без крышки.",
+        "kk": "Қақпақсыз қораптың табаны 4×3, биіктігі 2. Қақпақсыз бет ауданын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-09",
@@ -318,10 +572,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cube root of64."
+        "ru": "k³=64 ⇒ k=∛64=4.",
+        "kk": "k³=64 ⇒ k=∛64=4.",
+        "en": "k³=64, so k=4."
       },
       "stem_en": "Similar solids have volume ratio64:1. Find corresponding length scale factor.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Similar solids have volume ratio64:1. Find corresponding length scale factor.",
+        "ru": "Отношение объёмов подобных тел 64:1. Найдите соответствующий линейный коэффициент.",
+        "kk": "Ұқсас денелердің көлемдері 64:1 қатынасында. Сәйкес сызықтық коэффициентті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-area_volume-2-10",
@@ -333,10 +595,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "radius² factor4, so height ÷4."
+        "ru": "πr²·12=π(2r)²h ⇒ 12=4h ⇒ h=3.",
+        "kk": "πr²·12=π(2r)²h ⇒ 12=4h ⇒ h=3.",
+        "en": "Equate volumes: 12=4h, so h=3."
       },
       "stem_en": "A cylinder keeps same volume. Radius doubles from r to2r. Original height12. Find new height.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "A cylinder keeps same volume. Radius doubles from r to2r. Original height12. Find new height.",
+        "ru": "Объём цилиндра не изменяется. Радиус увеличили с r до 2r, прежняя высота 12. Найдите новую высоту.",
+        "kk": "Цилиндр көлемі өзгермейді. Радиус r-ден 2r-ге артты, бастапқы биіктік 12. Жаңа биіктікті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-01",
