@@ -26,7 +26,7 @@ public class GalaxyController {
         res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store");
         var learner=browser.getOrCreate(req,res);
         model.addAttribute("lang",lang);model.addAttribute("subject",subject);
-        model.addAttribute("routes",galaxy.routes(learner,lang).stream().filter(r->subject.equals("all")||r.id().equals(subject)).toList());
+        model.addAttribute("routes",galaxy.routes(learner,lang).stream().filter(r->subject.equals("all")||(r.id().equals(subject)||r.id().startsWith(subject+"-"))).toList());
         model.addAttribute("dueCount",progress.queue(learner).size());
         return "galaxy";
     }

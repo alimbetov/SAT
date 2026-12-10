@@ -52,6 +52,78 @@ public class KnowledgeGalaxy {
             n("cs","conditionals","Условия","Шарттар","Conditionals","Сравнивай значения и выбирай ветку.","Мәндерді салыстыр және тармақты таңда.","Compare values and choose a branch."),
             n("cs","loops","Циклы","Циклдер","Loops","Используй условия для повторения действий.","Әрекетті қайталау үшін шарттарды қолдан.","Use conditions to repeat operations."),
             n("cs","loop_accumulator","Накопитель","Жинақтауыш","Loop accumulator","Обновляй значение на каждой итерации.","Әр айналымда мәнді жаңарт.","Update a value on each iteration.")
+        )),
+        new RouteSpec("math-numbers",new Text("Числа и выражения","Сандар мен өрнектер","Numbers and expressions"),List.of(
+            n("fm","integers","Целые числа","Бүтін сандар","Integers","Знаки чисел","Сан таңбалары","Signed numbers"),
+            n("fm","order_operations","Порядок действий","Амалдар реті","Order of operations","Порядок вычислений","Есептеу реті","Order of calculation"),
+            n("fm","expressions","Выражения","Өрнектер","Expressions","Запись вычислений буквами","Есептеуді әріппен жазу","Represent calculations symbolically"),
+            n("da","linear_equations","Линейные уравнения","Сызықтық теңдеулер","Linear equations","Решение относительно неизвестного","Белгісізді табу","Solve for an unknown")
+        )),
+        new RouteSpec("math-rates",new Text("Отношения и проценты","Қатынастар мен пайыздар","Ratios and percentages"),List.of(
+            n("fm","ratios","Отношения","Қатынастар","Ratios","Сравнение величин","Шамаларды салыстыру","Compare quantities"),
+            n("fm","rates","Удельные величины","Бірлікке шаққандағы шамалар","Rates","Отношение разных единиц","Әртүрлі бірлік қатынасы","Relate different units"),
+            n("fm","percent","Проценты","Пайыздар","Percent","Доля от ста","Жүзден үлес","Parts per hundred"),
+            n("dp","percentages","Процентные задачи","Пайыздық есептер","Percentage problems","Применение процентов","Пайызды қолдану","Apply percentages")
+        )),
+        new RouteSpec("math-geometry",new Text("Геометрические модели","Геометриялық модельдер","Geometry models"),List.of(
+            n("fm","geometry","Основы геометрии","Геометрия негіздері","Geometry basics","Фигуры и измерения","Фигуралар мен өлшемдер","Shapes and measurements"),
+            n("fm","coordinates","Координаты","Координаталар","Coordinates","Положение точек","Нүктелердің орны","Locate points"),
+            n("dg","lines_angles_triangles","Прямые и углы","Түзулер мен бұрыштар","Lines and angles","Свойства треугольников","Үшбұрыш қасиеттері","Triangle properties"),
+            n("dg","right_triangles_trigonometry","Прямоугольные треугольники","Тікбұрышты үшбұрыштар","Right triangles","Отношения сторон и углов","Қабырғалар мен бұрыштар қатынасы","Relate sides and angles")
+        )),
+        new RouteSpec("math-advanced",new Text("Алгебраические модели","Алгебралық модельдер","Algebraic models"),List.of(
+            n("dv","equivalent_expressions","Эквивалентные выражения","Мәндес өрнектер","Equivalent expressions","Преобразования без изменения значения","Мәнін өзгертпей түрлендіру","Preserve value under transformations"),
+            n("dv","quadratics","Квадратные уравнения","Квадрат теңдеулер","Quadratics","Корни и форма выражения","Түбірлер мен өрнек түрі","Roots and expression form"),
+            n("dv","polynomial_functions","Полиномы","Көпмүшелер","Polynomials","Расширение алгебраических моделей","Алгебралық модельдерді кеңейту","Extend algebraic models"),
+            n("dv","rational_expressions_equations","Рациональные выражения","Рационал өрнектер","Rational expressions","Учитывай область определения","Анықталу облысын ескер","Track domain restrictions")
+        )),
+        new RouteSpec("english-present",new Text("Английский: настоящее время","Ағылшын тілі: осы шақ","English: present time"),List.of(
+            n("ef","to_be","To be","To be","To be","Формы am/is/are","Am/is/are түрлері","Forms of be"),
+            n("ef","present_simple","Present Simple","Present Simple","Present Simple","Регулярные действия","Тұрақты әрекеттер","Regular actions"),
+            n("ef","present_simple_negative","Present Simple Negative","Present Simple Negative","Present Simple Negative","Отрицание с do/does","Do/does арқылы болымсыздық","Negation with do/does"),
+            n("ef","present_simple_question","Present Simple Questions","Present Simple Questions","Present Simple Questions","Вопросительный порядок","Сұраулы сөз тәртібі","Question word order")
+        )),
+        new RouteSpec("english-nouns",new Text("Английский: существительные и количество","Ағылшын тілі: зат есім мен мөлшер","English: nouns and quantity"),List.of(
+            n("ef","articles","Артикли","Артикльдер","Articles","Выбор a/an/the","A/an/the таңдау","Choose articles"),
+            n("ef","countability","Исчисляемость","Саналатын зат есімдер","Countability","Различай типы существительных","Зат есім түрлерін ажырат","Distinguish noun types"),
+            n("ef","quantifiers_uncountable","Меры количества","Мөлшер сөздері","Quantifiers","Количество неисчисляемого","Саналмайтын зат мөлшері","Quantify uncountable nouns"),
+            n("ef","few_little","A few / A little","A few / A little","A few / A little","Сравни исчисляемое и неисчисляемое","Саналатын мен саналмайтынды салыстыр","Compare countable and uncountable")
+        )),
+        new RouteSpec("english-aspect",new Text("Английский: процесс и результат","Ағылшын тілі: үдеріс пен нәтиже","English: activity and result"),List.of(
+            n("ef","present_continuous","Present Continuous","Present Continuous","Present Continuous","Действие в процессе","Жүріп жатқан әрекет","Activity in progress"),
+            n("ef","present_perfect","Present Perfect","Present Perfect","Present Perfect","Связь с настоящим","Осы шақпен байланыс","Connection to now"),
+            n("ef","present_perfect_since","Since / For","Since / For","Since / For","Начало и длительность","Басталу мен ұзақтық","Starting point and duration"),
+            n("ef","present_perfect_continuous","Present Perfect Continuous","Present Perfect Continuous","Present Perfect Continuous","Длительная активность","Ұзақ әрекет","Continuing activity")
+        )),
+        new RouteSpec("english-evidence",new Text("SAT: смысл и доказательства","SAT: мағына мен дәлелдер","SAT: meaning and evidence"),List.of(
+            n("rw","central","Главная мысль","Негізгі ой","Central idea","Обобщи текст","Мәтінді жинақта","Summarize the text"),
+            n("rw","inference","Выводы","Қорытындылар","Inference","Не выходи за данные","Дерек шегінен шықпа","Stay within the evidence"),
+            n("rw","textual_evidence","Текстовые доказательства","Мәтіндік дәлелдер","Textual evidence","Сопоставь утверждение и цитату","Тұжырым мен дәйексөзді салыстыр","Match claim to text"),
+            n("rw","quantitative_evidence","Числовые доказательства","Сандық дәлелдер","Quantitative evidence","Проверяй числовое обоснование","Сандық негізді тексер","Check numerical support")
+        )),
+        new RouteSpec("cs-binary",new Text("Информатика: представление данных","Информатика: деректерді ұсыну","CS: data representation"),List.of(
+            n("cs","information_units","Единицы информации","Ақпарат бірліктері","Information units","Биты и байты","Биттер мен байттар","Bits and bytes"),
+            n("cs","binary","Двоичная система","Екілік жүйе","Binary","Позиционная запись","Разрядтық жазу","Positional representation"),
+            n("cs","binary_addition","Двоичное сложение","Екілік қосу","Binary addition","Перенос разряда","Разрядты тасымалдау","Carry between positions"),
+            n("cs","hexadecimal","Шестнадцатеричная система","Он алтылық жүйе","Hexadecimal","Группировка битов","Биттерді топтау","Group binary digits")
+        )),
+        new RouteSpec("cs-collections",new Text("Информатика: последовательности","Информатика: тізбектер","CS: sequences"),List.of(
+            n("cs","lists","Списки","Тізімдер","Lists","Хранение последовательности","Тізбекті сақтау","Store sequences"),
+            n("cs","list_mutation","Изменение списков","Тізімді өзгерту","List mutation","Изменение элементов","Элементтерді өзгерту","Change elements"),
+            n("cs","python_list_alias","Ссылки на списки","Тізім сілтемелері","List aliasing","Общий объект и несколько имён","Ортақ объект пен бірнеше атау","Shared object and multiple names"),
+            n("cs","string_slicing","Срезы строк","Жол тілімдері","String slicing","Индексы и границы последовательности","Тізбек индекстері мен шекаралары","Sequence indices and boundaries")
+        )),
+        new RouteSpec("cs-spreadsheets",new Text("Информатика: электронные таблицы","Информатика: электрондық кестелер","CS: spreadsheets"),List.of(
+            n("cs","spreadsheets","Электронные таблицы","Электрондық кестелер","Spreadsheets","Ячейки и формулы","Ұяшықтар мен формулалар","Cells and formulas"),
+            n("cs","spreadsheet_relative_reference","Относительные ссылки","Салыстырмалы сілтемелер","Relative references","Копирование формулы","Формуланы көшіру","Copy formulas"),
+            n("cs","spreadsheet_absolute_reference","Абсолютные ссылки","Абсолютті сілтемелер","Absolute references","Фиксация адреса","Мекенжайды бекіту","Fix an address"),
+            n("cs","spreadsheet_mixed_reference","Смешанные ссылки","Аралас сілтемелер","Mixed references","Фиксация строки или столбца","Жолды не бағанды бекіту","Fix row or column")
+        )),
+        new RouteSpec("cs-sql",new Text("Информатика: базы данных","Информатика: дерекқорлар","CS: databases"),List.of(
+            n("cs","databases","Базы данных","Дерекқорлар","Databases","Таблицы и записи","Кестелер мен жазбалар","Tables and records"),
+            n("cs","sql","SQL","SQL","SQL","Выборка данных","Деректерді таңдау","Query data"),
+            n("cs","sql_where_and","WHERE / AND","WHERE / AND","WHERE / AND","Условия фильтрации","Сүзгі шарттары","Filter conditions"),
+            n("cs","sql_aggregation","Агрегация SQL","SQL агрегаттау","SQL aggregation","Обобщение выбранных данных","Таңдалған деректі жинақтау","Summarize selected rows")
         ))
     );}
     public static Node next(List<Node> nodes){

@@ -22,7 +22,7 @@ class KnowledgeGalaxyTest {
         assertNull(KnowledgeGalaxy.next(List.of(progress)));
     }
     @Test void routeInventory(){
-        assertEquals(3,KnowledgeGalaxy.specs().size());
-        assertEquals(12,KnowledgeGalaxy.specs().stream().flatMap(r->r.nodes().stream()).map(KnowledgeGalaxy.NodeSpec::key).distinct().count());
+        assertEquals(15,KnowledgeGalaxy.specs().size());
+        assertEquals(60,KnowledgeGalaxy.specs().stream().flatMap(r->r.nodes().stream()).map(KnowledgeGalaxy.NodeSpec::key).distinct().count());
     }
 }
