@@ -3840,6 +3840,104 @@
       "transfer": {
         "stem_en": "The student ___ essay was published is here.",
         "answer_en": "whose"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Whose + noun вводит относительное придаточное с отношением принадлежности.",
+          "kk": "Whose + noun тиесілікті білдіретін қатыстық бағыныңқы сөйлемді енгізеді.",
+          "en": "Whose + noun introduces a relative clause expressing possession."
+        },
+        "hint": {
+          "ru": "Article принадлежит исследователю; нужна связь между владельцем и существительным.",
+          "kk": "Article зерттеушіге тиесілі; иесі мен зат есім арасындағы байланыс қажет.",
+          "en": "Article belongs to the researcher; identify the possession relationship."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Article принадлежит исследователю; нужна связь между владельцем и существительным.",
+            "kk": "Article зерттеушіге тиесілі; иесі мен зат есім арасындағы байланыс қажет.",
+            "en": "Article belongs to the researcher; identify the possession relationship."
+          },
+          {
+            "ru": "Whose + noun вводит относительное придаточное с отношением принадлежности.",
+            "kk": "Whose + noun тиесілікті білдіретін қатыстық бағыныңқы сөйлемді енгізеді.",
+            "en": "Whose + noun introduces a relative clause expressing possession."
+          },
+          {
+            "ru": "Сравни the woman who wrote the book и the woman whose book won a prize.",
+            "kk": "The woman who wrote the book және the woman whose book won a prize салыстыр.",
+            "en": "Compare the woman who wrote the book with the woman whose book won a prize."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Article принадлежит исследователю; нужна связь между владельцем и существительным.",
+            "kk": "Article зерттеушіге тиесілі; иесі мен зат есім арасындағы байланыс қажет.",
+            "en": "Article belongs to the researcher; identify the possession relationship."
+          },
+          {
+            "ru": "Whose + noun вводит относительное придаточное с отношением принадлежности.",
+            "kk": "Whose + noun тиесілікті білдіретін қатыстық бағыныңқы сөйлемді енгізеді.",
+            "en": "Whose + noun introduces a relative clause expressing possession."
+          },
+          {
+            "ru": "Whose article won the prize описывает исследователя, чья статья получила награду. Whose определяет article, а не заменяет подлежащее всего предложения.",
+            "kk": "Whose article won the prize жүлде алған мақаланың иесі зерттеушіні сипаттайды. Whose article сөзін анықтайды, бүкіл сөйлем бастауышын алмастырмайды.",
+            "en": "Whose determines article and links it to its owner; the researcher thanked her team."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The researcher whose article won the prize thanked her team.",
+          "kk": "Толық сөйлем: The researcher whose article won the prize thanked her team.",
+          "en": "Complete sentence: The researcher whose article won the prize thanked her team."
+        },
+        "trap": {
+          "ru": "Who заменяет лицо в роли подлежащего, но не определяет article.",
+          "kk": "Who адамды бастауыш ретінде алмастырады, бірақ article сөзін анықтамайды.",
+          "en": "Who substitutes for a person as subject; it does not determine article."
+        },
+        "alternative": {
+          "ru": "Сравни the woman who wrote the book и the woman whose book won a prize.",
+          "kk": "The woman who wrote the book және the woman whose book won a prize салыстыр.",
+          "en": "Compare the woman who wrote the book with the woman whose book won a prize."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The student ___ essay was published is here.",
+            "kk": "Бос орынды толтыр: The student ___ essay was published is here.",
+            "en": "Complete: The student ___ essay was published is here."
+          },
+          "answer": "whose",
+          "solution": {
+            "ru": "Эссе принадлежит студенту: whose essay.",
+            "kk": "Эссе студентке тиесілі: whose essay.",
+            "en": "The essay belongs to the student: whose essay."
+          }
+        },
+        "option_rationales": {
+          "whose": {
+            "ru": "Whose выражает принадлежность статьи.",
+            "kk": "Whose мақаланың тиесілігін білдіреді.",
+            "en": "Whose expresses ownership of the article."
+          },
+          "who": {
+            "ru": "Who заменяет лицо в роли подлежащего, но не определяет article.",
+            "kk": "Who адамды бастауыш ретінде алмастырады, бірақ article сөзін анықтамайды.",
+            "en": "Who substitutes for a person as subject; it does not determine article."
+          },
+          "whom": {
+            "ru": "Whom заменяет объект, а не владельца перед noun.",
+            "kk": "Whom зат есім алдындағы иені емес, толықтауышты алмастырады.",
+            "en": "Whom substitutes for an object, not a possessor before a noun."
+          },
+          "which": {
+            "ru": "Which не выражает принадлежность исследователю.",
+            "kk": "Which зерттеушіге тиесілікті білдірмейді.",
+            "en": "Which does not express the researcher's possession."
+          }
+        }
       }
     },
     {
@@ -3869,6 +3967,104 @@
       "transfer": {
         "stem_en": "The library, ___ was renovated last year, is open.",
         "answer_en": "which"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В nonrestrictive relative clause о предмете используется which; that в такой конструкции не употребляется.",
+          "kk": "Зат туралы nonrestrictive relative clause-да which қолданылады; мұнда that қолданылмайды.",
+          "en": "A nonrestrictive relative clause about a thing uses which, not that."
+        },
+        "hint": {
+          "ru": "Запятые выделяют дополнительную информацию о лаборатории.",
+          "kk": "Үтірлер зертхана туралы қосымша ақпаратты бөліп тұр.",
+          "en": "Commas mark additional information about the laboratory."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Запятые выделяют дополнительную информацию о лаборатории.",
+            "kk": "Үтірлер зертхана туралы қосымша ақпаратты бөліп тұр.",
+            "en": "Commas mark additional information about the laboratory."
+          },
+          {
+            "ru": "В nonrestrictive relative clause о предмете используется which; that в такой конструкции не употребляется.",
+            "kk": "Зат туралы nonrestrictive relative clause-да which қолданылады; мұнда that қолданылмайды.",
+            "en": "A nonrestrictive relative clause about a thing uses which, not that."
+          },
+          {
+            "ru": "Сравни My bike, which I bought last year, is red и the bike that I bought.",
+            "kk": "My bike, which I bought last year, is red және the bike that I bought салыстыр.",
+            "en": "Compare a comma-delimited relative clause with a restrictive clause."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Запятые выделяют дополнительную информацию о лаборатории.",
+            "kk": "Үтірлер зертхана туралы қосымша ақпаратты бөліп тұр.",
+            "en": "Commas mark additional information about the laboratory."
+          },
+          {
+            "ru": "В nonrestrictive relative clause о предмете используется which; that в такой конструкции не употребляется.",
+            "kk": "Зат туралы nonrestrictive relative clause-да which қолданылады; мұнда that қолданылмайды.",
+            "en": "A nonrestrictive relative clause about a thing uses which, not that."
+          },
+          {
+            "ru": "Which opened in 2015 добавляет факт о уже определённой лаборатории. Лаборатория, открывшаяся в 2015 году, теперь имеет 40 сотрудников.",
+            "kk": "Which opened in 2015 белгілі зертхана туралы дерек қосады. 2015 жылы ашылған зертханада қазір 40 қызметкер жұмыс істейді.",
+            "en": "Which introduces supplementary information about an identified laboratory."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The laboratory, which opened in 2015, now employs 40 people.",
+          "kk": "Толық сөйлем: The laboratory, which opened in 2015, now employs 40 people.",
+          "en": "Complete sentence: The laboratory, which opened in 2015, now employs 40 people."
+        },
+        "trap": {
+          "ru": "That не употребляется в стандартном nonrestrictive relative clause.",
+          "kk": "That стандартты nonrestrictive relative clause-да қолданылмайды.",
+          "en": "That is excluded from standard nonrestrictive clauses."
+        },
+        "alternative": {
+          "ru": "Сравни My bike, which I bought last year, is red и the bike that I bought.",
+          "kk": "My bike, which I bought last year, is red және the bike that I bought салыстыр.",
+          "en": "Compare a comma-delimited relative clause with a restrictive clause."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The library, ___ was renovated last year, is open.",
+            "kk": "Бос орынды толтыр: The library, ___ was renovated last year, is open.",
+            "en": "Complete: The library, ___ was renovated last year, is open."
+          },
+          "answer": "which",
+          "solution": {
+            "ru": "Library — предмет, запятые отмечают дополнительный факт: which was renovated.",
+            "kk": "Library зат, үтірлер қосымша деректі белгілейді: which was renovated.",
+            "en": "Library is a thing; commas mark a supplementary clause: which was renovated."
+          }
+        },
+        "option_rationales": {
+          "that": {
+            "ru": "That не употребляется в стандартном nonrestrictive relative clause.",
+            "kk": "That стандартты nonrestrictive relative clause-да қолданылмайды.",
+            "en": "That is excluded from standard nonrestrictive clauses."
+          },
+          "what": {
+            "ru": "What не имеет такого явно названного antecedent.",
+            "kk": "What мұндай айқын аталған алдыңғы сөзбен қолданылмайды.",
+            "en": "What does not take this explicit antecedent."
+          },
+          "which": {
+            "ru": "Which заменяет laboratory внутри дополнительного придаточного.",
+            "kk": "Which қосымша бағыныңқы сөйлемде laboratory сөзін алмастырады.",
+            "en": "Which stands for laboratory inside the supplementary clause."
+          },
+          "where it": {
+            "ru": "Where it делает opened неполным и меняет функцию относительного элемента.",
+            "kk": "Where it opened құрылымын мағына жағынан өзгертеді және қатыстық элементтің қызметін ауыстырады.",
+            "en": "Where it is inappropriate: the laboratory itself is the subject of opened."
+          }
+        }
       }
     },
     {
@@ -3978,7 +4174,24 @@
             "kk": "Қарсылық мағынасы сәйкес, бірақ есім тіркесі немесе -ing форма қажет.",
             "en": "Concessive meaning fits, but it needs a noun phrase or -ing form."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни неблагоприятный прогноз и продолжение экспедиции: это контраст.",
+            "kk": "Қолайсыз болжам мен экспедицияның жалғасуын салыстыр: бұл қарама-қайшылық.",
+            "en": "Compare the unfavorable forecast with the continued expedition: a contrast."
+          },
+          {
+            "ru": "После пропуска есть подлежащее the forecast и глагол was: нужна связка перед полноценным придаточным.",
+            "kk": "Бос орыннан кейін the forecast бастауышы мен was етістігі бар: толық бағыныңқы сөйлемді енгізетін жалғаулық қажет.",
+            "en": "The blank precedes the subject the forecast and verb was: choose a conjunction introducing a full clause."
+          },
+          {
+            "ru": "Сравни Despite the rain и Though it was raining. В первом случае именная группа, во втором — полноценное предложение.",
+            "kk": "Despite the rain және Though it was raining салыстыр. Біріншісінде есім тобы, екіншісінде толық сөйлем бар.",
+            "en": "Compare Despite the rain with Though it was raining: a noun phrase versus a full clause."
+          }
+        ]
       }
     },
     {
@@ -4008,6 +4221,104 @@
       "transfer": {
         "stem_en": "The road was narrow. ___, the driver continued. (Nevertheless/Similarly)",
         "answer_en": "Nevertheless"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Nevertheless выражает уступку/контраст; therefore — следствие, likewise — сходство, for instance — пример.",
+          "kk": "Nevertheless қарсылықты, therefore салдарды, likewise ұқсастықты, for instance мысалды білдіреді.",
+          "en": "Nevertheless marks concession/contrast; therefore consequence, likewise similarity, for instance example."
+        },
+        "hint": {
+          "ru": "Второе предложение противопоставляет недостатки первоначальному оптимизму.",
+          "kk": "Екінші сөйлем кемшіліктерді бастапқы үмітке қарсы қояды.",
+          "en": "The second sentence contrasts flaws with initial optimism."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Второе предложение противопоставляет недостатки первоначальному оптимизму.",
+            "kk": "Екінші сөйлем кемшіліктерді бастапқы үмітке қарсы қояды.",
+            "en": "The second sentence contrasts flaws with initial optimism."
+          },
+          {
+            "ru": "Nevertheless выражает уступку/контраст; therefore — следствие, likewise — сходство, for instance — пример.",
+            "kk": "Nevertheless қарсылықты, therefore салдарды, likewise ұқсастықты, for instance мысалды білдіреді.",
+            "en": "Nevertheless marks concession/contrast; therefore consequence, likewise similarity, for instance example."
+          },
+          {
+            "ru": "Определи логическую связь: despite the first fact, the second is true.",
+            "kk": "Логикалық байланысты анықта: бірінші дерекке қарамастан екіншісі рас.",
+            "en": "Identify the relation: despite the first fact, the second is true."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Второе предложение противопоставляет недостатки первоначальному оптимизму.",
+            "kk": "Екінші сөйлем кемшіліктерді бастапқы үмітке қарсы қояды.",
+            "en": "The second sentence contrasts flaws with initial optimism."
+          },
+          {
+            "ru": "Nevertheless выражает уступку/контраст; therefore — следствие, likewise — сходство, for instance — пример.",
+            "kk": "Nevertheless қарсылықты, therefore салдарды, likewise ұқсастықты, for instance мысалды білдіреді.",
+            "en": "Nevertheless marks concession/contrast; therefore consequence, likewise similarity, for instance example."
+          },
+          {
+            "ru": "Nevertheless связывает обнадёживающие результаты и выявленные позже недостатки: тем не менее дальнейшие тесты обнаружили изъяны.",
+            "kk": "Nevertheless үміттендіретін нәтиже мен кейін табылған кемшіліктерді байланыстырады: соған қарамастан сынақтар ақауларды көрсетті.",
+            "en": "Nevertheless links promising results to an unexpected unfavorable finding."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The initial results were promising. Nevertheless, further tests revealed several flaws.",
+          "kk": "Толық сөйлем: The initial results were promising. Nevertheless, further tests revealed several flaws.",
+          "en": "Complete sentence: The initial results were promising. Nevertheless, further tests revealed several flaws."
+        },
+        "trap": {
+          "ru": "Therefore предполагает следствие; недостатки не вытекают из обнадёживающих результатов.",
+          "kk": "Therefore салдарды білдіреді; кемшіліктер бастапқы оң нәтижеден тікелей шықпайды.",
+          "en": "Therefore implies a consequence not established by the passage."
+        },
+        "alternative": {
+          "ru": "Определи логическую связь: despite the first fact, the second is true.",
+          "kk": "Логикалық байланысты анықта: бірінші дерекке қарамастан екіншісі рас.",
+          "en": "Identify the relation: despite the first fact, the second is true."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The road was narrow. ___, the driver continued. (Nevertheless/Similarly)",
+            "kk": "Бос орынды толтыр: The road was narrow. ___, the driver continued. (Nevertheless/Similarly)",
+            "en": "Complete: The road was narrow. ___, the driver continued. (Nevertheless/Similarly)"
+          },
+          "answer": "Nevertheless",
+          "solution": {
+            "ru": "Узкая дорога не остановила водителя: despite that → Nevertheless.",
+            "kk": "Тар жол жүргізушіні тоқтатпады: despite that → Nevertheless.",
+            "en": "The driver continued despite the narrow road: Nevertheless."
+          }
+        },
+        "option_rationales": {
+          "Therefore": {
+            "ru": "Therefore предполагает следствие; недостатки не вытекают из обнадёживающих результатов.",
+            "kk": "Therefore салдарды білдіреді; кемшіліктер бастапқы оң нәтижеден тікелей шықпайды.",
+            "en": "Therefore implies a consequence not established by the passage."
+          },
+          "Likewise": {
+            "ru": "Likewise выражает сходство, а не противопоставление.",
+            "kk": "Likewise қарсылықты емес, ұқсастықты білдіреді.",
+            "en": "Likewise marks similarity, not contrast."
+          },
+          "For instance": {
+            "ru": "For instance вводит пример, а второе предложение меняет оценку.",
+            "kk": "For instance мысал енгізеді, ал екінші сөйлем бағалауды өзгертеді.",
+            "en": "For instance introduces an example, not a contrasting evaluation."
+          },
+          "Nevertheless": {
+            "ru": "Nevertheless точно выражает контраст.",
+            "kk": "Nevertheless қарсылықты дәл білдіреді.",
+            "en": "Nevertheless expresses the contrast."
+          }
+        }
       }
     },
     {
@@ -4037,6 +4348,104 @@
       "transfer": {
         "stem_en": "Complete the third conditional using would: If she had left earlier, she ___ the train. (catch)",
         "answer_en": "would have caught"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Third Conditional: if + had + V3, would have + V3 в результате.",
+          "kk": "Third Conditional: if + had + V3, нәтиже would have + V3.",
+          "en": "Third conditional: if + past perfect, result would have + past participle."
+        },
+        "hint": {
+          "ru": "If we had checked описывает невыполненное условие в прошлом.",
+          "kk": "If we had checked орындалмаған өткен шартты сипаттайды.",
+          "en": "If we had checked describes an unreal past condition."
+        },
+        "progressive_hints": [
+          {
+            "ru": "If we had checked описывает невыполненное условие в прошлом.",
+            "kk": "If we had checked орындалмаған өткен шартты сипаттайды.",
+            "en": "If we had checked describes an unreal past condition."
+          },
+          {
+            "ru": "Third Conditional: if + had + V3, would have + V3 в результате.",
+            "kk": "Third Conditional: if + had + V3, нәтиже would have + V3.",
+            "en": "Third conditional: if + past perfect, result would have + past participle."
+          },
+          {
+            "ru": "Сравни If I had studied, I would have passed.",
+            "kk": "If I had studied, I would have passed мысалын қара.",
+            "en": "Compare If I had studied, I would have passed."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "If we had checked описывает невыполненное условие в прошлом.",
+            "kk": "If we had checked орындалмаған өткен шартты сипаттайды.",
+            "en": "If we had checked describes an unreal past condition."
+          },
+          {
+            "ru": "Third Conditional: if + had + V3, would have + V3 в результате.",
+            "kk": "Third Conditional: if + had + V3, нәтиже would have + V3.",
+            "en": "Third conditional: if + past perfect, result would have + past participle."
+          },
+          {
+            "ru": "Would have found — результат, который мог произойти, но не произошёл. Если бы мы проверили цифры, то нашли бы ошибку до публикации.",
+            "kk": "Would have found орын алуы мүмкін, бірақ болмаған нәтижені білдіреді. Сандарды тексергенде, қатені жариялауға дейін табар едік.",
+            "en": "Would have found describes a counterfactual past result; find has participle found."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: If we had checked the figures, we would have found the error before publication.",
+          "kk": "Толық сөйлем: If we had checked the figures, we would have found the error before publication.",
+          "en": "Complete sentence: If we had checked the figures, we would have found the error before publication."
+        },
+        "trap": {
+          "ru": "Will find относится к реальному будущему.",
+          "kk": "Will find нақты келер шаққа қатысты.",
+          "en": "Will find is real future."
+        },
+        "alternative": {
+          "ru": "Сравни If I had studied, I would have passed.",
+          "kk": "If I had studied, I would have passed мысалын қара.",
+          "en": "Compare If I had studied, I would have passed."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Complete the third conditional using would: If she had left earlier, she ___ the train. (catch)",
+            "kk": "Бос орынды толтыр: Complete the third conditional using would: If she had left earlier, she ___ the train. (catch)",
+            "en": "Complete: Complete the third conditional using would: If she had left earlier, she ___ the train. (catch)"
+          },
+          "answer": "would have caught",
+          "solution": {
+            "ru": "Catch → caught: would have caught обозначает несостоявшийся прошлый результат.",
+            "kk": "Catch → caught: would have caught болмаған өткен нәтижені білдіреді.",
+            "en": "Catch → caught; would have caught is the unreal past result."
+          }
+        },
+        "option_rationales": {
+          "would have found": {
+            "ru": "Would have found соответствует третьему типу.",
+            "kk": "Would have found үшінші типке сай.",
+            "en": "Would have found matches the third conditional."
+          },
+          "will find": {
+            "ru": "Will find относится к реальному будущему.",
+            "kk": "Will find нақты келер шаққа қатысты.",
+            "en": "Will find is real future."
+          },
+          "would find now": {
+            "ru": "Would find now указывает на гипотетическое настоящее, а не прошлый результат before publication.",
+            "kk": "Would find now жариялауға дейінгі өткен нәтижені емес, болжалды қазіргі шақты білдіреді.",
+            "en": "Would find now indicates a present result, not the required past result."
+          },
+          "had found": {
+            "ru": "Had found — Past Perfect, не форма результата с would.",
+            "kk": "Had found Past Perfect, would бар нәтиже формасы емес.",
+            "en": "Had found is past perfect, not the conditional result."
+          }
+        }
       }
     },
     {
@@ -4066,6 +4475,104 @@
       "transfer": {
         "stem_en": "The door was locked, but now it is open. Someone ___ unlocked it; that is the only explanation.",
         "answer_en": "must have"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Must have + V3 выражает сильный логический вывод о прошлом, не обязанность.",
+          "kk": "Must have + V3 өткен шақ туралы күшті логикалық қорытындыны білдіреді, міндетті емес.",
+          "en": "Must have + past participle expresses a strong deduction about the past, not obligation."
+        },
+        "hint": {
+          "ru": "Мокрый пол — свидетельство прошлого события; говорящий исключает другие объяснения.",
+          "kk": "Дымқыл еден өткен оқиғаның дәлелі; сөйлеуші басқа түсіндірмелерді жоққа шығарады.",
+          "en": "The wet floor is evidence of a past event; the speaker rules out alternatives."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Мокрый пол — свидетельство прошлого события; говорящий исключает другие объяснения.",
+            "kk": "Дымқыл еден өткен оқиғаның дәлелі; сөйлеуші басқа түсіндірмелерді жоққа шығарады.",
+            "en": "The wet floor is evidence of a past event; the speaker rules out alternatives."
+          },
+          {
+            "ru": "Must have + V3 выражает сильный логический вывод о прошлом, не обязанность.",
+            "kk": "Must have + V3 өткен шақ туралы күшті логикалық қорытындыны білдіреді, міндетті емес.",
+            "en": "Must have + past participle expresses a strong deduction about the past, not obligation."
+          },
+          {
+            "ru": "Сравни He must have forgotten и He had to leave.",
+            "kk": "He must have forgotten және He had to leave салыстыр.",
+            "en": "Compare He must have forgotten with He had to leave."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Мокрый пол — свидетельство прошлого события; говорящий исключает другие объяснения.",
+            "kk": "Дымқыл еден өткен оқиғаның дәлелі; сөйлеуші басқа түсіндірмелерді жоққа шығарады.",
+            "en": "The wet floor is evidence of a past event; the speaker rules out alternatives."
+          },
+          {
+            "ru": "Must have + V3 выражает сильный логический вывод о прошлом, не обязанность.",
+            "kk": "Must have + V3 өткен шақ туралы күшті логикалық қорытындыны білдіреді, міндетті емес.",
+            "en": "Must have + past participle expresses a strong deduction about the past, not obligation."
+          },
+          {
+            "ru": "Must have spilled: говорящий заключает, что кто-то пролил воду. Это вывод из наблюдения, а не прямое знание.",
+            "kk": "Must have spilled: сөйлеуші біреу су төккен деген қорытындыға келеді. Бұл тікелей білім емес, бақылаудан жасалған қорытынды.",
+            "en": "Must have spilled is a strong inference from evidence, not direct observation."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The floor is wet, although it was dry when I left. Someone must have spilled water while I was away; I cannot think of any other explanation.",
+          "kk": "Толық сөйлем: The floor is wet, although it was dry when I left. Someone must have spilled water while I was away; I cannot think of any other explanation.",
+          "en": "Complete sentence: The floor is wet, although it was dry when I left. Someone must have spilled water while I was away; I cannot think of any other explanation."
+        },
+        "trap": {
+          "ru": "Should spilled грамматически неверно; should требует основной формы.",
+          "kk": "Should spilled грамматикалық қате; should негізгі форманы қажет етеді.",
+          "en": "Should spilled is ungrammatical; should takes a base verb."
+        },
+        "alternative": {
+          "ru": "Сравни He must have forgotten и He had to leave.",
+          "kk": "He must have forgotten және He had to leave салыстыр.",
+          "en": "Compare He must have forgotten with He had to leave."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The door was locked, but now it is open. Someone ___ unlocked it; that is the only explanation.",
+            "kk": "Бос орынды толтыр: The door was locked, but now it is open. Someone ___ unlocked it; that is the only explanation.",
+            "en": "Complete: The door was locked, but now it is open. Someone ___ unlocked it; that is the only explanation."
+          },
+          "answer": "must have",
+          "solution": {
+            "ru": "Открытая дверь служит доказательством; must have unlocked — вывод о прошлом.",
+            "kk": "Ашық есік дәлел; must have unlocked өткен шақ туралы қорытынды.",
+            "en": "The open door is evidence; must have unlocked expresses a past deduction."
+          }
+        },
+        "option_rationales": {
+          "should": {
+            "ru": "Should spilled грамматически неверно; should требует основной формы.",
+            "kk": "Should spilled грамматикалық қате; should негізгі форманы қажет етеді.",
+            "en": "Should spilled is ungrammatical; should takes a base verb."
+          },
+          "must have": {
+            "ru": "Must have + spilled передаёт вывод о прошлом.",
+            "kk": "Must have + spilled өткен шақ туралы қорытындыны білдіреді.",
+            "en": "Must have + spilled expresses a past deduction."
+          },
+          "must to have": {
+            "ru": "Must to have неверно: после modal must нет to.",
+            "kk": "Must to have қате: must модалінен кейін to болмайды.",
+            "en": "Must to have is invalid: modal must takes no to."
+          },
+          "had to": {
+            "ru": "Had to spilled неверно; had to + V1 обозначает необходимость.",
+            "kk": "Had to spilled қате; had to + V1 қажеттілікті білдіреді.",
+            "en": "Had to spilled is invalid; had to + base verb expresses necessity."
+          }
+        }
       }
     },
     {
@@ -4095,6 +4602,104 @@
       "transfer": {
         "stem_en": "Only after the meeting ___ the decision. (we/understand, past)",
         "answer_en": "did we understand"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После вынесенного в начало only + обстоятельство применяется инверсия вспомогательного глагола в главной части: did + subject + V1.",
+          "kk": "Басына шығарылған only + пысықтауыштан кейін негізгі бөлікте көмекші етістік инверсиясы болады: did + subject + V1.",
+          "en": "Fronted only + adverbial triggers subject–auxiliary inversion in the main clause: did + subject + base verb."
+        },
+        "hint": {
+          "ru": "Only after в начале предложения ограничивает момент, когда произошло открытие.",
+          "kk": "Сөйлем басындағы Only after жаңалықтың ашылған сәтін шектейді.",
+          "en": "Initial Only after restricts when the discovery happened."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Only after в начале предложения ограничивает момент, когда произошло открытие.",
+            "kk": "Сөйлем басындағы Only after жаңалықтың ашылған сәтін шектейді.",
+            "en": "Initial Only after restricts when the discovery happened."
+          },
+          {
+            "ru": "После вынесенного в начало only + обстоятельство применяется инверсия вспомогательного глагола в главной части: did + subject + V1.",
+            "kk": "Басына шығарылған only + пысықтауыштан кейін негізгі бөлікте көмекші етістік инверсиясы болады: did + subject + V1.",
+            "en": "Fronted only + adverbial triggers subject–auxiliary inversion in the main clause: did + subject + base verb."
+          },
+          {
+            "ru": "Сравни We understood only later и Only later did we understand.",
+            "kk": "We understood only later және Only later did we understand салыстыр.",
+            "en": "Compare We understood only later with Only later did we understand."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Only after в начале предложения ограничивает момент, когда произошло открытие.",
+            "kk": "Сөйлем басындағы Only after жаңалықтың ашылған сәтін шектейді.",
+            "en": "Initial Only after restricts when the discovery happened."
+          },
+          {
+            "ru": "После вынесенного в начало only + обстоятельство применяется инверсия вспомогательного глагола в главной части: did + subject + V1.",
+            "kk": "Басына шығарылған only + пысықтауыштан кейін негізгі бөлікте көмекші етістік инверсиясы болады: did + subject + V1.",
+            "en": "Fronted only + adverbial triggers subject–auxiliary inversion in the main clause: did + subject + base verb."
+          },
+          {
+            "ru": "Did несёт прошедшее время, discover остаётся основной формой. Только после последнего испытания инженеры обнаружили причину отказа.",
+            "kk": "Did өткен шақты білдіреді, discover негізгі формада қалады. Тек соңғы сынақтан кейін инженерлер ақау себебін анықтады.",
+            "en": "Did carries past tense and discover remains in base form; the main clause uses inversion."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: Only after the final test did the engineers discover the cause of the failure.",
+          "kk": "Толық сөйлем: Only after the final test did the engineers discover the cause of the failure.",
+          "en": "Complete sentence: Only after the final test did the engineers discover the cause of the failure."
+        },
+        "trap": {
+          "ru": "The engineers discovered сохраняет обычный порядок без требуемой инверсии.",
+          "kk": "The engineers discovered қажетті инверсиясыз әдеттегі ретті сақтайды.",
+          "en": "The engineers discovered lacks the required inversion."
+        },
+        "alternative": {
+          "ru": "Сравни We understood only later и Only later did we understand.",
+          "kk": "We understood only later және Only later did we understand салыстыр.",
+          "en": "Compare We understood only later with Only later did we understand."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Only after the meeting ___ the decision. (we/understand, past)",
+            "kk": "Бос орынды толтыр: Only after the meeting ___ the decision. (we/understand, past)",
+            "en": "Complete: Only after the meeting ___ the decision. (we/understand, past)"
+          },
+          "answer": "did we understand",
+          "solution": {
+            "ru": "Only after the meeting → did we understand: инверсия в главной части.",
+            "kk": "Only after the meeting → did we understand: негізгі бөліктегі инверсия.",
+            "en": "Only after the meeting triggers did we understand."
+          }
+        },
+        "option_rationales": {
+          "the engineers discovered": {
+            "ru": "The engineers discovered сохраняет обычный порядок без требуемой инверсии.",
+            "kk": "The engineers discovered қажетті инверсиясыз әдеттегі ретті сақтайды.",
+            "en": "The engineers discovered lacks the required inversion."
+          },
+          "did the engineers discovered": {
+            "ru": "Did the engineers discovered дважды маркирует прошедшее время.",
+            "kk": "Did the engineers discovered өткен шақты екі рет белгілейді.",
+            "en": "Did the engineers discovered marks past tense twice."
+          },
+          "did the engineers discover": {
+            "ru": "Did the engineers discover соблюдает инверсию и V1.",
+            "kk": "Did the engineers discover инверсия мен V1 талабын сақтайды.",
+            "en": "Did the engineers discover has inversion and the base verb."
+          },
+          "the engineers did discover": {
+            "ru": "The engineers did discover ставит вспомогательный глагол после подлежащего.",
+            "kk": "The engineers did discover көмекші етістікті бастауыштан кейін қояды.",
+            "en": "The engineers did discover places the auxiliary after the subject."
+          }
+        }
       }
     },
     {
@@ -4124,6 +4729,104 @@
       "transfer": {
         "stem_en": "___ the report, Amir sent it to his manager. (finish, perfect participle)",
         "answer_en": "Having finished"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Perfect participle clause: having + V3 выражает завершённое предшествующее действие того же субъекта.",
+          "kk": "Perfect participle clause: having + V3 сол субъектінің бұрын аяқталған әрекетін білдіреді.",
+          "en": "Perfect participle clause: having + past participle expresses a completed prior action by the same subject."
+        },
+        "hint": {
+          "ru": "Чтение инструкции завершилось до сборки устройства; исполнитель один и тот же — Nina.",
+          "kk": "Нұсқауды оқу құрылғыны құрастыруға дейін аяқталды; орындаушы бір — Nina.",
+          "en": "Reading finished before assembly; Nina performs both actions."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Чтение инструкции завершилось до сборки устройства; исполнитель один и тот же — Nina.",
+            "kk": "Нұсқауды оқу құрылғыны құрастыруға дейін аяқталды; орындаушы бір — Nina.",
+            "en": "Reading finished before assembly; Nina performs both actions."
+          },
+          {
+            "ru": "Perfect participle clause: having + V3 выражает завершённое предшествующее действие того же субъекта.",
+            "kk": "Perfect participle clause: having + V3 сол субъектінің бұрын аяқталған әрекетін білдіреді.",
+            "en": "Perfect participle clause: having + past participle expresses a completed prior action by the same subject."
+          },
+          {
+            "ru": "Сравни After she had checked the parts, she started и Having checked the parts, she started.",
+            "kk": "After she had checked the parts, she started және Having checked the parts, she started салыстыр.",
+            "en": "Compare a full after-clause with Having checked the parts, she started."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Чтение инструкции завершилось до сборки устройства; исполнитель один и тот же — Nina.",
+            "kk": "Нұсқауды оқу құрылғыны құрастыруға дейін аяқталды; орындаушы бір — Nina.",
+            "en": "Reading finished before assembly; Nina performs both actions."
+          },
+          {
+            "ru": "Perfect participle clause: having + V3 выражает завершённое предшествующее действие того же субъекта.",
+            "kk": "Perfect participle clause: having + V3 сол субъектінің бұрын аяқталған әрекетін білдіреді.",
+            "en": "Perfect participle clause: having + past participle expresses a completed prior action by the same subject."
+          },
+          {
+            "ru": "Having read (read произносится /red/ в V3) показывает, что Нина прочитала инструкцию, а затем собрала устройство.",
+            "kk": "Having read (V3 read /red/ деп айтылады) Нинаның нұсқауды оқып, содан кейін құрылғыны құрастырғанын көрсетеді.",
+            "en": "Having read uses the past participle read (/red/) and places reading before assembly."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: Having read the instructions carefully, Nina assembled the device without difficulty.",
+          "kk": "Толық сөйлем: Having read the instructions carefully, Nina assembled the device without difficulty.",
+          "en": "Complete sentence: Having read the instructions carefully, Nina assembled the device without difficulty."
+        },
+        "trap": {
+          "ru": "Having readed неверно: read — неправильный глагол.",
+          "kk": "Having readed қате: read бұрыс етістік.",
+          "en": "Having readed is incorrect; read is irregular."
+        },
+        "alternative": {
+          "ru": "Сравни After she had checked the parts, she started и Having checked the parts, she started.",
+          "kk": "After she had checked the parts, she started және Having checked the parts, she started салыстыр.",
+          "en": "Compare a full after-clause with Having checked the parts, she started."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ the report, Amir sent it to his manager. (finish, perfect participle)",
+            "kk": "Бос орынды толтыр: ___ the report, Amir sent it to his manager. (finish, perfect participle)",
+            "en": "Complete: ___ the report, Amir sent it to his manager. (finish, perfect participle)"
+          },
+          "answer": "Having finished",
+          "solution": {
+            "ru": "Finish → finished; Having finished обозначает завершение отчёта до отправки.",
+            "kk": "Finish → finished; Having finished есептің жіберуге дейін аяқталуын білдіреді.",
+            "en": "Having finished places completion of the report before sending."
+          }
+        },
+        "option_rationales": {
+          "Having readed": {
+            "ru": "Having readed неверно: read — неправильный глагол.",
+            "kk": "Having readed қате: read бұрыс етістік.",
+            "en": "Having readed is incorrect; read is irregular."
+          },
+          "To having read": {
+            "ru": "To having read не образует требуемого participle clause.",
+            "kk": "To having read қажетті participle clause жасамайды.",
+            "en": "To having read does not form the required participial clause."
+          },
+          "Has read": {
+            "ru": "Has read — личная форма без подлежащего в данном обороте.",
+            "kk": "Has read бұл оралымда бастауышсыз жіктелген форма.",
+            "en": "Has read is finite and lacks a subject here."
+          },
+          "Having read": {
+            "ru": "Having read — правильный perfect participle.",
+            "kk": "Having read дұрыс perfect participle.",
+            "en": "Having read is the correct perfect participle."
+          }
+        }
       }
     },
     {
@@ -4153,6 +4856,104 @@
       "transfer": {
         "stem_en": "The job requires her to plan, organize, and ___ events. (manage)",
         "answer_en": "manage"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Parallelism: элементы перечисления выполняют одинаковую синтаксическую функцию и сохраняют одинаковую форму; to может быть общим для нескольких инфинитивов.",
+          "kk": "Parallelism: тізім элементтері бірдей синтаксистік қызмет атқарып, бірдей формада болады; to бірнеше инфинитивке ортақ бола алады.",
+          "en": "Parallelism requires coordinated elements of the same grammatical form; one to can govern multiple infinitives."
+        },
+        "hint": {
+          "ru": "В списке перечисляются однородные действия: analyze, formulate, затем третье действие.",
+          "kk": "Тізімде бірыңғай әрекеттер берілген: analyze, formulate, кейін үшінші әрекет.",
+          "en": "The list coordinates parallel actions: analyze, formulate, then a third action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "В списке перечисляются однородные действия: analyze, formulate, затем третье действие.",
+            "kk": "Тізімде бірыңғай әрекеттер берілген: analyze, formulate, кейін үшінші әрекет.",
+            "en": "The list coordinates parallel actions: analyze, formulate, then a third action."
+          },
+          {
+            "ru": "Parallelism: элементы перечисления выполняют одинаковую синтаксическую функцию и сохраняют одинаковую форму; to может быть общим для нескольких инфинитивов.",
+            "kk": "Parallelism: тізім элементтері бірдей синтаксистік қызмет атқарып, бірдей формада болады; to бірнеше инфинитивке ортақ бола алады.",
+            "en": "Parallelism requires coordinated elements of the same grammatical form; one to can govern multiple infinitives."
+          },
+          {
+            "ru": "Сравни to read, write, and speak; все три глагола в основной форме.",
+            "kk": "To read, write, and speak салыстыр; үш етістік те негізгі формада.",
+            "en": "Compare to read, write, and speak; all three use base forms."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "В списке перечисляются однородные действия: analyze, formulate, затем третье действие.",
+            "kk": "Тізімде бірыңғай әрекеттер берілген: analyze, formulate, кейін үшінші әрекет.",
+            "en": "The list coordinates parallel actions: analyze, formulate, then a third action."
+          },
+          {
+            "ru": "Parallelism: элементы перечисления выполняют одинаковую синтаксическую функцию и сохраняют одинаковую форму; to может быть общим для нескольких инфинитивов.",
+            "kk": "Parallelism: тізім элементтері бірдей синтаксистік қызмет атқарып, бірдей формада болады; to бірнеше инфинитивке ортақ бола алады.",
+            "en": "Parallelism requires coordinated elements of the same grammatical form; one to can govern multiple infinitives."
+          },
+          {
+            "ru": "Draw завершает параллельный ряд to analyze, formulate, and draw. Курс учит анализировать данные, формулировать гипотезы и делать выводы.",
+            "kk": "Draw to analyze, formulate, and draw қатарын аяқтайды. Курс деректерді талдауға, болжам ұсынуға және қорытынды жасауға үйретеді.",
+            "en": "Draw completes the coordinated infinitive series governed by to."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The course teaches students to analyze data, formulate hypotheses, and draw conclusions.",
+          "kk": "Толық сөйлем: The course teaches students to analyze data, formulate hypotheses, and draw conclusions.",
+          "en": "Complete sentence: The course teaches students to analyze data, formulate hypotheses, and draw conclusions."
+        },
+        "trap": {
+          "ru": "Drawing меняет грамматическую форму на V-ing.",
+          "kk": "Drawing грамматикалық форманы V-ing-ке өзгертеді.",
+          "en": "Drawing switches to an -ing form."
+        },
+        "alternative": {
+          "ru": "Сравни to read, write, and speak; все три глагола в основной форме.",
+          "kk": "To read, write, and speak салыстыр; үш етістік те негізгі формада.",
+          "en": "Compare to read, write, and speak; all three use base forms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The job requires her to plan, organize, and ___ events. (manage)",
+            "kk": "Бос орынды толтыр: The job requires her to plan, organize, and ___ events. (manage)",
+            "en": "Complete: The job requires her to plan, organize, and ___ events. (manage)"
+          },
+          "answer": "manage",
+          "solution": {
+            "ru": "Plan, organize и manage — три основные формы под общим to.",
+            "kk": "Plan, organize және manage ортақ to-ға бағынатын үш негізгі форма.",
+            "en": "Plan, organize and manage are base forms governed by one to."
+          }
+        },
+        "option_rationales": {
+          "draw": {
+            "ru": "Draw сохраняет параллельную основную форму.",
+            "kk": "Draw негізгі параллель форманы сақтайды.",
+            "en": "Draw maintains the parallel base form."
+          },
+          "drawing": {
+            "ru": "Drawing меняет грамматическую форму на V-ing.",
+            "kk": "Drawing грамматикалық форманы V-ing-ке өзгертеді.",
+            "en": "Drawing switches to an -ing form."
+          },
+          "to drawing": {
+            "ru": "To drawing не образует нужного инфинитива.",
+            "kk": "To drawing қажетті инфинитивті жасамайды.",
+            "en": "To drawing is not the required infinitive."
+          },
+          "drew": {
+            "ru": "Drew — прошедшая форма, нарушающая параллелизм.",
+            "kk": "Drew өткен шақ формасы, параллелизмді бұзады.",
+            "en": "Drew is past tense and breaks parallelism."
+          }
+        }
       }
     },
     {
@@ -4182,6 +4983,104 @@
       "transfer": {
         "stem_en": "The doctor recommended that he ___ examined. (formal American English)",
         "answer_en": "be"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Mandative subjunctive: recommend that + subject + V1 независимо от числа и времени главного глагола. Пассив: be + V3.",
+          "kk": "Mandative subjunctive: recommend that + subject + V1, бастауыш саны мен негізгі етістік шағына тәуелсіз. Ырықсыз етіс: be + V3.",
+          "en": "Mandative subjunctive uses recommend that + subject + base form regardless of agreement or matrix tense; passive be + participle."
+        },
+        "hint": {
+          "ru": "Recommended that выражает рекомендацию, а не сообщение о факте; указана формальная американская норма.",
+          "kk": "Recommended that факт туралы хабар емес, ұсыныс білдіреді; ресми америкалық норма көрсетілген.",
+          "en": "Recommended that expresses a recommendation, not a reported fact; formal American usage is specified."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Recommended that выражает рекомендацию, а не сообщение о факте; указана формальная американская норма.",
+            "kk": "Recommended that факт туралы хабар емес, ұсыныс білдіреді; ресми америкалық норма көрсетілген.",
+            "en": "Recommended that expresses a recommendation, not a reported fact; formal American usage is specified."
+          },
+          {
+            "ru": "Mandative subjunctive: recommend that + subject + V1 независимо от числа и времени главного глагола. Пассив: be + V3.",
+            "kk": "Mandative subjunctive: recommend that + subject + V1, бастауыш саны мен негізгі етістік шағына тәуелсіз. Ырықсыз етіс: be + V3.",
+            "en": "Mandative subjunctive uses recommend that + subject + base form regardless of agreement or matrix tense; passive be + participle."
+          },
+          {
+            "ru": "Сравни They recommended that he leave и They recommended that the report be checked.",
+            "kk": "They recommended that he leave және They recommended that the report be checked салыстыр.",
+            "en": "Compare an active and a passive mandative subjunctive."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Recommended that выражает рекомендацию, а не сообщение о факте; указана формальная американская норма.",
+            "kk": "Recommended that факт туралы хабар емес, ұсыныс білдіреді; ресми америкалық норма көрсетілген.",
+            "en": "Recommended that expresses a recommendation, not a reported fact; formal American usage is specified."
+          },
+          {
+            "ru": "Mandative subjunctive: recommend that + subject + V1 независимо от числа и времени главного глагола. Пассив: be + V3.",
+            "kk": "Mandative subjunctive: recommend that + subject + V1, бастауыш саны мен негізгі етістік шағына тәуелсіз. Ырықсыз етіс: be + V3.",
+            "en": "Mandative subjunctive uses recommend that + subject + base form regardless of agreement or matrix tense; passive be + participle."
+          },
+          {
+            "ru": "Be revised — пассивная сослагательная конструкция. Комитет рекомендовал пересмотреть предложение до голосования.",
+            "kk": "Be revised ырықсыз subjunctive құрылымы. Комитет ұсынысты дауыс беруге дейін қайта қарауды ұсынды.",
+            "en": "Be revised uses base be and passive participle revised after the recommendation."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: In formal American English, the committee recommended that the proposal be revised before the vote.",
+          "kk": "Толық сөйлем: In formal American English, the committee recommended that the proposal be revised before the vote.",
+          "en": "Complete sentence: In formal American English, the committee recommended that the proposal be revised before the vote."
+        },
+        "trap": {
+          "ru": "Is being выражает текущий процесс, а не требуемую форму subjunctive.",
+          "kk": "Is being қажетті subjunctive емес, ағымдағы үдерісті білдіреді.",
+          "en": "Is being is progressive indicative, not the required subjunctive."
+        },
+        "alternative": {
+          "ru": "Сравни They recommended that he leave и They recommended that the report be checked.",
+          "kk": "They recommended that he leave және They recommended that the report be checked салыстыр.",
+          "en": "Compare an active and a passive mandative subjunctive."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The doctor recommended that he ___ examined. (formal American English)",
+            "kk": "Бос орынды толтыр: The doctor recommended that he ___ examined. (formal American English)",
+            "en": "Complete: The doctor recommended that he ___ examined. (formal American English)"
+          },
+          "answer": "be",
+          "solution": {
+            "ru": "После recommended that he нужен base be, затем examined для пассива.",
+            "kk": "Recommended that he-ден кейін base be, ырықсыз етіс үшін examined қажет.",
+            "en": "Recommended that he selects base be, followed by examined in passive voice."
+          }
+        },
+        "option_rationales": {
+          "is being": {
+            "ru": "Is being выражает текущий процесс, а не требуемую форму subjunctive.",
+            "kk": "Is being қажетті subjunctive емес, ағымдағы үдерісті білдіреді.",
+            "en": "Is being is progressive indicative, not the required subjunctive."
+          },
+          "was": {
+            "ru": "Was обозначает прошлое изъявительное наклонение.",
+            "kk": "Was өткен шақтағы ашық райды білдіреді.",
+            "en": "Was is past indicative."
+          },
+          "be": {
+            "ru": "Be — основная форма, требуемая формальным mandative subjunctive.",
+            "kk": "Be ресми mandative subjunctive талап ететін негізгі форма.",
+            "en": "Be is the base form required by formal mandative subjunctive."
+          },
+          "has been": {
+            "ru": "Has been выражает завершённость, не требуемую рекомендацию.",
+            "kk": "Has been қажетті ұсынысты емес, аяқталуды білдіреді.",
+            "en": "Has been is perfect indicative, not the requested construction."
+          }
+        }
       }
     }
   ]

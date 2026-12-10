@@ -6,3 +6,6 @@ R1–R3 exact SHA c87f89b passed Simulator 48501667763 and MVC 48501667764. Auth
 
 ## R4.1 Mathematics Foundation
 35 additional individual three-stage hints, 40/40 math foundation. H2 reuses existing author hint, H1/H3 task-specific. No key changes. Independent leakage/editorial review and successor CI pending.
+
+## R6.1A–D English Foundation closure
+40/40 EXTRA and progressive hints; 40/40 math foundation progressive hints. Existing question IDs and main answer keys unchanged. English A2/B1/B2 adds 29 lessons, 30 hint sequences; R6.1A adds 7 lessons. Global 709/1149. Transfer keys checked by author reference assertions; no independent language review yet. CI successor pending. Some hints state the target rule explicitly; independent leakage review required.
