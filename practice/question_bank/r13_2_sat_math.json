@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original candidate practice. Render stem together with given. Shared symbolic derivations plus trilingual explanations. Independent review, transfer items, distractors, cross-bank deduplication and canonical admission remain pending.",
+  "notes": "Original candidate practice. Render stem together with given. Shared symbolic derivations plus trilingual explanations. Independent review, transfer items, distractors, cross-bank deduplication and canonical admission remain pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending.",
   "questions": [
     {
       "id": "R13-SM-001",
@@ -281,6 +281,65 @@
         "ru": "Чтобы прямые были параллельны и различны, коэффициенты должны быть пропорциональны, а свободные члены — нет.",
         "kk": "Түзулер параллель әрі бөлек болуы үшін коэффициенттер пропорционал, бос мүшелер пропорционал емес болуы керек.",
         "en": "Proportional coefficients and inconsistent constants give distinct parallel lines."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Два линейных уравнения описывают прямые. Нет решения, когда прямые параллельны, но не совпадают; их коэффициенты пропорциональны, а свободные члены — нет.",
+          "kk": "Екі сызықтық теңдеу екі түзуді сипаттайды. Түзулер параллель, бірақ беттеспесе, шешім жоқ; коэффициенттері пропорционал, бос мүшелері пропорционал емес.",
+          "en": "Two linear equations describe lines. No solution occurs when the lines are parallel but distinct: proportional coefficients and nonproportional constants."
+        },
+        "hint": {
+          "ru": "Во сколько раз коэффициент при x во втором уравнении больше первого? Что тогда должно произойти с коэффициентом при y?",
+          "kk": "Екінші теңдеудегі x коэффициенті біріншіден неше есе үлкен? y коэффициенті қандай болуы керек?",
+          "en": "What multiple relates the x-coefficients? What must happen to the y-coefficient?"
+        },
+        "steps": [
+          {
+            "ru": "Умножаем первое уравнение на 2: 4x+6y=18.",
+            "kk": "Бірінші теңдеуді 2-ге көбейтеміз: 4x+6y=18.",
+            "en": "Multiply the first equation by 2: 4x+6y=18."
+          },
+          {
+            "ru": "Вычитаем его из второго: (k−6)y=2.",
+            "kk": "Оны екінші теңдеуден азайтамыз: (k−6)y=2.",
+            "en": "Subtract it from the second equation: (k−6)y=2."
+          },
+          {
+            "ru": "При k=6 получаем 0=2 — противоречие. При любом k≠6 можно найти y=2/(k−6), а затем x, поэтому решение единственно.",
+            "kk": "k=6 кезінде 0=2 — қайшылық. k≠6 болса, y=2/(k−6), кейін x табылады, сондықтан шешім біреу.",
+            "en": "At k=6 we get 0=2, a contradiction. For every k≠6, solve y=2/(k−6) and then x, giving one solution."
+          }
+        ],
+        "check": {
+          "ru": "Подстановка k=6 даёт одинаковую левую часть 4x+6y, но справа 18 и 20. Одновременно равенства невозможны.",
+          "kk": "k=6 қойғанда сол жақтар бірдей: 4x+6y, ал оң жақтары 18 және 20. Екі теңдік бір уақытта орындалмайды.",
+          "en": "At k=6 both left sides are 4x+6y but the right sides are 18 and 20. Both cannot hold."
+        },
+        "trap": {
+          "ru": "Не приравнивай только свободные члены и не дели на k−6 до рассмотрения k=6. Если бы справа стояло 18, при k=6 решений было бы бесконечно много.",
+          "kk": "Тек бос мүшелерді теңестірме және k=6 жағдайын қарастырмай k−6-ға бөлме. Оң жақта 18 болса, k=6 кезінде шешім шексіз көп болар еді.",
+          "en": "Do not compare only constants or divide by k−6 before checking zero. If the second constant were 18, k=6 would instead give infinitely many solutions."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "При каком m система 3x+2y=7; 6x+my=15 не имеет решений?",
+            "kk": "3x+2y=7; 6x+my=15 жүйесінің шешімі болмауы үшін m неге тең?",
+            "en": "For what m does 3x+2y=7; 6x+my=15 have no solution?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "Удвоение первого даёт 6x+4y=14. При m=4 получаем 14≠15.",
+            "kk": "Бірінші теңдеуді екі еселесек, 6x+4y=14. m=4 кезінде 14≠15.",
+            "en": "Doubling the first gives 6x+4y=14. At m=4, 14≠15."
+          }
+        },
+        "alternative": {
+          "ru": "Графический метод: наклон первой прямой −2/3. При k=6 наклон второй −4/6=−2/3, но пересечения с осью y равны 3 и 10/3.",
+          "kk": "Графиктік әдіс: бірінші түзудің көлбеулігі −2/3. k=6 кезінде екіншісі −4/6=−2/3, бірақ y осімен қиылысулары 3 және 10/3.",
+          "en": "Graphical method: the first slope is −2/3. At k=6 the second is −4/6=−2/3, but y-intercepts are 3 and 10/3."
+        }
       }
     },
     {
@@ -741,6 +800,70 @@
         "ru": "Правая часть должна быть неотрицательной; после возведения в квадрат исключите −2.",
         "kk": "Оң жақ теріс емес болуы тиіс; квадраттағаннан кейін −2-ні алып тастаңыз.",
         "en": "Require x≥0 and reject the extraneous negative root after squaring."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадратный корень обозначает неотрицательное число. Возведение обеих частей в квадрат может добавить посторонние решения: a²=b² допускает a=b и a=−b.",
+          "kk": "Квадрат түбір теріс емес санды білдіреді. Екі жақты квадраттау бөгде шешім қосуы мүмкін: a²=b² теңдігін a=b немесе a=−b қанағаттандырады.",
+          "en": "A square root denotes a nonnegative value. Squaring both sides may introduce extraneous solutions: a²=b² allows a=b or a=−b."
+        },
+        "hint": {
+          "ru": "Может ли правая часть x быть отрицательной, если слева квадратный корень?",
+          "kk": "Сол жақта квадрат түбір тұрса, оң жақтағы x теріс бола ала ма?",
+          "en": "Can the right-hand side x be negative when the left side is a square root?"
+        },
+        "steps": [
+          {
+            "ru": "Из √(x+6)=x следует x≥0; тогда подкоренное выражение также неотрицательно.",
+            "kk": "√(x+6)=x теңдігінен x≥0 шығады; түбір астындағы өрнек те теріс емес.",
+            "en": "From √(x+6)=x, require x≥0; this also ensures the radicand is nonnegative."
+          },
+          {
+            "ru": "Возводим обе части в квадрат: x+6=x², или x²−x−6=0.",
+            "kk": "Екі жақты квадраттаймыз: x+6=x², яғни x²−x−6=0.",
+            "en": "Square both sides: x+6=x², or x²−x−6=0."
+          },
+          {
+            "ru": "Разлагаем: (x−3)(x+2)=0. Кандидаты x=3 и x=−2.",
+            "kk": "Көбейткіштерге жіктейміз: (x−3)(x+2)=0. Мүмкін мәндер x=3 және x=−2.",
+            "en": "Factor: (x−3)(x+2)=0. Candidates are x=3 and x=−2."
+          },
+          {
+            "ru": "−2 нарушает x≥0. Проверяем 3 в исходном уравнении: √9=3.",
+            "kk": "−2 саны x≥0 шартын бұзады. 3-ті бастапқы теңдеуде тексереміз: √9=3.",
+            "en": "−2 violates x≥0. Check 3 in the original equation: √9=3."
+          }
+        ],
+        "check": {
+          "ru": "Для −2 слева √4=2, справа −2, поэтому равенства нет. Для 3 обе стороны равны 3.",
+          "kk": "−2 үшін сол жақ √4=2, оң жақ −2, теңдік жоқ. 3 үшін екі жақ та 3-ке тең.",
+          "en": "For −2 the left side is √4=2, but the right is −2. For 3 both sides equal 3."
+        },
+        "trap": {
+          "ru": "Не принимай все корни квадратного уравнения автоматически. Ограничение x≥−6 обеспечивает существование корня, но равенство требует ещё x≥0.",
+          "kk": "Квадрат теңдеудің барлық түбірін автоматты түрде қабылдама. x≥−6 түбірдің анықталуын қамтамасыз етеді, бірақ теңдік үшін x≥0 да қажет.",
+          "en": "Do not accept all quadratic roots automatically. x≥−6 makes the radical defined, but the equality additionally requires x≥0."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши √(x+12)=x.",
+            "kk": "√(x+12)=x теңдеуін шеш.",
+            "en": "Solve √(x+12)=x."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "x≥0; x²−x−12=(x−4)(x+3)=0; −3 исключаем, √16=4.",
+            "kk": "x≥0; x²−x−12=(x−4)(x+3)=0; −3-ті алып тастаймыз, √16=4.",
+            "en": "x≥0; x²−x−12=(x−4)(x+3)=0; reject −3, √16=4."
+          }
+        },
+        "alternative": {
+          "ru": "Графически ищем пересечения y=√(x+6) и y=x. При x<0 пересечение невозможно; при x≥0 условие эквивалентно квадратному уравнению.",
+          "kk": "Графикте y=√(x+6) және y=x қиылысуларын іздейміз. x<0 кезінде қиылысу мүмкін емес; x≥0 кезінде шарт квадрат теңдеуге теңмәнді.",
+          "en": "Graphically seek intersections of y=√(x+6) and y=x. No intersection is possible for x<0; on x≥0 squaring is equivalent."
+        }
       }
     },
     {
