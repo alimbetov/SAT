@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1091")
+        expect(self.page.locator("#summary")).to_contain_text("/1097")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -221,6 +221,26 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#result")).to_have_text("Правильно")
         expect(self.page.locator("#extraLesson")).to_be_visible()
         expect(self.page.locator("#extraBody")).to_contain_text("Қадамдық шешім")
+
+    def test_interactive_code_trace(self):
+        self.select_hero("Iron Man")
+        self.change_bank("cs", "CS-001")
+        for _ in range(45):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-046")
+        self.answer_math("16")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        trace = self.page.locator(".trace-table")
+        expect(trace.locator("tbody tr")).to_have_count(1)
+        for _ in range(4):
+            self.page.get_by_role("button", name="Следующий шаг", exact=True).click()
+        expect(trace.locator("tbody tr")).to_have_count(5)
+        expect(trace.locator("tbody tr.active")).to_contain_text("False")
+        expect(self.page.get_by_role("button", name="Следующий шаг", exact=True)).to_be_disabled()
+        self.page.get_by_role("button", name="Сначала", exact=True).click()
+        expect(trace.locator("tbody tr")).to_have_count(1)
+        self.page.locator("#lang").select_option("en")
+        expect(trace.locator("thead")).to_contain_text("x before check")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
