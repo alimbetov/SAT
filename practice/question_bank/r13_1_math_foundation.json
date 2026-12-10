@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending. R6.2B: six more EXTRA lessons on signed arithmetic, operations, GCD, LCM and ratios. R6.7A: six additional trilingual EXTRA lessons on ratios, rates, and percentages.",
+  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending. R6.2B: six more EXTRA lessons on signed arithmetic, operations, GCD, LCM and ratios. R6.7A: six additional trilingual EXTRA lessons on ratios, rates, and percentages. R6.7B: ten more EXTRA lessons, including line intersection visualization. Independent review pending.",
   "questions": [
     {
       "id": "R13-FM-001",
@@ -1580,6 +1580,65 @@
         "kk": "4800 — бастапқы бағаның 80%-ы.",
         "ru": "4800 — это 80% исходной цены.",
         "en": "4800 is 80% of the original price."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Цена после скидки равна исходной цене, умноженной на долю оставшейся стоимости.",
+          "kk": "Жеңілдіктен кейінгі баға бастапқы бағаны қалған үлеске көбейтуге тең.",
+          "en": "Sale price equals original price times the remaining fraction."
+        },
+        "hint": {
+          "ru": "4800 — это 80%, а не 100%.",
+          "kk": "4800 — 100% емес, 80%.",
+          "en": "4800 is 80%, not 100%."
+        },
+        "steps": [
+          {
+            "ru": "100%−20%=80%",
+            "kk": "100%−20%=80%",
+            "en": "100%−20%=80%"
+          },
+          {
+            "ru": "0.8P=4800",
+            "kk": "0.8P=4800",
+            "en": "0.8P=4800"
+          },
+          {
+            "ru": "P=4800/0.8=6000",
+            "kk": "P=4800/0.8=6000",
+            "en": "P=4800/0.8=6000"
+          }
+        ],
+        "check": {
+          "ru": "6000·0.8=4800",
+          "kk": "6000·0.8=4800",
+          "en": "6000·0.8=4800"
+        },
+        "trap": {
+          "ru": "Прибавление 20% к 4800 даст 5760: процент берётся от другой базы.",
+          "kk": "4800-ге 20% қоссаң 5760 шығады: пайыз басқа негізден алынады.",
+          "en": "Adding 20% to 4800 gives 5760: the percentage uses a different base."
+        },
+        "alternative": {
+          "ru": "80% — четыре пятых. Одна пятая 4800/4=1200; пять пятых 6000.",
+          "kk": "80% — бестен төрт. Бестен бірі 4800/4=1200; бес үлес 6000.",
+          "en": "80% is four fifths. One fifth is 4800/4=1200; five fifths are 6000."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После скидки 30% цена 7000 тенге. Исходная цена?",
+            "kk": "30% жеңілдіктен кейін баға 7000 теңге. Бастапқы баға?",
+            "en": "After 30% off, the price is 7000 tenge. Original price?"
+          },
+          "answer": "10000",
+          "solution": {
+            "ru": "7000/0.7=10000",
+            "kk": "7000/0.7=10000",
+            "en": "7000/0.7=10000"
+          }
+        }
       }
     },
     {
@@ -1599,6 +1658,65 @@
         "kk": "Екі жақтан 13-ті азайтамыз.",
         "ru": "Вычитаем 13 из обеих частей.",
         "en": "Subtract 13 from both sides."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется при вычитании одного числа из обеих частей.",
+          "kk": "Екі жақтан бірдей санды азайтқанда теңдік сақталады.",
+          "en": "Subtracting the same number from both sides preserves equality."
+        },
+        "hint": {
+          "ru": "Как отменить прибавление 13?",
+          "kk": "13-ті қосуды қалай кері қайтарамыз?",
+          "en": "How do you undo adding 13?"
+        },
+        "steps": [
+          {
+            "ru": "x+13=31",
+            "kk": "x+13=31",
+            "en": "x+13=31"
+          },
+          {
+            "ru": "x+13−13=31−13",
+            "kk": "x+13−13=31−13",
+            "en": "x+13−13=31−13"
+          },
+          {
+            "ru": "x=18",
+            "kk": "x=18",
+            "en": "x=18"
+          }
+        ],
+        "check": {
+          "ru": "18+13=31",
+          "kk": "18+13=31",
+          "en": "18+13=31"
+        },
+        "trap": {
+          "ru": "Не прибавляй 13 к 31: это повторяет действие вместо обратного.",
+          "kk": "31-ге 13 қоспа: кері амалдың орнына сол амалды қайталайсың.",
+          "en": "Do not add 13 to 31: that repeats rather than reverses the operation."
+        },
+        "alternative": {
+          "ru": "Ищи недостающее слагаемое: 13+18=31.",
+          "kk": "Жетіспейтін қосылғышты ізде: 13+18=31.",
+          "en": "Find the missing addend: 13+18=31."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши x+17=42.",
+            "kk": "x+17=42 теңдеуін шеш.",
+            "en": "Solve x+17=42."
+          },
+          "answer": "25",
+          "solution": {
+            "ru": "x=42−17=25",
+            "kk": "x=42−17=25",
+            "en": "x=42−17=25"
+          }
+        }
       }
     },
     {
@@ -1618,6 +1736,65 @@
         "kk": "Екі жаққа 7 қосып, 5-ке бөлеміз.",
         "ru": "Прибавляем 7 к обеим частям и делим на 5.",
         "en": "Add 7 to both sides and divide by 5."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейное уравнение решаем обратными операциями, сохраняя равенство.",
+          "kk": "Сызықтық теңдеуді теңдікті сақтап, кері амалдармен шешеміз.",
+          "en": "Solve linear equations using inverse operations on both sides."
+        },
+        "hint": {
+          "ru": "Сначала восстанови 5x, отменив −7.",
+          "kk": "Алдымен −7 амалын кері орындап, 5x-ті тап.",
+          "en": "First recover 5x by undoing −7."
+        },
+        "steps": [
+          {
+            "ru": "5x−7=28",
+            "kk": "5x−7=28",
+            "en": "5x−7=28"
+          },
+          {
+            "ru": "5x=28+7=35",
+            "kk": "5x=28+7=35",
+            "en": "5x=28+7=35"
+          },
+          {
+            "ru": "x=35/5=7",
+            "kk": "x=35/5=7",
+            "en": "x=35/5=7"
+          }
+        ],
+        "check": {
+          "ru": "5·7−7=28",
+          "kk": "5·7−7=28",
+          "en": "5·7−7=28"
+        },
+        "trap": {
+          "ru": "Делить только 28 на 5 нельзя: −7 тоже влияет на равенство.",
+          "kk": "Тек 28-ді 5-ке бөлуге болмайды: −7 де теңдікке әсер етеді.",
+          "en": "Do not divide only 28 by 5: −7 also affects the equality."
+        },
+        "alternative": {
+          "ru": "Можно сначала разделить обе части на 5: x−7/5=28/5, затем прибавить 7/5.",
+          "kk": "Алдымен екі жақты 5-ке бөлуге болады: x−7/5=28/5, кейін 7/5 қосамыз.",
+          "en": "Alternatively divide both sides by 5, then add 7/5."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 6x−4=38.",
+            "kk": "6x−4=38 теңдеуін шеш.",
+            "en": "Solve 6x−4=38."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "6x=42; x=7",
+            "kk": "6x=42; x=7",
+            "en": "6x=42; x=7"
+          }
+        }
       }
     },
     {
@@ -1637,6 +1814,65 @@
         "kk": "Алдымен екі жақты 3-ке бөлеміз.",
         "ru": "Сначала делим обе части на 3.",
         "en": "Divide both sides by 3 first."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если вся скобка умножена на ненулевое число, сначала удобно разделить на это число.",
+          "kk": "Бүкіл жақша нөлден өзге санға көбейтілсе, алдымен сол санға бөлу ыңғайлы.",
+          "en": "When an entire parenthesis is multiplied by a nonzero number, divide by that factor first."
+        },
+        "hint": {
+          "ru": "Раздели обе стороны на 3.",
+          "kk": "Екі жақты 3-ке бөл.",
+          "en": "Divide both sides by 3."
+        },
+        "steps": [
+          {
+            "ru": "3(x+4)=27",
+            "kk": "3(x+4)=27",
+            "en": "3(x+4)=27"
+          },
+          {
+            "ru": "x+4=9",
+            "kk": "x+4=9",
+            "en": "x+4=9"
+          },
+          {
+            "ru": "x=9−4=5",
+            "kk": "x=9−4=5",
+            "en": "x=9−4=5"
+          }
+        ],
+        "check": {
+          "ru": "3(5+4)=27",
+          "kk": "3(5+4)=27",
+          "en": "3(5+4)=27"
+        },
+        "trap": {
+          "ru": "При раскрытии скобок нужно умножить и x, и 4 на 3.",
+          "kk": "Жақшаны ашқанда x-ті де, 4-ті де 3-ке көбейту керек.",
+          "en": "When expanding, multiply both x and 4 by 3."
+        },
+        "alternative": {
+          "ru": "3x+12=27 ⇒ 3x=15 ⇒ x=5",
+          "kk": "3x+12=27 ⇒ 3x=15 ⇒ x=5",
+          "en": "3x+12=27 ⇒ 3x=15 ⇒ x=5"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 4(x+2)=36.",
+            "kk": "4(x+2)=36 теңдеуін шеш.",
+            "en": "Solve 4(x+2)=36."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "x+2=9; x=7",
+            "kk": "x+2=9; x=7",
+            "en": "x+2=9; x=7"
+          }
+        }
       }
     },
     {
@@ -1656,6 +1892,95 @@
         "kk": "Екі жақтан 4x және 2-ні азайтамыз.",
         "ru": "Вычитаем 4x и 2 из обеих частей.",
         "en": "Subtract 4x and 2 from both sides."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Когда x есть в обеих частях, вычитаем одинаковые члены из обеих сторон, чтобы собрать переменную.",
+          "kk": "x екі жақта да болса, айнымалыны жинау үшін екі жақтан бірдей мүшелерді азайтамыз.",
+          "en": "When x appears on both sides, subtract the same variable term from both sides."
+        },
+        "hint": {
+          "ru": "Вычти 4x, затем 2.",
+          "kk": "4x-ті, кейін 2-ні азайт.",
+          "en": "Subtract 4x, then 2."
+        },
+        "steps": [
+          {
+            "ru": "7x+2=4x+20",
+            "kk": "7x+2=4x+20",
+            "en": "7x+2=4x+20"
+          },
+          {
+            "ru": "3x+2=20 ⇒ 3x=18",
+            "kk": "3x+2=20 ⇒ 3x=18",
+            "en": "3x+2=20 ⇒ 3x=18"
+          },
+          {
+            "ru": "x=6",
+            "kk": "x=6",
+            "en": "x=6"
+          }
+        ],
+        "check": {
+          "ru": "7·6+2=44=4·6+20",
+          "kk": "7·6+2=44=4·6+20",
+          "en": "7·6+2=44=4·6+20"
+        },
+        "trap": {
+          "ru": "Не складывай 7x и 4x: здесь нужно вычесть 4x с обеих сторон.",
+          "kk": "7x пен 4x-ті қоспа: екі жақтан 4x азайту керек.",
+          "en": "Do not add 7x and 4x; subtract 4x from both sides."
+        },
+        "alternative": {
+          "ru": "Графический метод: прямые y=7x+2 и y=4x+20 пересекаются при x=6.",
+          "kk": "Графиктік әдіс: y=7x+2 және y=4x+20 түзулері x=6 кезінде қиылысады.",
+          "en": "Graphically, y=7x+2 and y=4x+20 intersect at x=6."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши 8x+1=5x+16.",
+            "kk": "8x+1=5x+16 теңдеуін шеш.",
+            "en": "Solve 8x+1=5x+16."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "3x=15; x=5",
+            "kk": "3x=15; x=5",
+            "en": "3x=15; x=5"
+          }
+        },
+        "graph": {
+          "title": {
+            "ru": "Решение уравнения как пересечение прямых",
+            "kk": "Теңдеудің шешімі — түзулердің қиылысуы",
+            "en": "Equation solution as a line intersection"
+          },
+          "xMin": 0,
+          "xMax": 10,
+          "yMin": 0,
+          "yMax": 75,
+          "curves": [
+            {
+              "label": "y = 7x + 2",
+              "coefficients": [
+                0,
+                7,
+                2
+              ]
+            },
+            {
+              "label": "y = 4x + 20",
+              "coefficients": [
+                0,
+                4,
+                20
+              ]
+            }
+          ],
+          "initialX": 6
+        }
       }
     },
     {
@@ -1675,6 +2000,65 @@
         "kk": "Ұқсас мүшелерді біріктіреміз.",
         "ru": "Приводим подобные слагаемые.",
         "en": "Combine like terms."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Подобные члены имеют одинаковую буквенную часть. Складываются их коэффициенты; константы объединяются отдельно.",
+          "kk": "Ұқсас мүшелердің әріптік бөлігі бірдей. Коэффициенттері қосылады; тұрақтылар бөлек біріктіріледі.",
+          "en": "Like terms have the same variable part. Combine their coefficients, and combine constants separately."
+        },
+        "hint": {
+          "ru": "Собери члены с a и числа в две группы.",
+          "kk": "a бар мүшелер мен сандарды екі топқа жина.",
+          "en": "Group terms with a separately from numbers."
+        },
+        "steps": [
+          {
+            "ru": "4a+3−2a+5=(4a−2a)+(3+5)",
+            "kk": "4a+3−2a+5=(4a−2a)+(3+5)",
+            "en": "4a+3−2a+5=(4a−2a)+(3+5)"
+          },
+          {
+            "ru": "4a−2a=2a",
+            "kk": "4a−2a=2a",
+            "en": "4a−2a=2a"
+          },
+          {
+            "ru": "3+5=8 ⇒ 2a+8",
+            "kk": "3+5=8 ⇒ 2a+8",
+            "en": "3+5=8 ⇒ 2a+8"
+          }
+        ],
+        "check": {
+          "ru": "a=3: 12+3−6+5=14=2·3+8",
+          "kk": "a=3: 12+3−6+5=14=2·3+8",
+          "en": "a=3: 12+3−6+5=14=2·3+8"
+        },
+        "trap": {
+          "ru": "Нельзя объединить 2a и 8 в 10a: 8 не содержит a.",
+          "kk": "2a мен 8-ді 10a-ға біріктіруге болмайды: 8-де a жоқ.",
+          "en": "You cannot combine 2a and 8 into 10a: 8 has no a."
+        },
+        "alternative": {
+          "ru": "a(4−2)+(3+5)=2a+8",
+          "kk": "a(4−2)+(3+5)=2a+8",
+          "en": "a(4−2)+(3+5)=2a+8"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Упрости 9b+2−4b+6.",
+            "kk": "9b+2−4b+6 өрнегін ықшамда.",
+            "en": "Simplify 9b+2−4b+6."
+          },
+          "answer": "5b+8",
+          "solution": {
+            "ru": "(9−4)b+(2+6)=5b+8",
+            "kk": "(9−4)b+(2+6)=5b+8",
+            "en": "(9−4)b+(2+6)=5b+8"
+          }
+        }
       }
     },
     {
@@ -1694,6 +2078,65 @@
         "kk": "Теріс санды жақшаға алып алмастырамыз.",
         "ru": "Подставляем отрицательное число в скобках.",
         "en": "Substitute the negative number in parentheses."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При подстановке отрицательного числа ставим его в скобки. Степень вычисляется до умножения и вычитания.",
+          "kk": "Теріс санды орнына қойғанда жақшаға аламыз. Дәреже көбейту мен азайтудан бұрын есептеледі.",
+          "en": "Substitute negative values in parentheses. Exponentiation precedes multiplication and subtraction."
+        },
+        "hint": {
+          "ru": "Запиши 3(−2)²−(−2).",
+          "kk": "3(−2)²−(−2) деп жаз.",
+          "en": "Write 3(−2)²−(−2)."
+        },
+        "steps": [
+          {
+            "ru": "(−2)²=4",
+            "kk": "(−2)²=4",
+            "en": "(−2)²=4"
+          },
+          {
+            "ru": "3·4=12",
+            "kk": "3·4=12",
+            "en": "3·4=12"
+          },
+          {
+            "ru": "12−(−2)=14",
+            "kk": "12−(−2)=14",
+            "en": "12−(−2)=14"
+          }
+        ],
+        "check": {
+          "ru": "3·(−2)·(−2)+2=14",
+          "kk": "3·(−2)·(−2)+2=14",
+          "en": "3·(−2)·(−2)+2=14"
+        },
+        "trap": {
+          "ru": "−2² без скобок равно −4, а (−2)² равно 4.",
+          "kk": "Жақшасыз −2² мәні −4, ал (−2)² мәні 4.",
+          "en": "−2² without parentheses is −4, whereas (−2)² is 4."
+        },
+        "alternative": {
+          "ru": "3a²−a=a(3a−1); (−2)(−7)=14",
+          "kk": "3a²−a=a(3a−1); (−2)(−7)=14",
+          "en": "3a²−a=a(3a−1); (−2)(−7)=14"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 2b²−b при b=−3.",
+            "kk": "b=−3 кезінде 2b²−b мәнін есепте.",
+            "en": "Evaluate 2b²−b at b=−3."
+          },
+          "answer": "21",
+          "solution": {
+            "ru": "2·9+3=21",
+            "kk": "2·9+3=21",
+            "en": "2·9+3=21"
+          }
+        }
       }
     },
     {
@@ -1713,6 +2156,65 @@
         "kk": "Жарты периметр — ұзындық пен еннің қосындысы.",
         "ru": "Полупериметр равен сумме длины и ширины.",
         "en": "Half the perimeter is length plus width."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Периметр прямоугольника — сумма двух длин и двух ширин: P=2(l+w).",
+          "kk": "Тіктөртбұрыш периметрі — екі ұзындық пен екі еннің қосындысы: P=2(l+w).",
+          "en": "A rectangle's perimeter is two lengths plus two widths: P=2(l+w)."
+        },
+        "hint": {
+          "ru": "Половина периметра — длина плюс ширина.",
+          "kk": "Периметрдің жартысы — ұзындық пен еннің қосындысы.",
+          "en": "Half the perimeter equals length plus width."
+        },
+        "steps": [
+          {
+            "ru": "34=2(11+w)",
+            "kk": "34=2(11+w)",
+            "en": "34=2(11+w)"
+          },
+          {
+            "ru": "17=11+w",
+            "kk": "17=11+w",
+            "en": "17=11+w"
+          },
+          {
+            "ru": "w=17−11=6",
+            "kk": "w=17−11=6",
+            "en": "w=17−11=6"
+          }
+        ],
+        "check": {
+          "ru": "11+6+11+6=34",
+          "kk": "11+6+11+6=34",
+          "en": "11+6+11+6=34"
+        },
+        "trap": {
+          "ru": "34−11=23 не учитывает вторую длинную и обе короткие стороны.",
+          "kk": "34−11=23 екінші ұзын қабырға мен екі қысқа қабырғаны ескермейді.",
+          "en": "34−11=23 ignores the second long side and both short sides."
+        },
+        "alternative": {
+          "ru": "w=(34−2·11)/2=6",
+          "kk": "w=(34−2·11)/2=6",
+          "en": "w=(34−2·11)/2=6"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Периметр 50 см, длина 16 см. Найди ширину в см.",
+            "kk": "Периметр 50 см, ұзындық 16 см. Енін см-мен тап.",
+            "en": "Perimeter 50 cm, length 16 cm. Find width in cm."
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "50/2−16=9",
+            "kk": "50/2−16=9",
+            "en": "50/2−16=9"
+          }
+        }
       }
     },
     {
@@ -1732,6 +2234,65 @@
         "kk": "Үшбұрыш ауданы табан мен биіктік көбейтіндісінің жартысы.",
         "ru": "Площадь равна половине произведения основания на высоту.",
         "en": "Area is half the product of base and height."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь треугольника равна половине произведения основания на перпендикулярную высоту.",
+          "kk": "Үшбұрыштың ауданы табан мен перпендикуляр биіктік көбейтіндісінің жартысына тең.",
+          "en": "Triangle area equals half the product of base and perpendicular height."
+        },
+        "hint": {
+          "ru": "Умножь 12 на 7, затем раздели на 2.",
+          "kk": "12-ні 7-ге көбейтіп, 2-ге бөл.",
+          "en": "Multiply 12 by 7, then halve."
+        },
+        "steps": [
+          {
+            "ru": "A=bh/2",
+            "kk": "A=bh/2",
+            "en": "A=bh/2"
+          },
+          {
+            "ru": "A=12·7/2",
+            "kk": "A=12·7/2",
+            "en": "A=12·7/2"
+          },
+          {
+            "ru": "A=42",
+            "kk": "A=42",
+            "en": "A=42"
+          }
+        ],
+        "check": {
+          "ru": "Два одинаковых треугольника образуют параллелограмм площадью 84 см².",
+          "kk": "Екі бірдей үшбұрыш ауданы 84 см² параллелограмм құрайды.",
+          "en": "Two congruent triangles form a parallelogram of area 84 cm²."
+        },
+        "trap": {
+          "ru": "84 см² — площадь соответствующего параллелограмма, не треугольника. Наклонная сторона не всегда высота.",
+          "kk": "84 см² — сәйкес параллелограмның ауданы, үшбұрыштікі емес. Көлбеу қабырға әрқашан биіктік емес.",
+          "en": "84 cm² is the corresponding parallelogram's area, not the triangle's. A slanted side is not necessarily the height."
+        },
+        "alternative": {
+          "ru": "A=(12/2)·7=6·7=42",
+          "kk": "A=(12/2)·7=6·7=42",
+          "en": "A=(12/2)·7=6·7=42"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Основание 9 см, высота 8 см. Найди площадь в см².",
+            "kk": "Табан 9 см, биіктік 8 см. Ауданды см²-мен тап.",
+            "en": "Base 9 cm, height 8 cm. Find area in cm²."
+          },
+          "answer": "36",
+          "solution": {
+            "ru": "9·8/2=36",
+            "kk": "9·8/2=36",
+            "en": "9·8/2=36"
+          }
+        }
       }
     },
     {
@@ -1751,6 +2312,65 @@
         "kk": "Үшбұрыш бұрыштарының қосындысы 180°.",
         "ru": "Сумма углов треугольника 180°.",
         "en": "Triangle angles sum to 180°."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В евклидовой геометрии сумма внутренних углов треугольника равна 180°.",
+          "kk": "Евклид геометриясында үшбұрыштың ішкі бұрыштарының қосындысы 180°.",
+          "en": "In Euclidean geometry, triangle interior angles sum to 180°."
+        },
+        "hint": {
+          "ru": "Сложи два известных угла и вычти из 180°.",
+          "kk": "Екі белгілі бұрышты қосып, 180°-тан азайт.",
+          "en": "Add the two known angles and subtract from 180°."
+        },
+        "steps": [
+          {
+            "ru": "48°+67°=115°",
+            "kk": "48°+67°=115°",
+            "en": "48°+67°=115°"
+          },
+          {
+            "ru": "180°−115°=65°",
+            "kk": "180°−115°=65°",
+            "en": "180°−115°=65°"
+          },
+          {
+            "ru": "θ=65°",
+            "kk": "θ=65°",
+            "en": "θ=65°"
+          }
+        ],
+        "check": {
+          "ru": "48°+67°+65°=180°",
+          "kk": "48°+67°+65°=180°",
+          "en": "48°+67°+65°=180°"
+        },
+        "trap": {
+          "ru": "Не вычитай из 360°: это полный оборот, а не сумма углов треугольника.",
+          "kk": "360°-тан азайтпа: бұл толық айналым, үшбұрыш бұрыштарының қосындысы емес.",
+          "en": "Do not subtract from 360°: that is a full turn, not a triangle's angle sum."
+        },
+        "alternative": {
+          "ru": "Внешний угол рядом с третьим равен 115°, поэтому внутренний 180°−115°=65°.",
+          "kk": "Үшінші бұрышқа сыбайлас сыртқы бұрыш 115°, сондықтан ішкі бұрыш 180°−115°=65°.",
+          "en": "The exterior angle adjacent to the third equals 115°, so its interior angle is 65°."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Два угла 35° и 85°. Найди третий.",
+            "kk": "Екі бұрыш 35° және 85°. Үшіншісін тап.",
+            "en": "Two angles are 35° and 85°. Find the third."
+          },
+          "answer": "60°",
+          "solution": {
+            "ru": "180°−35°−85°=60°",
+            "kk": "180°−35°−85°=60°",
+            "en": "180°−35°−85°=60°"
+          }
+        }
       }
     },
     {
