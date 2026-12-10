@@ -1,47 +1,69 @@
 package kz.knowledgeacademy.web;
 
+import jakarta.servlet.http.*;
 import kz.knowledgeacademy.bank.QuestionBank;
-import java.util.NoSuchElementException;
-import java.util.Set;
-import org.springframework.http.HttpStatus;
+import kz.knowledgeacademy.learning.LearningHistory;
+import java.util.*;
+import org.springframework.http.*;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
+import org.springframework.web.servlet.view.RedirectView;
 
 @Controller
 public class LearningController {
     private final QuestionBank banks;
-    public LearningController(QuestionBank banks) { this.banks=banks; }
-    private static String language(String lang) {
-        if (!Set.of("ru","kk","en").contains(lang)) throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Unknown language");
+    private final LearningHistory history;
+    private final BrowserLearner browser;
+    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser){this.banks=banks;this.history=history;this.browser=browser;}
+    private static String language(String lang){
+        if(!Set.of("ru","kk","en").contains(lang))throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Unknown language");
         return lang;
     }
+    private void privatePage(HttpServletResponse res){res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store");}
     @GetMapping("/")
-    public String home(@RequestParam(defaultValue="ru") String lang,Model model) {
-        model.addAttribute("lang",language(lang));
-        model.addAttribute("banks",banks.banks());
-        model.addAttribute("total",banks.total());
-        return "home";
+    public String home(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
+        model.addAttribute("lang",language(lang));privatePage(res);
+        UUID learner=browser.getOrCreate(req,res);
+        model.addAttribute("banks",banks.banks());model.addAttribute("total",banks.total());
+        model.addAttribute("summary",history.summary(learner));return "home";
+    }
+    @GetMapping("/history")
+    public String history(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
+        model.addAttribute("lang",language(lang));privatePage(res);
+        UUID learner=browser.getOrCreate(req,res);
+        model.addAttribute("summary",history.summary(learner));model.addAttribute("attempts",history.recent(learner));return "history";
     }
     @GetMapping("/learn/{bank}/{number}")
-    public String learn(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,Model model) {
-        return page(bank,number,lang,model);
-    }
-    @PostMapping("/learn/{bank}/{number}")
-    public String submit(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam String answer,Model model) {
-        page(bank,number,lang,model);
-        try { model.addAttribute("result",banks.check(bank,number,lang,answer)); }
-        catch (IllegalArgumentException e) { throw new ResponseStatusException(HttpStatus.BAD_REQUEST,e.getMessage()); }
+    public String learn(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam(required=false) UUID attempt,Model model,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);
+        var q=question(bank,number,lang);
+        UUID learner;
+        if(attempt!=null){
+            learner=browser.existing(req).orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
+            var a=history.result(learner,attempt).filter(x->x.getBankId().equals(bank)&&x.getQuestionId().equals(q.id())&&x.getQuestionNumber()==number)
+                .orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
+            var checked=banks.check(bank,number,lang,a.getAnswer());
+            model.addAttribute("result",new QuestionBank.Result(a.isCorrect(),checked.expected(),checked.explanation()));
+        }else{learner=browser.getOrCreate(req,res);}
+        model.addAttribute("question",q);model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
+        model.addAttribute("summary",history.summary(learner));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("submission",UUID.randomUUID());
         return "learn";
     }
-    private String page(String bank,int number,String lang,Model model) {
-        language(lang);
-        try {
-            model.addAttribute("question",banks.question(bank,number,lang));
-            model.addAttribute("bank",banks.bank(bank).orElseThrow());
-            model.addAttribute("lang",lang);
-            return "learn";
-        } catch (NoSuchElementException e) { throw new ResponseStatusException(HttpStatus.NOT_FOUND,"Question not found"); }
+    @PostMapping("/learn/{bank}/{number}")
+    public RedirectView submit(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam String answer,@RequestParam UUID submission,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);question(bank,number,lang);
+        UUID learner=browser.require(req,csrf);
+        try{
+            var a=history.submit(learner,submission,bank,number,lang,answer);
+            var redirect=new RedirectView("/learn/"+bank+"/"+number+"?lang="+lang+"&attempt="+a.getId(),true);
+            redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
+        }catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid answer");}
+        catch(LearningHistory.SubmissionConflict e){throw new ResponseStatusException(HttpStatus.CONFLICT,"Submission already used");}
+    }
+    private QuestionBank.Question question(String bank,int number,String lang){
+        try{return banks.question(bank,number,lang);}
+        catch(NoSuchElementException e){throw new ResponseStatusException(HttpStatus.NOT_FOUND,"Question not found");}
     }
 }

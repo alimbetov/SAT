@@ -15,6 +15,24 @@ permissions:
 jobs:
   mvc-verify:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: academy
+          POSTGRES_USER: academy
+          POSTGRES_PASSWORD: academy-ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U academy -d academy"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DB_URL: jdbc:postgresql://localhost:5432/academy
+      DB_USER: academy
+      DB_PASSWORD: academy-ci
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4

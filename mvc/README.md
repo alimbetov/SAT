@@ -18,3 +18,11 @@ Open http://localhost:8080. For a different port set PORT.
 - Startup validates canonical bank counts and unique IDs. Integration tests cover all banks, server checks, errors and non-public raw bank resources.
 
 Next: MVC-R1 persistent learning history and per-profile migration, followed by full Q/EXTRA and gamification parity, then PostgreSQL and protected accounts. CI must pass before acceptance.
+
+## MVC-R1–R2 — PostgreSQL and personal history
+
+R0 was accepted on CI run 48487804594. Start PostgreSQL first: `docker compose -f mvc/compose.yaml up -d --wait`. Then run the Maven command above. PostgreSQL 16 is the CI database (no H2 fallback); Flyway V1 creates profile/attempt tables, Hibernate validates the schema. DB_URL, DB_USER and DB_PASSWORD configure the connection; local defaults are development-only. Canonical JSON remains the only question source.
+
+Anonymous browser profiles: random 256-bit persistent cookie, only SHA-256 hash stored; HttpOnly/SameSite=Lax, enable ACADEMY_COOKIE_SECURE=true behind HTTPS. Session CSRF token required for writes, result lookup scoped to the learner, no-store on learner pages. No named accounts, password recovery, cross-device sync or legacy localStorage import yet. Clearing the cookie loses access to that history. No production deployment or minors' personal data until authentication, retention/deletion and privacy controls are implemented.
+
+POST validates on server, locks the learner row, records immutable application-level attempt with a unique submission UUID, redirects 303 to an owner-scoped result. Identical replay returns the same attempt; conflicting replay returns 409. Partial unique PostgreSQL index enforces one first attempt per learner/question. History shows first score separately from retries and up to 20 recent attempts. Existing tests adapted to real HTTP + PostgreSQL; concurrent submission, replay, isolation and CSRF tests added. No Q/EXTRA parity or independent production security qualification claimed. Pending actual successor CI.

@@ -1,9 +1,10 @@
 package kz.knowledgeacademy;
 
-import java.net.URI;
+import java.net.*;
 import java.net.http.*;
-import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
+import java.util.regex.*;
+import java.util.concurrent.*;
 import kz.knowledgeacademy.bank.QuestionBank;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -15,32 +16,63 @@ import static org.junit.jupiter.api.Assertions.*;
 class MvcIntegrationTest {
     @LocalServerPort int port;
     @Autowired QuestionBank bank;
-    private final HttpClient client=HttpClient.newHttpClient();
-    private HttpResponse<String> get(String path) throws Exception {
-        return client.send(HttpRequest.newBuilder(URI.create("http://127.0.0.1:"+port+path)).GET().build(),HttpResponse.BodyHandlers.ofString());
+    private HttpClient browser(){return HttpClient.newBuilder().cookieHandler(new CookieManager(null,CookiePolicy.ACCEPT_ALL)).followRedirects(HttpClient.Redirect.NEVER).build();}
+    private URI uri(String path){return URI.create("http://127.0.0.1:"+port+path);}
+    private HttpResponse<String> get(HttpClient c,String path) throws Exception {
+        return c.send(HttpRequest.newBuilder(uri(path)).GET().build(),HttpResponse.BodyHandlers.ofString());
     }
-    private HttpResponse<String> post(String path,String answer) throws Exception {
-        return client.send(HttpRequest.newBuilder(URI.create("http://127.0.0.1:"+port+path)).header("Content-Type","application/x-www-form-urlencoded").POST(HttpRequest.BodyPublishers.ofString("answer="+URLEncoder.encode(answer,StandardCharsets.UTF_8))).build(),HttpResponse.BodyHandlers.ofString());
+    private String field(String html,String name){
+        var m=Pattern.compile("name=\""+name+"\"[^>]*value=\"([^\"]+)\"").matcher(html);
+        assertTrue(m.find(),"Missing "+name);return m.group(1);
     }
+    private String form(String html,String answer){return "answer="+URLEncoder.encode(answer,StandardCharsets.UTF_8)+"&csrf="+field(html,"csrf")+"&submission="+field(html,"submission");}
+    private HttpResponse<String> post(HttpClient c,String path,String body) throws Exception {
+        return c.send(HttpRequest.newBuilder(uri(path)).header("Content-Type","application/x-www-form-urlencoded").POST(HttpRequest.BodyPublishers.ofString(body)).build(),HttpResponse.BodyHandlers.ofString());
+    }
+    private String redirect(HttpResponse<String> r){assertEquals(303,r.statusCode());return r.headers().firstValue("location").orElseThrow();}
+    private String path(String location){URI u=URI.create(location);return u.getRawPath()+(u.getRawQuery()==null?"":"?"+u.getRawQuery());}
     @Test void allBanksLoadAndRender() throws Exception {
-        assertEquals(14,bank.banks().size());assertEquals(1149,bank.total());
-        assertEquals(200,get("/").statusCode());
-        for(var b:bank.banks()) assertEquals(200,get("/learn/"+b.id()+"/1?lang=ru").statusCode(),b.id());
+        var c=browser();assertEquals(14,bank.banks().size());assertEquals(1149,bank.total());
+        assertEquals(200,get(c,"/").statusCode());
+        for(var b:bank.banks())assertEquals(200,get(c,"/learn/"+b.id()+"/1?lang=ru").statusCode(),b.id());
     }
     @Test void serverChecksFractionAndDoesNotRenderResultBeforeSubmission() throws Exception {
-        var before=get("/learn/fm/1?lang=en");
-        assertEquals(200,before.statusCode());assertFalse(before.body().contains("id=\"result\""));
-        assertFalse(before.body().contains("7/8"));
-        var response=post("/learn/fm/1?lang=en","0.875");
-        assertEquals(200,response.statusCode());assertTrue(response.body().contains("Correct"));assertTrue(response.body().contains("7/8"));
+        var c=browser();var before=get(c,"/learn/fm/1?lang=en");
+        assertEquals(200,before.statusCode());assertFalse(before.body().contains("id=\"result\""));assertFalse(before.body().contains("7/8"));
+        var result=get(c,path(redirect(post(c,"/learn/fm/1?lang=en",form(before.body(),"0.875")))));
+        assertEquals(200,result.statusCode());assertTrue(result.body().contains("Correct"));assertTrue(result.body().contains("7/8"));
         assertFalse(bank.check("fm",1,"en","0").correct());
     }
     @Test void choicesAndInvalidRequests() throws Exception {
-        assertTrue(bank.check("ef",1,"ru","an").correct());
-        assertEquals(400,post("/learn/ef/1","arbitrary").statusCode());
-        assertEquals(404,get("/learn/unknown/1").statusCode());
-        assertEquals(404,get("/learn/fm/999").statusCode());
-        assertEquals(400,get("/learn/fm/1?lang=unknown").statusCode());
-        assertEquals(404,get("/question-bank/r13_1_math_foundation.json").statusCode());
+        var c=browser();assertTrue(bank.check("ef",1,"ru","an").correct());
+        String page=get(c,"/learn/ef/1").body();
+        assertEquals(400,post(c,"/learn/ef/1",form(page,"arbitrary")).statusCode());
+        assertEquals(403,post(c,"/learn/ef/1",form(page,"an").replaceFirst("csrf=[^&]+","csrf=bad")).statusCode());
+        assertEquals(404,get(c,"/learn/unknown/1").statusCode());assertEquals(404,get(c,"/learn/fm/999").statusCode());
+        assertEquals(400,get(c,"/learn/fm/1?lang=unknown").statusCode());assertEquals(404,get(c,"/question-bank/r13_1_math_foundation.json").statusCode());
+    }
+    @Test void personalHistoryFirstScoreAndIdempotency() throws Exception {
+        var a=browser();var b=browser();String route="/learn/fm/1?lang=en";
+        String initial=get(a,route).body();String body=form(initial,"0");
+        String result=path(redirect(post(a,route,body)));
+        assertEquals(result,path(redirect(post(a,route,body))));
+        assertEquals(409,post(a,route,form(initial,"7/8")).statusCode());
+        assertEquals(404,get(b,result).statusCode());
+        String retry=get(a,route).body();redirect(post(a,route,form(retry,"7/8")));
+        String history=get(a,"/history?lang=en").body();
+        assertTrue(history.contains("id=\"attemptCount\">2"));
+        assertTrue(history.contains("id=\"firstScore\">0/1"));
+        assertTrue(get(b,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
+        assertTrue(get(a,result).body().contains("Compare your answer"));
+    }
+    @Test void concurrentSubmissionsOnlyOneFirstAttempt() throws Exception {
+        var c=browser();String route="/learn/fm/1?lang=en";
+        String one=form(get(c,route).body(),"7/8"),two=form(get(c,route).body(),"7/8");
+        try(var pool=Executors.newVirtualThreadPerTaskExecutor()){
+            var a=pool.submit(()->post(c,route,one));var b=pool.submit(()->post(c,route,two));
+            assertEquals(303,a.get(15,TimeUnit.SECONDS).statusCode());assertEquals(303,b.get(15,TimeUnit.SECONDS).statusCode());
+        }
+        String history=get(c,"/history?lang=en").body();
+        assertTrue(history.contains("id=\"attemptCount\">2"));assertTrue(history.contains("id=\"firstScore\">1/1"));
     }
 }

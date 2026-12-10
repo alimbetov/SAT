@@ -1,0 +1,16 @@
+package kz.knowledgeacademy.learning;
+
+import jakarta.persistence.*;
+import java.time.Instant;
+import java.util.UUID;
+
+@Entity
+@Table(name="learner_profile")
+public class LearnerProfile {
+    @Id private UUID id;
+    @Column(name="token_hash",nullable=false,unique=true,length=64) private String tokenHash;
+    @Column(name="created_at",nullable=false) private Instant createdAt;
+    protected LearnerProfile() {}
+    LearnerProfile(String hash) { id=UUID.randomUUID(); tokenHash=hash; createdAt=Instant.now(); }
+    public UUID getId() { return id; }
+}
