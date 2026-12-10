@@ -1,0 +1,144 @@
+"""Browser qualification of the static learning simulator.
+Run against an HTTP-served repository or the simulator Docker image.
+Never uses real student data.
+"""
+import os
+import unittest
+from playwright.sync_api import sync_playwright, expect
+
+BASE = os.environ.get("SAT_BASE_URL", "http://127.0.0.1:8080").rstrip("/") + "/simulator/"
+
+class SimulatorTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pw = sync_playwright().start()
+        cls.browser = cls.pw.chromium.launch(headless=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.pw.stop()
+
+    def setUp(self):
+        self.context = self.browser.new_context()
+        self.page = self.context.new_page()
+        self.errors = []
+        self.page.on("pageerror", lambda err: self.errors.append(str(err)))
+        self.page.goto(BASE)
+        expect(self.page.locator("#profiles .profile")).to_have_count(50)
+
+    def tearDown(self):
+        self.context.close()
+        self.assertEqual(self.errors, [])
+
+    def select_hero(self, name):
+        self.page.locator("#profiles .profile").filter(has_text=name).first.click()
+        expect(self.page.locator("#questionPanel")).to_be_visible()
+
+    def answer_math(self, value):
+        self.page.locator("#mathInput").fill(value)
+        self.page.locator("#check").click()
+        expect(self.page.locator("#feedback")).to_be_visible()
+
+    def change_bank(self, bank, prefix):
+        self.page.locator("#bank").select_option(bank)
+        expect(self.page.locator("#meta")).to_contain_text(prefix)
+
+    def test_all_50_profiles_can_enter(self):
+        for i in range(50):
+            self.page.locator("#profiles .profile").nth(i).click()
+            expect(self.page.locator("#questionPanel")).to_be_visible()
+            expect(self.page.locator("#firstStats")).to_contain_text("0/0")
+            self.page.locator("#logout").click()
+            expect(self.page.locator("#login")).to_be_visible()
+
+    def test_filters_and_search(self):
+        self.page.locator("#profileGroup").select_option("female")
+        expect(self.page.locator("#profiles .profile")).to_have_count(25)
+        self.page.locator("#profileGroup").select_option("male")
+        expect(self.page.locator("#profiles .profile")).to_have_count(25)
+        self.page.locator("#profileGroup").select_option("all")
+        self.page.locator("#profileSearch").fill("Тони Старк")
+        expect(self.page.locator("#profiles .profile")).to_have_count(1)
+        expect(self.page.locator("#profiles .profile")).to_contain_text("Iron Man")
+
+    def test_isolation_reload_and_reset(self):
+        self.select_hero("Iron Man")
+        self.answer_math("7/8")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("R13-FM-002")
+        self.page.locator("#logout").click()
+        self.select_hero("Black Widow")
+        expect(self.page.locator("#firstStats")).to_contain_text("0/0")
+        expect(self.page.locator("#meta")).to_contain_text("R13-FM-001")
+        self.answer_math("0")
+        expect(self.page.locator("#firstStats")).to_contain_text("0/1")
+        self.page.reload()
+        self.select_hero("Iron Man")
+        expect(self.page.locator("#meta")).to_contain_text("R13-FM-002")
+        expect(self.page.locator("#firstStats")).to_contain_text("1/1")
+        self.page.once("dialog", lambda dialog: dialog.accept())
+        self.page.locator("#reset").click()
+        expect(self.page.locator("#firstStats")).to_contain_text("0/0")
+        self.page.locator("#logout").click()
+        self.select_hero("Black Widow")
+        expect(self.page.locator("#firstStats")).to_contain_text("0/1")
+
+    def test_retry_preserves_first_score_and_weak_skill(self):
+        self.select_hero("Iron Man")
+        self.answer_math("0")
+        expect(self.page.locator("#firstStats")).to_contain_text("0/1")
+        self.page.locator("#retry").click()
+        self.answer_math("0.875")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#firstStats")).to_contain_text("0/1")
+        expect(self.page.locator("#firstStats")).to_contain_text("2 всего попыток")
+        expect(self.page.locator("#history")).to_contain_text("повторная")
+        self.page.locator("#weakNext").click()
+        expect(self.page.locator("#meta")).to_contain_text("R13-FM-002")
+
+    def test_self_review_does_not_award_first_score(self):
+        self.select_hero("Iron Man")
+        self.answer_math("0")
+        self.page.locator("#selfCorrect").click()
+        expect(self.page.locator("#result")).to_contain_text("Самопроверка")
+        expect(self.page.locator("#firstStats")).to_contain_text("0/1")
+
+    def test_four_banks_and_three_explanation_languages(self):
+        self.select_hero("Iron Man")
+        self.change_bank("sm", "R13-SM-001")
+        self.answer_math("6")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        explanations = set()
+        for lang in ("ru", "kk", "en"):
+            self.page.locator("#lang").select_option(lang)
+            explanations.add(self.page.locator("#explanation").inner_text())
+        self.assertEqual(len(explanations), 3)
+        self.change_bank("ef", "R13-EF-001")
+        expect(self.page.locator("#options button")).to_have_count(4)
+        self.page.locator("#options button").filter(has_text="B. an").click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.change_bank("rw", "R13-RW-001")
+        expect(self.page.locator("#passage")).to_contain_text("schoolyards")
+        expect(self.page.locator("#options button")).to_have_count(4)
+        self.change_bank("fm", "R13-FM-001")
+
+    def test_mobile_layout(self):
+        self.page.set_viewport_size({"width": 390, "height": 844})
+        self.select_hero("Iron Man")
+        self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        self.answer_math("7/8")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+
+    def test_bank_fetch_failure_is_visible(self):
+        self.page.route("**/r13_1_math_foundation.json", lambda route: route.fulfill(status=503, body="unavailable"))
+        self.page.locator("#profiles .profile").filter(has_text="Iron Man").first.click()
+        expect(self.page.locator("#loadStatus")).to_contain_text("HTTP 503")
+        expect(self.page.locator("#questionPanel")).to_be_hidden()
+        self.change_bank("ef", "R13-EF-001")
+        expect(self.page.locator("#questionPanel")).to_be_visible()
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
