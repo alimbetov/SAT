@@ -496,6 +496,106 @@ SPLIT_CANDIDATES.update({
 # R2C author micro-skill pilot: explicit task objective + worked key check.
 # Evidence is bound to stem, given and key, and is not independent acceptance.
 MICROSKILL_PILOT = {
+  "CS-001": ["bytes_to_bits","3×8=24","How many bits are in 3 bytes?","[]","24"],
+  "CS-002": ["kibibytes_to_bytes","2×1024=2048","A file occupies 2 KiB. How many bytes is that?","[]","2048"],
+  "CS-003": ["binary_to_decimal_place_value","8+2+1=11","Convert binary 1011₂ to decimal.","[]","11"],
+  "CS-004": ["decimal_to_binary_place_value","18=16+2, hence 10010₂","Write decimal 18 in binary (digits only).","[]","10010"],
+  "CS-005": ["trace_sequential_reassignment","x changes 4→7→14","What is x after the Python code executes?\nx = 4\nx = x + 3\nx = x * 2","[]","14"],
+  "CS-006": ["integer_remainder","17=3×5+2","What is 17 % 5 in Python?","[]","2"],
+  "CS-007": ["trace_range_sum","1+2+3+4=10","What does Python print?\ns = 0\nfor i in range(1, 5):\n    s += i\nprint(s)","[]","10"],
+  "CS-008": ["range_step_iteration_count","range gives 2,5,8","How many times does the body of for i in range(2, 10, 3) execute?","[]","3"],
+  "CS-009": ["zero_based_list_index","Index 2 is the third element, 9","Given a = [4, 7, 9, 12], what is a[2]?","[]","9"],
+  "CS-010": ["evaluate_function_return","2×4+1=9","What does f(4) return?\ndef f(x):\n    return 2*x + 1","[]","9"],
+  "CS-011": ["spreadsheet_arithmetic_mean","(4+6+8)/3=6","Cells A1:A3 contain 4, 6, 8. What is =AVERAGE(A1:A3)?","[]","6"],
+  "CS-012": ["linear_search_worst_case_comparisons","All 80 elements are compared","In the worst case, linear search checks all 80 list elements. How many comparisons with the target does it perform?","[]","80"],
+  "CS-013": ["identify_volatile_working_memory","RAM temporarily holds working data, unlike SSD","Which component temporarily stores data while programs run?","[\"SSD\",\"RAM\",\"Monitor\",\"Keyboard\"]","RAM"],
+  "CS-014": ["identify_csv_tabular_format","CSV represents rows and fields as delimited text","Which file type commonly contains tabular data as plain text?","[\"PNG\",\"MP3\",\"CSV\",\"EXE\"]","CSV"],
+  "CS-015": ["boolean_and_evaluation","True AND False is False","What is True and False in Python?","[\"True\",\"False\",\"None\",\"Error\"]","False"],
+  "CS-016": ["trace_if_elif_else_selection","7>10 false; 7>5 true; B only","What does this Python code print?\nx = 7\nif x > 10:\n    print('A')\nelif x > 5:\n    print('B')\nelse:\n    print('C')","[\"A\",\"C\",\"A and B\",\"B\"]","B"],
+  "CS-017": ["dns_name_resolution","DNS resolves domain names to address records","What is a primary purpose of DNS?","[\"Resolve domain names to IP addresses\",\"Encrypt every network packet\",\"Store all web pages\",\"Measure CPU speed\"]","Resolve domain names to IP addresses"],
+  "CS-018": ["phishing_independent_verification","Avoid the untrusted link; independently verify via official site","An unexpected email asks you to sign in through a link. What is the safer action?","[\"Enter your password via the link\",\"Forward it to every friend\",\"Open the official site independently and verify the request\",\"Send your password to the sender\"]","Open the official site independently and verify the request"],
+  "CS-019": ["primary_key_uniqueness_nonnull","Primary key uniquely identifies rows; its columns are nonnull","What property must a relational table's primary key have?","[\"All values are identical\",\"Uniquely identifies a row and cannot contain NULL\",\"Always consists of text\",\"Always has exactly one column\"]","Uniquely identifies a row and cannot contain NULL"],
+  "CS-020": ["sql_where_inclusive_threshold",">=80 includes 80 and greater values","Which SQL query selects only rows with score at least 80?","[\"SELECT * FROM students WHERE score >= 80\",\"SELECT * FROM students WHERE score < 80\",\"SELECT * FROM students ORDER BY score\",\"SELECT * FROM students WHERE score = 80\"]","SELECT * FROM students WHERE score >= 80"],
+  "CS-021": ["binary_search_sorted_precondition","Sorted order enables half-interval elimination","What condition is required for ordinary binary search in an array?","[\"All elements must be negative\",\"The size must be exactly 100\",\"Elements must be sorted by the search key\",\"The array must contain no numbers\"]","Elements must be sorted by the search key"],
+  "CS-022": ["list_index_out_of_bounds","Length three permits indices 0–2 only","Python raises IndexError when a[3] is accessed for a=[10,20,30]. Why?","[\"Numbers cannot be stored in a list\",\"Index 3 is outside the list\",\"The list needs sorting\",\"Python does not support lists\"]","Index 3 is outside the list"],
+  "CS-023": ["recognize_private_personal_data","Private phone numbers and addresses identify students","Which data should not be published in an open school project without permission?","[\"A fictional list of colors\",\"Public mathematical formulas\",\"Randomly generated numbers\",\"Students' private phone numbers and addresses\"]","Students' private phone numbers and addresses"],
+  "CS-024": ["ai_claim_primary_source_verification","Confidence is not evidence; verify against reliable primary evidence","An AI system produces a convincing but unverified fact. How should you use it in a report?","[\"Treat it as true because the answer sounds confident\",\"Verify against a reliable primary source and cite it\",\"Remove all references\",\"Invent a research author\"]","Verify against a reliable primary source and cite it"],
+  "CS-025": ["binary_addition_carry","5+3=8=1000₂","Add 101₂ and 11₂. Write the binary result without a subscript.","[]","1000"],
+  "CS-026": ["uncompressed_bitmap_storage","20×10×8/8=200 bytes","An uncompressed image has 20×10 pixels at 8 bits per pixel. How many bytes does the pixel array alone occupy?","[]","200"],
+  "CS-027": ["spreadsheet_relative_row_copy","Copy down shifts A2 to A3","B2 contains =A2*2. Copy it one row down to B3. What row number will the reference to column A contain?","[]","3"],
+  "CS-028": ["boolean_or_truth_count","01,10,11 satisfy OR","For how many of the four Boolean input pairs A,B is A or B true?","[]","3"],
+  "CS-029": ["integer_floor_division","23=5×4+3, quotient 5","What does 23 // 4 return in Python?","[]","5"],
+  "CS-030": ["zero_based_last_index","Eight columns are numbered 0–7","An image is 8 pixels wide. With zero-based column indices, what is the final column index?","[]","7"],
+  "CS-031": ["nested_loop_iteration_product","3×4=12 iterations","How many times is print executed?\nfor i in range(3):\n    for j in range(4):\n        print(i, j)","[]","12"],
+  "CS-032": ["filtered_sum_accumulator","Even values 2+8=10","What does Python print?\ns = 0\nfor n in [2, 5, 8, 11]:\n    if n % 2 == 0:\n        s += n\nprint(s)","[]","10"],
+  "CS-033": ["sql_count_filtered_rows","80,90,100 satisfy the predicate","A students table has scores 50, 80, 90, 100. What does SELECT COUNT(*) FROM students WHERE score >= 80 return?","[]","3"],
+  "CS-034": ["binary_search_trace","Check 8 then 12","Search for 12 in sorted [2,4,6,8,10,12,14]. Binary search checks the middle element and then the middle of the remaining interval. How many elements are checked before and including finding 12?","[]","2"],
+  "CS-035": ["list_element_mutation","a[1] becomes 2+6=8","What does Python print?\na = [2, 4, 6]\na[1] = a[0] + a[2]\nprint(a[1])","[]","8"],
+  "CS-036": ["transfer_duration_bits_per_second","12 MB=96 Mbit; 96/24=4 s","A 12 MB file (1 MB=1,000,000 bytes) is sent over a 24 Mbit/s link. Ignoring overhead, how many seconds does transmission take?","[]","4"],
+  "CS-037": ["hexadecimal_to_decimal_place_value","2×16+10=42","Convert hexadecimal 2A₁₆ to decimal.","[]","42"],
+  "CS-038": ["utf8_ascii_storage_bits","Three one-byte letters ×8=24 bits","In UTF-8 each Latin letter in CAT occupies one byte. How many bits does the word occupy without extra data?","[]","24"],
+  "CS-039": ["spreadsheet_absolute_reference","$A$1 fixes both coordinates","B2 contains =$A$1+C2. Copy it to B5. What row number will the reference to column A contain?","[]","1"],
+  "CS-040": ["python_slice_exclusive_stop","Indices 1,2,3 spell LMA","What does Python print?\ns = 'ALMATY'\nprint(s[1:4])","[]","LMA"],
+  "CS-041": ["sql_count_nonnull_values","COUNT(score) counts 5 and 8 only","A table has four rows: score = 5, NULL, 8, NULL. What does SELECT COUNT(score) FROM results return?","[]","2"],
+  "CS-042": ["bubble_sort_single_pass","4 moves past 1,3,2 to the final position","One left-to-right bubble-sort pass runs on [4,1,3,2], swapping adjacent elements when the left is larger. Which number ends up last?","[]","4"],
+  "CS-043": ["color_depth_state_count","2⁴=16 patterns","A pixel uses 4 bits. How many distinct colors can be encoded?","[]","16"],
+  "CS-044": ["spreadsheet_sum_range","7+2+8=17","A1:A4 contain 3, 7, 2, 8. What does =SUM(A2:A4) return?","[]","17"],
+  "CS-045": ["boolean_nand_truth_count","NOT AND is false only for 11","For how many of the four Boolean input pairs A,B is not (A and B) true?","[]","3"],
+  "CS-046": ["while_loop_exit_trace","1→2→4→8→16, then exits","What does Python print?\nx = 1\nwhile x < 10:\n    x *= 2\nprint(x)","[]","16"],
+  "CS-047": ["sql_group_by_distinct_groups","Distinct cities A and B form two groups","Table orders contains city values A, A, B, A, B. How many rows does SELECT city, COUNT(*) FROM orders GROUP BY city return?","[]","2"],
+  "CS-048": ["python_local_global_scope","Local f returns 5; global x is 10; total 15","What does Python print?\nx = 10\ndef f():\n    x = 3\n    return x + 2\nprint(x + f())","[]","15"],
+  "CS-049": ["compression_percentage_reduction","(800−200)/800×100=75","An original file is 800 bytes and its compressed version is 200 bytes. By what percentage did its size decrease? Enter a number without %.","[]","75"],
+  "CS-050": ["spreadsheet_if_condition","49>=50 is false; IF returns 0","A1 contains 49. What does =IF(A1>=50,1,0) return?","[]","0"],
+  "CS-051": ["dictionary_frequency_count","ABBA contains B twice","What does Python print?\nd = {}\nfor c in 'ABBA':\n    d[c] = d.get(c, 0) + 1\nprint(d['B'])","[]","2"],
+  "CS-052": ["sql_inner_join_match_multiplicity","Customer 1 matches twice, customer 2 once","Table customers has ids 1 and 2. Table orders has customer_id values 1,1,2,3. How many rows does an INNER JOIN on customers.id=orders.customer_id return?","[]","3"],
+  "CS-053": ["binary_addition_carry","7+1=8=1000₂","Add 111₂ and 001₂. Write the binary result without a subscript.","[]","1000"],
+  "CS-054": ["euclidean_gcd_trace","(48,18)→(18,12)→(12,6)→(6,0)","What does Python print?\na, b = 48, 18\nwhile b != 0:\n    a, b = b, a % b\nprint(a)","[]","6"],
+  "CS-055": ["spreadsheet_count_numeric_cells","7,0,12 count; blank and text do not","A1:A5 contain 7, text 'absent', 0, a blank cell and 12. What does =COUNT(A1:A5) return?","[]","3"],
+  "CS-056": ["prefix_sum_range_difference","Prefix [0,3,4,8,10]; 8−3=5","What does Python print?\na = [3, 1, 4, 2]\np = [0]\nfor v in a:\n    p.append(p[-1] + v)\nprint(p[3] - p[1])","[]","5"],
+  "CS-057": ["spreadsheet_average_blank_vs_zero","(8+0+10)/3=6; blank excluded","A1:A4 contain 8, a blank cell, 0, and 10. What does =AVERAGE(A1:A4) return?","[]","6"],
+  "CS-058": ["stack_lifo_trace","Push 4,7; pop 7; push 2; pop 2","What does Python print?\ns = []\ns.append(4)\ns.append(7)\ns.pop()\ns.append(2)\nprint(s.pop())","[]","2"],
+  "CS-059": ["spreadsheet_max_minus_min","12−(−3)=15","Cells B1:B4 contain 12, −3, 0 and 8. Find =MAX(B1:B4)-MIN(B1:B4).","[]","15"],
+  "CS-060": ["queue_fifo_trace","Remove 4 first; next removal is 7","What does Python print?\nfrom collections import deque\nq = deque([4,7])\nq.append(2)\nq.popleft()\nq.append(9)\nprint(q.popleft())","[]","7"],
+  "CS-061": ["bits_to_bytes","96/8=12","A file contains 96 bits. How many bytes is that?","[]","12"],
+  "CS-062": ["binary_to_decimal_place_value","16+4+1=21","What is the decimal value of binary 10101₂?","[]","21"],
+  "CS-063": ["decimal_megabytes_to_kilobytes","3×1000=3000 KB as specified","A drive holds 3 MB. Given 1 MB = 1000 KB, how many KB fit?","[]","3000"],
+  "CS-064": ["uncompressed_bitmap_storage","16×9×1/8=18 bytes","A 16×9 monochrome image uses 1 bit per pixel, without headers or row padding. How many bytes are needed?","[]","18"],
+  "CS-065": ["python_arithmetic_precedence","18−12+2=8","What does print(18 - 3 * 4 + 2) print?","[]","8"],
+  "CS-066": ["python_assignment_value_snapshot","b receives 3+4 before a changes","What is b after this code?\na=3\nb=a+4\na=10","[]","7"],
+  "CS-067": ["trace_constant_loop_increment","2+4×3=14","What does this code print?\nx=2\nfor i in range(4):\n    x=x+3\nprint(x)","[]","14"],
+  "CS-068": ["python_string_length_including_spaces","A, space, B, space, C: five characters","What does print(len('A B C')) print?","[]","5"],
+  "CS-069": ["spreadsheet_product_cells","7×120=840","B2 contains 7 and C2 contains 120. Find =B2*C2 (cost in tenge).","[]","840"],
+  "CS-070": ["spreadsheet_countif_threshold","9,9,12 qualify","A1:A5 contain 4,9,9,12,3. What is =COUNTIF(A1:A5,\">=9\")?","[]","3"],
+  "CS-071": ["spreadsheet_sumif_threshold","8+10=18","A1:A4 contain 2,8,5,10. Find =SUMIF(A1:A4,\">5\").","[]","18"],
+  "CS-072": ["spreadsheet_relative_column_copy","A2+B2 shifts to B2+C2=5+7","C2 contains =A2+B2. Copy the formula to D2. A2=2, B2=5, C2=7. What number does D2 show?","[]","12"],
+  "CS-073": ["boolean_or_truth_count","01,10,11 satisfy OR","For Boolean variables A,B, how many of the four combinations make A or B true?","[]","3"],
+  "CS-074": ["boolean_xor_truth_count","Only 01 and 10 have exactly one on switch","A lamp lights when exactly one of two switches is on. How many of the four states light it?","[]","2"],
+  "CS-075": ["integer_quotient_complete_groups","41=6×6+5, six full groups","A box fits 6 parts. There are 41 parts. How many boxes can be filled completely?","[]","6"],
+  "CS-076": ["inclusive_exclusive_integer_interval","3,4,5,6,7 satisfy interval","How many integers satisfy 3 <= x < 8?","[]","5"],
+  "CS-077": ["mfa_additional_authentication_factor","MFA requires a factor beyond compromised password","What better protects a school account if its password becomes known to someone else?","[\"Reuse the same password\",\"Enable multi-factor authentication\",\"Post the password in a public chat\",\"Disable login alerts\"]","Enable multi-factor authentication"],
+  "CS-078": ["backup_independent_recovery_copy","A tested separate copy survives drive failure","A report is stored on only one laptop. What helps recover it if the drive fails?","[\"Rename the document\",\"Change the wallpaper\",\"Create a tested separate backup\",\"Create a shortcut on the same drive\"]","Create a tested separate backup"],
+  "CS-079": ["ai_prompt_data_minimization","Send task only, not personal or authentication data","A student wants AI to explain a problem. What is better to send?","[\"Only the problem without personal data\",\"Account password\",\"Photo of an identity document\",\"Classmates' phone numbers\"]","Only the problem without personal data"],
+  "CS-080": ["ai_hint_independent_transfer","Request hint, solve, then test independent transfer","How should you use AI to learn to solve equations independently?","[\"Copy answers without reading\",\"Ask AI to do all homework\",\"Ask only for the final number\",\"Request a hint, solve, then verify a new problem\"]","Request a hint, solve, then verify a new problem"],
+  "CS-081": ["hexadecimal_fixed_width_state_count","16²=256 combinations","How many distinct values can be written with exactly two hexadecimal digits, including 00?","[]","256"],
+  "CS-082": ["pcm_audio_sample_storage","8000×16×3/8=48000 bytes","Uncompressed mono audio: 8000 samples/s, 16 bits/sample, 3 seconds. How many bytes are used by samples alone?","[]","48000"],
+  "CS-083": ["python_slice_step_sum","Indices 1,3,5 give 5+11+17=33","What does print(sum([2,5,8,11,14,17][1:6:2])) print?","[]","33"],
+  "CS-084": ["python_list_alias_mutation","b aliases a; append changes shared list length to 3","What does this code print?\na=[2,4]\nb=a\nb.append(9)\nprint(len(a))","[]","3"],
+  "CS-085": ["python_break_terminates_loop","3+5=8; zero stops before 9","What does this code print?\ns=0\nfor x in [3,5,0,9]:\n    if x==0: break\n    s+=x\nprint(s)","[]","8"],
+  "CS-086": ["python_continue_skips_iteration","Skip even 2 and 4; sum 3+5=8","What does this code print?\ns=0\nfor x in [2,3,4,5]:\n    if x%2==0: continue\n    s+=x\nprint(s)","[]","8"],
+  "CS-087": ["function_composition_evaluation","f(4)=7, g(7)=14","What does this code print?\ndef f(x): return x+3\ndef g(x): return 2*x\nprint(g(f(4)))","[]","14"],
+  "CS-088": ["array_insertion_shift_count","All four existing elements shift right","Insert 3 at the start of sorted array [5,7,9,12], shifting elements one position right. How many existing elements must shift?","[]","4"],
+  "CS-089": ["spreadsheet_mixed_reference_copy","$A2→$A3 and B$1→C$1; 6×4=24","C2 contains =$A2*B$1. Copy it to D3. A3=6, C1=4. What is D3?","[]","24"],
+  "CS-090": ["spreadsheet_weighted_mean","(2×80+3×90+5×100)/10=93","A1:A3 contain weights 2,3,5; B1:B3 contain scores 80,90,100. Find =SUMPRODUCT(A1:A3,B1:B3)/SUM(A1:A3).","[]","93"],
+  "CS-091": ["boolean_nand_truth_count","00,01,10 make NOT AND true","For Boolean A,B, how many of the four combinations make not (A and B) true?","[]","3"],
+  "CS-092": ["bitwise_and_integer","1101₂ AND 0110₂=0100₂=4","What does print(13 & 6) print in Python?","[]","4"],
+  "CS-093": ["sql_where_conjunction","(90,1) and (85,1) qualify","Table scores has (score,passed): (90,1),(80,0),(79,1),(85,1). How many rows does SELECT * FROM scores WHERE score>=80 AND passed=1 return?","[]","2"],
+  "CS-094": ["sql_count_distinct_nonnull","A,B,C are distinct nonnull values","Table t has city: 'A','B','A',NULL,'C',NULL. What is SELECT COUNT(DISTINCT city) FROM t?","[]","3"],
+  "CS-095": ["sql_having_group_count","Seller counts 2,1,3; two groups qualify","Table orders has seller_id: 1,1,2,3,3,3. How many rows does SELECT seller_id FROM orders GROUP BY seller_id HAVING COUNT(*)>=2 return?","[]","2"],
+  "CS-096": ["sql_left_join_preserve_unmatched","2 matches +1 unmatched +1 match=4","Table pupils: id 1,2,3. Table results: pupil_id 1,1,3. How many rows does SELECT * FROM pupils p LEFT JOIN results r ON p.id=r.pupil_id return?","[]","4"],
+  "CS-097": ["https_transport_security_scope","Validated TLS protects channel and authenticates server, not content truth","What does HTTPS provide with a correctly validated certificate and a normal TLS connection?","[\"All website claims are true\",\"Protected channel and server authentication\",\"The site collects no data\",\"Every downloaded file is safe\"]","Protected channel and server authentication"],
+  "CS-098": ["database_least_privilege_read_only","Read schedule requires SELECT on necessary data only","An app reads lesson schedules from a database but never modifies them. What permissions should its account receive?","[\"Full administrator privileges\",\"DELETE on all tables\",\"SELECT only on required data\",\"Permission to reset all users' passwords\"]","SELECT only on required data"],
+  "CS-099": ["ml_holdout_independent_evaluation","Hold out evaluation examples before training","A classification model is evaluated on the same examples used to train it. What gives a more useful evaluation?","[\"Measure only training accuracy again\",\"Delete every misclassified test example\",\"Select using final test results and call that test independent again\",\"Evaluate on data held out in advance\"]","Evaluate on data held out in advance"],
+  "CS-100": ["ml_accuracy_vs_minority_recall","95/100 correct; zero of five rare events detected","A dataset has 95 normal and 5 rare events. A model always predicts normal. Which conclusion is correct?","[\"Accuracy 95%, but rare-class recall 0%\",\"Accuracy 100%\",\"The model detected every rare event\",\"Accuracy 5%\"]","Accuracy 95%, but rare-class recall 0%"],
   "R13-RW-001": ["main_idea_expanded_use","Science was the initial purpose; poetry, mathematics and history show broader use.","A town replaced several asphalt schoolyards with gardens. Teachers initially expected the gardens to serve mainly as science laboratories. However, students began using them to write poetry, measure plant growth in mathematics lessons, and study local history through traditional crops.\nWhich choice best states the main idea?","[\"Teachers stopped teaching science.\",\"Traditional crops grow only in schoolyards.\",\"School gardens proved useful across several subjects.\",\"Asphalt is necessary for mathematics.\"]","School gardens proved useful across several subjects."],
   "R13-RW-002": ["main_idea_process_visibility","Tool marks and changes reveal decisions hidden in completed works.","A museum began displaying unfinished sculptures alongside completed ones. Visitors could see the marks left by tools and the changes artists made during production. Curators hoped this arrangement would reveal artistic decisions normally invisible in finished works.\nWhat is the main idea?","[\"Displaying unfinished works can reveal the creative process.\",\"Unfinished sculptures are more valuable.\",\"Museums should remove completed art.\",\"Visitors prefer modern tools.\"]","Displaying unfinished works can reveal the creative process."],
   "R13-RW-003": ["main_idea_result_with_scope_limit","Moderate shade maximized growth in the tested seedlings; other species may differ.","In a hypothetical field study, researchers planted identical seedlings in plots with different amounts of shade. Moderate shade produced the greatest growth, while both deep shade and full sun produced smaller plants. The researchers cautioned that other species might respond differently.\nWhich choice best summarizes the finding?","[\"Moderate shade benefited the tested seedlings, but the result may not apply universally.\",\"All plants require deep shade.\",\"Sunlight always reduces growth.\",\"The study compared different species.\"]","Moderate shade benefited the tested seedlings, but the result may not apply universally."],
@@ -1522,6 +1622,13 @@ def build():
                               q["answer_en"]]
                     if q["options_en"].count(q["answer_en"]) != 1 or q["key"] not in ("A", "B", "C", "D") or q["options_en"][ord(q["key"]) - ord("A")] != q["answer_en"]:
                         raise ValueError("Invalid RW answer key: " + qid)
+                if qid.startswith("CS-"):
+                    options = q.get("options_en", [])
+                    actual = [q["stem"]["en"],
+                              json.dumps(options, ensure_ascii=False, separators=(",", ":")),
+                              q.get("answer", q.get("answer_en", ""))]
+                    if options and (options.count(actual[2]) != 1 or q["key"] not in ("A", "B", "C", "D") or options[ord(q["key"]) - ord("A")] != actual[2]):
+                        raise ValueError("Invalid CS answer key: " + qid)
                 if actual != [stem, given, answer]:
                     raise ValueError("Stale micro-skill author evidence: " + qid)
                 micro_evidence[qid] = {"objective": objective, "workedKeyCheck": rationale,
@@ -1717,7 +1824,11 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
-    assert len(MICROSKILL_PILOT) == 352
+    assert len(MICROSKILL_PILOT) == 452
+    assert {qid for qid in MICROSKILL_PILOT if qid.startswith('CS-')} == {f'CS-{i:03d}' for i in range(1, 101)}
+    assert MICROSKILL_PILOT['CS-025'][0] == MICROSKILL_PILOT['CS-053'][0]
+    assert MICROSKILL_PILOT['CS-028'][0] == MICROSKILL_PILOT['CS-073'][0]
+    assert MICROSKILL_PILOT['CS-028'][0] != MICROSKILL_PILOT['CS-074'][0]
     assert {qid for qid in MICROSKILL_PILOT if qid.startswith('R13-RW-')} == {f'R13-RW-{i:03d}' for i in range(1, 121)}
     assert MICROSKILL_PILOT['R13-RW-034'][0] == MICROSKILL_PILOT['R13-RW-075'][0]
     assert MICROSKILL_PILOT['R13-RW-034'][0] != MICROSKILL_PILOT['R13-RW-035'][0]
