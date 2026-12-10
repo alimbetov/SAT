@@ -492,6 +492,710 @@ SPLIT_CANDIDATES.update({
     ("pi", "EN-B1-01"): {"D1-EN-B1-01-Q1":"english.grammar.verbs.present_perfect","D1-EN-B1-01-Q2":"english.grammar.verbs.past_simple","D1-EN-B1-01-Q3":"english.grammar.verbs.present_perfect","D1-EN-B1-01-Q4":"english.grammar.verbs.present_perfect","D1-EN-B1-01-Q5":"english.grammar.verbs.present_perfect"},
     ("pi", "EN-B2-04"): {"D1-EN-B2-04-Q1":"english.grammar.verbs.modals","D1-EN-B2-04-Q2":"english.grammar.verbs.modal_perfect","D1-EN-B2-04-Q3":"english.grammar.verbs.modal_perfect","D1-EN-B2-04-Q4":"english.grammar.verbs.modal_perfect","D1-EN-B2-04-Q5":"english.grammar.verbs.modal_perfect"},
 })
+# R2C author micro-skill pilot: explicit task objective + worked key check.
+# Evidence is bound to stem, given and key, and is not independent acceptance.
+MICROSKILL_PILOT = {
+  "R13-FM-001": [
+    "add_unlike_denominators",
+    "3/4=6/8; 6/8+1/8=7/8",
+    "3/4 + 1/8",
+    "",
+    "7/8"
+  ],
+  "R13-FM-002": [
+    "subtract_unlike_denominators",
+    "10/12−3/12=7/12",
+    "5/6 − 1/4",
+    "",
+    "7/12"
+  ],
+  "R13-FM-003": [
+    "multiply_fractions",
+    "(2×9)/(3×10)=3/5",
+    "2/3 · 9/10",
+    "",
+    "3/5"
+  ],
+  "R13-FM-004": [
+    "divide_fractions",
+    "(3/5)×(10/9)=2/3",
+    "3/5 ÷ 9/10",
+    "",
+    "2/3"
+  ],
+  "R13-FM-005": [
+    "fraction_of_quantity",
+    "24×5/8=15",
+    "5/8 of 24",
+    "",
+    "15"
+  ],
+  "R13-FM-006": [
+    "add_decimals",
+    "4.80+0.75=5.55",
+    "4.8 + 0.75",
+    "",
+    "5.55"
+  ],
+  "R13-FM-007": [
+    "multiply_decimals",
+    "24×35/1000=0.84",
+    "2.4 · 0.35",
+    "",
+    "0.84"
+  ],
+  "R13-FM-008": [
+    "divide_decimals",
+    "72/6=12",
+    "7.2 ÷ 0.6",
+    "",
+    "12"
+  ],
+  "R13-FM-009": [
+    "add_subtract_signed_integers",
+    "−7+12−9=−4",
+    "−7 + 12 − 9",
+    "",
+    "−4"
+  ],
+  "R13-FM-010": [
+    "multiply_signed_integers",
+    "−4×(−5)=20",
+    "−4(3 − 8)",
+    "",
+    "20"
+  ],
+  "R13-FM-011": [
+    "parentheses_before_multiplication",
+    "18−2×7=4",
+    "18 − 2(3 + 4)",
+    "",
+    "4"
+  ],
+  "R13-FM-012": [
+    "greatest_common_divisor",
+    "gcd(18,24)=6",
+    "Greatest common divisor of 18 and 24",
+    "",
+    "6"
+  ],
+  "R13-FM-013": [
+    "least_common_multiple",
+    "lcm(6,14)=42",
+    "Least common multiple of 6 and 14",
+    "",
+    "42"
+  ],
+  "R13-FM-014": [
+    "reduce_ratio",
+    "28:42=2:3",
+    "Simplify the ratio 28:42",
+    "",
+    "2:3"
+  ],
+  "R13-FM-015": [
+    "partition_by_ratio",
+    "45×2/5=18",
+    "45 balls are split in a 2:3 ratio. How many are in the smaller group?",
+    "",
+    "18"
+  ],
+  "R13-FM-016": [
+    "unit_price_scale",
+    "900/3×7=2100",
+    "3 notebooks cost 900 tenge. What do 7 cost at the same unit price?",
+    "",
+    "2100"
+  ],
+  "R13-FM-017": [
+    "average_speed",
+    "30/2.5=12",
+    "A cyclist travels 30 km in 2.5 hours. Average speed in km/h?",
+    "",
+    "12"
+  ],
+  "R13-FM-018": [
+    "percent_of_quantity",
+    "240×0.15=36",
+    "Find 15% of 240",
+    "",
+    "36"
+  ],
+  "R13-FM-019": [
+    "discount_final_price",
+    "8000×0.75=6000",
+    "An 8000-tenge item is discounted by 25%. New price?",
+    "",
+    "6000"
+  ],
+  "R13-FM-020": [
+    "percent_change",
+    "(650−500)/500=30%",
+    "A price rises from 500 to 650. By what percent?",
+    "",
+    "30%"
+  ],
+  "R13-FM-021": [
+    "reverse_discount",
+    "4800/0.8=6000",
+    "After a 20% discount, the price is 4800 tenge. Original price?",
+    "",
+    "6000"
+  ],
+  "R13-FM-022": [
+    "one_step_linear_equation",
+    "31−13=18",
+    "x + 13 = 31",
+    "",
+    "18"
+  ],
+  "R13-FM-023": [
+    "two_step_linear_equation",
+    "(28+7)/5=7",
+    "5x − 7 = 28",
+    "",
+    "7"
+  ],
+  "R13-FM-024": [
+    "linear_equation_parentheses",
+    "27/3−4=5",
+    "3(x + 4) = 27",
+    "",
+    "5"
+  ],
+  "R13-FM-025": [
+    "linear_equation_both_sides",
+    "3x=18",
+    "7x + 2 = 4x + 20",
+    "",
+    "6"
+  ],
+  "R13-FM-026": [
+    "combine_like_terms",
+    "(4−2)a+3+5=2a+8",
+    "Simplify 4a + 3 − 2a + 5",
+    "",
+    "2a+8"
+  ],
+  "R13-FM-027": [
+    "evaluate_signed_substitution",
+    "3×4+2=14",
+    "Evaluate 3a²−a when a=−2",
+    "",
+    "14"
+  ],
+  "R13-FM-028": [
+    "rectangle_width_from_perimeter",
+    "34/2−11=6",
+    "A rectangle has perimeter 34 cm and length 11 cm. Width?",
+    "",
+    "6 cm"
+  ],
+  "R13-FM-029": [
+    "triangle_area",
+    "12×7/2=42",
+    "A triangle has base 12 cm and perpendicular height 7 cm. Area?",
+    "",
+    "42 cm²"
+  ],
+  "R13-FM-030": [
+    "triangle_angle_sum",
+    "180−48−67=65",
+    "Two triangle angles are 48° and 67°. Find the third.",
+    "",
+    "65°"
+  ],
+  "R13-FM-031": [
+    "cube_volume",
+    "4³=64",
+    "Volume of a cube with edge 4 cm?",
+    "",
+    "64 cm³"
+  ],
+  "R13-FM-032": [
+    "composite_area_difference",
+    "8×6−2×3=42",
+    "A 2×3 cm rectangle is cut out of an 8×6 cm rectangle. Remaining area?",
+    "",
+    "42 cm²"
+  ],
+  "R13-FM-033": [
+    "coordinate_quadrant",
+    "negative x, positive y → II",
+    "In which quadrant is (−3, 4)?",
+    "",
+    "II"
+  ],
+  "R13-FM-034": [
+    "horizontal_coordinate_distance",
+    "|5−(−2)|=7",
+    "Distance between (−2, 3) and (5, 3)",
+    "",
+    "7"
+  ],
+  "R13-FM-035": [
+    "arithmetic_sequence_next",
+    "common difference 5 → 24",
+    "Find the next term of the arithmetic sequence 4, 9, 14, 19, …",
+    "",
+    "24"
+  ],
+  "R13-FM-036": [
+    "linear_function_table",
+    "2×0+3=3; 2×1+3=5; 2×2+3=7",
+    "Find y for x=0, 1, 2 given y=2x+3. Enter three values in order, separated by commas.",
+    "",
+    "3,5,7"
+  ],
+  "R13-FM-037": [
+    "arithmetic_mean",
+    "40/5=8",
+    "Mean of 4, 7, 7, 10, 12",
+    "",
+    "8"
+  ],
+  "R13-FM-038": [
+    "median_even_count",
+    "(5+9)/2=7",
+    "Median of 3, 9, 5, 12",
+    "",
+    "7"
+  ],
+  "R13-FM-039": [
+    "simple_probability",
+    "3/(3+7)=3/10",
+    "A bag contains 3 blue and 7 red balls. Probability of drawing a blue ball uniformly at random?",
+    "",
+    "3/10"
+  ],
+  "R13-FM-040": [
+    "evaluate_roots_and_powers",
+    "9+8=17",
+    "√81 + 2³",
+    "",
+    "17"
+  ],
+  "R13-SM-001": [
+    "linear_equation_parentheses_both_sides",
+    "10x−15=3x+27 → x=6",
+    "Solve the equation.",
+    "5(2x−3)=3(x+9)",
+    "6"
+  ],
+  "R13-SM-002": [
+    "linear_equation_fractional_coefficients",
+    "2(x−2)+3(x+1)=54 → 5x=55",
+    "Solve the equation.",
+    "(x−2)/3+(x+1)/2=9",
+    "11"
+  ],
+  "R13-SM-003": [
+    "linear_equation_parentheses_both_sides",
+    "10−6x=4x → x=1",
+    "Solve the equation.",
+    "7−3(2x−1)=4x",
+    "1"
+  ],
+  "R13-SM-004": [
+    "linear_equation_decimal_coefficients",
+    "4.2=0.3x → x=14",
+    "Solve the equation.",
+    "0.4x+1.2=0.7x−3",
+    "14"
+  ],
+  "R13-SM-005": [
+    "linear_equation_fractional_coefficients",
+    "3x+5=2x−2 → x=−7",
+    "Solve the equation.",
+    "(3x+5)/4=(x−1)/2",
+    "-7"
+  ],
+  "R13-SM-006": [
+    "slope_from_two_points",
+    "(−5−7)/(4−(−2))=−2",
+    "Find the slope through the two points.",
+    "(−2,7), (4,−5)",
+    "-2"
+  ],
+  "R13-SM-007": [
+    "slope_from_two_points",
+    "(5−(−4))/(9−3)=3/2",
+    "Find the slope through the two points.",
+    "(3,−4), (9,5)",
+    "3/2"
+  ],
+  "R13-SM-008": [
+    "intercept_from_point_and_slope",
+    "b=−2−12=−14",
+    "The line passes through the stated point. Find b.",
+    "y=3x+b; (4,−2)",
+    "-14"
+  ],
+  "R13-SM-009": [
+    "intercept_from_point_and_slope",
+    "b=8−6=2",
+    "The line passes through the stated point. Find b.",
+    "y=−2x+b; (−3,8)",
+    "2"
+  ],
+  "R13-SM-010": [
+    "parallel_line_slope",
+    "y=−2x/5+2",
+    "Find the slope of a parallel line.",
+    "2x+5y=10",
+    "-2/5"
+  ],
+  "R13-SM-011": [
+    "perpendicular_line_slope",
+    "−1/(−4)=1/4",
+    "Find the slope of a perpendicular line.",
+    "y=−4x+9",
+    "1/4"
+  ],
+  "R13-SM-012": [
+    "system_elimination",
+    "3x=15",
+    "Find x in the system.",
+    "2x+y=13; x−y=2",
+    "5"
+  ],
+  "R13-SM-013": [
+    "system_elimination",
+    "2x=8; y=2",
+    "Find y in the system.",
+    "3x+2y=16; x+2y=8",
+    "2"
+  ],
+  "R13-SM-014": [
+    "system_inconsistent_parameter",
+    "second left side=2×first when k=6; 20≠18",
+    "For what k does the system have no solution?",
+    "2x+3y=9; 4x+ky=20",
+    "6"
+  ],
+  "R13-SM-015": [
+    "linear_inequality_negative_divisor",
+    "−3x>12 → x<−4",
+    "Solve the inequality.",
+    "−3x+7>19",
+    "x<−4"
+  ],
+  "R13-SM-016": [
+    "compound_inequality_integer_count",
+    "1≤x<5 → four integers",
+    "How many integers x satisfy the inequality?",
+    "2≤3x−1<14",
+    "4"
+  ],
+  "R13-SM-017": [
+    "linear_inequality_integer_maximum",
+    "n≤95/12; greatest integer 7",
+    "Find the greatest nonnegative integer n.",
+    "45+12n≤140",
+    "7"
+  ],
+  "R13-SM-018": [
+    "linear_intersection_common_output",
+    "3x=15; f(5)=7",
+    "Find the common output at intersection.",
+    "f(x)=2x−3; g(x)=−x+12",
+    "7"
+  ],
+  "R13-SM-019": [
+    "linear_coefficient_from_point",
+    "4a=−12",
+    "Find a.",
+    "f(x)=ax+5; f(4)=−7",
+    "-3"
+  ],
+  "R13-SM-020": [
+    "intercept_from_two_points",
+    "slope 3; f(0)=9−6",
+    "For linear f, find f(0).",
+    "f(2)=9; f(7)=24",
+    "3"
+  ],
+  "R13-SM-021": [
+    "identity_parameter",
+    "−4a=12",
+    "For what a does the equation have infinitely many solutions?",
+    "4(x−a)=4x+12",
+    "-3"
+  ],
+  "R13-SM-022": [
+    "quadratic_factor_roots",
+    "(x−3)(x−4)=0; larger 4",
+    "Find the larger root.",
+    "x²−7x+12=0",
+    "4"
+  ],
+  "R13-SM-023": [
+    "discriminant_parameter_no_real_roots",
+    "36−4k<0 → k>9",
+    "What condition on k gives no real roots?",
+    "x²+6x+k=0",
+    "k>9"
+  ],
+  "R13-SM-024": [
+    "quadratic_extremum_vertex_form",
+    "squared term ≥0; min −8",
+    "Find the minimum.",
+    "y=2(x−3)²−8",
+    "-8"
+  ],
+  "R13-SM-025": [
+    "quadratic_extremum_standard_form",
+    "x=5; y=−25+50−16=9",
+    "Find the maximum.",
+    "y=−x²+10x−16",
+    "9"
+  ],
+  "R13-SM-026": [
+    "quadratic_factor_roots_nonnegative",
+    "−5(t−5)(t+1)=0; t≥0 gives 5",
+    "Find the nonnegative root.",
+    "−5t²+20t+25=0",
+    "5"
+  ],
+  "R13-SM-027": [
+    "expand_binomials_coefficient",
+    "x²−2x−24; coefficient −2",
+    "Find the coefficient of x.",
+    "(x+4)(x−6)",
+    "-2"
+  ],
+  "R13-SM-028": [
+    "polynomial_factor_parameter",
+    "8−8+2a−6=0 → a=3",
+    "Find a.",
+    "P(x)=x³−2x²+ax−6; P(2)=0",
+    "3"
+  ],
+  "R13-SM-029": [
+    "cancel_rational_factor_domain",
+    "(x−4)(x+4)/(x−4), x≠4",
+    "Simplify the expression.",
+    "(x²−16)/(x−4), x≠4",
+    "x+4"
+  ],
+  "R13-SM-030": [
+    "exponent_laws_quotient",
+    "4x⁶y⁴/(4xy)=x⁵y³",
+    "Simplify the expression.",
+    "(2x³y²)²/(4xy), xy≠0",
+    "x^5y^3"
+  ],
+  "R13-SM-031": [
+    "exponential_growth_rate_from_base",
+    "1.15−1=0.15",
+    "Find the percent growth per unit of t.",
+    "200·1.15^t",
+    "15%"
+  ],
+  "R13-SM-032": [
+    "exponential_equation_common_base",
+    "(1/2)^(t/3)=1/8 → t/3=3",
+    "Find t.",
+    "800·(1/2)^(t/3)=100",
+    "9"
+  ],
+  "R13-SM-033": [
+    "exponential_base_from_values",
+    "a=6; b²=9; b>0",
+    "Find b.",
+    "f(x)=ab^x; f(0)=6; f(2)=54; b>0",
+    "3"
+  ],
+  "R13-SM-034": [
+    "rational_equation_domain",
+    "6=x−1",
+    "Solve the equation.",
+    "3/(x−1)=1/2",
+    "7"
+  ],
+  "R13-SM-035": [
+    "rational_equation_domain",
+    "x+2=2x−6 → x=8≠3",
+    "Solve the equation.",
+    "(x+2)/(x−3)=2",
+    "8"
+  ],
+  "R13-SM-036": [
+    "radical_equation_single_square",
+    "2x+1=49",
+    "Find the real solution.",
+    "√(2x+1)=7",
+    "24"
+  ],
+  "R13-SM-037": [
+    "radical_equation_extraneous_check",
+    "x²−x−6=0; x≥0 → 3",
+    "Find the real solution.",
+    "√(x+6)=x",
+    "3"
+  ],
+  "R13-SM-038": [
+    "absolute_value_equation_two_branches",
+    "2x−5=±9 → −2,7",
+    "Find the smaller root.",
+    "|2x−5|=9",
+    "-2"
+  ],
+  "R13-SM-039": [
+    "absolute_value_inequality_integer_count",
+    "1≤x≤7 → 7 integers",
+    "How many integers x satisfy the inequality?",
+    "|x−4|≤3",
+    "7"
+  ],
+  "R13-SM-040": [
+    "line_parabola_intersection_root_sum",
+    "x²−3x−4=0; roots sum 3",
+    "Find the sum of x-coordinates of solutions.",
+    "y=x²; y=3x+4",
+    "3"
+  ],
+  "R13-SM-041": [
+    "line_parabola_tangency_count",
+    "x²−6x+9=0 → one intersection",
+    "How many intersection points do the graphs have?",
+    "y=x²+2; y=6x−7",
+    "1"
+  ],
+  "R13-SM-042": [
+    "quadratic_parameter_given_root",
+    "49−7(a+2)+2a=0 → a=7",
+    "Find a given the stated root.",
+    "x²−(a+2)x+2a=0; x=7",
+    "7"
+  ],
+  "R13-SM-043": [
+    "average_speed_unit_conversion",
+    "3.6/(12/60)=18",
+    "A traveler covers 3.6 km in 12 minutes. Find average speed in km/h.",
+    "3.6 km / 12 min",
+    "18"
+  ],
+  "R13-SM-044": [
+    "successive_percent_change",
+    "(100−96)/100=4%",
+    "A price changes from 100 to 120 to 96. By what percent is the final price below the original?",
+    "100 → 120 → 96",
+    "4%"
+  ],
+  "R13-SM-045": [
+    "missing_value_from_mean",
+    "5×18−67=23",
+    "Five numbers have mean 18; four sum to 67. Find the fifth.",
+    "mean=18; n=5; sum of first 4=67",
+    "23"
+  ],
+  "R13-SM-046": [
+    "range_translation_invariance",
+    "(max+5)−(min+5)=max−min",
+    "Five is added to each value. By how much does the range change?",
+    "2,4,6,8,10 → 7,9,11,13,15",
+    "0"
+  ],
+  "R13-SM-047": [
+    "residual_observed_minus_predicted",
+    "25−(18+4)=3",
+    "Find the residual: observed minus predicted.",
+    "ŷ=1.8x+4; x=10; y=25",
+    "3"
+  ],
+  "R13-SM-048": [
+    "conditional_probability",
+    "(9/60)/(24/60)=3/8",
+    "Find conditional probability P(B|A).",
+    "P(A)=24/60; P(A∩B)=9/60",
+    "3/8"
+  ],
+  "R13-SM-049": [
+    "sample_proportion_extrapolation",
+    "1200×70/200=420",
+    "In a random sample 70 of 200 support a proposal. Estimate supporters in a population of 1200.",
+    "70/200; N=1200",
+    "420"
+  ],
+  "R13-SM-050": [
+    "margin_of_error_endpoint",
+    "48+3=51%",
+    "Estimate 48% with margin ±3 percentage points. Find the upper endpoint.",
+    "48% ± 3 percentage points",
+    "51%"
+  ],
+  "R13-SM-051": [
+    "weighted_mean",
+    "(12×15+8×25)/20=19",
+    "Two groups have 12 values with mean 15 and 8 values with mean 25. Find the combined mean.",
+    "n₁=12, mean₁=15; n₂=8, mean₂=25",
+    "19"
+  ],
+  "R13-SM-052": [
+    "triangle_angles_ratio",
+    "180×4/9=80",
+    "Triangle angles are in ratio 2:3:4. Find the largest.",
+    "2:3:4",
+    "80°"
+  ],
+  "R13-SM-053": [
+    "side_ratio_from_area_ratio",
+    "√16:√81=4:9",
+    "Similar figures have area ratio 16:81. Find the corresponding side ratio.",
+    "area ratio 16:81",
+    "4:9"
+  ],
+  "R13-SM-054": [
+    "pythagorean_missing_leg",
+    "√(289−64)=15",
+    "A right triangle has hypotenuse 17 and leg 8. Find the other leg.",
+    "c=17; a=8",
+    "15"
+  ],
+  "R13-SM-055": [
+    "sine_ratio",
+    "opposite/hypotenuse=5/13",
+    "In a right triangle, the leg opposite θ is 5 and the hypotenuse is 13. Find sin θ.",
+    "opposite=5; hypotenuse=13",
+    "5/13"
+  ],
+  "R13-SM-056": [
+    "sector_area_degrees",
+    "120/360×36π=12π",
+    "Find sector area with radius 6 and central angle 120°.",
+    "r=6; θ=120°",
+    "12π"
+  ],
+  "R13-SM-057": [
+    "circle_radius_from_equation",
+    "√49=7",
+    "Find the circle radius.",
+    "(x−3)²+(y+2)²=49",
+    "7"
+  ],
+  "R13-SM-058": [
+    "cylinder_volume",
+    "π×9×10=90π",
+    "Find volume of a cylinder with radius 3 and height 10.",
+    "r=3; h=10",
+    "90π"
+  ],
+  "R13-SM-059": [
+    "volume_scale_factor",
+    "1.5³=27/8",
+    "A cube edge is multiplied by 1.5. Find the ratio of new volume to original volume.",
+    "edge factor=1.5",
+    "27/8"
+  ],
+  "R13-SM-060": [
+    "degrees_to_radians",
+    "150π/180=5π/6",
+    "Convert the angle from degrees to radians.",
+    "150°",
+    "5π/6"
+  ]
+}
 METRICS = ("extra", "hints", "mnemonic", "recall", "transfer")
 
 
@@ -536,6 +1240,7 @@ def build():
                        SOURCE.read_text(encoding="utf-8"))
     question_index = defaultdict(list)
     question_metrics = {}
+    micro_evidence = {}
     source_digests = {}
     seen = set()
     for bank, _, filename, expected in banks:
@@ -552,6 +1257,14 @@ def build():
             seen.add(qid)
             skill = q.get("skill", "").strip() or "other"
             question_index[(bank, skill)].append(qid)
+            if qid in MICROSKILL_PILOT:
+                objective, rationale, stem, given, answer = MICROSKILL_PILOT[qid]
+                actual = [q.get("stem_en") or (q.get("stem") or {}).get("en", ""),
+                          q.get("given") or "", q.get("answer", q.get("answer_en", ""))]
+                if actual != [stem, given, answer]:
+                    raise ValueError("Stale micro-skill author evidence: " + qid)
+                micro_evidence[qid] = {"objective": objective, "workedKeyCheck": rationale,
+                                       "status": "AUTHOR_REVIEWED_PENDING_INDEPENDENT"}
             p = q.get("pedagogy") or {}
             h = p.get("progressive_hints") or []
             t = p.get("transfer") or {}
@@ -567,6 +1280,7 @@ def build():
     groups = []
     parents = defaultdict(list)
     topic_rows = defaultdict(list)
+    micro_rows = defaultdict(list)
     unmapped_questions = []
     gaps = []
     for row in rows:
@@ -601,6 +1315,12 @@ def build():
                 if gid not in parents[candidate]:
                     parents[candidate].append(gid)
                 topic_rows[candidate].append((bank, qid))
+                if qid in micro_evidence:
+                    review = micro_evidence[qid]
+                    micro_id = candidate + "." + review["objective"]
+                    review.update({"microSkillId": micro_id, "topicId": candidate,
+                                   "questionId": qid, "rawGroupId": gid})
+                    micro_rows[micro_id].append(qid)
         missing = {k: v["missing"] for k, v in entry["coverage"].items() if v["missing"]}
         # A small raw group is a review signal, not a proven under-covered skill.
         if count <= 2 or missing or (not parent and not split):
@@ -645,6 +1365,18 @@ def build():
     for metric in METRICS:
         if sum(t["coverage"][metric]["present"] for t in topic_coverage) != inventory["totals"].get(metric, 0):
             raise ValueError("Topic coverage reconciliation failed: " + metric)
+    if set(micro_evidence) != set(MICROSKILL_PILOT):
+        raise ValueError("Micro-skill pilot inventory mismatch")
+    micro_coverage = []
+    for micro_id, ids in sorted(micro_rows.items()):
+        metrics = Counter()
+        for qid in ids:
+            metrics.update(question_metrics[qid])
+        micro_coverage.append({"microSkillId": micro_id, "items": len(ids),
+            "questionIds": sorted(ids),
+            "coverage": {metric: {"present": metrics[metric], "missing": len(ids) - metrics[metric]}
+                         for metric in METRICS},
+            "qualification": "AUTHOR_PILOT_ONLY"})
     return {
         "schemaVersion": "skill-taxonomy-candidate-v1",
         "status": "STRUCTURAL_ONLY_SEMANTIC_REVIEW_REQUIRED",
@@ -659,12 +1391,17 @@ def build():
                     "explicitSplitGroups": sum(g["splitRequired"] for g in groups),
                     "explicitSplitQuestions": sum(len(g["questionTopicCandidates"]) for g in groups),
                     "semanticAcceptedGroups": 0,
+                    "microSkillAuthorReviewedQuestions": len(micro_evidence),
+                    "microSkillAuthorReviewedRawGroups": sum(all(qid in micro_evidence for qid in g["questionIds"]) for g in groups),
+                    "microSkillCandidates": len(micro_coverage),
                     "smallRawGroups": sum(g["items"] <= 2 for g in groups),
                     "galaxyNodes": inventory["galaxy_nodes"],
                     "structuralTotals": inventory["totals"]},
         "candidateTopics": [{"topicId": topic, "rawGroupIds": sorted(members)}
                             for topic, members in sorted(parents.items())],
         "topicCoverage": topic_coverage,
+        "microSkillAuthorEvidence": [micro_evidence[qid] for qid in sorted(micro_evidence)],
+        "microSkillCoveragePilot": micro_coverage,
         "rawGroups": groups,
         "reviewQueue": sorted(gaps, key=lambda g: (g["items"], g["rawGroupId"])),
         # Structural gaps are not a substitute for the complete semantic review backlog.
@@ -691,6 +1428,9 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
+    assert len(MICROSKILL_PILOT) == 100
+    assert MICROSKILL_PILOT['R13-FM-001'][0] != MICROSKILL_PILOT['R13-FM-002'][0]
+    assert MICROSKILL_PILOT['R13-SM-016'][0] != MICROSKILL_PILOT['R13-SM-039'][0]
     assert len(CS_TOPICS) == 97
     assert topic_candidate("cs", "sql_left_join_unmatched") == "cs.databases.joins"
     assert topic_candidate("cs", "logic_demorgan_count") == "cs.logic.boolean"
