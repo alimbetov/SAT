@@ -73,3 +73,7 @@ All nominal 849 historical questions are now wired into the simulator as candida
 ## CS R4.1
 
 Computer Science expanded from 24 to 36 items (18 per suggested grade 6/9); 12 new items carry EXTRA lessons in KK/RU/EN. Total connected inventory: 1085 = 849 historical + 200 R13 + 36 CS. The original 1073 inventory was fully imported before this expansion. Counts denote candidate items, not independently qualified or semantically deduplicated items.
+
+## R8.1–R8.2 — EXTRA quality engineering
+
+14 connected candidate banks, 1,149 IDs; 100 school informatics items (50 per suggested grade 6/9), all with KK/RU/EN EXTRA. R8.1 closed CS-005–CS-024; R8.2 adds CS-061–CS-100 with 32 numeric tasks and 8 MCQs. All 1,109 prior question IDs are retained; total structured EXTRA = 153. The validator checks 64 fixed numeric main/transfer references for the new items; actual CI and independent linguistic/pedagogical review are separate. CS is school enrichment, not official SAT coverage.

@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums. R4.4B: two new trilingual EXTRA candidates, average with blanks and stack trace. R6.10A: first four original CS items migrated to EXTRA, including bit/byte and binary conversion. Existing IDs and answers retained. R4.5A: two new EXTRA candidate lessons, spreadsheet range and queue FIFO with trace.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums. R4.4B: two new trilingual EXTRA candidates, average with blanks and stack trace. R6.10A: first four original CS items migrated to EXTRA, including bit/byte and binary conversion. Existing IDs and answers retained. R4.5A: two new EXTRA candidate lessons, spreadsheet range and queue FIFO with trace. R8.1: CS-005–CS-024 migrated to EXTRA; R8.2 adds CS-061–CS-100 (20 per suggested grade), 32 constructed-response and 8 multiple-choice lessons, independent review pending.",
   "questions": [
     {
       "id": "CS-001",
@@ -6060,6 +6060,3846 @@
               "7"
             ]
           ]
+        }
+      }
+    },
+    {
+      "id": "CS-061",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "byte_bit_reverse",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Файл содержит 96 бит. Сколько это байтов?",
+        "kk": "Файл 96 биттен тұрады. Бұл неше байт?",
+        "en": "A file contains 96 bits. How many bytes is that?"
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Байт — группа из восьми бит. При переводе битов в байты делим на 8.",
+        "kk": "Байт — сегіз биттен тұратын топ. Битті байтқа айналдырғанда 8-ге бөлеміз.",
+        "en": "A byte groups eight bits. Divide a bit count by 8 to get bytes."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Байт — группа из восьми бит. При переводе битов в байты делим на 8.",
+          "kk": "Байт — сегіз биттен тұратын топ. Битті байтқа айналдырғанда 8-ге бөлеміз.",
+          "en": "A byte groups eight bits. Divide a bit count by 8 to get bytes."
+        },
+        "hint": {
+          "ru": "Сколько полных групп по 8 помещается в 96?",
+          "kk": "96 ішінде 8-ден неше толық топ бар?",
+          "en": "How many full groups of eight fit in 96?"
+        },
+        "steps": [
+          {
+            "ru": "1 B = 8 bit",
+            "kk": "1 B = 8 bit",
+            "en": "1 B = 8 bit"
+          },
+          {
+            "ru": "96 bit ÷ 8",
+            "kk": "96 bit ÷ 8",
+            "en": "96 bit ÷ 8"
+          },
+          {
+            "ru": "96 ÷ 8 = 12",
+            "kk": "96 ÷ 8 = 12",
+            "en": "96 ÷ 8 = 12"
+          }
+        ],
+        "check": {
+          "ru": "12 × 8 = 96",
+          "kk": "12 × 8 = 96",
+          "en": "12 × 8 = 96"
+        },
+        "trap": {
+          "ru": "Не умножай: байтов должно быть меньше, чем битов.",
+          "kk": "Көбейтпе: байт саны бит санынан аз болуы тиіс.",
+          "en": "Do not multiply: the byte count must be smaller than the bit count."
+        },
+        "alternative": {
+          "ru": "Разбей 96 на 80+16: 10+2 байта.",
+          "kk": "96-ны 80+16 деп бөл: 10+2 байт.",
+          "en": "Split 96 into 80+16: 10+2 bytes."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько байтов в 136 битах?",
+            "kk": "136 битте неше байт бар?",
+            "en": "How many bytes are in 136 bits?"
+          },
+          "answer": "17",
+          "solution": {
+            "ru": "136 ÷ 8 = 17",
+            "kk": "136 ÷ 8 = 17",
+            "en": "136 ÷ 8 = 17"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-062",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "binary_place_value_zero",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Каково десятичное значение двоичного числа 10101₂?",
+        "kk": "10101₂ екілік санының ондық мәні қандай?",
+        "en": "What is the decimal value of binary 10101₂?"
+      },
+      "answer": "21",
+      "explanation": {
+        "ru": "В двоичной записи вес каждой позиции — степень двойки; нули ничего не добавляют.",
+        "kk": "Екілік жазуда әр разрядтың салмағы — екінің дәрежесі; нөлдер қосындыға үлес қоспайды.",
+        "en": "Binary place weights are powers of two; zero digits contribute nothing."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В двоичной записи вес каждой позиции — степень двойки; нули ничего не добавляют.",
+          "kk": "Екілік жазуда әр разрядтың салмағы — екінің дәрежесі; нөлдер қосындыға үлес қоспайды.",
+          "en": "Binary place weights are powers of two; zero digits contribute nothing."
+        },
+        "hint": {
+          "ru": "Подпиши веса справа налево: 1,2,4,8,16.",
+          "kk": "Салмақтарды оңнан солға жаз: 1,2,4,8,16.",
+          "en": "Label weights right to left: 1,2,4,8,16."
+        },
+        "steps": [
+          {
+            "ru": "10101₂ → 16,0,4,0,1",
+            "kk": "10101₂ → 16,0,4,0,1",
+            "en": "10101₂ → 16,0,4,0,1"
+          },
+          {
+            "ru": "16 + 4 = 20",
+            "kk": "16 + 4 = 20",
+            "en": "16 + 4 = 20"
+          },
+          {
+            "ru": "20 + 1 = 21",
+            "kk": "20 + 1 = 21",
+            "en": "20 + 1 = 21"
+          }
+        ],
+        "check": {
+          "ru": "21 = 16 + 4 + 1",
+          "kk": "21 = 16 + 4 + 1",
+          "en": "21 = 16 + 4 + 1"
+        },
+        "trap": {
+          "ru": "Не считай 10101 десятичным числом и не складывай просто единицы.",
+          "kk": "10101-ді ондық сан деп оқыма және бірліктерді ғана қоспа.",
+          "en": "Do not read 10101 as decimal or simply count ones."
+        },
+        "alternative": {
+          "ru": "Удваивай накопитель и добавляй цифру: 1→2→5→10→21.",
+          "kk": "Жинақтауышты екі еселеп, цифрды қос: 1→2→5→10→21.",
+          "en": "Double the accumulator and add each digit: 1→2→5→10→21."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди десятичное значение 11001₂.",
+            "kk": "11001₂ санының ондық мәнін тап.",
+            "en": "Find the decimal value of 11001₂."
+          },
+          "answer": "25",
+          "solution": {
+            "ru": "16 + 8 + 1 = 25",
+            "kk": "16 + 8 + 1 = 25",
+            "en": "16 + 8 + 1 = 25"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Трассировка",
+            "kk": "Қадамдық орындалу",
+            "en": "Execution trace"
+          },
+          "columns": [
+            {
+              "ru": "bit",
+              "kk": "bit",
+              "en": "bit"
+            },
+            {
+              "ru": "weight",
+              "kk": "weight",
+              "en": "weight"
+            },
+            {
+              "ru": "contribution",
+              "kk": "contribution",
+              "en": "contribution"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "16",
+              "16"
+            ],
+            [
+              "0",
+              "8",
+              "0"
+            ],
+            [
+              "1",
+              "4",
+              "4"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "1",
+              "1",
+              "1"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-063",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "decimal_storage_units",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Накопитель вмещает 3 MB. По условию 1 MB = 1000 KB. Сколько KB помещается?",
+        "kk": "Жинақтауыш 3 MB сыйдырады. Шарт бойынша 1 MB = 1000 KB. Неше KB сыяды?",
+        "en": "A drive holds 3 MB. Given 1 MB = 1000 KB, how many KB fit?"
+      },
+      "answer": "3000",
+      "explanation": {
+        "ru": "В этой задаче используется десятичное соотношение единиц, явно заданное в условии.",
+        "kk": "Бұл есепте шартта көрсетілген ондық өлшем қатынасы қолданылады.",
+        "en": "This task uses the explicitly stated decimal unit relation."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В этой задаче используется десятичное соотношение единиц, явно заданное в условии.",
+          "kk": "Бұл есепте шартта көрсетілген ондық өлшем қатынасы қолданылады.",
+          "en": "This task uses the explicitly stated decimal unit relation."
+        },
+        "hint": {
+          "ru": "Умножь количество MB на заданное число KB в одном MB.",
+          "kk": "MB санын бір MB-дегі берілген KB санына көбейт.",
+          "en": "Multiply MB by the given number of KB per MB."
+        },
+        "steps": [
+          {
+            "ru": "1 MB = 1000 KB",
+            "kk": "1 MB = 1000 KB",
+            "en": "1 MB = 1000 KB"
+          },
+          {
+            "ru": "3 MB = 3 × 1000 KB",
+            "kk": "3 MB = 3 × 1000 KB",
+            "en": "3 MB = 3 × 1000 KB"
+          },
+          {
+            "ru": "3 × 1000 = 3000",
+            "kk": "3 × 1000 = 3000",
+            "en": "3 × 1000 = 3000"
+          }
+        ],
+        "check": {
+          "ru": "3000 ÷ 1000 = 3",
+          "kk": "3000 ÷ 1000 = 3",
+          "en": "3000 ÷ 1000 = 3"
+        },
+        "trap": {
+          "ru": "Не подставляй 1024 вместо явно заданного 1000.",
+          "kk": "Шартта берілген 1000 орнына 1024 қолданба.",
+          "en": "Do not replace the specified 1000 with 1024."
+        },
+        "alternative": {
+          "ru": "1000+1000+1000=3000.",
+          "kk": "1000+1000+1000=3000.",
+          "en": "1000+1000+1000=3000."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "При том же соглашении сколько KB в 7 MB?",
+            "kk": "Сол келісім бойынша 7 MB-де неше KB?",
+            "en": "Using the same convention, how many KB are in 7 MB?"
+          },
+          "answer": "7000",
+          "solution": {
+            "ru": "7 × 1000 = 7000",
+            "kk": "7 × 1000 = 7000",
+            "en": "7 × 1000 = 7000"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-064",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "packed_bitmap_rows",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Чёрно-белое изображение 16×9 пикселей хранится по 1 биту на пиксель, без заголовков и дополнения строк. Сколько байтов нужно?",
+        "kk": "16×9 пиксельдік ақ-қара кескін әр пиксельге 1 битпен, тақырыпсыз және жолдарды толықтырмай сақталады. Неше байт керек?",
+        "en": "A 16×9 monochrome image uses 1 bit per pixel, without headers or row padding. How many bytes are needed?"
+      },
+      "answer": "18",
+      "explanation": {
+        "ru": "Объём пикселей равен площади в пикселях, умноженной на число битов на пиксель.",
+        "kk": "Пиксель деректерінің көлемі — пиксель санының әр пиксельге келетін бит санына көбейтіндісі.",
+        "en": "Pixel storage is pixel count times bits per pixel."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём пикселей равен площади в пикселях, умноженной на число битов на пиксель.",
+          "kk": "Пиксель деректерінің көлемі — пиксель санының әр пиксельге келетін бит санына көбейтіндісі.",
+          "en": "Pixel storage is pixel count times bits per pixel."
+        },
+        "hint": {
+          "ru": "Сначала посчитай пиксели, затем переведи биты в байты.",
+          "kk": "Алдымен пиксельдерді сана, кейін биттерді байтқа айналдыр.",
+          "en": "Count pixels first, then convert bits to bytes."
+        },
+        "steps": [
+          {
+            "ru": "16 × 9 = 144 pixels",
+            "kk": "16 × 9 = 144 pixels",
+            "en": "16 × 9 = 144 pixels"
+          },
+          {
+            "ru": "144 × 1 = 144 bit",
+            "kk": "144 × 1 = 144 bit",
+            "en": "144 × 1 = 144 bit"
+          },
+          {
+            "ru": "144 ÷ 8 = 18 B",
+            "kk": "144 ÷ 8 = 18 B",
+            "en": "144 ÷ 8 = 18 B"
+          }
+        ],
+        "check": {
+          "ru": "18 × 8 = 144 = 16 × 9",
+          "kk": "18 × 8 = 144 = 16 × 9",
+          "en": "18 × 8 = 144 = 16 × 9"
+        },
+        "trap": {
+          "ru": "Не складывай ширину и высоту и не путай биты с байтами.",
+          "kk": "Ені мен биіктігін қоспа және бит пен байтты шатастырма.",
+          "en": "Do not add width and height or confuse bits with bytes."
+        },
+        "alternative": {
+          "ru": "В одной строке 16/8=2 байта; девять строк дают 18.",
+          "kk": "Бір жолда 16/8=2 байт; тоғыз жол 18 байт береді.",
+          "en": "Each row uses 16/8=2 bytes; nine rows use 18."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько байтов займёт 24×5 при тех же условиях?",
+            "kk": "Сол шартпен 24×5 кескін неше байт алады?",
+            "en": "How many bytes does 24×5 use under the same conditions?"
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "24 × 5 ÷ 8 = 15",
+            "kk": "24 × 5 ÷ 8 = 15",
+            "en": "24 × 5 ÷ 8 = 15"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-065",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "python_precedence",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет print(18 - 3 * 4 + 2)?",
+        "kk": "print(18 - 3 * 4 + 2) не шығарады?",
+        "en": "What does print(18 - 3 * 4 + 2) print?"
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Умножение выполняется раньше сложения и вычитания; операции одного уровня идут слева направо.",
+        "kk": "Көбейту қосу мен азайтудан бұрын орындалады; бір деңгейдегі амалдар солдан оңға жүреді.",
+        "en": "Multiplication precedes addition and subtraction; same-level operations associate left to right."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение выполняется раньше сложения и вычитания; операции одного уровня идут слева направо.",
+          "kk": "Көбейту қосу мен азайтудан бұрын орындалады; бір деңгейдегі амалдар солдан оңға жүреді.",
+          "en": "Multiplication precedes addition and subtraction; same-level operations associate left to right."
+        },
+        "hint": {
+          "ru": "Найди произведение до вычитания.",
+          "kk": "Азайтудан бұрын көбейтіндіні тап.",
+          "en": "Find the product before subtracting."
+        },
+        "steps": [
+          {
+            "ru": "3 * 4 = 12",
+            "kk": "3 * 4 = 12",
+            "en": "3 * 4 = 12"
+          },
+          {
+            "ru": "18 - 12 = 6",
+            "kk": "18 - 12 = 6",
+            "en": "18 - 12 = 6"
+          },
+          {
+            "ru": "6 + 2 = 8",
+            "kk": "6 + 2 = 8",
+            "en": "6 + 2 = 8"
+          }
+        ],
+        "check": {
+          "ru": "18 - (3*4) + 2 = 8",
+          "kk": "18 - (3*4) + 2 = 8",
+          "en": "18 - (3*4) + 2 = 8"
+        },
+        "trap": {
+          "ru": "Не вычисляй (18−3)×4.",
+          "kk": "(18−3)×4 деп есептеме.",
+          "en": "Do not evaluate (18−3)×4."
+        },
+        "alternative": {
+          "ru": "Поставь мысленные скобки вокруг произведения.",
+          "kk": "Көбейтіндіні ойша жақшаға ал.",
+          "en": "Mentally parenthesize the product."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что выведет print(25 - 4 * 5 + 3)?",
+            "kk": "print(25 - 4 * 5 + 3) не шығарады?",
+            "en": "What does print(25 - 4 * 5 + 3) print?"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "25 - 20 + 3 = 8",
+            "kk": "25 - 20 + 3 = 8",
+            "en": "25 - 20 + 3 = 8"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-066",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "python_reassignment",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Чему равен b после кода?\na=3\nb=a+4\na=10",
+        "kk": "Кодтан кейін b неге тең?\na=3\nb=a+4\na=10",
+        "en": "What is b after this code?\na=3\nb=a+4\na=10"
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Присваивание результата целочисленного выражения не создаёт формулу, автоматически обновляемую при изменении другой переменной.",
+        "kk": "Бүтін сан өрнегінің нәтижесін меншіктеу басқа айнымалы өзгергенде автоматты жаңаратын формула құрмайды.",
+        "en": "Assigning an integer expression stores its result, not a formula that updates with another variable."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Присваивание результата целочисленного выражения не создаёт формулу, автоматически обновляемую при изменении другой переменной.",
+          "kk": "Бүтін сан өрнегінің нәтижесін меншіктеу басқа айнымалы өзгергенде автоматты жаңаратын формула құрмайды.",
+          "en": "Assigning an integer expression stores its result, not a formula that updates with another variable."
+        },
+        "hint": {
+          "ru": "Сохрани значение b именно в момент второй строки.",
+          "kk": "b мәнін дәл екінші жолда сақта.",
+          "en": "Record b at the second line."
+        },
+        "steps": [
+          {
+            "ru": "a=3",
+            "kk": "a=3",
+            "en": "a=3"
+          },
+          {
+            "ru": "b=3+4=7",
+            "kk": "b=3+4=7",
+            "en": "b=3+4=7"
+          },
+          {
+            "ru": "a=10; b=7",
+            "kk": "a=10; b=7",
+            "en": "a=10; b=7"
+          }
+        ],
+        "check": {
+          "ru": "Последняя строка меняет только a.",
+          "kk": "Соңғы жол тек a-ны өзгертеді.",
+          "en": "The final line changes only a."
+        },
+        "trap": {
+          "ru": "Не пересчитывай b как 10+4: новой команды для b нет.",
+          "kk": "b-ні 10+4 деп қайта есептеме: b үшін жаңа команда жоқ.",
+          "en": "Do not recompute b as 10+4; there is no new assignment to b."
+        },
+        "alternative": {
+          "ru": "Веди две отдельные колонки a и b.",
+          "kk": "a және b үшін екі бөлек баған жүргіз.",
+          "en": "Keep separate columns for a and b."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После a=5; b=a*2; a=1 чему равен b?",
+            "kk": "a=5; b=a*2; a=1 соңында b неге тең?",
+            "en": "After a=5; b=a*2; a=1, what is b?"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "b=5*2=10; a=1",
+            "kk": "b=5*2=10; a=1",
+            "en": "b=5*2=10; a=1"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Трассировка",
+            "kk": "Қадамдық орындалу",
+            "en": "Execution trace"
+          },
+          "columns": [
+            {
+              "ru": "Команда",
+              "kk": "Команда",
+              "en": "Statement"
+            },
+            {
+              "ru": "a",
+              "kk": "a",
+              "en": "a"
+            },
+            {
+              "ru": "b",
+              "kk": "b",
+              "en": "b"
+            }
+          ],
+          "rows": [
+            [
+              "a=3",
+              "3",
+              "—"
+            ],
+            [
+              "b=a+4",
+              "3",
+              "7"
+            ],
+            [
+              "a=10",
+              "10",
+              "7"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-067",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "python_repeat_constant",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет код?\nx=2\nfor i in range(4):\n    x=x+3\nprint(x)",
+        "kk": "Код не шығарады?\nx=2\nfor i in range(4):\n    x=x+3\nprint(x)",
+        "en": "What does this code print?\nx=2\nfor i in range(4):\n    x=x+3\nprint(x)"
+      },
+      "answer": "14",
+      "explanation": {
+        "ru": "Цикл повторяет одно действие; range(4) даёт четыре итерации.",
+        "kk": "Цикл бір амалды қайталайды; range(4) төрт айналым береді.",
+        "en": "A loop repeats an operation; range(4) gives four iterations."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Цикл повторяет одно действие; range(4) даёт четыре итерации.",
+          "kk": "Цикл бір амалды қайталайды; range(4) төрт айналым береді.",
+          "en": "A loop repeats an operation; range(4) gives four iterations."
+        },
+        "hint": {
+          "ru": "Начни с 2 и четыре раза прибавь 3.",
+          "kk": "2-ден бастап төрт рет 3 қос.",
+          "en": "Start at 2 and add 3 four times."
+        },
+        "steps": [
+          {
+            "ru": "x: 2→5→8",
+            "kk": "x: 2→5→8",
+            "en": "x: 2→5→8"
+          },
+          {
+            "ru": "x: 8→11",
+            "kk": "x: 8→11",
+            "en": "x: 8→11"
+          },
+          {
+            "ru": "x: 11→14",
+            "kk": "x: 11→14",
+            "en": "x: 11→14"
+          }
+        ],
+        "check": {
+          "ru": "2 + 4×3 = 14",
+          "kk": "2 + 4×3 = 14",
+          "en": "2 + 4×3 = 14"
+        },
+        "trap": {
+          "ru": "range(4) не включает 4, но включает 0: всего четыре прохода.",
+          "kk": "range(4) 4-ті қамтымайды, 0-ді қамтиды: барлығы төрт айналым.",
+          "en": "range(4) excludes 4 but includes 0: four iterations."
+        },
+        "alternative": {
+          "ru": "Вместо трассировки используй начальное значение + число повторов × прибавка.",
+          "kk": "Трассировка орнына бастапқы мән + қайталау саны × қосымша мән формуласын қолдан.",
+          "en": "Use initial value + repeats × increment instead of tracing."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Если x=5 и в range(3) прибавлять 4, чему равен x?",
+            "kk": "x=5 және range(3) ішінде 4 қосылса, x неге тең?",
+            "en": "If x=5 and each of range(3) adds 4, what is x?"
+          },
+          "answer": "17",
+          "solution": {
+            "ru": "5+3×4=17",
+            "kk": "5+3×4=17",
+            "en": "5+3×4=17"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Трассировка",
+            "kk": "Қадамдық орындалу",
+            "en": "Execution trace"
+          },
+          "columns": [
+            {
+              "ru": "i",
+              "kk": "i",
+              "en": "i"
+            },
+            {
+              "ru": "x",
+              "kk": "x",
+              "en": "x"
+            }
+          ],
+          "rows": [
+            [
+              "—",
+              "2"
+            ],
+            [
+              "0",
+              "5"
+            ],
+            [
+              "1",
+              "8"
+            ],
+            [
+              "2",
+              "11"
+            ],
+            [
+              "3",
+              "14"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-068",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "python_string_length",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет print(len('A B C'))?",
+        "kk": "print(len('A B C')) не шығарады?",
+        "en": "What does print(len('A B C')) print?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "len строки Python считает символы, включая пробелы; кавычки ограничивают литерал и не входят в строку.",
+        "kk": "Python жолындағы len бос орындарды қоса таңбаларды санайды; тырнақшалар литералды шектейді, жолға кірмейді.",
+        "en": "Python string len counts characters, including spaces; literal delimiters are not part of the string."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "len строки Python считает символы, включая пробелы; кавычки ограничивают литерал и не входят в строку.",
+          "kk": "Python жолындағы len бос орындарды қоса таңбаларды санайды; тырнақшалар литералды шектейді, жолға кірмейді.",
+          "en": "Python string len counts characters, including spaces; literal delimiters are not part of the string."
+        },
+        "hint": {
+          "ru": "Отметь отдельно буквы и пробелы.",
+          "kk": "Әріптер мен бос орындарды бөлек белгіле.",
+          "en": "Mark letters and spaces separately."
+        },
+        "steps": [
+          {
+            "ru": "A, space, B, space, C",
+            "kk": "A, space, B, space, C",
+            "en": "A, space, B, space, C"
+          },
+          {
+            "ru": "3 letters + 2 spaces",
+            "kk": "3 letters + 2 spaces",
+            "en": "3 letters + 2 spaces"
+          },
+          {
+            "ru": "3 + 2 = 5",
+            "kk": "3 + 2 = 5",
+            "en": "3 + 2 = 5"
+          }
+        ],
+        "check": {
+          "ru": "Индексы символов 0,1,2,3,4.",
+          "kk": "Таңба индекстері 0,1,2,3,4.",
+          "en": "Character indices are 0,1,2,3,4."
+        },
+        "trap": {
+          "ru": "Не считай только буквы или внешние кавычки.",
+          "kk": "Тек әріптерді немесе сыртқы тырнақшаларды санама.",
+          "en": "Do not count just letters or include the outer quotes."
+        },
+        "alternative": {
+          "ru": "Представь строку как пять подписанных ячеек.",
+          "kk": "Жолды бес белгіленген ұяшық түрінде елестет.",
+          "en": "Imagine five labeled character cells."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Чему равно len('7  8') с двумя пробелами?",
+            "kk": "Екі бос орны бар len('7  8') неге тең?",
+            "en": "What is len('7  8') with two spaces?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "1+2+1=4",
+            "kk": "1+2+1=4",
+            "en": "1+2+1=4"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-069",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_product",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В B2 число 7, в C2 число 120. Найди =B2*C2 (стоимость в тенге).",
+        "kk": "B2 ұяшығында 7, C2-де 120. =B2*C2 нәтижесін (теңгемен құнын) тап.",
+        "en": "B2 contains 7 and C2 contains 120. Find =B2*C2 (cost in tenge)."
+      },
+      "answer": "840",
+      "explanation": {
+        "ru": "Ссылки на ячейки позволяют формуле использовать текущие значения количества и цены.",
+        "kk": "Ұяшық сілтемелері формулаға сан мен бағаның ағымдағы мәндерін қолдануға мүмкіндік береді.",
+        "en": "Cell references let a formula use current quantity and price values."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Ссылки на ячейки позволяют формуле использовать текущие значения количества и цены.",
+          "kk": "Ұяшық сілтемелері формулаға сан мен бағаның ағымдағы мәндерін қолдануға мүмкіндік береді.",
+          "en": "Cell references let a formula use current quantity and price values."
+        },
+        "hint": {
+          "ru": "Подставь числа вместо адресов.",
+          "kk": "Мекенжайлардың орнына сандарды қой.",
+          "en": "Substitute values for cell addresses."
+        },
+        "steps": [
+          {
+            "ru": "B2=7; C2=120",
+            "kk": "B2=7; C2=120",
+            "en": "B2=7; C2=120"
+          },
+          {
+            "ru": "=7*120",
+            "kk": "=7*120",
+            "en": "=7*120"
+          },
+          {
+            "ru": "=840",
+            "kk": "=840",
+            "en": "=840"
+          }
+        ],
+        "check": {
+          "ru": "840 ÷ 7 = 120",
+          "kk": "840 ÷ 7 = 120",
+          "en": "840 ÷ 7 = 120"
+        },
+        "trap": {
+          "ru": "Не складывай количество и цену.",
+          "kk": "Сан мен бағаны қоспа.",
+          "en": "Do not add quantity and price."
+        },
+        "alternative": {
+          "ru": "120×(5+2)=600+240.",
+          "kk": "120×(5+2)=600+240.",
+          "en": "120×(5+2)=600+240."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "B2=9, C2=150. Найди ту же формулу.",
+            "kk": "B2=9, C2=150. Сол формуланы есепте.",
+            "en": "B2=9, C2=150. Evaluate the same formula."
+          },
+          "answer": "1350",
+          "solution": {
+            "ru": "9×150=1350",
+            "kk": "9×150=1350",
+            "en": "9×150=1350"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-070",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_countif",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "A1:A5 содержат 4,9,9,12,3. Чему равно =COUNTIF(A1:A5,\">=9\")?",
+        "kk": "A1:A5 ішінде 4,9,9,12,3 бар. =COUNTIF(A1:A5,\">=9\") неге тең?",
+        "en": "A1:A5 contain 4,9,9,12,3. What is =COUNTIF(A1:A5,\">=9\")?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "COUNTIF считает ячейки, удовлетворяющие критерию, включая повторяющиеся подходящие значения.",
+        "kk": "COUNTIF шартқа сай ұяшықтарды, қайталанатын сәйкес мәндерді қоса санайды.",
+        "en": "COUNTIF counts cells matching a criterion, including repeated matching values."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "COUNTIF считает ячейки, удовлетворяющие критерию, включая повторяющиеся подходящие значения.",
+          "kk": "COUNTIF шартқа сай ұяшықтарды, қайталанатын сәйкес мәндерді қоса санайды.",
+          "en": "COUNTIF counts cells matching a criterion, including repeated matching values."
+        },
+        "hint": {
+          "ru": "Отметь каждое число не меньше 9.",
+          "kk": "9-дан кем емес әр санды белгіле.",
+          "en": "Mark every number at least 9."
+        },
+        "steps": [
+          {
+            "ru": "4,3 → no",
+            "kk": "4,3 → no",
+            "en": "4,3 → no"
+          },
+          {
+            "ru": "9,9,12 → yes",
+            "kk": "9,9,12 → yes",
+            "en": "9,9,12 → yes"
+          },
+          {
+            "ru": "1+1+1=3",
+            "kk": "1+1+1=3",
+            "en": "1+1+1=3"
+          }
+        ],
+        "check": {
+          "ru": "Два значения 9 считаются отдельно.",
+          "kk": "9 мәні бар екі ұяшық бөлек саналады.",
+          "en": "The two cells containing 9 count separately."
+        },
+        "trap": {
+          "ru": "Не используй SUM: нужен счёт, а не сумма подходящих чисел.",
+          "kk": "SUM қолданба: сәйкес сандардың қосындысы емес, саны керек.",
+          "en": "Do not use SUM: count matching cells, not their sum."
+        },
+        "alternative": {
+          "ru": "Раздели пять ячеек на две группы: 3 подходят, 2 нет.",
+          "kk": "Бес ұяшықты екі топқа бөл: 3 сәйкес, 2 сәйкес емес.",
+          "en": "Partition the five cells into three matches and two nonmatches."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "B1:B4 содержат 2,5,5,7. Найди COUNTIF(B1:B4,\">5\").",
+            "kk": "B1:B4 ішінде 2,5,5,7 бар. COUNTIF(B1:B4,\">5\") тап.",
+            "en": "B1:B4 contain 2,5,5,7. Find COUNTIF(B1:B4,\">5\")."
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "Только 7 больше 5: одна ячейка.",
+            "kk": "Тек 7 саны 5-тен үлкен: бір ұяшық.",
+            "en": "Only 7 exceeds 5: one cell."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-071",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_sumif",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "A1:A4 содержат 2,8,5,10. Найди =SUMIF(A1:A4,\">5\").",
+        "kk": "A1:A4 ішінде 2,8,5,10 бар. =SUMIF(A1:A4,\">5\") тап.",
+        "en": "A1:A4 contain 2,8,5,10. Find =SUMIF(A1:A4,\">5\")."
+      },
+      "answer": "18",
+      "explanation": {
+        "ru": "SUMIF складывает значения ячеек, для которых выполняется критерий.",
+        "kk": "SUMIF шарт орындалатын ұяшықтардың мәндерін қосады.",
+        "en": "SUMIF adds values of cells matching a criterion."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "SUMIF складывает значения ячеек, для которых выполняется критерий.",
+          "kk": "SUMIF шарт орындалатын ұяшықтардың мәндерін қосады.",
+          "en": "SUMIF adds values of cells matching a criterion."
+        },
+        "hint": {
+          "ru": "Выбери числа строго больше пяти.",
+          "kk": "Бестен қатаң үлкен сандарды таңда.",
+          "en": "Select numbers strictly greater than five."
+        },
+        "steps": [
+          {
+            "ru": "2,5 → excluded",
+            "kk": "2,5 → excluded",
+            "en": "2,5 → excluded"
+          },
+          {
+            "ru": "8,10 → included",
+            "kk": "8,10 → included",
+            "en": "8,10 → included"
+          },
+          {
+            "ru": "8+10=18",
+            "kk": "8+10=18",
+            "en": "8+10=18"
+          }
+        ],
+        "check": {
+          "ru": "25−2−5=18",
+          "kk": "25−2−5=18",
+          "en": "25−2−5=18"
+        },
+        "trap": {
+          "ru": "5 не включается: > отличается от >=.",
+          "kk": "5 кірмейді: > және >= әртүрлі.",
+          "en": "5 is excluded: > differs from >=."
+        },
+        "alternative": {
+          "ru": "Из общей суммы вычти неподходящие значения.",
+          "kk": "Жалпы қосындыдан сәйкес емес мәндерді азайт.",
+          "en": "Subtract nonmatching values from the total."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для 3,6,6,1 найди SUMIF(...,\">=6\").",
+            "kk": "3,6,6,1 үшін SUMIF(...,\">=6\") тап.",
+            "en": "For 3,6,6,1 find SUMIF(...,\">=6\")."
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "6+6=12",
+            "kk": "6+6=12",
+            "en": "6+6=12"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-072",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_relative_column",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В C2 записано =A2+B2. Формулу копируют в D2. A2=2, B2=5, C2=7. Какое число покажет D2?",
+        "kk": "C2-де =A2+B2 жазылған. Формула D2-ге көшіріледі. A2=2, B2=5, C2=7. D2 қандай сан көрсетеді?",
+        "en": "C2 contains =A2+B2. Copy the formula to D2. A2=2, B2=5, C2=7. What number does D2 show?"
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Относительные ссылки сдвигаются вместе с копируемой формулой; при сдвиге вправо меняются столбцы.",
+        "kk": "Салыстырмалы сілтемелер формуламен бірге ығысады; оңға жылжығанда бағандар өзгереді.",
+        "en": "Relative references shift with a copied formula; a rightward copy changes columns."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Относительные ссылки сдвигаются вместе с копируемой формулой; при сдвиге вправо меняются столбцы.",
+          "kk": "Салыстырмалы сілтемелер формуламен бірге ығысады; оңға жылжығанда бағандар өзгереді.",
+          "en": "Relative references shift with a copied formula; a rightward copy changes columns."
+        },
+        "hint": {
+          "ru": "Сдвинь каждую ссылку на один столбец вправо.",
+          "kk": "Әр сілтемені бір баған оңға жылжыт.",
+          "en": "Shift both references one column right."
+        },
+        "steps": [
+          {
+            "ru": "C2: =A2+B2",
+            "kk": "C2: =A2+B2",
+            "en": "C2: =A2+B2"
+          },
+          {
+            "ru": "D2: =B2+C2",
+            "kk": "D2: =B2+C2",
+            "en": "D2: =B2+C2"
+          },
+          {
+            "ru": "5+7=12",
+            "kk": "5+7=12",
+            "en": "5+7=12"
+          }
+        ],
+        "check": {
+          "ru": "Сдвиг C→D равен одному столбцу; A→B и B→C.",
+          "kk": "C→D бір бағанға ығысады; A→B және B→C.",
+          "en": "C→D is one column; A→B and B→C."
+        },
+        "trap": {
+          "ru": "Не оставляй исходные адреса без знаков $.",
+          "kk": "$ белгілері жоқ бастапқы мекенжайларды өзгеріссіз қалдырма.",
+          "en": "Do not freeze addresses that have no $ signs."
+        },
+        "alternative": {
+          "ru": "Нарисуй C2 со стрелками к двум ячейкам слева, перенеси стрелки в D2.",
+          "kk": "C2-ден сол жақтағы екі ұяшыққа көрсеткі сыз, оларды D2-ге көшір.",
+          "en": "Draw arrows from C2 to two cells on its left, then move them to D2."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В C3 =A3+B3, B3=4, C3=9. Каков D3 после копирования?",
+            "kk": "C3-де =A3+B3, B3=4, C3=9. Көшіргеннен кейін D3 неге тең?",
+            "en": "C3 has =A3+B3, B3=4, C3=9. What is D3 after copying?"
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "4+9=13",
+            "kk": "4+9=13",
+            "en": "4+9=13"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-073",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "logic_or_count",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Для пары булевых переменных A,B сколько из четырёх комбинаций делают A or B истинным?",
+        "kk": "A,B логикалық айнымалыларының төрт комбинациясының нешесінде A or B ақиқат?",
+        "en": "For Boolean variables A,B, how many of the four combinations make A or B true?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "OR ложно только тогда, когда оба операнда ложны.",
+        "kk": "OR екі операнд та жалған болғанда ғана жалған.",
+        "en": "OR is false only when both operands are false."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "OR ложно только тогда, когда оба операнда ложны.",
+          "kk": "OR екі операнд та жалған болғанда ғана жалған.",
+          "en": "OR is false only when both operands are false."
+        },
+        "hint": {
+          "ru": "Перебери FF, FT, TF, TT.",
+          "kk": "FF, FT, TF, TT комбинацияларын қарап шық.",
+          "en": "Enumerate FF, FT, TF, TT."
+        },
+        "steps": [
+          {
+            "ru": "FF → F",
+            "kk": "FF → F",
+            "en": "FF → F"
+          },
+          {
+            "ru": "FT,TF → T",
+            "kk": "FT,TF → T",
+            "en": "FT,TF → T"
+          },
+          {
+            "ru": "TT → T; 3 true rows",
+            "kk": "TT → T; 3 true rows",
+            "en": "TT → T; 3 true rows"
+          }
+        ],
+        "check": {
+          "ru": "4−1=3",
+          "kk": "4−1=3",
+          "en": "4−1=3"
+        },
+        "trap": {
+          "ru": "OR включает случай двух истинных операндов.",
+          "kk": "OR екі ақиқат операнд жағдайын да қамтиды.",
+          "en": "OR includes the case where both operands are true."
+        },
+        "alternative": {
+          "ru": "Вычти единственную ложную строку из четырёх.",
+          "kk": "Төрт жолдан жалғыз жалған жолды алып таста.",
+          "en": "Subtract the sole false row from four."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько комбинаций трёх булевых переменных делают A or B or C истинным?",
+            "kk": "Үш логикалық айнымалының неше комбинациясында A or B or C ақиқат?",
+            "en": "How many combinations of three Boolean variables make A or B or C true?"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "2³−1=7",
+            "kk": "2³−1=7",
+            "en": "2³−1=7"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Трассировка",
+            "kk": "Қадамдық орындалу",
+            "en": "Execution trace"
+          },
+          "columns": [
+            {
+              "ru": "A",
+              "kk": "A",
+              "en": "A"
+            },
+            {
+              "ru": "B",
+              "kk": "B",
+              "en": "B"
+            },
+            {
+              "ru": "A or B",
+              "kk": "A or B",
+              "en": "A or B"
+            }
+          ],
+          "rows": [
+            [
+              "F",
+              "F",
+              "F"
+            ],
+            [
+              "F",
+              "T",
+              "T"
+            ],
+            [
+              "T",
+              "F",
+              "T"
+            ],
+            [
+              "T",
+              "T",
+              "T"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-074",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "logic_xor_count",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Лампа горит, когда включён ровно один из двух выключателей. Сколько из четырёх состояний включают лампу?",
+        "kk": "Екі қосқыштың дәл біреуі қосылғанда шам жанады. Төрт күйдің нешесінде шам жанады?",
+        "en": "A lamp lights when exactly one of two switches is on. How many of the four states light it?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Исключающее ИЛИ (XOR) истинно для разных булевых значений.",
+        "kk": "Айрықша НЕМЕСЕ (XOR) әртүрлі логикалық мәндер үшін ақиқат.",
+        "en": "Exclusive OR (XOR) is true for unequal Boolean values."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Исключающее ИЛИ (XOR) истинно для разных булевых значений.",
+          "kk": "Айрықша НЕМЕСЕ (XOR) әртүрлі логикалық мәндер үшін ақиқат.",
+          "en": "Exclusive OR (XOR) is true for unequal Boolean values."
+        },
+        "hint": {
+          "ru": "Случаи 00 и 11 не подходят.",
+          "kk": "00 және 11 күйлері сәйкес емес.",
+          "en": "Cases 00 and 11 do not qualify."
+        },
+        "steps": [
+          {
+            "ru": "00 → 0",
+            "kk": "00 → 0",
+            "en": "00 → 0"
+          },
+          {
+            "ru": "01,10 → 1",
+            "kk": "01,10 → 1",
+            "en": "01,10 → 1"
+          },
+          {
+            "ru": "11 → 0; count=2",
+            "kk": "11 → 0; count=2",
+            "en": "11 → 0; count=2"
+          }
+        ],
+        "check": {
+          "ru": "2 on + 2 off = 4",
+          "kk": "2 on + 2 off = 4",
+          "en": "2 on + 2 off = 4"
+        },
+        "trap": {
+          "ru": "Не путай XOR с обычным OR, которое включает 11.",
+          "kk": "XOR-ды 11 күйін қамтитын кәдімгі OR-мен шатастырма.",
+          "en": "Do not confuse XOR with ordinary OR, which includes 11."
+        },
+        "alternative": {
+          "ru": "Подсчитай случаи A≠B.",
+          "kk": "A≠B жағдайларын сана.",
+          "en": "Count cases where A≠B."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Три выключателя: лампа горит при ровно одном включённом. Сколько состояний?",
+            "kk": "Үш қосқыш: дәл біреуі қосылса шам жанады. Неше күй бар?",
+            "en": "Three switches: the lamp lights with exactly one on. How many states?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "100,010,001 → 3",
+            "kk": "100,010,001 → 3",
+            "en": "100,010,001 → 3"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-075",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "integer_division_capacity",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В коробку помещается 6 деталей. Есть 41 деталь. Сколько коробок можно заполнить полностью?",
+        "kk": "Қорапқа 6 бөлшек сыяды. 41 бөлшек бар. Неше қорапты толық толтыруға болады?",
+        "en": "A box fits 6 parts. There are 41 parts. How many boxes can be filled completely?"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Целочисленное деление положительных чисел даёт количество полных групп.",
+        "kk": "Оң сандарды бүтін бөлу толық топтар санын береді.",
+        "en": "Integer division of positive numbers gives the number of complete groups."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Целочисленное деление положительных чисел даёт количество полных групп.",
+          "kk": "Оң сандарды бүтін бөлу толық топтар санын береді.",
+          "en": "Integer division of positive numbers gives the number of complete groups."
+        },
+        "hint": {
+          "ru": "Найди наибольшее кратное 6, не превышающее 41.",
+          "kk": "41-ден аспайтын 6-ның ең үлкен еселігін тап.",
+          "en": "Find the largest multiple of 6 no greater than 41."
+        },
+        "steps": [
+          {
+            "ru": "6×6=36",
+            "kk": "6×6=36",
+            "en": "6×6=36"
+          },
+          {
+            "ru": "6×7=42 > 41",
+            "kk": "6×7=42 > 41",
+            "en": "6×7=42 > 41"
+          },
+          {
+            "ru": "41//6=6",
+            "kk": "41//6=6",
+            "en": "41//6=6"
+          }
+        ],
+        "check": {
+          "ru": "41 = 6×6 + 5",
+          "kk": "41 = 6×6 + 5",
+          "en": "41 = 6×6 + 5"
+        },
+        "trap": {
+          "ru": "Не округляй до 7: седьмая коробка не полная.",
+          "kk": "7-ге дейін дөңгелектеме: жетінші қорап толық емес.",
+          "en": "Do not round up to 7: the seventh box is not full."
+        },
+        "alternative": {
+          "ru": "Отнимай группы по 6, пока остаток меньше 6.",
+          "kk": "Қалдық 6-дан кіші болғанша 6-дан азайт.",
+          "en": "Subtract groups of six until fewer than six remain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько полных групп по 8 в 59?",
+            "kk": "59 ішінде 8-ден неше толық топ бар?",
+            "en": "How many full groups of eight are in 59?"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "59=8×7+3",
+            "kk": "59=8×7+3",
+            "en": "59=8×7+3"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-076",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "logic_boundary_interval",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сколько целых чисел удовлетворяют 3 <= x < 8?",
+        "kk": "3 <= x < 8 шартын неше бүтін сан қанағаттандырады?",
+        "en": "How many integers satisfy 3 <= x < 8?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Цепочка сравнений Python требует выполнения обеих границ; <= включает границу, < исключает.",
+        "kk": "Python салыстыру тізбегі екі шекараның да орындалуын талап етеді; <= шекараны қамтиды, < қамтымайды.",
+        "en": "A Python chained comparison requires both bounds; <= includes an endpoint and < excludes it."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Цепочка сравнений Python требует выполнения обеих границ; <= включает границу, < исключает.",
+          "kk": "Python салыстыру тізбегі екі шекараның да орындалуын талап етеді; <= шекараны қамтиды, < қамтымайды.",
+          "en": "A Python chained comparison requires both bounds; <= includes an endpoint and < excludes it."
+        },
+        "hint": {
+          "ru": "Начни с 3 и остановись перед 8.",
+          "kk": "3-тен бастап 8-дің алдында тоқта.",
+          "en": "Start at 3 and stop before 8."
+        },
+        "steps": [
+          {
+            "ru": "3 is included",
+            "kk": "3 is included",
+            "en": "3 is included"
+          },
+          {
+            "ru": "4,5,6,7 are included",
+            "kk": "4,5,6,7 are included",
+            "en": "4,5,6,7 are included"
+          },
+          {
+            "ru": "8 is excluded; count=5",
+            "kk": "8 is excluded; count=5",
+            "en": "8 is excluded; count=5"
+          }
+        ],
+        "check": {
+          "ru": "8−3=5",
+          "kk": "8−3=5",
+          "en": "8−3=5"
+        },
+        "trap": {
+          "ru": "Не считай 8 и не исключай 3.",
+          "kk": "8-ді санама, 3-ті алып тастама.",
+          "en": "Do not count 8 or exclude 3."
+        },
+        "alternative": {
+          "ru": "Для целых границ полуинтервал [a,b) содержит b−a чисел.",
+          "kk": "Бүтін шекаралы [a,b) жартылай аралығында b−a сан бар.",
+          "en": "For integer bounds [a,b), the count is b−a."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько целых x удовлетворяют −2 <= x < 3?",
+            "kk": "−2 <= x < 3 шартын неше бүтін x қанағаттандырады?",
+            "en": "How many integers satisfy −2 <= x < 3?"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "−2,−1,0,1,2 → 5",
+            "kk": "−2,−1,0,1,2 → 5",
+            "en": "−2,−1,0,1,2 → 5"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-077",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "account_mfa",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Что лучше защищает школьный аккаунт, если пароль стал известен постороннему?",
+        "kk": "Құпиясөз бөгде адамға белгілі болса, мектеп аккаунтын не жақсырақ қорғайды?",
+        "en": "What better protects a school account if its password becomes known to someone else?"
+      },
+      "options_en": [
+        "Reuse the same password",
+        "Enable multi-factor authentication",
+        "Post the password in a public chat",
+        "Disable login alerts"
+      ],
+      "options_localized": [
+        {
+          "ru": "Повторять тот же пароль",
+          "kk": "Сол құпиясөзді қайталау",
+          "en": "Reuse the same password"
+        },
+        {
+          "ru": "Включить многофакторную защиту",
+          "kk": "Көп факторлы қорғауды қосу",
+          "en": "Enable multi-factor authentication"
+        },
+        {
+          "ru": "Записать пароль в публичный чат",
+          "kk": "Құпиясөзді ашық чатқа жазу",
+          "en": "Post the password in a public chat"
+        },
+        {
+          "ru": "Отключить уведомления о входе",
+          "kk": "Кіру хабарламаларын өшіру",
+          "en": "Disable login alerts"
+        }
+      ],
+      "key": "B",
+      "answer_en": "Enable multi-factor authentication",
+      "explanation": {
+        "ru": "Многофакторная аутентификация требует дополнительного подтверждения, а не только пароля.",
+        "kk": "Көп факторлы аутентификация құпиясөзден бөлек қосымша растауды талап етеді.",
+        "en": "Multi-factor authentication requires an additional proof beyond a password."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Многофакторная аутентификация требует дополнительного подтверждения, а не только пароля.",
+          "kk": "Көп факторлы аутентификация құпиясөзден бөлек қосымша растауды талап етеді.",
+          "en": "Multi-factor authentication requires an additional proof beyond a password."
+        },
+        "hint": {
+          "ru": "Ищи независимый второй фактор.",
+          "kk": "Тәуелсіз екінші факторды ізде.",
+          "en": "Look for an independent second factor."
+        },
+        "steps": [
+          {
+            "ru": "Пароль сам по себе может быть скомпрометирован.",
+            "kk": "Құпиясөздің өзі әшкереленуі мүмкін.",
+            "en": "A password alone may be compromised."
+          },
+          {
+            "ru": "Дополнительный фактор затрудняет вход по одному паролю.",
+            "kk": "Қосымша фактор тек құпиясөзбен кіруді қиындатады.",
+            "en": "An extra factor makes password-only access harder."
+          },
+          {
+            "ru": "Включи MFA и не передавай коды другим.",
+            "kk": "MFA қосып, кодтарды бөгдеге берме.",
+            "en": "Enable MFA and never share codes."
+          }
+        ],
+        "check": {
+          "ru": "Проверка должна быть независима от уже известного пароля.",
+          "kk": "Растау белгілі құпиясөзден тәуелсіз болуы тиіс.",
+          "en": "Verification should be independent of the exposed password."
+        },
+        "trap": {
+          "ru": "Не сообщай одноразовый код даже человеку, который представился поддержкой.",
+          "kk": "Өзін қолдау қызметі деп таныстырған адамға да бір реттік кодты айтпа.",
+          "en": "Never disclose a one-time code to someone claiming to be support."
+        },
+        "alternative": {
+          "ru": "Используй поддерживаемый сервисом ключ доступа или приложение-аутентификатор.",
+          "kk": "Сервис қолдайтын қатынау кілтін немесе аутентификатор қолдан.",
+          "en": "Use a supported passkey or authenticator."
+        },
+        "option_rationales": {
+          "Reuse the same password": {
+            "ru": "Повторное использование увеличивает риск.",
+            "kk": "Қайта қолдану тәуекелді арттырады.",
+            "en": "Reuse increases risk."
+          },
+          "Enable multi-factor authentication": {
+            "ru": "Второй фактор снижает риск входа с одним паролем.",
+            "kk": "Екінші фактор тек құпиясөзбен кіру қаупін азайтады.",
+            "en": "A second factor reduces password-only access risk."
+          },
+          "Post the password in a public chat": {
+            "ru": "Публичный чат раскрывает секрет.",
+            "kk": "Ашық чат құпияны ашады.",
+            "en": "A public chat exposes the secret."
+          },
+          "Disable login alerts": {
+            "ru": "Отключение уведомлений не защищает вход.",
+            "kk": "Хабарламаны өшіру кіруді қорғамайды.",
+            "en": "Disabling alerts does not secure access."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Нужно ли сообщать знакомому код MFA для входа?",
+            "kk": "Таныс адамға кіру үшін MFA кодын айту керек пе?",
+            "en": "Should you share an MFA login code with a friend?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "Нет, код предназначен только для твоего входа.",
+            "kk": "Жоқ, код тек өз кіруіңе арналған.",
+            "en": "No, the code is for your own sign-in."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-078",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "backup_recovery",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Доклад хранится только на одном ноутбуке. Что поможет восстановить его при поломке диска?",
+        "kk": "Баяндама тек бір ноутбукте сақталған. Диск бұзылса, оны қалпына келтіруге не көмектеседі?",
+        "en": "A report is stored on only one laptop. What helps recover it if the drive fails?"
+      },
+      "options_en": [
+        "Rename the document",
+        "Change the wallpaper",
+        "Create a tested separate backup",
+        "Create a shortcut on the same drive"
+      ],
+      "options_localized": [
+        {
+          "ru": "Переименовать документ",
+          "kk": "Құжат атауын өзгерту",
+          "en": "Rename the document"
+        },
+        {
+          "ru": "Изменить фон экрана",
+          "kk": "Экран фонын өзгерту",
+          "en": "Change the wallpaper"
+        },
+        {
+          "ru": "Сделать проверенную отдельную резервную копию",
+          "kk": "Тексерілген бөлек сақтық көшірме жасау",
+          "en": "Create a tested separate backup"
+        },
+        {
+          "ru": "Создать ярлык на том же диске",
+          "kk": "Сол дискіде таңбаша жасау",
+          "en": "Create a shortcut on the same drive"
+        }
+      ],
+      "key": "C",
+      "answer_en": "Create a tested separate backup",
+      "explanation": {
+        "ru": "Резервная копия — отдельная копия, из которой можно восстановить данные при отказе оригинала.",
+        "kk": "Сақтық көшірме — түпнұсқа бұзылғанда деректерді қалпына келтіруге болатын бөлек көшірме.",
+        "en": "A backup is a separate copy from which data can be restored after the original fails."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Резервная копия — отдельная копия, из которой можно восстановить данные при отказе оригинала.",
+          "kk": "Сақтық көшірме — түпнұсқа бұзылғанда деректерді қалпына келтіруге болатын бөлек көшірме.",
+          "en": "A backup is a separate copy from which data can be restored after the original fails."
+        },
+        "hint": {
+          "ru": "Ищи копию, которая не зависит от того же диска.",
+          "kk": "Сол дискіге тәуелсіз көшірмені ізде.",
+          "en": "Look for a copy independent of that drive."
+        },
+        "steps": [
+          {
+            "ru": "Определи единственную точку отказа: диск ноутбука.",
+            "kk": "Жалғыз істен шығу нүктесін анықта: ноутбук дискісі.",
+            "en": "Identify the single point of failure: the laptop drive."
+          },
+          {
+            "ru": "Сделай копию на отдельном носителе или в защищённом хранилище.",
+            "kk": "Бөлек тасымалдағышқа не қорғалған қоймаға көшірме жаса.",
+            "en": "Copy to separate media or protected storage."
+          },
+          {
+            "ru": "Проверь, что копия открывается.",
+            "kk": "Көшірме ашылатынын тексер.",
+            "en": "Verify that the copy opens."
+          }
+        ],
+        "check": {
+          "ru": "При отказе ноутбука копия остаётся доступной.",
+          "kk": "Ноутбук істен шықса, көшірме қолжетімді қалады.",
+          "en": "The copy remains accessible if the laptop fails."
+        },
+        "trap": {
+          "ru": "Копия в другой папке того же диска не защищает от его поломки.",
+          "kk": "Сол дискінің басқа бумасындағы көшірме диск бұзылуынан қорғамайды.",
+          "en": "A copy in another folder on the same drive does not protect against drive failure."
+        },
+        "alternative": {
+          "ru": "Сохраняй версии и периодически пробуй восстановление.",
+          "kk": "Нұсқаларды сақтап, қалпына келтіруді мезгіл-мезгіл сына.",
+          "en": "Keep versions and periodically test restoration."
+        },
+        "option_rationales": {
+          "Rename the document": {
+            "ru": "Имя не создаёт копию данных.",
+            "kk": "Атау деректер көшірмесін құрмайды.",
+            "en": "Renaming does not copy data."
+          },
+          "Change the wallpaper": {
+            "ru": "Фон не связан с сохранностью файла.",
+            "kk": "Фон файл сақталуына қатысты емес.",
+            "en": "Wallpaper is unrelated to file recovery."
+          },
+          "Create a tested separate backup": {
+            "ru": "Независимая копия позволяет восстановление.",
+            "kk": "Тәуелсіз көшірме қалпына келтіруге мүмкіндік береді.",
+            "en": "An independent copy permits recovery."
+          },
+          "Create a shortcut on the same drive": {
+            "ru": "Ярлык ссылается на исходный файл.",
+            "kk": "Таңбаша бастапқы файлға сілтейді.",
+            "en": "A shortcut points to the original file."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Защитит ли копия в другой папке того же диска от физической поломки диска?",
+            "kk": "Сол дискінің басқа бумасындағы көшірме дискінің физикалық бұзылуынан қорғай ма?",
+            "en": "Will another folder on the same drive protect against physical drive failure?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "Нет, обе копии зависят от одного диска.",
+            "kk": "Жоқ, екі көшірме бір дискіге тәуелді.",
+            "en": "No, both copies depend on the same drive."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-079",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "ai_privacy_prompt",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Ученик хочет попросить ИИ объяснить задачу. Что лучше отправить?",
+        "kk": "Оқушы ЖИ-ден есепті түсіндіруді сұрағысы келеді. Нені жіберген дұрыс?",
+        "en": "A student wants AI to explain a problem. What is better to send?"
+      },
+      "options_en": [
+        "Only the problem without personal data",
+        "Account password",
+        "Photo of an identity document",
+        "Classmates' phone numbers"
+      ],
+      "options_localized": [
+        {
+          "ru": "Только условие без личных данных",
+          "kk": "Тек жеке дерексіз шарт",
+          "en": "Only the problem without personal data"
+        },
+        {
+          "ru": "Пароль от аккаунта",
+          "kk": "Аккаунт құпиясөзі",
+          "en": "Account password"
+        },
+        {
+          "ru": "Фото удостоверения личности",
+          "kk": "Жеке куәлік суреті",
+          "en": "Photo of an identity document"
+        },
+        {
+          "ru": "Телефоны одноклассников",
+          "kk": "Сыныптастар телефондары",
+          "en": "Classmates' phone numbers"
+        }
+      ],
+      "key": "A",
+      "answer_en": "Only the problem without personal data",
+      "explanation": {
+        "ru": "Для учебного вопроса обычно достаточно условия задачи без личных идентификаторов.",
+        "kk": "Оқу сұрағына әдетте жеке идентификаторсыз есеп шарты жеткілікті.",
+        "en": "A learning question usually needs the problem statement, not personal identifiers."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для учебного вопроса обычно достаточно условия задачи без личных идентификаторов.",
+          "kk": "Оқу сұрағына әдетте жеке идентификаторсыз есеп шарты жеткілікті.",
+          "en": "A learning question usually needs the problem statement, not personal identifiers."
+        },
+        "hint": {
+          "ru": "Оставь только сведения, необходимые для решения.",
+          "kk": "Шешуге қажет мәліметтерді ғана қалдыр.",
+          "en": "Keep only information needed to solve the problem."
+        },
+        "steps": [
+          {
+            "ru": "Выдели математические данные.",
+            "kk": "Математикалық деректерді бөліп ал.",
+            "en": "Identify the mathematical data."
+          },
+          {
+            "ru": "Удали фамилию, контакты и номера документов.",
+            "kk": "Тегін, байланыстарын және құжат нөмірлерін алып таста.",
+            "en": "Remove names, contacts and document numbers."
+          },
+          {
+            "ru": "Отправь обезличенное условие.",
+            "kk": "Иесіздендірілген шартты жібер.",
+            "en": "Send the de-identified problem statement."
+          }
+        ],
+        "check": {
+          "ru": "Задачу всё ещё можно решить без личной информации.",
+          "kk": "Есепті жеке ақпаратсыз да шешуге болады.",
+          "en": "The problem can still be solved without personal information."
+        },
+        "trap": {
+          "ru": "Не считай, что любой чат автоматически безопасен для секретов.",
+          "kk": "Кез келген чат құпиялар үшін автоматты қауіпсіз деп ойлама.",
+          "en": "Do not assume every chat is automatically safe for secrets."
+        },
+        "alternative": {
+          "ru": "Перепиши пример своими словами с вымышленными именами.",
+          "kk": "Мысалды ойдан шығарылған есімдермен өз сөзіңмен жаз.",
+          "en": "Rewrite the example using fictional names."
+        },
+        "option_rationales": {
+          "Only the problem without personal data": {
+            "ru": "Данных достаточно для решения.",
+            "kk": "Деректер шешуге жеткілікті.",
+            "en": "This is sufficient to solve the problem."
+          },
+          "Account password": {
+            "ru": "Пароль не помогает решить задачу.",
+            "kk": "Құпиясөз есепті шешуге көмектеспейді.",
+            "en": "A password does not help solve the problem."
+          },
+          "Photo of an identity document": {
+            "ru": "Документ содержит лишние личные сведения.",
+            "kk": "Құжатта артық жеке мәліметтер бар.",
+            "en": "An ID contains unnecessary personal information."
+          },
+          "Classmates' phone numbers": {
+            "ru": "Контакты других людей не нужны.",
+            "kk": "Басқа адамдардың байланыстары қажет емес.",
+            "en": "Other people's contacts are unnecessary."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В задаче указаны имя и телефон реального человека. Что убрать перед отправкой?",
+            "kk": "Есепте нақты адамның аты мен телефоны бар. Жібермес бұрын нені алып тастау керек?",
+            "en": "A problem contains a real person's name and phone. What should you remove before sending?"
+          },
+          "answer": "Name and phone",
+          "solution": {
+            "ru": "Убери оба идентификатора, сохрани числовые условия задачи.",
+            "kk": "Екі идентификаторды да алып тастап, есептің сандық шарттарын сақта.",
+            "en": "Remove both identifiers; keep the numerical givens."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-080",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "ai_learning_scaffold",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Как лучше использовать ИИ, чтобы научиться самостоятельно решать уравнения?",
+        "kk": "Теңдеулерді өз бетіңше шешуді үйрену үшін ЖИ-ді қалай пайдаланған дұрыс?",
+        "en": "How should you use AI to learn to solve equations independently?"
+      },
+      "options_en": [
+        "Copy answers without reading",
+        "Ask AI to do all homework",
+        "Ask only for the final number",
+        "Request a hint, solve, then verify a new problem"
+      ],
+      "options_localized": [
+        {
+          "ru": "Копировать ответы без чтения",
+          "kk": "Жауаптарды оқымай көшіру",
+          "en": "Copy answers without reading"
+        },
+        {
+          "ru": "Просить ИИ делать все домашние задания",
+          "kk": "ЖИ-ден барлық үй тапсырмасын орындауды сұрау",
+          "en": "Ask AI to do all homework"
+        },
+        {
+          "ru": "Просить только окончательное число",
+          "kk": "Тек соңғы санды сұрау",
+          "en": "Ask only for the final number"
+        },
+        {
+          "ru": "Запрашивать подсказку, решать и проверять новую задачу",
+          "kk": "Кеңес сұрап, жаңа есепті шешу және тексеру",
+          "en": "Request a hint, solve, then verify a new problem"
+        }
+      ],
+      "key": "D",
+      "answer_en": "Request a hint, solve, then verify a new problem",
+      "explanation": {
+        "ru": "Подсказка и собственная попытка развивают навык лучше, чем простое копирование готового ответа.",
+        "kk": "Кеңес пен өз әрекетің дайын жауапты көшіруден гөрі дағдыны жақсырақ дамытады.",
+        "en": "A hint followed by your own attempt builds skill better than copying a finished answer."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Подсказка и собственная попытка развивают навык лучше, чем простое копирование готового ответа.",
+          "kk": "Кеңес пен өз әрекетің дайын жауапты көшіруден гөрі дағдыны жақсырақ дамытады.",
+          "en": "A hint followed by your own attempt builds skill better than copying a finished answer."
+        },
+        "hint": {
+          "ru": "Выбери действие, после которого ты сможешь решить новую задачу без подсказки.",
+          "kk": "Кеңессіз жаңа есепті шешуге мүмкіндік беретін әрекетті таңда.",
+          "en": "Choose the action that prepares you to solve a new problem unaided."
+        },
+        "steps": [
+          {
+            "ru": "Попробуй решить сам.",
+            "kk": "Өзің шешіп көр.",
+            "en": "Attempt the problem yourself."
+          },
+          {
+            "ru": "Попроси объяснить один непонятный шаг.",
+            "kk": "Түсініксіз бір қадамды түсіндіруді сұра.",
+            "en": "Ask for help with one unclear step."
+          },
+          {
+            "ru": "Реши похожее новое уравнение самостоятельно.",
+            "kk": "Ұқсас жаңа теңдеуді өз бетіңше шеш.",
+            "en": "Solve a new similar equation independently."
+          }
+        ],
+        "check": {
+          "ru": "Проверь новый ответ подстановкой.",
+          "kk": "Жаңа жауапты орнына қою арқылы тексер.",
+          "en": "Verify the new answer by substitution."
+        },
+        "trap": {
+          "ru": "Не принимай красивое объяснение за доказательство собственного понимания.",
+          "kk": "Әдемі түсіндірмені өз түсінігіңнің дәлелі деп қабылдама.",
+          "en": "Do not confuse a clear explanation with proof of your own understanding."
+        },
+        "alternative": {
+          "ru": "Объясни метод своими словами другому ученику.",
+          "kk": "Әдісті басқа оқушыға өз сөзіңмен түсіндір.",
+          "en": "Explain the method to another learner in your own words."
+        },
+        "option_rationales": {
+          "Copy answers without reading": {
+            "ru": "Копирование не проверяет навык.",
+            "kk": "Көшіру дағдыны тексермейді.",
+            "en": "Copying does not test skill."
+          },
+          "Ask AI to do all homework": {
+            "ru": "Делегирование не даёт собственной практики.",
+            "kk": "Басқаға тапсыру жеке тәжірибе бермейді.",
+            "en": "Delegation removes personal practice."
+          },
+          "Ask only for the final number": {
+            "ru": "Число не объясняет метод.",
+            "kk": "Сан әдісті түсіндірмейді.",
+            "en": "A number does not explain the method."
+          },
+          "Request a hint, solve, then verify a new problem": {
+            "ru": "Подсказка и новая попытка проверяют перенос навыка.",
+            "kk": "Кеңес пен жаңа әрекет дағдыны жаңа есепке қолдануды тексереді.",
+            "en": "A hint and new attempt test skill transfer."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После разбора 2x+1=7 реши без подсказки 3x+2=14.",
+            "kk": "2x+1=7 талдауынан кейін 3x+2=14 теңдеуін кеңессіз шеш.",
+            "en": "After reviewing 2x+1=7, solve 3x+2=14 without a hint."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "3x=12; x=4; 3×4+2=14",
+            "kk": "3x=12; x=4; 3×4+2=14",
+            "en": "3x=12; x=4; 3×4+2=14"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-081",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "hexadecimal_bit_width",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сколько различных значений можно записать ровно двумя шестнадцатеричными цифрами, включая 00?",
+        "kk": "00-ді қоса, дәл екі оналтылық цифрмен неше түрлі мән жазуға болады?",
+        "en": "How many distinct values can be written with exactly two hexadecimal digits, including 00?"
+      },
+      "answer": "256",
+      "explanation": {
+        "ru": "Каждый шестнадцатеричный разряд имеет 16 возможных значений. Независимые позиции перемножаются.",
+        "kk": "Әр оналтылық разрядтың 16 мүмкін мәні бар. Тәуелсіз орындардың саны көбейтіледі.",
+        "en": "Each hexadecimal digit has 16 possible values. Independent positions multiply."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Каждый шестнадцатеричный разряд имеет 16 возможных значений. Независимые позиции перемножаются.",
+          "kk": "Әр оналтылық разрядтың 16 мүмкін мәні бар. Тәуелсіз орындардың саны көбейтіледі.",
+          "en": "Each hexadecimal digit has 16 possible values. Independent positions multiply."
+        },
+        "hint": {
+          "ru": "Сколько вариантов для каждой из двух позиций?",
+          "kk": "Екі орынның әрқайсысында неше нұсқа бар?",
+          "en": "How many choices are there for each of two positions?"
+        },
+        "steps": [
+          {
+            "ru": "16 choices for first digit",
+            "kk": "16 choices for first digit",
+            "en": "16 choices for first digit"
+          },
+          {
+            "ru": "16 choices for second digit",
+            "kk": "16 choices for second digit",
+            "en": "16 choices for second digit"
+          },
+          {
+            "ru": "16×16=256",
+            "kk": "16×16=256",
+            "en": "16×16=256"
+          }
+        ],
+        "check": {
+          "ru": "00₁₆ through FF₁₆ = 0 through 255",
+          "kk": "00₁₆ through FF₁₆ = 0 through 255",
+          "en": "00₁₆ through FF₁₆ = 0 through 255"
+        },
+        "trap": {
+          "ru": "Максимум 255, но число значений 256, так как 0 тоже считается.",
+          "kk": "Ең үлкен мән 255, бірақ 0 де есептелетіндіктен мән саны 256.",
+          "en": "Maximum is 255, but there are 256 values because zero counts."
+        },
+        "alternative": {
+          "ru": "Две hex-цифры — 8 бит, 2⁸=256.",
+          "kk": "Екі hex цифры — 8 бит, 2⁸=256.",
+          "en": "Two hex digits are 8 bits, 2⁸=256."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько значений представимы тремя hex-цифрами, включая 000?",
+            "kk": "000-ді қоса, үш hex цифрымен неше мән жазылады?",
+            "en": "How many values are representable by three hex digits, including 000?"
+          },
+          "answer": "4096",
+          "solution": {
+            "ru": "16³=4096",
+            "kk": "16³=4096",
+            "en": "16³=4096"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-082",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "audio_pcm_storage",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Несжатое моно-аудио: 8000 отсчётов/с, 16 бит/отсчёт, 3 секунды. Сколько байтов занимают только отсчёты?",
+        "kk": "Сығылмаған моно-аудио: 8000 санақ/с, 16 бит/санақ, 3 секунд. Тек санақтар неше байт алады?",
+        "en": "Uncompressed mono audio: 8000 samples/s, 16 bits/sample, 3 seconds. How many bytes are used by samples alone?"
+      },
+      "answer": "48000",
+      "explanation": {
+        "ru": "Объём PCM-данных зависит от частоты, глубины, длительности и числа каналов.",
+        "kk": "PCM деректерінің көлемі жиілікке, бит тереңдігіне, ұзақтыққа және арна санына тәуелді.",
+        "en": "PCM data size depends on sample rate, bit depth, duration and channel count."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём PCM-данных зависит от частоты, глубины, длительности и числа каналов.",
+          "kk": "PCM деректерінің көлемі жиілікке, бит тереңдігіне, ұзақтыққа және арна санына тәуелді.",
+          "en": "PCM data size depends on sample rate, bit depth, duration and channel count."
+        },
+        "hint": {
+          "ru": "Переведи 16 бит на отсчёт в байты.",
+          "kk": "Әр санақтағы 16 битті байтқа айналдыр.",
+          "en": "Convert 16 bits per sample to bytes."
+        },
+        "steps": [
+          {
+            "ru": "16/8=2 B/sample",
+            "kk": "16/8=2 B/sample",
+            "en": "16/8=2 B/sample"
+          },
+          {
+            "ru": "8000×3=24000 samples",
+            "kk": "8000×3=24000 samples",
+            "en": "8000×3=24000 samples"
+          },
+          {
+            "ru": "24000×2=48000 B",
+            "kk": "24000×2=48000 B",
+            "en": "24000×2=48000 B"
+          }
+        ],
+        "check": {
+          "ru": "48000×8=384000=8000×16×3",
+          "kk": "48000×8=384000=8000×16×3",
+          "en": "48000×8=384000=8000×16×3"
+        },
+        "trap": {
+          "ru": "Не добавляй второй канал: условие явно говорит моно.",
+          "kk": "Екінші арнаны қоспа: шартта моно деп берілген.",
+          "en": "Do not add a second channel: the task specifies mono."
+        },
+        "alternative": {
+          "ru": "Скорость данных 8000×2=16000 B/s; затем умножь на 3.",
+          "kk": "Дерек жылдамдығы 8000×2=16000 B/s; кейін 3-ке көбейт.",
+          "en": "Data rate is 8000×2=16000 B/s; multiply by 3."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Моно, 4000 отсчётов/с, 8 бит, 5 секунд. Сколько байтов?",
+            "kk": "Моно, 4000 санақ/с, 8 бит, 5 секунд. Неше байт?",
+            "en": "Mono, 4000 samples/s, 8 bits, 5 seconds. How many bytes?"
+          },
+          "answer": "20000",
+          "solution": {
+            "ru": "4000×1×5=20000",
+            "kk": "4000×1×5=20000",
+            "en": "4000×1×5=20000"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-083",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "python_slice_step",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет print(sum([2,5,8,11,14,17][1:6:2]))?",
+        "kk": "print(sum([2,5,8,11,14,17][1:6:2])) не шығарады?",
+        "en": "What does print(sum([2,5,8,11,14,17][1:6:2])) print?"
+      },
+      "answer": "33",
+      "explanation": {
+        "ru": "Срез start:stop:step берёт индексы от start до исключённого stop с заданным шагом.",
+        "kk": "start:stop:step тілімі start-тан кірмейтін stop-қа дейін берілген қадаммен индекстерді алады.",
+        "en": "A start:stop:step slice selects indices from start up to excluded stop by the given step."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Срез start:stop:step берёт индексы от start до исключённого stop с заданным шагом.",
+          "kk": "start:stop:step тілімі start-тан кірмейтін stop-қа дейін берілген қадаммен индекстерді алады.",
+          "en": "A start:stop:step slice selects indices from start up to excluded stop by the given step."
+        },
+        "hint": {
+          "ru": "Сначала выпиши индексы, затем значения.",
+          "kk": "Алдымен индекстерді, кейін мәндерді жаз.",
+          "en": "List indices first, then values."
+        },
+        "steps": [
+          {
+            "ru": "indices: 1,3,5",
+            "kk": "indices: 1,3,5",
+            "en": "indices: 1,3,5"
+          },
+          {
+            "ru": "values: 5,11,17",
+            "kk": "values: 5,11,17",
+            "en": "values: 5,11,17"
+          },
+          {
+            "ru": "5+11+17=33",
+            "kk": "5+11+17=33",
+            "en": "5+11+17=33"
+          }
+        ],
+        "check": {
+          "ru": "5+11=16; 16+17=33",
+          "kk": "5+11=16; 16+17=33",
+          "en": "5+11=16; 16+17=33"
+        },
+        "trap": {
+          "ru": "Не бери индексы 0,2,4: начало равно 1.",
+          "kk": "0,2,4 индекстерін алма: басталуы 1.",
+          "en": "Do not select indices 0,2,4: start is 1."
+        },
+        "alternative": {
+          "ru": "Проверь выбранные значения через range(1,6,2).",
+          "kk": "Таңдалған мәндерді range(1,6,2) арқылы тексер.",
+          "en": "Check selected values with range(1,6,2)."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди sum([3,6,9,12,15][0:5:2]).",
+            "kk": "sum([3,6,9,12,15][0:5:2]) тап.",
+            "en": "Find sum([3,6,9,12,15][0:5:2])."
+          },
+          "answer": "27",
+          "solution": {
+            "ru": "3+9+15=27",
+            "kk": "3+9+15=27",
+            "en": "3+9+15=27"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-084",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "python_list_alias",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет код?\na=[2,4]\nb=a\nb.append(9)\nprint(len(a))",
+        "kk": "Код не шығарады?\na=[2,4]\nb=a\nb.append(9)\nprint(len(a))",
+        "en": "What does this code print?\na=[2,4]\nb=a\nb.append(9)\nprint(len(a))"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Присваивание списка другой переменной копирует ссылку, а не создаёт новый список.",
+        "kk": "Тізімді басқа айнымалыға меншіктеу жаңа тізім құрмай, сілтемені көшіреді.",
+        "en": "Assigning a list to another variable copies a reference, not the list."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Присваивание списка другой переменной копирует ссылку, а не создаёт новый список.",
+          "kk": "Тізімді басқа айнымалыға меншіктеу жаңа тізім құрмай, сілтемені көшіреді.",
+          "en": "Assigning a list to another variable copies a reference, not the list."
+        },
+        "hint": {
+          "ru": "Представь две стрелки к одному объекту.",
+          "kk": "Бір объектіге бағытталған екі көрсеткіні елестет.",
+          "en": "Imagine two arrows pointing to one object."
+        },
+        "steps": [
+          {
+            "ru": "a → [2,4]",
+            "kk": "a → [2,4]",
+            "en": "a → [2,4]"
+          },
+          {
+            "ru": "b=a; both refer to [2,4]",
+            "kk": "b=a; both refer to [2,4]",
+            "en": "b=a; both refer to [2,4]"
+          },
+          {
+            "ru": "b.append(9) → [2,4,9]; len(a)=3",
+            "kk": "b.append(9) → [2,4,9]; len(a)=3",
+            "en": "b.append(9) → [2,4,9]; len(a)=3"
+          }
+        ],
+        "check": {
+          "ru": "После append длина общего списка выросла на один.",
+          "kk": "append-тен кейін ортақ тізім ұзындығы бірге артты.",
+          "en": "After append, the shared list grows by one."
+        },
+        "trap": {
+          "ru": "b=a не эквивалентно b=a.copy().",
+          "kk": "b=a және b=a.copy() тең емес.",
+          "en": "b=a is not equivalent to b=a.copy()."
+        },
+        "alternative": {
+          "ru": "Нарисуй один прямоугольник списка и две стрелки a,b.",
+          "kk": "Бір тізім тіктөртбұрышын және a,b екі көрсеткісін сыз.",
+          "en": "Draw one list object with arrows a and b."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "a=[1,2,3]; b=a.copy(); b.append(4). Какова len(a)?",
+            "kk": "a=[1,2,3]; b=a.copy(); b.append(4). len(a) неге тең?",
+            "en": "a=[1,2,3]; b=a.copy(); b.append(4). What is len(a)?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "Копия b — отдельный список; a остаётся длины 3.",
+            "kk": "b көшірмесі — бөлек тізім; a ұзындығы 3 болып қалады.",
+            "en": "b is a separate list; a remains length 3."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-085",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "python_break",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет код?\ns=0\nfor x in [3,5,0,9]:\n    if x==0: break\n    s+=x\nprint(s)",
+        "kk": "Код не шығарады?\ns=0\nfor x in [3,5,0,9]:\n    if x==0: break\n    s+=x\nprint(s)",
+        "en": "What does this code print?\ns=0\nfor x in [3,5,0,9]:\n    if x==0: break\n    s+=x\nprint(s)"
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "break немедленно завершает ближайший цикл, поэтому элементы после остановки не обрабатываются.",
+        "kk": "break ең жақын циклді бірден аяқтайды, сондықтан тоқтаудан кейінгі элементтер өңделмейді.",
+        "en": "break exits the nearest loop immediately; later elements are not processed."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "break немедленно завершает ближайший цикл, поэтому элементы после остановки не обрабатываются.",
+          "kk": "break ең жақын циклді бірден аяқтайды, сондықтан тоқтаудан кейінгі элементтер өңделмейді.",
+          "en": "break exits the nearest loop immediately; later elements are not processed."
+        },
+        "hint": {
+          "ru": "Отметь первое значение 0.",
+          "kk": "Бірінші 0 мәнін белгіле.",
+          "en": "Mark the first zero."
+        },
+        "steps": [
+          {
+            "ru": "x=3 → s=3",
+            "kk": "x=3 → s=3",
+            "en": "x=3 → s=3"
+          },
+          {
+            "ru": "x=5 → s=8",
+            "kk": "x=5 → s=8",
+            "en": "x=5 → s=8"
+          },
+          {
+            "ru": "x=0 → break; print(8)",
+            "kk": "x=0 → break; print(8)",
+            "en": "x=0 → break; print(8)"
+          }
+        ],
+        "check": {
+          "ru": "3+5=8",
+          "kk": "3+5=8",
+          "en": "3+5=8"
+        },
+        "trap": {
+          "ru": "break не означает пропуск только одного элемента; это continue.",
+          "kk": "break бір элементті ғана өткізу емес; ол continue амалы.",
+          "en": "break is not a one-item skip; that is continue."
+        },
+        "alternative": {
+          "ru": "Суммируй только префикс до первого нуля.",
+          "kk": "Бірінші нөлге дейінгі бөлікті ғана қос.",
+          "en": "Sum only the prefix before the first zero."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Тот же код для [4,6,2,0,8]. Что выведется?",
+            "kk": "[4,6,2,0,8] үшін сол код не шығарады?",
+            "en": "Same code for [4,6,2,0,8]. What is printed?"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "4+6+2=12",
+            "kk": "4+6+2=12",
+            "en": "4+6+2=12"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Трассировка",
+            "kk": "Қадамдық орындалу",
+            "en": "Execution trace"
+          },
+          "columns": [
+            {
+              "ru": "x",
+              "kk": "x",
+              "en": "x"
+            },
+            {
+              "ru": "s",
+              "kk": "s",
+              "en": "s"
+            },
+            {
+              "ru": "action",
+              "kk": "action",
+              "en": "action"
+            }
+          ],
+          "rows": [
+            [
+              "3",
+              "3",
+              "add"
+            ],
+            [
+              "5",
+              "8",
+              "add"
+            ],
+            [
+              "0",
+              "8",
+              "break"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-086",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "python_continue",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет код?\ns=0\nfor x in [2,3,4,5]:\n    if x%2==0: continue\n    s+=x\nprint(s)",
+        "kk": "Код не шығарады?\ns=0\nfor x in [2,3,4,5]:\n    if x%2==0: continue\n    s+=x\nprint(s)",
+        "en": "What does this code print?\ns=0\nfor x in [2,3,4,5]:\n    if x%2==0: continue\n    s+=x\nprint(s)"
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "continue пропускает остаток текущей итерации, но не завершает весь цикл.",
+        "kk": "continue ағымдағы айналымның қалғанын өткізіп жібереді, бүкіл циклді аяқтамайды.",
+        "en": "continue skips the rest of the current iteration but does not exit the loop."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "continue пропускает остаток текущей итерации, но не завершает весь цикл.",
+          "kk": "continue ағымдағы айналымның қалғанын өткізіп жібереді, бүкіл циклді аяқтамайды.",
+          "en": "continue skips the rest of the current iteration but does not exit the loop."
+        },
+        "hint": {
+          "ru": "Определи чётные числа по остатку от деления на 2.",
+          "kk": "2-ге бөлгендегі қалдық арқылы жұп сандарды анықта.",
+          "en": "Identify even values by remainder modulo 2."
+        },
+        "steps": [
+          {
+            "ru": "2,4 → skip",
+            "kk": "2,4 → skip",
+            "en": "2,4 → skip"
+          },
+          {
+            "ru": "3 → s=3",
+            "kk": "3 → s=3",
+            "en": "3 → s=3"
+          },
+          {
+            "ru": "5 → s=8",
+            "kk": "5 → s=8",
+            "en": "5 → s=8"
+          }
+        ],
+        "check": {
+          "ru": "3+5=8",
+          "kk": "3+5=8",
+          "en": "3+5=8"
+        },
+        "trap": {
+          "ru": "Не останавливайся на первом чётном: это не break.",
+          "kk": "Бірінші жұп санда тоқтама: бұл break емес.",
+          "en": "Do not stop at the first even number; this is not break."
+        },
+        "alternative": {
+          "ru": "Отфильтруй нечётные значения, затем сложи.",
+          "kk": "Тақ мәндерді сүзіп, кейін қос.",
+          "en": "Filter odd values and then sum."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Тот же код для [6,7,8,9,11]. Что выведется?",
+            "kk": "[6,7,8,9,11] үшін сол код не шығарады?",
+            "en": "Same code for [6,7,8,9,11]. What is printed?"
+          },
+          "answer": "27",
+          "solution": {
+            "ru": "7+9+11=27",
+            "kk": "7+9+11=27",
+            "en": "7+9+11=27"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-087",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "python_function_composition",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет код?\ndef f(x): return x+3\ndef g(x): return 2*x\nprint(g(f(4)))",
+        "kk": "Код не шығарады?\ndef f(x): return x+3\ndef g(x): return 2*x\nprint(g(f(4)))",
+        "en": "What does this code print?\ndef f(x): return x+3\ndef g(x): return 2*x\nprint(g(f(4)))"
+      },
+      "answer": "14",
+      "explanation": {
+        "ru": "При вложенном вызове сначала вычисляется аргумент внешней функции.",
+        "kk": "Кірістірілген шақыруда алдымен сыртқы функцияның аргументі есептеледі.",
+        "en": "In a nested call, evaluate the outer function's argument first."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При вложенном вызове сначала вычисляется аргумент внешней функции.",
+          "kk": "Кірістірілген шақыруда алдымен сыртқы функцияның аргументі есептеледі.",
+          "en": "In a nested call, evaluate the outer function's argument first."
+        },
+        "hint": {
+          "ru": "Начни с внутреннего f(4).",
+          "kk": "Ішкі f(4)-тен баста.",
+          "en": "Start with the inner f(4)."
+        },
+        "steps": [
+          {
+            "ru": "f(4)=4+3=7",
+            "kk": "f(4)=4+3=7",
+            "en": "f(4)=4+3=7"
+          },
+          {
+            "ru": "g(7)=2×7",
+            "kk": "g(7)=2×7",
+            "en": "g(7)=2×7"
+          },
+          {
+            "ru": "return 14",
+            "kk": "return 14",
+            "en": "return 14"
+          }
+        ],
+        "check": {
+          "ru": "2×(4+3)=14",
+          "kk": "2×(4+3)=14",
+          "en": "2×(4+3)=14"
+        },
+        "trap": {
+          "ru": "g(f(4)) отличается от f(g(4)): порядок важен.",
+          "kk": "g(f(4)) және f(g(4)) әртүрлі: рет маңызды.",
+          "en": "g(f(4)) differs from f(g(4)); order matters."
+        },
+        "alternative": {
+          "ru": "Запиши выражение 2(x+3) и подставь x=4.",
+          "kk": "2(x+3) өрнегін жазып, x=4 қой.",
+          "en": "Write 2(x+3) and substitute x=4."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для тех же функций найди f(g(6)).",
+            "kk": "Сол функциялар үшін f(g(6)) тап.",
+            "en": "For the same functions find f(g(6))."
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "g(6)=12; f(12)=15",
+            "kk": "g(6)=12; f(12)=15",
+            "en": "g(6)=12; f(12)=15"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-088",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "algorithm_insertion_shift",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "При вставке числа 3 в начало отсортированного массива [5,7,9,12] элементы сдвигают вправо на одну позицию. Сколько существующих элементов нужно сдвинуть?",
+        "kk": "3 санын сұрыпталған [5,7,9,12] массивінің басына кірістіргенде элементтер бір орын оңға ығысады. Неше бұрынғы элемент ығысады?",
+        "en": "Insert 3 at the start of sorted array [5,7,9,12], shifting elements one position right. How many existing elements must shift?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "При вставке в массив нужно освободить позицию, сдвинув элементы начиная с неё.",
+        "kk": "Массивке кірістіру үшін сол орыннан бастап элементтерді ығыстырып, орын босату керек.",
+        "en": "Array insertion frees a position by shifting elements from that position onward."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При вставке в массив нужно освободить позицию, сдвинув элементы начиная с неё.",
+          "kk": "Массивке кірістіру үшін сол орыннан бастап элементтерді ығыстырып, орын босату керек.",
+          "en": "Array insertion frees a position by shifting elements from that position onward."
+        },
+        "hint": {
+          "ru": "Новая позиция — перед первым элементом.",
+          "kk": "Жаңа орын — бірінші элементтің алдында.",
+          "en": "The new position is before the first element."
+        },
+        "steps": [
+          {
+            "ru": "12: index 3→4; 9: 2→3",
+            "kk": "12: index 3→4; 9: 2→3",
+            "en": "12: index 3→4; 9: 2→3"
+          },
+          {
+            "ru": "7: 1→2; 5: 0→1",
+            "kk": "7: 1→2; 5: 0→1",
+            "en": "7: 1→2; 5: 0→1"
+          },
+          {
+            "ru": "insert 3 at index 0; 4 shifts",
+            "kk": "insert 3 at index 0; 4 shifts",
+            "en": "insert 3 at index 0; 4 shifts"
+          }
+        ],
+        "check": {
+          "ru": "[3,5,7,9,12]",
+          "kk": "[3,5,7,9,12]",
+          "en": "[3,5,7,9,12]"
+        },
+        "trap": {
+          "ru": "Не считай саму запись нового 3 как сдвиг существующего элемента.",
+          "kk": "Жаңа 3-ті жазуды бұрынғы элементтің ығысуы деп санама.",
+          "en": "Do not count writing the new 3 as shifting an existing item."
+        },
+        "alternative": {
+          "ru": "Для длины n и позиции p требуется n−p сдвигов.",
+          "kk": "Ұзындығы n, орны p болса, n−p ығысу керек.",
+          "en": "For length n and insertion index p, n−p shifts are needed."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В [2,4,8,10,12] вставляют 6 на индекс 2. Сколько элементов сдвигается?",
+            "kk": "[2,4,8,10,12] массивіне 6 индекс 2-ге кірістіріледі. Неше элемент ығысады?",
+            "en": "Insert 6 at index 2 in [2,4,8,10,12]. How many elements shift?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "5−2=3",
+            "kk": "5−2=3",
+            "en": "5−2=3"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-089",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "spreadsheet_mixed_reference",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В C2 записано =$A2*B$1. Формулу копируют в D3. A3=6, C1=4. Каков результат D3?",
+        "kk": "C2-де =$A2*B$1 жазылған. Формула D3-ке көшіріледі. A3=6, C1=4. D3 нәтижесі қандай?",
+        "en": "C2 contains =$A2*B$1. Copy it to D3. A3=6, C1=4. What is D3?"
+      },
+      "answer": "24",
+      "explanation": {
+        "ru": "Смешанная ссылка фиксирует только часть со знаком $: столбец или строку.",
+        "kk": "Аралас сілтеме $ белгісі бар бөлікті ғана бекітеді: бағанды не жолды.",
+        "en": "A mixed reference fixes only the part marked with $: column or row."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Смешанная ссылка фиксирует только часть со знаком $: столбец или строку.",
+          "kk": "Аралас сілтеме $ белгісі бар бөлікті ғана бекітеді: бағанды не жолды.",
+          "en": "A mixed reference fixes only the part marked with $: column or row."
+        },
+        "hint": {
+          "ru": "Определи сдвиг на один столбец и одну строку.",
+          "kk": "Бір бағанға және бір жолға ығысуды анықта.",
+          "en": "Identify the shift of one column and one row."
+        },
+        "steps": [
+          {
+            "ru": "$A2 → $A3",
+            "kk": "$A2 → $A3",
+            "en": "$A2 → $A3"
+          },
+          {
+            "ru": "B$1 → C$1",
+            "kk": "B$1 → C$1",
+            "en": "B$1 → C$1"
+          },
+          {
+            "ru": "D3: =$A3*C$1 = 6×4 = 24",
+            "kk": "D3: =$A3*C$1 = 6×4 = 24",
+            "en": "D3: =$A3*C$1 = 6×4 = 24"
+          }
+        ],
+        "check": {
+          "ru": "A остаётся A, строка 1 остаётся 1.",
+          "kk": "A бағаны A болып, 1-жол 1 болып қалады.",
+          "en": "Column A and row 1 stay fixed."
+        },
+        "trap": {
+          "ru": "Не фиксируй всю ссылку, если $ стоит только перед одной частью.",
+          "kk": "$ бір бөліктің алдында ғана тұрса, бүкіл сілтемені бекітпе.",
+          "en": "Do not freeze an entire reference when only one part has $."
+        },
+        "alternative": {
+          "ru": "Отдельно нарисуй правило изменения столбца и строки.",
+          "kk": "Баған мен жолдың өзгеру ережесін бөлек сыз.",
+          "en": "Diagram column and row movement separately."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "C2 содержит ту же формулу; её копируют в E4. A4=7, D1=5. Каков результат?",
+            "kk": "C2-де сол формула; оны E4-ке көшіреді. A4=7, D1=5. Нәтиже қандай?",
+            "en": "Copy the same C2 formula to E4. A4=7, D1=5. What is the result?"
+          },
+          "answer": "35",
+          "solution": {
+            "ru": "=$A4*D$1 = 7×5=35",
+            "kk": "=$A4*D$1 = 7×5=35",
+            "en": "=$A4*D$1 = 7×5=35"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-090",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "spreadsheet_weighted_average",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В A1:A3 веса 2,3,5, в B1:B3 баллы 80,90,100. Найди =SUMPRODUCT(A1:A3,B1:B3)/SUM(A1:A3).",
+        "kk": "A1:A3 ішінде салмақтар 2,3,5, B1:B3 ішінде балдар 80,90,100. =SUMPRODUCT(A1:A3,B1:B3)/SUM(A1:A3) тап.",
+        "en": "A1:A3 contain weights 2,3,5; B1:B3 contain scores 80,90,100. Find =SUMPRODUCT(A1:A3,B1:B3)/SUM(A1:A3)."
+      },
+      "answer": "93",
+      "explanation": {
+        "ru": "Взвешенное среднее учитывает вклад каждого балла пропорционально весу.",
+        "kk": "Салмақталған орта әр балдың салмағына сәйкес үлесін ескереді.",
+        "en": "A weighted mean accounts for each score in proportion to its weight."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Взвешенное среднее учитывает вклад каждого балла пропорционально весу.",
+          "kk": "Салмақталған орта әр балдың салмағына сәйкес үлесін ескереді.",
+          "en": "A weighted mean accounts for each score in proportion to its weight."
+        },
+        "hint": {
+          "ru": "Умножь каждую пару и раздели сумму произведений на сумму весов.",
+          "kk": "Әр жұпты көбейтіп, көбейтінділер қосындысын салмақтар қосындысына бөл.",
+          "en": "Multiply each pair and divide the sum of products by total weight."
+        },
+        "steps": [
+          {
+            "ru": "2×80+3×90+5×100=930",
+            "kk": "2×80+3×90+5×100=930",
+            "en": "2×80+3×90+5×100=930"
+          },
+          {
+            "ru": "2+3+5=10",
+            "kk": "2+3+5=10",
+            "en": "2+3+5=10"
+          },
+          {
+            "ru": "930/10=93",
+            "kk": "930/10=93",
+            "en": "930/10=93"
+          }
+        ],
+        "check": {
+          "ru": "93 находится между 80 и 100 и выше простого среднего 90.",
+          "kk": "93 саны 80 мен 100 арасында және қарапайым орта 90-нан жоғары.",
+          "en": "93 lies between 80 and 100, above the unweighted mean 90."
+        },
+        "trap": {
+          "ru": "Не дели на число строк 3: знаменатель — сумма весов.",
+          "kk": "3 жол санына бөлме: бөлім — салмақтар қосындысы.",
+          "en": "Do not divide by the three rows; denominator is total weight."
+        },
+        "alternative": {
+          "ru": "Представь 80 дважды, 90 трижды, 100 пять раз.",
+          "kk": "80-ді екі, 90-ды үш, 100-ді бес рет елестет.",
+          "en": "Imagine two 80s, three 90s and five 100s."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Веса 1,3, баллы 60,100. Найди взвешенное среднее.",
+            "kk": "Салмақтар 1,3, балдар 60,100. Салмақталған ортаны тап.",
+            "en": "Weights 1,3; scores 60,100. Find the weighted mean."
+          },
+          "answer": "90",
+          "solution": {
+            "ru": "(60+300)/4=90",
+            "kk": "(60+300)/4=90",
+            "en": "(60+300)/4=90"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-091",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "logic_demorgan_count",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Для булевых A,B сколько из четырёх комбинаций делают not (A and B) истинным?",
+        "kk": "A,B логикалық айнымалыларының төрт комбинациясының нешесінде not (A and B) ақиқат?",
+        "en": "For Boolean A,B, how many of the four combinations make not (A and B) true?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "По закону де Моргана not(A and B) эквивалентно (not A) or (not B).",
+        "kk": "Де Морган заңы бойынша not(A and B) өрнегі (not A) or (not B)-ге тең.",
+        "en": "By De Morgan's law, not(A and B) equals (not A) or (not B)."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "По закону де Моргана not(A and B) эквивалентно (not A) or (not B).",
+          "kk": "Де Морган заңы бойынша not(A and B) өрнегі (not A) or (not B)-ге тең.",
+          "en": "By De Morgan's law, not(A and B) equals (not A) or (not B)."
+        },
+        "hint": {
+          "ru": "Найди единственный случай, когда A and B истинно, и инвертируй.",
+          "kk": "A and B ақиқат болатын жалғыз жағдайды тауып, терісте.",
+          "en": "Find the sole true case for A and B, then negate."
+        },
+        "steps": [
+          {
+            "ru": "FF,FT,TF → AND false",
+            "kk": "FF,FT,TF → AND false",
+            "en": "FF,FT,TF → AND false"
+          },
+          {
+            "ru": "TT → AND true",
+            "kk": "TT → AND true",
+            "en": "TT → AND true"
+          },
+          {
+            "ru": "NOT inverts → 3 true rows",
+            "kk": "NOT inverts → 3 true rows",
+            "en": "NOT inverts → 3 true rows"
+          }
+        ],
+        "check": {
+          "ru": "4−1=3",
+          "kk": "4−1=3",
+          "en": "4−1=3"
+        },
+        "trap": {
+          "ru": "При переносе отрицания AND меняется на OR.",
+          "kk": "Терістеуді ішке өткізгенде AND OR-ға ауысады.",
+          "en": "Moving negation inward changes AND to OR."
+        },
+        "alternative": {
+          "ru": "Построй таблицу истинности для обеих форм.",
+          "kk": "Екі өрнек үшін ақиқаттық кестесін құр.",
+          "en": "Build truth tables for both forms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько комбинаций делают not(A or B) истинным?",
+            "kk": "not(A or B) неше комбинацияда ақиқат?",
+            "en": "How many combinations make not(A or B) true?"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "Только FF: одна комбинация.",
+            "kk": "Тек FF: бір комбинация.",
+            "en": "Only FF: one combination."
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Трассировка",
+            "kk": "Қадамдық орындалу",
+            "en": "Execution trace"
+          },
+          "columns": [
+            {
+              "ru": "A",
+              "kk": "A",
+              "en": "A"
+            },
+            {
+              "ru": "B",
+              "kk": "B",
+              "en": "B"
+            },
+            {
+              "ru": "not(A and B)",
+              "kk": "not(A and B)",
+              "en": "not(A and B)"
+            }
+          ],
+          "rows": [
+            [
+              "F",
+              "F",
+              "T"
+            ],
+            [
+              "F",
+              "T",
+              "T"
+            ],
+            [
+              "T",
+              "F",
+              "T"
+            ],
+            [
+              "T",
+              "T",
+              "F"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-092",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "bitmask_and",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет print(13 & 6) в Python?",
+        "kk": "Python тілінде print(13 & 6) не шығарады?",
+        "en": "What does print(13 & 6) print in Python?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Побитовое AND сохраняет единицу только в позициях, где оба числа имеют единицу.",
+        "kk": "Биттік AND екі санда да бірлік бар разрядта ғана бірлікті сақтайды.",
+        "en": "Bitwise AND retains a one only where both operands have a one."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Побитовое AND сохраняет единицу только в позициях, где оба числа имеют единицу.",
+          "kk": "Биттік AND екі санда да бірлік бар разрядта ғана бірлікті сақтайды.",
+          "en": "Bitwise AND retains a one only where both operands have a one."
+        },
+        "hint": {
+          "ru": "Запиши оба числа в двоичном виде с четырьмя разрядами.",
+          "kk": "Екі санды төрт разрядты екілік түрде жаз.",
+          "en": "Write both numbers in four-bit binary."
+        },
+        "steps": [
+          {
+            "ru": "13=1101₂; 6=0110₂",
+            "kk": "13=1101₂; 6=0110₂",
+            "en": "13=1101₂; 6=0110₂"
+          },
+          {
+            "ru": "1101 & 0110 = 0100",
+            "kk": "1101 & 0110 = 0100",
+            "en": "1101 & 0110 = 0100"
+          },
+          {
+            "ru": "0100₂=4",
+            "kk": "0100₂=4",
+            "en": "0100₂=4"
+          }
+        ],
+        "check": {
+          "ru": "Общий установленный бит имеет вес 4.",
+          "kk": "Ортақ орнатылған биттің салмағы 4.",
+          "en": "The shared set bit has weight 4."
+        },
+        "trap": {
+          "ru": "& работает с отдельными битами; and для целых возвращает один из операндов.",
+          "kk": "& жеке биттермен жұмыс істейді; бүтін сандар үшін and операндтардың бірін қайтарады.",
+          "en": "& operates on bits; and on integers returns one of the operands."
+        },
+        "alternative": {
+          "ru": "Сравни множества весов {8,4,1} и {4,2}; пересечение {4}.",
+          "kk": "{8,4,1} және {4,2} салмақ жиындарын салыстыр; қиылысуы {4}.",
+          "en": "Intersect the weight sets {8,4,1} and {4,2}: {4}."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Чему равно 11 & 7?",
+            "kk": "11 & 7 неге тең?",
+            "en": "What is 11 & 7?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "1011 & 0111 = 0011₂=3",
+            "kk": "1011 & 0111 = 0011₂=3",
+            "en": "1011 & 0111 = 0011₂=3"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-093",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_where_and",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Таблица scores содержит (score,passed): (90,1),(80,0),(79,1),(85,1). Сколько строк вернёт SELECT * FROM scores WHERE score>=80 AND passed=1?",
+        "kk": "scores кестесінде (score,passed): (90,1),(80,0),(79,1),(85,1) бар. SELECT * FROM scores WHERE score>=80 AND passed=1 неше жол қайтарады?",
+        "en": "Table scores has (score,passed): (90,1),(80,0),(79,1),(85,1). How many rows does SELECT * FROM scores WHERE score>=80 AND passed=1 return?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "WHERE с AND оставляет строки, где истинны оба условия.",
+        "kk": "AND бар WHERE екі шарты да ақиқат жолдарды қалдырады.",
+        "en": "WHERE with AND keeps rows for which both predicates are true."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "WHERE с AND оставляет строки, где истинны оба условия.",
+          "kk": "AND бар WHERE екі шарты да ақиқат жолдарды қалдырады.",
+          "en": "WHERE with AND keeps rows for which both predicates are true."
+        },
+        "hint": {
+          "ru": "Проверь оба условия отдельно для каждой строки.",
+          "kk": "Әр жолға екі шартты бөлек тексер.",
+          "en": "Check both predicates for each row."
+        },
+        "steps": [
+          {
+            "ru": "(90,1) → yes; (80,0) → no",
+            "kk": "(90,1) → yes; (80,0) → no",
+            "en": "(90,1) → yes; (80,0) → no"
+          },
+          {
+            "ru": "(79,1) → no; (85,1) → yes",
+            "kk": "(79,1) → no; (85,1) → yes",
+            "en": "(79,1) → no; (85,1) → yes"
+          },
+          {
+            "ru": "count=2",
+            "kk": "count=2",
+            "en": "count=2"
+          }
+        ],
+        "check": {
+          "ru": "Обе выбранные строки имеют score≥80 и passed=1.",
+          "kk": "Таңдалған екі жолда score≥80 және passed=1.",
+          "en": "Both selected rows have score≥80 and passed=1."
+        },
+        "trap": {
+          "ru": "Не оставляй 80,0 только из-за подходящего балла.",
+          "kk": "Балы сәйкес деп 80,0 жолын қалдырма.",
+          "en": "Do not retain 80,0 just because the score qualifies."
+        },
+        "alternative": {
+          "ru": "Пересечение множества подходящих баллов и прошедших учеников.",
+          "kk": "Сәйкес балдар мен өткен оқушылар жиындарының қиылысуы.",
+          "en": "Intersect rows meeting the score criterion with passed rows."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для (80,1),(99,1),(80,0) сколько строк проходит тот же фильтр?",
+            "kk": "(80,1),(99,1),(80,0) үшін сол сүзгіден неше жол өтеді?",
+            "en": "For (80,1),(99,1),(80,0), how many rows pass the same filter?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "2",
+            "kk": "2",
+            "en": "2"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Трассировка",
+            "kk": "Қадамдық орындалу",
+            "en": "Execution trace"
+          },
+          "columns": [
+            {
+              "ru": "score",
+              "kk": "score",
+              "en": "score"
+            },
+            {
+              "ru": "passed",
+              "kk": "passed",
+              "en": "passed"
+            },
+            {
+              "ru": "match",
+              "kk": "match",
+              "en": "match"
+            }
+          ],
+          "rows": [
+            [
+              "90",
+              "1",
+              "yes"
+            ],
+            [
+              "80",
+              "0",
+              "no"
+            ],
+            [
+              "79",
+              "1",
+              "no"
+            ],
+            [
+              "85",
+              "1",
+              "yes"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-094",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_distinct_count",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Таблица t содержит city: 'A','B','A',NULL,'C',NULL. Чему равно SELECT COUNT(DISTINCT city) FROM t?",
+        "kk": "t кестесінде city: 'A','B','A',NULL,'C',NULL бар. SELECT COUNT(DISTINCT city) FROM t неге тең?",
+        "en": "Table t has city: 'A','B','A',NULL,'C',NULL. What is SELECT COUNT(DISTINCT city) FROM t?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "COUNT(DISTINCT столбец) считает разные ненулевые (не NULL) значения.",
+        "kk": "COUNT(DISTINCT баған) әртүрлі NULL емес мәндерді санайды.",
+        "en": "COUNT(DISTINCT column) counts distinct non-NULL values."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "COUNT(DISTINCT столбец) считает разные ненулевые (не NULL) значения.",
+          "kk": "COUNT(DISTINCT баған) әртүрлі NULL емес мәндерді санайды.",
+          "en": "COUNT(DISTINCT column) counts distinct non-NULL values."
+        },
+        "hint": {
+          "ru": "Убери NULL и повторения.",
+          "kk": "NULL мен қайталануларды алып таста.",
+          "en": "Remove NULLs and duplicates."
+        },
+        "steps": [
+          {
+            "ru": "non-NULL: A,B,A,C",
+            "kk": "non-NULL: A,B,A,C",
+            "en": "non-NULL: A,B,A,C"
+          },
+          {
+            "ru": "distinct: A,B,C",
+            "kk": "distinct: A,B,C",
+            "en": "distinct: A,B,C"
+          },
+          {
+            "ru": "COUNT=3",
+            "kk": "COUNT=3",
+            "en": "COUNT=3"
+          }
+        ],
+        "check": {
+          "ru": "COUNT(city)=4, но COUNT(DISTINCT city)=3.",
+          "kk": "COUNT(city)=4, ал COUNT(DISTINCT city)=3.",
+          "en": "COUNT(city)=4, but COUNT(DISTINCT city)=3."
+        },
+        "trap": {
+          "ru": "NULL не является ещё одним учитываемым городом в COUNT.",
+          "kk": "NULL COUNT үшін тағы бір саналатын қала емес.",
+          "en": "NULL is not an additional counted city in COUNT."
+        },
+        "alternative": {
+          "ru": "Сформируй множество известных городов и измерь его размер.",
+          "kk": "Белгілі қалалар жиынын құрып, оның өлшемін тап.",
+          "en": "Form a set of known cities and count its elements."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для city: 'X','X',NULL,'Y','Y' найди COUNT(DISTINCT city).",
+            "kk": "city: 'X','X',NULL,'Y','Y' үшін COUNT(DISTINCT city) тап.",
+            "en": "For city: 'X','X',NULL,'Y','Y', find COUNT(DISTINCT city)."
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "X,Y → 2",
+            "kk": "X,Y → 2",
+            "en": "X,Y → 2"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-095",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_having_count",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В таблице orders seller_id: 1,1,2,3,3,3. Сколько строк вернёт SELECT seller_id FROM orders GROUP BY seller_id HAVING COUNT(*)>=2?",
+        "kk": "orders кестесінде seller_id: 1,1,2,3,3,3 бар. SELECT seller_id FROM orders GROUP BY seller_id HAVING COUNT(*)>=2 неше жол қайтарады?",
+        "en": "Table orders has seller_id: 1,1,2,3,3,3. How many rows does SELECT seller_id FROM orders GROUP BY seller_id HAVING COUNT(*)>=2 return?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "GROUP BY образует группы; HAVING фильтрует уже сформированные группы по агрегату.",
+        "kk": "GROUP BY топтар құрады; HAVING құрылған топтарды агрегат бойынша сүзеді.",
+        "en": "GROUP BY creates groups; HAVING filters groups using an aggregate."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "GROUP BY образует группы; HAVING фильтрует уже сформированные группы по агрегату.",
+          "kk": "GROUP BY топтар құрады; HAVING құрылған топтарды агрегат бойынша сүзеді.",
+          "en": "GROUP BY creates groups; HAVING filters groups using an aggregate."
+        },
+        "hint": {
+          "ru": "Посчитай строки по каждому seller_id.",
+          "kk": "Әр seller_id бойынша жолдарды сана.",
+          "en": "Count rows for each seller_id."
+        },
+        "steps": [
+          {
+            "ru": "1→2; 2→1; 3→3",
+            "kk": "1→2; 2→1; 3→3",
+            "en": "1→2; 2→1; 3→3"
+          },
+          {
+            "ru": "2>=2; 1<2; 3>=2",
+            "kk": "2>=2; 1<2; 3>=2",
+            "en": "2>=2; 1<2; 3>=2"
+          },
+          {
+            "ru": "groups 1,3 → 2 rows",
+            "kk": "groups 1,3 → 2 rows",
+            "en": "groups 1,3 → 2 rows"
+          }
+        ],
+        "check": {
+          "ru": "Результат содержит по одной строке на выбранного продавца.",
+          "kk": "Нәтижеде әр таңдалған сатушыға бір жолдан келеді.",
+          "en": "The result has one row per qualifying seller."
+        },
+        "trap": {
+          "ru": "Не считай пять исходных строк двух групп: SELECT выдаёт две группы.",
+          "kk": "Екі топтағы бес бастапқы жолды санама: SELECT екі топты береді.",
+          "en": "Do not count the five underlying rows: SELECT returns two groups."
+        },
+        "alternative": {
+          "ru": "Таблица частот seller_id: (1,2),(2,1),(3,3), затем фильтр.",
+          "kk": "seller_id жиілік кестесі: (1,2),(2,1),(3,3), кейін сүзгі.",
+          "en": "Frequency table (1,2),(2,1),(3,3), then filter."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для seller_id 4,4,5,5,6,7,7 сколько групп пройдёт тот же HAVING?",
+            "kk": "seller_id 4,4,5,5,6,7,7 үшін сол HAVING-тен неше топ өтеді?",
+            "en": "For seller_id 4,4,5,5,6,7,7, how many groups pass the same HAVING?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "4,5,7 → 3",
+            "kk": "4,5,7 → 3",
+            "en": "4,5,7 → 3"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-096",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_left_join_unmatched",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Таблица pupils: id 1,2,3. Таблица results: pupil_id 1,1,3. Сколько строк вернёт SELECT * FROM pupils p LEFT JOIN results r ON p.id=r.pupil_id?",
+        "kk": "pupils кестесі: id 1,2,3. results кестесі: pupil_id 1,1,3. SELECT * FROM pupils p LEFT JOIN results r ON p.id=r.pupil_id неше жол қайтарады?",
+        "en": "Table pupils: id 1,2,3. Table results: pupil_id 1,1,3. How many rows does SELECT * FROM pupils p LEFT JOIN results r ON p.id=r.pupil_id return?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "LEFT JOIN сохраняет каждую левую строку; несколько совпадений дают несколько строк, отсутствие совпадения — одну с NULL справа.",
+        "kk": "LEFT JOIN әр сол жақ жолды сақтайды; бірнеше сәйкестік бірнеше жол, сәйкестік жоқ болса оң жағы NULL болатын бір жол береді.",
+        "en": "LEFT JOIN preserves each left row; multiple matches produce multiple rows, no match produces one NULL-extended row."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "LEFT JOIN сохраняет каждую левую строку; несколько совпадений дают несколько строк, отсутствие совпадения — одну с NULL справа.",
+          "kk": "LEFT JOIN әр сол жақ жолды сақтайды; бірнеше сәйкестік бірнеше жол, сәйкестік жоқ болса оң жағы NULL болатын бір жол береді.",
+          "en": "LEFT JOIN preserves each left row; multiple matches produce multiple rows, no match produces one NULL-extended row."
+        },
+        "hint": {
+          "ru": "Посчитай совпадения по каждому id и добавь одну строку для отсутствующих.",
+          "kk": "Әр id бойынша сәйкестіктерді сана, сәйкестігі жоққа бір жол қос.",
+          "en": "Count matches per id and include one row for unmatched ids."
+        },
+        "steps": [
+          {
+            "ru": "id 1 → 2 matches",
+            "kk": "id 1 → 2 matches",
+            "en": "id 1 → 2 matches"
+          },
+          {
+            "ru": "id 2 → 0 matches → 1 NULL-extended row",
+            "kk": "id 2 → 0 matches → 1 NULL-extended row",
+            "en": "id 2 → 0 matches → 1 NULL-extended row"
+          },
+          {
+            "ru": "id 3 → 1 match; 2+1+1=4",
+            "kk": "id 3 → 1 match; 2+1+1=4",
+            "en": "id 3 → 1 match; 2+1+1=4"
+          }
+        ],
+        "check": {
+          "ru": "Все три левых id присутствуют, один повторяется.",
+          "kk": "Сол жақтағы үш id түгел бар, біреуі қайталанады.",
+          "en": "All three left ids appear; one is repeated."
+        },
+        "trap": {
+          "ru": "LEFT JOIN не гарантирует ровно столько строк, сколько слева.",
+          "kk": "LEFT JOIN сол жақтағыдай дәл жол санын кепілдемейді.",
+          "en": "LEFT JOIN does not guarantee the same row count as the left table."
+        },
+        "alternative": {
+          "ru": "Для каждой левой строки считай max(1, число совпадений).",
+          "kk": "Әр сол жақ жол үшін max(1, сәйкестік саны) есепте.",
+          "en": "Sum max(1, match count) for every left row."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Слева id 4,5; справа pupil_id 4,4,4. Сколько строк вернёт LEFT JOIN?",
+            "kk": "Сол жақта id 4,5; оң жақта pupil_id 4,4,4. LEFT JOIN неше жол қайтарады?",
+            "en": "Left ids 4,5; right pupil_ids 4,4,4. How many rows does LEFT JOIN return?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "3+1=4",
+            "kk": "3+1=4",
+            "en": "3+1=4"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-097",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "https_scope",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Что гарантирует HTTPS при корректно проверенном сертификате и нормальном TLS-соединении?",
+        "kk": "Сертификат дұрыс тексеріліп, TLS байланысы қалыпты болғанда HTTPS нені қамтамасыз етеді?",
+        "en": "What does HTTPS provide with a correctly validated certificate and a normal TLS connection?"
+      },
+      "options_en": [
+        "All website claims are true",
+        "Protected channel and server authentication",
+        "The site collects no data",
+        "Every downloaded file is safe"
+      ],
+      "options_localized": [
+        {
+          "ru": "Все факты сайта верны",
+          "kk": "Сайттағы барлық дерек дұрыс",
+          "en": "All website claims are true"
+        },
+        {
+          "ru": "Защищённый канал и проверка подлинности сервера",
+          "kk": "Қорғалған арна және сервер түпнұсқалығын тексеру",
+          "en": "Protected channel and server authentication"
+        },
+        {
+          "ru": "Сайт не собирает данные",
+          "kk": "Сайт дерек жинамайды",
+          "en": "The site collects no data"
+        },
+        {
+          "ru": "Любой скачанный файл безопасен",
+          "kk": "Кез келген жүктелген файл қауіпсіз",
+          "en": "Every downloaded file is safe"
+        }
+      ],
+      "key": "B",
+      "answer_en": "Protected channel and server authentication",
+      "explanation": {
+        "ru": "TLS защищает данные в пути между клиентом и подтверждённым сервером, но не подтверждает правдивость содержимого сайта.",
+        "kk": "TLS клиент пен расталған сервер арасындағы тасымалдауда деректерді қорғайды, бірақ сайт мазмұнының шындығын дәлелдемейді.",
+        "en": "TLS protects data in transit between the client and authenticated server, but does not prove the site's content is truthful."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "TLS защищает данные в пути между клиентом и подтверждённым сервером, но не подтверждает правдивость содержимого сайта.",
+          "kk": "TLS клиент пен расталған сервер арасындағы тасымалдауда деректерді қорғайды, бірақ сайт мазмұнының шындығын дәлелдемейді.",
+          "en": "TLS protects data in transit between the client and authenticated server, but does not prove the site's content is truthful."
+        },
+        "hint": {
+          "ru": "Различай защищённость канала и доверие к содержимому.",
+          "kk": "Арнаның қорғалуын мазмұнға сенуден ажырат.",
+          "en": "Distinguish channel security from trust in content."
+        },
+        "steps": [
+          {
+            "ru": "Клиент проверяет сертификат для имени сервера.",
+            "kk": "Клиент сервер атауының сертификатын тексереді.",
+            "en": "The client validates the certificate for the server name."
+          },
+          {
+            "ru": "TLS защищает обмен от чтения и изменения в пути при соблюдении предпосылок безопасности.",
+            "kk": "Қауіпсіздік алғышарттары орындалса, TLS тасымалдауда оқудан және өзгертуден қорғайды.",
+            "en": "Under its security assumptions, TLS protects exchange from reading and alteration in transit."
+          },
+          {
+            "ru": "Сам сайт всё ещё нужно оценивать отдельно.",
+            "kk": "Сайттың өзін бөлек бағалау қажет.",
+            "en": "The site itself still needs separate evaluation."
+          }
+        ],
+        "check": {
+          "ru": "Поддельный по смыслу сайт тоже может иметь действующий сертификат для своего домена.",
+          "kk": "Мазмұны алдамшы сайттың да өз доменіне жарамды сертификаты болуы мүмкін.",
+          "en": "A deceptive site can also have a valid certificate for its own domain."
+        },
+        "trap": {
+          "ru": "Значок замка не означает, что любая просьба сайта безопасна.",
+          "kk": "Құлып белгісі сайттың кез келген сұрауы қауіпсіз дегенді білдірмейді.",
+          "en": "A lock icon does not make every site request safe."
+        },
+        "alternative": {
+          "ru": "Проверь точное доменное имя и назначение запроса отдельно от HTTPS.",
+          "kk": "Доменнің дәл атауын және сұрау мақсатын HTTPS-тен бөлек тексер.",
+          "en": "Check the exact domain and purpose of a request separately from HTTPS."
+        },
+        "option_rationales": {
+          "All website claims are true": {
+            "ru": "TLS не проверяет факты.",
+            "kk": "TLS деректердің шындығын тексермейді.",
+            "en": "TLS does not fact-check content."
+          },
+          "Protected channel and server authentication": {
+            "ru": "Это назначение корректно настроенного HTTPS.",
+            "kk": "Бұл дұрыс бапталған HTTPS мақсаты.",
+            "en": "This is the purpose of correctly configured HTTPS."
+          },
+          "The site collects no data": {
+            "ru": "Сервер может сохранять полученные сведения.",
+            "kk": "Сервер алынған мәліметті сақтай алады.",
+            "en": "The server can store received information."
+          },
+          "Every downloaded file is safe": {
+            "ru": "TLS не анализирует вредоносность файла.",
+            "kk": "TLS файлдың зияндылығын талдамайды.",
+            "en": "TLS does not analyze a file for malware."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Можно ли считать сайт надёжным лишь потому, что он использует HTTPS?",
+            "kk": "Сайт HTTPS қолданғаны үшін ғана сенімді деп санауға бола ма?",
+            "en": "Can a website be considered trustworthy solely because it uses HTTPS?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "Нет. Проверь домен, репутацию и содержание запроса.",
+            "kk": "Жоқ. Доменді, беделін және сұрау мазмұнын тексер.",
+            "en": "No. Check the domain, reputation and request."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-098",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "least_privilege",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Приложение показывает расписание уроков из БД, но не изменяет его. Какие права лучше выдать его учётной записи?",
+        "kk": "Қолданба ДҚ-дан сабақ кестесін көрсетеді, бірақ өзгертпейді. Оның тіркелгісіне қандай құқық берген дұрыс?",
+        "en": "An app reads lesson schedules from a database but never modifies them. What permissions should its account receive?"
+      },
+      "options_en": [
+        "Full administrator privileges",
+        "DELETE on all tables",
+        "SELECT only on required data",
+        "Permission to reset all users' passwords"
+      ],
+      "options_localized": [
+        {
+          "ru": "Все права администратора",
+          "kk": "Әкімшінің барлық құқығы",
+          "en": "Full administrator privileges"
+        },
+        {
+          "ru": "DELETE для всех таблиц",
+          "kk": "Барлық кестеге DELETE",
+          "en": "DELETE on all tables"
+        },
+        {
+          "ru": "SELECT только на нужные данные",
+          "kk": "Тек қажетті деректерге SELECT",
+          "en": "SELECT only on required data"
+        },
+        {
+          "ru": "Право менять пароли всех пользователей",
+          "kk": "Барлық пайдаланушы құпиясөзін өзгерту құқығы",
+          "en": "Permission to reset all users' passwords"
+        }
+      ],
+      "key": "C",
+      "answer_en": "SELECT only on required data",
+      "explanation": {
+        "ru": "Принцип минимальных привилегий ограничивает права теми операциями и ресурсами, которые действительно нужны.",
+        "kk": "Ең аз артықшылық қағидасы құқықтарды нақты қажет амалдар мен ресурстарға шектейді.",
+        "en": "Least privilege grants only operations and resources actually required."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Принцип минимальных привилегий ограничивает права теми операциями и ресурсами, которые действительно нужны.",
+          "kk": "Ең аз артықшылық қағидасы құқықтарды нақты қажет амалдар мен ресурстарға шектейді.",
+          "en": "Least privilege grants only operations and resources actually required."
+        },
+        "hint": {
+          "ru": "Определи, нужна ли запись или только чтение.",
+          "kk": "Жазу керек пе, әлде тек оқу ма — анықта.",
+          "en": "Determine whether writing is needed or only reading."
+        },
+        "steps": [
+          {
+            "ru": "Требование: показывать расписание.",
+            "kk": "Талап: кестені көрсету.",
+            "en": "Requirement: display schedules."
+          },
+          {
+            "ru": "Достаточно чтения нужных данных.",
+            "kk": "Қажетті деректерді оқу жеткілікті.",
+            "en": "Reading the required data suffices."
+          },
+          {
+            "ru": "Не выдавай права UPDATE, DELETE или администратора без необходимости.",
+            "kk": "Қажетсіз UPDATE, DELETE немесе әкімші құқықтарын берме.",
+            "en": "Do not grant UPDATE, DELETE or administrator rights unnecessarily."
+          }
+        ],
+        "check": {
+          "ru": "Учётная запись способна прочитать расписание, но не изменить его.",
+          "kk": "Тіркелгі кестені оқи алады, бірақ өзгерте алмайды.",
+          "en": "The account can read the schedule but cannot change it."
+        },
+        "trap": {
+          "ru": "Не используй учётную запись владельца БД для обычного просмотра.",
+          "kk": "Кәдімгі көру үшін ДҚ иесінің тіркелгісін қолданба.",
+          "en": "Do not use the database owner account for routine viewing."
+        },
+        "alternative": {
+          "ru": "Выдели представление с нужными полями и выдай SELECT на него.",
+          "kk": "Қажетті өрістері бар көрініс құрып, оған SELECT бер.",
+          "en": "Expose a view with required fields and grant SELECT on it."
+        },
+        "option_rationales": {
+          "Full administrator privileges": {
+            "ru": "Избыточные права увеличивают последствия ошибок.",
+            "kk": "Артық құқық қателер салдарын арттырады.",
+            "en": "Excess privilege increases impact of errors."
+          },
+          "DELETE on all tables": {
+            "ru": "Удаление не требуется для просмотра.",
+            "kk": "Көру үшін жою қажет емес.",
+            "en": "Deletion is unnecessary for reading."
+          },
+          "SELECT only on required data": {
+            "ru": "Минимальное право соответствует функции.",
+            "kk": "Ең аз құқық қызметке сәйкес.",
+            "en": "Minimal access matches the function."
+          },
+          "Permission to reset all users' passwords": {
+            "ru": "Управление пользователями не относится к расписанию.",
+            "kk": "Пайдаланушыларды басқару кестеге қатысты емес.",
+            "en": "User management is unrelated to schedule display."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Нужно ли давать UPDATE сервису, который только читает оценки?",
+            "kk": "Тек бағаларды оқитын сервиске UPDATE беру қажет пе?",
+            "en": "Does a read-only grades service need UPDATE?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "Нет, достаточно ограниченного права чтения.",
+            "kk": "Жоқ, шектеулі оқу құқығы жеткілікті.",
+            "en": "No, restricted read access is sufficient."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-099",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "ai_train_test_leakage",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Модель классификации проверяют на тех же примерах, на которых её обучали. Что лучше сделать для более полезной оценки?",
+        "kk": "Жіктеу моделін үйретілген мысалдардың өзімен тексереді. Неғұрлым пайдалы бағалау үшін не істеу керек?",
+        "en": "A classification model is evaluated on the same examples used to train it. What gives a more useful evaluation?"
+      },
+      "options_en": [
+        "Measure only training accuracy again",
+        "Delete every misclassified test example",
+        "Select using final test results and call that test independent again",
+        "Evaluate on data held out in advance"
+      ],
+      "options_localized": [
+        {
+          "ru": "Повторно измерить только training accuracy",
+          "kk": "Тек training accuracy-ді қайта өлшеу",
+          "en": "Measure only training accuracy again"
+        },
+        {
+          "ru": "Удалить все неверно классифицированные тестовые примеры",
+          "kk": "Қате жіктелген барлық тест мысалдарын жою",
+          "en": "Delete every misclassified test example"
+        },
+        {
+          "ru": "Выбрать модель по результату финального теста и снова объявить его независимым",
+          "kk": "Соңғы тестпен модельді таңдап, оны қайта тәуелсіз деп жариялау",
+          "en": "Select using final test results and call that test independent again"
+        },
+        {
+          "ru": "Оценить на заранее отложенных данных",
+          "kk": "Алдын ала бөлінген деректерде бағалау",
+          "en": "Evaluate on data held out in advance"
+        }
+      ],
+      "key": "D",
+      "answer_en": "Evaluate on data held out in advance",
+      "explanation": {
+        "ru": "Качество на обучающих примерах не измеряет напрямую обобщение на новых данных. Нужен отделённый тестовый набор.",
+        "kk": "Үйрету мысалдарындағы сапа жаңа деректерге жалпылауды тікелей өлшемейді. Бөлек тест жинағы қажет.",
+        "en": "Training performance does not directly measure generalization to new data. A held-out test set is needed."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Качество на обучающих примерах не измеряет напрямую обобщение на новых данных. Нужен отделённый тестовый набор.",
+          "kk": "Үйрету мысалдарындағы сапа жаңа деректерге жалпылауды тікелей өлшемейді. Бөлек тест жинағы қажет.",
+          "en": "Training performance does not directly measure generalization to new data. A held-out test set is needed."
+        },
+        "hint": {
+          "ru": "Ищи данные, которые не использовались для обучения или настройки.",
+          "kk": "Үйрету не баптау үшін пайдаланылмаған деректерді ізде.",
+          "en": "Look for data unused in training or tuning."
+        },
+        "steps": [
+          {
+            "ru": "Раздели данные до обучения.",
+            "kk": "Үйретуден бұрын деректерді бөл.",
+            "en": "Split the data before training."
+          },
+          {
+            "ru": "Настраивай модель на обучающем и валидационном наборах.",
+            "kk": "Модельді үйрету және валидация жинақтарында бапта.",
+            "en": "Fit and tune using training and validation sets."
+          },
+          {
+            "ru": "Оцени финальную модель на отложенном тесте.",
+            "kk": "Соңғы модельді бөлек тестте бағала.",
+            "en": "Evaluate the final model on the held-out test."
+          }
+        ],
+        "check": {
+          "ru": "Тестовые ответы не должны влиять на подбор параметров.",
+          "kk": "Тест жауаптары параметр таңдауға әсер етпеуі керек.",
+          "en": "Test labels should not influence parameter selection."
+        },
+        "trap": {
+          "ru": "Не переносить дубликаты одного объекта между train и test.",
+          "kk": "Бір объектінің көшірмелерін train мен test арасында бөлме.",
+          "en": "Avoid placing duplicate instances of the same object across train and test."
+        },
+        "alternative": {
+          "ru": "При малых данных используй корректную кросс-валидацию для настройки, сохраняя финальный независимый тест при возможности.",
+          "kk": "Дерек аз болса, баптау үшін дұрыс кросс-валидация қолдан, мүмкін болса соңғы тәуелсіз тестті сақта.",
+          "en": "For small datasets use appropriate cross-validation for tuning, retaining an independent final test when feasible."
+        },
+        "option_rationales": {
+          "Measure only training accuracy again": {
+            "ru": "Это не проверяет новые данные.",
+            "kk": "Бұл жаңа деректерді тексермейді.",
+            "en": "This does not evaluate unseen data."
+          },
+          "Delete every misclassified test example": {
+            "ru": "Удаление ошибок искажает оценку.",
+            "kk": "Қателерді жою бағалауды бұрмалайды.",
+            "en": "Removing errors biases evaluation."
+          },
+          "Select using final test results and call that test independent again": {
+            "ru": "Тест превращается в инструмент настройки.",
+            "kk": "Тест баптау құралына айналады.",
+            "en": "The test becomes a tuning tool."
+          },
+          "Evaluate on data held out in advance": {
+            "ru": "Отложенные данные лучше проверяют перенос.",
+            "kk": "Бөлек деректер жалпылауды жақсырақ тексереді.",
+            "en": "Held-out data better tests generalization."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Модель выбрали после десяти попыток на тестовом наборе. Можно ли считать этот набор независимой финальной оценкой?",
+            "kk": "Модельді тест жинағындағы он әрекеттен кейін таңдады. Бұл жинақты тәуелсіз соңғы бағалау деуге бола ма?",
+            "en": "A model was selected after ten trials on the test set. Is that set still an independent final evaluation?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "Нет: результаты теста использовались при выборе; нужен новый отложенный набор.",
+            "kk": "Жоқ: тест нәтижелері таңдауда қолданылды; жаңа бөлек жинақ керек.",
+            "en": "No: test results influenced selection; use a fresh held-out set."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-100",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "ai_accuracy_imbalance",
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "В наборе 95 обычных и 5 редких событий. Модель всегда предсказывает обычное. Какой вывод корректен?",
+        "kk": "Жинақта 95 қалыпты және 5 сирек оқиға бар. Модель әрдайым қалыпты деп болжайды. Қай қорытынды дұрыс?",
+        "en": "A dataset has 95 normal and 5 rare events. A model always predicts normal. Which conclusion is correct?"
+      },
+      "options_en": [
+        "Accuracy 95%, but rare-class recall 0%",
+        "Accuracy 100%",
+        "The model detected every rare event",
+        "Accuracy 5%"
+      ],
+      "options_localized": [
+        {
+          "ru": "Accuracy 95%, но recall редкого класса 0%",
+          "kk": "Accuracy 95%, бірақ сирек сынып recall 0%",
+          "en": "Accuracy 95%, but rare-class recall 0%"
+        },
+        {
+          "ru": "Accuracy 100%",
+          "kk": "Accuracy 100%",
+          "en": "Accuracy 100%"
+        },
+        {
+          "ru": "Модель обнаружила все редкие события",
+          "kk": "Модель барлық сирек оқиғаны анықтады",
+          "en": "The model detected every rare event"
+        },
+        {
+          "ru": "Accuracy 5%",
+          "kk": "Accuracy 5%",
+          "en": "Accuracy 5%"
+        }
+      ],
+      "key": "A",
+      "answer_en": "Accuracy 95%, but rare-class recall 0%",
+      "explanation": {
+        "ru": "При дисбалансе классов высокая accuracy может скрывать полное отсутствие обнаружения редкого класса.",
+        "kk": "Сыныптар теңгерімсіз болғанда жоғары accuracy сирек сыныптың мүлде анықталмауын жасыруы мүмкін.",
+        "en": "With class imbalance, high accuracy can conceal a complete failure to detect the rare class."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При дисбалансе классов высокая accuracy может скрывать полное отсутствие обнаружения редкого класса.",
+          "kk": "Сыныптар теңгерімсіз болғанда жоғары accuracy сирек сыныптың мүлде анықталмауын жасыруы мүмкін.",
+          "en": "With class imbalance, high accuracy can conceal a complete failure to detect the rare class."
+        },
+        "hint": {
+          "ru": "Посчитай отдельно общую долю правильных ответов и найденные редкие события.",
+          "kk": "Жалпы дұрыс жауап үлесін және табылған сирек оқиғаларды бөлек сана.",
+          "en": "Count overall correct predictions and detected rare events separately."
+        },
+        "steps": [
+          {
+            "ru": "correct: 95 of 100",
+            "kk": "correct: 95 of 100",
+            "en": "correct: 95 of 100"
+          },
+          {
+            "ru": "accuracy = 95/100 = 95%",
+            "kk": "accuracy = 95/100 = 95%",
+            "en": "accuracy = 95/100 = 95%"
+          },
+          {
+            "ru": "rare recall = 0/5 = 0%",
+            "kk": "rare recall = 0/5 = 0%",
+            "en": "rare recall = 0/5 = 0%"
+          }
+        ],
+        "check": {
+          "ru": "Ни одно из пяти редких событий не найдено.",
+          "kk": "Бес сирек оқиғаның бірде-бірі табылған жоқ.",
+          "en": "None of the five rare events is detected."
+        },
+        "trap": {
+          "ru": "Не называй модель эффективной для редких событий только по accuracy.",
+          "kk": "Тек accuracy бойынша модельді сирек оқиғаларға тиімді деп атама.",
+          "en": "Do not call the model effective for rare events from accuracy alone."
+        },
+        "alternative": {
+          "ru": "Построй матрицу ошибок: TP=0,FN=5,TN=95,FP=0 для редкого класса.",
+          "kk": "Сирек сынып үшін қате матрицасын құр: TP=0,FN=5,TN=95,FP=0.",
+          "en": "Build the confusion matrix for the rare class: TP=0,FN=5,TN=95,FP=0."
+        },
+        "option_rationales": {
+          "Accuracy 95%, but rare-class recall 0%": {
+            "ru": "95 обычных верны, все 5 редких пропущены.",
+            "kk": "95 қалыпты дұрыс, 5 сирек түгел өткізіліп алынды.",
+            "en": "95 normal events are correct; all five rare events are missed."
+          },
+          "Accuracy 100%": {
+            "ru": "Пять ошибок исключают 100%.",
+            "kk": "Бес қате 100%-ды болдырмайды.",
+            "en": "Five errors rule out 100%."
+          },
+          "The model detected every rare event": {
+            "ru": "Редкие события ни разу не предсказаны.",
+            "kk": "Сирек оқиғалар бірде-бір рет болжанбаған.",
+            "en": "Rare events are never predicted."
+          },
+          "Accuracy 5%": {
+            "ru": "Верны 95, а не 5 предсказаний.",
+            "kk": "5 емес, 95 болжам дұрыс.",
+            "en": "95, not 5, predictions are correct."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В 200 примерах 20 редких; модель всегда предсказывает обычное. Каков recall редкого класса в процентах?",
+            "kk": "200 мысалдың 20-сы сирек; модель әрдайым қалыпты деп болжайды. Сирек сынып recall пайызы қандай?",
+            "en": "Of 200 examples, 20 are rare; model always predicts normal. What is rare-class recall in percent?"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "0/20×100=0%",
+            "kk": "0/20×100=0%",
+            "en": "0/20×100=0%"
+          }
         }
       }
     }

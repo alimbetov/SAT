@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1109")
+        expect(self.page.locator("#summary")).to_contain_text("/1149")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -205,6 +205,28 @@ class SimulatorTests(unittest.TestCase):
             self.page.locator("#lang").select_option(lang)
             expect(self.page.locator("#extraBody")).to_contain_text(phrase)
             expect(self.page.locator("#extraBody li")).to_have_count(7)
+
+    def test_r82_informatics_expansion(self):
+        self.select_hero("Iron Man")
+        self.change_bank("cs", "CS-001")
+        expect(self.page.locator("#stats")).to_contain_text("/100")
+        for _ in range(60):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-061")
+        self.answer_math("12")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#extraLesson")).to_be_visible()
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("17")
+        for _ in range(39):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-100")
+        self.page.locator("#lang").select_option("en")
+        self.page.locator("#options button").first.click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#extraBody")).to_contain_text("rare-class recall")
+        expect(self.page.locator("#extraBody li")).to_have_count(7)
 
     def test_all_historical_banks_and_cs_extra(self):
         self.select_hero("Iron Man")

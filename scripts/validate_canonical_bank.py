@@ -821,6 +821,58 @@ REFERENCE_TM = [
     ("PV2-TIMED-2-19", {"en":"A right triangle with side lengths 6, 8, 10 is similar to a larger triangle whose hypotenuse is 15. What is the length corresponding to the side of length 8?","ru":"Прямоугольный треугольник со сторонами 6,8,10 подобен большему с гипотенузой 15. Найдите сторону, соответствующую 8.","kk":"6,8,10 қабырғалы тікбұрышты үшбұрыш гипотенузасы 15 болатын үлкен үшбұрышқа ұқсас. 8-ге сәйкес қабырғаны табыңыз."}, 8*F(15,10)),
 ]
 
+# R8.2: author-side arithmetic/algorithm checks, transcribed from EN tasks.
+# Do not execute code from the bank; these are fixed reference expressions.
+CS_R82_NUMERIC = [
+    ("CS-061", "A file contains 96 bits. How many bytes is that?", "How many bytes are in 136 bits?", 96//8, 136//8),
+    ("CS-062", "What is the decimal value of binary 10101₂?", "Find the decimal value of 11001₂.", int('10101',2), int('11001',2)),
+    ("CS-063", "A drive holds 3 MB. Given 1 MB = 1000 KB, how many KB fit?", "Using the same convention, how many KB are in 7 MB?", 3*1000, 7*1000),
+    ("CS-064", "A 16×9 monochrome image uses 1 bit per pixel, without headers or row padding. How many bytes are needed?", "How many bytes does 24×5 use under the same conditions?", 16*9//8, 24*5//8),
+    ("CS-065", "What does print(18 - 3 * 4 + 2) print?", "What does print(25 - 4 * 5 + 3) print?", 18-3*4+2, 25-4*5+3),
+    ("CS-066", "What is b after this code?\na=3\nb=a+4\na=10", "After a=5; b=a*2; a=1, what is b?", (lambda a:a+4)(3), (lambda a:a*2)(5)),
+    ("CS-067", "What does this code print?\nx=2\nfor i in range(4):\n    x=x+3\nprint(x)", "If x=5 and each of range(3) adds 4, what is x?", 2+sum(3 for i in range(4)), 5+sum(4 for i in range(3))),
+    ("CS-068", "What does print(len('A B C')) print?", "What is len('7  8') with two spaces?", len('A B C'), len('7  8')),
+    ("CS-069", "B2 contains 7 and C2 contains 120. Find =B2*C2 (cost in tenge).", "B2=9, C2=150. Evaluate the same formula.", 7*120, 9*150),
+    ("CS-070", "A1:A5 contain 4,9,9,12,3. What is =COUNTIF(A1:A5,\">=9\")?", "B1:B4 contain 2,5,5,7. Find COUNTIF(B1:B4,\">5\").", sum(x>=9 for x in [4,9,9,12,3]), sum(x>5 for x in [2,5,5,7])),
+    ("CS-071", "A1:A4 contain 2,8,5,10. Find =SUMIF(A1:A4,\">5\").", "For 3,6,6,1 find SUMIF(...,\">=6\").", sum(x for x in [2,8,5,10] if x>5), sum(x for x in [3,6,6,1] if x>=6)),
+    ("CS-072", "C2 contains =A2+B2. Copy the formula to D2. A2=2, B2=5, C2=7. What number does D2 show?", "C3 has =A3+B3, B3=4, C3=9. What is D3 after copying?", 5+7, 4+9),
+    ("CS-073", "For Boolean variables A,B, how many of the four combinations make A or B true?", "How many combinations of three Boolean variables make A or B or C true?", sum(a or b for a in [False,True] for b in [False,True]), sum(a or b or c for a in [False,True] for b in [False,True] for c in [False,True])),
+    ("CS-074", "A lamp lights when exactly one of two switches is on. How many of the four states light it?", "Three switches: the lamp lights with exactly one on. How many states?", sum(a!=b for a in [0,1] for b in [0,1]), sum(a+b+c==1 for a in [0,1] for b in [0,1] for c in [0,1])),
+    ("CS-075", "A box fits 6 parts. There are 41 parts. How many boxes can be filled completely?", "How many full groups of eight are in 59?", 41//6, 59//8),
+    ("CS-076", "How many integers satisfy 3 <= x < 8?", "How many integers satisfy −2 <= x < 3?", len(range(3,8)), len(range(-2,3))),
+    ("CS-081", "How many distinct values can be written with exactly two hexadecimal digits, including 00?", "How many values are representable by three hex digits, including 000?", 16**2, 16**3),
+    ("CS-082", "Uncompressed mono audio: 8000 samples/s, 16 bits/sample, 3 seconds. How many bytes are used by samples alone?", "Mono, 4000 samples/s, 8 bits, 5 seconds. How many bytes?", 8000*16*3//8, 4000*8*5//8),
+    ("CS-083", "What does print(sum([2,5,8,11,14,17][1:6:2])) print?", "Find sum([3,6,9,12,15][0:5:2]).", sum([2,5,8,11,14,17][1:6:2]), sum([3,6,9,12,15][0:5:2])),
+    ("CS-084", "What does this code print?\na=[2,4]\nb=a\nb.append(9)\nprint(len(a))", "a=[1,2,3]; b=a.copy(); b.append(4). What is len(a)?", len([2,4]+[9]), len([1,2,3])),
+    ("CS-085", "What does this code print?\ns=0\nfor x in [3,5,0,9]:\n    if x==0: break\n    s+=x\nprint(s)", "Same code for [4,6,2,0,8]. What is printed?", sum([3,5,0,9][: [3,5,0,9].index(0)]), sum([4,6,2,0,8][: [4,6,2,0,8].index(0)])),
+    ("CS-086", "What does this code print?\ns=0\nfor x in [2,3,4,5]:\n    if x%2==0: continue\n    s+=x\nprint(s)", "Same code for [6,7,8,9,11]. What is printed?", sum(x for x in [2,3,4,5] if x%2), sum(x for x in [6,7,8,9,11] if x%2)),
+    ("CS-087", "What does this code print?\ndef f(x): return x+3\ndef g(x): return 2*x\nprint(g(f(4)))", "For the same functions find f(g(6)).", (lambda x:2*x)((lambda x:x+3)(4)), (lambda x:x+3)((lambda x:2*x)(6))),
+    ("CS-088", "Insert 3 at the start of sorted array [5,7,9,12], shifting elements one position right. How many existing elements must shift?", "Insert 6 at index 2 in [2,4,8,10,12]. How many elements shift?", len([5,7,9,12])-0, len([2,4,8,10,12])-2),
+    ("CS-089", "C2 contains =$A2*B$1. Copy it to D3. A3=6, C1=4. What is D3?", "Copy the same C2 formula to E4. A4=7, D1=5. What is the result?", 6*4, 7*5),
+    ("CS-090", "A1:A3 contain weights 2,3,5; B1:B3 contain scores 80,90,100. Find =SUMPRODUCT(A1:A3,B1:B3)/SUM(A1:A3).", "Weights 1,3; scores 60,100. Find the weighted mean.", sum(w*x for w,x in zip([2,3,5],[80,90,100]))//10, sum(w*x for w,x in zip([1,3],[60,100]))//4),
+    ("CS-091", "For Boolean A,B, how many of the four combinations make not (A and B) true?", "How many combinations make not(A or B) true?", sum(not(a and b) for a in [0,1] for b in [0,1]), sum(not(a or b) for a in [0,1] for b in [0,1])),
+    ("CS-092", "What does print(13 & 6) print in Python?", "What is 11 & 7?", 13&6, 11&7),
+    ("CS-093", "Table scores has (score,passed): (90,1),(80,0),(79,1),(85,1). How many rows does SELECT * FROM scores WHERE score>=80 AND passed=1 return?", "For (80,1),(99,1),(80,0), how many rows pass the same filter?", sum(s>=80 and p==1 for s,p in [(90,1),(80,0),(79,1),(85,1)]), sum(s>=80 and p==1 for s,p in [(80,1),(99,1),(80,0)])),
+    ("CS-094", "Table t has city: 'A','B','A',NULL,'C',NULL. What is SELECT COUNT(DISTINCT city) FROM t?", "For city: 'X','X',NULL,'Y','Y', find COUNT(DISTINCT city).", len({x for x in ['A','B','A',None,'C',None] if x is not None}), len({x for x in ['X','X',None,'Y','Y'] if x is not None})),
+    ("CS-095", "Table orders has seller_id: 1,1,2,3,3,3. How many rows does SELECT seller_id FROM orders GROUP BY seller_id HAVING COUNT(*)>=2 return?", "For seller_id 4,4,5,5,6,7,7, how many groups pass the same HAVING?", sum(v>=2 for v in Counter([1,1,2,3,3,3]).values()), sum(v>=2 for v in Counter([4,4,5,5,6,7,7]).values())),
+    ("CS-096", "Table pupils: id 1,2,3. Table results: pupil_id 1,1,3. How many rows does SELECT * FROM pupils p LEFT JOIN results r ON p.id=r.pupil_id return?", "Left ids 4,5; right pupil_ids 4,4,4. How many rows does LEFT JOIN return?", sum(max(1,[1,1,3].count(x)) for x in [1,2,3]), sum(max(1,[4,4,4].count(x)) for x in [4,5])),
+]
+
+def verify_cs_r82(qs):
+    by_id = {q["id"]: q for q in qs}
+    expected_ids = {f"CS-{i:03d}" for i in range(61, 101)}
+    require(expected_ids <= by_id.keys(), "R8.2 IDs missing")
+    require(sum(by_id[q]["grade"] == 6 for q in expected_ids) == 20, "R8.2 grade 6 balance")
+    require(sum(by_id[q]["grade"] == 9 for q in expected_ids) == 20, "R8.2 grade 9 balance")
+    for tag, stem, prompt, answer, transfer_answer in CS_R82_NUMERIC:
+        q = by_id[tag]
+        require(q["stem"]["en"] == stem, f"{tag}: R8.2 reference stem changed")
+        require(q["pedagogy"]["transfer"]["prompt"]["en"] == prompt, f"{tag}: R8.2 reference transfer changed")
+        require(F(q["answer"]) == F(answer), f"{tag}: R8.2 main reference mismatch")
+        require(F(q["pedagogy"]["transfer"]["answer"]) == F(transfer_answer), f"{tag}: R8.2 transfer reference mismatch")
+    require(sum("options_en" in by_id[tag] for tag in expected_ids) == 8, "R8.2 MCQ inventory")
+    print(f"R8.2 author references: {2*len(CS_R82_NUMERIC)} numeric answers; 8 MCQs structurally checked")
+
 def main():
     html = (ROOT / "simulator/index.html").read_text(encoding="utf-8")
     docker = (ROOT / "simulator/Dockerfile").read_text(encoding="utf-8")
@@ -899,7 +951,8 @@ def main():
             grades = Counter(q.get("grade") for q in qs)
             require(grades[6] == grades[9] and sum(grades.values()) == len(qs), "CS grade balance")
             require(all(localized(q["explanation"]) and localized(q["stem"]) for q in qs), "CS localization")
-            require(len(qs) >= 60 and all(q.get("pedagogy") is not None for q in qs), "CS EXTRA closure regression")
+            require(len(qs) >= 100 and all(q.get("pedagogy") is not None for q in qs), "CS EXTRA closure regression")
+            verify_cs_r82(qs)
         if bank_id in ("dm", "da", "dv"):
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "math diagnostic/algebra localization regression")
         if bank_id == "fm":
@@ -926,10 +979,10 @@ def main():
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1109, "inventory regression")
+    require(len(ids) >= 1149, "inventory regression")
     audit_duplicates(all_items)
     require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
-    require(metrics["extra"] >= 113, "EXTRA coverage regression")
+    require(metrics["extra"] >= 153, "EXTRA coverage regression")
     require(metrics["trace"] >= 14, "trace coverage regression")
     require(metrics["graph"] >= 4, "graph coverage regression")
     require(metrics["triangle"] >= 1, "triangle coverage regression")
