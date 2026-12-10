@@ -3,11 +3,13 @@ on:
   push:
     paths:
       - 'simulator/**'
+      - 'scripts/validate_canonical_bank.py'
       - 'practice/question_bank/*.json'
       - '.github/workflows/sat-simulator.yml'
   pull_request:
     paths:
       - 'simulator/**'
+      - 'scripts/validate_canonical_bank.py'
       - 'practice/question_bank/*.json'
       - '.github/workflows/sat-simulator.yml'
   workflow_dispatch:
@@ -22,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate canonical bank
+        run: python scripts/validate_canonical_bank.py
       - name: Build and launch local demo
         run: |
           docker compose -f simulator/compose.yaml up --build -d
