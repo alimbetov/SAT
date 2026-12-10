@@ -54,3 +54,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## Knowledge Academy R7.1A — English Foundation candidate integration
 Eight staged items mapped to EF-053–060 (2 per provisional A1/A2/B1/B2). Existing positions and main keys preserved. EF-052 H2 rewritten to avoid explicit key disclosure. Reviewed new distractors and transfer wording; exact normalized stem comparison against existing English banks passed (not semantic deduplication). EF 60; English 220; global 1169; EXTRA 997; registry and inventory tests updated. Staged draft retained as provenance, not counted twice. Author checks only; independent language review and actual successor CI pending. Existing near-duplicate EF-017/045 remains recorded for review rather than silently altering historical questions.
+
+## Knowledge Academy R7.2A.1 — Mixed Algebra pilot
+Six existing items PV2-MIX-ALG-01–06 receive original task-specific EXTRA, H1–H3, verification, transfer and option rationales where applicable. No original question/key changes. Mixed 6/80; mathematics EXTRA 683/849; global EXTRA 1003/1169; individual hints 501/1169 (baseline 495). Updated JVM assertions and simulator fallback fixture to still-uncovered item 07. Author reference checks only; exact SHA CI and independent editorial/leakage review pending.

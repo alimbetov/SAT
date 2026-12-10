@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(997,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(997,transfers);
+            assertEquals(1003,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1003,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -168,7 +168,19 @@ class ExtraLessonTest {
             // EXTRA transfer uses a noun phrase, unlike the legacy transfer with a clause.
             assertFalse(bank.checkTransfer("ef",33,lang,"Although").orElseThrow().correct());
         }
-        assertTrue(bank.progressiveHint("mm",1,"en",1).isEmpty());
+        assertTrue(bank.progressiveHint("mm",7,"en",1).isEmpty());
+    }
+    @Test void mixedAlgebraExtraR72A(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var answers=java.util.List.of("6","7","4","3x+5=3x-2","2","7");
+        var transfers=java.util.List.of("7","7","7","0","-3","-13");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=1;n<=6;n++){
+            assertTrue(bank.check("mm",n,lang,answers.get(n-1)).correct(),"mm/"+n);
+            assertTrue(bank.extra("mm",n,lang).isPresent(),"mm/"+n);
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("mm",n,lang,h).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("mm",n,lang,transfers.get(n-1)).orElseThrow().correct(),"mm/"+n);
+            assertFalse(bank.checkTransfer("mm",n,lang,"wrong answer").orElseThrow().correct());
+        }
     }
     @Test void diagnosticA1ProgressiveHintsAndTransfers(){
         var bank=new QuestionBank(new ObjectMapper());
