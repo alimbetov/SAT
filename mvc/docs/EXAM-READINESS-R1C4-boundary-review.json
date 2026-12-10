@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "AUTHOR_BOUNDARY_REVIEW_COMPLETE",
+  "source_commit": "0fe7ba0262665ecbfecedca71256a170f5b475e2",
+  "items": [
+    {
+      "id": "R13-SM-060",
+      "author_decision": "KEEP",
+      "existing_candidate": "Geometry and Trigonometry / circles",
+      "rationale": "Degrees to radians relates to angular measure used in circles; standalone conversion is a narrow prerequisite-like exercise.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "D1-ADV-05-Q5",
+      "author_decision": "KEEP",
+      "existing_candidate": "Problem-Solving and Data Analysis / ratios_rates_proportions_units",
+      "rationale": "Two equal work rates add; task asks time t/2, not a rational equation.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "D1-ADV-06-Q1",
+      "author_decision": "PREREQUISITE_CANDIDATE",
+      "existing_candidate": "Advanced Math / equivalent_expressions",
+      "rationale": "Principal square root of 49 is direct arithmetic, weak evidence for advanced SAT skill.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "D1-ADV-06-Q5",
+      "author_decision": "KEEP_WITH_SECONDARY",
+      "existing_candidate": "Advanced Math / equivalent_expressions",
+      "rationale": "Simplify sqrt(72); geometry area/side context is secondary. Could classify by geometry if intended target differs.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "D1-ADV-07-Q1",
+      "author_decision": "PREREQUISITE_CANDIDATE",
+      "existing_candidate": "Advanced Math / equivalent_expressions",
+      "rationale": "Absolute value of -7 is direct arithmetic, not advanced reasoning.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-01",
+      "author_decision": "PREREQUISITE_CANDIDATE",
+      "existing_candidate": "Advanced Math / equivalent_expressions",
+      "rationale": "Absolute value of -8 tests definition only.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-06",
+      "author_decision": "KEEP",
+      "existing_candidate": "Problem-Solving and Data Analysis / percentages",
+      "rationale": "Single period increase requires one percentage multiplication.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-04",
+      "author_decision": "KEEP",
+      "existing_candidate": "Problem-Solving and Data Analysis / percentages",
+      "rationale": "Reverse single-period percentage increase.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-06",
+      "author_decision": "KEEP",
+      "existing_candidate": "Problem-Solving and Data Analysis / percentages",
+      "rationale": "Two unequal successive percentage multipliers, not an exponential function with constant factor.",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "PV2-MIX-GEO-20",
+      "author_decision": "KEEP",
+      "existing_candidate": "Geometry and Trigonometry / circles",
+      "rationale": "Radians/degrees conversion; narrow component skill, not comprehensive circle reasoning.",
+      "independent_decision": "PENDING"
+    }
+  ],
+  "summary": {
+    "reviewed": 10,
+    "keep": 6,
+    "keep_with_secondary": 1,
+    "prerequisite_candidates": 3,
+    "independent_qualified": 0
+  },
+  "policy": "Do not change canonical scope or mapping until independent approval; 929 current candidates unchanged."
+}
