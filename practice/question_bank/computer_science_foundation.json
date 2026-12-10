@@ -7158,7 +7158,24 @@
             "kk": "136 ÷ 8 = 17",
             "en": "136 ÷ 8 = 17"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the unit conversion from bits to bytes.",
+            "ru": "Определи направление перевода: из битов в байты.",
+            "kk": "Биттен байтқа түрлендіру бағытын анықта."
+          },
+          {
+            "en": "A byte contains eight bits.",
+            "ru": "Байт содержит восемь бит.",
+            "kk": "Бір байтта сегіз бит бар."
+          },
+          {
+            "en": "Divide the total bit count by the number of bits per byte.",
+            "ru": "Раздели общее число бит на число бит в байте.",
+            "kk": "Биттердің жалпы санын бір байттағы бит санына бөл."
+          }
+        ]
       }
     },
     {
@@ -7287,7 +7304,24 @@
               "1"
             ]
           ]
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Label the rightmost bit with weight 2⁰.",
+            "ru": "Присвой правому биту вес 2⁰.",
+            "kk": "Оң жақ битке 2⁰ салмағын бер."
+          },
+          {
+            "en": "Double the weight at each position moving left.",
+            "ru": "При движении влево удваивай вес каждого разряда.",
+            "kk": "Солға жылжыған сайын әр разрядтың салмағын екі еселе."
+          },
+          {
+            "en": "Add only the weights of the positions containing 1.",
+            "ru": "Сложи веса только тех разрядов, где записана единица.",
+            "kk": "Бірлік жазылған разрядтардың салмақтарын ғана қос."
+          }
+        ]
       }
     },
     {
@@ -7365,7 +7399,24 @@
             "kk": "7 × 1000 = 7000",
             "en": "7 × 1000 = 7000"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Use the decimal convention stated in the question.",
+            "ru": "Используй десятичное соотношение из условия.",
+            "kk": "Шарттағы ондық қатынасты қолдан."
+          },
+          {
+            "en": "Each MB contains 1000 KB, not 1024 KB under this convention.",
+            "ru": "В данном случае один MB содержит 1000 KB, а не 1024.",
+            "kk": "Бұл жағдайда бір MB 1024 емес, 1000 KB-қа тең."
+          },
+          {
+            "en": "Multiply the given capacity by the conversion factor.",
+            "ru": "Умножь заданную ёмкость на коэффициент перевода.",
+            "kk": "Берілген сыйымдылықты түрлендіру коэффициентіне көбейт."
+          }
+        ]
       }
     },
     {
@@ -7443,7 +7494,24 @@
             "kk": "24 × 5 ÷ 8 = 15",
             "en": "24 × 5 ÷ 8 = 15"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the pixel count by multiplying both dimensions.",
+            "ru": "Найди число пикселей, перемножив размеры.",
+            "kk": "Өлшемдерді көбейтіп пиксель санын тап."
+          },
+          {
+            "en": "Each pixel contributes exactly one bit; exclude headers and padding.",
+            "ru": "Каждый пиксель занимает ровно один бит; заголовки и выравнивание исключены.",
+            "kk": "Әр пиксель дәл бір бит алады; тақырыптар мен туралауды қоспа."
+          },
+          {
+            "en": "Divide the total bits by eight to obtain bytes.",
+            "ru": "Раздели общее число бит на восемь для получения байтов.",
+            "kk": "Биттердің жалпы санын сегізге бөліп байтты тап."
+          }
+        ]
       }
     },
     {
@@ -7521,7 +7589,24 @@
             "kk": "25 - 20 + 3 = 8",
             "en": "25 - 20 + 3 = 8"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the multiplication in the expression.",
+            "ru": "Найди умножение в выражении.",
+            "kk": "Өрнектегі көбейтуді анықта."
+          },
+          {
+            "en": "Evaluate 3*4 before any addition or subtraction.",
+            "ru": "Вычисли 3*4 раньше сложения и вычитания.",
+            "kk": "3*4 амалын қосу мен азайтудан бұрын орында."
+          },
+          {
+            "en": "Apply subtraction and addition from left to right to the remaining expression.",
+            "ru": "В оставшемся выражении выполни вычитание и сложение слева направо.",
+            "kk": "Қалған өрнектегі азайту мен қосуды солдан оңға орында."
+          }
+        ]
       }
     },
     {
@@ -7640,7 +7725,24 @@
               "7"
             ]
           ]
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Trace assignments in their written order.",
+            "ru": "Проследи присваивания в записанном порядке.",
+            "kk": "Меншіктеулерді жазылған ретпен бақыла."
+          },
+          {
+            "en": "Evaluate b=a+4 using the value of a at that moment.",
+            "ru": "Вычисли b=a+4 с текущим на тот момент значением a.",
+            "kk": "b=a+4 өрнегін сол сәттегі a мәнімен есепте."
+          },
+          {
+            "en": "The later reassignment of a does not recalculate the integer stored in b.",
+            "ru": "Последующее присваивание a не пересчитывает целое значение, сохранённое в b.",
+            "kk": "Кейінгі a меншіктеуі b-де сақталған бүтін мәнді қайта есептемейді."
+          }
+        ]
       }
     },
     {
@@ -7759,7 +7861,24 @@
               "14"
             ]
           ]
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Count the values generated by range(4).",
+            "ru": "Посчитай значения, создаваемые range(4).",
+            "kk": "range(4) жасайтын мәндерді сана."
+          },
+          {
+            "en": "Start with x=2 and add 3 once for each iteration.",
+            "ru": "Начни с x=2 и добавляй 3 на каждой итерации.",
+            "kk": "x=2-ден бастап әр итерацияда 3 қос."
+          },
+          {
+            "en": "Report the value after the last iteration, not the loop index.",
+            "ru": "Запиши значение после последней итерации, а не индекс цикла.",
+            "kk": "Цикл индексін емес, соңғы итерациядан кейінгі мәнді жаз."
+          }
+        ]
       }
     },
     {
@@ -7837,7 +7956,24 @@
             "kk": "1+2+1=4",
             "en": "1+2+1=4"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify all characters between the quotation marks.",
+            "ru": "Определи все символы внутри кавычек.",
+            "kk": "Тырнақша ішіндегі барлық таңбаны анықта."
+          },
+          {
+            "en": "A space inside a string counts as a character.",
+            "ru": "Пробел внутри строки считается символом.",
+            "kk": "Жол ішіндегі бос орын да таңба болып саналады."
+          },
+          {
+            "en": "Count the letters and spaces together; exclude the quotation marks.",
+            "ru": "Посчитай буквы и пробелы вместе; кавычки не включай.",
+            "kk": "Әріптер мен бос орындарды бірге сана; тырнақшаларды қоспа."
+          }
+        ]
       }
     },
     {
@@ -7915,7 +8051,24 @@
             "kk": "9×150=1350",
             "en": "9×150=1350"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the numeric values in B2 and C2.",
+            "ru": "Прочитай числовые значения B2 и C2.",
+            "kk": "B2 және C2 сандық мәндерін оқы."
+          },
+          {
+            "en": "The asterisk in the formula means multiplication.",
+            "ru": "Звёздочка в формуле обозначает умножение.",
+            "kk": "Формуладағы жұлдызша көбейтуді білдіреді."
+          },
+          {
+            "en": "Multiply the quantity by the unit price to obtain the total.",
+            "ru": "Умножь количество на цену единицы для получения общей стоимости.",
+            "kk": "Жалпы құнды табу үшін мөлшерді бірлік бағаға көбейт."
+          }
+        ]
       }
     },
     {
@@ -7993,7 +8146,24 @@
             "kk": "Тек 7 саны 5-тен үлкен: бір ұяшық.",
             "en": "Only 7 exceeds 5: one cell."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the condition inside the quotation marks.",
+            "ru": "Прочитай условие в кавычках.",
+            "kk": "Тырнақша ішіндегі шартты оқы."
+          },
+          {
+            "en": "Include values equal to 9 as well as values larger than 9.",
+            "ru": "Учитывай значения, равные 9, и значения больше 9.",
+            "kk": "9-ға тең және 9-дан үлкен мәндерді ескер."
+          },
+          {
+            "en": "Count the matching cells individually, including duplicates.",
+            "ru": "Посчитай каждую подходящую ячейку, включая повторения.",
+            "kk": "Қайталануларды қоса әр сәйкес ұяшықты сана."
+          }
+        ]
       }
     },
     {
@@ -8071,7 +8241,24 @@
             "kk": "6+6=12",
             "en": "6+6=12"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Apply the condition >5 to each cell in the range.",
+            "ru": "Примени условие >5 к каждой ячейке диапазона.",
+            "kk": "Ауқымдағы әр ұяшыққа >5 шартын қолдан."
+          },
+          {
+            "en": "The strict comparison excludes the value equal to 5.",
+            "ru": "Строгое сравнение исключает значение, равное 5.",
+            "kk": "Қатаң салыстыру 5-ке тең мәнді қоспайды."
+          },
+          {
+            "en": "Add the qualifying values instead of counting them.",
+            "ru": "Сложи подходящие значения вместо подсчёта их количества.",
+            "kk": "Сәйкес мәндердің санын емес, қосындысын тап."
+          }
+        ]
       }
     },
     {
@@ -8149,7 +8336,24 @@
             "kk": "4+9=13",
             "en": "4+9=13"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the source and destination formula positions.",
+            "ru": "Сравни исходную и целевую позиции формулы.",
+            "kk": "Формуланың бастапқы және мақсат орнын салыстыр."
+          },
+          {
+            "en": "Moving from C2 to D2 shifts relative references one column right without changing rows.",
+            "ru": "При переходе из C2 в D2 относительные ссылки сдвигаются на столбец вправо без изменения строк.",
+            "kk": "C2-ден D2-ге ауысқанда салыстырмалы сілтемелер жолдарды өзгертпей бір баған оңға жылжиды."
+          },
+          {
+            "en": "Read the values in the shifted references and add them.",
+            "ru": "Прочитай значения сдвинутых ссылок и сложи их.",
+            "kk": "Ығысқан сілтемелердегі мәндерді оқып, қос."
+          }
+        ]
       }
     },
     {
@@ -8273,7 +8477,24 @@
               "T"
             ]
           ]
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Make a two-input truth table with four rows.",
+            "ru": "Построй таблицу истинности для двух входов из четырёх строк.",
+            "kk": "Екі кіріске төрт жолдық ақиқаттық кесте құр."
+          },
+          {
+            "en": "For each row, check whether at least one input is true.",
+            "ru": "В каждой строке проверь, истинен ли хотя бы один вход.",
+            "kk": "Әр жолда кемінде бір кіріс ақиқат па, тексер."
+          },
+          {
+            "en": "Count rows passing that test; the row with both inputs false does not pass.",
+            "ru": "Посчитай прошедшие строки; строка с двумя ложными входами не проходит.",
+            "kk": "Өткен жолдарды сана; екі кіріс те жалған жол өтпейді."
+          }
+        ]
       }
     },
     {
@@ -8351,7 +8572,24 @@
             "kk": "100,010,001 → 3",
             "en": "100,010,001 → 3"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Represent off and on as 0 and 1.",
+            "ru": "Представь выключенное и включённое состояния как 0 и 1.",
+            "kk": "Өшірулі және қосулы күйлерді 0 мен 1 арқылы белгіле."
+          },
+          {
+            "en": "List all four ordered switch pairs.",
+            "ru": "Выпиши четыре упорядоченные пары переключателей.",
+            "kk": "Ауыстырып қосқыштардың төрт реттелген жұбын жаз."
+          },
+          {
+            "en": "Keep pairs whose sum is exactly one; exclude both equal-state pairs.",
+            "ru": "Оставь пары с суммой ровно один; исключи пары одинаковых состояний.",
+            "kk": "Қосындысы дәл бір болатын жұптарды қалдыр; күйлері тең жұптарды алып таста."
+          }
+        ]
       }
     },
     {
@@ -8429,7 +8667,24 @@
             "kk": "59=8×7+3",
             "en": "59=8×7+3"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Only completely filled boxes count.",
+            "ru": "Считаются только полностью заполненные коробки.",
+            "kk": "Тек толық толтырылған қораптар саналады."
+          },
+          {
+            "en": "Divide the total number of parts by the capacity of a box.",
+            "ru": "Раздели общее число деталей на вместимость коробки.",
+            "kk": "Бөлшектердің жалпы санын қорап сыйымдылығына бөл."
+          },
+          {
+            "en": "Keep the integer quotient; leftover parts do not fill another box.",
+            "ru": "Оставь целое частное; остаток не заполняет ещё одну коробку.",
+            "kk": "Бүтін бөліндіні ал; қалдық тағы бір қорапты толтырмайды."
+          }
+        ]
       }
     },
     {
@@ -8507,7 +8762,24 @@
             "kk": "−2,−1,0,1,2 → 5",
             "en": "−2,−1,0,1,2 → 5"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Read both comparisons before listing integers.",
+            "ru": "Прочитай оба сравнения перед перечислением целых чисел.",
+            "kk": "Бүтін сандарды тізбес бұрын екі салыстыруды оқы."
+          },
+          {
+            "en": "The lower boundary is included, but the upper one is excluded.",
+            "ru": "Нижняя граница включена, верхняя исключена.",
+            "kk": "Төменгі шек кіреді, жоғарғы шек кірмейді."
+          },
+          {
+            "en": "Count consecutive integers from the first permitted value to the last permitted value.",
+            "ru": "Посчитай последовательные целые от первого допустимого до последнего допустимого.",
+            "kk": "Алғашқы рұқсат етілген бүтіннен соңғысына дейін сана."
+          }
+        ]
       }
     },
     {
@@ -8636,7 +8908,24 @@
             "kk": "Жоқ, код тек өз кіруіңе арналған.",
             "en": "No, the code is for your own sign-in."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Assume the password is already known to an attacker.",
+            "ru": "Предположи, что пароль уже известен постороннему.",
+            "kk": "Құпиясөз бөгде адамға белгілі деп есепте."
+          },
+          {
+            "en": "Look for an additional independent check before login is permitted.",
+            "ru": "Ищи дополнительную независимую проверку перед разрешением входа.",
+            "kk": "Кіруге рұқсат бермес бұрын қосымша тәуелсіз тексеруді ізде."
+          },
+          {
+            "en": "Choose the control requiring more than the compromised password.",
+            "ru": "Выбери меру, требующую не только скомпрометированный пароль.",
+            "kk": "Жария болған құпиясөзден басқа дәлелді талап ететін қорғанысты таңда."
+          }
+        ]
       }
     },
     {
@@ -8765,7 +9054,24 @@
             "kk": "Жоқ, екі көшірме бір дискіге тәуелді.",
             "en": "No, both copies depend on the same drive."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Imagine the laptop drive can no longer be read.",
+            "ru": "Представь, что диск ноутбука больше не читается.",
+            "kk": "Ноутбук дискісі енді оқылмайды деп елестет."
+          },
+          {
+            "en": "A shortcut or renamed file on that same drive cannot restore lost data.",
+            "ru": "Ярлык или переименование файла на том же диске не восстановят данные.",
+            "kk": "Сол дискідегі жарлық не файл атауын өзгерту деректерді қалпына келтірмейді."
+          },
+          {
+            "en": "Choose a separate copy whose restoration has been tested.",
+            "ru": "Выбери отдельную копию с проверенной возможностью восстановления.",
+            "kk": "Қалпына келтіруі тексерілген бөлек көшірмені таңда."
+          }
+        ]
       }
     },
     {
@@ -8894,7 +9200,24 @@
             "kk": "Екі идентификаторды да алып тастап, есептің сандық шарттарын сақта.",
             "en": "Remove both identifiers; keep the numerical givens."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify what information the AI actually needs to explain the problem.",
+            "ru": "Определи, какие сведения действительно нужны ИИ для объяснения задачи.",
+            "kk": "Есепті түсіндіру үшін ЖИ-ге қандай ақпарат қажет екенін анықта."
+          },
+          {
+            "en": "Passwords, identity documents and classmates' contacts are unrelated to the task.",
+            "ru": "Пароли, документы и контакты одноклассников не относятся к задаче.",
+            "kk": "Құпиясөздер, құжаттар және сыныптастардың байланыс деректері есепке қатысы жоқ."
+          },
+          {
+            "en": "Choose the minimum necessary task content with identifying data removed.",
+            "ru": "Выбери минимально необходимое условие без идентифицирующих данных.",
+            "kk": "Жеке тұлғаны анықтайтын дерексіз, ең аз қажетті есеп шартын таңда."
+          }
+        ]
       }
     },
     {
@@ -9023,7 +9346,24 @@
             "kk": "3x=12; x=4; 3×4+2=14",
             "en": "3x=12; x=4; 3×4+2=14"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "The goal is independent problem solving, not finishing a single assignment.",
+            "ru": "Цель — самостоятельное решение, а не завершение одного задания.",
+            "kk": "Мақсат — бір тапсырманы аяқтау емес, өздігінен есеп шығару."
+          },
+          {
+            "en": "Look for assistance that leaves the reasoning and answer to the learner.",
+            "ru": "Ищи помощь, оставляющую рассуждение и ответ самому ученику.",
+            "kk": "Пайымдау мен жауапты оқушының өзіне қалдыратын көмекті ізде."
+          },
+          {
+            "en": "Choose a learning sequence including guided practice and checking on a different task.",
+            "ru": "Выбери последовательность с подсказкой, самостоятельным решением и проверкой на другой задаче.",
+            "kk": "Көмек, өздігінен шешу және басқа есепте тексеру қамтылған оқу ретін таңда."
+          }
+        ]
       }
     },
     {
