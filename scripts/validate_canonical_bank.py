@@ -67,6 +67,14 @@ def main():
                 if opts is not None:
                     reasons = p.get("option_rationales", {})
                     require(set(reasons) == set(opts) and all(localized(x) for x in reasons.values()), f"{tag}: EXTRA option rationales")
+                trace = p.get("trace")
+                if trace is not None:
+                    require(localized(trace.get("title")), f"{tag}: trace title")
+                    cols = trace.get("columns", [])
+                    rows = trace.get("rows", [])
+                    require(len(cols) >= 2 and all(localized(c) for c in cols), f"{tag}: trace columns")
+                    require(len(rows) >= 2 and all(len(row) == len(cols) and all(nonempty(c) for c in row) for row in rows), f"{tag}: trace rows")
+                    metrics["trace"] += 1
                 metrics["extra"] += 1
         if bank_id == "cs":
             grades = Counter(q.get("grade") for q in qs)
@@ -75,9 +83,10 @@ def main():
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1091, "inventory regression")
-    require(metrics["trilingual"] >= 267, "trilingual coverage regression")
-    require(metrics["extra"] >= 31, "EXTRA coverage regression")
+    require(len(ids) >= 1097, "inventory regression")
+    require(metrics["trilingual"] >= 353, "trilingual coverage regression")
+    require(metrics["extra"] >= 43, "EXTRA coverage regression")
+    require(metrics["trace"] >= 2, "trace coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
     print("NOT COVERED: independent correctness, translation quality, semantic duplicates, mastery or official SAT score.")
 
