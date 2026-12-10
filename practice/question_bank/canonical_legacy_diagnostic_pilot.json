@@ -1,0 +1,552 @@
+{
+  "schema_version": "canonical-import/1",
+  "status": "candidate",
+  "notes": "Original 25 pilot questions, English stems and Russian source explanations. Not an official exam or calibrated diagnostic. Independent review and KK/EN explanation localization pending.",
+  "questions": [
+    {
+      "id": "D1-ALG-01-Q1",
+      "skill": "ALG-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_MATH_LINEAR_EQUATIONS.md",
+      "source_blob": "8ae6fbca44d4bd1937c54eb479b569e9c35f91ff",
+      "source_number": 1,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Solve: 3x + 7 = 22.",
+      "options_en": [
+        "4",
+        "5",
+        "7",
+        "9"
+      ],
+      "key": "B",
+      "answer_en": "5",
+      "explanation": {
+        "ru": "Переносим 7: 3x=15; делим на 3: x=5. Проверка: 3×5+7=22. Ученик, выбравший 7, мог принять константу за ответ."
+      }
+    },
+    {
+      "id": "D1-ALG-01-Q2",
+      "skill": "ALG-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_MATH_LINEAR_EQUATIONS.md",
+      "source_blob": "8ae6fbca44d4bd1937c54eb479b569e9c35f91ff",
+      "source_number": 2,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Solve: 4(x − 2) = 20.",
+      "options_en": [
+        "5",
+        "7",
+        "8",
+        "10"
+      ],
+      "key": "B",
+      "answer_en": "7",
+      "explanation": {
+        "ru": "4(x−2)=20 ⇒ x−2=5 ⇒ x=7. Можно раскрыть скобки: 4x−8=20 ⇒ x=7. Ответ 5 означает, что ученик остановился до обратного действия «+2»."
+      }
+    },
+    {
+      "id": "D1-ALG-01-Q3",
+      "skill": "ALG-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_MATH_LINEAR_EQUATIONS.md",
+      "source_blob": "8ae6fbca44d4bd1937c54eb479b569e9c35f91ff",
+      "source_number": 3,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Solve: 5x + 8 = 2x + 20.",
+      "options_en": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "key": "C",
+      "answer_en": "4",
+      "explanation": {
+        "ru": "5x+8=2x+20 ⇒ 3x=12 ⇒ x=4. Проверка: 28=28. Ошибка: перенос члена 2x без изменения знака."
+      }
+    },
+    {
+      "id": "D1-ALG-01-Q4",
+      "skill": "ALG-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_MATH_LINEAR_EQUATIONS.md",
+      "source_blob": "8ae6fbca44d4bd1937c54eb479b569e9c35f91ff",
+      "source_number": 4,
+      "quality": "legacy_import_candidate",
+      "stem_en": "How many solutions does 2(x + 3) = 2x + 7 have?",
+      "options_en": [
+        "Exactly one: x = 1",
+        "Exactly one: x = 7",
+        "Infinitely many solutions",
+        "No solution"
+      ],
+      "key": "D",
+      "answer_en": "No solution",
+      "explanation": {
+        "ru": "После раскрытия скобок 2x+6=2x+7; вычитая 2x получаем 6=7, противоречие. Поэтому решений нет. Не путать с бесконечными решениями, когда константы тоже совпадают."
+      }
+    },
+    {
+      "id": "D1-ALG-01-Q5",
+      "skill": "ALG-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_MATH_LINEAR_EQUATIONS.md",
+      "source_blob": "8ae6fbca44d4bd1937c54eb479b569e9c35f91ff",
+      "source_number": 5,
+      "quality": "legacy_import_candidate",
+      "stem_en": "A taxi charges $12 as a fixed fee and $3 per mile. The total fare is $39. How many miles were traveled?",
+      "options_en": [
+        "7",
+        "8",
+        "9",
+        "13"
+      ],
+      "key": "C",
+      "answer_en": "9",
+      "explanation": {
+        "ru": "Модель: 12+3m=39. После фиксированной платы остаётся 27, значит m=27/3=9 миль. Ошибки: разделить весь счёт на 3, забыть фиксированную плату или выбрать «13» по сложению."
+      }
+    },
+    {
+      "id": "D1-EN-A1-01-Q1",
+      "skill": "EN-A1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 1,
+      "quality": "legacy_import_candidate",
+      "stem_en": "I ___ ready for class.",
+      "options_en": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "key": "B",
+      "answer_en": "am",
+      "explanation": {
+        "ru": "С местоимением I в настоящем времени используем am → I am ready. Ошибка is/are — неверное согласование."
+      },
+      "level": "A1"
+    },
+    {
+      "id": "D1-EN-A1-01-Q2",
+      "skill": "EN-A1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 2,
+      "quality": "legacy_import_candidate",
+      "stem_en": "My friends ___ in the library now.",
+      "options_en": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "key": "A",
+      "answer_en": "are",
+      "explanation": {
+        "ru": "My friends — множественное число, поэтому are, а не is."
+      },
+      "level": "A1"
+    },
+    {
+      "id": "D1-EN-A1-01-Q3",
+      "skill": "EN-A1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 3,
+      "quality": "legacy_import_candidate",
+      "stem_en": "This answer ___ correct; the calculation has an error.",
+      "options_en": [
+        "isn't",
+        "aren't",
+        "don't",
+        "not"
+      ],
+      "key": "A",
+      "answer_en": "isn't",
+      "explanation": {
+        "ru": "С единственным числом this answer правильное отрицание is not/isn't. don't не заменяет связку be."
+      },
+      "level": "A1"
+    },
+    {
+      "id": "D1-EN-A1-01-Q4",
+      "skill": "EN-A1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 4,
+      "quality": "legacy_import_candidate",
+      "stem_en": "___ the problem difficult?",
+      "options_en": [
+        "Do",
+        "Are",
+        "Is",
+        "Am"
+      ],
+      "key": "C",
+      "answer_en": "Is",
+      "explanation": {
+        "ru": "Общий вопрос со связкой be: Is + subject + adjective? → Is the problem difficult?."
+      },
+      "level": "A1"
+    },
+    {
+      "id": "D1-EN-A1-01-Q5",
+      "skill": "EN-A1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 5,
+      "quality": "legacy_import_candidate",
+      "stem_en": "My sister and I ___ ready for the exam.",
+      "options_en": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "key": "C",
+      "answer_en": "are",
+      "explanation": {
+        "ru": "My sister and I — составное подлежащее (мы), поэтому are."
+      },
+      "level": "A1"
+    },
+    {
+      "id": "D1-EN-A2-02-Q1",
+      "skill": "EN-A2-02",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 1,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Yesterday we ___ to the museum.",
+      "options_en": [
+        "go",
+        "went",
+        "gone",
+        "going"
+      ],
+      "key": "B",
+      "answer_en": "went",
+      "explanation": {
+        "ru": "Yesterday указывает на завершённое прошлое; Past Simple глагола go — went. gone — past participle, требует вспомогательного глагола."
+      },
+      "level": "A2"
+    },
+    {
+      "id": "D1-EN-A2-02-Q2",
+      "skill": "EN-A2-02",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 2,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Did Maya ___ the message?",
+      "options_en": [
+        "sent",
+        "send",
+        "sends",
+        "sending"
+      ],
+      "key": "B",
+      "answer_en": "send",
+      "explanation": {
+        "ru": "После Did употребляется базовая форма глагола, а не sent: Did Maya send?."
+      },
+      "level": "A2"
+    },
+    {
+      "id": "D1-EN-A2-02-Q3",
+      "skill": "EN-A2-02",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 3,
+      "quality": "legacy_import_candidate",
+      "stem_en": "We ___ visit our grandparents last weekend because they were away.",
+      "options_en": [
+        "didn't",
+        "weren't",
+        "doesn't",
+        "aren't"
+      ],
+      "key": "A",
+      "answer_en": "didn't",
+      "explanation": {
+        "ru": "Отрицание смыслового глагола в Past Simple: did not + infinitive → didn't visit."
+      },
+      "level": "A2"
+    },
+    {
+      "id": "D1-EN-A2-02-Q4",
+      "skill": "EN-A2-02",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 4,
+      "quality": "legacy_import_candidate",
+      "stem_en": "I ___ the assignment two hours ago.",
+      "options_en": [
+        "finish",
+        "have finished",
+        "finished",
+        "finishes"
+      ],
+      "key": "C",
+      "answer_en": "finished",
+      "explanation": {
+        "ru": "Маркер two hours ago требует Past Simple для законченного действия; have finished ... ago обычно недопустимо в стандартном тестовом английском."
+      },
+      "level": "A2"
+    },
+    {
+      "id": "D1-EN-A2-02-Q5",
+      "skill": "EN-A2-02",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 5,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Last summer they ___ a small house, but they ___ there for long.",
+      "options_en": [
+        "rented / didn't stay",
+        "rent / don't stay",
+        "have rented / haven't stayed",
+        "renting / not stayed"
+      ],
+      "key": "A",
+      "answer_en": "rented / didn't stay",
+      "explanation": {
+        "ru": "Last summer — завершённый период; rented в утверждении, didn't stay — отрицание Past Simple. Другие варианты нарушают время или структуру отрицания."
+      },
+      "level": "A2"
+    },
+    {
+      "id": "D1-EN-B1-01-Q1",
+      "skill": "EN-B1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 1,
+      "quality": "legacy_import_candidate",
+      "stem_en": "I ___ that film three times so far.",
+      "options_en": [
+        "saw",
+        "have seen",
+        "was seeing",
+        "see"
+      ],
+      "key": "B",
+      "answer_en": "have seen",
+      "explanation": {
+        "ru": "So far связывает опыт с периодом до настоящего; используется have + past participle."
+      },
+      "level": "B1"
+    },
+    {
+      "id": "D1-EN-B1-01-Q2",
+      "skill": "EN-B1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 2,
+      "quality": "legacy_import_candidate",
+      "stem_en": "We ___ to Astana in 2024.",
+      "options_en": [
+        "have traveled",
+        "travel",
+        "traveled",
+        "had traveled"
+      ],
+      "key": "C",
+      "answer_en": "traveled",
+      "explanation": {
+        "ru": "In 2024 — конкретный законченный период, поэтому Past Simple. Past Perfect had traveled потребовал бы дополнительной прошлой точки отсчёта."
+      },
+      "level": "B1"
+    },
+    {
+      "id": "D1-EN-B1-01-Q3",
+      "skill": "EN-B1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 3,
+      "quality": "legacy_import_candidate",
+      "stem_en": "She ___ here since 2022 and still enjoys her job.",
+      "options_en": [
+        "worked",
+        "has worked",
+        "works",
+        "had worked"
+      ],
+      "key": "B",
+      "answer_en": "has worked",
+      "explanation": {
+        "ru": "Действие началось в 2022 году и продолжается; has worked ... since 2022."
+      },
+      "level": "B1"
+    },
+    {
+      "id": "D1-EN-B1-01-Q4",
+      "skill": "EN-B1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 4,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Have you ever ___ sushi?",
+      "options_en": [
+        "eat",
+        "ate",
+        "eaten",
+        "eating"
+      ],
+      "key": "C",
+      "answer_en": "eaten",
+      "explanation": {
+        "ru": "После have требуется третья форма глагола: eat–ate–eaten."
+      },
+      "level": "B1"
+    },
+    {
+      "id": "D1-EN-B1-01-Q5",
+      "skill": "EN-B1-01",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 5,
+      "quality": "legacy_import_candidate",
+      "stem_en": "We have lived in this city ___ five years.",
+      "options_en": [
+        "since",
+        "during",
+        "for",
+        "from"
+      ],
+      "key": "C",
+      "answer_en": "for",
+      "explanation": {
+        "ru": "For вводит длительность (five years), since — точку начала (since 2021)."
+      },
+      "level": "B1"
+    },
+    {
+      "id": "D1-EN-B2-04-Q1",
+      "skill": "EN-B2-04",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 1,
+      "quality": "legacy_import_candidate",
+      "stem_en": "Alex is sitting next to me in Almaty right now. He ___ be in Paris right now.",
+      "options_en": [
+        "can't",
+        "must",
+        "might",
+        "should"
+      ],
+      "key": "A",
+      "answer_en": "can't",
+      "explanation": {
+        "ru": "Физически невозможное предположение в настоящем: can't be. Must be означает сильную уверенность в противоположном."
+      },
+      "level": "B2"
+    },
+    {
+      "id": "D1-EN-B2-04-Q2",
+      "skill": "EN-B2-04",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 2,
+      "quality": "legacy_import_candidate",
+      "stem_en": "The exam results are excellent; after months of studying, Mira ___ prepared very thoroughly.",
+      "options_en": [
+        "can't have",
+        "must have",
+        "must",
+        "shouldn't have"
+      ],
+      "key": "B",
+      "answer_en": "must have",
+      "explanation": {
+        "ru": "Сильный логический вывод о прошлом: must have + past participle → must have prepared."
+      },
+      "level": "B2"
+    },
+    {
+      "id": "D1-EN-B2-04-Q3",
+      "skill": "EN-B2-04",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 3,
+      "quality": "legacy_import_candidate",
+      "stem_en": "I failed the quiz because I ignored the instructions. I ___ read them more carefully.",
+      "options_en": [
+        "must have",
+        "should have",
+        "can have",
+        "may"
+      ],
+      "key": "B",
+      "answer_en": "should have",
+      "explanation": {
+        "ru": "Упрёк или сожаление о несделанном действии: should have + past participle. Must have — вывод о прошлом, не сожаление."
+      },
+      "level": "B2"
+    },
+    {
+      "id": "D1-EN-B2-04-Q4",
+      "skill": "EN-B2-04",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 4,
+      "quality": "legacy_import_candidate",
+      "stem_en": "I don't know why the lights are on. Someone ___ have left them on by accident.",
+      "options_en": [
+        "must",
+        "might",
+        "can't",
+        "should"
+      ],
+      "key": "B",
+      "answer_en": "might",
+      "explanation": {
+        "ru": "Неуверенная возможность в прошлом: might have left. Must have выразило бы намного более сильную уверенность, которой в контексте нет."
+      },
+      "level": "B2"
+    },
+    {
+      "id": "D1-EN-B2-04-Q5",
+      "skill": "EN-B2-04",
+      "type": "multiple_choice",
+      "source_path": "diagnostic/PILOT_ENGLISH_A1_B2.md",
+      "source_blob": "1575e07207095e0f876549b154c8d9400edf0b0e",
+      "source_number": 5,
+      "quality": "legacy_import_candidate",
+      "stem_en": "I saw Sam physically in our office at exactly 10 a.m., so he ___ have been on a flight departing from another city at the same moment.",
+      "options_en": [
+        "must",
+        "might",
+        "can't",
+        "should"
+      ],
+      "key": "C",
+      "answer_en": "can't",
+      "explanation": {
+        "ru": "Подтверждённое присутствие в офисе исключает одновременно вылетавший самолёт из другого города: can't have been — отрицательный вывод о прошлом."
+      },
+      "level": "B2"
+    }
+  ]
+}
