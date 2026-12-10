@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original 25 pilot questions, English stems and Russian source explanations. Not an official exam or calibrated diagnostic. Independent review and KK/EN explanation localization pending. R5.1: all 25 explanations now have KK/RU/EN; five math stems and options localized. English grammar stems remain English intentionally. Source Russian explanations preserved. Independent review pending. R6.1: five original diagnostic math items migrated to structured trilingual EXTRA lessons with full option rationales, transfer and alternative strategies.",
+  "notes": "Original 25 pilot questions, English stems and Russian source explanations. Not an official exam or calibrated diagnostic. Independent review and KK/EN explanation localization pending. R5.1: all 25 explanations now have KK/RU/EN; five math stems and options localized. English grammar stems remain English intentionally. Source Russian explanations preserved. Independent review pending. R6.1: five original diagnostic math items migrated to structured trilingual EXTRA lessons with full option rationales, transfer and alternative strategies. R6.3B: interactive parallel-lines graph added to diagnostic EXTRA lesson.",
   "questions": [
     {
       "id": "D1-ALG-01-Q1",
@@ -528,6 +528,36 @@
             "kk": "Дұрыс: 6=7 теңдігі мүмкін емес.",
             "en": "Correct: 6=7 is impossible."
           }
+        },
+        "graph": {
+          "title": {
+            "ru": "Параллельные прямые: решений нет",
+            "kk": "Параллель түзулер: шешімі жоқ",
+            "en": "Parallel lines: no solution"
+          },
+          "xMin": -4,
+          "xMax": 4,
+          "yMin": -4,
+          "yMax": 16,
+          "curves": [
+            {
+              "label": "y = 2x + 6",
+              "coefficients": [
+                0,
+                2,
+                6
+              ]
+            },
+            {
+              "label": "y = 2x + 7",
+              "coefficients": [
+                0,
+                2,
+                7
+              ]
+            }
+          ],
+          "initialX": 0
         }
       }
     },
