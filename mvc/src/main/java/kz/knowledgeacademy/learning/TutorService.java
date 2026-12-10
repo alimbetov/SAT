@@ -24,7 +24,9 @@ public class TutorService {
         var lesson=bank.extra(bankId,number,lang,learner.toString()).orElseThrow();
         var state=hints.findByLearnerIdAndQuestionId(learner,q.id()).orElseGet(()->new PendingHint(learner,q.id(),4));
         state.mark(4);hints.save(state);
-        return new Guided(4,lesson);
+        // Memory and recall are post-answer teaching material, not part of H4.
+        var guidedLesson=new kz.knowledgeacademy.bank.ExtraLesson(lesson.concept(),lesson.steps(),lesson.check(),lesson.trap(),lesson.alternative(),lesson.options(),lesson.transferPrompt(),lesson.graphJson(),lesson.triangleJson(),lesson.traceJson(),"","");
+        return new Guided(4,guidedLesson);
     }
     public record Recommendation(int number,String kind){}
     private static String loc(String lang,String ru,String kk,String en){return switch(lang){case "kk"->kk;case "en"->en;default->ru;};}
