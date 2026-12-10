@@ -2,7 +2,7 @@
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
   "source_specification": "https://satsuite.collegeboard.org/k12-educators/about/alignment/reading",
-  "notes": "Original practice, not official SAT items. Fictional and hypothetical data explicitly identified. English passages and options retained for assessment. Difficulty labels provisional. Full distractor rationales, transfer items, visual data representations, independent review and cross-bank deduplication pending. R13.5: corrected sentence reference, clarified two grammar contexts, balanced noncyclic key order; static option order is not a substitute for runtime shuffling.",
+  "notes": "Original practice, not official SAT items. Fictional and hypothetical data explicitly identified. English passages and options retained for assessment. Difficulty labels provisional. Full distractor rationales, transfer items, visual data representations, independent review and cross-bank deduplication pending. R13.5: corrected sentence reference, clarified two grammar contexts, balanced noncyclic key order; static option order is not a substitute for runtime shuffling. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending.",
   "questions": [
     {
       "id": "R13-RW-001",
@@ -24,6 +24,92 @@
         "en": "School gardens exceeded their original instructional purpose.",
         "ru": "Сады оказались полезны для нескольких дисциплин, а не только естествознания.",
         "kk": "Бақтар жаратылыстанумен шектелмей, бірнеше пәнге пайдалы болды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Central Ideas: главная мысль объединяет детали текста и не добавляет утверждений, которых автор не сделал. Сигнал However часто обозначает поворот от ожидания к результату.",
+          "kk": "Central Ideas: негізгі ой мәтіндегі деректерді біріктіреді және автор айтпаған тұжырымдарды қоспайды. However көбіне күтілімнен нәтижеге ауысуды көрсетеді.",
+          "en": "Central Ideas: a main idea unifies details without adding unsupported claims. However often signals a shift from expectation to outcome."
+        },
+        "hint": {
+          "ru": "Сравни, что учителя ожидали сначала, и что ученики фактически делали после However.",
+          "kk": "Мұғалімдердің бастапқы күтілімін және However сөзінен кейін оқушылардың іс жүзінде не істегенін салыстыр.",
+          "en": "Compare the teachers' initial expectation with what students actually did after However."
+        },
+        "steps": [
+          {
+            "ru": "Начало описывает замену асфальтированных дворов садами.",
+            "kk": "Бастапқы сөйлем асфальтталған аулалардың бақтарға ауыстырылғанын сипаттайды.",
+            "en": "The opening describes replacing asphalt schoolyards with gardens."
+          },
+          {
+            "ru": "Teachers initially expected ... mainly as science laboratories — первоначальное ожидание ограничено естествознанием.",
+            "kk": "Teachers initially expected ... mainly as science laboratories — бастапқы күтілім жаратылыстанумен шектелген.",
+            "en": "Teachers initially expected ... mainly as science laboratories: the original expectation focuses on science."
+          },
+          {
+            "ru": "However вводит поэзию, математику и местную историю. Эти примеры показывают более широкое учебное применение.",
+            "kk": "However поэзияны, математиканы және өлке тарихын енгізеді. Мысалдар оқу мақсаттарының кеңейгенін көрсетеді.",
+            "en": "However introduces poetry, mathematics and local history. These examples show broader educational use."
+          },
+          {
+            "ru": "Выбираем утверждение, охватывающее несколько предметов, без неподтверждённых абсолютных выводов.",
+            "kk": "Бірнеше пәнді қамтитын, дәлелсіз абсолютті қорытынды жасамайтын нұсқаны таңдаймыз.",
+            "en": "Choose the claim that covers multiple subjects without unsupported absolute statements."
+          }
+        ],
+        "check": {
+          "ru": "Каждый приведённый предмет поддерживает выбранную мысль. Не нужно предполагать, что естествознание перестали преподавать.",
+          "kk": "Аталған әр пән таңдалған негізгі ойды қолдайды. Жаратылыстану оқытылмай қалды деп болжаудың қажеті жоқ.",
+          "en": "Each listed subject supports the chosen main idea. Nothing requires assuming science was discontinued."
+        },
+        "trap": {
+          "ru": "Ловушка: вариант с яркой деталью не обязательно передаёт главную мысль. Слова only, necessary и stopped требуют прямых доказательств.",
+          "kk": "Тұзақ: айқын дерек негізгі ойды міндетті түрде білдірмейді. Only, necessary және stopped сөздері тікелей дәлелді қажет етеді.",
+          "en": "Trap: a vivid detail need not express the main idea. Words such as only, necessary and stopped require direct evidence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A school introduced a workshop for engineering projects. Students later used it to build theatre props and repair bicycles. Сформулируй главную мысль по-английски.",
+            "kk": "A school introduced a workshop for engineering projects. Students later used it to build theatre props and repair bicycles. Негізгі ойды ағылшынша тұжырымда.",
+            "en": "A school introduced a workshop for engineering projects. Students later used it to build theatre props and repair bicycles. State the main idea in English."
+          },
+          "answer": "The workshop served purposes beyond engineering projects.",
+          "solution": {
+            "ru": "Инженерные проекты — исходная цель; реквизит и ремонт велосипедов — дополнительные применения. Допустима эквивалентная формулировка.",
+            "kk": "Инженерлік жобалар — бастапқы мақсат; театр реквизиті мен велосипед жөндеу — қосымша қолданулар. Мағынасы тең жауап жарамды.",
+            "en": "Engineering is the initial purpose; theatre props and bicycle repair are additional uses. An equivalent wording is acceptable."
+          }
+        },
+        "alternative": {
+          "ru": "Метод сжатия: отбрось примеры и закончи фразу «Автор показывает, что ...». Затем проверь, что все примеры укладываются в выбранную мысль.",
+          "kk": "Қысқарту әдісі: мысалдарды алып тастап, «Автор ... көрсетеді» сөйлемін аяқта. Барлық мысалдар сол ойға сәйкес екенін тексер.",
+          "en": "Compression method: remove examples and finish 'The author shows that ...'. Then verify that every example fits."
+        },
+        "option_rationales": {
+          "Teachers stopped teaching science.": {
+            "ru": "Текст не говорит, что естествознание отменили; появились дополнительные способы использования.",
+            "kk": "Мәтін жаратылыстану тоқтатылды демейді; қосымша қолданулар пайда болды.",
+            "en": "The text does not say science stopped; additional uses emerged."
+          },
+          "Traditional crops grow only in schoolyards.": {
+            "ru": "Текст упоминает традиционные культуры, но не утверждает, что они растут только здесь.",
+            "kk": "Дәстүрлі дақылдар аталады, бірақ тек осы жерде өседі делінбейді.",
+            "en": "Traditional crops are mentioned, but their growth is not restricted to schoolyards."
+          },
+          "School gardens proved useful across several subjects.": {
+            "ru": "Верно: обобщает естествознание, поэзию, математику и историю.",
+            "kk": "Дұрыс: жаратылыстану, поэзия, математика және тарихты біріктіреді.",
+            "en": "Correct: unifies science, poetry, mathematics and history."
+          },
+          "Asphalt is necessary for mathematics.": {
+            "ru": "Напротив, после удаления асфальта ученики измеряли рост растений на уроках математики.",
+            "kk": "Керісінше, асфальт алынғаннан кейін оқушылар математикада өсімдік өсуін өлшеді.",
+            "en": "Students measured plant growth in mathematics after asphalt was replaced."
+          }
+        }
       }
     },
     {
@@ -222,6 +308,92 @@
         "en": "The increases are 30, 45, and 20; B is largest.",
         "ru": "Прирост составляет 30, 45 и 20; максимум у B.",
         "kk": "Өсім 30, 45 және 20; ең үлкені B саябағында."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Quantitative Evidence: отличай абсолютное изменение (после минус до) от относительного изменения (разность / исходное значение). Сравнивать итоговые уровни вместо изменений нельзя.",
+          "kk": "Quantitative Evidence: абсолютті өзгерісті (кейін − бұрын) салыстырмалы өзгерістен (айырма / бастапқы мән) ажырат. Өзгеріс орнына соңғы мәндерді салыстыруға болмайды.",
+          "en": "Quantitative Evidence: distinguish absolute change (after minus before) from relative change (difference divided by baseline). Final levels are not changes."
+        },
+        "hint": {
+          "ru": "Для каждого парка вычти число посещений до появления дорожек из числа после.",
+          "kk": "Әр саябақ үшін кейінгі келулер санынан бұрынғысын азайт.",
+          "en": "For each park, subtract visits before the paths from visits after."
+        },
+        "steps": [
+          {
+            "ru": "Park A: 150−120=30 посещений.",
+            "kk": "Park A: 150−120=30 келу.",
+            "en": "Park A: 150−120=30 visits."
+          },
+          {
+            "ru": "Park B: 135−90=45 посещений.",
+            "kk": "Park B: 135−90=45 келу.",
+            "en": "Park B: 135−90=45 visits."
+          },
+          {
+            "ru": "Park C: 220−200=20 посещений.",
+            "kk": "Park C: 220−200=20 келу.",
+            "en": "Park C: 220−200=20 visits."
+          },
+          {
+            "ru": "Сравниваем 30, 45 и 20: максимальное абсолютное увеличение у B.",
+            "kk": "30, 45 және 20 мәндерін салыстырамыз: ең үлкен абсолютті өсім B саябағында.",
+            "en": "Compare 30, 45 and 20: B has the greatest absolute increase."
+          }
+        ],
+        "check": {
+          "ru": "Проверяем единицы: все три результата измерены в посещениях, а не процентах. 45>30 и 45>20.",
+          "kk": "Өлшем бірліктерін тексер: үш нәтиже де пайызбен емес, келу санымен өлшенген. 45>30 және 45>20.",
+          "en": "Check units: all three results are visit counts, not percentages. 45>30 and 45>20."
+        },
+        "trap": {
+          "ru": "Park C имеет самый высокий итог (220), но не наибольший прирост. Данные также не доказывают причинность: другие факторы могли измениться.",
+          "kk": "Park C соңғы мәні ең жоғары (220), бірақ өсімі ең үлкен емес. Деректер себеп-салдарды да дәлелдемейді: басқа факторлар өзгеруі мүмкін.",
+          "en": "Park C has the highest final total (220), not the greatest gain. The data also do not establish causation: other factors could have changed."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A: 40→60; B: 100→130. Какой парк имеет больший абсолютный прирост? Какой — больший процентный прирост?",
+            "kk": "A: 40→60; B: 100→130. Қай саябақтың абсолютті өсімі үлкен? Пайыздық өсімі қайсысында үлкен?",
+            "en": "A: 40→60; B: 100→130. Which has the greater absolute increase? Which has the greater percentage increase?"
+          },
+          "answer": "Absolute: B; percentage: A",
+          "solution": {
+            "ru": "A: +20, 50%; B: +30, 30%. Поэтому абсолютный прирост больше у B, относительный — у A.",
+            "kk": "A: +20, 50%; B: +30, 30%. Абсолютті өсім B-де, салыстырмалы өсім A-да үлкен.",
+            "en": "A: +20, 50%; B: +30, 30%. B leads in absolute gain; A leads in relative gain."
+          }
+        },
+        "alternative": {
+          "ru": "Составь таблицу с колонками before, after, change; сравнивай только последний столбец, если вопрос об абсолютном приросте.",
+          "kk": "Before, after, change бағандары бар кесте жаса; абсолютті өсім сұралса, тек соңғы бағанды салыстыр.",
+          "en": "Make a table with before, after, change columns; compare only the final column for absolute gain."
+        },
+        "option_rationales": {
+          "Park C had the largest increase.": {
+            "ru": "Нет: 220−200=20, меньше 45.",
+            "kk": "Жоқ: 220−200=20, 45-тен кіші.",
+            "en": "No: 220−200=20, less than 45."
+          },
+          "Park B had the largest absolute increase.": {
+            "ru": "Верно: 135−90=45, больше 30 и 20.",
+            "kk": "Дұрыс: 135−90=45, 30 және 20-дан үлкен.",
+            "en": "Correct: 135−90=45, greater than 30 and 20."
+          },
+          "Park A lost visitors.": {
+            "ru": "Нет: 150>120, посещения увеличились на 30.",
+            "kk": "Жоқ: 150>120, келулер саны 30-ға артты.",
+            "en": "No: 150>120, an increase of 30."
+          },
+          "All parks gained exactly 30 visits.": {
+            "ru": "Нет: только A прибавил 30; у B 45, у C 20.",
+            "kk": "Жоқ: тек A 30-ға артты; B-де 45, C-де 20.",
+            "en": "No: only A gained 30; B gained 45 and C gained 20."
+          }
+        }
       }
     },
     {
