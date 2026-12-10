@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(815,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(815,transfers);
+            assertEquals(825,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(825,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -266,6 +266,16 @@ class ExtraLessonTest {
             int n=positions[i];assertTrue(bank.checkTransfer("dp",n,lang,keys.get(i)).orElseThrow().correct(),"dp/"+n);
             assertFalse(bank.checkTransfer("dp",n,lang,"wrong answer").orElseThrow().correct());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("dp",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void diagnosticB2PerfectAndConditionals(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("had started","will have finished","had been waiting","had completed","had forgotten","would have caught","would have replied","wouldn't be","wouldn't have missed","would be");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=61;n<=70;n++){
+            assertTrue(bank.checkTransfer("de",n,lang,keys.get(n-61)).orElseThrow().correct(),"de/"+n);
+            assertFalse(bank.checkTransfer("de",n,lang,"wrong answer").orElseThrow().correct());
+            assertEquals(4,bank.extra("de",n,lang).orElseThrow().options().size());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("de",n,lang,h).orElseThrow().isBlank());
         }
     }
     @Test void transferUsesSeparateAnswer(){

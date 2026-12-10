@@ -7478,7 +7478,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Perfect: had + V3 для события, завершённого до другого прошлого события.",
+          "kk": "Past Perfect: had + V3 басқа өткен оқиғадан бұрын аяқталған әрекет үшін.",
+          "en": "Past perfect: had + participle for an event completed before another past event."
+        },
+        "hint": {
+          "ru": "By the time I arrived задаёт прошлую точку отсчёта.",
+          "kk": "By the time I arrived өткен уақыт межесін көрсетеді.",
+          "en": "By the time I arrived sets a past reference."
+        },
+        "progressive_hints": [
+          {
+            "ru": "By the time I arrived задаёт прошлую точку отсчёта.",
+            "kk": "By the time I arrived өткен уақыт межесін көрсетеді.",
+            "en": "By the time I arrived sets a past reference."
+          },
+          {
+            "ru": "Past Perfect: had + V3 для события, завершённого до другого прошлого события.",
+            "kk": "Past Perfect: had + V3 басқа өткен оқиғадан бұрын аяқталған әрекет үшін.",
+            "en": "Past perfect: had + participle for an event completed before another past event."
+          },
+          {
+            "ru": "Построй линию времени: отъезд → прибытие. Какой глагол относится к первому событию?",
+            "kk": "Уақыт сызығын құр: кету → келу. Қай етістік бірінші оқиғаға қатысты?",
+            "en": "Draw a timeline: departure → arrival. Which verb marks the earlier event?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "By the time I arrived задаёт прошлую точку отсчёта.",
+            "kk": "By the time I arrived өткен уақыт межесін көрсетеді.",
+            "en": "By the time I arrived sets a past reference."
+          },
+          {
+            "ru": "Past Perfect: had + V3 для события, завершённого до другого прошлого события.",
+            "kk": "Past Perfect: had + V3 басқа өткен оқиғадан бұрын аяқталған әрекет үшін.",
+            "en": "Past perfect: had + participle for an event completed before another past event."
+          },
+          {
+            "en": "The departure happened before another past event (my arrival), so Past Perfect 'had left' marks the earlier event.",
+            "ru": "Отъезд поезда произошёл раньше прибытия говорящего. Past Perfect had left обозначает более раннее из двух прошлых событий.",
+            "kk": "Пойыздың кетуі сөйлеушінің келуінен бұрын болды. Past Perfect had left екі өткен оқиғаның ертерегін білдіреді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: By the time I arrived at the station, the train had left.",
+          "kk": "Тексер: By the time I arrived at the station, the train had left.",
+          "en": "Check: By the time I arrived at the station, the train had left."
+        },
+        "trap": {
+          "ru": "Leaves — обычное настоящее, не прошлое.",
+          "kk": "Leaves әдеттегі осы шақ, өткен емес.",
+          "en": "Leaves is habitual present, not past."
+        },
+        "alternative": {
+          "ru": "Построй линию времени: отъезд → прибытие. Какой глагол относится к первому событию?",
+          "kk": "Уақыт сызығын құр: кету → келу. Қай етістік бірінші оқиғаға қатысты?",
+          "en": "Draw a timeline: departure → arrival. Which verb marks the earlier event?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: By the time we reached the cinema, the film ___. (start; past perfect)",
+            "kk": "Бос орынды толтыр: By the time we reached the cinema, the film ___. (start; past perfect)",
+            "en": "Complete: By the time we reached the cinema, the film ___. (start; past perfect)"
+          },
+          "answer": "had started",
+          "solution": {
+            "ru": "Начало предшествовало приходу: had + started.",
+            "kk": "Басталу келуден бұрын болды: had + started.",
+            "en": "Starting preceded arrival: had + started."
+          }
+        },
+        "option_rationales": {
+          "leaves": {
+            "ru": "Leaves — обычное настоящее, не прошлое.",
+            "kk": "Leaves әдеттегі осы шақ, өткен емес.",
+            "en": "Leaves is habitual present, not past."
+          },
+          "has left": {
+            "ru": "Has left связывает событие с настоящим, а не прошлым прибытием.",
+            "kk": "Has left оқиғаны қазіргі сәтпен байланыстырады, өткен келумен емес.",
+            "en": "Has left links to the present, not the past arrival."
+          },
+          "had left": {
+            "ru": "Had left обозначает предшествующий отъезд.",
+            "kk": "Had left бұрын болған кетуді білдіреді.",
+            "en": "Had left marks the earlier departure."
+          },
+          "will leave": {
+            "ru": "Will leave относится к будущему.",
+            "kk": "Will leave болашаққа қатысты.",
+            "en": "Will leave is future."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-01-Q2",
@@ -7503,7 +7601,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Future Perfect: will have + V3 — завершение к будущей точке.",
+          "kk": "Future Perfect: will have + V3 — болашақ межеге дейін аяқталу.",
+          "en": "Future perfect: will have + participle marks completion by a future reference."
+        },
+        "hint": {
+          "ru": "By next Friday — срок в будущем.",
+          "kk": "By next Friday болашақтағы мерзім.",
+          "en": "By next Friday sets a future deadline."
+        },
+        "progressive_hints": [
+          {
+            "ru": "By next Friday — срок в будущем.",
+            "kk": "By next Friday болашақтағы мерзім.",
+            "en": "By next Friday sets a future deadline."
+          },
+          {
+            "ru": "Future Perfect: will have + V3 — завершение к будущей точке.",
+            "kk": "Future Perfect: will have + V3 — болашақ межеге дейін аяқталу.",
+            "en": "Future perfect: will have + participle marks completion by a future reference."
+          },
+          {
+            "ru": "Сравни will finish tomorrow и will have finished by tomorrow.",
+            "kk": "Will finish tomorrow және will have finished by tomorrow салыстыр.",
+            "en": "Compare will finish tomorrow with will have finished by tomorrow."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "By next Friday — срок в будущем.",
+            "kk": "By next Friday болашақтағы мерзім.",
+            "en": "By next Friday sets a future deadline."
+          },
+          {
+            "ru": "Future Perfect: will have + V3 — завершение к будущей точке.",
+            "kk": "Future Perfect: will have + V3 — болашақ межеге дейін аяқталу.",
+            "en": "Future perfect: will have + participle marks completion by a future reference."
+          },
+          {
+            "en": "'By next Friday' marks a future deadline, so Future Perfect 'will have completed' expresses completion by then.",
+            "ru": "By next Friday — будущий крайний срок. Future Perfect will have completed обозначает завершённость к нему.",
+            "kk": "By next Friday — болашақтағы соңғы мерзім. Future Perfect will have completed сол мерзімге дейін аяқталуды білдіреді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: By next Friday, she will have completed the entire project.",
+          "kk": "Тексер: By next Friday, she will have completed the entire project.",
+          "en": "Check: By next Friday, she will have completed the entire project."
+        },
+        "trap": {
+          "ru": "Has completed yesterday сочетает Present Perfect с завершённым прошлым и не подходит будущему сроку.",
+          "kk": "Has completed yesterday Present Perfect-ті аяқталған өткен уақытпен біріктіреді, болашақ мерзімге сай емес.",
+          "en": "Has completed yesterday mismatches the finished past time and future deadline."
+        },
+        "alternative": {
+          "ru": "Сравни will finish tomorrow и will have finished by tomorrow.",
+          "kk": "Will finish tomorrow және will have finished by tomorrow салыстыр.",
+          "en": "Compare will finish tomorrow with will have finished by tomorrow."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: By next Monday, I ___ the report. (finish; future perfect)",
+            "kk": "Бос орынды толтыр: By next Monday, I ___ the report. (finish; future perfect)",
+            "en": "Complete: By next Monday, I ___ the report. (finish; future perfect)"
+          },
+          "answer": "will have finished",
+          "solution": {
+            "ru": "Срок в будущем: will have + finished.",
+            "kk": "Болашақ мерзім: will have + finished.",
+            "en": "Future deadline: will have + finished."
+          }
+        },
+        "option_rationales": {
+          "will have completed": {
+            "ru": "Will have completed выражает завершение к сроку.",
+            "kk": "Will have completed мерзімге дейін аяқталуды білдіреді.",
+            "en": "Will have completed marks completion by the deadline."
+          },
+          "has completed yesterday": {
+            "ru": "Has completed yesterday сочетает Present Perfect с завершённым прошлым и не подходит будущему сроку.",
+            "kk": "Has completed yesterday Present Perfect-ті аяқталған өткен уақытпен біріктіреді, болашақ мерзімге сай емес.",
+            "en": "Has completed yesterday mismatches the finished past time and future deadline."
+          },
+          "had completed": {
+            "ru": "Had completed относится к прошлой точке.",
+            "kk": "Had completed өткен уақыт межесіне қатысты.",
+            "en": "Had completed has a past reference."
+          },
+          "completing": {
+            "ru": "Completing не личное сказуемое.",
+            "kk": "Completing жіктелген баяндауыш емес.",
+            "en": "Completing lacks a finite verb."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-01-Q3",
@@ -7528,7 +7724,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Perfect Continuous: had been + V-ing — длительный процесс до момента в прошлом.",
+          "kk": "Past Perfect Continuous: had been + V-ing — өткен мезетке дейін жалғасқан үдеріс.",
+          "en": "Past perfect continuous: had been + V-ing for duration up to a past event."
+        },
+        "hint": {
+          "ru": "For two hours — длительность до прибытия автобуса.",
+          "kk": "For two hours автобустың келуіне дейінгі ұзақтық.",
+          "en": "For two hours measures the duration before the bus arrived."
+        },
+        "progressive_hints": [
+          {
+            "ru": "For two hours — длительность до прибытия автобуса.",
+            "kk": "For two hours автобустың келуіне дейінгі ұзақтық.",
+            "en": "For two hours measures the duration before the bus arrived."
+          },
+          {
+            "ru": "Past Perfect Continuous: had been + V-ing — длительный процесс до момента в прошлом.",
+            "kk": "Past Perfect Continuous: had been + V-ing — өткен мезетке дейін жалғасқан үдеріс.",
+            "en": "Past perfect continuous: had been + V-ing for duration up to a past event."
+          },
+          {
+            "ru": "Нарисуй отрезок ожидания, заканчивающийся у отметки arrived.",
+            "kk": "Arrived белгісіне дейінгі күту аралығын сыз.",
+            "en": "Draw the waiting interval ending at arrived."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "For two hours — длительность до прибытия автобуса.",
+            "kk": "For two hours автобустың келуіне дейінгі ұзақтық.",
+            "en": "For two hours measures the duration before the bus arrived."
+          },
+          {
+            "ru": "Past Perfect Continuous: had been + V-ing — длительный процесс до момента в прошлом.",
+            "kk": "Past Perfect Continuous: had been + V-ing — өткен мезетке дейін жалғасқан үдеріс.",
+            "en": "Past perfect continuous: had been + V-ing for duration up to a past event."
+          },
+          {
+            "en": "Past Perfect Continuous emphasizes the duration leading up to the later past event: 'had been waiting'.",
+            "ru": "For two hours задаёт длительность до прибытия автобуса. Had been waiting подчёркивает продолжительный процесс до прошлого события.",
+            "kk": "For two hours автобус келгенге дейінгі ұзақтықты көрсетеді. Had been waiting өткен оқиғаға дейін жалғасқан үдерісті айқындайды."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: They had been waiting for two hours when the bus finally arrived.",
+          "kk": "Тексер: They had been waiting for two hours when the bus finally arrived.",
+          "en": "Check: They had been waiting for two hours when the bus finally arrived."
+        },
+        "trap": {
+          "ru": "Are waiting означает действие сейчас.",
+          "kk": "Are waiting қазіргі әрекетті білдіреді.",
+          "en": "Are waiting is present progressive."
+        },
+        "alternative": {
+          "ru": "Нарисуй отрезок ожидания, заканчивающийся у отметки arrived.",
+          "kk": "Arrived белгісіне дейінгі күту аралығын сыз.",
+          "en": "Draw the waiting interval ending at arrived."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: We ___ for an hour when the taxi came. (wait; past perfect continuous)",
+            "kk": "Бос орынды толтыр: We ___ for an hour when the taxi came. (wait; past perfect continuous)",
+            "en": "Complete: We ___ for an hour when the taxi came. (wait; past perfect continuous)"
+          },
+          "answer": "had been waiting",
+          "solution": {
+            "ru": "Час ожидания предшествовал приезду: had been waiting.",
+            "kk": "Бір сағат күту келуден бұрын болды: had been waiting.",
+            "en": "An hour of waiting preceded arrival: had been waiting."
+          }
+        },
+        "option_rationales": {
+          "are waiting": {
+            "ru": "Are waiting означает действие сейчас.",
+            "kk": "Are waiting қазіргі әрекетті білдіреді.",
+            "en": "Are waiting is present progressive."
+          },
+          "had been waiting": {
+            "ru": "Had been waiting показывает длительность до прошлого события.",
+            "kk": "Had been waiting өткен оқиғаға дейінгі ұзақтықты көрсетеді.",
+            "en": "Had been waiting emphasizes duration up to a past event."
+          },
+          "have waited tomorrow": {
+            "ru": "Have waited tomorrow противоречит времени и контексту.",
+            "kk": "Have waited tomorrow уақыт пен мәнмәтінге қайшы.",
+            "en": "Have waited tomorrow conflicts with the time frame."
+          },
+          "will be waiting": {
+            "ru": "Will be waiting относится к будущему.",
+            "kk": "Will be waiting болашаққа қатысты.",
+            "en": "Will be waiting is future progressive."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-01-Q4",
@@ -7553,7 +7847,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Perfect: had + V3 выражает завершение к прошлому моменту.",
+          "kk": "Past Perfect: had + V3 өткен мезетке дейін аяқталуды білдіреді.",
+          "en": "Past perfect: had + participle marks completion by a past reference."
+        },
+        "hint": {
+          "ru": "Graduated in 2020 — прошлая граница, стажировки завершены раньше.",
+          "kk": "Graduated in 2020 өткен меже, тағылымдамалар одан бұрын аяқталды.",
+          "en": "Graduated in 2020 is the past reference; the internships ended earlier."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Graduated in 2020 — прошлая граница, стажировки завершены раньше.",
+            "kk": "Graduated in 2020 өткен меже, тағылымдамалар одан бұрын аяқталды.",
+            "en": "Graduated in 2020 is the past reference; the internships ended earlier."
+          },
+          {
+            "ru": "Past Perfect: had + V3 выражает завершение к прошлому моменту.",
+            "kk": "Past Perfect: had + V3 өткен мезетке дейін аяқталуды білдіреді.",
+            "en": "Past perfect: had + participle marks completion by a past reference."
+          },
+          {
+            "ru": "Расположи события: две стажировки → выпуск. Выбери форму для стажировок.",
+            "kk": "Оқиғаларды орналастыр: екі тағылымдама → оқу бітіру. Тағылымдама формасын таңда.",
+            "en": "Order the events: two internships → graduation. Choose the form for the internships."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Graduated in 2020 — прошлая граница, стажировки завершены раньше.",
+            "kk": "Graduated in 2020 өткен меже, тағылымдамалар одан бұрын аяқталды.",
+            "en": "Graduated in 2020 is the past reference; the internships ended earlier."
+          },
+          {
+            "ru": "Past Perfect: had + V3 выражает завершение к прошлому моменту.",
+            "kk": "Past Perfect: had + V3 өткен мезетке дейін аяқталуды білдіреді.",
+            "en": "Past perfect: had + participle marks completion by a past reference."
+          },
+          {
+            "en": "Completion before another past reference point (graduation in 2020) takes Past Perfect 'had completed'.",
+            "ru": "Стажировки завершены до выпуска в 2020 году. Past Perfect had completed устанавливает порядок событий.",
+            "kk": "Тағылымдамалар 2020 жылғы оқу бітіруден бұрын аяқталған. Past Perfect had completed оқиғалардың ретін көрсетеді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: By the time she graduated in 2020, she had completed two internships.",
+          "kk": "Тексер: By the time she graduated in 2020, she had completed two internships.",
+          "en": "Check: By the time she graduated in 2020, she had completed two internships."
+        },
+        "trap": {
+          "ru": "Completes — настоящее третьего лица.",
+          "kk": "Completes үшінші жақ осы шақ.",
+          "en": "Completes is present third-person singular."
+        },
+        "alternative": {
+          "ru": "Расположи события: две стажировки → выпуск. Выбери форму для стажировок.",
+          "kk": "Оқиғаларды орналастыр: екі тағылымдама → оқу бітіру. Тағылымдама формасын таңда.",
+          "en": "Order the events: two internships → graduation. Choose the form for the internships."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: By the time he moved in 2022, he ___ the course. (complete; past perfect)",
+            "kk": "Бос орынды толтыр: By the time he moved in 2022, he ___ the course. (complete; past perfect)",
+            "en": "Complete: By the time he moved in 2022, he ___ the course. (complete; past perfect)"
+          },
+          "answer": "had completed",
+          "solution": {
+            "ru": "Курс завершился до переезда: had completed.",
+            "kk": "Курс көшуден бұрын аяқталды: had completed.",
+            "en": "The course ended before the move: had completed."
+          }
+        },
+        "option_rationales": {
+          "completes": {
+            "ru": "Completes — настоящее третьего лица.",
+            "kk": "Completes үшінші жақ осы шақ.",
+            "en": "Completes is present third-person singular."
+          },
+          "will complete": {
+            "ru": "Will complete — будущее.",
+            "kk": "Will complete келер шақ.",
+            "en": "Will complete is future."
+          },
+          "had completed": {
+            "ru": "Had completed показывает уже завершённые стажировки.",
+            "kk": "Had completed аяқталған тағылымдамаларды көрсетеді.",
+            "en": "Had completed marks the completed internships."
+          },
+          "is completing": {
+            "ru": "Is completing — текущий процесс, не прошлое завершение.",
+            "kk": "Is completing қазіргі үдеріс, өткен аяқталу емес.",
+            "en": "Is completing is present progressive, not past completion."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-01-Q5",
@@ -7578,7 +7970,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Perfect: had + V3; leave–left–left.",
+          "kk": "Past Perfect: had + V3; leave–left–left.",
+          "en": "Past perfect: had + participle; leave–left–left."
+        },
+        "hint": {
+          "ru": "Realized — прошлый момент осознания; ключи оставлены ещё раньше.",
+          "kk": "Realized өткен түсіну сәті; кілттер одан бұрын қалдырылған.",
+          "en": "Realized is the past moment of discovery; the keys were left earlier."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Realized — прошлый момент осознания; ключи оставлены ещё раньше.",
+            "kk": "Realized өткен түсіну сәті; кілттер одан бұрын қалдырылған.",
+            "en": "Realized is the past moment of discovery; the keys were left earlier."
+          },
+          {
+            "ru": "Past Perfect: had + V3; leave–left–left.",
+            "kk": "Past Perfect: had + V3; leave–left–left.",
+            "en": "Past perfect: had + participle; leave–left–left."
+          },
+          {
+            "ru": "Сравни порядок рассказа и реальный порядок событий: оставить ключи → вернуться → понять.",
+            "kk": "Баяндау реті мен нақты оқиға ретін салыстыр: кілтті қалдыру → қайту → түсіну.",
+            "en": "Compare narrative order with event order: leave keys → return → realize."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Realized — прошлый момент осознания; ключи оставлены ещё раньше.",
+            "kk": "Realized өткен түсіну сәті; кілттер одан бұрын қалдырылған.",
+            "en": "Realized is the past moment of discovery; the keys were left earlier."
+          },
+          {
+            "ru": "Past Perfect: had + V3; leave–left–left.",
+            "kk": "Past Perfect: had + V3; leave–left–left.",
+            "en": "Past perfect: had + participle; leave–left–left."
+          },
+          {
+            "en": "Leaving the keys happened before the past realization: 'had left'.",
+            "ru": "Ключи оставлены раньше осознания ошибки. Had left обозначает предшествующее прошлое действие.",
+            "kk": "Кілттер қателікті түсінгенге дейін қалдырылған. Had left бұрын болған өткен әрекетті білдіреді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: When I got home last night, I realized I had left my keys at the office.",
+          "kk": "Тексер: When I got home last night, I realized I had left my keys at the office.",
+          "en": "Check: When I got home last night, I realized I had left my keys at the office."
+        },
+        "trap": {
+          "ru": "Leave — основная форма, не прошедшая.",
+          "kk": "Leave негізгі форма, өткен шақ емес.",
+          "en": "Leave is base form, not past."
+        },
+        "alternative": {
+          "ru": "Сравни порядок рассказа и реальный порядок событий: оставить ключи → вернуться → понять.",
+          "kk": "Баяндау реті мен нақты оқиға ретін салыстыр: кілтті қалдыру → қайту → түсіну.",
+          "en": "Compare narrative order with event order: leave keys → return → realize."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: When I reached school, I realized I ___ my notebook at home. (forget; past perfect)",
+            "kk": "Бос орынды толтыр: When I reached school, I realized I ___ my notebook at home. (forget; past perfect)",
+            "en": "Complete: When I reached school, I realized I ___ my notebook at home. (forget; past perfect)"
+          },
+          "answer": "had forgotten",
+          "solution": {
+            "ru": "Forget–forgot–forgotten; событие предшествует осознанию.",
+            "kk": "Forget–forgot–forgotten; оқиға түсінуден бұрын болды.",
+            "en": "Forget–forgot–forgotten; the event preceded realization."
+          }
+        },
+        "option_rationales": {
+          "had left": {
+            "ru": "Had left выражает действие до осознания.",
+            "kk": "Had left түсінуден бұрынғы әрекетті білдіреді.",
+            "en": "Had left marks the action before realization."
+          },
+          "leave": {
+            "ru": "Leave — основная форма, не прошедшая.",
+            "kk": "Leave негізгі форма, өткен шақ емес.",
+            "en": "Leave is base form, not past."
+          },
+          "will leave": {
+            "ru": "Will leave — будущее, не уже случившееся действие.",
+            "kk": "Will leave болашақ, болған әрекет емес.",
+            "en": "Will leave is future, not a prior event."
+          },
+          "am leaving": {
+            "ru": "Am leaving описывает текущий процесс.",
+            "kk": "Am leaving қазіргі үдерісті білдіреді.",
+            "en": "Am leaving is present progressive."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-02-Q1",
@@ -7603,7 +8093,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Третий тип: if + had + V3, would have + V3.",
+          "kk": "Үшінші тип: if + had + V3, would have + V3.",
+          "en": "Third conditional: if + had + V3, would have + V3."
+        },
+        "hint": {
+          "ru": "Had studied и last week помещают условие и результат в прошлое.",
+          "kk": "Had studied және last week шарт пен нәтижені өткен шаққа қояды.",
+          "en": "Had studied and last week place both condition and result in the past."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Had studied и last week помещают условие и результат в прошлое.",
+            "kk": "Had studied және last week шарт пен нәтижені өткен шаққа қояды.",
+            "en": "Had studied and last week place both condition and result in the past."
+          },
+          {
+            "ru": "Третий тип: if + had + V3, would have + V3.",
+            "kk": "Үшінші тип: if + had + V3, would have + V3.",
+            "en": "Third conditional: if + had + V3, would have + V3."
+          },
+          {
+            "ru": "Сравни реальный факт прошлого с воображаемым прошлым результатом.",
+            "kk": "Өткен нақты фактіні қиялдағы өткен нәтижемен салыстыр.",
+            "en": "Contrast an actual past fact with a counterfactual past result."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Had studied и last week помещают условие и результат в прошлое.",
+            "kk": "Had studied және last week шарт пен нәтижені өткен шаққа қояды.",
+            "en": "Had studied and last week place both condition and result in the past."
+          },
+          {
+            "ru": "Третий тип: if + had + V3, would have + V3.",
+            "kk": "Үшінші тип: if + had + V3, would have + V3.",
+            "en": "Third conditional: if + had + V3, would have + V3."
+          },
+          {
+            "en": "Unreal past condition: If + Past Perfect, would have + past participle.",
+            "ru": "Третий тип условного предложения: If + had studied, would have + passed. Оба события относятся к нереализованному прошлому.",
+            "kk": "Үшінші типті шартты сөйлем: If + had studied, would have + passed. Екі оқиға да жүзеге аспаған өткен шаққа қатысты."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: If she had studied harder, she would have passed the exam last week.",
+          "kk": "Тексер: If she had studied harder, she would have passed the exam last week.",
+          "en": "Check: If she had studied harder, she would have passed the exam last week."
+        },
+        "trap": {
+          "ru": "Would pass указывает на гипотетический результат без прошедшей завершённости.",
+          "kk": "Would pass өткен аяқталуды білдірмейтін болжалды нәтиже.",
+          "en": "Would pass lacks the past perfect conditional result."
+        },
+        "alternative": {
+          "ru": "Сравни реальный факт прошлого с воображаемым прошлым результатом.",
+          "kk": "Өткен нақты фактіні қиялдағы өткен нәтижемен салыстыр.",
+          "en": "Contrast an actual past fact with a counterfactual past result."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: If we had left earlier, we ___ the bus. (catch; third conditional)",
+            "kk": "Бос орынды толтыр: If we had left earlier, we ___ the bus. (catch; third conditional)",
+            "en": "Complete: If we had left earlier, we ___ the bus. (catch; third conditional)"
+          },
+          "answer": "would have caught",
+          "solution": {
+            "ru": "Catch–caught–caught; результат прошлого условия: would have caught.",
+            "kk": "Catch–caught–caught; өткен шарт нәтижесі: would have caught.",
+            "en": "Catch–caught–caught; use would have caught for the unreal past result."
+          }
+        },
+        "option_rationales": {
+          "would pass": {
+            "ru": "Would pass указывает на гипотетический результат без прошедшей завершённости.",
+            "kk": "Would pass өткен аяқталуды білдірмейтін болжалды нәтиже.",
+            "en": "Would pass lacks the past perfect conditional result."
+          },
+          "will have passed": {
+            "ru": "Will have passed — будущее завершение.",
+            "kk": "Will have passed болашақ аяқталу.",
+            "en": "Will have passed is future perfect."
+          },
+          "would have passed": {
+            "ru": "Would have passed — нереализованный прошлый результат.",
+            "kk": "Would have passed орындалмаған өткен нәтиже.",
+            "en": "Would have passed expresses an unreal past result."
+          },
+          "had passed": {
+            "ru": "Had passed не содержит условного would.",
+            "kk": "Had passed шартты would-сыз.",
+            "en": "Had passed lacks conditional would."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-02-Q2",
@@ -7628,7 +8216,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Третий тип: if + had + V3, would have + V3.",
+          "kk": "Үшінші тип: if + had + V3, would have + V3.",
+          "en": "Third conditional: if + had + V3, would have + V3."
+        },
+        "hint": {
+          "ru": "Yesterday относится к неосуществившемуся знанию о задержке.",
+          "kk": "Yesterday кешегі кешігуді білмеген жағдайға қатысты.",
+          "en": "Yesterday anchors the unreal knowledge of the delay."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Yesterday относится к неосуществившемуся знанию о задержке.",
+            "kk": "Yesterday кешегі кешігуді білмеген жағдайға қатысты.",
+            "en": "Yesterday anchors the unreal knowledge of the delay."
+          },
+          {
+            "ru": "Третий тип: if + had + V3, would have + V3.",
+            "kk": "Үшінші тип: if + had + V3, would have + V3.",
+            "en": "Third conditional: if + had + V3, would have + V3."
+          },
+          {
+            "ru": "Размести воображаемый звонок в прошлом, а не сегодня или завтра.",
+            "kk": "Қиялдағы қоңырауды бүгінге не ертеңге емес, өткен шаққа орналастыр.",
+            "en": "Place the hypothetical call in the past, not today or tomorrow."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Yesterday относится к неосуществившемуся знанию о задержке.",
+            "kk": "Yesterday кешегі кешігуді білмеген жағдайға қатысты.",
+            "en": "Yesterday anchors the unreal knowledge of the delay."
+          },
+          {
+            "ru": "Третий тип: if + had + V3, would have + V3.",
+            "kk": "Үшінші тип: if + had + V3, would have + V3.",
+            "en": "Third conditional: if + had + V3, would have + V3."
+          },
+          {
+            "en": "Counterfactual past result uses 'would have called' after 'If I had known'.",
+            "ru": "Условие had known не осуществилось вчера. Воображаемый прошлый результат: would have called.",
+            "kk": "Had known шарты кеше орындалмады. Өткен шақтағы болжалды нәтиже: would have called."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: If I had known about the delay yesterday, I would have called you immediately.",
+          "kk": "Тексер: If I had known about the delay yesterday, I would have called you immediately.",
+          "en": "Check: If I had known about the delay yesterday, I would have called you immediately."
+        },
+        "trap": {
+          "ru": "Will call выражает будущее.",
+          "kk": "Will call болашақты білдіреді.",
+          "en": "Will call is future."
+        },
+        "alternative": {
+          "ru": "Размести воображаемый звонок в прошлом, а не сегодня или завтра.",
+          "kk": "Қиялдағы қоңырауды бүгінге не ертеңге емес, өткен шаққа орналастыр.",
+          "en": "Place the hypothetical call in the past, not today or tomorrow."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: If I had seen your message yesterday, I ___ immediately. (reply; third conditional)",
+            "kk": "Бос орынды толтыр: If I had seen your message yesterday, I ___ immediately. (reply; third conditional)",
+            "en": "Complete: If I had seen your message yesterday, I ___ immediately. (reply; third conditional)"
+          },
+          "answer": "would have replied",
+          "solution": {
+            "ru": "Would have + replied — воображаемая прошлая реакция.",
+            "kk": "Would have + replied — қиялдағы өткен реакция.",
+            "en": "Would have replied is the counterfactual past response."
+          }
+        },
+        "option_rationales": {
+          "will call": {
+            "ru": "Will call выражает будущее.",
+            "kk": "Will call болашақты білдіреді.",
+            "en": "Will call is future."
+          },
+          "would call": {
+            "ru": "Would call обычно обозначает гипотетическое настоящее/будущее.",
+            "kk": "Would call әдетте болжалды қазіргі/болашақ шақты білдіреді.",
+            "en": "Would call typically marks a hypothetical present/future result."
+          },
+          "would have called": {
+            "ru": "Would have called выражает неосуществившийся звонок в прошлом.",
+            "kk": "Would have called орындалмаған өткен қоңырауды білдіреді.",
+            "en": "Would have called marks the unreal past call."
+          },
+          "had called": {
+            "ru": "Had called — Past Perfect, а не условный результат.",
+            "kk": "Had called Past Perfect, шартты нәтиже емес.",
+            "en": "Had called is past perfect, not a conditional result."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-02-Q3",
@@ -7653,7 +8339,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Mixed conditional: if + Past Perfect, would + V1 для результата сейчас.",
+          "kk": "Mixed conditional: if + Past Perfect, қазіргі нәтиже үшін would + V1.",
+          "en": "Mixed conditional: if + past perfect, would + base verb for a present result."
+        },
+        "hint": {
+          "ru": "Last night задаёт причину в прошлом, now — нынешнее состояние.",
+          "kk": "Last night өткен себепті, now қазіргі күйді көрсетеді.",
+          "en": "Last night marks the past cause; now marks the present state."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Last night задаёт причину в прошлом, now — нынешнее состояние.",
+            "kk": "Last night өткен себепті, now қазіргі күйді көрсетеді.",
+            "en": "Last night marks the past cause; now marks the present state."
+          },
+          {
+            "ru": "Mixed conditional: if + Past Perfect, would + V1 для результата сейчас.",
+            "kk": "Mixed conditional: if + Past Perfect, қазіргі нәтиже үшін would + V1.",
+            "en": "Mixed conditional: if + past perfect, would + base verb for a present result."
+          },
+          {
+            "ru": "На линии времени отметь сон вчера и усталость сейчас; результат относится к now.",
+            "kk": "Уақыт сызығында кешегі ұйқы мен қазіргі шаршауды белгіле; нәтиже now-ға қатысты.",
+            "en": "Mark last night's sleep and today's tiredness; the result is now."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Last night задаёт причину в прошлом, now — нынешнее состояние.",
+            "kk": "Last night өткен себепті, now қазіргі күйді көрсетеді.",
+            "en": "Last night marks the past cause; now marks the present state."
+          },
+          {
+            "ru": "Mixed conditional: if + Past Perfect, would + V1 для результата сейчас.",
+            "kk": "Mixed conditional: if + Past Perfect, қазіргі нәтиже үшін would + V1.",
+            "en": "Mixed conditional: if + past perfect, would + base verb for a present result."
+          },
+          {
+            "en": "Mixed conditional connects an unreal past cause to a present result: would not be tired now.",
+            "ru": "Смешанный тип: нереальное прошлое условие had gone влияет на состояние сейчас. Поэтому wouldn't be, без have.",
+            "kk": "Аралас тип: өткен шақтағы орындалмаған had gone шарты қазіргі күйге әсер етеді. Сондықтан have-сіз wouldn't be қолданылады."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: If I had gone to bed earlier last night, I wouldn't be so tired now.",
+          "kk": "Тексер: If I had gone to bed earlier last night, I wouldn't be so tired now.",
+          "en": "Check: If I had gone to bed earlier last night, I wouldn't be so tired now."
+        },
+        "trap": {
+          "ru": "Wouldn't have been yesterday переносит результат во вчерашний день.",
+          "kk": "Wouldn't have been yesterday нәтижені кешегі күнге ауыстырады.",
+          "en": "Wouldn't have been yesterday shifts the result into the past."
+        },
+        "alternative": {
+          "ru": "На линии времени отметь сон вчера и усталость сейчас; результат относится к now.",
+          "kk": "Уақыт сызығында кешегі ұйқы мен қазіргі шаршауды белгіле; нәтиже now-ға қатысты.",
+          "en": "Mark last night's sleep and today's tiredness; the result is now."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: If I had eaten breakfast, I ___ hungry now. (negative; be; mixed conditional)",
+            "kk": "Бос орынды толтыр: If I had eaten breakfast, I ___ hungry now. (negative; be; mixed conditional)",
+            "en": "Complete: If I had eaten breakfast, I ___ hungry now. (negative; be; mixed conditional)"
+          },
+          "answer": "wouldn't be",
+          "solution": {
+            "ru": "Прошлое условие → нынешнее состояние: wouldn't be.",
+            "kk": "Өткен шарт → қазіргі күй: wouldn't be.",
+            "en": "Past condition → present state: wouldn't be."
+          }
+        },
+        "option_rationales": {
+          "wouldn't be": {
+            "ru": "Wouldn't be выражает воображаемое нынешнее состояние.",
+            "kk": "Wouldn't be қиялдағы қазіргі күйді білдіреді.",
+            "en": "Wouldn't be marks the hypothetical present state."
+          },
+          "wouldn't have been yesterday": {
+            "ru": "Wouldn't have been yesterday переносит результат во вчерашний день.",
+            "kk": "Wouldn't have been yesterday нәтижені кешегі күнге ауыстырады.",
+            "en": "Wouldn't have been yesterday shifts the result into the past."
+          },
+          "won't be yesterday": {
+            "ru": "Won't be yesterday противоречит времени.",
+            "kk": "Won't be yesterday уақытқа қайшы.",
+            "en": "Won't be yesterday contradicts the time reference."
+          },
+          "am not": {
+            "ru": "Am not не передаёт гипотетического результата.",
+            "kk": "Am not болжалды нәтижені білдірмейді.",
+            "en": "Am not lacks the hypothetical meaning."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-02-Q4",
@@ -7678,7 +8462,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Mixed conditional: if + Past Simple (were), would have + V3 для прошлого результата.",
+          "kk": "Mixed conditional: if + Past Simple (were), өткен нәтиже үшін would have + V3.",
+          "en": "Mixed conditional: if + past simple (were), would have + participle for a past result."
+        },
+        "hint": {
+          "ru": "Generally описывает постоянное качество, yesterday — прошлый результат.",
+          "kk": "Generally тұрақты қасиетті, yesterday өткен нәтижені сипаттайды.",
+          "en": "Generally describes a trait; yesterday describes a past result."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Generally описывает постоянное качество, yesterday — прошлый результат.",
+            "kk": "Generally тұрақты қасиетті, yesterday өткен нәтижені сипаттайды.",
+            "en": "Generally describes a trait; yesterday describes a past result."
+          },
+          {
+            "ru": "Mixed conditional: if + Past Simple (were), would have + V3 для прошлого результата.",
+            "kk": "Mixed conditional: if + Past Simple (were), өткен нәтиже үшін would have + V3.",
+            "en": "Mixed conditional: if + past simple (were), would have + participle for a past result."
+          },
+          {
+            "ru": "Отдели характеристику человека от конкретного случая с вазой.",
+            "kk": "Адамның қасиетін вазамен болған нақты оқиғадан ажырат.",
+            "en": "Separate the person's trait from the specific vase incident."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Generally описывает постоянное качество, yesterday — прошлый результат.",
+            "kk": "Generally тұрақты қасиетті, yesterday өткен нәтижені сипаттайды.",
+            "en": "Generally describes a trait; yesterday describes a past result."
+          },
+          {
+            "ru": "Mixed conditional: if + Past Simple (were), would have + V3 для прошлого результата.",
+            "kk": "Mixed conditional: if + Past Simple (were), өткен нәтиже үшін would have + V3.",
+            "en": "Mixed conditional: if + past simple (were), would have + participle for a past result."
+          },
+          {
+            "en": "Present unreal trait with a past consequence: If he were more careful, he wouldn't have broken it yesterday.",
+            "ru": "Постоянная черта в настоящем выражена were more careful, а результат относится ко вчерашнему дню: wouldn't have broken.",
+            "kk": "Қазіргі тұрақты қасиет were more careful арқылы, ал нәтиже кешегі күнге қатысты wouldn't have broken арқылы берілген."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: If he were more careful generally, he wouldn't have broken that vase yesterday.",
+          "kk": "Тексер: If he were more careful generally, he wouldn't have broken that vase yesterday.",
+          "en": "Check: If he were more careful generally, he wouldn't have broken that vase yesterday."
+        },
+        "trap": {
+          "ru": "Won't break относится к будущему.",
+          "kk": "Won't break болашаққа қатысты.",
+          "en": "Won't break is future."
+        },
+        "alternative": {
+          "ru": "Отдели характеристику человека от конкретного случая с вазой.",
+          "kk": "Адамның қасиетін вазамен болған нақты оқиғадан ажырат.",
+          "en": "Separate the person's trait from the specific vase incident."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: If she were more organized, she ___ the deadline yesterday. (not miss; mixed conditional)",
+            "kk": "Бос орынды толтыр: If she were more organized, she ___ the deadline yesterday. (not miss; mixed conditional)",
+            "en": "Complete: If she were more organized, she ___ the deadline yesterday. (not miss; mixed conditional)"
+          },
+          "answer": "wouldn't have missed",
+          "solution": {
+            "ru": "Черта в настоящем → прошлый результат: wouldn't have missed.",
+            "kk": "Қазіргі қасиет → өткен нәтиже: wouldn't have missed.",
+            "en": "Present trait → past result: wouldn't have missed."
+          }
+        },
+        "option_rationales": {
+          "won't break": {
+            "ru": "Won't break относится к будущему.",
+            "kk": "Won't break болашаққа қатысты.",
+            "en": "Won't break is future."
+          },
+          "wouldn't have broken": {
+            "ru": "Wouldn't have broken — гипотетический результат вчера.",
+            "kk": "Wouldn't have broken кешегі болжалды нәтиже.",
+            "en": "Wouldn't have broken expresses the counterfactual past result."
+          },
+          "hadn't broken": {
+            "ru": "Hadn't broken не передаёт условный результат.",
+            "kk": "Hadn't broken шартты нәтижені білдірмейді.",
+            "en": "Hadn't broken lacks conditional would."
+          },
+          "doesn't break": {
+            "ru": "Doesn't break обозначает привычное настоящее.",
+            "kk": "Doesn't break әдеттегі осы шақты білдіреді.",
+            "en": "Doesn't break describes habitual present."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-02-Q5",
@@ -7703,7 +8585,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Mixed conditional: if + Past Perfect, would + V1 для гипотетического результата сейчас.",
+          "kk": "Mixed conditional: if + Past Perfect, қазіргі болжалды нәтиже үшін would + V1.",
+          "en": "Mixed conditional: if + past perfect, would + base verb for a hypothetical present result."
+        },
+        "hint": {
+          "ru": "Had studied for years — прошлый опыт, now — нынешняя способность.",
+          "kk": "Had studied for years өткен тәжірибе, now қазіргі қабілет.",
+          "en": "Had studied for years is past experience; now is present ability."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Had studied for years — прошлый опыт, now — нынешняя способность.",
+            "kk": "Had studied for years өткен тәжірибе, now қазіргі қабілет.",
+            "en": "Had studied for years is past experience; now is present ability."
+          },
+          {
+            "ru": "Mixed conditional: if + Past Perfect, would + V1 для гипотетического результата сейчас.",
+            "kk": "Mixed conditional: if + Past Perfect, қазіргі болжалды нәтиже үшін would + V1.",
+            "en": "Mixed conditional: if + past perfect, would + base verb for a hypothetical present result."
+          },
+          {
+            "ru": "Определи время результата по слову now, а не по времени условия.",
+            "kk": "Нәтиже шағын шарт шағына емес, now сөзіне қарап анықта.",
+            "en": "Determine the result time from now, not the condition's tense."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Had studied for years — прошлый опыт, now — нынешняя способность.",
+            "kk": "Had studied for years өткен тәжірибе, now қазіргі қабілет.",
+            "en": "Had studied for years is past experience; now is present ability."
+          },
+          {
+            "ru": "Mixed conditional: if + Past Perfect, would + V1 для гипотетического результата сейчас.",
+            "kk": "Mixed conditional: if + Past Perfect, қазіргі болжалды нәтиже үшін would + V1.",
+            "en": "Mixed conditional: if + past perfect, would + base verb for a hypothetical present result."
+          },
+          {
+            "en": "Unreal past learning history implies unreal present ability: 'would understand ... now'.",
+            "ru": "Прошлое обучение могло бы обеспечить нынешнее понимание. Смешанный тип: had studied + would understand now.",
+            "kk": "Өткендегі оқу қазіргі түсінікті қамтамасыз етер еді. Аралас тип: had studied + would understand now."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: If they had studied English for years, they would understand this article easily now.",
+          "kk": "Тексер: If they had studied English for years, they would understand this article easily now.",
+          "en": "Check: If they had studied English for years, they would understand this article easily now."
+        },
+        "trap": {
+          "ru": "Would have understood yesterday переносит результат в прошлое.",
+          "kk": "Would have understood yesterday нәтижені өткен шаққа ауыстырады.",
+          "en": "Would have understood yesterday moves the result into the past."
+        },
+        "alternative": {
+          "ru": "Определи время результата по слову now, а не по времени условия.",
+          "kk": "Нәтиже шағын шарт шағына емес, now сөзіне қарап анықта.",
+          "en": "Determine the result time from now, not the condition's tense."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: If he had learned to swim as a child, he ___ more confident in water now. (be; mixed conditional)",
+            "kk": "Бос орынды толтыр: If he had learned to swim as a child, he ___ more confident in water now. (be; mixed conditional)",
+            "en": "Complete: If he had learned to swim as a child, he ___ more confident in water now. (be; mixed conditional)"
+          },
+          "answer": "would be",
+          "solution": {
+            "ru": "Прошлое обучение → нынешняя уверенность: would be.",
+            "kk": "Өткен үйрену → қазіргі сенімділік: would be.",
+            "en": "Past learning → present confidence: would be."
+          }
+        },
+        "option_rationales": {
+          "would have understood yesterday": {
+            "ru": "Would have understood yesterday переносит результат в прошлое.",
+            "kk": "Would have understood yesterday нәтижені өткен шаққа ауыстырады.",
+            "en": "Would have understood yesterday moves the result into the past."
+          },
+          "will understand yesterday": {
+            "ru": "Will understand yesterday сочетает несовместимые времена.",
+            "kk": "Will understand yesterday үйлеспейтін шақтарды біріктіреді.",
+            "en": "Will understand yesterday combines incompatible time references."
+          },
+          "would understand": {
+            "ru": "Would understand — гипотетическое понимание сейчас.",
+            "kk": "Would understand қазіргі болжалды түсінік.",
+            "en": "Would understand marks hypothetical understanding now."
+          },
+          "had understood": {
+            "ru": "Had understood — предшествующее прошлое, не нынешний результат.",
+            "kk": "Had understood бұрынғы өткен шақ, қазіргі нәтиже емес.",
+            "en": "Had understood is prior past, not a present consequence."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-03-Q1",
