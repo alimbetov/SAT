@@ -1,0 +1,3174 @@
+{
+  "schema_version": "canonical-import/1",
+  "status": "candidate",
+  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending.",
+  "questions": [
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-01",
+      "skill": "absolute_value",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 1,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "absolute value is distance."
+      },
+      "stem_en": "Find |-8|.",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-02",
+      "skill": "absolute_value",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "center is 3."
+      },
+      "stem_en": "|x-3| represents distance from:",
+      "options_en": [
+        "-3",
+        "0",
+        "3",
+        "x"
+      ],
+      "key": "C",
+      "answer_en": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-03",
+      "skill": "absolute_value",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "3±5."
+      },
+      "stem_en": "Solve |x-3|=5. Enter the positive solution.",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-04",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "two cases."
+      },
+      "stem_en": "Solve |2x-5|=9. Enter the larger solution.",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-05",
+      "skill": "absolute_value",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "vertex form."
+      },
+      "stem_en": "Find the x-coordinate of the vertex of y=|x-4|+2.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-06",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "inside interval."
+      },
+      "stem_en": "|x|<6 is:",
+      "options_en": [
+        "x<6",
+        "x>-6",
+        "-6<x<6",
+        "x<-6 or x>6"
+      ],
+      "key": "C",
+      "answer_en": "-6<x<6"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-07",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "outside interval."
+      },
+      "stem_en": "|x|>4 is:",
+      "options_en": [
+        "-4<x<4",
+        "x<-4 or x>4",
+        "x>4",
+        "x<4"
+      ],
+      "key": "B",
+      "answer_en": "x<-4 or x>4"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-08",
+      "skill": "absolute_value",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "distance cannot be negative."
+      },
+      "stem_en": "How many solutions does |x+2|=-3 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "0"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-09",
+      "skill": "absolute_value",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "solutions 9,-5."
+      },
+      "stem_en": "|x-2|=7. Find the sum of both solutions.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-1-10",
+      "skill": "absolute_value",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_01.md",
+      "source_blob": "434479e248c550631f09655c01a348cad0de8620",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "cases give 3 and -11/3."
+      },
+      "stem_en": "Solve |3x+1|=10. Enter the larger solution.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-01",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "absolute value is distance."
+      },
+      "stem_en": "Best mental model for |x-a|=d?",
+      "options_en": [
+        "slope",
+        "distance",
+        "area",
+        "probability"
+      ],
+      "key": "B",
+      "answer_en": "distance"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-02",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "two cases."
+      },
+      "stem_en": "Solve |3x+1|=10. Enter the larger solution.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-03",
+      "skill": "absolute_value",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "divide by 2: |x-2|≤3."
+      },
+      "stem_en": "Solve |2x-4|≤6. Enter the greatest possible x.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-04",
+      "skill": "absolute_value",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 4,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "outside interval."
+      },
+      "stem_en": "|x+2|>5 means:",
+      "options_en": [
+        "-7<x<3",
+        "x<-7 or x>3",
+        "x>7",
+        "x<3"
+      ],
+      "key": "B",
+      "answer_en": "x<-7 or x>3"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-05",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "downward V vertex is maximum."
+      },
+      "stem_en": "What is the maximum value of y=-2|x+1|+4?",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-06",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "horizontal sign trap."
+      },
+      "stem_en": "Vertex of y=|x+4|-3?",
+      "options_en": [
+        "(4,-3)",
+        "(-4,-3)",
+        "(-4,3)",
+        "(4,3)"
+      ],
+      "key": "B",
+      "answer_en": "(-4,-3)"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-07",
+      "skill": "absolute_value",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "center is midpoint of solutions."
+      },
+      "stem_en": "|x-a|=4 has solutions 1 and 9. Find a.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-08",
+      "skill": "absolute_value",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "distance from 20 at most 3."
+      },
+      "stem_en": "“Temperature is within 3° of 20°” means:",
+      "options_en": [
+        "T≥23",
+        "17≤T≤23",
+        "T≤17",
+        "T=20"
+      ],
+      "key": "B",
+      "answer_en": "17≤T≤23"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-09",
+      "skill": "absolute_value",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "cases give -4 and -2/3."
+      },
+      "stem_en": "Solve |2x+3|=|x-1|. Enter the larger solution.",
+      "answer": "-2/3"
+    },
+    {
+      "id": "PV2-DR-ADV-absolute_value-2-10",
+      "skill": "absolute_value",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/absolute_value_drill_02.md",
+      "source_blob": "160c88c505a9247cf1d7dc24642ea45917707217",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "integers -1 through 5."
+      },
+      "stem_en": "How many integer solutions satisfy |x-2|≤3?",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-01",
+      "skill": "equivalent_expressions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "pattern recognition: difference of squares."
+      },
+      "stem_en": "x²-16 is which pattern?",
+      "options_en": [
+        "perfect square",
+        "difference of squares",
+        "linear",
+        "rational"
+      ],
+      "key": "B",
+      "answer_en": "difference of squares"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-02",
+      "skill": "equivalent_expressions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factored form exposes factors/zeros."
+      },
+      "stem_en": "Which form is usually best for reading zeros?",
+      "options_en": [
+        "expanded",
+        "factored",
+        "decimal",
+        "table only"
+      ],
+      "key": "B",
+      "answer_en": "factored"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-03",
+      "skill": "equivalent_expressions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "expand then combine: 2x+12."
+      },
+      "stem_en": "Simplify 4(x+3)-2x. Enter the constant term.",
+      "answer": "12"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-04",
+      "skill": "equivalent_expressions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor out GCF 6."
+      },
+      "stem_en": "In 6x+12=6(x+k), find k.",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-05",
+      "skill": "equivalent_expressions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "a²-b²=(a-b)(a+b)."
+      },
+      "stem_en": "Factor x²-9.",
+      "options_en": [
+        "(x-3)²",
+        "(x-3)(x+3)",
+        "(x-9)(x+1)",
+        "prime"
+      ],
+      "key": "B",
+      "answer_en": "(x-3)(x+3)"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-06",
+      "skill": "equivalent_expressions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "perfect-square trinomial."
+      },
+      "stem_en": "If x²+10x+25=(x+a)², find a.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-07",
+      "skill": "equivalent_expressions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "same-base multiplication adds exponents."
+      },
+      "stem_en": "Simplify x²·x³ to x^n. Find n.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-08",
+      "skill": "equivalent_expressions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "distributive multiplication."
+      },
+      "stem_en": "A rectangle has sides x+2 and x+5. Which expression is its area?",
+      "options_en": [
+        "x²+7x+10",
+        "2x+7",
+        "x²+10",
+        "x²+3x+10"
+      ],
+      "key": "A",
+      "answer_en": "x²+7x+10"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-09",
+      "skill": "equivalent_expressions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "trap: missing middle term."
+      },
+      "stem_en": "Which is correct?",
+      "options_en": [
+        "(a+b)²=a²+b²",
+        "(a+b)²=a²+2ab+b²",
+        "(a+b)²=2a²+2b²",
+        "(a+b)²=a²+ab+b²"
+      ],
+      "key": "B",
+      "answer_en": "(a+b)²=a²+2ab+b²"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-1-10",
+      "skill": "equivalent_expressions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_01.md",
+      "source_blob": "ab052c00a82636bb18ac7abc6579c261dfc616d2",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "coefficient match 2a=14."
+      },
+      "stem_en": "(x+a)²=x²+14x+49. Find positive a.",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-01",
+      "skill": "equivalent_expressions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor before canceling."
+      },
+      "stem_en": "To simplify (x²-25)/(x-5), what should you do first?",
+      "options_en": [
+        "add 25",
+        "factor numerator",
+        "cancel x",
+        "square denominator"
+      ],
+      "key": "B",
+      "answer_en": "factor numerator"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-02",
+      "skill": "equivalent_expressions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "middle coefficient from sum."
+      },
+      "stem_en": "In (x+p)(x+q)=x²+11x+24, what does p+q equal?",
+      "options_en": [
+        "24",
+        "11",
+        "35",
+        "1"
+      ],
+      "key": "B",
+      "answer_en": "11"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-03",
+      "skill": "equivalent_expressions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor GCF 2x."
+      },
+      "stem_en": "2x²+10x=2x(x+k). Find k.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-04",
+      "skill": "equivalent_expressions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "simplifies to x+5."
+      },
+      "stem_en": "Simplify (x²-25)/(x-5) for x≠5. Enter the constant added to x.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-05",
+      "skill": "equivalent_expressions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "(2x)^2-12x+9."
+      },
+      "stem_en": "Expand (2x-3)². Find the coefficient of x.",
+      "answer": "-12"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-06",
+      "skill": "equivalent_expressions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "only common factors cancel."
+      },
+      "stem_en": "Can x be canceled in (x+4)/x?",
+      "options_en": [
+        "yes",
+        "no, numerator is a sum",
+        "yes if x>0",
+        "only in Desmos"
+      ],
+      "key": "B",
+      "answer_en": "no, numerator is a sum"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-07",
+      "skill": "equivalent_expressions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "original domain survives."
+      },
+      "stem_en": "After simplifying (x²-25)/(x-5) to x+5, which restriction remains?",
+      "options_en": [
+        "x≠-5",
+        "x≠0",
+        "x≠5",
+        "none"
+      ],
+      "key": "C",
+      "answer_en": "x≠5"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-08",
+      "skill": "equivalent_expressions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "coefficient match."
+      },
+      "stem_en": "x²+kx+16=(x+4)². Find k.",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-09",
+      "skill": "equivalent_expressions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "middle term -4ax=-12x."
+      },
+      "stem_en": "4x²-12x+9=(2x-a)². Find positive a.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-equivalent_expressions-2-10",
+      "skill": "equivalent_expressions",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/equivalent_expressions_drill_02.md",
+      "source_blob": "f72d8d0c37478b35a06fd977b82c304a57a4a381",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "RHS 3x²+12x+12; a=3,b=12."
+      },
+      "stem_en": "ax²+bx+12=3(x+2)(x+2). Find a+b.",
+      "answer": "15"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-01",
+      "skill": "exponential_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "1+.06."
+      },
+      "stem_en": "A quantity increases by 6% each year. Growth factor?",
+      "options_en": [
+        ".06",
+        ".94",
+        "1.06",
+        "1.6"
+      ],
+      "key": "C",
+      "answer_en": "1.06"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-02",
+      "skill": "exponential_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "1-.20."
+      },
+      "stem_en": "A quantity decreases by 20% each period. Factor?",
+      "options_en": [
+        ".2",
+        ".8",
+        "1.2",
+        "20"
+      ],
+      "key": "B",
+      "answer_en": ".8"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-03",
+      "skill": "exponential_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "initial value at exponent 0."
+      },
+      "stem_en": "For P(t)=300(1.08)^t, find P(0).",
+      "answer": "300"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-04",
+      "skill": "exponential_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor minus 1."
+      },
+      "stem_en": "What percent growth rate is represented by factor 1.08?",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-05",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "constant percentage change."
+      },
+      "stem_en": "Which is exponential?",
+      "options_en": [
+        "+5 liters/min",
+        "+$20/hour",
+        "loses 15% value/year",
+        "$4 + $2/mile"
+      ],
+      "key": "C",
+      "answer_en": "loses 15% value/year"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-06",
+      "skill": "exponential_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "multiply by 1.10."
+      },
+      "stem_en": "$1000 grows by 10% for one period. Find the new value.",
+      "answer": "1100"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-07",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "800(1.25)^2."
+      },
+      "stem_en": "800 bacteria grow by 25% each hour. Find the population after 2 hours.",
+      "answer": "1250"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-08",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "repeated decay."
+      },
+      "stem_en": "Find 500(0.9)^2.",
+      "answer": "405"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-09",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "trap: factor vs percent."
+      },
+      "stem_en": "Factor 1.12 means:",
+      "options_en": [
+        "+112%",
+        "+12%",
+        "-12%",
+        "+1.2%"
+      ],
+      "key": "B",
+      "answer_en": "+12%"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-1-10",
+      "skill": "exponential_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_01.md",
+      "source_blob": "6c58e6bc80696c4832aca785896e6f2b4c61f04e",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "exponent increases by 1 when t increases by 3."
+      },
+      "stem_en": "P(t)=1200(1.5)^(t/3). By what percent does P increase every 3 time units?",
+      "answer": "50"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-01",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "constant multiplicative change."
+      },
+      "stem_en": "A table has constant ratio between outputs. Test first:",
+      "options_en": [
+        "linear",
+        "exponential",
+        "quadratic",
+        "absolute"
+      ],
+      "key": "B",
+      "answer_en": "exponential"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-02",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "120/100."
+      },
+      "stem_en": "Outputs 100,120,144 correspond to consecutive inputs. Find the common growth factor.",
+      "answer": "1.2"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-03",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "400(1.05)^2."
+      },
+      "stem_en": "400 grows 5% per period for 2 periods. Find the final value.",
+      "answer": "441"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-04",
+      "skill": "exponential_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "reverse percent: divide by 1.2."
+      },
+      "stem_en": "After a 20% increase, a value is 240. Find the original value.",
+      "answer": "200"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-05",
+      "skill": "exponential_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "two half-life intervals."
+      },
+      "stem_en": "P(t)=1600(0.5)^(t/4). Find P(8).",
+      "answer": "400"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-06",
+      "skill": "exponential_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "multiplier .99; equal opposite percentages do not cancel."
+      },
+      "stem_en": "A value increases 10% then decreases 10%. What percent net change occurs?",
+      "answer": "-1%"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-07",
+      "skill": "exponential_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "144-140."
+      },
+      "stem_en": "Compare L(x)=100+20x and E(x)=100(1.2)^x at x=2. Find E(2)-L(2).",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-08",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "common base."
+      },
+      "stem_en": "Solve 2^x=32.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-09",
+      "skill": "exponential_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "1-.15."
+      },
+      "stem_en": "Annual depreciation 15% uses factor:",
+      "options_en": [
+        ".15",
+        ".85",
+        "1.15",
+        "15"
+      ],
+      "key": "B",
+      "answer_en": ".85"
+    },
+    {
+      "id": "PV2-DR-ADV-exponential_functions-2-10",
+      "skill": "exponential_functions",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/exponential_functions_drill_02.md",
+      "source_blob": "7ca0ec8576cd7e4d7f1408cfea9bef1c33c1abc1",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "per-unit factor sqrt(1.44)=1.2."
+      },
+      "stem_en": "P(t)=500(1.44)^(t/2). By what percent does P increase per 1 time unit?",
+      "answer": "20"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-01",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "±3."
+      },
+      "stem_en": "How many real solutions does x²=9 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "key": "C",
+      "answer_en": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-02",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "common base."
+      },
+      "stem_en": "Solve 3^x=27.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-03",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 3,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x²=4."
+      },
+      "stem_en": "Graphs y=x² and y=4 intersect at x-values:",
+      "options_en": [
+        "0",
+        "2 only",
+        "±2",
+        "±4"
+      ],
+      "key": "C",
+      "answer_en": "±2"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-04",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "solve x+1=x²-1."
+      },
+      "stem_en": "For y=x+1 and y=x²-1, find the positive x-coordinate of an intersection.",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-05",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "tangent/one root."
+      },
+      "stem_en": "A line and parabola intersect exactly once. The resulting quadratic must have:",
+      "options_en": [
+        "D<0",
+        "D=0",
+        "D>0",
+        "a=0"
+      ],
+      "key": "B",
+      "answer_en": "D=0"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-06",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "then verify candidates."
+      },
+      "stem_en": "Radical equation best workflow?",
+      "options_en": [
+        "isolate→square→check",
+        "divide by x always",
+        "factor first always",
+        "ignore domain"
+      ],
+      "key": "A",
+      "answer_en": "isolate→square→check"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-07",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "denominator domain first."
+      },
+      "stem_en": "Rational equation first requires:",
+      "options_en": [
+        "restrictions",
+        "square root",
+        "vertex",
+        "unit conversion"
+      ],
+      "key": "A",
+      "answer_en": "restrictions"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-08",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "32=2^5."
+      },
+      "stem_en": "For 2^x=32, fastest manual method is:",
+      "options_en": [
+        "common base",
+        "quadratic formula",
+        "elimination",
+        "slope"
+      ],
+      "key": "A",
+      "answer_en": "common base"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-09",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "system means simultaneous."
+      },
+      "stem_en": "A point solving a nonlinear system must:",
+      "options_en": [
+        "satisfy one equation",
+        "satisfy both equations",
+        "have positive x",
+        "lie on x-axis"
+      ],
+      "key": "B",
+      "answer_en": "satisfy both equations"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-1-10",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_01.md",
+      "source_blob": "e0db3d52dda3a9f53f411c82cfd4e7d2eee4fb36",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "roots of x²-2x-3=0 are 3,-1."
+      },
+      "stem_en": "For y=x² and y=2x+3, find the sum of the x-coordinates of intersections.",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-01",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "tool choice is part of method selection."
+      },
+      "stem_en": "For an ugly nonlinear system with both equations easily graphed, fastest valid SAT tool may be:",
+      "options_en": [
+        "Desmos intersections",
+        "long division",
+        "unit conversion",
+        "mean"
+      ],
+      "key": "A",
+      "answer_en": "Desmos intersections"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-02",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor x²-2x-8."
+      },
+      "stem_en": "Solve x²=2x+8. Enter the larger solution.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-03",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x²-2x-k=0, discriminant 0."
+      },
+      "stem_en": "Line y=2x+k is tangent to y=x². Find k.",
+      "answer": "-1"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-04",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "check candidate."
+      },
+      "stem_en": "Solve √(x+6)=x.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-05",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "cross multiply; x≠0,-3."
+      },
+      "stem_en": "Solve 1/x=2/(x+3).",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-06",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "extraneous-solution control."
+      },
+      "stem_en": "After solving a radical equation by squaring, final step?",
+      "options_en": [
+        "graph only",
+        "check candidates in original",
+        "round all answers",
+        "add roots"
+      ],
+      "key": "B",
+      "answer_en": "check candidates in original"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-07",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x² cannot be negative over reals."
+      },
+      "stem_en": "How many real intersections do y=x² and y=-1 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "∞"
+      ],
+      "key": "A",
+      "answer_en": "0"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-08",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "intersections (3,5) and (-2,0)."
+      },
+      "stem_en": "Systems y=x+2 and y=x²-4 have two intersections. Find the sum of their y-coordinates.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-09",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "discriminant 16+4k=0."
+      },
+      "stem_en": "y=x² and y=4x+k intersect exactly once. Find k.",
+      "answer": "-4"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_equations_systems-2-10",
+      "skill": "nonlinear_equations_systems",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_equations_systems_drill_02.md",
+      "source_blob": "06f3cf3126ef153e63e15c02ef0c21ee2f1915cb",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "horizontal tangent at vertex/minimum."
+      },
+      "stem_en": "y=x²-6x+13 and y=k intersect exactly once. Find k.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-01",
+      "skill": "nonlinear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "squared variable."
+      },
+      "stem_en": "Which is nonlinear?",
+      "options_en": [
+        "y=3x+2",
+        "y=-5x",
+        "y=x²+1",
+        "y=7"
+      ],
+      "key": "C",
+      "answer_en": "y=x²+1"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-02",
+      "skill": "nonlinear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "variable in exponent."
+      },
+      "stem_en": "y=3(1.2)^x belongs to which family?",
+      "options_en": [
+        "linear",
+        "exponential",
+        "rational",
+        "absolute"
+      ],
+      "key": "B",
+      "answer_en": "exponential"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-03",
+      "skill": "nonlinear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 3,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "variable in denominator."
+      },
+      "stem_en": "y=1/x is:",
+      "options_en": [
+        "rational",
+        "quadratic",
+        "radical",
+        "linear"
+      ],
+      "key": "A",
+      "answer_en": "rational"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-04",
+      "skill": "nonlinear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "evaluate."
+      },
+      "stem_en": "If f(x)=x²+4, find f(3).",
+      "answer": "13"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-05",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "inside opposite, outside same."
+      },
+      "stem_en": "y=(x-4)²+1 shifts y=x²:",
+      "options_en": [
+        "left4 up1",
+        "right4 up1",
+        "right1 up4",
+        "left1 down4"
+      ],
+      "key": "B",
+      "answer_en": "right4 up1"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-06",
+      "skill": "nonlinear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x=0."
+      },
+      "stem_en": "Find the initial value of 10(1.2)^x.",
+      "answer": "10"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-07",
+      "skill": "nonlinear_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "|x|."
+      },
+      "stem_en": "Which family has a basic V-shaped graph?",
+      "options_en": [
+        "absolute value",
+        "radical",
+        "exponential",
+        "rational"
+      ],
+      "key": "A",
+      "answer_en": "absolute value"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-08",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "radicand ≥0."
+      },
+      "stem_en": "Find the least x in the domain of √(x-2).",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-09",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "horizontal shift sign trap."
+      },
+      "stem_en": "f(x-3) shifts the graph:",
+      "options_en": [
+        "left3",
+        "right3",
+        "up3",
+        "down3"
+      ],
+      "key": "B",
+      "answer_en": "right3"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-1-10",
+      "skill": "nonlinear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_01.md",
+      "source_blob": "9900b344e1cfe7b37d27c8db2cafdf9f81026a27",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "substitute point."
+      },
+      "stem_en": "f(x)=a(x-2)²+7 passes through (4,15). Find a.",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-01",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "multiplicative pattern."
+      },
+      "stem_en": "A table has constant ratio, not constant difference. Best family?",
+      "options_en": [
+        "linear",
+        "exponential",
+        "quadratic",
+        "absolute"
+      ],
+      "key": "B",
+      "answer_en": "exponential"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-02",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "one turning point/U-shape."
+      },
+      "stem_en": "A clear U-shaped graph suggests:",
+      "options_en": [
+        "quadratic",
+        "linear",
+        "exponential",
+        "rational only"
+      ],
+      "key": "A",
+      "answer_en": "quadratic"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-03",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "denominator restriction."
+      },
+      "stem_en": "For y=1/(x-5), which x is excluded?",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-04",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 4,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "inside left3, outside down2."
+      },
+      "stem_en": "y=√(x+3)-2 shifts y=√x:",
+      "options_en": [
+        "right3 up2",
+        "left3 down2",
+        "left2 down3",
+        "right3 down2"
+      ],
+      "key": "B",
+      "answer_en": "left3 down2"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-05",
+      "skill": "nonlinear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "vertex minimum."
+      },
+      "stem_en": "Find the minimum value of y=(x-1)²+4.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-06",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "opens downward."
+      },
+      "stem_en": "If a<0 in a(x-h)²+k, the vertex is generally:",
+      "options_en": [
+        "minimum",
+        "maximum",
+        "x-intercept",
+        "undefined"
+      ],
+      "key": "B",
+      "answer_en": "maximum"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-07",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "f(0)=a."
+      },
+      "stem_en": "For f(x)=a(1.3)^x, express f(0) in terms of a. Enter coefficient multiplying a.",
+      "answer": "1"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-08",
+      "skill": "nonlinear_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "exponential signature."
+      },
+      "stem_en": "Constant percentage change suggests:",
+      "options_en": [
+        "linear",
+        "exponential",
+        "absolute",
+        "radical"
+      ],
+      "key": "B",
+      "answer_en": "exponential"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-09",
+      "skill": "nonlinear_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "vertical shift +5; point moves to (3,8)."
+      },
+      "stem_en": "If point (1,3) lies on y=f(x), what is the y-coordinate of the corresponding point after transformation g(x)=f(x-2)+5?",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ADV-nonlinear_functions-2-10",
+      "skill": "nonlinear_functions",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/nonlinear_functions_drill_02.md",
+      "source_blob": "26fb02d27027f2d9ce709ee52c180e6ecc1fc3dc",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "10=2a+2."
+      },
+      "stem_en": "y=a|x-3|+2 passes through (5,10). Find a.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-01",
+      "skill": "polynomial_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 1,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "highest exponent."
+      },
+      "stem_en": "What is the degree of 4x^5-2x²+7?",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-02",
+      "skill": "polynomial_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "coefficient of highest-degree term."
+      },
+      "stem_en": "What is the leading coefficient of -3x^4+x-8?",
+      "answer": "-3"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-03",
+      "skill": "polynomial_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor theorem."
+      },
+      "stem_en": "If (x-3) is a factor of f(x), find f(3).",
+      "answer": "0"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-04",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 4,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factorization (x-3)(x-4)."
+      },
+      "stem_en": "Which is a factor of x²-7x+12?",
+      "options_en": [
+        "x+3",
+        "x-3",
+        "x+4",
+        "x-12"
+      ],
+      "key": "B",
+      "answer_en": "x-3"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-05",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "remainder theorem: f(2)."
+      },
+      "stem_en": "For f(x)=x³-2x+5, find the remainder when divided by (x-2).",
+      "answer": "9"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-06",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "root r ↔ factor (x-r)."
+      },
+      "stem_en": "Root -4 corresponds to which factor?",
+      "options_en": [
+        "x-4",
+        "x+4",
+        "4x+1",
+        "x²-4"
+      ],
+      "key": "B",
+      "answer_en": "x+4"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-07",
+      "skill": "polynomial_functions",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "expand or use sum of constants."
+      },
+      "stem_en": "In (x+2)(x+5)=x²+kx+10, find k.",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-08",
+      "skill": "polynomial_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "grouping gives (x²-1)(x-4)."
+      },
+      "stem_en": "Which factor appears in x³-4x²-x+4?",
+      "options_en": [
+        "x-4",
+        "x-2",
+        "x+4",
+        "none"
+      ],
+      "key": "A",
+      "answer_en": "x-4"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-09",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "add exponents in multiplication."
+      },
+      "stem_en": "What is the degree of x²·x³?",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-1-10",
+      "skill": "polynomial_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_01.md",
+      "source_blob": "29182acc4d2893b74b4b0a898676f154d5c73190",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "direct evaluation."
+      },
+      "stem_en": "For f(x)=x³-6x²+11x-6, find f(4).",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-01",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor theorem."
+      },
+      "stem_en": "To test whether (x-2) is a factor, fastest step?",
+      "options_en": [
+        "expand everything",
+        "compute f(2)",
+        "graph y=x",
+        "differentiate"
+      ],
+      "key": "B",
+      "answer_en": "compute f(2)"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-02",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "f(2)=4+2k-6=0."
+      },
+      "stem_en": "(x-2) is a factor of x²+kx-6. Find k.",
+      "answer": "1"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-03",
+      "skill": "polynomial_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "remainder theorem: f(3)."
+      },
+      "stem_en": "Find the remainder when 2x³-x+4 is divided by (x-3).",
+      "answer": "55"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-04",
+      "skill": "polynomial_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "constant from (x+2)(x-3)(x-5)."
+      },
+      "stem_en": "A monic cubic has roots -2,3,5. Find its constant term.",
+      "answer": "30"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-05",
+      "skill": "polynomial_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "coefficient is negative sum of roots."
+      },
+      "stem_en": "A monic cubic has roots 1,4,-2. Find the coefficient of x².",
+      "answer": "-3"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-06",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "sign trap."
+      },
+      "stem_en": "Root -4 corresponds to:",
+      "options_en": [
+        "x-4",
+        "x+4",
+        "4x-1",
+        "x²+4"
+      ],
+      "key": "B",
+      "answer_en": "x+4"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-07",
+      "skill": "polynomial_functions",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "degrees add in product."
+      },
+      "stem_en": "What is the degree of the product of a degree-2 and degree-3 polynomial?",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-08",
+      "skill": "polynomial_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "roots 1 and -3; multiplicity doesn't create new distinct root."
+      },
+      "stem_en": "f(x)=(x-1)²(x+3). How many distinct real roots are shown?",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-09",
+      "skill": "polynomial_functions",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "remainder theorem."
+      },
+      "stem_en": "The remainder when f(x) is divided by (x-1) is 7. Find f(1).",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ADV-polynomial_functions-2-10",
+      "skill": "polynomial_functions",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/polynomial_functions_drill_02.md",
+      "source_blob": "f8e942465f4a7b50803b904b6d96eddc805d285c",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "expansion gives x³+6x²+11x+6."
+      },
+      "stem_en": "p(x)=x³+ax²+bx+6 has roots -1,-2,-3. Find a+b.",
+      "answer": "17"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-01",
+      "skill": "quadratics",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factored form → roots."
+      },
+      "stem_en": "Which form shows roots most directly?",
+      "options_en": [
+        "ax²+bx+c",
+        "a(x-r1)(x-r2)",
+        "a(x-h)²+k",
+        "table"
+      ],
+      "key": "B",
+      "answer_en": "a(x-r1)(x-r2)"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-02",
+      "skill": "quadratics",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "vertex form; inside sign reverses."
+      },
+      "stem_en": "What is the vertex of y=(x-2)²+5?",
+      "options_en": [
+        "(-2,5)",
+        "(2,5)",
+        "(2,-5)",
+        "(-2,-5)"
+      ],
+      "key": "B",
+      "answer_en": "(2,5)"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-03",
+      "skill": "quadratics",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor (x-3)(x-4)."
+      },
+      "stem_en": "Find the larger root of x²-7x+12=0.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-04",
+      "skill": "quadratics",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "-b/(2a)."
+      },
+      "stem_en": "Find the axis of symmetry of y=x²+6x+1.",
+      "answer": "-3"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-05",
+      "skill": "quadratics",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "discriminant 16-28<0."
+      },
+      "stem_en": "How many real solutions does x²-4x+7=0 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "0"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-06",
+      "skill": "quadratics",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "downward parabola; vertex gives maximum."
+      },
+      "stem_en": "What is the maximum value of y=-2(x+1)²+8?",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-07",
+      "skill": "quadratics",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "direct root product."
+      },
+      "stem_en": "The roots of x²-9x+20=0 are 4 and 5. Find their product.",
+      "answer": "20"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-08",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "vertex time -b/(2a)."
+      },
+      "stem_en": "h(t)=-5t²+20t+1. At what time is maximum height reached?",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-09",
+      "skill": "quadratics",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "trap: remember ±."
+      },
+      "stem_en": "Solve x²=25.",
+      "options_en": [
+        "5 only",
+        "-5 only",
+        "±5",
+        "25"
+      ],
+      "key": "C",
+      "answer_en": "±5"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-1-10",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_01.md",
+      "source_blob": "55c76c02a99e003992b03c4d3a809c5d628737ec",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "substitute (0,16)."
+      },
+      "stem_en": "f(x)=a(x-2)(x-8) passes through (0,16). Find a.",
+      "answer": "1"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-01",
+      "skill": "quadratics",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x=±7; simplest structure wins."
+      },
+      "stem_en": "Fastest method for x²=49?",
+      "options_en": [
+        "quadratic formula",
+        "square root",
+        "graph only",
+        "complete square"
+      ],
+      "key": "B",
+      "answer_en": "square root"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-02",
+      "skill": "quadratics",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "perfect square (x-5)²."
+      },
+      "stem_en": "Solve x²-10x+25=0.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-03",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "discriminant zero."
+      },
+      "stem_en": "For what k does x²+6x+k=0 have exactly one real root?",
+      "answer": "9"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-04",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "vertex x=2, then evaluate."
+      },
+      "stem_en": "Find the minimum value of y=2x²-8x+3.",
+      "answer": "-5"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-05",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "complete square."
+      },
+      "stem_en": "Rewrite x²-6x+13=(x-3)²+k. Find k.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-06",
+      "skill": "quadratics",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "inside sign reverses."
+      },
+      "stem_en": "Vertex of y=(x+4)²-7?",
+      "options_en": [
+        "(4,-7)",
+        "(-4,-7)",
+        "(-4,7)",
+        "(4,7)"
+      ],
+      "key": "B",
+      "answer_en": "(-4,-7)"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-07",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "factor x²-6x+5."
+      },
+      "stem_en": "Graphs y=x² and y=6x-5 intersect at two x-values. Find the larger one.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-08",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "(x-3)(x-7)=x²-10x+21."
+      },
+      "stem_en": "A monic quadratic has roots 3 and 7. Find the coefficient of x.",
+      "answer": "-10"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-09",
+      "skill": "quadratics",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x²+3x-40=0."
+      },
+      "stem_en": "A rectangle has side lengths x and x+3 and area 40. Find positive x.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-quadratics-2-10",
+      "skill": "quadratics",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/quadratics_drill_02.md",
+      "source_blob": "60eb698d4c0cb7dc889f52ea6867c27d7af79749",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "minimum/vertex value."
+      },
+      "stem_en": "The horizontal line y=k touches y=x²-6x+13 at exactly one point. Find k.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-01",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "extract perfect square 25."
+      },
+      "stem_en": "Simplify √50.",
+      "options_en": [
+        "5√2",
+        "10√5",
+        "25√2",
+        "50"
+      ],
+      "key": "A",
+      "answer_en": "5√2"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-02",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 2,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "fractional exponent."
+      },
+      "stem_en": "x^(1/2) equals:",
+      "options_en": [
+        "x/2",
+        "√x",
+        "x²",
+        "2x"
+      ],
+      "key": "B",
+      "answer_en": "√x"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-03",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 3,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "denominator of exponent is root index."
+      },
+      "stem_en": "∛(x²) equals:",
+      "options_en": [
+        "x^(2/3)",
+        "x^(3/2)",
+        "x^6",
+        "x²/3"
+      ],
+      "key": "A",
+      "answer_en": "x^(2/3)"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-04",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "square both sides."
+      },
+      "stem_en": "Solve √(x+1)=5.",
+      "answer": "24"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-05",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "candidates 3,-1; check original."
+      },
+      "stem_en": "Solve √(2x+3)=x for the valid real solution.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-06",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "radicand must be nonnegative."
+      },
+      "stem_en": "What is the least x in the domain of √(x-4)?",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-07",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "√36·√2."
+      },
+      "stem_en": "Simplify √72 = a√2. Find a.",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-08",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 8,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "classic radical trap."
+      },
+      "stem_en": "Which is generally false?",
+      "options_en": [
+        "√(ab)=√a√b for suitable nonnegative values",
+        "√(a+b)=√a+√b",
+        "(√a)²=a for a≥0",
+        "a^(1/2)=√a"
+      ],
+      "key": "B",
+      "answer_en": "√(a+b)=√a+√b"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-09",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "square."
+      },
+      "stem_en": "Solve √x=7.",
+      "answer": "49"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-1-10",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_01.md",
+      "source_blob": "c0567c055b397d3674b62c3352521e6a5f20b54e",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "squaring gives candidates 4,-1; check domain/sign."
+      },
+      "stem_en": "Solve √(x+5)=x-1.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-01",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "isolate, square, solve, check."
+      },
+      "stem_en": "Best first move in √(2x+5)=x-1?",
+      "options_en": [
+        "isolate radical",
+        "factor denominator",
+        "take log",
+        "find slope"
+      ],
+      "key": "A",
+      "answer_en": "isolate radical"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-02",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "3x+1=16."
+      },
+      "stem_en": "Solve √(3x+1)=4.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-03",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "candidates 3,-2; -2 fails original sign."
+      },
+      "stem_en": "Solve √(x+6)=x for the valid real solution.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-04",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "fourth root then cube."
+      },
+      "stem_en": "Evaluate 16^(3/4).",
+      "answer": "8"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-05",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "√9·√2·x."
+      },
+      "stem_en": "Assuming x≥0, simplify √(18x²)=a x√2. Find a.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-06",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "mandatory check after squaring."
+      },
+      "stem_en": "Squaring both sides can create:",
+      "options_en": [
+        "new valid domain always",
+        "extraneous solutions",
+        "linear slope",
+        "unit error only"
+      ],
+      "key": "B",
+      "answer_en": "extraneous solutions"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-07",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 7,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "2x-1=25."
+      },
+      "stem_en": "Solve √(2x-1)=5.",
+      "answer": "13"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-08",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "square."
+      },
+      "stem_en": "Solve √(x+2)=4.",
+      "answer": "14"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-09",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "candidates 0,7; RHS requires x≥3."
+      },
+      "stem_en": "Solve √(x+9)=x-3.",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ADV-radicals_and_radical_equations-2-10",
+      "skill": "radicals_and_radical_equations",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/radicals_and_radical_equations_drill_02.md",
+      "source_blob": "65145294b6e4001ae5ee5e2640bbdfda4d7d8877",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "candidates 3,8; RHS nonnegative eliminates 8."
+      },
+      "stem_en": "Solve √(x+1)=5-x.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-01",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 1,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "denominator zero."
+      },
+      "stem_en": "For what x is 5/(x-7) undefined?",
+      "answer": "7"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-02",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "restrictions are ±3."
+      },
+      "stem_en": "List the positive excluded value for (x+1)/(x²-9).",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-03",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Easy",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "(x-4)(x+4)/(x-4)."
+      },
+      "stem_en": "Simplify (x²-16)/(x-4) for x≠4. Enter the constant added to x.",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-04",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "cross multiply."
+      },
+      "stem_en": "Solve 2/x=6/9.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-05",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 5,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "include both factors."
+      },
+      "stem_en": "LCD of 1/x and 1/(x+2)?",
+      "options_en": [
+        "2x",
+        "x+2",
+        "x(x+2)",
+        "x²+2"
+      ],
+      "key": "C",
+      "answer_en": "x(x+2)"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-06",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 6,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "solve after clearing denominator."
+      },
+      "stem_en": "Solve (x+1)/(x-2)=2.",
+      "answer": "5"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-07",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "only factors cancel."
+      },
+      "stem_en": "Which can be canceled?",
+      "options_en": [
+        "terms across x+2",
+        "common factors",
+        "anything equal-looking",
+        "additions"
+      ],
+      "key": "B",
+      "answer_en": "common factors"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-08",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "cross multiply; check restrictions."
+      },
+      "stem_en": "Solve 3/(x-1)=6/(x+2).",
+      "answer": "4"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-09",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 9,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "original domain restriction survives simplification."
+      },
+      "stem_en": "After simplifying (x²-25)/(x-5) to x+5, is x=5 allowed?",
+      "options_en": [
+        "yes",
+        "no"
+      ],
+      "key": "B",
+      "answer_en": "no"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-1-10",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_01.md",
+      "source_blob": "56f1ae48c0c2472fa0e6ab4becf339b3f090140d",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "denominator factors (x-3)(x+2)."
+      },
+      "stem_en": "(x²-9)/(x²-x-6) simplifies, but one positive x remains excluded. Find it.",
+      "answer": "3"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-01",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 1,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "domain before algebra."
+      },
+      "stem_en": "First step before solving a rational equation?",
+      "options_en": [
+        "find restrictions",
+        "square both sides",
+        "differentiate",
+        "ignore denominators"
+      ],
+      "key": "A",
+      "answer_en": "find restrictions"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-02",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 2,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "multiply by 2x; check x≠0."
+      },
+      "stem_en": "Solve 1/x + 1/2 = 1.",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-03",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 3,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "cross multiply; valid."
+      },
+      "stem_en": "Solve 2/(x-1)=1/(x+2).",
+      "answer": "-5"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-04",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 4,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "clear denominator."
+      },
+      "stem_en": "Solve (x+3)/(x-3)=3.",
+      "answer": "6"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-05",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 5,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x factors cancel, restriction x≠0 remains."
+      },
+      "stem_en": "Simplify (1/x)/(2/x) for x≠0. Enter the result.",
+      "answer": "1/2"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-06",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 6,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "removable hole is still undefined in original expression."
+      },
+      "stem_en": "What is (x²-4)/(x-2) at x=2?",
+      "options_en": [
+        "4",
+        "0",
+        "undefined",
+        "2"
+      ],
+      "key": "C",
+      "answer_en": "undefined"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-07",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 7,
+      "type": "multiple_choice",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "denominator zero at x=k."
+      },
+      "stem_en": "In 1/(x-k), which x is excluded?",
+      "options_en": [
+        "0",
+        "1",
+        "k",
+        "-k"
+      ],
+      "key": "C",
+      "answer_en": "k"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-08",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Hard",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 8,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x=4x-4."
+      },
+      "stem_en": "Solve x/(x-1)=4.",
+      "answer": "4/3"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-09",
+      "skill": "rational_expressions_equations",
+      "difficulty": "Medium",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 9,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "x=2,3."
+      },
+      "stem_en": "How many excluded values does (x+1)/(x²-5x+6) have?",
+      "answer": "2"
+    },
+    {
+      "id": "PV2-DR-ADV-rational_expressions_equations-2-10",
+      "skill": "rational_expressions_equations",
+      "difficulty": "750–800",
+      "source_path": "practice/topic_drills/advanced_math/rational_expressions_equations_drill_02.md",
+      "source_blob": "b39344a7cc978584c96d477afbbb5046d3ef81ae",
+      "source_number": 10,
+      "type": "constructed_response",
+      "quality": "legacy_import_candidate",
+      "explanation": {
+        "en": "simplify to x+3=8; x=3 excluded but not candidate."
+      },
+      "stem_en": "Solve (x²-9)/(x-3)=8, respecting the original domain.",
+      "answer": "5"
+    }
+  ]
+}
