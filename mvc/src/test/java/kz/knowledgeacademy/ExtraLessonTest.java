@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(923,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(923,transfers);
+            assertEquals(940,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(940,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -345,6 +345,17 @@ class ExtraLessonTest {
             int n=101+i;assertTrue(bank.checkTransfer("dp",n,lang,keys.get(i)).orElseThrow().correct(),"dp/"+n);
             assertFalse(bank.checkTransfer("dp",n,lang,"wrong answer").orElseThrow().correct());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("dp",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void readingWritingCraftAndStructure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("A","B","A","B","A","B","A","A","B","A","B","A","B","A","B","A","B");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=17;n<=33;n++){
+            assertEquals(4,bank.extra("rw",n,lang).orElseThrow().options().size());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("rw",n,lang,h).orElseThrow().isBlank());
+            String key=keys.get(n-17);
+            assertTrue(bank.checkTransfer("rw",n,lang,key).orElseThrow().correct(),"rw/"+n);
+            assertFalse(bank.checkTransfer("rw",n,lang,key.equals("A")?"B":"A").orElseThrow().correct());
         }
     }
     @Test void transferUsesSeparateAnswer(){

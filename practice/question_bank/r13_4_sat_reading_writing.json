@@ -1954,6 +1954,104 @@
         "en": "Verify means establish whether the result is correct.",
         "ru": "Verify означает проверить достоверность результата.",
         "kk": "Verify нәтиженің дұрыстығын тексеруді білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+          "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+          "en": "Predict the missing meaning from context, then test each option."
+        },
+        "hint": {
+          "ru": "Повтор эксперимента проверяет предварительный результат.",
+          "kk": "Тәжірибені қайталау бастапқы нәтижені тексереді.",
+          "en": "Repeating the experiment tests a preliminary result."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Повтор эксперимента проверяет предварительный результат.",
+            "kk": "Тәжірибені қайталау бастапқы нәтижені тексереді.",
+            "en": "Repeating the experiment tests a preliminary result."
+          },
+          {
+            "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+            "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+            "en": "Predict the missing meaning from context, then test each option."
+          },
+          {
+            "ru": "Подставь мысленно «проверить правильность», а не «создать новое».",
+            "kk": "Ойша «дұрыстығын тексеру», «жаңасын жасау» емес, деп қой.",
+            "en": "Predict 'test whether it is correct,' not 'create something new.'"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Повтор эксперимента проверяет предварительный результат.",
+            "kk": "Тәжірибені қайталау бастапқы нәтижені тексереді.",
+            "en": "Repeating the experiment tests a preliminary result."
+          },
+          {
+            "ru": "Подставь мысленно «проверить правильность», а не «создать новое».",
+            "kk": "Ойша «дұрыстығын тексеру», «жаңасын жасау» емес, деп қой.",
+            "en": "Predict 'test whether it is correct,' not 'create something new.'"
+          },
+          {
+            "ru": "Verify означает подтвердить правильность путём проверки.",
+            "kk": "Verify тексеру арқылы дұрыстығын анықтауды білдіреді.",
+            "en": "Verify means establish correctness through testing."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: verify",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: verify",
+          "en": "Check against the context: verify"
+        },
+        "trap": {
+          "ru": "Conceal — скрыть, противоположно проверке.",
+          "kk": "Conceal — жасыру, тексеруге қайшы.",
+          "en": "Conceal means hide."
+        },
+        "alternative": {
+          "ru": "Подставь мысленно «проверить правильность», а не «создать новое».",
+          "kk": "Ойша «дұрыстығын тексеру», «жаңасын жасау» емес, деп қой.",
+          "en": "Predict 'test whether it is correct,' not 'create something new.'"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "To check a reported measurement, the scientist repeated it. A) verify B) conceal Ответь A или B.",
+            "kk": "To check a reported measurement, the scientist repeated it. A) verify B) conceal A не B деп жауап бер.",
+            "en": "To check a reported measurement, the scientist repeated it. A) verify B) conceal Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Повтор служит проверке результата.",
+            "kk": "Қайталау нәтижені тексеруге арналған.",
+            "en": "Repetition checks the result."
+          }
+        },
+        "option_rationales": {
+          "verify": {
+            "ru": "Проверить достоверность — цель повторения.",
+            "kk": "Дұрыстығын тексеру — қайталау мақсаты.",
+            "en": "Testing correctness is the goal."
+          },
+          "conceal": {
+            "ru": "Conceal — скрыть, противоположно проверке.",
+            "kk": "Conceal — жасыру, тексеруге қайшы.",
+            "en": "Conceal means hide."
+          },
+          "invent": {
+            "ru": "Invent — изобрести, не проверить уже полученное.",
+            "kk": "Invent — ойлап табу, алынған нәтижені тексеру емес.",
+            "en": "Invent means create, not test an existing finding."
+          },
+          "dismiss": {
+            "ru": "Dismiss — отвергнуть без указанной проверки.",
+            "kk": "Dismiss — көрсетілген тексерусіз қабылдамау.",
+            "en": "Dismiss means reject, not test."
+          }
+        }
       }
     },
     {
@@ -1976,6 +2074,104 @@
         "en": "Small pilots before commitment show caution.",
         "ru": "Пилотные проекты перед крупными затратами показывают осторожность.",
         "kk": "Ірі шығынға дейінгі сынақ жобалары сақтықты көрсетеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+          "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+          "en": "Predict the missing meaning from context, then test each option."
+        },
+        "hint": {
+          "ru": "Малые пилоты предшествуют крупным расходам.",
+          "kk": "Шағын пилоттар үлкен шығыннан бұрын жүреді.",
+          "en": "Small pilots precede major spending."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Малые пилоты предшествуют крупным расходам.",
+            "kk": "Шағын пилоттар үлкен шығыннан бұрын жүреді.",
+            "en": "Small pilots precede major spending."
+          },
+          {
+            "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+            "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+            "en": "Predict the missing meaning from context, then test each option."
+          },
+          {
+            "ru": "Оцени отношение комитета к риску: немедленное обязательство или проверка сначала?",
+            "kk": "Комитеттің тәуекелге қатынасын бағала: бірден міндеттеме ме, алдымен тексеру ме?",
+            "en": "Assess risk attitude: immediate commitment or testing first?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Малые пилоты предшествуют крупным расходам.",
+            "kk": "Шағын пилоттар үлкен шығыннан бұрын жүреді.",
+            "en": "Small pilots precede major spending."
+          },
+          {
+            "ru": "Оцени отношение комитета к риску: немедленное обязательство или проверка сначала?",
+            "kk": "Комитеттің тәуекелге қатынасын бағала: бірден міндеттеме ме, алдымен тексеру ме?",
+            "en": "Assess risk attitude: immediate commitment or testing first?"
+          },
+          {
+            "ru": "Cautious описывает осторожный подход с ограниченным риском.",
+            "kk": "Cautious тәуекелі шектеулі сақ тәсілді сипаттайды.",
+            "en": "Cautious describes a risk-limiting approach."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: cautious",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: cautious",
+          "en": "Check against the context: cautious"
+        },
+        "trap": {
+          "ru": "Reckless — безрассудный, противоположный подход.",
+          "kk": "Reckless — ойланбай тәуекел ету, қарама-қарсы тәсіл.",
+          "en": "Reckless is the opposite."
+        },
+        "alternative": {
+          "ru": "Оцени отношение комитета к риску: немедленное обязательство или проверка сначала?",
+          "kk": "Комитеттің тәуекелге қатынасын бағала: бірден міндеттеме ме, алдымен тексеру ме?",
+          "en": "Assess risk attitude: immediate commitment or testing first?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A team tests one prototype before investing heavily. Its approach is A) reckless B) cautious. Ответь A или B.",
+            "kk": "A team tests one prototype before investing heavily. Its approach is A) reckless B) cautious. A не B деп жауап бер.",
+            "en": "A team tests one prototype before investing heavily. Its approach is A) reckless B) cautious. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Проверка до вложений уменьшает риск.",
+            "kk": "Инвестиция алдындағы тексеру тәуекелді азайтады.",
+            "en": "Testing before investment limits risk."
+          }
+        },
+        "option_rationales": {
+          "cautious": {
+            "ru": "Осторожность согласуется с пилотами.",
+            "kk": "Сақтық пилоттарға сай.",
+            "en": "Caution fits the pilots."
+          },
+          "reckless": {
+            "ru": "Reckless — безрассудный, противоположный подход.",
+            "kk": "Reckless — ойланбай тәуекел ету, қарама-қарсы тәсіл.",
+            "en": "Reckless is the opposite."
+          },
+          "permanent": {
+            "ru": "Permanent — постоянный, не характеристика риска.",
+            "kk": "Permanent — тұрақты, тәуекел сипаттамасы емес.",
+            "en": "Permanent concerns duration, not risk."
+          },
+          "irrelevant": {
+            "ru": "Irrelevant — не относящийся к делу; пилоты непосредственно связаны с программой.",
+            "kk": "Irrelevant — қатысы жоқ; пилоттар бағдарламаға тікелей байланысты.",
+            "en": "Irrelevant means unrelated; the pilots are relevant."
+          }
+        }
       }
     },
     {
@@ -1998,6 +2194,104 @@
         "en": "Tentative means provisional, not final.",
         "ru": "Tentative означает предварительный, не окончательный.",
         "kk": "Tentative алдын ала жасалған, түпкілікті емес дегенді білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+          "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+          "en": "Predict the missing meaning from context, then test each option."
+        },
+        "hint": {
+          "ru": "Rather than definitive противопоставляет пропуск окончательности.",
+          "kk": "Rather than definitive бос орынды түпкіліктілікке қарсы қояды.",
+          "en": "Rather than definitive contrasts the blank with finality."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Rather than definitive противопоставляет пропуск окончательности.",
+            "kk": "Rather than definitive бос орынды түпкіліктілікке қарсы қояды.",
+            "en": "Rather than definitive contrasts the blank with finality."
+          },
+          {
+            "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+            "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+            "en": "Predict the missing meaning from context, then test each option."
+          },
+          {
+            "ru": "Неполные записи требуют вывода, который ещё может измениться.",
+            "kk": "Толық емес жазбалар өзгеруі мүмкін қорытындыны қажет етеді.",
+            "en": "Incomplete records call for a conclusion open to revision."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Rather than definitive противопоставляет пропуск окончательности.",
+            "kk": "Rather than definitive бос орынды түпкіліктілікке қарсы қояды.",
+            "en": "Rather than definitive contrasts the blank with finality."
+          },
+          {
+            "ru": "Неполные записи требуют вывода, который ещё может измениться.",
+            "kk": "Толық емес жазбалар өзгеруі мүмкін қорытындыны қажет етеді.",
+            "en": "Incomplete records call for a conclusion open to revision."
+          },
+          {
+            "ru": "Tentative — предварительный, не окончательный.",
+            "kk": "Tentative — алдын ала, түпкілікті емес.",
+            "en": "Tentative means provisional."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: tentative",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: tentative",
+          "en": "Check against the context: tentative"
+        },
+        "trap": {
+          "ru": "Inevitable — неизбежный, не предварительный.",
+          "kk": "Inevitable — болмай қоймайтын, алдын ала емес.",
+          "en": "Inevitable means unavoidable."
+        },
+        "alternative": {
+          "ru": "Неполные записи требуют вывода, который ещё может измениться.",
+          "kk": "Толық емес жазбалар өзгеруі мүмкін қорытындыны қажет етеді.",
+          "en": "Incomplete records call for a conclusion open to revision."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "With only half the survey responses, the conclusion remains A) tentative B) definitive. Ответь A или B.",
+            "kk": "With only half the survey responses, the conclusion remains A) tentative B) definitive. A не B деп жауап бер.",
+            "en": "With only half the survey responses, the conclusion remains A) tentative B) definitive. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Неполные данные не позволяют окончательного вывода.",
+            "kk": "Толық емес дерек түпкілікті қорытындыға жеткіліксіз.",
+            "en": "Incomplete data warrant a provisional conclusion."
+          }
+        },
+        "option_rationales": {
+          "inevitable": {
+            "ru": "Inevitable — неизбежный, не предварительный.",
+            "kk": "Inevitable — болмай қоймайтын, алдын ала емес.",
+            "en": "Inevitable means unavoidable."
+          },
+          "tentative": {
+            "ru": "Tentative сохраняет неопределённость.",
+            "kk": "Tentative белгісіздікті сақтайды.",
+            "en": "Tentative preserves uncertainty."
+          },
+          "unrelated": {
+            "ru": "Unrelated — не связанный, не степень уверенности.",
+            "kk": "Unrelated — байланыссыз, сенім дәрежесі емес.",
+            "en": "Unrelated does not describe certainty."
+          },
+          "exhaustive": {
+            "ru": "Exhaustive — исчерпывающий, противоречит неполноте.",
+            "kk": "Exhaustive — толық қамтитын, толық еместікке қайшы.",
+            "en": "Exhaustive conflicts with incomplete records."
+          }
+        }
       }
     },
     {
@@ -2020,6 +2314,104 @@
         "en": "Dampen means reduce the intensity of vibration.",
         "ru": "Dampen означает уменьшить интенсивность вибрации.",
         "kk": "Dampen дірілдің қарқындылығын азайтуды білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+          "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+          "en": "Predict the missing meaning from context, then test each option."
+        },
+        "hint": {
+          "ru": "Reducing the movement объясняет цель изменения корпуса.",
+          "kk": "Reducing the movement корпус өзгерісінің мақсатын түсіндіреді.",
+          "en": "Reducing the movement explains the redesign's purpose."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Reducing the movement объясняет цель изменения корпуса.",
+            "kk": "Reducing the movement корпус өзгерісінің мақсатын түсіндіреді.",
+            "en": "Reducing the movement explains the redesign's purpose."
+          },
+          {
+            "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+            "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+            "en": "Predict the missing meaning from context, then test each option."
+          },
+          {
+            "ru": "Ищи глагол со значением уменьшения интенсивности.",
+            "kk": "Қарқындылықты азайтатын етістікті ізде.",
+            "en": "Look for a verb meaning reduce intensity."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Reducing the movement объясняет цель изменения корпуса.",
+            "kk": "Reducing the movement корпус өзгерісінің мақсатын түсіндіреді.",
+            "en": "Reducing the movement explains the redesign's purpose."
+          },
+          {
+            "ru": "Ищи глагол со значением уменьшения интенсивности.",
+            "kk": "Қарқындылықты азайтатын етістікті ізде.",
+            "en": "Look for a verb meaning reduce intensity."
+          },
+          {
+            "ru": "Dampen — ослабить вибрацию.",
+            "kk": "Dampen — дірілді бәсеңдету.",
+            "en": "Dampen means reduce vibration."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: dampen",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: dampen",
+          "en": "Check against the context: dampen"
+        },
+        "trap": {
+          "ru": "Amplify — усилить, противоположно цели.",
+          "kk": "Amplify — күшейту, мақсатқа қайшы.",
+          "en": "Amplify means increase."
+        },
+        "alternative": {
+          "ru": "Ищи глагол со значением уменьшения интенсивности.",
+          "kk": "Қарқындылықты азайтатын етістікті ізде.",
+          "en": "Look for a verb meaning reduce intensity."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Rubber pads reduce machine noise. They A) amplify B) dampen noise. Ответь A или B.",
+            "kk": "Rubber pads reduce machine noise. They A) amplify B) dampen noise. A не B деп жауап бер.",
+            "en": "Rubber pads reduce machine noise. They A) amplify B) dampen noise. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Reduce соответствует ослаблению.",
+            "kk": "Reduce бәсеңдетуге сәйкес.",
+            "en": "Reduce corresponds to dampen."
+          }
+        },
+        "option_rationales": {
+          "amplify": {
+            "ru": "Amplify — усилить, противоположно цели.",
+            "kk": "Amplify — күшейту, мақсатқа қайшы.",
+            "en": "Amplify means increase."
+          },
+          "document": {
+            "ru": "Document — записать, не уменьшить.",
+            "kk": "Document — тіркеу, азайту емес.",
+            "en": "Document means record."
+          },
+          "dampen": {
+            "ru": "Dampen — уменьшить интенсивность.",
+            "kk": "Dampen — қарқындылықты азайту.",
+            "en": "Dampen means reduce intensity."
+          },
+          "imitate": {
+            "ru": "Imitate — имитировать, не ослабить.",
+            "kk": "Imitate — еліктеу, бәсеңдету емес.",
+            "en": "Imitate means copy."
+          }
+        }
       }
     },
     {
@@ -2042,6 +2434,104 @@
         "en": "Converge means arrive at similar conclusions.",
         "ru": "Converge означает сходиться в выводах.",
         "kk": "Converge қорытындылардың бір бағытта тоғысуын білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+          "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+          "en": "Predict the missing meaning from context, then test each option."
+        },
+        "hint": {
+          "ru": "Both indicate показывает общее направление выводов.",
+          "kk": "Both indicate қорытындылардың ортақ бағытын көрсетеді.",
+          "en": "Both indicate signals a shared finding."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Both indicate показывает общее направление выводов.",
+            "kk": "Both indicate қорытындылардың ортақ бағытын көрсетеді.",
+            "en": "Both indicate signals a shared finding."
+          },
+          {
+            "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+            "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+            "en": "Predict the missing meaning from context, then test each option."
+          },
+          {
+            "ru": "Различие деталей не мешает совпадению главного результата.",
+            "kk": "Деректер айырмасы басты нәтиженің ұқсастығына кедергі емес.",
+            "en": "Different details need not prevent agreement on the main finding."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Both indicate показывает общее направление выводов.",
+            "kk": "Both indicate қорытындылардың ортақ бағытын көрсетеді.",
+            "en": "Both indicate signals a shared finding."
+          },
+          {
+            "ru": "Различие деталей не мешает совпадению главного результата.",
+            "kk": "Деректер айырмасы басты нәтиженің ұқсастығына кедергі емес.",
+            "en": "Different details need not prevent agreement on the main finding."
+          },
+          {
+            "ru": "Converge — сходиться, приходить к близким выводам.",
+            "kk": "Converge — тоғысу, ұқсас қорытындыға келу.",
+            "en": "Converge means reach similar conclusions."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: converge",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: converge",
+          "en": "Check against the context: converge"
+        },
+        "trap": {
+          "ru": "Vanish — исчезать, выводы не исчезли.",
+          "kk": "Vanish — жоғалу, қорытындылар жоғалмады.",
+          "en": "Vanish means disappear."
+        },
+        "alternative": {
+          "ru": "Различие деталей не мешает совпадению главного результата.",
+          "kk": "Деректер айырмасы басты нәтиженің ұқсастығына кедергі емес.",
+          "en": "Different details need not prevent agreement on the main finding."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Two independent analyses reach similar findings. Their conclusions A) converge B) conflict. Ответь A или B.",
+            "kk": "Two independent analyses reach similar findings. Their conclusions A) converge B) conflict. A не B деп жауап бер.",
+            "en": "Two independent analyses reach similar findings. Their conclusions A) converge B) conflict. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Сходство выводов — convergence.",
+            "kk": "Қорытындылар ұқсастығы — convergence.",
+            "en": "Similar conclusions converge."
+          }
+        },
+        "option_rationales": {
+          "converge": {
+            "ru": "Совпадение главного результата подходит.",
+            "kk": "Басты нәтиженің ұқсастығы сай.",
+            "en": "Shared findings fit convergence."
+          },
+          "vanish": {
+            "ru": "Vanish — исчезать, выводы не исчезли.",
+            "kk": "Vanish — жоғалу, қорытындылар жоғалмады.",
+            "en": "Vanish means disappear."
+          },
+          "conflict": {
+            "ru": "Conflict — противоречить; оба сообщают рост задержек.",
+            "kk": "Conflict — қайшы келу; екеуі де кідіріс өскенін айтады.",
+            "en": "Conflict contradicts their agreement."
+          },
+          "alternate": {
+            "ru": "Alternate — чередоваться, чередование не описано.",
+            "kk": "Alternate — кезектесу, кезектесу сипатталмаған.",
+            "en": "Alternate means take turns."
+          }
+        }
       }
     },
     {
@@ -2064,6 +2554,104 @@
         "en": "Abstract contrasts with the concrete household example.",
         "ru": "Abstract противопоставлено конкретному бытовому примеру.",
         "kk": "Abstract нақты тұрмыстық мысалға қарама-қарсы дерексіз ұғымды білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+          "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+          "en": "Predict the missing meaning from context, then test each option."
+        },
+        "hint": {
+          "ru": "Бытовой пример делает идею более наглядной.",
+          "kk": "Тұрмыстық мысал ойды көрнекі етеді.",
+          "en": "A household example makes the idea more concrete."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Бытовой пример делает идею более наглядной.",
+            "kk": "Тұрмыстық мысал ойды көрнекі етеді.",
+            "en": "A household example makes the idea more concrete."
+          },
+          {
+            "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+            "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+            "en": "Predict the missing meaning from context, then test each option."
+          },
+          {
+            "ru": "Ищи противоположность конкретному предмету, а не обычности.",
+            "kk": "Нақты заттың қарама-қарсы мағынасын ізде, үйреншіктілікті емес.",
+            "en": "Seek the contrast with a concrete object, not with familiarity."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Бытовой пример делает идею более наглядной.",
+            "kk": "Тұрмыстық мысал ойды көрнекі етеді.",
+            "en": "A household example makes the idea more concrete."
+          },
+          {
+            "ru": "Ищи противоположность конкретному предмету, а не обычности.",
+            "kk": "Нақты заттың қарама-қарсы мағынасын ізде, үйреншіктілікті емес.",
+            "en": "Seek the contrast with a concrete object, not with familiarity."
+          },
+          {
+            "ru": "Abstract — абстрактный; пример помогает представить идею.",
+            "kk": "Abstract — дерексіз; мысал ойды елестетуге көмектеседі.",
+            "en": "Abstract means conceptual rather than concrete."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: abstract",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: abstract",
+          "en": "Check against the context: abstract"
+        },
+        "trap": {
+          "ru": "Routine — обычный, не противоположность наглядности.",
+          "kk": "Routine — үйреншікті, көрнекіліктің қарама-қарсысы емес.",
+          "en": "Routine means habitual."
+        },
+        "alternative": {
+          "ru": "Ищи противоположность конкретному предмету, а не обычности.",
+          "kk": "Нақты заттың қарама-қарсы мағынасын ізде, үйреншіктілікті емес.",
+          "en": "Seek the contrast with a concrete object, not with familiarity."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A drawing helps explain a nonphysical idea. The idea is A) physical B) abstract. Ответь A или B.",
+            "kk": "A drawing helps explain a nonphysical idea. The idea is A) physical B) abstract. A не B деп жауап бер.",
+            "en": "A drawing helps explain a nonphysical idea. The idea is A) physical B) abstract. Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Нефизическая идея противопоставлена рисунку.",
+            "kk": "Материалдық емес ой суретке қарсы қойылады.",
+            "en": "A nonphysical idea contrasts with a concrete representation."
+          }
+        },
+        "option_rationales": {
+          "routine": {
+            "ru": "Routine — обычный, не противоположность наглядности.",
+            "kk": "Routine — үйреншікті, көрнекіліктің қарама-қарсысы емес.",
+            "en": "Routine means habitual."
+          },
+          "literal": {
+            "ru": "Literal — буквальный, не нужный контраст.",
+            "kk": "Literal — тура мағынадағы, қажетті қарсы мағына емес.",
+            "en": "Literal means nonfigurative."
+          },
+          "physical": {
+            "ru": "Physical — материальный, ближе к бытовому примеру.",
+            "kk": "Physical — материалдық, тұрмыстық мысалға жақын.",
+            "en": "Physical is closer to the concrete example."
+          },
+          "abstract": {
+            "ru": "Abstract — идея, которую пример делает наглядной.",
+            "kk": "Abstract — мысал көрнекі ететін ой.",
+            "en": "Abstract fits the conceptual idea."
+          }
+        }
       }
     },
     {
@@ -2086,6 +2674,104 @@
         "en": "Restrict means limit the range of application.",
         "ru": "Restrict означает ограничить область применения.",
         "kk": "Restrict қолданылу аясын шектеуді білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+          "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+          "en": "Predict the missing meaning from context, then test each option."
+        },
+        "hint": {
+          "ru": "Only under certain conditions ограничивает применимость теории.",
+          "kk": "Only under certain conditions теорияның қолданылуын шектейді.",
+          "en": "Only under certain conditions limits applicability."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Only under certain conditions ограничивает применимость теории.",
+            "kk": "Only under certain conditions теорияның қолданылуын шектейді.",
+            "en": "Only under certain conditions limits applicability."
+          },
+          {
+            "ru": "Определи значение пропуска по контексту, затем проверь смысл каждого варианта.",
+            "kk": "Бос орынның мағынасын мәнмәтіннен анықта, әр нұсқаның мағынасын тексер.",
+            "en": "Predict the missing meaning from context, then test each option."
+          },
+          {
+            "ru": "Отличи ограничение области действия от полного отказа от теории.",
+            "kk": "Қолдану аясын шектеуді теориядан толық бас тартудан ажырат.",
+            "en": "Distinguish narrowing scope from rejecting the theory."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Only under certain conditions ограничивает применимость теории.",
+            "kk": "Only under certain conditions теорияның қолданылуын шектейді.",
+            "en": "Only under certain conditions limits applicability."
+          },
+          {
+            "ru": "Отличи ограничение области действия от полного отказа от теории.",
+            "kk": "Қолдану аясын шектеуді теориядан толық бас тартудан ажырат.",
+            "en": "Distinguish narrowing scope from rejecting the theory."
+          },
+          {
+            "ru": "Restrict означает сузить область применимости.",
+            "kk": "Restrict қолдану аясын тарылтуды білдіреді.",
+            "en": "Restrict means limit applicability."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: restrict",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: restrict",
+          "en": "Check against the context: restrict"
+        },
+        "trap": {
+          "ru": "Celebrate — праздновать, не ограничивать.",
+          "kk": "Celebrate — тойлау, шектеу емес.",
+          "en": "Celebrate means praise or commemorate."
+        },
+        "alternative": {
+          "ru": "Отличи ограничение области действия от полного отказа от теории.",
+          "kk": "Қолдану аясын шектеуді теориядан толық бас тартудан ажырат.",
+          "en": "Distinguish narrowing scope from rejecting the theory."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "New evidence shows a rule works only in dry climates. It A) restricts B) duplicates its scope. Ответь A или B.",
+            "kk": "New evidence shows a rule works only in dry climates. It A) restricts B) duplicates its scope. A не B деп жауап бер.",
+            "en": "New evidence shows a rule works only in dry climates. It A) restricts B) duplicates its scope. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Область применения стала уже.",
+            "kk": "Қолдану аясы тарылды.",
+            "en": "The scope is narrowed."
+          }
+        },
+        "option_rationales": {
+          "restrict": {
+            "ru": "Restrict согласуется с only under certain conditions.",
+            "kk": "Restrict only under certain conditions тіркесіне сай.",
+            "en": "Restrict matches the limitation."
+          },
+          "celebrate": {
+            "ru": "Celebrate — праздновать, не ограничивать.",
+            "kk": "Celebrate — тойлау, шектеу емес.",
+            "en": "Celebrate means praise or commemorate."
+          },
+          "duplicate": {
+            "ru": "Duplicate — воспроизвести, не сузить.",
+            "kk": "Duplicate — қайталау, тарылту емес.",
+            "en": "Duplicate means reproduce."
+          },
+          "restore": {
+            "ru": "Restore — восстановить, не установить пределы.",
+            "kk": "Restore — қалпына келтіру, шектеу емес.",
+            "en": "Restore means reinstate."
+          }
+        }
       }
     },
     {
@@ -2109,7 +2795,105 @@
         "ru": "Проверка связывает наблюдение с возможной причиной.",
         "kk": "Тексеру бақылауды ықтимал себеппен байланыстырады."
       },
-      "context": "fictional"
+      "context": "fictional",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+          "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+          "en": "A sentence's function is its role in the argument, not merely its content."
+        },
+        "hint": {
+          "ru": "Первое предложение — наблюдение, третье — вмешательство.",
+          "kk": "Бірінші сөйлем — бақылау, үшінші — әрекет.",
+          "en": "The first sentence is observation; the third is intervention."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Первое предложение — наблюдение, третье — вмешательство.",
+            "kk": "Бірінші сөйлем — бақылау, үшінші — әрекет.",
+            "en": "The first sentence is observation; the third is intervention."
+          },
+          {
+            "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+            "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+            "en": "A sentence's function is its role in the argument, not merely its content."
+          },
+          {
+            "ru": "Определи роль проверки почвы между наблюдением и ремонтом.",
+            "kk": "Бақылау мен жөндеу арасындағы топырақ тексеруінің рөлін анықта.",
+            "en": "Identify the role of soil testing between observation and repair."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Первое предложение — наблюдение, третье — вмешательство.",
+            "kk": "Бірінші сөйлем — бақылау, үшінші — әрекет.",
+            "en": "The first sentence is observation; the third is intervention."
+          },
+          {
+            "ru": "Определи роль проверки почвы между наблюдением и ремонтом.",
+            "kk": "Бақылау мен жөндеу арасындағы топырақ тексеруінің рөлін анықта.",
+            "en": "Identify the role of soil testing between observation and repair."
+          },
+          {
+            "ru": "Обнаружение глины предлагает объяснение задержки воды.",
+            "kk": "Саздың табылуы судың тұрып қалуын түсіндіреді.",
+            "en": "Finding clay identifies a possible cause of retained water."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: It explains how the gardener identified a possible cause.",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: It explains how the gardener identified a possible cause.",
+          "en": "Check against the context: It explains how the gardener identified a possible cause."
+        },
+        "trap": {
+          "ru": "Проверка связана с мокрым участком.",
+          "kk": "Тексеру ылғал жермен байланысты.",
+          "en": "The test is relevant to the wet area."
+        },
+        "alternative": {
+          "ru": "Определи роль проверки почвы между наблюдением и ремонтом.",
+          "kk": "Бақылау мен жөндеу арасындағы топырақ тексеруінің рөлін анықта.",
+          "en": "Identify the role of soil testing between observation and repair."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A lamp flickered. A test found a loose wire. The owner tightened it. Function of sentence 2? A) Identify a possible cause B) Describe the final repair Ответь A или B.",
+            "kk": "A lamp flickered. A test found a loose wire. The owner tightened it. Function of sentence 2? A) Identify a possible cause B) Describe the final repair A не B деп жауап бер.",
+            "en": "A lamp flickered. A test found a loose wire. The owner tightened it. Function of sentence 2? A) Identify a possible cause B) Describe the final repair Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Проверка связывает симптом и причину.",
+            "kk": "Тексеру белгі мен себепті байланыстырады.",
+            "en": "The test connects symptom and cause."
+          }
+        },
+        "option_rationales": {
+          "It introduces an unrelated topic.": {
+            "ru": "Проверка связана с мокрым участком.",
+            "kk": "Тексеру ылғал жермен байланысты.",
+            "en": "The test is relevant to the wet area."
+          },
+          "It rejects the initial observation.": {
+            "ru": "Наблюдение не опровергается.",
+            "kk": "Бақылау теріске шығарылмайды.",
+            "en": "The observation is not rejected."
+          },
+          "It explains how the gardener identified a possible cause.": {
+            "ru": "Проверка выявляет возможную причину.",
+            "kk": "Тексеру ықтимал себепті табады.",
+            "en": "The test identifies a possible cause."
+          },
+          "It describes the final repair.": {
+            "ru": "Канал устанавливается в третьем предложении.",
+            "kk": "Арна үшінші сөйлемде орнатылады.",
+            "en": "The repair is in sentence three."
+          }
+        }
+      }
     },
     {
       "id": "R13-RW-025",
@@ -2131,6 +2915,104 @@
         "en": "The contrast frames the discussion of diaries.",
         "ru": "Противопоставление вводит тему личных дневников.",
         "kk": "Қарама-қарсылық жеке күнделіктер тақырыбын ашады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+          "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+          "en": "A sentence's function is its role in the argument, not merely its content."
+        },
+        "hint": {
+          "ru": "But противопоставляет сведения карты и личные впечатления.",
+          "kk": "But карта деректері мен жеке әсерлерді салыстырады.",
+          "en": "But contrasts map information with personal experience."
+        },
+        "progressive_hints": [
+          {
+            "ru": "But противопоставляет сведения карты и личные впечатления.",
+            "kk": "But карта деректері мен жеке әсерлерді салыстырады.",
+            "en": "But contrasts map information with personal experience."
+          },
+          {
+            "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+            "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+            "en": "A sentence's function is its role in the argument, not merely its content."
+          },
+          {
+            "ru": "Свяжи начальное противопоставление с последующим обсуждением дневников.",
+            "kk": "Бастапқы қарама-қайшылықты кейінгі күнделік талқылауымен байланыстыр.",
+            "en": "Connect the opening contrast to the subsequent discussion of diaries."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "But противопоставляет сведения карты и личные впечатления.",
+            "kk": "But карта деректері мен жеке әсерлерді салыстырады.",
+            "en": "But contrasts map information with personal experience."
+          },
+          {
+            "ru": "Свяжи начальное противопоставление с последующим обсуждением дневников.",
+            "kk": "Бастапқы қарама-қайшылықты кейінгі күнделік талқылауымен байланыстыр.",
+            "en": "Connect the opening contrast to the subsequent discussion of diaries."
+          },
+          {
+            "ru": "Начало задаёт рамку: география сообщает место, дневники — опыт.",
+            "kk": "Басы шеңберді белгілейді: география орынды, күнделік тәжірибені береді.",
+            "en": "The opening frames geography versus personal experience."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: To introduce a contrast between geographic and personal information",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: To introduce a contrast between geographic and personal information",
+          "en": "Check against the context: To introduce a contrast between geographic and personal information"
+        },
+        "trap": {
+          "ru": "Виды дорог не перечисляются.",
+          "kk": "Жол түрлері тізілмейді.",
+          "en": "Road types are not listed."
+        },
+        "alternative": {
+          "ru": "Свяжи начальное противопоставление с последующим обсуждением дневников.",
+          "kk": "Бастапқы қарама-қайшылықты кейінгі күнделік талқылауымен байланыстыр.",
+          "en": "Connect the opening contrast to the subsequent discussion of diaries."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A photo shows a place, but a diary describes how it felt. An essay then discusses both sources. Opening purpose? A) Define photography B) Frame a contrast Ответь A или B.",
+            "kk": "A photo shows a place, but a diary describes how it felt. An essay then discusses both sources. Opening purpose? A) Define photography B) Frame a contrast A не B деп жауап бер.",
+            "en": "A photo shows a place, but a diary describes how it felt. An essay then discusses both sources. Opening purpose? A) Define photography B) Frame a contrast Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Начало вводит два вида сведений.",
+            "kk": "Басы екі ақпарат түрін енгізеді.",
+            "en": "The opening introduces two types of information."
+          }
+        },
+        "option_rationales": {
+          "To introduce a contrast between geographic and personal information": {
+            "ru": "Верно описывает контраст, развиваемый далее.",
+            "kk": "Кейін дамитын қарама-қайшылықты дұрыс сипаттайды.",
+            "en": "Describes the contrast developed later."
+          },
+          "To list types of roads": {
+            "ru": "Виды дорог не перечисляются.",
+            "kk": "Жол түрлері тізілмейді.",
+            "en": "Road types are not listed."
+          },
+          "To argue that maps are useless": {
+            "ru": "Карта полезна для направления; бесполезность не утверждается.",
+            "kk": "Карта бағытқа пайдалы; пайдасыздық айтылмайды.",
+            "en": "Maps are useful for directions; uselessness is not asserted."
+          },
+          "To define a technical surveying method": {
+            "ru": "Метод измерения не определяется.",
+            "kk": "Өлшеу әдісі анықталмайды.",
+            "en": "No surveying method is defined."
+          }
+        }
       }
     },
     {
@@ -2153,6 +3035,104 @@
         "en": "The second sentence adds a trade-off.",
         "ru": "Второе предложение вводит недостаток, ограничивающий преимущество.",
         "kk": "Екінші сөйлем артықшылықты шектейтін кемшілікті көрсетеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+          "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+          "en": "A sentence's function is its role in the argument, not merely its content."
+        },
+        "hint": {
+          "ru": "However сигнализирует ограничение первого преимущества.",
+          "kk": "However бірінші артықшылықтың шектеуін білдіреді.",
+          "en": "However signals a qualification of the initial benefit."
+        },
+        "progressive_hints": [
+          {
+            "ru": "However сигнализирует ограничение первого преимущества.",
+            "kk": "However бірінші артықшылықтың шектеуін білдіреді.",
+            "en": "However signals a qualification of the initial benefit."
+          },
+          {
+            "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+            "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+            "en": "A sentence's function is its role in the argument, not merely its content."
+          },
+          {
+            "ru": "Сопоставь энергопотребление и стоимость производства — разные критерии.",
+            "kk": "Энергия тұтыну мен өндіріс құнын салыстыр — әртүрлі өлшемдер.",
+            "en": "Compare energy use and manufacturing cost as different criteria."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "However сигнализирует ограничение первого преимущества.",
+            "kk": "However бірінші артықшылықтың шектеуін білдіреді.",
+            "en": "However signals a qualification of the initial benefit."
+          },
+          {
+            "ru": "Сопоставь энергопотребление и стоимость производства — разные критерии.",
+            "kk": "Энергия тұтыну мен өндіріс құнын салыстыр — әртүрлі өлшемдер.",
+            "en": "Compare energy use and manufacturing cost as different criteria."
+          },
+          {
+            "ru": "Меньше энергии, но дороже производство: преимущество сопровождается недостатком.",
+            "kk": "Энергия аз, бірақ өндіріс қымбат: артықшылықпен бірге кемшілік бар.",
+            "en": "Lower energy use but higher manufacturing cost creates a trade-off."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: To qualify the initial advantage by introducing a drawback",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: To qualify the initial advantage by introducing a drawback",
+          "en": "Check against the context: To qualify the initial advantage by introducing a drawback"
+        },
+        "trap": {
+          "ru": "Рост энергии не утверждается.",
+          "kk": "Энергия өсімі айтылмайды.",
+          "en": "Energy increase is not asserted."
+        },
+        "alternative": {
+          "ru": "Сопоставь энергопотребление и стоимость производства — разные критерии.",
+          "kk": "Энергия тұтыну мен өндіріс құнын салыстыр — әртүрлі өлшемдер.",
+          "en": "Compare energy use and manufacturing cost as different criteria."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A battery lasts longer. However, it weighs more. Second sentence? A) Introduce a drawback B) Repeat the benefit Ответь A или B.",
+            "kk": "A battery lasts longer. However, it weighs more. Second sentence? A) Introduce a drawback B) Repeat the benefit A не B деп жауап бер.",
+            "en": "A battery lasts longer. However, it weighs more. Second sentence? A) Introduce a drawback B) Repeat the benefit Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Большая масса — компромисс, а не повтор преимущества.",
+            "kk": "Үлкен салмақ — артықшылықты қайталау емес, ымыра.",
+            "en": "Higher weight is a trade-off."
+          }
+        },
+        "option_rationales": {
+          "To demonstrate that energy use increased": {
+            "ru": "Рост энергии не утверждается.",
+            "kk": "Энергия өсімі айтылмайды.",
+            "en": "Energy increase is not asserted."
+          },
+          "To qualify the initial advantage by introducing a drawback": {
+            "ru": "Вводит недостаток, ограничивающий общую оценку.",
+            "kk": "Жалпы бағалауды шектейтін кемшілікті енгізеді.",
+            "en": "Introduces a drawback qualifying the benefit."
+          },
+          "To explain the device's color": {
+            "ru": "Цвет не обсуждается.",
+            "kk": "Түс талқыланбайды.",
+            "en": "Color is not discussed."
+          },
+          "To repeat the initial claim without change": {
+            "ru": "Добавлена новая информация о цене.",
+            "kk": "Баға туралы жаңа ақпарат қосылды.",
+            "en": "Cost adds new information."
+          }
+        }
       }
     },
     {
@@ -2175,6 +3155,104 @@
         "en": "The analogy explains revision.",
         "ru": "Аналогия помогает понять процесс редактирования.",
         "kk": "Ұқсастық түзету үдерісін түсіндіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+          "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+          "en": "A sentence's function is its role in the argument, not merely its content."
+        },
+        "hint": {
+          "ru": "Сравнение переносит незнакомый процесс на знакомый пример.",
+          "kk": "Салыстыру бейтаныс үдерісті таныс мысалға ауыстырады.",
+          "en": "The comparison maps an unfamiliar process to a familiar example."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравнение переносит незнакомый процесс на знакомый пример.",
+            "kk": "Салыстыру бейтаныс үдерісті таныс мысалға ауыстырады.",
+            "en": "The comparison maps an unfamiliar process to a familiar example."
+          },
+          {
+            "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+            "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+            "en": "A sentence's function is its role in the argument, not merely its content."
+          },
+          {
+            "ru": "Найди общее действие композитора и писателя: отбор и удаление деталей.",
+            "kk": "Композитор мен жазушының ортақ әрекетін тап: бөлшектерді таңдау және алып тастау.",
+            "en": "Find the shared action: selecting and removing details."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравнение переносит незнакомый процесс на знакомый пример.",
+            "kk": "Салыстыру бейтаныс үдерісті таныс мысалға ауыстырады.",
+            "en": "The comparison maps an unfamiliar process to a familiar example."
+          },
+          {
+            "ru": "Найди общее действие композитора и писателя: отбор и удаление деталей.",
+            "kk": "Композитор мен жазушының ортақ әрекетін тап: бөлшектерді таңдау және алып тастау.",
+            "en": "Find the shared action: selecting and removing details."
+          },
+          {
+            "ru": "Аналогия поясняет процесс редактирования, не утверждая тождество искусств.",
+            "kk": "Ұқсастық өнер түрлері бірдей демей, өңдеу үдерісін түсіндіреді.",
+            "en": "The analogy clarifies revision without claiming the arts are identical."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: To clarify revision through a familiar parallel",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: To clarify revision through a familiar parallel",
+          "en": "Check against the context: To clarify revision through a familiar parallel"
+        },
+        "trap": {
+          "ru": "Сравнение не означает полного тождества.",
+          "kk": "Салыстыру толық бірдейлікті білдірмейді.",
+          "en": "An analogy does not imply identity."
+        },
+        "alternative": {
+          "ru": "Найди общее действие композитора и писателя: отбор и удаление деталей.",
+          "kk": "Композитор мен жазушының ортақ әрекетін тап: бөлшектерді таңдау және алып тастау.",
+          "en": "Find the shared action: selecting and removing details."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "An author compares pruning a tree to editing an essay. Purpose? A) Prove trees write B) Explain revision through an analogy Ответь A или B.",
+            "kk": "An author compares pruning a tree to editing an essay. Purpose? A) Prove trees write B) Explain revision through an analogy A не B деп жауап бер.",
+            "en": "An author compares pruning a tree to editing an essay. Purpose? A) Prove trees write B) Explain revision through an analogy Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Общий принцип удаления лишнего объясняет редактуру.",
+            "kk": "Артықты жоюдың ортақ қағидасы өңдеуді түсіндіреді.",
+            "en": "The shared removal process explains editing."
+          }
+        },
+        "option_rationales": {
+          "To claim music and prose are identical": {
+            "ru": "Сравнение не означает полного тождества.",
+            "kk": "Салыстыру толық бірдейлікті білдірмейді.",
+            "en": "An analogy does not imply identity."
+          },
+          "To establish a historical date": {
+            "ru": "Даты не устанавливаются.",
+            "kk": "Күндер белгіленбейді.",
+            "en": "No date is established."
+          },
+          "To clarify revision through a familiar parallel": {
+            "ru": "Параллель делает процесс понятнее.",
+            "kk": "Ұқсастық үдерісті түсінікті етеді.",
+            "en": "The parallel clarifies the process."
+          },
+          "To criticize all writers": {
+            "ru": "Критика писателей не выражена.",
+            "kk": "Жазушыларға сын айтылмайды.",
+            "en": "Writers are not criticized."
+          }
+        }
       }
     },
     {
@@ -2197,6 +3275,104 @@
         "en": "The sequence is proposal, failure, and correction.",
         "ru": "Последовательность: предложение, неудача и исправление.",
         "kk": "Құрылым: ұсыныс, сәтсіздік және түзету."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Раздели текст на смысловые части и определи последовательность их функций.",
+          "kk": "Мәтінді мағыналық бөліктерге бөліп, қызметтерінің ретін анықта.",
+          "en": "Divide the text into units and identify the sequence of their functions."
+        },
+        "hint": {
+          "ru": "Отметь три этапа: promising, failed test, modifications.",
+          "kk": "Үш кезеңді белгіле: promising, failed test, modifications.",
+          "en": "Mark three stages: promising, failed test, modifications."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Отметь три этапа: promising, failed test, modifications.",
+            "kk": "Үш кезеңді белгіле: promising, failed test, modifications.",
+            "en": "Mark three stages: promising, failed test, modifications."
+          },
+          {
+            "ru": "Раздели текст на смысловые части и определи последовательность их функций.",
+            "kk": "Мәтінді мағыналық бөліктерге бөліп, қызметтерінің ретін анықта.",
+            "en": "Divide the text into units and identify the sequence of their functions."
+          },
+          {
+            "ru": "Назови функцию каждого этапа одним словом и сохрани порядок.",
+            "kk": "Әр кезеңнің қызметін бір сөзбен атап, ретін сақта.",
+            "en": "Name each stage's function and preserve its order."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Отметь три этапа: promising, failed test, modifications.",
+            "kk": "Үш кезеңді белгіле: promising, failed test, modifications.",
+            "en": "Mark three stages: promising, failed test, modifications."
+          },
+          {
+            "ru": "Назови функцию каждого этапа одним словом и сохрани порядок.",
+            "kk": "Әр кезеңнің қызметін бір сөзбен атап, ретін сақта.",
+            "en": "Name each stage's function and preserve its order."
+          },
+          {
+            "ru": "Предложение → неудача → исправление; этапы причинно связаны.",
+            "kk": "Ұсыныс → сәтсіздік → түзету; кезеңдер өзара байланысты.",
+            "en": "Proposal → setback → response; the stages are connected."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: An initial proposal, a setback, and a response",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: An initial proposal, a setback, and a response",
+          "en": "Check against the context: An initial proposal, a setback, and a response"
+        },
+        "trap": {
+          "ru": "Изобретения не перечисляются и этапы связаны.",
+          "kk": "Өнертабыстар тізілмейді, кезеңдер байланысты.",
+          "en": "Not a list of unrelated inventions."
+        },
+        "alternative": {
+          "ru": "Назови функцию каждого этапа одним словом и сохрани порядок.",
+          "kk": "Әр кезеңнің қызметін бір сөзбен атап, ретін сақта.",
+          "en": "Name each stage's function and preserve its order."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A design is proposed, a trial fails, and engineers revise it. Structure? A) Proposal, problem, response B) Unrelated examples Ответь A или B.",
+            "kk": "A design is proposed, a trial fails, and engineers revise it. Structure? A) Proposal, problem, response B) Unrelated examples A не B деп жауап бер.",
+            "en": "A design is proposed, a trial fails, and engineers revise it. Structure? A) Proposal, problem, response B) Unrelated examples Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Каждый этап продолжает предыдущий.",
+            "kk": "Әр кезең алдыңғысын жалғастырады.",
+            "en": "Each stage develops the previous one."
+          }
+        },
+        "option_rationales": {
+          "A chronological list of unrelated inventions": {
+            "ru": "Изобретения не перечисляются и этапы связаны.",
+            "kk": "Өнертабыстар тізілмейді, кезеңдер байланысты.",
+            "en": "Not a list of unrelated inventions."
+          },
+          "A comparison of two biographies": {
+            "ru": "Биографий нет.",
+            "kk": "Өмірбаяндар жоқ.",
+            "en": "No biographies appear."
+          },
+          "A conclusion followed by evidence against it": {
+            "ru": "Последний этап — ответ на неудачу, не просто опровержение вывода.",
+            "kk": "Соңғы кезең — сәтсіздікке жауап, қорытындыны жай терістеу емес.",
+            "en": "The final stage responds to failure."
+          },
+          "An initial proposal, a setback, and a response": {
+            "ru": "Точно сохраняет все три этапа.",
+            "kk": "Үш кезеңді дәл сақтайды.",
+            "en": "Preserves all three stages."
+          }
+        }
       }
     },
     {
@@ -2219,6 +3395,104 @@
         "en": "The specific case prepares readers for the general explanation.",
         "ru": "Конкретный пример подготавливает читателя к общему объяснению.",
         "kk": "Нақты мысал оқырманды жалпы түсіндіруге дайындайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+          "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+          "en": "A sentence's function is its role in the argument, not merely its content."
+        },
+        "hint": {
+          "ru": "Текст переходит от одного рукава к общим правилам ремонта.",
+          "kk": "Мәтін бір жеңнен жөндеудің жалпы қағидаларына өтеді.",
+          "en": "The passage moves from one sleeve to general repair principles."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Текст переходит от одного рукава к общим правилам ремонта.",
+            "kk": "Мәтін бір жеңнен жөндеудің жалпы қағидаларына өтеді.",
+            "en": "The passage moves from one sleeve to general repair principles."
+          },
+          {
+            "ru": "Функция предложения — его роль в аргументации, а не просто его содержание.",
+            "kk": "Сөйлем қызметі — оның дәлелдеудегі рөлі, тек мазмұны емес.",
+            "en": "A sentence's function is its role in the argument, not merely its content."
+          },
+          {
+            "ru": "Определи направление: конкретный случай → обобщение, а не наоборот.",
+            "kk": "Бағытты анықта: нақты жағдай → жалпылау, керісінше емес.",
+            "en": "Identify the direction: specific case → generalization."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Текст переходит от одного рукава к общим правилам ремонта.",
+            "kk": "Мәтін бір жеңнен жөндеудің жалпы қағидаларына өтеді.",
+            "en": "The passage moves from one sleeve to general repair principles."
+          },
+          {
+            "ru": "Определи направление: конкретный случай → обобщение, а не наоборот.",
+            "kk": "Бағытты анықта: нақты жағдай → жалпылау, керісінше емес.",
+            "en": "Identify the direction: specific case → generalization."
+          },
+          {
+            "ru": "Пример делает абстрактные принципы понятнее перед их изложением.",
+            "kk": "Мысал жалпы қағидаларды баяндауға дейін түсінікті етеді.",
+            "en": "The example prepares readers for general principles."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: To provide a concrete instance before explaining general principles",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: To provide a concrete instance before explaining general principles",
+          "en": "Check against the context: To provide a concrete instance before explaining general principles"
+        },
+        "trap": {
+          "ru": "Одинаковость всех тканей не утверждается.",
+          "kk": "Барлық матаның бірдейлігі айтылмайды.",
+          "en": "Fabric identity is not asserted."
+        },
+        "alternative": {
+          "ru": "Определи направление: конкретный случай → обобщение, а не наоборот.",
+          "kk": "Бағытты анықта: нақты жағдай → жалпылау, керісінше емес.",
+          "en": "Identify the direction: specific case → generalization."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A text begins with one repaired shoe, then explains general repair techniques. Purpose? A) Introduce an unrelated topic B) Ground general principles in a case Ответь A или B.",
+            "kk": "A text begins with one repaired shoe, then explains general repair techniques. Purpose? A) Introduce an unrelated topic B) Ground general principles in a case A не B деп жауап бер.",
+            "en": "A text begins with one repaired shoe, then explains general repair techniques. Purpose? A) Introduce an unrelated topic B) Ground general principles in a case Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Один случай подготавливает общие правила.",
+            "kk": "Бір жағдай жалпы ережелерге дайындайды.",
+            "en": "A specific case prepares general rules."
+          }
+        },
+        "option_rationales": {
+          "To provide a concrete instance before explaining general principles": {
+            "ru": "Верно описывает переход от частного к общему.",
+            "kk": "Жекеден жалпыға өтуді дұрыс сипаттайды.",
+            "en": "Captures the specific-to-general move."
+          },
+          "To prove all fabrics are identical": {
+            "ru": "Одинаковость всех тканей не утверждается.",
+            "kk": "Барлық матаның бірдейлігі айтылмайды.",
+            "en": "Fabric identity is not asserted."
+          },
+          "To introduce a competing topic": {
+            "ru": "Пример относится к той же теме.",
+            "kk": "Мысал сол тақырыпқа қатысты.",
+            "en": "The example stays on topic."
+          },
+          "To present a conclusion unrelated to the rest": {
+            "ru": "Он расположен в начале и связан с объяснением.",
+            "kk": "Ол басында орналасқан және түсіндірмемен байланысты.",
+            "en": "It opens and prepares the explanation."
+          }
+        }
       }
     },
     {
@@ -2241,6 +3515,104 @@
         "en": "Text 2 prioritizes frequency over expansion.",
         "ru": "Второй автор ставит частоту движения выше расширения сети.",
         "kk": "Екінші автор бағыттарды көбейтуден гөрі қозғалыс жиілігін маңызды санайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+          "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+          "en": "State each author's claim separately, then compare them."
+        },
+        "hint": {
+          "ru": "Оба автора хотят улучшить транспорт, но предлагают разные приоритеты.",
+          "kk": "Екі автор да көлікті жақсартқысы келеді, бірақ басымдықтары бөлек.",
+          "en": "Both aim to improve transit but propose different priorities."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Оба автора хотят улучшить транспорт, но предлагают разные приоритеты.",
+            "kk": "Екі автор да көлікті жақсартқысы келеді, бірақ басымдықтары бөлек.",
+            "en": "Both aim to improve transit but propose different priorities."
+          },
+          {
+            "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+            "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+            "en": "State each author's claim separately, then compare them."
+          },
+          {
+            "ru": "Сравни adding routes и frequent service on existing routes.",
+            "kk": "Adding routes және frequent service on existing routes салыстыр.",
+            "en": "Contrast adding routes with frequent service on existing routes."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Оба автора хотят улучшить транспорт, но предлагают разные приоритеты.",
+            "kk": "Екі автор да көлікті жақсартқысы келеді, бірақ басымдықтары бөлек.",
+            "en": "Both aim to improve transit but propose different priorities."
+          },
+          {
+            "ru": "Сравни adding routes и frequent service on existing routes.",
+            "kk": "Adding routes және frequent service on existing routes салыстыр.",
+            "en": "Contrast adding routes with frequent service on existing routes."
+          },
+          {
+            "ru": "Второй автор ставит частоту выше количества маршрутов.",
+            "kk": "Екінші автор жиілікті бағыттар санынан жоғары қояды.",
+            "en": "Text 2 prioritizes frequency over expansion."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: By suggesting that service frequency should take priority over route expansion",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: By suggesting that service frequency should take priority over route expansion",
+          "en": "Check against the context: By suggesting that service frequency should take priority over route expansion"
+        },
+        "trap": {
+          "ru": "Второй автор не отказывается от транспорта.",
+          "kk": "Екінші автор көліктен бас тартпайды.",
+          "en": "Text 2 does not reject transit."
+        },
+        "alternative": {
+          "ru": "Сравни adding routes и frequent service on existing routes.",
+          "kk": "Adding routes және frequent service on existing routes салыстыр.",
+          "en": "Contrast adding routes with frequent service on existing routes."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Text 1 favors more library branches. Text 2 favors longer hours at existing branches. Response? A) Prioritize hours B) Abandon libraries Ответь A или B.",
+            "kk": "Text 1 favors more library branches. Text 2 favors longer hours at existing branches. Response? A) Prioritize hours B) Abandon libraries A не B деп жауап бер.",
+            "en": "Text 1 favors more library branches. Text 2 favors longer hours at existing branches. Response? A) Prioritize hours B) Abandon libraries Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Второй автор меняет приоритет, не цель.",
+            "kk": "Екінші автор мақсатты емес, басымдықты өзгертеді.",
+            "en": "The second changes priority, not the goal."
+          }
+        },
+        "option_rationales": {
+          "By rejecting public transport entirely": {
+            "ru": "Второй автор не отказывается от транспорта.",
+            "kk": "Екінші автор көліктен бас тартпайды.",
+            "en": "Text 2 does not reject transit."
+          },
+          "By agreeing that every new route is beneficial": {
+            "ru": "Он оспаривает пользу редко работающих маршрутов.",
+            "kk": "Ол сирек жүретін бағыттардың пайдасына күмән келтіреді.",
+            "en": "It challenges the value of infrequent routes."
+          },
+          "By discussing bicycle manufacturing": {
+            "ru": "Велопроизводство не обсуждается.",
+            "kk": "Велосипед өндірісі талқыланбайды.",
+            "en": "Bicycle manufacturing is irrelevant."
+          },
+          "By suggesting that service frequency should take priority over route expansion": {
+            "ru": "Передаёт различие приоритетов.",
+            "kk": "Басымдық айырмасын береді.",
+            "en": "Captures the priority difference."
+          }
+        }
       }
     },
     {
@@ -2263,6 +3635,104 @@
         "en": "The curator agrees but qualifies the claim.",
         "ru": "Куратор соглашается с преимуществом, но указывает ограничение.",
         "kk": "Куратор артықшылықпен келісіп, шектеуді атап өтеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+          "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+          "en": "State each author's claim separately, then compare them."
+        },
+        "hint": {
+          "ru": "Agrees показывает согласие; but notes добавляет ограничение.",
+          "kk": "Agrees келісімді, but notes шектеуді көрсетеді.",
+          "en": "Agrees signals agreement; but notes adds a caveat."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Agrees показывает согласие; but notes добавляет ограничение.",
+            "kk": "Agrees келісімді, but notes шектеуді көрсетеді.",
+            "en": "Agrees signals agreement; but notes adds a caveat."
+          },
+          {
+            "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+            "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+            "en": "State each author's claim separately, then compare them."
+          },
+          {
+            "ru": "Отдели общую пользу цифровых архивов от потери физических деталей.",
+            "kk": "Цифрлық архив пайдасын физикалық деректердің жоғалуынан ажырат.",
+            "en": "Separate access benefits from omitted physical details."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Agrees показывает согласие; but notes добавляет ограничение.",
+            "kk": "Agrees келісімді, but notes шектеуді көрсетеді.",
+            "en": "Agrees signals agreement; but notes adds a caveat."
+          },
+          {
+            "ru": "Отдели общую пользу цифровых архивов от потери физических деталей.",
+            "kk": "Цифрлық архив пайдасын физикалық деректердің жоғалуынан ажырат.",
+            "en": "Separate access benefits from omitted physical details."
+          },
+          {
+            "ru": "Второй текст поддерживает доступ, но ограничивает оценку полноты цифровых изображений.",
+            "kk": "Екінші мәтін қолжетімділікті қолдайды, бірақ цифрлық кескін толықтығын шектейді.",
+            "en": "Text 2 accepts access benefits while qualifying digital completeness."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: Text 2 accepts the benefit while identifying a limitation.",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: Text 2 accepts the benefit while identifying a limitation.",
+          "en": "Check against the context: Text 2 accepts the benefit while identifying a limitation."
+        },
+        "trap": {
+          "ru": "Отказа от архивов нет.",
+          "kk": "Архивтен бас тарту жоқ.",
+          "en": "No rejection of archives."
+        },
+        "alternative": {
+          "ru": "Отдели общую пользу цифровых архивов от потери физических деталей.",
+          "kk": "Цифрлық архив пайдасын физикалық деректердің жоғалуынан ажырат.",
+          "en": "Separate access benefits from omitted physical details."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Text 1 says videos expand access to lectures. Text 2 agrees but notes missing live discussion. Relation? A) Total disagreement B) Agreement with a limitation Ответь A или B.",
+            "kk": "Text 1 says videos expand access to lectures. Text 2 agrees but notes missing live discussion. Relation? A) Total disagreement B) Agreement with a limitation A не B деп жауап бер.",
+            "en": "Text 1 says videos expand access to lectures. Text 2 agrees but notes missing live discussion. Relation? A) Total disagreement B) Agreement with a limitation Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Второй текст признаёт пользу и уточняет недостаток.",
+            "kk": "Екінші мәтін пайданы мойындап, кемшілікті нақтылайды.",
+            "en": "Text 2 accepts the benefit and identifies a limitation."
+          }
+        },
+        "option_rationales": {
+          "Text 2 rejects all archives.": {
+            "ru": "Отказа от архивов нет.",
+            "kk": "Архивтен бас тарту жоқ.",
+            "en": "No rejection of archives."
+          },
+          "Text 2 claims digital images are always superior.": {
+            "ru": "Указана потеря фактуры, поэтому always superior неверно.",
+            "kk": "Қағаз фактурасының жоғалуы айтылған, always superior қате.",
+            "en": "Missing texture contradicts always superior."
+          },
+          "Text 2 accepts the benefit while identifying a limitation.": {
+            "ru": "Содержит согласие и ограничение.",
+            "kk": "Келісім мен шектеуді қамтиды.",
+            "en": "Includes agreement and limitation."
+          },
+          "The texts address unrelated topics.": {
+            "ru": "Оба текста о цифровых архивах.",
+            "kk": "Екі мәтін де цифрлық архив туралы.",
+            "en": "Both concern digital archives."
+          }
+        }
       }
     },
     {
@@ -2285,6 +3755,104 @@
         "en": "Both explicitly endorse initial examples.",
         "ru": "Оба автора признают пользу примеров на начальном этапе.",
         "kk": "Екі автор да бастапқы кезеңде дайын мысалдардың пайдасын мойындайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+          "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+          "en": "State each author's claim separately, then compare them."
+        },
+        "hint": {
+          "ru": "Ищи общее утверждение, а не все детали позиции второго автора.",
+          "kk": "Екінші автордың барлық дерегін емес, ортақ тұжырымды ізде.",
+          "en": "Find the shared claim, not every detail of Text 2."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ищи общее утверждение, а не все детали позиции второго автора.",
+            "kk": "Екінші автордың барлық дерегін емес, ортақ тұжырымды ізде.",
+            "en": "Find the shared claim, not every detail of Text 2."
+          },
+          {
+            "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+            "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+            "en": "State each author's claim separately, then compare them."
+          },
+          {
+            "ru": "Сравни beginners benefit и useful initially; отдельно отметь later practice.",
+            "kk": "Beginners benefit және useful initially салыстыр; later practice-ті бөлек белгіле.",
+            "en": "Compare beginners benefit and useful initially; separate later practice."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ищи общее утверждение, а не все детали позиции второго автора.",
+            "kk": "Екінші автордың барлық дерегін емес, ортақ тұжырымды ізде.",
+            "en": "Find the shared claim, not every detail of Text 2."
+          },
+          {
+            "ru": "Сравни beginners benefit и useful initially; отдельно отметь later practice.",
+            "kk": "Beginners benefit және useful initially салыстыр; later practice-ті бөлек белгіле.",
+            "en": "Compare beginners benefit and useful initially; separate later practice."
+          },
+          {
+            "ru": "Оба признают пользу разобранных примеров в начале обучения.",
+            "kk": "Екеуі де оқудың басында талданған мысалдардың пайдасын мойындайды.",
+            "en": "Both endorse worked examples at the start."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: Worked examples can help learners at the beginning.",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: Worked examples can help learners at the beginning.",
+          "en": "Check against the context: Worked examples can help learners at the beginning."
+        },
+        "trap": {
+          "ru": "Противоречит обоим текстам.",
+          "kk": "Екі мәтінге де қайшы.",
+          "en": "Contradicts both texts."
+        },
+        "alternative": {
+          "ru": "Сравни beginners benefit и useful initially; отдельно отметь later practice.",
+          "kk": "Beginners benefit және useful initially салыстыр; later practice-ті бөлек белгіле.",
+          "en": "Compare beginners benefit and useful initially; separate later practice."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Text 1 supports demonstrations for novices. Text 2 supports them before solo practice. Agreement? A) Demonstrations help initially B) Demonstrations never help Ответь A или B.",
+            "kk": "Text 1 supports demonstrations for novices. Text 2 supports them before solo practice. Agreement? A) Demonstrations help initially B) Demonstrations never help A не B деп жауап бер.",
+            "en": "Text 1 supports demonstrations for novices. Text 2 supports them before solo practice. Agreement? A) Demonstrations help initially B) Demonstrations never help Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Оба поддерживают демонстрации на начальном этапе.",
+            "kk": "Екеуі де бастапқы кезеңде көрсетілімді қолдайды.",
+            "en": "Both support initial demonstrations."
+          }
+        },
+        "option_rationales": {
+          "Beginners should never see examples.": {
+            "ru": "Противоречит обоим текстам.",
+            "kk": "Екі мәтінге де қайшы.",
+            "en": "Contradicts both texts."
+          },
+          "Independent practice is harmful.": {
+            "ru": "Второй автор рекомендует самостоятельную практику позже.",
+            "kk": "Екінші автор кейін дербес жаттығуды ұсынады.",
+            "en": "Text 2 recommends later independent practice."
+          },
+          "Worked examples can help learners at the beginning.": {
+            "ru": "Точно передаёт общее утверждение.",
+            "kk": "Ортақ тұжырымды дәл береді.",
+            "en": "Precisely states the shared claim."
+          },
+          "Examples are unnecessary at every stage.": {
+            "ru": "Оба признают начальную пользу примеров.",
+            "kk": "Екеуі мысалдың бастапқы пайдасын мойындайды.",
+            "en": "Both acknowledge initial benefit."
+          }
+        }
       }
     },
     {
@@ -2307,6 +3875,104 @@
         "en": "Text 2 adds drought without excluding habitat loss.",
         "ru": "Второй текст добавляет засуху, не исключая утрату среды обитания.",
         "kk": "Екінші мәтін мекен ету ортасының жоғалуын жоққа шығармай, құрғақшылықты қосымша фактор ретінде ұсынады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+          "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+          "en": "State each author's claim separately, then compare them."
+        },
+        "hint": {
+          "ru": "Accepts that ... contributed сохраняет первую причину.",
+          "kk": "Accepts that ... contributed бірінші себепті сақтайды.",
+          "en": "Accepts that ... contributed retains the first factor."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Accepts that ... contributed сохраняет первую причину.",
+            "kk": "Accepts that ... contributed бірінші себепті сақтайды.",
+            "en": "Accepts that ... contributed retains the first factor."
+          },
+          {
+            "ru": "Сначала сформулируй тезис каждого автора отдельно, затем сравни их.",
+            "kk": "Алдымен әр автордың тезисін бөлек тұжырымда, кейін салыстыр.",
+            "en": "State each author's claim separately, then compare them."
+          },
+          {
+            "ru": "Отличи добавление возможной причины от замены первоначального объяснения.",
+            "kk": "Ықтимал себепті қосуды бастапқы түсіндірмені ауыстырудан ажырат.",
+            "en": "Distinguish adding a possible factor from replacing the first explanation."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Accepts that ... contributed сохраняет первую причину.",
+            "kk": "Accepts that ... contributed бірінші себепті сақтайды.",
+            "en": "Accepts that ... contributed retains the first factor."
+          },
+          {
+            "ru": "Отличи добавление возможной причины от замены первоначального объяснения.",
+            "kk": "Ықтимал себепті қосуды бастапқы түсіндірмені ауыстырудан ажырат.",
+            "en": "Distinguish adding a possible factor from replacing the first explanation."
+          },
+          {
+            "ru": "Засуха предлагается для изучения наряду с потерей среды обитания.",
+            "kk": "Құрғақшылық мекен жоғалуымен бірге зерттеуге ұсынылады.",
+            "en": "Drought is proposed for investigation alongside habitat loss."
+          }
+        ],
+        "check": {
+          "ru": "Сверь вывод с контекстом: It adds a potential contributing factor.",
+          "kk": "Қорытындыны мәнмәтінмен салыстыр: It adds a potential contributing factor.",
+          "en": "Check against the context: It adds a potential contributing factor."
+        },
+        "trap": {
+          "ru": "Снижение численности не отрицается.",
+          "kk": "Санның кемуі теріске шығарылмайды.",
+          "en": "The decline is not denied."
+        },
+        "alternative": {
+          "ru": "Отличи добавление возможной причины от замены первоначального объяснения.",
+          "kk": "Ықтимал себепті қосуды бастапқы түсіндірмені ауыстырудан ажырат.",
+          "en": "Distinguish adding a possible factor from replacing the first explanation."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Text 1 links crop loss to pests. Text 2 accepts pests but suggests testing soil quality. Relation? A) Denies crop loss B) Adds a potential factor Ответь A или B.",
+            "kk": "Text 1 links crop loss to pests. Text 2 accepts pests but suggests testing soil quality. Relation? A) Denies crop loss B) Adds a potential factor A не B деп жауап бер.",
+            "en": "Text 1 links crop loss to pests. Text 2 accepts pests but suggests testing soil quality. Relation? A) Denies crop loss B) Adds a potential factor Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Новая гипотеза дополняет прежнюю, не исключает её.",
+            "kk": "Жаңа болжам бұрынғыны толықтырады, жоққа шығармайды.",
+            "en": "The new hypothesis supplements the original."
+          }
+        },
+        "option_rationales": {
+          "It denies that the population declined.": {
+            "ru": "Снижение численности не отрицается.",
+            "kk": "Санның кемуі теріске шығарылмайды.",
+            "en": "The decline is not denied."
+          },
+          "It adds a potential contributing factor.": {
+            "ru": "Точно описывает дополнительный возможный фактор.",
+            "kk": "Қосымша ықтимал факторды дәл сипаттайды.",
+            "en": "Captures an additional potential factor."
+          },
+          "It changes the subject to urban planning.": {
+            "ru": "Городское планирование не обсуждается.",
+            "kk": "Қала жоспарлау талқыланбайды.",
+            "en": "Urban planning is irrelevant."
+          },
+          "It proves drought was the sole cause.": {
+            "ru": "Sole cause и proves сильнее, чем deserves investigation.",
+            "kk": "Sole cause және proves deserves investigation-нан күштірек.",
+            "en": "Sole cause and proves overstate deserves investigation."
+          }
+        }
       }
     },
     {

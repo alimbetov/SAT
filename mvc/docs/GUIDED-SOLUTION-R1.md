@@ -30,3 +30,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R4.2B Two-variable linear equations
 20 additional individual hint sequences; algebra 40/100. Task-specific H1/H3, previous author hint H2. No change to keys or transfers. Editorial review pending.
+
+## R6.3B Craft and Structure
+17 additional authored EXTRA and hint sequences, Reading & Writing 33/60. Reconciled concurrent HEAD; global EXTRA 940. Exact CI and independent editorial review pending.
