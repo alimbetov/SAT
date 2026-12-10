@@ -1,0 +1,50 @@
+name: SAT Simulator Qualification
+on:
+  push:
+    paths:
+      - 'simulator/**'
+      - 'practice/question_bank/r13_*.json'
+      - '.github/workflows/sat-simulator.yml'
+  pull_request:
+    paths:
+      - 'simulator/**'
+      - 'practice/question_bank/r13_*.json'
+      - '.github/workflows/sat-simulator.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  docker-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and launch local demo
+        run: |
+          docker compose -f simulator/compose.yaml up --build -d
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8080/simulator/ > /dev/null; then exit 0; fi
+            sleep 2
+          done
+          exit 1
+      - name: Verify non-root runtime
+        run: |
+          test "$(docker compose -f simulator/compose.yaml exec -T sat id -u)" = "10001"
+          for file in r13_1_math_foundation r13_2_sat_math r13_3_english_foundation r13_4_sat_reading_writing; do
+            curl -fsS "http://127.0.0.1:8080/practice/question_bank/${file}.json" > /dev/null
+          done
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Browser qualification
+        run: python simulator/tests/test_browser.py
+      - name: Container diagnostics
+        if: always()
+        run: docker compose -f simulator/compose.yaml logs
+      - name: Cleanup
+        if: always()
+        run: docker compose -f simulator/compose.yaml down
