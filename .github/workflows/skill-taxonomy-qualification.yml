@@ -1,0 +1,44 @@
+name: Skill Taxonomy Qualification
+on:
+  push:
+    paths:
+      - 'practice/question_bank/**'
+      - 'scripts/audit_skill_coverage.py'
+      - 'scripts/build_skill_taxonomy.py'
+      - 'mvc/src/main/java/kz/knowledgeacademy/bank/QuestionBank.java'
+      - 'mvc/src/main/java/kz/knowledgeacademy/learning/KnowledgeGalaxy.java'
+      - '.github/workflows/skill-taxonomy-qualification.yml'
+  pull_request:
+    paths:
+      - 'practice/question_bank/**'
+      - 'scripts/audit_skill_coverage.py'
+      - 'scripts/build_skill_taxonomy.py'
+      - 'mvc/src/main/java/kz/knowledgeacademy/bank/QuestionBank.java'
+      - 'mvc/src/main/java/kz/knowledgeacademy/learning/KnowledgeGalaxy.java'
+      - '.github/workflows/skill-taxonomy-qualification.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  structural-taxonomy:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate and verify deterministic candidate evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p skill-evidence
+          git rev-parse HEAD > skill-evidence/commit-sha.txt
+          python3 scripts/build_skill_taxonomy.py --self-test --output skill-evidence/taxonomy.json
+          python3 scripts/build_skill_taxonomy.py --output /tmp/taxonomy-repeat.json
+          cmp skill-evidence/taxonomy.json /tmp/taxonomy-repeat.json
+          python3 -c 'import json; print(json.dumps(json.load(open("skill-evidence/taxonomy.json"))["summary"], indent=2))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skill-taxonomy-${{ github.sha }}
+          path: skill-evidence/
+          if-no-files-found: error
