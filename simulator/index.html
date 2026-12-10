@@ -161,6 +161,11 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 </details></section>
 <div id="feedback" class="panel" aria-live="polite" hidden><strong id="result"></strong><p id="correct"></p><p id="steps"></p><p id="explanation"></p><p id="transfer"></p><section id="extraLesson" hidden><h3 id="extraTitle">Углублённый разбор · EXTRA</h3><div id="extraBody"></div><details id="extraTransferAnswer"><summary id="extraTransferLabel">Показать решение контрольного упражнения</summary><p id="extraTransferSolution"></p></details></section><button id="selfCorrect" hidden>Мой ответ математически эквивалентен</button></div>
 </section><p id="loadStatus" role="status"></p></div><aside id="studySidebar" aria-label="Учебная статистика"><details class="panel" open><summary><strong>Личная статистика</strong></summary><p id="firstStats"></p><p id="todayStats"></p><h3>Навыки текущего банка</h3><div id="skillStats"></div><button id="weakNext">К следующему слабому навыку</button><h3>Последние попытки</h3><div id="history"></div></details><details class="panel"><summary><strong>Рейтинг героев — локальный</strong></summary><p class="small">По числу правильных первых ответов. Самопроверка не даёт баллов.</p><div id="leaderboard"></div></details><button id="reset">Сбросить прогресс этого героя</button></aside></div>
+<section id="satResources" class="panel" aria-labelledby="satResourcesTitle" style="min-width:0;overflow-wrap:anywhere;margin-top:16px">
+<h2 id="satResourcesTitle">Дополнительные ресурсы SAT</h2>
+<p><a id="khanAcademyLink" href="https://www.khanacademy.org/test-prep" target="_blank" rel="noopener noreferrer">Khan Academy ↗</a><br><span id="khanAcademyDescription">Дополнительное обучение и практика SAT</span></p>
+<p><a id="bluebookLink" href="https://satsuite.collegeboard.org/practice/bluebook" target="_blank" rel="noopener noreferrer">College Board Bluebook ↗</a><br><span id="bluebookDescription">Независимое измерение экзаменационной готовности на официальных пробных тестах</span></p>
+</section>
 </main>
 <script>
 "use strict";
@@ -630,6 +635,8 @@ function renderAcademy(){
  [data.correct+data.recovered>=1,data.recovered>=1,data.correct+data.recovered>=10].forEach((earned,i)=>{
    const li=node("li",(earned?"✓ ":"○ ")+labels.badges[i]);li.className="achievement"+(earned?" earned":"");li.setAttribute("aria-label",labels.badges[i]+": "+(earned?labels.earned:labels.unearned));$("achievementList").append(li);
  });
+ const satResources={"ru":["Дополнительные ресурсы SAT","Дополнительное обучение и практика SAT","Независимое измерение экзаменационной готовности на официальных пробных тестах"],"kk":["Қосымша SAT ресурстары","Қосымша оқу және SAT тапсырмаларымен жаттығу","Емтиханға дайындық деңгейін ресми сынақтармен тәуелсіз бағалау"],"en":["Additional SAT resources","Additional learning and SAT practice","Independent readiness check using official practice tests"]}[st.lang]||["Дополнительные ресурсы SAT","Дополнительное обучение и практика SAT","Независимое измерение экзаменационной готовности на официальных пробных тестах"];
+ $("satResourcesTitle").textContent=satResources[0];$("khanAcademyDescription").textContent=satResources[1];$("bluebookDescription").textContent=satResources[2];
  const texts={brandTitle:labels.brand,brandSubtitle:labels.subtitle,missionEyebrow:labels.mission,missionTitle:labels.today,missionGoalLabel:labels.goal,xpEyebrow:labels.journey,trackMath:labels.math,trackEnglish:labels.english,trackCS:labels.cs,bankLabel:labels.bank,languageLabel:labels.language,logout:labels.logout,check:labels.check,next:labels.nextQ,prev:labels.prev,retry:labels.retry};
  for(const [id,value] of Object.entries(texts))$(id).textContent=value;
  document.querySelector('label[for="mathInput"]').textContent=labels.answer;
