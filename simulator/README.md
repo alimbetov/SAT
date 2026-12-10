@@ -91,3 +91,5 @@ R8.3D1: 15 D1 PSD lessons (ratio/rate/unit conversion, percentages, one-variable
 R8.3D2: 10 additional diagnostic EXTRA (two-variable models and probability), 3 interactive linear graphs. PSD 25/35; Math Diagnostic 96/125 including pilot; global EXTRA 242/1,149. Candidate pending CI and independent review.
 
 R8.3D3: 10 additional EXTRA diagnostic lessons on sampling/inference and causal study design. PSD Diagnostic 35/35; Math Diagnostic 106/125 including pilot; global EXTRA 252/1,149. Original questions and keys retained. Candidate pending successor CI and independent content review.
+
+R8.3E: migrated remaining 19 geometry diagnostic items (angles, area/volume, right triangles, circles); four additional interactive triangle models. Math Diagnostic full EXTRA 125/125 (120 D1 + 5 pilot); global EXTRA 271/1,149. Original questions, answer keys and earlier lessons retained. Candidate pending exact-SHA CI and independent review.

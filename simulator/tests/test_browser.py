@@ -206,6 +206,26 @@ class SimulatorTests(unittest.TestCase):
             expect(self.page.locator("#extraBody")).to_contain_text(phrase)
             expect(self.page.locator("#extraBody li")).to_have_count(7)
 
+    def test_r83e_geometry_diagnostic_closure(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        for _ in range(112):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-GEO-03-Q3")
+        self.page.locator("#options button").nth(2).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator(".triangle-angle")).to_be_visible()
+        expect(self.page.locator("#extraBody li")).to_have_count(7)
+        for _ in range(7):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-GEO-04-Q5")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("4π cm")
+
     def test_r83d_prediction_and_conditional_probability(self):
         self.select_hero("Iron Man")
         self.change_bank("dm", "D1-ADV-01-Q1")

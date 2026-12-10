@@ -13790,7 +13790,88 @@
           "kk": "110°"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Смежные углы образуют развёрнутый угол 180°, поэтому их сумма равна 180°.",
+          "kk": "Сыбайлас бұрыштар 180° жазыңқы бұрыш құрайды, сондықтан қосындысы 180°.",
+          "en": "Adjacent angles on a straight line sum to 180°."
+        },
+        "hint": {
+          "ru": "Вычти известный угол из 180°.",
+          "kk": "Белгілі бұрышты 180°-тан азайт.",
+          "en": "Subtract the known angle from 180°."
+        },
+        "steps": [
+          {
+            "ru": "110°+x=180°",
+            "kk": "110°+x=180°",
+            "en": "110°+x=180°"
+          },
+          {
+            "ru": "x=180°−110°",
+            "kk": "x=180°−110°",
+            "en": "x=180°−110°"
+          },
+          {
+            "ru": "x=70°",
+            "kk": "x=70°",
+            "en": "x=70°"
+          }
+        ],
+        "check": {
+          "ru": "110°+70°=180°",
+          "kk": "110°+70°=180°",
+          "en": "110°+70°=180°"
+        },
+        "trap": {
+          "ru": "Не вычитай из 90°: прямая образует 180°.",
+          "kk": "90°-тан азайтпа: түзу 180° құрайды.",
+          "en": "Do not subtract from 90°: a straight angle is 180°."
+        },
+        "alternative": {
+          "ru": "Представь поворот на пол-оборота и найди оставшуюся часть.",
+          "kk": "Жарты айналымды елестетіп, қалған бөлігін тап.",
+          "en": "Imagine a half-turn and find the remaining rotation."
+        },
+        "option_rationales": {
+          "60°": {
+            "ru": "110+60=170≠180",
+            "kk": "110+60=170≠180",
+            "en": "110+60=170≠180"
+          },
+          "70°": {
+            "ru": "110+70=180",
+            "kk": "110+70=180",
+            "en": "110+70=180"
+          },
+          "90°": {
+            "ru": "110+90=200≠180",
+            "kk": "110+90=200≠180",
+            "en": "110+90=200≠180"
+          },
+          "110°": {
+            "ru": "110+110=220≠180",
+            "kk": "110+110=220≠180",
+            "en": "110+110=220≠180"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Один из смежных углов 135°. Найди второй.",
+            "kk": "Сыбайлас бұрыштың бірі 135°. Екіншісін тап.",
+            "en": "One adjacent angle is 135°. Find the other."
+          },
+          "answer": "45°",
+          "solution": {
+            "ru": "180°−135°=45°",
+            "kk": "180°−135°=45°",
+            "en": "180°−135°=45°"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-01-Q2",
@@ -13841,7 +13922,88 @@
           "kk": "180°"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вертикальные углы, образованные пересечением двух прямых, равны.",
+          "kk": "Екі түзу қиылысқанда пайда болатын вертикаль бұрыштар тең.",
+          "en": "Vertical opposite angles formed by intersecting lines are equal."
+        },
+        "hint": {
+          "ru": "Ищи угол напротив, а не соседний.",
+          "kk": "Көршісін емес, қарсы бұрышты ізде.",
+          "en": "Find the opposite angle, not the adjacent one."
+        },
+        "steps": [
+          {
+            "ru": "Соседний угол: 180°−42°=138°.",
+            "kk": "Сыбайлас бұрыш: 180°−42°=138°.",
+            "en": "Adjacent angle: 180°−42°=138°."
+          },
+          {
+            "ru": "Противоположный угол также смежен с 138°.",
+            "kk": "Қарсы бұрыш та 138°-пен сыбайлас.",
+            "en": "The opposite angle is also supplementary to 138°."
+          },
+          {
+            "ru": "180°−138°=42°",
+            "kk": "180°−138°=42°",
+            "en": "180°−138°=42°"
+          }
+        ],
+        "check": {
+          "ru": "42°+138°+42°+138°=360°",
+          "kk": "42°+138°+42°+138°=360°",
+          "en": "42°+138°+42°+138°=360°"
+        },
+        "trap": {
+          "ru": "Вертикальные углы не обязаны быть прямыми или дополнять друг друга до 180°.",
+          "kk": "Вертикаль бұрыштар міндетті түрде тік немесе қосындысы 180° емес.",
+          "en": "Vertical angles need not be right angles or supplementary."
+        },
+        "alternative": {
+          "ru": "Дважды используй правило смежных углов: 180−(180−42)=42.",
+          "kk": "Сыбайлас бұрыш ережесін екі рет қолдан: 180−(180−42)=42.",
+          "en": "Apply supplementary angles twice: 180−(180−42)=42."
+        },
+        "option_rationales": {
+          "42°": {
+            "ru": "42° равен исходному углу.",
+            "kk": "42° бастапқы бұрышқа тең.",
+            "en": "42° equals the given angle."
+          },
+          "48°": {
+            "ru": "48°=90°−42°, но условие не о прямом угле.",
+            "kk": "48°=90°−42°, бірақ шарт тік бұрыш туралы емес.",
+            "en": "48° complements to 90°, not the opposite angle."
+          },
+          "138°": {
+            "ru": "138° — смежный угол.",
+            "kk": "138° — сыбайлас бұрыш.",
+            "en": "138° is adjacent."
+          },
+          "180°": {
+            "ru": "180° — развёрнутый угол.",
+            "kk": "180° — жазыңқы бұрыш.",
+            "en": "180° is a straight angle."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вертикальный угол к 116° равен чему?",
+            "kk": "116°-қа вертикаль бұрыш неге тең?",
+            "en": "What is the vertical opposite angle to 116°?"
+          },
+          "answer": "116°",
+          "solution": {
+            "ru": "180°−(180°−116°)=116°",
+            "kk": "180°−(180°−116°)=116°",
+            "en": "180°−(180°−116°)=116°"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-01-Q3",
@@ -13892,7 +14054,88 @@
           "kk": "110°"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сумма внутренних углов евклидова треугольника равна 180°.",
+          "kk": "Евклид үшбұрышының ішкі бұрыштарының қосындысы 180°.",
+          "en": "The interior angles of a Euclidean triangle sum to 180°."
+        },
+        "hint": {
+          "ru": "Сложи два известных угла и вычти сумму из 180°.",
+          "kk": "Екі белгілі бұрышты қосып, қосындыны 180°-тан азайт.",
+          "en": "Add the known angles and subtract from 180°."
+        },
+        "steps": [
+          {
+            "ru": "50°+60°=110°",
+            "kk": "50°+60°=110°",
+            "en": "50°+60°=110°"
+          },
+          {
+            "ru": "110°+x=180°",
+            "kk": "110°+x=180°",
+            "en": "110°+x=180°"
+          },
+          {
+            "ru": "x=70°",
+            "kk": "x=70°",
+            "en": "x=70°"
+          }
+        ],
+        "check": {
+          "ru": "50+60+70=180",
+          "kk": "50+60+70=180",
+          "en": "50+60+70=180"
+        },
+        "trap": {
+          "ru": "Не принимай сумму известных углов за третий угол.",
+          "kk": "Белгілі бұрыштар қосындысын үшінші бұрыш деп қабылдама.",
+          "en": "Do not confuse the sum of known angles with the missing angle."
+        },
+        "alternative": {
+          "ru": "Проведи через вершину прямую, параллельную противоположной стороне: три угла образуют 180°.",
+          "kk": "Төбе арқылы қарсы қабырғаға параллель түзу жүргіз: үш бұрыш 180° құрайды.",
+          "en": "Draw a line through a vertex parallel to the opposite side: the three angles form 180°."
+        },
+        "option_rationales": {
+          "60°": {
+            "ru": "50+60+60=170",
+            "kk": "50+60+60=170",
+            "en": "50+60+60=170"
+          },
+          "70°": {
+            "ru": "50+60+70=180",
+            "kk": "50+60+70=180",
+            "en": "50+60+70=180"
+          },
+          "80°": {
+            "ru": "50+60+80=190",
+            "kk": "50+60+80=190",
+            "en": "50+60+80=190"
+          },
+          "110°": {
+            "ru": "50+60+110=220",
+            "kk": "50+60+110=220",
+            "en": "50+60+110=220"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В треугольнике два угла 35° и 85°. Найди третий.",
+            "kk": "Үшбұрыштың екі бұрышы 35° және 85°. Үшіншісін тап.",
+            "en": "A triangle has angles 35° and 85°. Find the third."
+          },
+          "answer": "60°",
+          "solution": {
+            "ru": "180°−35°−85°=60°",
+            "kk": "180°−35°−85°=60°",
+            "en": "180°−35°−85°=60°"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-01-Q4",
@@ -13943,7 +14186,88 @@
           "kk": "120°"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Внешний угол треугольника равен сумме двух внутренних углов, не смежных с ним.",
+          "kk": "Үшбұрыштың сыртқы бұрышы өзімен сыбайлас емес екі ішкі бұрыштың қосындысына тең.",
+          "en": "A triangle's exterior angle equals the sum of the two remote interior angles."
+        },
+        "hint": {
+          "ru": "Запиши 120°=50°+x.",
+          "kk": "120°=50°+x деп жаз.",
+          "en": "Write 120°=50°+x."
+        },
+        "steps": [
+          {
+            "ru": "120°=50°+x",
+            "kk": "120°=50°+x",
+            "en": "120°=50°+x"
+          },
+          {
+            "ru": "x=120°−50°",
+            "kk": "x=120°−50°",
+            "en": "x=120°−50°"
+          },
+          {
+            "ru": "x=70°",
+            "kk": "x=70°",
+            "en": "x=70°"
+          }
+        ],
+        "check": {
+          "ru": "Смежный внутренний угол 60°, и 50+70+60=180.",
+          "kk": "Сыбайлас ішкі бұрыш 60°, және 50+70+60=180.",
+          "en": "Adjacent interior angle is 60°, and 50+70+60=180."
+        },
+        "trap": {
+          "ru": "Не путай искомый удалённый угол со смежным углом 60°.",
+          "kk": "Ізделетін алыс бұрышты 60° сыбайлас бұрышпен шатастырма.",
+          "en": "Do not confuse the remote angle with adjacent 60°."
+        },
+        "alternative": {
+          "ru": "Сначала найди смежный угол 180−120=60, затем 180−60−50=70.",
+          "kk": "Алдымен сыбайлас бұрышты тап: 180−120=60, кейін 180−60−50=70.",
+          "en": "First find adjacent angle 180−120=60, then 180−60−50=70."
+        },
+        "option_rationales": {
+          "50°": {
+            "ru": "50+50=100",
+            "kk": "50+50=100",
+            "en": "50+50=100"
+          },
+          "60°": {
+            "ru": "60 — смежный угол.",
+            "kk": "60 — сыбайлас бұрыш.",
+            "en": "60 is the adjacent angle."
+          },
+          "70°": {
+            "ru": "50+70=120",
+            "kk": "50+70=120",
+            "en": "50+70=120"
+          },
+          "120°": {
+            "ru": "120 — весь внешний угол.",
+            "kk": "120 — бүкіл сыртқы бұрыш.",
+            "en": "120 is the entire exterior angle."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Внешний угол 145°, один удалённый внутренний 65°. Найди второй.",
+            "kk": "Сыртқы бұрыш 145°, бір алыс ішкі бұрыш 65°. Екіншісін тап.",
+            "en": "Exterior angle 145°, one remote interior angle 65°. Find the other."
+          },
+          "answer": "80°",
+          "solution": {
+            "ru": "145°−65°=80°",
+            "kk": "145°−65°=80°",
+            "en": "145°−65°=80°"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-01-Q5",
@@ -13994,7 +14318,88 @@
           "kk": "180°"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При пересечении двух параллельных прямых секущей соответственные углы равны.",
+          "kk": "Екі параллель түзуді қиюшы қиғанда сәйкес бұрыштар тең.",
+          "en": "Corresponding angles are equal when a transversal cuts parallel lines."
+        },
+        "hint": {
+          "ru": "Ищи одинаковое положение угла у второго пересечения.",
+          "kk": "Екінші қиылысудағы бұрыштың бірдей орнын ізде.",
+          "en": "Find the same relative position at the second intersection."
+        },
+        "steps": [
+          {
+            "ru": "Прямые параллельны.",
+            "kk": "Түзулер параллель.",
+            "en": "The lines are parallel."
+          },
+          {
+            "ru": "Углы соответственные.",
+            "kk": "Бұрыштар сәйкес.",
+            "en": "The angles are corresponding."
+          },
+          {
+            "ru": "x=75°",
+            "kk": "x=75°",
+            "en": "x=75°"
+          }
+        ],
+        "check": {
+          "ru": "Оба угла имеют одинаковый наклон относительно секущей.",
+          "kk": "Екі бұрыштың қиюшыға қатысты көлбеулігі бірдей.",
+          "en": "Both have the same inclination relative to the transversal."
+        },
+        "trap": {
+          "ru": "105° был бы смежным углом, а не соответственным.",
+          "kk": "105° сәйкес емес, сыбайлас бұрыш болар еді.",
+          "en": "105° would be supplementary, not corresponding."
+        },
+        "alternative": {
+          "ru": "Перенеси первое пересечение вдоль секущей до второго; ориентация параллельных прямых сохраняется.",
+          "kk": "Бірінші қиылысуды қиюшы бойымен екіншісіне жылжыт; параллель түзулердің бағыты сақталады.",
+          "en": "Translate the first intersection along the transversal; parallel orientation is preserved."
+        },
+        "option_rationales": {
+          "15°": {
+            "ru": "15=90−75, но это не требуемое отношение.",
+            "kk": "15=90−75, бірақ бұл қажетті қатынас емес.",
+            "en": "15 complements to 90°, not the required relation."
+          },
+          "75°": {
+            "ru": "75° — равный соответственный угол.",
+            "kk": "75° — тең сәйкес бұрыш.",
+            "en": "75° is the equal corresponding angle."
+          },
+          "105°": {
+            "ru": "105=180−75, смежный угол.",
+            "kk": "105=180−75, сыбайлас бұрыш.",
+            "en": "105 is supplementary."
+          },
+          "180°": {
+            "ru": "180° — развёрнутый угол.",
+            "kk": "180° — жазыңқы бұрыш.",
+            "en": "180° is a straight angle."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Соответственный угол к 128° при параллельных прямых равен чему?",
+            "kk": "Параллель түзулердегі 128°-қа сәйкес бұрыш неге тең?",
+            "en": "For parallel lines, find the corresponding angle to 128°."
+          },
+          "answer": "128°",
+          "solution": {
+            "ru": "x=128°",
+            "kk": "x=128°",
+            "en": "x=128°"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-02-Q1",
@@ -14045,7 +14450,88 @@
           "kk": "80"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь прямоугольника равна произведению длины и ширины: A=lw.",
+          "kk": "Тіктөртбұрыш ауданы ұзындық пен еннің көбейтіндісіне тең: A=lw.",
+          "en": "Rectangle area equals length times width: A=lw."
+        },
+        "hint": {
+          "ru": "Представь пять рядов по восемь единичных квадратов.",
+          "kk": "Сегіз бірлік шаршыдан бес қатарды елестет.",
+          "en": "Imagine five rows of eight unit squares."
+        },
+        "steps": [
+          {
+            "ru": "l=8",
+            "kk": "l=8",
+            "en": "l=8"
+          },
+          {
+            "ru": "w=5",
+            "kk": "w=5",
+            "en": "w=5"
+          },
+          {
+            "ru": "A=8·5=40",
+            "kk": "A=8·5=40",
+            "en": "A=8·5=40"
+          }
+        ],
+        "check": {
+          "ru": "5+5+5+5+5+5+5+5=40",
+          "kk": "5+5+5+5+5+5+5+5=40",
+          "en": "5+5+5+5+5+5+5+5=40"
+        },
+        "trap": {
+          "ru": "Периметр измеряет границу, площадь — внутреннюю область.",
+          "kk": "Периметр шекараны, аудан ішкі аймақты өлшейді.",
+          "en": "Perimeter measures boundary, area measures interior."
+        },
+        "alternative": {
+          "ru": "Раздели длину 8 на 3+5: A=3·5+5·5=40.",
+          "kk": "8 ұзындықты 3+5-ке бөл: A=3·5+5·5=40.",
+          "en": "Split length 8 into 3+5: A=3·5+5·5=40."
+        },
+        "option_rationales": {
+          "13": {
+            "ru": "13=8+5, полупериметр.",
+            "kk": "13=8+5, жарты периметр.",
+            "en": "13 is semiperimeter."
+          },
+          "26": {
+            "ru": "26=2(8+5), периметр.",
+            "kk": "26=2(8+5), периметр.",
+            "en": "26 is perimeter."
+          },
+          "40": {
+            "ru": "40=8·5",
+            "kk": "40=8·5",
+            "en": "40=8·5"
+          },
+          "80": {
+            "ru": "80=2·40, лишнее удвоение.",
+            "kk": "80=2·40, артық екі еселеу.",
+            "en": "80 doubles the area unnecessarily."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди площадь прямоугольника 12 на 7.",
+            "kk": "12 мен 7 өлшемді тіктөртбұрыштың ауданын тап.",
+            "en": "Find area of a 12 by 7 rectangle."
+          },
+          "answer": "84",
+          "solution": {
+            "ru": "12·7=84",
+            "kk": "12·7=84",
+            "en": "12·7=84"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-02-Q2",
@@ -14096,7 +14582,88 @@
           "kk": "140 см²"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь треугольника равна половине произведения основания на перпендикулярную высоту.",
+          "kk": "Үшбұрыш ауданы табан мен перпендикуляр биіктік көбейтіндісінің жартысына тең.",
+          "en": "Triangle area is half the product of base and perpendicular height."
+        },
+        "hint": {
+          "ru": "Умножь 10 на 7 и раздели на 2.",
+          "kk": "10-ды 7-ге көбейтіп, 2-ге бөл.",
+          "en": "Multiply 10 by 7 and divide by 2."
+        },
+        "steps": [
+          {
+            "ru": "b=10 cm, h=7 cm",
+            "kk": "b=10 cm, h=7 cm",
+            "en": "b=10 cm, h=7 cm"
+          },
+          {
+            "ru": "bh=70 cm²",
+            "kk": "bh=70 cm²",
+            "en": "bh=70 cm²"
+          },
+          {
+            "ru": "A=70/2=35 cm²",
+            "kk": "A=70/2=35 cm²",
+            "en": "A=70/2=35 cm²"
+          }
+        ],
+        "check": {
+          "ru": "2·35=10·7",
+          "kk": "2·35=10·7",
+          "en": "2·35=10·7"
+        },
+        "trap": {
+          "ru": "Наклонная сторона не заменяет перпендикулярную высоту.",
+          "kk": "Көлбеу қабырға перпендикуляр биіктікті алмастырмайды.",
+          "en": "A slanted side is not the perpendicular height."
+        },
+        "alternative": {
+          "ru": "Два равных треугольника образуют параллелограмм с тем же основанием и высотой.",
+          "kk": "Екі тең үшбұрыш сол табан мен биіктіктегі параллелограмм құрайды.",
+          "en": "Two congruent triangles form a parallelogram with the same base and height."
+        },
+        "option_rationales": {
+          "17 cm²": {
+            "ru": "17=10+7, не площадь.",
+            "kk": "17=10+7, аудан емес.",
+            "en": "17 adds lengths."
+          },
+          "35 cm²": {
+            "ru": "35=10·7/2",
+            "kk": "35=10·7/2",
+            "en": "35=10·7/2"
+          },
+          "70 cm²": {
+            "ru": "70 — площадь соответствующего параллелограмма.",
+            "kk": "70 — сәйкес параллелограмм ауданы.",
+            "en": "70 is the corresponding parallelogram area."
+          },
+          "140 cm²": {
+            "ru": "140=2·70, неверный множитель.",
+            "kk": "140=2·70, қате көбейткіш.",
+            "en": "140 uses the wrong factor."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Основание 14 см, высота 9 см. Найди площадь.",
+            "kk": "Табан 14 см, биіктік 9 см. Ауданды тап.",
+            "en": "Base 14 cm, height 9 cm. Find area."
+          },
+          "answer": "63 cm²",
+          "solution": {
+            "ru": "14·9/2=63 cm²",
+            "kk": "14·9/2=63 cm²",
+            "en": "14·9/2=63 cm²"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-02-Q3",
@@ -14147,7 +14714,88 @@
           "kk": "18π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь круга A=πr², где r — радиус, а не диаметр.",
+          "kk": "Дөңгелек ауданы A=πr², мұнда r — диаметр емес, радиус.",
+          "en": "Circle area A=πr², with r the radius, not diameter."
+        },
+        "hint": {
+          "ru": "Возведи 3 в квадрат до умножения на π.",
+          "kk": "π-ге көбейтпей тұрып 3-ті квадратта.",
+          "en": "Square 3 before multiplying by π."
+        },
+        "steps": [
+          {
+            "ru": "r=3",
+            "kk": "r=3",
+            "en": "r=3"
+          },
+          {
+            "ru": "r²=9",
+            "kk": "r²=9",
+            "en": "r²=9"
+          },
+          {
+            "ru": "A=9π",
+            "kk": "A=9π",
+            "en": "A=9π"
+          }
+        ],
+        "check": {
+          "ru": "9π≈28.27; 28.27<36=(2r)²",
+          "kk": "9π≈28.27; 28.27<36=(2r)²",
+          "en": "9π≈28.27; 28.27<36=(2r)²"
+        },
+        "trap": {
+          "ru": "Не используй 2πr: это длина окружности.",
+          "kk": "2πr қолданба: бұл шеңбер ұзындығы.",
+          "en": "Do not use 2πr: it is circumference."
+        },
+        "alternative": {
+          "ru": "Масштабируй единичный круг в 3 раза по длине; площадь возрастёт в 9 раз.",
+          "kk": "Бірлік дөңгелекті ұзындық бойынша 3 есе үлкейт; аудан 9 есе артады.",
+          "en": "Scale the unit circle by 3 in length; area grows ninefold."
+        },
+        "option_rationales": {
+          "3π": {
+            "ru": "3π использует r вместо r².",
+            "kk": "3π r² орнына r қолданады.",
+            "en": "3π uses r instead of r²."
+          },
+          "6π": {
+            "ru": "6π=2πr, длина окружности.",
+            "kk": "6π=2πr, шеңбер ұзындығы.",
+            "en": "6π is circumference."
+          },
+          "9π": {
+            "ru": "9π=π·3²",
+            "kk": "9π=π·3²",
+            "en": "9π=π·3²"
+          },
+          "18π": {
+            "ru": "18π — удвоенная площадь.",
+            "kk": "18π — екі еселенген аудан.",
+            "en": "18π doubles the area."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди точную площадь круга радиуса 7.",
+            "kk": "Радиусы 7 дөңгелектің дәл ауданын тап.",
+            "en": "Find exact area of a circle of radius 7."
+          },
+          "answer": "49π",
+          "solution": {
+            "ru": "π·7²=49π",
+            "kk": "π·7²=49π",
+            "en": "π·7²=49π"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-02-Q4",
@@ -14198,7 +14846,88 @@
           "kk": "36"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Объём прямоугольного параллелепипеда равен площади основания, умноженной на высоту.",
+          "kk": "Тікбұрышты параллелепипед көлемі табан ауданын биіктікке көбейтуге тең.",
+          "en": "Rectangular prism volume is base area times height."
+        },
+        "hint": {
+          "ru": "Найди площадь основания 2×3, затем умножь на 4.",
+          "kk": "2×3 табан ауданын тап, кейін 4-ке көбейт.",
+          "en": "Find the 2×3 base area, then multiply by 4."
+        },
+        "steps": [
+          {
+            "ru": "A_base=2·3=6",
+            "kk": "A_base=2·3=6",
+            "en": "A_base=2·3=6"
+          },
+          {
+            "ru": "h=4",
+            "kk": "h=4",
+            "en": "h=4"
+          },
+          {
+            "ru": "V=6·4=24",
+            "kk": "V=6·4=24",
+            "en": "V=6·4=24"
+          }
+        ],
+        "check": {
+          "ru": "24/4=6",
+          "kk": "24/4=6",
+          "en": "24/4=6"
+        },
+        "trap": {
+          "ru": "Не складывай три размера: результат суммы имеет единицы длины.",
+          "kk": "Үш өлшемді қоспа: қосынды ұзындық бірлігімен өлшенеді.",
+          "en": "Do not add dimensions: their sum has length units."
+        },
+        "alternative": {
+          "ru": "Представь четыре слоя по шесть единичных кубиков.",
+          "kk": "Алты бірлік текшеден төрт қабатты елестет.",
+          "en": "Imagine four layers of six unit cubes."
+        },
+        "option_rationales": {
+          "9": {
+            "ru": "9=2+3+4",
+            "kk": "9=2+3+4",
+            "en": "9=2+3+4"
+          },
+          "18": {
+            "ru": "18≠2·3·4",
+            "kk": "18≠2·3·4",
+            "en": "18≠2·3·4"
+          },
+          "24": {
+            "ru": "24=2·3·4",
+            "kk": "24=2·3·4",
+            "en": "24=2·3·4"
+          },
+          "36": {
+            "ru": "36≠2·3·4",
+            "kk": "36≠2·3·4",
+            "en": "36≠2·3·4"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди объём параллелепипеда 3×5×7.",
+            "kk": "3×5×7 параллелепипедтің көлемін тап.",
+            "en": "Find volume of a 3×5×7 prism."
+          },
+          "answer": "105",
+          "solution": {
+            "ru": "3·5·7=105",
+            "kk": "3·5·7=105",
+            "en": "3·5·7=105"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-02-Q5",
@@ -14249,7 +14978,88 @@
           "kk": "36 см²"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При линейном масштабировании в k раз площадь подобной фигуры увеличивается в k² раз.",
+          "kk": "Сызықтық масштаб k есе болса, ұқсас фигураның ауданы k² есе артады.",
+          "en": "A linear scale factor k changes similar-figure area by k²."
+        },
+        "hint": {
+          "ru": "Сначала найди новую сторону, затем квадрат.",
+          "kk": "Алдымен жаңа қабырғаны, кейін квадратын тап.",
+          "en": "Find the new side first, then square."
+        },
+        "steps": [
+          {
+            "ru": "s_old=2 cm",
+            "kk": "s_old=2 cm",
+            "en": "s_old=2 cm"
+          },
+          {
+            "ru": "s_new=2·3=6 cm",
+            "kk": "s_new=2·3=6 cm",
+            "en": "s_new=2·3=6 cm"
+          },
+          {
+            "ru": "A_new=6²=36 cm²",
+            "kk": "A_new=6²=36 cm²",
+            "en": "A_new=6²=36 cm²"
+          }
+        ],
+        "check": {
+          "ru": "A_old=4; 36/4=9=3²",
+          "kk": "A_old=4; 36/4=9=3²",
+          "en": "A_old=4; 36/4=9=3²"
+        },
+        "trap": {
+          "ru": "Не умножай площадь только на 3: меняются оба измерения.",
+          "kk": "Ауданды тек 3-ке көбейтпе: екі өлшем де өзгереді.",
+          "en": "Do not multiply area only by 3: both dimensions change."
+        },
+        "alternative": {
+          "ru": "Используй A_new=k²A_old=9·4.",
+          "kk": "A_new=k²A_old=9·4 қолдан.",
+          "en": "Use A_new=k²A_old=9·4."
+        },
+        "option_rationales": {
+          "12 cm²": {
+            "ru": "12=3·4, линейный коэффициент вместо квадратного.",
+            "kk": "12=3·4, квадрат коэффициент орнына сызықтық.",
+            "en": "12 uses the linear rather than squared factor."
+          },
+          "18 cm²": {
+            "ru": "18≠6²",
+            "kk": "18≠6²",
+            "en": "18≠6²"
+          },
+          "24 cm²": {
+            "ru": "24=4·6, новый периметр, не площадь.",
+            "kk": "24=4·6, жаңа периметр, аудан емес.",
+            "en": "24 is the new perimeter."
+          },
+          "36 cm²": {
+            "ru": "36=6²",
+            "kk": "36=6²",
+            "en": "36=6²"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Квадрат со стороной 4 см уменьшили в масштабе 1/2. Найди новую площадь.",
+            "kk": "Қабырғасы 4 см квадратты 1/2 масштабында кішірейтті. Жаңа ауданын тап.",
+            "en": "A square of side 4 cm is scaled by 1/2. Find new area."
+          },
+          "answer": "4 cm²",
+          "solution": {
+            "ru": "(4·1/2)²=4 cm²",
+            "kk": "(4·1/2)²=4 cm²",
+            "en": "(4·1/2)²=4 cm²"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-03-Q1",
@@ -14300,7 +15110,97 @@
           "kk": "12"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В прямоугольном треугольнике квадрат гипотенузы равен сумме квадратов катетов.",
+          "kk": "Тікбұрышты үшбұрышта гипотенуза квадраты катеттер квадраттарының қосындысына тең.",
+          "en": "In a right triangle, hypotenuse squared equals the sum of squared legs."
+        },
+        "hint": {
+          "ru": "Гипотенуза напротив прямого угла; сложи 3² и 4².",
+          "kk": "Гипотенуза тік бұрышқа қарсы; 3² пен 4² қос.",
+          "en": "The hypotenuse is opposite the right angle; add 3² and 4²."
+        },
+        "steps": [
+          {
+            "ru": "c²=3²+4²",
+            "kk": "c²=3²+4²",
+            "en": "c²=3²+4²"
+          },
+          {
+            "ru": "c²=9+16=25",
+            "kk": "c²=9+16=25",
+            "en": "c²=9+16=25"
+          },
+          {
+            "ru": "c=√25=5",
+            "kk": "c=√25=5",
+            "en": "c=√25=5"
+          }
+        ],
+        "check": {
+          "ru": "5²=3²+4²; 5>4",
+          "kk": "5²=3²+4²; 5>4",
+          "en": "5²=3²+4²; 5>4"
+        },
+        "trap": {
+          "ru": "Не складывай катеты напрямую и не оставляй квадрат длины вместо длины.",
+          "kk": "Катеттерді тікелей қоспа және ұзындық орнына квадратын қалдырма.",
+          "en": "Do not add legs directly or report squared length."
+        },
+        "alternative": {
+          "ru": "Узнай пифагорову тройку 3–4–5.",
+          "kk": "3–4–5 Пифагор үштігін таны.",
+          "en": "Recognize the 3–4–5 Pythagorean triple."
+        },
+        "option_rationales": {
+          "5": {
+            "ru": "5²=25",
+            "kk": "5²=25",
+            "en": "5²=25"
+          },
+          "6": {
+            "ru": "6²=36≠25",
+            "kk": "6²=36≠25",
+            "en": "6²=36≠25"
+          },
+          "7": {
+            "ru": "7=3+4, но c²≠49.",
+            "kk": "7=3+4, бірақ c²≠49.",
+            "en": "7 adds the legs but c² is not 49."
+          },
+          "12": {
+            "ru": "12=3·4, произведение катетов.",
+            "kk": "12=3·4, катеттер көбейтіндісі.",
+            "en": "12 multiplies the legs."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Катеты 5 и 12. Найди гипотенузу.",
+            "kk": "Катеттері 5 және 12. Гипотенузаны тап.",
+            "en": "Legs 5 and 12. Find the hypotenuse."
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "√(25+144)=√169=13",
+            "kk": "√(25+144)=√169=13",
+            "en": "√(25+144)=√169=13"
+          }
+        },
+        "triangle": {
+          "title": {
+            "ru": "Треугольник 3–4–5",
+            "kk": "3–4–5 үшбұрышы",
+            "en": "3–4–5 triangle"
+          },
+          "hypotenuse": 5,
+          "opposite": 3
+        }
+      }
     },
     {
       "id": "D1-GEO-03-Q2",
@@ -14492,7 +15392,97 @@
           "kk": "5/4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Тангенс острого угла равен отношению противолежащего катета к прилежащему.",
+          "kk": "Сүйір бұрыштың тангенсі қарсы катеттің іргелес катетке қатынасына тең.",
+          "en": "Tangent of an acute angle equals opposite leg divided by adjacent leg."
+        },
+        "hint": {
+          "ru": "Определи, какой катет находится напротив θ.",
+          "kk": "θ-ға қарсы катетті анықта.",
+          "en": "Identify the leg opposite θ."
+        },
+        "steps": [
+          {
+            "ru": "Противолежащий катет = 4",
+            "kk": "Қарсы катет = 4",
+            "en": "Opposite leg = 4"
+          },
+          {
+            "ru": "Прилежащий катет = 3",
+            "kk": "Іргелес катет = 3",
+            "en": "Adjacent leg = 3"
+          },
+          {
+            "ru": "tan θ=4/3",
+            "kk": "tan θ=4/3",
+            "en": "tan θ=4/3"
+          }
+        ],
+        "check": {
+          "ru": "θ>45°, так как 4>3; tan θ>1.",
+          "kk": "4>3 болғандықтан θ>45°; tan θ>1.",
+          "en": "θ>45° because 4>3; tan θ>1."
+        },
+        "trap": {
+          "ru": "Не меняй местами катеты и не используй гипотенузу в знаменателе.",
+          "kk": "Катеттерді алмастырма және бөлімде гипотенузаны қолданба.",
+          "en": "Do not reverse the legs or use the hypotenuse as denominator."
+        },
+        "alternative": {
+          "ru": "Найди гипотенузу 5, затем раздели sin θ=4/5 на cos θ=3/5.",
+          "kk": "5 гипотенузаны тап, кейін sin θ=4/5-ті cos θ=3/5-ке бөл.",
+          "en": "Find hypotenuse 5, then divide sin θ=4/5 by cos θ=3/5."
+        },
+        "option_rationales": {
+          "3/5": {
+            "ru": "3/5 — cos θ.",
+            "kk": "3/5 — cos θ.",
+            "en": "3/5 is cosine."
+          },
+          "3/4": {
+            "ru": "3/4 — обратное отношение.",
+            "kk": "3/4 — кері қатынас.",
+            "en": "3/4 is the reciprocal ratio."
+          },
+          "4/3": {
+            "ru": "4/3 — противолежащий катет / прилежащий.",
+            "kk": "4/3 — қарсы катет / іргелес катет.",
+            "en": "4/3 is opposite / adjacent."
+          },
+          "5/4": {
+            "ru": "5/4 — обратный синус, не тангенс.",
+            "kk": "5/4 — синустың кері шамасы, тангенс емес.",
+            "en": "5/4 is reciprocal sine, not tangent."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Противолежащий катет 5, прилежащий 12. Найди tan θ.",
+            "kk": "Қарсы катет 5, іргелес 12. tan θ тап.",
+            "en": "Opposite leg 5, adjacent leg 12. Find tan θ."
+          },
+          "answer": "5/12",
+          "solution": {
+            "ru": "tan θ=5/12",
+            "kk": "tan θ=5/12",
+            "en": "tan θ=5/12"
+          }
+        },
+        "triangle": {
+          "title": {
+            "ru": "Тангенс: отношение катетов",
+            "kk": "Тангенс: катеттер қатынасы",
+            "en": "Tangent: leg ratio"
+          },
+          "hypotenuse": 5,
+          "opposite": 4
+        }
+      }
     },
     {
       "id": "D1-GEO-03-Q4",
@@ -14543,7 +15533,97 @@
           "kk": "1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В треугольнике 30°–60°–90° катет напротив 30° равен половине гипотенузы, поэтому sin 30°=1/2.",
+          "kk": "30°–60°–90° үшбұрышында 30°-қа қарсы катет гипотенузаның жартысына тең, сондықтан sin 30°=1/2.",
+          "en": "In a 30°–60°–90° triangle the side opposite 30° is half the hypotenuse, so sin 30°=1/2."
+        },
+        "hint": {
+          "ru": "Возьми равносторонний треугольник со стороной 2 и раздели высотой пополам.",
+          "kk": "Қабырғасы 2 теңқабырғалы үшбұрышты биіктікпен екіге бөл.",
+          "en": "Bisect an equilateral triangle of side 2 using an altitude."
+        },
+        "steps": [
+          {
+            "ru": "Гипотенуза 2.",
+            "kk": "Гипотенуза 2.",
+            "en": "Hypotenuse 2."
+          },
+          {
+            "ru": "Катет напротив 30° равен 1.",
+            "kk": "30°-қа қарсы катет 1.",
+            "en": "Opposite leg is 1."
+          },
+          {
+            "ru": "sin 30°=1/2",
+            "kk": "sin 30°=1/2",
+            "en": "sin 30°=1/2"
+          }
+        ],
+        "check": {
+          "ru": "0<1/2<1; sin 30°<sin 45°",
+          "kk": "0<1/2<1; sin 30°<sin 45°",
+          "en": "0<1/2<1; sin 30°<sin 45°"
+        },
+        "trap": {
+          "ru": "Не путай 30° и 45°, и не используй режим радиан для угла в градусах.",
+          "kk": "30° пен 45°-ты шатастырма, градусқа радиан режимін қолданба.",
+          "en": "Do not confuse 30° and 45° or use radians for a degree input."
+        },
+        "alternative": {
+          "ru": "Используй единичную окружность: ордината точки при 30° равна 1/2.",
+          "kk": "Бірлік шеңберді қолдан: 30° нүктесінің ординатасы 1/2.",
+          "en": "On the unit circle, the y-coordinate at 30° is 1/2."
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "sin 0°=0",
+            "kk": "sin 0°=0",
+            "en": "sin 0°=0"
+          },
+          "1": {
+            "ru": "sin 90°=1",
+            "kk": "sin 90°=1",
+            "en": "sin 90°=1"
+          },
+          "1/2": {
+            "ru": "sin 30°=1/2",
+            "kk": "sin 30°=1/2",
+            "en": "sin 30°=1/2"
+          },
+          "√2/2": {
+            "ru": "sin 45°=√2/2",
+            "kk": "sin 45°=√2/2",
+            "en": "sin 45°=√2/2"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди cos 60°.",
+            "kk": "cos 60° тап.",
+            "en": "Find cos 60°."
+          },
+          "answer": "1/2",
+          "solution": {
+            "ru": "cos 60°=sin 30°=1/2",
+            "kk": "cos 60°=sin 30°=1/2",
+            "en": "cos 60°=sin 30°=1/2"
+          }
+        },
+        "triangle": {
+          "title": {
+            "ru": "Угол 30°",
+            "kk": "30° бұрышы",
+            "en": "30-degree angle"
+          },
+          "hypotenuse": 2,
+          "opposite": 1
+        }
+      }
     },
     {
       "id": "D1-GEO-03-Q5",
@@ -14594,7 +15674,97 @@
           "kk": "12 м"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Стена и горизонтальная земля образуют прямой угол. Лестница — гипотенуза; высоту находим по теореме Пифагора.",
+          "kk": "Қабырға мен көлденең жер тік бұрыш құрайды. Баспалдақ — гипотенуза; биіктікті Пифагор теоремасымен табамыз.",
+          "en": "A vertical wall and horizontal ground form a right angle. The ladder is the hypotenuse; use Pythagoras."
+        },
+        "hint": {
+          "ru": "Вычти квадрат расстояния до стены из квадрата длины лестницы.",
+          "kk": "Баспалдақ ұзындығы квадратынан қабырғаға дейінгі қашықтық квадратын азайт.",
+          "en": "Subtract squared ground distance from squared ladder length."
+        },
+        "steps": [
+          {
+            "ru": "h²+6²=10²",
+            "kk": "h²+6²=10²",
+            "en": "h²+6²=10²"
+          },
+          {
+            "ru": "h²=100−36=64",
+            "kk": "h²=100−36=64",
+            "en": "h²=100−36=64"
+          },
+          {
+            "ru": "h=8 m",
+            "kk": "h=8 m",
+            "en": "h=8 m"
+          }
+        ],
+        "check": {
+          "ru": "6²+8²=36+64=100=10²",
+          "kk": "6²+8²=36+64=100=10²",
+          "en": "6²+8²=36+64=100=10²"
+        },
+        "trap": {
+          "ru": "Не вычитай 6 из 10 напрямую; высота меньше гипотенузы.",
+          "kk": "10-нан 6-ны тікелей азайтпа; биіктік гипотенузадан кіші.",
+          "en": "Do not subtract 6 directly from 10; height is less than hypotenuse."
+        },
+        "alternative": {
+          "ru": "Масштабируй тройку 3–4–5 вдвое: 6–8–10.",
+          "kk": "3–4–5 үштігін екі есе үлкейт: 6–8–10.",
+          "en": "Double the 3–4–5 triple: 6–8–10."
+        },
+        "option_rationales": {
+          "4 m": {
+            "ru": "4²+6²=52≠100",
+            "kk": "4²+6²=52≠100",
+            "en": "4²+6²=52≠100"
+          },
+          "6 m": {
+            "ru": "6²+6²=72≠100",
+            "kk": "6²+6²=72≠100",
+            "en": "6²+6²=72≠100"
+          },
+          "8 m": {
+            "ru": "8²+6²=100",
+            "kk": "8²+6²=100",
+            "en": "8²+6²=100"
+          },
+          "12 m": {
+            "ru": "12>10, катет не длиннее гипотенузы.",
+            "kk": "12>10, катет гипотенузадан ұзын емес.",
+            "en": "12 exceeds the hypotenuse."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Лестница 13 м, основание в 5 м от стены. Найди высоту.",
+            "kk": "Баспалдақ 13 м, табаны қабырғадан 5 м. Биіктігін тап.",
+            "en": "A 13 m ladder is 5 m from a wall at its foot. Find height."
+          },
+          "answer": "12 m",
+          "solution": {
+            "ru": "√(13²−5²)=√144=12 m",
+            "kk": "√(13²−5²)=√144=12 m",
+            "en": "√(13²−5²)=√144=12 m"
+          }
+        },
+        "triangle": {
+          "title": {
+            "ru": "Модель лестницы",
+            "kk": "Баспалдақ моделі",
+            "en": "Ladder model"
+          },
+          "hypotenuse": 10,
+          "opposite": 8
+        }
+      }
     },
     {
       "id": "D1-GEO-04-Q1",
@@ -14645,7 +15815,88 @@
           "kk": "50π см"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Длина окружности C=2πr=πd; это длина границы круга.",
+          "kk": "Шеңбер ұзындығы C=2πr=πd; бұл дөңгелек шекарасының ұзындығы.",
+          "en": "Circumference C=2πr=πd measures the circle's boundary."
+        },
+        "hint": {
+          "ru": "Удвой радиус, затем умножь на π.",
+          "kk": "Радиусты екі еселеп, π-ге көбейт.",
+          "en": "Double the radius, then multiply by π."
+        },
+        "steps": [
+          {
+            "ru": "r=5 cm",
+            "kk": "r=5 cm",
+            "en": "r=5 cm"
+          },
+          {
+            "ru": "d=2r=10 cm",
+            "kk": "d=2r=10 cm",
+            "en": "d=2r=10 cm"
+          },
+          {
+            "ru": "C=10π cm",
+            "kk": "C=10π cm",
+            "en": "C=10π cm"
+          }
+        ],
+        "check": {
+          "ru": "C/d=π",
+          "kk": "C/d=π",
+          "en": "C/d=π"
+        },
+        "trap": {
+          "ru": "Не используй πr²: это площадь, а не длина.",
+          "kk": "πr² қолданба: бұл ұзындық емес, аудан.",
+          "en": "Do not use πr²: it is area, not length."
+        },
+        "alternative": {
+          "ru": "Найди диаметр 10 и используй C=πd.",
+          "kk": "10 диаметрді тауып, C=πd қолдан.",
+          "en": "Find diameter 10 and use C=πd."
+        },
+        "option_rationales": {
+          "5π cm": {
+            "ru": "5π=πr, пропущен множитель 2.",
+            "kk": "5π=πr, 2 көбейткіші жоқ.",
+            "en": "5π omits the factor 2."
+          },
+          "10π cm": {
+            "ru": "10π=2π·5",
+            "kk": "10π=2π·5",
+            "en": "10π=2π·5"
+          },
+          "25π cm": {
+            "ru": "25π — численное значение площади, не длина.",
+            "kk": "25π — ауданның сандық мәні, ұзындық емес.",
+            "en": "25π is the area magnitude, not length."
+          },
+          "50π cm": {
+            "ru": "50π≠2π·5",
+            "kk": "50π≠2π·5",
+            "en": "50π≠2π·5"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди длину окружности радиуса 8 см.",
+            "kk": "Радиусы 8 см шеңбер ұзындығын тап.",
+            "en": "Find circumference of a circle of radius 8 cm."
+          },
+          "answer": "16π cm",
+          "solution": {
+            "ru": "2π·8=16π cm",
+            "kk": "2π·8=16π cm",
+            "en": "2π·8=16π cm"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-04-Q2",
@@ -14696,7 +15947,88 @@
           "kk": "100π см²"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Диаметр вдвое больше радиуса; для площади круга сначала находят r=d/2.",
+          "kk": "Диаметр радиустан екі есе үлкен; дөңгелек ауданы үшін алдымен r=d/2 табады.",
+          "en": "Diameter is twice radius; for circle area first find r=d/2."
+        },
+        "hint": {
+          "ru": "Раздели 10 на 2 до возведения в квадрат.",
+          "kk": "Квадраттамай тұрып 10-ды 2-ге бөл.",
+          "en": "Divide 10 by 2 before squaring."
+        },
+        "steps": [
+          {
+            "ru": "d=10 cm",
+            "kk": "d=10 cm",
+            "en": "d=10 cm"
+          },
+          {
+            "ru": "r=5 cm",
+            "kk": "r=5 cm",
+            "en": "r=5 cm"
+          },
+          {
+            "ru": "A=π·5²=25π cm²",
+            "kk": "A=π·5²=25π cm²",
+            "en": "A=π·5²=25π cm²"
+          }
+        ],
+        "check": {
+          "ru": "A=πd²/4=100π/4=25π",
+          "kk": "A=πd²/4=100π/4=25π",
+          "en": "A=πd²/4=100π/4=25π"
+        },
+        "trap": {
+          "ru": "Использование диаметра вместо радиуса завышает площадь в 4 раза.",
+          "kk": "Радиус орнына диаметр қолдану ауданды 4 есе асырады.",
+          "en": "Using diameter as radius overstates area fourfold."
+        },
+        "alternative": {
+          "ru": "Подставь диаметр в формулу A=πd²/4.",
+          "kk": "Диаметрді A=πd²/4 формуласына қой.",
+          "en": "Use A=πd²/4 directly."
+        },
+        "option_rationales": {
+          "10π cm²": {
+            "ru": "10π — численное значение длины окружности.",
+            "kk": "10π — шеңбер ұзындығының сандық мәні.",
+            "en": "10π is the circumference magnitude."
+          },
+          "20π cm²": {
+            "ru": "20π≠π·5²",
+            "kk": "20π≠π·5²",
+            "en": "20π≠π·5²"
+          },
+          "25π cm²": {
+            "ru": "25π=π·5²",
+            "kk": "25π=π·5²",
+            "en": "25π=π·5²"
+          },
+          "100π cm²": {
+            "ru": "100π=π·10², использован диаметр.",
+            "kk": "100π=π·10², диаметр қолданылған.",
+            "en": "100π incorrectly uses diameter as radius."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Диаметр 14 см. Найди площадь круга.",
+            "kk": "Диаметрі 14 см. Дөңгелек ауданын тап.",
+            "en": "Diameter 14 cm. Find circle area."
+          },
+          "answer": "49π cm²",
+          "solution": {
+            "ru": "r=7; A=49π cm²",
+            "kk": "r=7; A=49π cm²",
+            "en": "r=7; A=49π cm²"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-04-Q3",
@@ -14747,7 +16079,88 @@
           "kk": "16π см²"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь сектора составляет долю θ/360° от площади всего круга.",
+          "kk": "Сектор ауданы бүкіл дөңгелек ауданының θ/360° үлесіне тең.",
+          "en": "Sector area is fraction θ/360° of the whole circle area."
+        },
+        "hint": {
+          "ru": "90° — четверть полного оборота.",
+          "kk": "90° — толық айналымның төрттен бірі.",
+          "en": "90° is one quarter of a full turn."
+        },
+        "steps": [
+          {
+            "ru": "A_circle=π·4²=16π",
+            "kk": "A_circle=π·4²=16π",
+            "en": "A_circle=π·4²=16π"
+          },
+          {
+            "ru": "90/360=1/4",
+            "kk": "90/360=1/4",
+            "en": "90/360=1/4"
+          },
+          {
+            "ru": "A_sector=16π/4=4π cm²",
+            "kk": "A_sector=16π/4=4π cm²",
+            "en": "A_sector=16π/4=4π cm²"
+          }
+        ],
+        "check": {
+          "ru": "4·4π=16π",
+          "kk": "4·4π=16π",
+          "en": "4·4π=16π"
+        },
+        "trap": {
+          "ru": "Не дели радиус на 4: дели площадь круга.",
+          "kk": "Радиусты 4-ке бөлме: дөңгелек ауданын бөл.",
+          "en": "Do not divide radius by four; divide circle area."
+        },
+        "alternative": {
+          "ru": "Четыре равных сектора по 90° составляют круг.",
+          "kk": "90°-тық төрт тең сектор дөңгелекті құрайды.",
+          "en": "Four equal 90° sectors form the circle."
+        },
+        "option_rationales": {
+          "2π cm²": {
+            "ru": "2π — численное значение длины дуги 90°, не площади.",
+            "kk": "2π — 90° доғасының ұзындығы, аудан емес.",
+            "en": "2π is the 90° arc length magnitude."
+          },
+          "4π cm²": {
+            "ru": "4π=16π/4",
+            "kk": "4π=16π/4",
+            "en": "4π=16π/4"
+          },
+          "8π cm²": {
+            "ru": "8π — половина круга.",
+            "kk": "8π — дөңгелектің жартысы.",
+            "en": "8π is half the circle."
+          },
+          "16π cm²": {
+            "ru": "16π — весь круг.",
+            "kk": "16π — бүкіл дөңгелек.",
+            "en": "16π is the entire circle."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус 6 см, центральный угол 120°. Найди площадь сектора.",
+            "kk": "Радиус 6 см, центрлік бұрыш 120°. Сектор ауданын тап.",
+            "en": "Radius 6 cm, central angle 120°. Find sector area."
+          },
+          "answer": "12π cm²",
+          "solution": {
+            "ru": "120/360·π·6²=12π cm²",
+            "kk": "120/360·π·6²=12π cm²",
+            "en": "120/360·π·6²=12π cm²"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-04-Q4",
@@ -14798,7 +16211,88 @@
           "kk": "Төрт еселенеді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Длина окружности прямо пропорциональна радиусу, а площадь пропорциональна квадрату радиуса.",
+          "kk": "Шеңбер ұзындығы радиусқа тура пропорционал, аудан радиус квадратына пропорционал.",
+          "en": "Circumference is proportional to radius, while area is proportional to radius squared."
+        },
+        "hint": {
+          "ru": "Сравни C(r) и C(2r).",
+          "kk": "C(r) және C(2r) салыстыр.",
+          "en": "Compare C(r) with C(2r)."
+        },
+        "steps": [
+          {
+            "ru": "C₁=2πr",
+            "kk": "C₁=2πr",
+            "en": "C₁=2πr"
+          },
+          {
+            "ru": "C₂=2π·2r=4πr",
+            "kk": "C₂=2π·2r=4πr",
+            "en": "C₂=2π·2r=4πr"
+          },
+          {
+            "ru": "C₂/C₁=2",
+            "kk": "C₂/C₁=2",
+            "en": "C₂/C₁=2"
+          }
+        ],
+        "check": {
+          "ru": "r=3 ⇒ C=6π; r=6 ⇒ C=12π",
+          "kk": "r=3 ⇒ C=6π; r=6 ⇒ C=12π",
+          "en": "r=3 ⇒ C=6π; r=6 ⇒ C=12π"
+        },
+        "trap": {
+          "ru": "Не переноси правило квадратного масштабирования площади на длину.",
+          "kk": "Ауданның квадраттық масштаб ережесін ұзындыққа қолданба.",
+          "en": "Do not apply area scaling to length."
+        },
+        "alternative": {
+          "ru": "Диаметр тоже удваивается; C=πd.",
+          "kk": "Диаметр де екі еселенеді; C=πd.",
+          "en": "Diameter also doubles; C=πd."
+        },
+        "option_rationales": {
+          "It halves": {
+            "ru": "Уменьшение вдвое противоречит росту радиуса.",
+            "kk": "Екі есе кему радиус өсуіне қайшы.",
+            "en": "Halving contradicts radius growth."
+          },
+          "It doubles": {
+            "ru": "Длина удваивается вместе с радиусом.",
+            "kk": "Ұзындық радиуспен бірге екі еселенеді.",
+            "en": "Length doubles with radius."
+          },
+          "It triples": {
+            "ru": "Коэффициент 3 не задан.",
+            "kk": "3 коэффициенті берілмеген.",
+            "en": "No factor of three is given."
+          },
+          "It quadruples": {
+            "ru": "Вчетверо возрастает площадь, не длина.",
+            "kk": "Төрт есе аудан артады, ұзындық емес.",
+            "en": "Area quadruples, not circumference."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус увеличили в 5 раз. Во сколько раз выросла длина окружности?",
+            "kk": "Радиус 5 есе артты. Шеңбер ұзындығы неше есе өсті?",
+            "en": "Radius is multiplied by 5. By what factor does circumference grow?"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "2π(5r)/(2πr)=5",
+            "kk": "2π(5r)/(2πr)=5",
+            "en": "2π(5r)/(2πr)=5"
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-04-Q5",
@@ -14849,7 +16343,88 @@
           "kk": "12π см"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Длина дуги равна доле θ/360° от полной длины окружности.",
+          "kk": "Доға ұзындығы толық шеңбер ұзындығының θ/360° үлесіне тең.",
+          "en": "Arc length is the fraction θ/360° of circumference."
+        },
+        "hint": {
+          "ru": "60° составляет одну шестую окружности.",
+          "kk": "60° шеңбердің алтыдан бірі.",
+          "en": "60° is one sixth of a full circle."
+        },
+        "steps": [
+          {
+            "ru": "C=2π·6=12π cm",
+            "kk": "C=2π·6=12π cm",
+            "en": "C=2π·6=12π cm"
+          },
+          {
+            "ru": "60/360=1/6",
+            "kk": "60/360=1/6",
+            "en": "60/360=1/6"
+          },
+          {
+            "ru": "L=12π/6=2π cm",
+            "kk": "L=12π/6=2π cm",
+            "en": "L=12π/6=2π cm"
+          }
+        ],
+        "check": {
+          "ru": "6·2π=12π",
+          "kk": "6·2π=12π",
+          "en": "6·2π=12π"
+        },
+        "trap": {
+          "ru": "Не используй формулу площади сектора: требуется длина.",
+          "kk": "Сектор ауданы формуласын қолданба: ұзындық қажет.",
+          "en": "Do not use sector area: length is required."
+        },
+        "alternative": {
+          "ru": "Переведи угол в радианы: 60°=π/3, затем L=rθ=6π/3.",
+          "kk": "Бұрышты радианға айналдыр: 60°=π/3, кейін L=rθ=6π/3.",
+          "en": "Convert to radians: 60°=π/3, then L=rθ=6π/3."
+        },
+        "option_rationales": {
+          "π cm": {
+            "ru": "π соответствует 30° при r=6.",
+            "kk": "π r=6 кезінде 30°-қа сәйкес.",
+            "en": "π corresponds to 30° at r=6."
+          },
+          "2π cm": {
+            "ru": "2π=12π/6",
+            "kk": "2π=12π/6",
+            "en": "2π=12π/6"
+          },
+          "6π cm": {
+            "ru": "6π — половина окружности.",
+            "kk": "6π — шеңбердің жартысы.",
+            "en": "6π is half the circumference."
+          },
+          "12π cm": {
+            "ru": "12π — вся окружность.",
+            "kk": "12π — толық шеңбер ұзындығы.",
+            "en": "12π is the full circumference."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Радиус 9 см, центральный угол 80°. Найди длину дуги.",
+            "kk": "Радиус 9 см, центрлік бұрыш 80°. Доға ұзындығын тап.",
+            "en": "Radius 9 cm, central angle 80°. Find arc length."
+          },
+          "answer": "4π cm",
+          "solution": {
+            "ru": "80/360·2π·9=4π cm",
+            "kk": "80/360·2π·9=4π cm",
+            "en": "80/360·2π·9=4π cm"
+          }
+        }
+      }
     }
   ]
 }
