@@ -9441,7 +9441,24 @@
             "kk": "16³=4096",
             "en": "16³=4096"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "A hexadecimal digit has sixteen possible values, including zero.",
+            "ru": "Шестнадцатеричная цифра имеет 16 возможных значений, включая ноль.",
+            "kk": "Он алтылық цифрдың нөлді қоса 16 мүмкін мәні бар."
+          },
+          {
+            "en": "Both digit positions may independently use any hexadecimal digit.",
+            "ru": "Обе позиции независимо допускают любую шестнадцатеричную цифру.",
+            "kk": "Екі орынның әрқайсысы кез келген он алтылық цифрды тәуелсіз қабылдайды."
+          },
+          {
+            "en": "Multiply the number of choices for the first and second positions; include leading zero.",
+            "ru": "Перемножь число вариантов первой и второй позиций; учитывай ведущий ноль.",
+            "kk": "Бірінші және екінші орын нұсқаларының санын көбейт; бастапқы нөлді ескер."
+          }
+        ]
       }
     },
     {
@@ -9519,7 +9536,24 @@
             "kk": "4000×1×5=20000",
             "en": "4000×1×5=20000"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the number of samples from sample rate and duration.",
+            "ru": "Найди число отсчётов по частоте дискретизации и длительности.",
+            "kk": "Дискреттеу жиілігі мен ұзақтық арқылы үлгі санын тап."
+          },
+          {
+            "en": "Multiply the number of samples by 16 bits; mono means one channel.",
+            "ru": "Умножь число отсчётов на 16 бит; моно означает один канал.",
+            "kk": "Үлгі санын 16 битке көбейт; моно бір арнаны білдіреді."
+          },
+          {
+            "en": "Convert the total bits to bytes using eight bits per byte.",
+            "ru": "Переведи общее число бит в байты по восемь бит на байт.",
+            "kk": "Жалпы бит санын бір байтқа сегіз бит қатынасымен байтқа айналдыр."
+          }
+        ]
       }
     },
     {
@@ -9597,7 +9631,24 @@
             "kk": "3+9+15=27",
             "en": "3+9+15=27"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Label each list element with its zero-based index.",
+            "ru": "Подпиши каждый элемент списка индексом с нуля.",
+            "kk": "Тізімнің әр элементін нөлден басталатын индексімен белгіле."
+          },
+          {
+            "en": "For [1:6:2], start at index 1, advance by two, and exclude index 6.",
+            "ru": "Для [1:6:2] начни с индекса 1, двигайся с шагом 2 и исключи индекс 6.",
+            "kk": "[1:6:2] үшін 1 индексінен бастап екі қадаммен жылжы, 6 индексін қоспа."
+          },
+          {
+            "en": "Sum the selected values, not their indices.",
+            "ru": "Сложи выбранные значения, а не их индексы.",
+            "kk": "Таңдалған индекстерді емес, мәндерді қос."
+          }
+        ]
       }
     },
     {
@@ -9675,7 +9726,24 @@
             "kk": "b көшірмесі — бөлек тізім; a ұзындығы 3 болып қалады.",
             "en": "b is a separate list; a remains length 3."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Distinguish assigning a list reference from creating a new list.",
+            "ru": "Отличи присваивание ссылки на список от создания нового списка.",
+            "kk": "Тізім сілтемесін меншіктеуді жаңа тізім жасаудан ажырат."
+          },
+          {
+            "en": "After b=a, both names refer to the same mutable list.",
+            "ru": "После b=a оба имени ссылаются на один изменяемый список.",
+            "kk": "b=a-дан кейін екі атау да бір өзгермелі тізімге сілтейді."
+          },
+          {
+            "en": "Trace append through b, then count the elements observed through a.",
+            "ru": "Проследи append через b, затем посчитай элементы, доступные через a.",
+            "kk": "b арқылы append амалын бақыла, кейін a арқылы көрінетін элементтерді сана."
+          }
+        ]
       }
     },
     {
@@ -9794,7 +9862,24 @@
               "break"
             ]
           ]
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the loop values in their given order.",
+            "ru": "Прочитай значения цикла в заданном порядке.",
+            "kk": "Цикл мәндерін берілген ретпен оқы."
+          },
+          {
+            "en": "The break condition is checked before the addition to s.",
+            "ru": "Условие break проверяется до прибавления к s.",
+            "kk": "break шарты s-ке қосудан бұрын тексеріледі."
+          },
+          {
+            "en": "Stop the whole loop at the first zero; sum only values added before that point.",
+            "ru": "Прерви весь цикл при первом нуле; сложи только значения, добавленные до него.",
+            "kk": "Алғашқы нөлде бүкіл циклді тоқтат; сол сәтке дейін қосылған мәндерді ғана қос."
+          }
+        ]
       }
     },
     {
@@ -9872,7 +9957,24 @@
             "kk": "7+9+11=27",
             "en": "7+9+11=27"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Evaluate the parity condition for each value.",
+            "ru": "Проверь чётность каждого значения.",
+            "kk": "Әр мәннің жұптығын тексер."
+          },
+          {
+            "en": "continue skips the remainder of the current iteration, not the whole loop.",
+            "ru": "continue пропускает остаток текущей итерации, а не весь цикл.",
+            "kk": "continue бүкіл циклді емес, ағымдағы итерацияның қалған бөлігін өткізіп жібереді."
+          },
+          {
+            "en": "Accumulate only the values for which the continue condition is false.",
+            "ru": "Прибавляй только значения, для которых условие continue ложно.",
+            "kk": "continue шарты жалған мәндерді ғана жинақта."
+          }
+        ]
       }
     },
     {
@@ -9950,7 +10052,24 @@
             "kk": "g(6)=12; f(12)=15",
             "en": "g(6)=12; f(12)=15"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the innermost function call.",
+            "ru": "Определи самый внутренний вызов функции.",
+            "kk": "Ең ішкі функция шақыруын анықта."
+          },
+          {
+            "en": "Evaluate f using the original argument 4 and its return rule.",
+            "ru": "Вычисли f для исходного аргумента 4 по правилу return.",
+            "kk": "f функциясын бастапқы 4 аргументімен return ережесі бойынша есепте."
+          },
+          {
+            "en": "Pass that returned value into g and apply g's multiplication rule.",
+            "ru": "Передай возвращённое значение в g и примени правило умножения g.",
+            "kk": "Қайтарылған мәнді g-ге беріп, g-нің көбейту ережесін қолдан."
+          }
+        ]
       }
     },
     {
@@ -10028,7 +10147,24 @@
             "kk": "5−2=3",
             "en": "5−2=3"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the insertion position before the first element.",
+            "ru": "Определи позицию вставки перед первым элементом.",
+            "kk": "Бірінші элемент алдындағы кірістіру орнын анықта."
+          },
+          {
+            "en": "Every original element occupies a slot that must move one place right.",
+            "ru": "Каждый исходный элемент занимает ячейку, которую нужно сдвинуть на одну позицию вправо.",
+            "kk": "Әр бастапқы элемент бір орын оңға жылжуы керек ұяшықта тұр."
+          },
+          {
+            "en": "Count the existing elements that move, not the inserted element.",
+            "ru": "Посчитай сдвигаемые исходные элементы, а не вставляемый элемент.",
+            "kk": "Кірістірілетін элементті емес, жылжитын бастапқы элементтерді сана."
+          }
+        ]
       }
     },
     {
@@ -10106,7 +10242,24 @@
             "kk": "=$A4*D$1 = 7×5=35",
             "en": "=$A4*D$1 = 7×5=35"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "The formula moves one column right and one row down.",
+            "ru": "Формула перемещается на один столбец вправо и одну строку вниз.",
+            "kk": "Формула бір баған оңға және бір жол төмен жылжиды."
+          },
+          {
+            "en": "A dollar sign fixes only the coordinate immediately following it.",
+            "ru": "Знак доллара фиксирует только следующую непосредственно за ним координату.",
+            "kk": "Доллар белгісі тек өзінен кейінгі координатаны бекітеді."
+          },
+          {
+            "en": "Shift the relative row in $A2 and the relative column in B$1, then multiply the referenced values.",
+            "ru": "Сдвинь относительную строку в $A2 и относительный столбец в B$1, затем перемножь значения ссылок.",
+            "kk": "$A2-дегі салыстырмалы жолды және B$1-дегі салыстырмалы бағанды жылжытып, сілтеме мәндерін көбейт."
+          }
+        ]
       }
     },
     {
@@ -10184,7 +10337,24 @@
             "kk": "(60+300)/4=90",
             "en": "(60+300)/4=90"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Match each score with its weight in the same row.",
+            "ru": "Сопоставь каждый балл с весом той же строки.",
+            "kk": "Әр балды сол жолдағы салмақпен сәйкестендір."
+          },
+          {
+            "en": "SUMPRODUCT adds the three products of weight and score.",
+            "ru": "SUMPRODUCT складывает три произведения веса и балла.",
+            "kk": "SUMPRODUCT салмақ пен балдың үш көбейтіндісін қосады."
+          },
+          {
+            "en": "Divide the weighted sum by the sum of all weights, not the number of scores.",
+            "ru": "Раздели взвешенную сумму на сумму всех весов, а не на число баллов.",
+            "kk": "Салмақталған қосындыны балдар санына емес, барлық салмақтардың қосындысына бөл."
+          }
+        ]
       }
     },
     {
@@ -10308,7 +10478,24 @@
               "F"
             ]
           ]
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Construct a truth table for the conjunction of A and B.",
+            "ru": "Построй таблицу истинности конъюнкции A и B.",
+            "kk": "A және B конъюнкциясының ақиқаттық кестесін құр."
+          },
+          {
+            "en": "The conjunction is true only when both inputs are true.",
+            "ru": "Конъюнкция истинна только при двух истинных входах.",
+            "kk": "Конъюнкция екі кіріс те ақиқат болғанда ғана ақиқат."
+          },
+          {
+            "en": "Negate each conjunction result and count the true rows.",
+            "ru": "Отрицай каждый результат конъюнкции и посчитай истинные строки.",
+            "kk": "Әр конъюнкция нәтижесін терістеп, ақиқат жолдарды сана."
+          }
+        ]
       }
     },
     {
@@ -10386,7 +10573,24 @@
             "kk": "1011 & 0111 = 0011₂=3",
             "en": "1011 & 0111 = 0011₂=3"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Write 13 and 6 in binary with the same number of bit positions.",
+            "ru": "Запиши 13 и 6 в двоичном виде с одинаковым числом разрядов.",
+            "kk": "13 пен 6-ны бірдей разряд санымен екілік түрде жаз."
+          },
+          {
+            "en": "The & operator applies AND independently to corresponding bits.",
+            "ru": "Оператор & применяет AND отдельно к соответствующим битам.",
+            "kk": "& операторы сәйкес биттердің әр жұбына AND амалын бөлек қолданады."
+          },
+          {
+            "en": "Keep a 1 only where both bits are 1, then convert the resulting binary pattern to decimal.",
+            "ru": "Оставь 1 только там, где оба бита равны 1, затем переведи двоичный результат в десятичный.",
+            "kk": "Екі бит те 1 болған жерде ғана 1 қалдыр, кейін екілік нәтижені ондыққа айналдыр."
+          }
+        ]
       }
     },
     {
@@ -10510,7 +10714,24 @@
               "yes"
             ]
           ]
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Check the score threshold and the passed flag separately for every row.",
+            "ru": "Для каждой строки отдельно проверь порог балла и флаг passed.",
+            "kk": "Әр жол үшін балл шегін және passed белгісін бөлек тексер."
+          },
+          {
+            "en": "AND requires both conditions to hold for the same row.",
+            "ru": "AND требует выполнения обоих условий в одной строке.",
+            "kk": "AND екі шарттың да бір жолда орындалуын талап етеді."
+          },
+          {
+            "en": "Count rows satisfying both, including a score exactly equal to 80 only if passed is 1.",
+            "ru": "Посчитай строки с обоими условиями; балл ровно 80 подходит только при passed=1.",
+            "kk": "Екі шартқа сай жолдарды сана; дәл 80 балл passed=1 болса ғана сәйкес."
+          }
+        ]
       }
     },
     {
@@ -10588,7 +10809,24 @@
             "kk": "X,Y → 2",
             "en": "X,Y → 2"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify all distinct non-NULL city values.",
+            "ru": "Определи все различные значения city, не равные NULL.",
+            "kk": "NULL емес барлық әртүрлі city мәндерін анықта."
+          },
+          {
+            "en": "Repeated city names contribute only once to COUNT(DISTINCT city).",
+            "ru": "Повторяющиеся города учитываются COUNT(DISTINCT city) только один раз.",
+            "kk": "Қайталанған қала атаулары COUNT(DISTINCT city) арқылы бір рет қана есептеледі."
+          },
+          {
+            "en": "Exclude NULL from the count, then count the remaining unique names.",
+            "ru": "Исключи NULL и посчитай оставшиеся уникальные названия.",
+            "kk": "NULL-ды алып тастап, қалған бірегей атауларды сана."
+          }
+        ]
       }
     },
     {
@@ -10666,7 +10904,24 @@
             "kk": "4,5,7 → 3",
             "en": "4,5,7 → 3"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Group the orders by seller_id.",
+            "ru": "Сгруппируй заказы по seller_id.",
+            "kk": "Тапсырыстарды seller_id бойынша топтастыр."
+          },
+          {
+            "en": "Count the number of original rows in each seller group.",
+            "ru": "Посчитай исходные строки в каждой группе продавца.",
+            "kk": "Әр сатушы тобындағы бастапқы жолдарды сана."
+          },
+          {
+            "en": "HAVING keeps groups with at least two rows; count the retained groups.",
+            "ru": "HAVING оставляет группы с двумя или более строками; посчитай оставшиеся группы.",
+            "kk": "HAVING кемінде екі жолы бар топтарды қалдырады; қалған топтарды сана."
+          }
+        ]
       }
     },
     {
@@ -10744,7 +10999,24 @@
             "kk": "3+1=4",
             "en": "3+1=4"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "The LEFT JOIN preserves every pupil from the left table.",
+            "ru": "LEFT JOIN сохраняет каждого ученика из левой таблицы.",
+            "kk": "LEFT JOIN сол кестедегі әр оқушыны сақтайды."
+          },
+          {
+            "en": "Count matching result rows separately for each pupil, including repeated matches.",
+            "ru": "Для каждого ученика отдельно посчитай совпавшие строки результатов, включая повторы.",
+            "kk": "Әр оқушыға сәйкес нәтижелер жолдарын қайталануларымен бірге бөлек сана."
+          },
+          {
+            "en": "For a pupil with no match, count one NULL-extended row; sum all contributions.",
+            "ru": "Для ученика без совпадений учти одну строку с NULL справа; сложи вклады.",
+            "kk": "Сәйкестігі жоқ оқушыға оң жағы NULL болатын бір жолды есепте; үлестерді қос."
+          }
+        ]
       }
     },
     {
@@ -10873,7 +11145,24 @@
             "kk": "Жоқ. Доменді, беделін және сұрау мазмұнын тексер.",
             "en": "No. Check the domain, reputation and request."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Distinguish protection of the connection from truthfulness of the website's content.",
+            "ru": "Отличи защиту соединения от достоверности содержимого сайта.",
+            "kk": "Қосылым қорғанысын сайт мазмұнының шынайылығынан ажырат."
+          },
+          {
+            "en": "Consider what certificate validation establishes about the remote endpoint.",
+            "ru": "Подумай, что проверка сертификата подтверждает об удалённой стороне.",
+            "kk": "Сертификатты тексеру қашықтағы тарап туралы нені растайтынын ойла."
+          },
+          {
+            "en": "Choose the property about protected transmission and authenticated server identity, not trust in all content.",
+            "ru": "Выбери свойство защищённой передачи и аутентификации сервера, а не доверие всему содержимому.",
+            "kk": "Бүкіл мазмұнға сенуді емес, қорғалған тасымал мен сервер аутентификациясын сипаттайтын қасиетті таңда."
+          }
+        ]
       }
     },
     {
@@ -11002,7 +11291,24 @@
             "kk": "Жоқ, шектеулі оқу құқығы жеткілікті.",
             "en": "No, restricted read access is sufficient."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "List the database operations the application actually needs.",
+            "ru": "Перечисли операции с базой данных, действительно необходимые приложению.",
+            "kk": "Қолданбаға нақты қажет дерекқор амалдарын тіз."
+          },
+          {
+            "en": "Reading schedules requires no ability to insert, update, or delete data.",
+            "ru": "Чтение расписания не требует вставки, изменения или удаления данных.",
+            "kk": "Кестені оқу деректерді енгізуді, өзгертуді не жоюды талап етпейді."
+          },
+          {
+            "en": "Choose only read access limited to the required data, following least privilege.",
+            "ru": "Выбери только доступ на чтение необходимых данных по принципу наименьших привилегий.",
+            "kk": "Ең аз артықшылық қағидасымен қажетті деректерді тек оқу құқығын таңда."
+          }
+        ]
       }
     },
     {
@@ -11131,7 +11437,24 @@
             "kk": "Жоқ: тест нәтижелері таңдауда қолданылды; жаңа бөлек жинақ керек.",
             "en": "No: test results influenced selection; use a fresh held-out set."
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Ask whether training examples measure performance on genuinely unseen data.",
+            "ru": "Подумай, измеряют ли обучающие примеры качество на действительно новых данных.",
+            "kk": "Оқыту мысалдары шын мәнінде жаңа деректердегі сапаны өлшей ме, ойла."
+          },
+          {
+            "en": "Using the final test results to select a model compromises the independence of that test.",
+            "ru": "Использование финальных тестовых результатов для выбора модели нарушает независимость теста.",
+            "kk": "Модельді таңдау үшін соңғы тест нәтижелерін пайдалану тест тәуелсіздігін бұзады."
+          },
+          {
+            "en": "Choose an evaluation dataset separated before training and not used for model selection.",
+            "ru": "Выбери оценочный набор, выделенный до обучения и не использованный при выборе модели.",
+            "kk": "Оқытуға дейін бөлінген және модель таңдауға қолданылмаған бағалау жиынын таңда."
+          }
+        ]
       }
     },
     {
@@ -11260,7 +11583,24 @@
             "kk": "0/20×100=0%",
             "en": "0/20×100=0%"
           }
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Build a confusion matrix treating rare events as the positive class.",
+            "ru": "Построй матрицу ошибок, считая редкие события положительным классом.",
+            "kk": "Сирек оқиғаларды оң класс деп алып, қателер матрицасын құр."
+          },
+          {
+            "en": "All normal cases are predicted correctly, while every rare event is missed.",
+            "ru": "Все обычные случаи предсказаны верно, а каждое редкое событие пропущено.",
+            "kk": "Барлық қалыпты жағдай дұрыс болжанады, ал әр сирек оқиға өткізіледі."
+          },
+          {
+            "en": "Compare total correct predictions divided by all cases with true rare detections divided by actual rare cases.",
+            "ru": "Сравни долю всех верных прогнозов с долей обнаруженных событий среди фактически редких.",
+            "kk": "Барлық дұрыс болжамдардың үлесін нақты сирек жағдайлар ішіндегі анықталған оқиғалар үлесімен салыстыр."
+          }
+        ]
       }
     }
   ]
