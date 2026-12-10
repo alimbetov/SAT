@@ -292,6 +292,18 @@ class ExtraLessonTest {
         }
         assertFalse(bank.progressiveHint("sm",15,"en",1).orElseThrow().isBlank());
     }
+    @Test void computerScienceProgressiveHintsR74A1(){
+        var bank=new QuestionBank(new ObjectMapper());
+        int[] positions={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20};
+        for(String lang:new String[]{"ru","kk","en"})for(int n:positions){
+            var hints=new java.util.HashSet<String>();
+            for(int depth=1;depth<=3;depth++){
+                String hint=bank.progressiveHint("cs",n,lang,depth).orElseThrow();
+                assertFalse(hint.isBlank(),"cs/"+n+"/"+depth+"/"+lang);
+                assertTrue(hints.add(hint),"duplicate hint cs/"+n+"/"+lang);
+            }
+        }
+    }
     @Test void diagnosticA1ProgressiveHintsAndTransfers(){
         var bank=new QuestionBank(new ObjectMapper());
         var keys=java.util.List.of("watches","drink","play","does","does","an","children","those","an","the");

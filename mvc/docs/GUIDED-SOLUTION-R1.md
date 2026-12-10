@@ -87,3 +87,6 @@ Concurrent commit 1c80546d4e9a6f0d09cf1d663d51c2fafdbc8369 completed Timed Math 
 
 ## Knowledge Academy R7.2C.1 — SAT Math algebra expansion
 Timed closure at 1c80546d reached 44/44. Three original task-specific EXTRA and H1–H3 for R13-SM-011–013. Original question fields and keys unchanged. SAT EXTRA 15/60; global EXTRA 1124. Browser fallback moved to uncovered SAT item 15; JVM assertions updated. Exact-SHA CI and independent review pending.
+
+## Knowledge Academy R7.4A.1 — Computer Science progressive teaching
+Added individual trilingual H1–H3 to CS-001, CS-002, CS-003, CS-004, CS-005, CS-006, CS-007, CS-008, CS-009, CS-010, CS-011, CS-012, CS-013, CS-014, CS-015, CS-016, CS-017, CS-018, CS-019, CS-020. All other original question and EXTRA fields retained. CS individual hints 20/100. JVM existence/nonblank/distinct-depth assertions for every new sequence in three languages. No independent semantic acceptance claimed.
