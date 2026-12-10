@@ -23,3 +23,6 @@ Rebased on concurrent HEAD d002f50; preserve EF 085–088 and append EF 089–10
 
 ## RELEASE-R2E.3 — RW 065–084 accelerated integration
 20 original reading passages and tasks (five per domain), all with EN/RU/KK individual H1–H3, EXTRA, four rationales, mnemonic, recall and transfer. Prior 64 RW records unchanged. Key distribution 21 per letter; no triple or adjacent repeated four-letter block. RW 84/300; English 292/700; global 1241/1649. Exact context check within RW passed. Author candidate only; exact-SHA CI, independent semantic and linguistic review, difficulty calibration and learner retention pending. Draft staged at 1cf125eecfcad587c745579855592b67b8f980ed then integrated with current registry/tests atomically.
+
+## RELEASE-R2E.4A — RW 085–104 evidence and synthesis
+Twenty original author candidates, five per domain, with individual localized H1–H3, EXTRA, four rationales, mnemonic, recall and transfer. Previous 84 records unchanged. RW 104/300; English 312/700; global 1261/1649. Keys balanced at 26 each and screened for triple and adjacent repeated four-key sequences. Exact context screen within RW passed. Draft a19c7135a2e69532af1d8e66c37f31ef278a400e integrated atomically; independent language/semantic review, difficulty calibration, retention and exact-SHA CI pending. Remaining 16 to RW 120.

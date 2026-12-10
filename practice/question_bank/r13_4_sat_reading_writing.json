@@ -10374,6 +10374,2606 @@
           }
         }
       }
+    },
+    {
+      "id": "R13-RW-085",
+      "domain": "Information and Ideas",
+      "skill": "command_of_evidence_textual",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "A study of a fictional island's lizards found that individuals resting on pale rocks were harder for observers to detect than those resting on dark rocks. The lizards' skin color was pale in both settings.",
+      "prompt_en": "Which finding would most directly support the claim that background matching reduces detection?",
+      "options_en": [
+        "Pale rocks were more abundant.",
+        "Lizards rested at noon.",
+        "The island had several plant species.",
+        "Observers detected fewer pale lizards on pale rocks than on dark rocks."
+      ],
+      "key": "D",
+      "answer_en": "Observers detected fewer pale lizards on pale rocks than on dark rocks.",
+      "explanation": {
+        "en": "It directly compares detection while skin color stays constant.",
+        "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
+        "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Evidence must test the specific relationship in a claim.",
+          "ru": "Доказательство должно проверять конкретную связь в тезисе.",
+          "kk": "Дәлел тұжырымдағы нақты байланысты тексеруі тиіс."
+        },
+        "hint": {
+          "en": "Identify the proposed mechanism.",
+          "ru": "Определи предполагаемый механизм.",
+          "kk": "Ұсынылған механизмді анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the proposed mechanism.",
+            "ru": "Определи предполагаемый механизм.",
+            "kk": "Ұсынылған механизмді анықта."
+          },
+          {
+            "en": "Which variable is held constant?",
+            "ru": "Какая переменная неизменна?",
+            "kk": "Қай айнымалы тұрақты?"
+          },
+          {
+            "en": "Compare detection across different backgrounds.",
+            "ru": "Сравни обнаружение на разных фонах.",
+            "kk": "Әртүрлі фонда байқалуын салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the proposed mechanism.",
+            "ru": "Определи предполагаемый механизм.",
+            "kk": "Ұсынылған механизмді анықта."
+          },
+          {
+            "en": "Which variable is held constant?",
+            "ru": "Какая переменная неизменна?",
+            "kk": "Қай айнымалы тұрақты?"
+          },
+          {
+            "en": "It directly compares detection while skin color stays constant.",
+            "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
+            "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+          }
+        ],
+        "check": {
+          "en": "It directly compares detection while skin color stays constant.",
+          "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
+          "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+        },
+        "trap": {
+          "en": "Rock abundance does not measure detection.",
+          "ru": "Число камней не измеряет обнаружение.",
+          "kk": "Тас саны байқалуды өлшемейді."
+        },
+        "alternative": {
+          "en": "Make a two-column comparison with skin color fixed.",
+          "ru": "Составь сравнение при фиксированном цвете кожи.",
+          "kk": "Тері түсі тұрақты екі бағанды салыстыру жаса."
+        },
+        "mnemonic": {
+          "en": "Same subject, different condition, measured outcome.",
+          "ru": "Тот же объект, разные условия, измеренный результат.",
+          "kk": "Бір нысан, әртүрлі жағдай, өлшенген нәтиже."
+        },
+        "recall_prompt": {
+          "en": "Design a comparison testing whether matching color hides an object.",
+          "ru": "Придумай сравнение для проверки маскировки цветом.",
+          "kk": "Түс сәйкестігі нысанды жасыра ма, салыстыру ойлап тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A: identical gray tokens are harder to find on gray paper than white paper. B: gray paper costs less. Which supports camouflage?",
+            "ru": "Выполни задание: A: identical gray tokens are harder to find on gray paper than white paper. B: gray paper costs less. Which supports camouflage?",
+            "kk": "Тапсырманы орында: A: identical gray tokens are harder to find on gray paper than white paper. B: gray paper costs less. Which supports camouflage?"
+          },
+          "answer": "A",
+          "solution": {
+            "en": "A measures detection across backgrounds.",
+            "ru": "A измеряет обнаружение на разных фонах.",
+            "kk": "A әртүрлі фонда байқалуды өлшейді."
+          }
+        },
+        "option_rationales": {
+          "Observers detected fewer pale lizards on pale rocks than on dark rocks.": {
+            "en": "It directly compares detection while skin color stays constant.",
+            "ru": "Напрямую сравнивает обнаружение при неизменном цвете кожи.",
+            "kk": "Тері түсі тұрақты кезде байқалуды тікелей салыстырады."
+          },
+          "Pale rocks were more abundant.": {
+            "en": "Rock abundance does not measure detection.",
+            "ru": "Число камней не измеряет обнаружение.",
+            "kk": "Тас саны байқалуды өлшемейді."
+          },
+          "Lizards rested at noon.": {
+            "en": "Resting time does not compare backgrounds.",
+            "ru": "Время отдыха не сравнивает фон.",
+            "kk": "Демалыс уақыты фонды салыстырмайды."
+          },
+          "The island had several plant species.": {
+            "en": "Plant diversity is unrelated to the measured relationship.",
+            "ru": "Разнообразие растений не связано с измеряемой связью.",
+            "kk": "Өсімдік алуандығы өлшенетін байланысқа қатыссыз."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-086",
+      "domain": "Information and Ideas",
+      "skill": "inferences",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "A composer normally writes melodies before lyrics. For one commission, however, she received a completed poem and built the music around its rhythm. She later described the experience as a useful challenge.",
+      "prompt_en": "Which inference is best supported?",
+      "options_en": [
+        "She no longer writes melodies first.",
+        "The commission required a departure from her usual working process.",
+        "She disliked the poem.",
+        "She wrote the poem herself."
+      ],
+      "key": "B",
+      "answer_en": "The commission required a departure from her usual working process.",
+      "explanation": {
+        "en": "The poem preceded the melody, reversing the usual order.",
+        "ru": "Стихотворение предшествовало мелодии, меняя обычный порядок.",
+        "kk": "Өлең әуеннен бұрын болды, әдеттегі ретті өзгертті."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Inference connects stated facts without inventing motives.",
+          "ru": "Вывод связывает факты без выдумывания мотивов.",
+          "kk": "Қорытынды себеп ойлап таппай фактілерді байланыстырады."
+        },
+        "hint": {
+          "en": "Compare the normal process with this commission.",
+          "ru": "Сравни обычный процесс с этим заказом.",
+          "kk": "Әдеттегі үдерісті осы тапсырыспен салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the normal process with this commission.",
+            "ru": "Сравни обычный процесс с этим заказом.",
+            "kk": "Әдеттегі үдерісті осы тапсырыспен салыстыр."
+          },
+          {
+            "en": "Find what was completed first.",
+            "ru": "Найди, что было готово первым.",
+            "kk": "Алдымен не дайын болғанын тап."
+          },
+          {
+            "en": "Avoid claims about future habits or emotions not stated.",
+            "ru": "Избегай выводов о будущих привычках и неуказанных эмоциях.",
+            "kk": "Айтылмаған болашақ әдет пен сезім туралы қорытынды жасама."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Compare the normal process with this commission.",
+            "ru": "Сравни обычный процесс с этим заказом.",
+            "kk": "Әдеттегі үдерісті осы тапсырыспен салыстыр."
+          },
+          {
+            "en": "Find what was completed first.",
+            "ru": "Найди, что было готово первым.",
+            "kk": "Алдымен не дайын болғанын тап."
+          },
+          {
+            "en": "The poem preceded the melody, reversing the usual order.",
+            "ru": "Стихотворение предшествовало мелодии, меняя обычный порядок.",
+            "kk": "Өлең әуеннен бұрын болды, әдеттегі ретті өзгертті."
+          }
+        ],
+        "check": {
+          "en": "The poem preceded the melody, reversing the usual order.",
+          "ru": "Стихотворение предшествовало мелодии, меняя обычный порядок.",
+          "kk": "Өлең әуеннен бұрын болды, әдеттегі ретті өзгертті."
+        },
+        "trap": {
+          "en": "No permanent change is stated.",
+          "ru": "Постоянное изменение не указано.",
+          "kk": "Тұрақты өзгеріс айтылмаған."
+        },
+        "alternative": {
+          "en": "Draw the usual and new sequences.",
+          "ru": "Нарисуй обычную и новую последовательности.",
+          "kk": "Әдеттегі және жаңа ретті сыз."
+        },
+        "mnemonic": {
+          "en": "One exception is not a permanent rule.",
+          "ru": "Одно исключение — не постоянное правило.",
+          "kk": "Бір ерекшелік тұрақты ереже емес."
+        },
+        "recall_prompt": {
+          "en": "Explain why a single commission cannot establish a new permanent habit.",
+          "ru": "Объясни, почему один заказ не доказывает новую привычку.",
+          "kk": "Бір тапсырыс жаңа тұрақты әдетті неге дәлелдемейтінін түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A painter usually sketches first but tried painting directly once. A: tried a different process. B: abandoned sketching forever.",
+            "ru": "Выполни задание: A painter usually sketches first but tried painting directly once. A: tried a different process. B: abandoned sketching forever.",
+            "kk": "Тапсырманы орында: A painter usually sketches first but tried painting directly once. A: tried a different process. B: abandoned sketching forever."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "Only one change of process is described.",
+            "ru": "Описано только одно изменение процесса.",
+            "kk": "Үдерістің бір өзгерісі ғана сипатталған."
+          }
+        },
+        "option_rationales": {
+          "The commission required a departure from her usual working process.": {
+            "en": "The poem preceded the melody, reversing the usual order.",
+            "ru": "Стихотворение предшествовало мелодии, меняя обычный порядок.",
+            "kk": "Өлең әуеннен бұрын болды, әдеттегі ретті өзгертті."
+          },
+          "She no longer writes melodies first.": {
+            "en": "No permanent change is stated.",
+            "ru": "Постоянное изменение не указано.",
+            "kk": "Тұрақты өзгеріс айтылмаған."
+          },
+          "She disliked the poem.": {
+            "en": "A useful challenge does not imply dislike.",
+            "ru": "Полезная трудность не означает неприязнь.",
+            "kk": "Пайдалы қиындық ұнатпауды білдірмейді."
+          },
+          "She wrote the poem herself.": {
+            "en": "She received the completed poem.",
+            "ru": "Она получила готовое стихотворение.",
+            "kk": "Ол дайын өлеңді алды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-087",
+      "domain": "Information and Ideas",
+      "skill": "command_of_evidence_quantitative",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "A mock transit survey recorded trips by bicycle: April, 120; May, 150; June, 180. Total trips were 600 in April, 750 in May, and 900 in June. A student claims that bicycle use increased as a share of all trips.",
+      "prompt_en": "Which choice best evaluates the claim?",
+      "options_en": [
+        "The share rose because bicycle counts increased.",
+        "The share stayed at 20% in each month, so the claim is not supported.",
+        "The share fell to 10% in June.",
+        "The share was highest in May."
+      ],
+      "key": "B",
+      "answer_en": "The share stayed at 20% in each month, so the claim is not supported.",
+      "explanation": {
+        "en": "120/600=150/750=180/900=0.20.",
+        "ru": "120/600=150/750=180/900=0,20.",
+        "kk": "120/600=150/750=180/900=0,20."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A proportion requires a numerator and its corresponding denominator.",
+          "ru": "Доля требует числителя и соответствующего знаменателя.",
+          "kk": "Үлес алым мен сәйкес бөлімді қажет етеді."
+        },
+        "hint": {
+          "en": "Identify the bicycle count and total for each month.",
+          "ru": "Найди число велопоездок и общее число по месяцам.",
+          "kk": "Әр айдағы велосипед және жалпы сапар санын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the bicycle count and total for each month.",
+            "ru": "Найди число велопоездок и общее число по месяцам.",
+            "kk": "Әр айдағы велосипед және жалпы сапар санын тап."
+          },
+          {
+            "en": "Divide each bicycle count by its own total.",
+            "ru": "Раздели каждое число велопоездок на свой итог.",
+            "kk": "Әр велосипед санын өз жалпы санына бөл."
+          },
+          {
+            "en": "Compare ratios, not absolute counts.",
+            "ru": "Сравни доли, а не абсолютные числа.",
+            "kk": "Абсолют санды емес, үлестерді салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the bicycle count and total for each month.",
+            "ru": "Найди число велопоездок и общее число по месяцам.",
+            "kk": "Әр айдағы велосипед және жалпы сапар санын тап."
+          },
+          {
+            "en": "Divide each bicycle count by its own total.",
+            "ru": "Раздели каждое число велопоездок на свой итог.",
+            "kk": "Әр велосипед санын өз жалпы санына бөл."
+          },
+          {
+            "en": "120/600=150/750=180/900=0.20.",
+            "ru": "120/600=150/750=180/900=0,20.",
+            "kk": "120/600=150/750=180/900=0,20."
+          }
+        ],
+        "check": {
+          "en": "120/600=150/750=180/900=0.20.",
+          "ru": "120/600=150/750=180/900=0,20.",
+          "kk": "120/600=150/750=180/900=0,20."
+        },
+        "trap": {
+          "en": "The total grew proportionally too.",
+          "ru": "Общее число тоже росло пропорционально.",
+          "kk": "Жалпы сан да пропорционалды өсті."
+        },
+        "alternative": {
+          "en": "Reduce each fraction to 1/5.",
+          "ru": "Сократи каждую дробь до 1/5.",
+          "kk": "Әр бөлшекті 1/5-ке қысқарт."
+        },
+        "mnemonic": {
+          "en": "Counts can rise while shares stay fixed.",
+          "ru": "Числа могут расти при неизменной доле.",
+          "kk": "Сандар өссе де үлес тұрақты болуы мүмкін."
+        },
+        "recall_prompt": {
+          "en": "Invent two different totals with equal 25% shares.",
+          "ru": "Придумай два разных итога с одинаковой долей 25%.",
+          "kk": "25% үлесі бірдей екі түрлі жалпы сан ойла."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "20 of 80 trips versus 30 of 120. Enter the share as a percentage number without % for either period.",
+            "ru": "Выполни задание: 20 of 80 trips versus 30 of 120. Enter the share as a percentage number without % for either period.",
+            "kk": "Тапсырманы орында: 20 of 80 trips versus 30 of 120. Enter the share as a percentage number without % for either period."
+          },
+          "answer": "25",
+          "solution": {
+            "en": "20/80=30/120=0.25.",
+            "ru": "20/80=30/120=0,25.",
+            "kk": "20/80=30/120=0,25."
+          }
+        },
+        "option_rationales": {
+          "The share stayed at 20% in each month, so the claim is not supported.": {
+            "en": "120/600=150/750=180/900=0.20.",
+            "ru": "120/600=150/750=180/900=0,20.",
+            "kk": "120/600=150/750=180/900=0,20."
+          },
+          "The share rose because bicycle counts increased.": {
+            "en": "The total grew proportionally too.",
+            "ru": "Общее число тоже росло пропорционально.",
+            "kk": "Жалпы сан да пропорционалды өсті."
+          },
+          "The share fell to 10% in June.": {
+            "en": "180/900 is 20%, not 10%.",
+            "ru": "180/900 — 20%, а не 10%.",
+            "kk": "180/900 — 10% емес, 20%."
+          },
+          "The share was highest in May.": {
+            "en": "All three shares are equal.",
+            "ru": "Все три доли равны.",
+            "kk": "Үш үлес те тең."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-088",
+      "domain": "Information and Ideas",
+      "skill": "central_ideas",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "An architect initially designed a school courtyard for outdoor lessons. Teachers later found that the sheltered corners also supported quiet reading and small-group discussion. Rather than assigning every corner a single purpose, the architect kept the space adaptable.",
+      "prompt_en": "Which choice best states the main idea?",
+      "options_en": [
+        "The architect prohibited quiet reading.",
+        "The teachers rejected outdoor instruction.",
+        "Every corner was assigned a permanent function.",
+        "The courtyard's flexible design accommodated uses beyond its original purpose."
+      ],
+      "key": "D",
+      "answer_en": "The courtyard's flexible design accommodated uses beyond its original purpose.",
+      "explanation": {
+        "en": "Adaptability supports the original and additional activities.",
+        "ru": "Гибкость поддерживает исходные и новые занятия.",
+        "kk": "Икемділік бастапқы және қосымша әрекеттерді қолдайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The main idea captures the relationship between purpose and development.",
+          "ru": "Главная мысль отражает связь цели и развития.",
+          "kk": "Негізгі ой мақсат пен дамудың байланысын көрсетеді."
+        },
+        "hint": {
+          "en": "Identify the first design purpose.",
+          "ru": "Найди первоначальную цель проекта.",
+          "kk": "Бастапқы жобалық мақсатты тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the first design purpose.",
+            "ru": "Найди первоначальную цель проекта.",
+            "kk": "Бастапқы жобалық мақсатты тап."
+          },
+          {
+            "en": "Notice additional uses reported by teachers.",
+            "ru": "Заметь дополнительные способы использования.",
+            "kk": "Мұғалімдер айтқан қосымша қолданыстарды байқа."
+          },
+          {
+            "en": "Connect those uses to the final design decision.",
+            "ru": "Свяжи их с итоговым решением.",
+            "kk": "Оларды соңғы жобалық шешіммен байланыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the first design purpose.",
+            "ru": "Найди первоначальную цель проекта.",
+            "kk": "Бастапқы жобалық мақсатты тап."
+          },
+          {
+            "en": "Notice additional uses reported by teachers.",
+            "ru": "Заметь дополнительные способы использования.",
+            "kk": "Мұғалімдер айтқан қосымша қолданыстарды байқа."
+          },
+          {
+            "en": "Adaptability supports the original and additional activities.",
+            "ru": "Гибкость поддерживает исходные и новые занятия.",
+            "kk": "Икемділік бастапқы және қосымша әрекеттерді қолдайды."
+          }
+        ],
+        "check": {
+          "en": "Adaptability supports the original and additional activities.",
+          "ru": "Гибкость поддерживает исходные и новые занятия.",
+          "kk": "Икемділік бастапқы және қосымша әрекеттерді қолдайды."
+        },
+        "trap": {
+          "en": "Reading was a supported use.",
+          "ru": "Чтение было одним из способов использования.",
+          "kk": "Оқу қолдау тапқан қолданыс болды."
+        },
+        "alternative": {
+          "en": "Summarize the design choice as a response to observations.",
+          "ru": "Обобщи проектное решение как ответ на наблюдения.",
+          "kk": "Жобалық шешімді бақылауға жауап ретінде қорытындыла."
+        },
+        "mnemonic": {
+          "en": "Purpose + discovery + response.",
+          "ru": "Цель + открытие + реакция.",
+          "kk": "Мақсат + жаңалық + жауап."
+        },
+        "recall_prompt": {
+          "en": "Explain why listing reading alone misses the main point.",
+          "ru": "Объясни, почему одно чтение не передаёт главную мысль.",
+          "kk": "Тек оқуды атау негізгі ойды неге бермейтінін түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A hall built for concerts also hosts debates and remains flexible. A: accommodates multiple activities. B: stopped hosting concerts.",
+            "ru": "Выполни задание: A hall built for concerts also hosts debates and remains flexible. A: accommodates multiple activities. B: stopped hosting concerts.",
+            "kk": "Тапсырманы орында: A hall built for concerts also hosts debates and remains flexible. A: accommodates multiple activities. B: stopped hosting concerts."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "The additional use does not replace the original.",
+            "ru": "Дополнительная функция не заменяет исходную.",
+            "kk": "Қосымша қызмет бастапқыны алмастырмайды."
+          }
+        },
+        "option_rationales": {
+          "The courtyard's flexible design accommodated uses beyond its original purpose.": {
+            "en": "Adaptability supports the original and additional activities.",
+            "ru": "Гибкость поддерживает исходные и новые занятия.",
+            "kk": "Икемділік бастапқы және қосымша әрекеттерді қолдайды."
+          },
+          "The architect prohibited quiet reading.": {
+            "en": "Reading was a supported use.",
+            "ru": "Чтение было одним из способов использования.",
+            "kk": "Оқу қолдау тапқан қолданыс болды."
+          },
+          "The teachers rejected outdoor instruction.": {
+            "en": "No rejection is stated.",
+            "ru": "Отказ не указан.",
+            "kk": "Бас тарту айтылмаған."
+          },
+          "Every corner was assigned a permanent function.": {
+            "en": "The architect avoided fixed purposes.",
+            "ru": "Архитектор избегал фиксированных функций.",
+            "kk": "Сәулетші тұрақты қызметтерден аулақ болды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-089",
+      "domain": "Information and Ideas",
+      "skill": "inferences",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "In a classroom trial, two groups practiced the same vocabulary for the same total time. One studied in a single session; the other studied in three short sessions on different days. A week later, the second group recalled more words on average.",
+      "prompt_en": "Which conclusion is most directly supported?",
+      "options_en": [
+        "Every student in the second group recalled every word.",
+        "Distributed practice was associated with better average delayed recall in this trial.",
+        "The second group studied for more total time.",
+        "Distributed practice always guarantees perfect recall."
+      ],
+      "key": "B",
+      "answer_en": "Distributed practice was associated with better average delayed recall in this trial.",
+      "explanation": {
+        "en": "The statement matches the measured outcome and trial scope.",
+        "ru": "Утверждение соответствует измерению и масштабу опыта.",
+        "kk": "Тұжырым өлшем мен тәжірибе ауқымына сай."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Group averages do not establish individual outcomes or universal guarantees.",
+          "ru": "Групповые средние не доказывают индивидуальные результаты или универсальные гарантии.",
+          "kk": "Топтық орта жеке нәтиже мен әмбебап кепілдікті дәлелдемейді."
+        },
+        "hint": {
+          "en": "Identify what was equal between groups.",
+          "ru": "Найди одинаковое условие групп.",
+          "kk": "Топтардың бірдей шартын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify what was equal between groups.",
+            "ru": "Найди одинаковое условие групп.",
+            "kk": "Топтардың бірдей шартын тап."
+          },
+          {
+            "en": "What differed in the study schedule?",
+            "ru": "Что различалось в расписании?",
+            "kk": "Оқу кестесінде не өзгеше?"
+          },
+          {
+            "en": "Limit the conclusion to average delayed recall in this trial.",
+            "ru": "Ограничь вывод средним отсроченным воспроизведением в этом опыте.",
+            "kk": "Қорытындыны осы тәжірибедегі орташа кешіктірілген еске түсірумен шекте."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify what was equal between groups.",
+            "ru": "Найди одинаковое условие групп.",
+            "kk": "Топтардың бірдей шартын тап."
+          },
+          {
+            "en": "What differed in the study schedule?",
+            "ru": "Что различалось в расписании?",
+            "kk": "Оқу кестесінде не өзгеше?"
+          },
+          {
+            "en": "The statement matches the measured outcome and trial scope.",
+            "ru": "Утверждение соответствует измерению и масштабу опыта.",
+            "kk": "Тұжырым өлшем мен тәжірибе ауқымына сай."
+          }
+        ],
+        "check": {
+          "en": "The statement matches the measured outcome and trial scope.",
+          "ru": "Утверждение соответствует измерению и масштабу опыта.",
+          "kk": "Тұжырым өлшем мен тәжірибе ауқымына сай."
+        },
+        "trap": {
+          "en": "An average does not describe every learner.",
+          "ru": "Среднее не описывает каждого ученика.",
+          "kk": "Орта әр оқушыны сипаттамайды."
+        },
+        "alternative": {
+          "en": "Separate schedule, measurement and population in a table.",
+          "ru": "Раздели расписание, измерение и совокупность в таблице.",
+          "kk": "Кестеде кесте уақытын, өлшемді және жиынтықты бөлек көрсет."
+        },
+        "mnemonic": {
+          "en": "Average is not everyone; one trial is not always.",
+          "ru": "Среднее — не каждый; один опыт — не всегда.",
+          "kk": "Орта әркім емес; бір тәжірибе әрқашан емес."
+        },
+        "recall_prompt": {
+          "en": "Suggest an unseen delayed test for a new group.",
+          "ru": "Предложи новый отсроченный тест для другой группы.",
+          "kk": "Жаңа топқа бұрын көрмеген кешіктірілген тест ұсын."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Group B averaged 82 and group A 76. A: B had higher mean. B: every B student beat every A student.",
+            "ru": "Выполни задание: Group B averaged 82 and group A 76. A: B had higher mean. B: every B student beat every A student.",
+            "kk": "Тапсырманы орында: Group B averaged 82 and group A 76. A: B had higher mean. B: every B student beat every A student."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "Means establish only a group-level comparison.",
+            "ru": "Средние устанавливают только сравнение групп.",
+            "kk": "Орта тек топтық салыстыруды береді."
+          }
+        },
+        "option_rationales": {
+          "Distributed practice was associated with better average delayed recall in this trial.": {
+            "en": "The statement matches the measured outcome and trial scope.",
+            "ru": "Утверждение соответствует измерению и масштабу опыта.",
+            "kk": "Тұжырым өлшем мен тәжірибе ауқымына сай."
+          },
+          "Every student in the second group recalled every word.": {
+            "en": "An average does not describe every learner.",
+            "ru": "Среднее не описывает каждого ученика.",
+            "kk": "Орта әр оқушыны сипаттамайды."
+          },
+          "The second group studied for more total time.": {
+            "en": "Total time was explicitly equal.",
+            "ru": "Общее время явно одинаково.",
+            "kk": "Жалпы уақыт бірдей деп берілген."
+          },
+          "Distributed practice always guarantees perfect recall.": {
+            "en": "One trial cannot establish a guarantee.",
+            "ru": "Один опыт не устанавливает гарантию.",
+            "kk": "Бір тәжірибе кепілдік бермейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-090",
+      "domain": "Craft and Structure",
+      "skill": "words_in_context",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "To avoid unnecessary material use, the workshop adopted a ___ approach, cutting each component from scraps whenever possible.",
+      "prompt_en": "Which choice completes the text with the most logical and precise word?",
+      "options_en": [
+        "extravagant",
+        "frugal",
+        "random",
+        "temporary"
+      ],
+      "key": "B",
+      "answer_en": "frugal",
+      "explanation": {
+        "en": "Frugal means economical in resource use.",
+        "ru": "Frugal означает экономный.",
+        "kk": "Frugal үнемшіл дегенді білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A purpose clause provides a clue to contextual vocabulary.",
+          "ru": "Оборот цели даёт подсказку к значению слова.",
+          "kk": "Мақсат тіркесі сөз мағынасына белгі береді."
+        },
+        "hint": {
+          "en": "Find the purpose of the approach.",
+          "ru": "Найди цель подхода.",
+          "kk": "Тәсілдің мақсатын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the purpose of the approach.",
+            "ru": "Найди цель подхода.",
+            "kk": "Тәсілдің мақсатын тап."
+          },
+          {
+            "en": "What does using scraps save?",
+            "ru": "Что экономит использование обрезков?",
+            "kk": "Қалдықты қолдану нені үнемдейді?"
+          },
+          {
+            "en": "Choose a word describing careful resource use.",
+            "ru": "Выбери слово о бережном использовании ресурсов.",
+            "kk": "Ресурсты үнемдеп қолдануды білдіретін сөзді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the purpose of the approach.",
+            "ru": "Найди цель подхода.",
+            "kk": "Тәсілдің мақсатын тап."
+          },
+          {
+            "en": "What does using scraps save?",
+            "ru": "Что экономит использование обрезков?",
+            "kk": "Қалдықты қолдану нені үнемдейді?"
+          },
+          {
+            "en": "Frugal means economical in resource use.",
+            "ru": "Frugal означает экономный.",
+            "kk": "Frugal үнемшіл дегенді білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Frugal means economical in resource use.",
+          "ru": "Frugal означает экономный.",
+          "kk": "Frugal үнемшіл дегенді білдіреді."
+        },
+        "trap": {
+          "en": "Extravagant suggests excessive use.",
+          "ru": "Extravagant предполагает чрезмерное использование.",
+          "kk": "Extravagant шамадан тыс қолдануды білдіреді."
+        },
+        "alternative": {
+          "en": "Paraphrase the approach as careful spending of materials.",
+          "ru": "Перефразируй подход как бережный расход материалов.",
+          "kk": "Тәсілді материалды үнемдеп жұмсау деп басқаша айт."
+        },
+        "mnemonic": {
+          "en": "Purpose clue: avoid waste → economical.",
+          "ru": "Цель: избежать отходов → экономный.",
+          "kk": "Мақсат: ысыраптан аулақ → үнемшіл."
+        },
+        "recall_prompt": {
+          "en": "Contrast frugal and extravagant in two sentences.",
+          "ru": "Сравни frugal и extravagant в двух предложениях.",
+          "kk": "Frugal және extravagant сөздерін екі сөйлемде салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A household avoids unnecessary expenses. Its habits are ___. (frugal/extravagant)",
+            "ru": "Выполни задание: A household avoids unnecessary expenses. Its habits are ___. (frugal/extravagant)",
+            "kk": "Тапсырманы орында: A household avoids unnecessary expenses. Its habits are ___. (frugal/extravagant)"
+          },
+          "answer": "frugal",
+          "solution": {
+            "en": "Avoiding waste indicates economy.",
+            "ru": "Избегание лишних расходов означает экономность.",
+            "kk": "Артық шығыннан аулақ болу үнемшілдікті білдіреді."
+          }
+        },
+        "option_rationales": {
+          "frugal": {
+            "en": "Frugal means economical in resource use.",
+            "ru": "Frugal означает экономный.",
+            "kk": "Frugal үнемшіл дегенді білдіреді."
+          },
+          "extravagant": {
+            "en": "Extravagant suggests excessive use.",
+            "ru": "Extravagant предполагает чрезмерное использование.",
+            "kk": "Extravagant шамадан тыс қолдануды білдіреді."
+          },
+          "random": {
+            "en": "Random does not convey conservation.",
+            "ru": "Random не выражает экономию.",
+            "kk": "Random үнемдеуді білдірмейді."
+          },
+          "temporary": {
+            "en": "Temporary concerns duration, not resource use.",
+            "ru": "Temporary относится к длительности, а не экономии.",
+            "kk": "Temporary үнемге емес, уақыт ұзақтығына қатысты."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-091",
+      "domain": "Craft and Structure",
+      "skill": "words_in_context",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The researcher did not intend to replace the existing theory. Instead, she sought to ___ it by accounting for several observations that the earlier version could not explain.",
+      "prompt_en": "Which choice completes the text with the most logical and precise word?",
+      "options_en": [
+        "discard",
+        "conceal",
+        "imitate",
+        "refine"
+      ],
+      "key": "D",
+      "answer_en": "refine",
+      "explanation": {
+        "en": "Refine means improve or make more precise.",
+        "ru": "Refine означает совершенствовать или уточнять.",
+        "kk": "Refine жетілдіру не нақтылау дегенді білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A contrast can distinguish revision from rejection.",
+          "ru": "Контраст отличает уточнение от отказа.",
+          "kk": "Қарсылық нақтылау мен бас тартуды ажыратады."
+        },
+        "hint": {
+          "en": "Notice did not intend to replace.",
+          "ru": "Заметь did not intend to replace.",
+          "kk": "Did not intend to replace тіркесін байқа."
+        },
+        "progressive_hints": [
+          {
+            "en": "Notice did not intend to replace.",
+            "ru": "Заметь did not intend to replace.",
+            "kk": "Did not intend to replace тіркесін байқа."
+          },
+          {
+            "en": "Find the purpose of adding observations.",
+            "ru": "Найди цель учёта наблюдений.",
+            "kk": "Бақылауларды есепке алу мақсатын тап."
+          },
+          {
+            "en": "Choose a word meaning improve precision without abandoning the theory.",
+            "ru": "Выбери слово об уточнении без отказа от теории.",
+            "kk": "Теориядан бас тартпай нақтылауды білдіретін сөзді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Notice did not intend to replace.",
+            "ru": "Заметь did not intend to replace.",
+            "kk": "Did not intend to replace тіркесін байқа."
+          },
+          {
+            "en": "Find the purpose of adding observations.",
+            "ru": "Найди цель учёта наблюдений.",
+            "kk": "Бақылауларды есепке алу мақсатын тап."
+          },
+          {
+            "en": "Refine means improve or make more precise.",
+            "ru": "Refine означает совершенствовать или уточнять.",
+            "kk": "Refine жетілдіру не нақтылау дегенді білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Refine means improve or make more precise.",
+          "ru": "Refine означает совершенствовать или уточнять.",
+          "kk": "Refine жетілдіру не нақтылау дегенді білдіреді."
+        },
+        "trap": {
+          "en": "Discard means reject entirely.",
+          "ru": "Discard означает полностью отбросить.",
+          "kk": "Discard толық алып тастау дегенді білдіреді."
+        },
+        "alternative": {
+          "en": "Replace the blank with make more precise.",
+          "ru": "Подставь make more precise.",
+          "kk": "Make more precise тіркесін қой."
+        },
+        "mnemonic": {
+          "en": "Refine = keep the core, improve the detail.",
+          "ru": "Refine = сохранить основу, улучшить детали.",
+          "kk": "Refine = негізді сақтап, детальді жақсарту."
+        },
+        "recall_prompt": {
+          "en": "Give an example of refining a plan rather than discarding it.",
+          "ru": "Приведи пример уточнения плана вместо отказа от него.",
+          "kk": "Жоспардан бас тартпай нақтылау мысалын келтір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The team kept its design but improved its details. It chose to ___ the design. (refine/discard)",
+            "ru": "Выполни задание: The team kept its design but improved its details. It chose to ___ the design. (refine/discard)",
+            "kk": "Тапсырманы орында: The team kept its design but improved its details. It chose to ___ the design. (refine/discard)"
+          },
+          "answer": "refine",
+          "solution": {
+            "en": "The core design was retained and improved.",
+            "ru": "Основа проекта сохранена и улучшена.",
+            "kk": "Жоба негізі сақталып, жақсарды."
+          }
+        },
+        "option_rationales": {
+          "refine": {
+            "en": "Refine means improve or make more precise.",
+            "ru": "Refine означает совершенствовать или уточнять.",
+            "kk": "Refine жетілдіру не нақтылау дегенді білдіреді."
+          },
+          "discard": {
+            "en": "Discard means reject entirely.",
+            "ru": "Discard означает полностью отбросить.",
+            "kk": "Discard толық алып тастау дегенді білдіреді."
+          },
+          "conceal": {
+            "en": "Conceal means hide.",
+            "ru": "Conceal означает скрывать.",
+            "kk": "Conceal жасыру деген сөз."
+          },
+          "imitate": {
+            "en": "Imitate means copy, not improve.",
+            "ru": "Imitate означает подражать, а не улучшать.",
+            "kk": "Imitate жақсарту емес, еліктеу."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-092",
+      "domain": "Craft and Structure",
+      "skill": "text_structure_purpose",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Some readers assume that a short story must present events in chronological order. Consider a story that opens with its ending and then gradually reveals earlier events. Such an arrangement can create suspense by making readers ask how the ending came about.",
+      "prompt_en": "What is the function of the second sentence?",
+      "options_en": [
+        "It defines the term reader.",
+        "It introduces a counterexample to the assumption in the first sentence.",
+        "It proves that chronological stories cannot create suspense.",
+        "It concludes that endings should be omitted."
+      ],
+      "key": "B",
+      "answer_en": "It introduces a counterexample to the assumption in the first sentence.",
+      "explanation": {
+        "en": "A story beginning with its ending contradicts mandatory chronology.",
+        "ru": "Начало с финала опровергает обязательную хронологию.",
+        "kk": "Соңынан бастау міндетті хронологияға қайшы."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A counterexample challenges a universal assumption by showing an exception.",
+          "ru": "Контрпример оспаривает универсальное предположение, показывая исключение.",
+          "kk": "Қарсы мысал ерекшелікті көрсету арқылы әмбебап болжамға қарсы шығады."
+        },
+        "hint": {
+          "en": "Identify the assumption in sentence one.",
+          "ru": "Найди предположение первого предложения.",
+          "kk": "Бірінші сөйлемдегі болжамды тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the assumption in sentence one.",
+            "ru": "Найди предположение первого предложения.",
+            "kk": "Бірінші сөйлемдегі болжамды тап."
+          },
+          {
+            "en": "Does the example follow that order?",
+            "ru": "Следует ли пример этому порядку?",
+            "kk": "Мысал сол ретке сай ма?"
+          },
+          {
+            "en": "Link the example to the claim it challenges.",
+            "ru": "Свяжи пример с оспариваемым утверждением.",
+            "kk": "Мысалды оған қарсы тұжырыммен байланыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the assumption in sentence one.",
+            "ru": "Найди предположение первого предложения.",
+            "kk": "Бірінші сөйлемдегі болжамды тап."
+          },
+          {
+            "en": "Does the example follow that order?",
+            "ru": "Следует ли пример этому порядку?",
+            "kk": "Мысал сол ретке сай ма?"
+          },
+          {
+            "en": "A story beginning with its ending contradicts mandatory chronology.",
+            "ru": "Начало с финала опровергает обязательную хронологию.",
+            "kk": "Соңынан бастау міндетті хронологияға қайшы."
+          }
+        ],
+        "check": {
+          "en": "A story beginning with its ending contradicts mandatory chronology.",
+          "ru": "Начало с финала опровергает обязательную хронологию.",
+          "kk": "Соңынан бастау міндетті хронологияға қайшы."
+        },
+        "trap": {
+          "en": "No definition of reader appears.",
+          "ru": "Определения читателя нет.",
+          "kk": "Оқырман анықтамасы жоқ."
+        },
+        "alternative": {
+          "en": "Label the three sentences assumption, counterexample, explanation.",
+          "ru": "Пометь три предложения: предположение, контрпример, объяснение.",
+          "kk": "Үш сөйлемді белгіле: болжам, қарсы мысал, түсіндірме."
+        },
+        "mnemonic": {
+          "en": "Universal claim + one exception → counterexample.",
+          "ru": "Универсальный тезис + исключение → контрпример.",
+          "kk": "Әмбебап тұжырым + ерекшелік → қарсы мысал."
+        },
+        "recall_prompt": {
+          "en": "Create a counterexample to the claim that all useful tools are expensive.",
+          "ru": "Придумай контрпример к тезису, что все полезные инструменты дороги.",
+          "kk": "Барлық пайдалы құрал қымбат дегенге қарсы мысал ойла."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Claim: all birds fly. Example: penguins do not fly. A: counterexample. B: definition.",
+            "ru": "Выполни задание: Claim: all birds fly. Example: penguins do not fly. A: counterexample. B: definition.",
+            "kk": "Тапсырманы орында: Claim: all birds fly. Example: penguins do not fly. A: counterexample. B: definition."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "One exception challenges the universal claim.",
+            "ru": "Одно исключение оспаривает общий тезис.",
+            "kk": "Бір ерекшелік жалпы тұжырымға қарсы."
+          }
+        },
+        "option_rationales": {
+          "It introduces a counterexample to the assumption in the first sentence.": {
+            "en": "A story beginning with its ending contradicts mandatory chronology.",
+            "ru": "Начало с финала опровергает обязательную хронологию.",
+            "kk": "Соңынан бастау міндетті хронологияға қайшы."
+          },
+          "It defines the term reader.": {
+            "en": "No definition of reader appears.",
+            "ru": "Определения читателя нет.",
+            "kk": "Оқырман анықтамасы жоқ."
+          },
+          "It proves that chronological stories cannot create suspense.": {
+            "en": "The text does not rule out suspense in chronological stories.",
+            "ru": "Текст не исключает напряжение в хронологических рассказах.",
+            "kk": "Мәтін хронологиялық әңгімедегі шиеленісті жоққа шығармайды."
+          },
+          "It concludes that endings should be omitted.": {
+            "en": "The ending is included, not omitted.",
+            "ru": "Финал включён, а не пропущен.",
+            "kk": "Соңы алынып тасталмаған, енгізілген."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-093",
+      "domain": "Craft and Structure",
+      "skill": "cross_text_connections",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Text 1: A city planner recommends planting street trees to reduce summer heat. Text 2: An engineer notes that trees can provide shade but argues that narrow sidewalks may require alternatives such as lightweight shade structures.",
+      "prompt_en": "How would the author of Text 2 most likely respond to Text 1?",
+      "options_en": [
+        "By denying that shade can reduce heat exposure.",
+        "By arguing that all trees should be removed.",
+        "By claiming that every sidewalk is wide enough for trees.",
+        "By accepting the benefit of shade while suggesting a context-dependent alternative."
+      ],
+      "key": "D",
+      "answer_en": "By accepting the benefit of shade while suggesting a context-dependent alternative.",
+      "explanation": {
+        "en": "Both value shade; the second offers an alternative for narrow sidewalks.",
+        "ru": "Оба ценят тень; второй предлагает альтернативу для узких тротуаров.",
+        "kk": "Екеуі көлеңкені бағалайды; екіншісі тар жолға балама ұсынады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Cross-text questions often ask how a second author qualifies a proposal.",
+          "ru": "Межтекстовые вопросы часто проверяют, как второй автор уточняет предложение.",
+          "kk": "Мәтінаралық сұрақтар екінші автор ұсынысты қалай нақтылайтынын тексереді."
+        },
+        "hint": {
+          "en": "Identify the goal of the first proposal.",
+          "ru": "Найди цель первого предложения.",
+          "kk": "Бірінші ұсыныстың мақсатын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the goal of the first proposal.",
+            "ru": "Найди цель первого предложения.",
+            "kk": "Бірінші ұсыныстың мақсатын тап."
+          },
+          {
+            "en": "Find the practical limitation in Text 2.",
+            "ru": "Найди практическое ограничение второго текста.",
+            "kk": "Екінші мәтіндегі практикалық шектеуді тап."
+          },
+          {
+            "en": "Distinguish shared goal from preferred method.",
+            "ru": "Отдели общую цель от предпочитаемого метода.",
+            "kk": "Ортақ мақсат пен таңдалған әдісті ажырат."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the goal of the first proposal.",
+            "ru": "Найди цель первого предложения.",
+            "kk": "Бірінші ұсыныстың мақсатын тап."
+          },
+          {
+            "en": "Find the practical limitation in Text 2.",
+            "ru": "Найди практическое ограничение второго текста.",
+            "kk": "Екінші мәтіндегі практикалық шектеуді тап."
+          },
+          {
+            "en": "Both value shade; the second offers an alternative for narrow sidewalks.",
+            "ru": "Оба ценят тень; второй предлагает альтернативу для узких тротуаров.",
+            "kk": "Екеуі көлеңкені бағалайды; екіншісі тар жолға балама ұсынады."
+          }
+        ],
+        "check": {
+          "en": "Both value shade; the second offers an alternative for narrow sidewalks.",
+          "ru": "Оба ценят тень; второй предлагает альтернативу для узких тротуаров.",
+          "kk": "Екеуі көлеңкені бағалайды; екіншісі тар жолға балама ұсынады."
+        },
+        "trap": {
+          "en": "The second explicitly acknowledges shade.",
+          "ru": "Второй явно признаёт пользу тени.",
+          "kk": "Екіншісі көлеңке пайдасын мойындайды."
+        },
+        "alternative": {
+          "en": "Compare goal and implementation separately.",
+          "ru": "Сравни цель и реализацию отдельно.",
+          "kk": "Мақсат пен іске асыруды бөлек салыстыр."
+        },
+        "mnemonic": {
+          "en": "Same goal, different implementation.",
+          "ru": "Одна цель, разные способы.",
+          "kk": "Бір мақсат, әртүрлі тәсіл."
+        },
+        "recall_prompt": {
+          "en": "Explain how two people can agree on a goal but disagree on a method.",
+          "ru": "Объясни, как можно согласиться с целью, но спорить о методе.",
+          "kk": "Мақсатпен келісіп, әдіспен келіспеуді түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A wants paper reminders; B wants digital reminders where phones are available. A: same goal, different method. B: opposite goals.",
+            "ru": "Выполни задание: A wants paper reminders; B wants digital reminders where phones are available. A: same goal, different method. B: opposite goals.",
+            "kk": "Тапсырманы орында: A wants paper reminders; B wants digital reminders where phones are available. A: same goal, different method. B: opposite goals."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "Both aim to remind people.",
+            "ru": "Оба хотят напоминать людям.",
+            "kk": "Екеуі де еске салуды көздейді."
+          }
+        },
+        "option_rationales": {
+          "By accepting the benefit of shade while suggesting a context-dependent alternative.": {
+            "en": "Both value shade; the second offers an alternative for narrow sidewalks.",
+            "ru": "Оба ценят тень; второй предлагает альтернативу для узких тротуаров.",
+            "kk": "Екеуі көлеңкені бағалайды; екіншісі тар жолға балама ұсынады."
+          },
+          "By denying that shade can reduce heat exposure.": {
+            "en": "The second explicitly acknowledges shade.",
+            "ru": "Второй явно признаёт пользу тени.",
+            "kk": "Екіншісі көлеңке пайдасын мойындайды."
+          },
+          "By arguing that all trees should be removed.": {
+            "en": "Removal of all trees is not proposed.",
+            "ru": "Удаление всех деревьев не предложено.",
+            "kk": "Барлық ағашты алып тастау ұсынылмайды."
+          },
+          "By claiming that every sidewalk is wide enough for trees.": {
+            "en": "Narrow sidewalks are explicitly mentioned.",
+            "ru": "Узкие тротуары прямо упомянуты.",
+            "kk": "Тар жаяужол нақты аталған."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-094",
+      "domain": "Craft and Structure",
+      "skill": "words_in_context",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The committee postponed its final recommendation because the evidence from the two trials was ___: one showed a clear improvement, while the other showed no measurable change.",
+      "prompt_en": "Which choice completes the text with the most logical and precise word?",
+      "options_en": [
+        "conclusive",
+        "identical",
+        "irrelevant",
+        "mixed"
+      ],
+      "key": "D",
+      "answer_en": "mixed",
+      "explanation": {
+        "en": "Mixed evidence includes differing outcomes.",
+        "ru": "Mixed evidence включает различные результаты.",
+        "kk": "Mixed evidence әртүрлі нәтижені қамтиды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A word describing evidence must fit all reported findings.",
+          "ru": "Слово о доказательствах должно соответствовать всем результатам.",
+          "kk": "Дәлелді сипаттайтын сөз барлық нәтижеге сай болуы тиіс."
+        },
+        "hint": {
+          "en": "Compare the trial outcomes.",
+          "ru": "Сравни результаты испытаний.",
+          "kk": "Сынақ нәтижелерін салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the trial outcomes.",
+            "ru": "Сравни результаты испытаний.",
+            "kk": "Сынақ нәтижелерін салыстыр."
+          },
+          {
+            "en": "Why might the recommendation be postponed?",
+            "ru": "Почему рекомендацию могли отложить?",
+            "kk": "Ұсыныс неге кейінге қалуы мүмкін?"
+          },
+          {
+            "en": "Select a word describing inconsistent results.",
+            "ru": "Выбери слово о неоднородных результатах.",
+            "kk": "Біркелкі емес нәтижені сипаттайтын сөзді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Compare the trial outcomes.",
+            "ru": "Сравни результаты испытаний.",
+            "kk": "Сынақ нәтижелерін салыстыр."
+          },
+          {
+            "en": "Why might the recommendation be postponed?",
+            "ru": "Почему рекомендацию могли отложить?",
+            "kk": "Ұсыныс неге кейінге қалуы мүмкін?"
+          },
+          {
+            "en": "Mixed evidence includes differing outcomes.",
+            "ru": "Mixed evidence включает различные результаты.",
+            "kk": "Mixed evidence әртүрлі нәтижені қамтиды."
+          }
+        ],
+        "check": {
+          "en": "Mixed evidence includes differing outcomes.",
+          "ru": "Mixed evidence включает различные результаты.",
+          "kk": "Mixed evidence әртүрлі нәтижені қамтиды."
+        },
+        "trap": {
+          "en": "Conclusive evidence would support a firm conclusion.",
+          "ru": "Conclusive evidence поддерживало бы твёрдый вывод.",
+          "kk": "Conclusive evidence нақты қорытындыны қолдар еді."
+        },
+        "alternative": {
+          "en": "Paraphrase as not pointing consistently in one direction.",
+          "ru": "Перефразируй как отсутствие единого направления.",
+          "kk": "Бір бағытты тұрақты көрсетпейді деп басқаша айт."
+        },
+        "mnemonic": {
+          "en": "Different findings → mixed evidence.",
+          "ru": "Разные результаты → неоднородные доказательства.",
+          "kk": "Әртүрлі нәтиже → аралас дәлел."
+        },
+        "recall_prompt": {
+          "en": "Explain what additional trial could resolve disagreement.",
+          "ru": "Объясни, какой новый опыт мог бы устранить расхождение.",
+          "kk": "Қандай қосымша сынақ айырманы шешетінін түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "One test improves speed; another shows no change. The evidence is ___. (mixed/identical)",
+            "ru": "Выполни задание: One test improves speed; another shows no change. The evidence is ___. (mixed/identical)",
+            "kk": "Тапсырманы орында: One test improves speed; another shows no change. The evidence is ___. (mixed/identical)"
+          },
+          "answer": "mixed",
+          "solution": {
+            "en": "The outcomes differ.",
+            "ru": "Результаты различаются.",
+            "kk": "Нәтижелер өзгеше."
+          }
+        },
+        "option_rationales": {
+          "mixed": {
+            "en": "Mixed evidence includes differing outcomes.",
+            "ru": "Mixed evidence включает различные результаты.",
+            "kk": "Mixed evidence әртүрлі нәтижені қамтиды."
+          },
+          "conclusive": {
+            "en": "Conclusive evidence would support a firm conclusion.",
+            "ru": "Conclusive evidence поддерживало бы твёрдый вывод.",
+            "kk": "Conclusive evidence нақты қорытындыны қолдар еді."
+          },
+          "identical": {
+            "en": "The results are not identical.",
+            "ru": "Результаты не одинаковы.",
+            "kk": "Нәтижелер бірдей емес."
+          },
+          "irrelevant": {
+            "en": "The trials are relevant to the decision.",
+            "ru": "Испытания относятся к решению.",
+            "kk": "Сынақтар шешімге қатысты."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-095",
+      "domain": "Expression of Ideas",
+      "skill": "transitions",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The first prototype required six separate components. The revised version combines several functions into one part. ___, assembly now requires fewer steps.",
+      "prompt_en": "Which choice completes the text with the most logical transition?",
+      "options_en": [
+        "Consequently",
+        "Nevertheless",
+        "For instance",
+        "Previously"
+      ],
+      "key": "A",
+      "answer_en": "Consequently",
+      "explanation": {
+        "en": "Consequently signals the outcome of combining functions.",
+        "ru": "Consequently обозначает результат объединения функций.",
+        "kk": "Consequently қызметтерді біріктіру нәтижесін білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A consequence transition connects a redesign with its outcome.",
+          "ru": "Переход следствия связывает изменение конструкции с результатом.",
+          "kk": "Салдар жалғауы құрылым өзгерісін нәтижемен байланыстырады."
+        },
+        "hint": {
+          "en": "Identify the redesign.",
+          "ru": "Найди изменение конструкции.",
+          "kk": "Құрылым өзгерісін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the redesign.",
+            "ru": "Найди изменение конструкции.",
+            "kk": "Құрылым өзгерісін тап."
+          },
+          {
+            "en": "Identify what changed in assembly.",
+            "ru": "Найди изменение сборки.",
+            "kk": "Құрастырудағы өзгерісті тап."
+          },
+          {
+            "en": "Select the connector for the resulting effect.",
+            "ru": "Выбери связку результата.",
+            "kk": "Нәтиже байланысын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the redesign.",
+            "ru": "Найди изменение конструкции.",
+            "kk": "Құрылым өзгерісін тап."
+          },
+          {
+            "en": "Identify what changed in assembly.",
+            "ru": "Найди изменение сборки.",
+            "kk": "Құрастырудағы өзгерісті тап."
+          },
+          {
+            "en": "Consequently signals the outcome of combining functions.",
+            "ru": "Consequently обозначает результат объединения функций.",
+            "kk": "Consequently қызметтерді біріктіру нәтижесін білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Consequently signals the outcome of combining functions.",
+          "ru": "Consequently обозначает результат объединения функций.",
+          "kk": "Consequently қызметтерді біріктіру нәтижесін білдіреді."
+        },
+        "trap": {
+          "en": "Nevertheless signals an opposing or unexpected outcome.",
+          "ru": "Nevertheless обозначает противоположный результат.",
+          "kk": "Nevertheless қарсы не күтпеген нәтиже білдіреді."
+        },
+        "alternative": {
+          "en": "Rewrite with so fewer steps are needed.",
+          "ru": "Перепиши через so fewer steps are needed.",
+          "kk": "So fewer steps are needed арқылы қайта жаз."
+        },
+        "mnemonic": {
+          "en": "Change → outcome.",
+          "ru": "Изменение → результат.",
+          "kk": "Өзгеріс → нәтиже."
+        },
+        "recall_prompt": {
+          "en": "Write a redesign and its consequence.",
+          "ru": "Напиши изменение конструкции и его следствие.",
+          "kk": "Құрылым өзгерісі мен салдарын жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The route was shortened. ___, travel time fell. (Consequently/Nevertheless)",
+            "ru": "Выполни задание: The route was shortened. ___, travel time fell. (Consequently/Nevertheless)",
+            "kk": "Тапсырманы орында: The route was shortened. ___, travel time fell. (Consequently/Nevertheless)"
+          },
+          "answer": "Consequently",
+          "solution": {
+            "en": "The second clause describes the result.",
+            "ru": "Вторая часть описывает результат.",
+            "kk": "Екінші бөлік нәтижені сипаттайды."
+          }
+        },
+        "option_rationales": {
+          "Consequently": {
+            "en": "Consequently signals the outcome of combining functions.",
+            "ru": "Consequently обозначает результат объединения функций.",
+            "kk": "Consequently қызметтерді біріктіру нәтижесін білдіреді."
+          },
+          "Nevertheless": {
+            "en": "Nevertheless signals an opposing or unexpected outcome.",
+            "ru": "Nevertheless обозначает противоположный результат.",
+            "kk": "Nevertheless қарсы не күтпеген нәтиже білдіреді."
+          },
+          "For instance": {
+            "en": "Fewer steps is a consequence, not an illustration of the original six parts.",
+            "ru": "Меньшее число шагов — следствие, а не пример исходных деталей.",
+            "kk": "Аз қадам бастапқы бөлшек мысалы емес, салдар."
+          },
+          "Previously": {
+            "en": "Previously points to earlier time.",
+            "ru": "Previously указывает на прошлое.",
+            "kk": "Previously бұрынғы уақытты көрсетеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-096",
+      "domain": "Expression of Ideas",
+      "skill": "rhetorical_synthesis",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Notes: Artist Mira created a mural in 2021. It spans 18 meters. It uses recycled ceramic pieces collected from residents. The student's goal is to emphasize community participation in creating the mural.",
+      "prompt_en": "Which choice most effectively uses relevant information from the notes?",
+      "options_en": [
+        "Residents contributed recycled ceramic pieces for Mira's mural.",
+        "Mira created the mural in 2021.",
+        "The mural spans 18 meters.",
+        "Mira is an artist who creates murals."
+      ],
+      "key": "A",
+      "answer_en": "Residents contributed recycled ceramic pieces for Mira's mural.",
+      "explanation": {
+        "en": "It describes the residents' contribution.",
+        "ru": "Описывает вклад жителей.",
+        "kk": "Тұрғындардың үлесін сипаттайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Rhetorical synthesis selects facts that serve a stated objective.",
+          "ru": "Риторический синтез отбирает факты под заданную цель.",
+          "kk": "Риторикалық синтез берілген мақсатқа сай фактілерді таңдайды."
+        },
+        "hint": {
+          "en": "Identify the writing objective.",
+          "ru": "Найди цель текста.",
+          "kk": "Мәтін мақсатын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the writing objective.",
+            "ru": "Найди цель текста.",
+            "kk": "Мәтін мақсатын тап."
+          },
+          {
+            "en": "Which note mentions residents?",
+            "ru": "Какая заметка упоминает жителей?",
+            "kk": "Қай жазба тұрғындарды атайды?"
+          },
+          {
+            "en": "Choose the detail showing their actual contribution.",
+            "ru": "Выбери деталь, показывающую их вклад.",
+            "kk": "Олардың нақты үлесін көрсететін детальді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the writing objective.",
+            "ru": "Найди цель текста.",
+            "kk": "Мәтін мақсатын тап."
+          },
+          {
+            "en": "Which note mentions residents?",
+            "ru": "Какая заметка упоминает жителей?",
+            "kk": "Қай жазба тұрғындарды атайды?"
+          },
+          {
+            "en": "It describes the residents' contribution.",
+            "ru": "Описывает вклад жителей.",
+            "kk": "Тұрғындардың үлесін сипаттайды."
+          }
+        ],
+        "check": {
+          "en": "It describes the residents' contribution.",
+          "ru": "Описывает вклад жителей.",
+          "kk": "Тұрғындардың үлесін сипаттайды."
+        },
+        "trap": {
+          "en": "The date does not show participation.",
+          "ru": "Дата не показывает участие.",
+          "kk": "Күні қатысуды көрсетпейді."
+        },
+        "alternative": {
+          "en": "Underline only notes relevant to community involvement.",
+          "ru": "Подчеркни только заметки об участии сообщества.",
+          "kk": "Қоғам қатысуына қатысты жазбаны ғана сыз."
+        },
+        "mnemonic": {
+          "en": "Goal acts as a filter for facts.",
+          "ru": "Цель фильтрует факты.",
+          "kk": "Мақсат фактілерді сүзеді."
+        },
+        "recall_prompt": {
+          "en": "Turn two facts into a sentence emphasizing a volunteer contribution.",
+          "ru": "Объедини два факта в предложение о вкладе волонтёра.",
+          "kk": "Екі фактіні ерікті үлесін көрсететін сөйлемге біріктір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Notes: bridge painted in May; volunteers supplied paint. Goal: community contribution. A: volunteers supplied paint. B: painted in May.",
+            "ru": "Выполни задание: Notes: bridge painted in May; volunteers supplied paint. Goal: community contribution. A: volunteers supplied paint. B: painted in May.",
+            "kk": "Тапсырманы орында: Notes: bridge painted in May; volunteers supplied paint. Goal: community contribution. A: volunteers supplied paint. B: painted in May."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "A directly describes the contribution.",
+            "ru": "A прямо описывает вклад.",
+            "kk": "A үлесті тікелей сипаттайды."
+          }
+        },
+        "option_rationales": {
+          "Residents contributed recycled ceramic pieces for Mira's mural.": {
+            "en": "It describes the residents' contribution.",
+            "ru": "Описывает вклад жителей.",
+            "kk": "Тұрғындардың үлесін сипаттайды."
+          },
+          "Mira created the mural in 2021.": {
+            "en": "The date does not show participation.",
+            "ru": "Дата не показывает участие.",
+            "kk": "Күні қатысуды көрсетпейді."
+          },
+          "The mural spans 18 meters.": {
+            "en": "Length does not show participation.",
+            "ru": "Длина не показывает участие.",
+            "kk": "Ұзындық қатысуды көрсетпейді."
+          },
+          "Mira is an artist who creates murals.": {
+            "en": "The artist's occupation does not identify community involvement.",
+            "ru": "Профессия художника не показывает вклад сообщества.",
+            "kk": "Суретші кәсібі қоғам үлесін көрсетпейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-097",
+      "domain": "Expression of Ideas",
+      "skill": "transitions",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The pond attracts several species of water birds. ___, herons often stand along its shallow eastern edge while searching for fish.",
+      "prompt_en": "Which choice completes the text with the most logical transition?",
+      "options_en": [
+        "In contrast",
+        "As a result",
+        "For example",
+        "Instead"
+      ],
+      "key": "C",
+      "answer_en": "For example",
+      "explanation": {
+        "en": "Herons illustrate a species using the pond.",
+        "ru": "Цапли иллюстрируют вид, использующий пруд.",
+        "kk": "Құтан тоғанды пайдаланатын түрді көрсетеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An illustration transition introduces a specific instance of a general statement.",
+          "ru": "Переход иллюстрации вводит конкретный пример общего утверждения.",
+          "kk": "Мысал жалғауы жалпы тұжырымның нақты мысалын енгізеді."
+        },
+        "hint": {
+          "en": "Find the general statement.",
+          "ru": "Найди общее утверждение.",
+          "kk": "Жалпы тұжырымды тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the general statement.",
+            "ru": "Найди общее утверждение.",
+            "kk": "Жалпы тұжырымды тап."
+          },
+          {
+            "en": "Identify the specific bird mentioned next.",
+            "ru": "Найди конкретную птицу далее.",
+            "kk": "Келесі нақты құсты тап."
+          },
+          {
+            "en": "Choose a connector from general to specific.",
+            "ru": "Выбери связку от общего к частному.",
+            "kk": "Жалпыдан нақтыға байланысты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the general statement.",
+            "ru": "Найди общее утверждение.",
+            "kk": "Жалпы тұжырымды тап."
+          },
+          {
+            "en": "Identify the specific bird mentioned next.",
+            "ru": "Найди конкретную птицу далее.",
+            "kk": "Келесі нақты құсты тап."
+          },
+          {
+            "en": "Herons illustrate a species using the pond.",
+            "ru": "Цапли иллюстрируют вид, использующий пруд.",
+            "kk": "Құтан тоғанды пайдаланатын түрді көрсетеді."
+          }
+        ],
+        "check": {
+          "en": "Herons illustrate a species using the pond.",
+          "ru": "Цапли иллюстрируют вид, использующий пруд.",
+          "kk": "Құтан тоғанды пайдаланатын түрді көрсетеді."
+        },
+        "trap": {
+          "en": "The statements do not oppose each other.",
+          "ru": "Утверждения не противоречат друг другу.",
+          "kk": "Тұжырымдар бір-біріне қарсы емес."
+        },
+        "alternative": {
+          "en": "Introduce the second sentence with one such species is the heron.",
+          "ru": "Перепиши через one such species is the heron.",
+          "kk": "One such species is the heron арқылы қайта жаз."
+        },
+        "mnemonic": {
+          "en": "General category → named instance.",
+          "ru": "Общая категория → конкретный пример.",
+          "kk": "Жалпы санат → нақты мысал."
+        },
+        "recall_prompt": {
+          "en": "Give a specific example after a statement about renewable energy.",
+          "ru": "Приведи конкретный пример после тезиса о возобновляемой энергии.",
+          "kk": "Жаңартылатын энергия туралы тұжырымнан кейін нақты мысал келтір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Several instruments use strings. ___, violins have four strings. (For example/In contrast)",
+            "ru": "Выполни задание: Several instruments use strings. ___, violins have four strings. (For example/In contrast)",
+            "kk": "Тапсырманы орында: Several instruments use strings. ___, violins have four strings. (For example/In contrast)"
+          },
+          "answer": "For example",
+          "solution": {
+            "en": "Violins exemplify the category.",
+            "ru": "Скрипки иллюстрируют категорию.",
+            "kk": "Скрипкалар санатты мысалдайды."
+          }
+        },
+        "option_rationales": {
+          "For example": {
+            "en": "Herons illustrate a species using the pond.",
+            "ru": "Цапли иллюстрируют вид, использующий пруд.",
+            "kk": "Құтан тоғанды пайдаланатын түрді көрсетеді."
+          },
+          "In contrast": {
+            "en": "The statements do not oppose each other.",
+            "ru": "Утверждения не противоречат друг другу.",
+            "kk": "Тұжырымдар бір-біріне қарсы емес."
+          },
+          "As a result": {
+            "en": "The second sentence is an instance, not a stated causal result.",
+            "ru": "Второе предложение — пример, не указанное следствие.",
+            "kk": "Екінші сөйлем айтылған салдар емес, мысал."
+          },
+          "Instead": {
+            "en": "The second statement does not replace the first.",
+            "ru": "Второе утверждение не заменяет первое.",
+            "kk": "Екінші тұжырым біріншіні алмастырмайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-098",
+      "domain": "Expression of Ideas",
+      "skill": "rhetorical_synthesis",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Notes: Model X weighs 2.4 kg and lasts 8 hours per charge. Model Y weighs 1.8 kg and lasts 6 hours per charge. Both were tested using the same procedure. The goal is to explain a trade-off between portability and battery life.",
+      "prompt_en": "Which choice most effectively uses relevant information from the notes?",
+      "options_en": [
+        "Model Y is lighter than X but has a shorter battery life under the same test conditions.",
+        "Model X weighs 2.4 kg.",
+        "Model Y is lighter and lasts longer than X.",
+        "Both models were tested using the same procedure."
+      ],
+      "key": "A",
+      "answer_en": "Model Y is lighter than X but has a shorter battery life under the same test conditions.",
+      "explanation": {
+        "en": "1.8<2.4 but 6<8; both conditions are represented.",
+        "ru": "1,8<2,4, но 6<8; оба условия представлены.",
+        "kk": "1,8<2,4, бірақ 6<8; екі шарт та көрсетілген."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A trade-off requires reporting competing advantages accurately.",
+          "ru": "Компромисс требует точно отразить конкурирующие преимущества.",
+          "kk": "Ымыра бәсекелес артықшылықтарды дәл көрсетуді талап етеді."
+        },
+        "hint": {
+          "en": "Identify both comparison criteria.",
+          "ru": "Найди оба критерия сравнения.",
+          "kk": "Екі салыстыру критерийін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify both comparison criteria.",
+            "ru": "Найди оба критерия сравнения.",
+            "kk": "Екі салыстыру критерийін тап."
+          },
+          {
+            "en": "Compare the weights and durations separately.",
+            "ru": "Сравни вес и длительность отдельно.",
+            "kk": "Салмақ пен уақытты бөлек салыстыр."
+          },
+          {
+            "en": "Choose a statement showing the advantage and disadvantage together.",
+            "ru": "Выбери утверждение с преимуществом и недостатком.",
+            "kk": "Артықшылық пен кемшілікті бірге көрсететін тұжырымды таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify both comparison criteria.",
+            "ru": "Найди оба критерия сравнения.",
+            "kk": "Екі салыстыру критерийін тап."
+          },
+          {
+            "en": "Compare the weights and durations separately.",
+            "ru": "Сравни вес и длительность отдельно.",
+            "kk": "Салмақ пен уақытты бөлек салыстыр."
+          },
+          {
+            "en": "1.8<2.4 but 6<8; both conditions are represented.",
+            "ru": "1,8<2,4, но 6<8; оба условия представлены.",
+            "kk": "1,8<2,4, бірақ 6<8; екі шарт та көрсетілген."
+          }
+        ],
+        "check": {
+          "en": "1.8<2.4 but 6<8; both conditions are represented.",
+          "ru": "1,8<2,4, но 6<8; оба условия представлены.",
+          "kk": "1,8<2,4, бірақ 6<8; екі шарт та көрсетілген."
+        },
+        "trap": {
+          "en": "It reports only one value.",
+          "ru": "Приведено только одно значение.",
+          "kk": "Тек бір мән берілген."
+        },
+        "alternative": {
+          "en": "Build a two-row comparison table before writing.",
+          "ru": "Перед ответом построй таблицу из двух строк.",
+          "kk": "Жауап алдында екі жолды кесте құр."
+        },
+        "mnemonic": {
+          "en": "Trade-off = gain on one axis, loss on another.",
+          "ru": "Компромисс = выигрыш по одному критерию, проигрыш по другому.",
+          "kk": "Ымыра = бір өлшемде ұтыс, екіншісінде ұтылыс."
+        },
+        "recall_prompt": {
+          "en": "Describe a different product trade-off without inventing a winner.",
+          "ru": "Опиши другой компромисс без выдумывания победителя.",
+          "kk": "Жеңімпаз ойлап таппай басқа өнім ымыраcын сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A costs $40 and lasts 5 years; B costs $25 and lasts 3 years. A: B is cheaper but shorter-lived. B: B is cheaper and lasts longer.",
+            "ru": "Выполни задание: A costs $40 and lasts 5 years; B costs $25 and lasts 3 years. A: B is cheaper but shorter-lived. B: B is cheaper and lasts longer.",
+            "kk": "Тапсырманы орында: A costs $40 and lasts 5 years; B costs $25 and lasts 3 years. A: B is cheaper but shorter-lived. B: B is cheaper and lasts longer."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "B has lower cost and shorter life.",
+            "ru": "B дешевле и служит меньше.",
+            "kk": "B арзанырақ және қызмет мерзімі қысқа."
+          }
+        },
+        "option_rationales": {
+          "Model Y is lighter than X but has a shorter battery life under the same test conditions.": {
+            "en": "1.8<2.4 but 6<8; both conditions are represented.",
+            "ru": "1,8<2,4, но 6<8; оба условия представлены.",
+            "kk": "1,8<2,4, бірақ 6<8; екі шарт та көрсетілген."
+          },
+          "Model X weighs 2.4 kg.": {
+            "en": "It reports only one value.",
+            "ru": "Приведено только одно значение.",
+            "kk": "Тек бір мән берілген."
+          },
+          "Model Y is lighter and lasts longer than X.": {
+            "en": "Y lasts less time, not longer.",
+            "ru": "Y работает меньше, не дольше.",
+            "kk": "Y ұзағырақ емес, азырақ істейді."
+          },
+          "Both models were tested using the same procedure.": {
+            "en": "Equal test methods do not explain the trade-off.",
+            "ru": "Равные методы не объясняют компромисс.",
+            "kk": "Бірдей әдіс ымыраны түсіндірмейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-099",
+      "domain": "Expression of Ideas",
+      "skill": "transitions",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The restoration team first documented every damaged tile. It then removed the unstable sections. ___, the team fitted replacement tiles into the cleared spaces.",
+      "prompt_en": "Which choice completes the text with the most logical transition?",
+      "options_en": [
+        "Finally",
+        "Similarly",
+        "Nevertheless",
+        "For example"
+      ],
+      "key": "A",
+      "answer_en": "Finally",
+      "explanation": {
+        "en": "Finally marks the last step described.",
+        "ru": "Finally обозначает последний описанный этап.",
+        "kk": "Finally соңғы сипатталған кезеңді білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Sequence transitions show the position of an event in an ordered process.",
+          "ru": "Переходы последовательности показывают место события в упорядоченном процессе.",
+          "kk": "Рет жалғауы оқиғаның реттелген үдерістегі орнын көрсетеді."
+        },
+        "hint": {
+          "en": "Locate first and then.",
+          "ru": "Найди first и then.",
+          "kk": "First және then сөздерін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate first and then.",
+            "ru": "Найди first и then.",
+            "kk": "First және then сөздерін тап."
+          },
+          {
+            "en": "What step follows removal?",
+            "ru": "Какой этап следует за удалением?",
+            "kk": "Алып тастаудан кейін қай кезең келеді?"
+          },
+          {
+            "en": "Choose a connector marking the last stated step.",
+            "ru": "Выбери связку последнего указанного этапа.",
+            "kk": "Соңғы берілген кезеңді білдіретін байланысты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Locate first and then.",
+            "ru": "Найди first и then.",
+            "kk": "First және then сөздерін тап."
+          },
+          {
+            "en": "What step follows removal?",
+            "ru": "Какой этап следует за удалением?",
+            "kk": "Алып тастаудан кейін қай кезең келеді?"
+          },
+          {
+            "en": "Finally marks the last step described.",
+            "ru": "Finally обозначает последний описанный этап.",
+            "kk": "Finally соңғы сипатталған кезеңді білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Finally marks the last step described.",
+          "ru": "Finally обозначает последний описанный этап.",
+          "kk": "Finally соңғы сипатталған кезеңді білдіреді."
+        },
+        "trap": {
+          "en": "Similarly signals a parallel rather than sequence.",
+          "ru": "Similarly обозначает сходство, а не последовательность.",
+          "kk": "Similarly ретті емес, ұқсастықты білдіреді."
+        },
+        "alternative": {
+          "en": "Number the actions 1, 2 and 3.",
+          "ru": "Пронумеруй действия 1, 2 и 3.",
+          "kk": "Әрекеттерді 1, 2 және 3 деп нөмірле."
+        },
+        "mnemonic": {
+          "en": "First → then → finally.",
+          "ru": "First → then → finally: порядок.",
+          "kk": "First → then → finally: рет."
+        },
+        "recall_prompt": {
+          "en": "Describe three steps in a process with sequence words.",
+          "ru": "Опиши три этапа процесса словами последовательности.",
+          "kk": "Үдерістің үш кезеңін рет сөздерімен сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "First wash the fruit; then slice it. ___, serve it. (Finally/Nevertheless)",
+            "ru": "Выполни задание: First wash the fruit; then slice it. ___, serve it. (Finally/Nevertheless)",
+            "kk": "Тапсырманы орында: First wash the fruit; then slice it. ___, serve it. (Finally/Nevertheless)"
+          },
+          "answer": "Finally",
+          "solution": {
+            "en": "Serving is the final stated step.",
+            "ru": "Подача — последний указанный этап.",
+            "kk": "Ұсыну — соңғы берілген кезең."
+          }
+        },
+        "option_rationales": {
+          "Finally": {
+            "en": "Finally marks the last step described.",
+            "ru": "Finally обозначает последний описанный этап.",
+            "kk": "Finally соңғы сипатталған кезеңді білдіреді."
+          },
+          "Similarly": {
+            "en": "Similarly signals a parallel rather than sequence.",
+            "ru": "Similarly обозначает сходство, а не последовательность.",
+            "kk": "Similarly ретті емес, ұқсастықты білдіреді."
+          },
+          "Nevertheless": {
+            "en": "Nevertheless signals contrast.",
+            "ru": "Nevertheless обозначает контраст.",
+            "kk": "Nevertheless қарсылықты білдіреді."
+          },
+          "For example": {
+            "en": "Fitting tiles is another stage, not an example of removal.",
+            "ru": "Установка плиток — новый этап, не пример удаления.",
+            "kk": "Плитка орнату алып тастау мысалы емес, жаңа кезең."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-100",
+      "domain": "Standard English Conventions",
+      "skill": "form_structure_sense",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The only route that avoids both damaged bridges ___ suitable for heavy vehicles under the current restrictions.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "key": "C",
+      "answer_en": "is",
+      "explanation": {
+        "en": "Route is singular and is agrees with it.",
+        "ru": "Route в единственном числе; is согласуется с ним.",
+        "kk": "Route жекеше, is онымен қиысады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The main verb agrees with the singular head route, not the plural noun bridges in the relative clause.",
+          "ru": "Главный глагол согласуется с единственным route, не с bridges в придаточном.",
+          "kk": "Негізгі етістік бағыныңқыдағы көпше bridges емес, жекеше route сөзімен қиысады."
+        },
+        "hint": {
+          "en": "Locate the main subject before the relative clause.",
+          "ru": "Найди главное подлежащее перед относительным придаточным.",
+          "kk": "Қатыстық бағыныңқы алдындағы негізгі бастауышты тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the main subject before the relative clause.",
+            "ru": "Найди главное подлежащее перед относительным придаточным.",
+            "kk": "Қатыстық бағыныңқы алдындағы негізгі бастауышты тап."
+          },
+          {
+            "en": "Mentally remove that avoids both damaged bridges.",
+            "ru": "Мысленно убери that avoids both damaged bridges.",
+            "kk": "That avoids both damaged bridges тіркесін ойша алып таста."
+          },
+          {
+            "en": "Choose the singular present form for the remaining subject.",
+            "ru": "Выбери единственную форму настоящего времени для оставшегося подлежащего.",
+            "kk": "Қалған бастауышқа осы шақтың жекеше түрін таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Locate the main subject before the relative clause.",
+            "ru": "Найди главное подлежащее перед относительным придаточным.",
+            "kk": "Қатыстық бағыныңқы алдындағы негізгі бастауышты тап."
+          },
+          {
+            "en": "Mentally remove that avoids both damaged bridges.",
+            "ru": "Мысленно убери that avoids both damaged bridges.",
+            "kk": "That avoids both damaged bridges тіркесін ойша алып таста."
+          },
+          {
+            "en": "Route is singular and is agrees with it.",
+            "ru": "Route в единственном числе; is согласуется с ним.",
+            "kk": "Route жекеше, is онымен қиысады."
+          }
+        ],
+        "check": {
+          "en": "Route is singular and is agrees with it.",
+          "ru": "Route в единственном числе; is согласуется с ним.",
+          "kk": "Route жекеше, is онымен қиысады."
+        },
+        "trap": {
+          "en": "Are is plural and cannot agree with route here.",
+          "ru": "Are — множественное число, здесь не согласуется с route.",
+          "kk": "Are көпше, мұнда route сөзімен қиыспайды."
+        },
+        "alternative": {
+          "en": "Reduce to The only route ___ suitable.",
+          "ru": "Сократи до The only route ___ suitable.",
+          "kk": "The only route ___ suitable түріне қысқарт."
+        },
+        "mnemonic": {
+          "en": "Skip the relative clause; match the main subject.",
+          "ru": "Пропусти придаточное; согласуй с главным подлежащим.",
+          "kk": "Бағыныңқыны өткізіп, негізгі бастауышпен қиыстыр."
+        },
+        "recall_prompt": {
+          "en": "Create a singular subject with a plural noun inside a relative clause.",
+          "ru": "Создай единственное подлежащее с множественным существительным в придаточном.",
+          "kk": "Бағыныңқыда көпше зат есімі бар жекеше бастауыш құра."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The device that measures both signals ___ ready now. (is/are)",
+            "ru": "Выполни задание: The device that measures both signals ___ ready now. (is/are)",
+            "kk": "Тапсырманы орында: The device that measures both signals ___ ready now. (is/are)"
+          },
+          "answer": "is",
+          "solution": {
+            "en": "Device is the singular main subject.",
+            "ru": "Device — главное подлежащее в единственном числе.",
+            "kk": "Device — жекеше негізгі бастауыш."
+          }
+        },
+        "option_rationales": {
+          "is": {
+            "en": "Route is singular and is agrees with it.",
+            "ru": "Route в единственном числе; is согласуется с ним.",
+            "kk": "Route жекеше, is онымен қиысады."
+          },
+          "are": {
+            "en": "Are is plural and cannot agree with route here.",
+            "ru": "Are — множественное число, здесь не согласуется с route.",
+            "kk": "Are көпше, мұнда route сөзімен қиыспайды."
+          },
+          "were": {
+            "en": "Were is plural past in this declarative context.",
+            "ru": "Were здесь форма прошедшего множественного числа.",
+            "kk": "Were бұл хабарлы сөйлемде өткен шақтың көпше түрі."
+          },
+          "have been": {
+            "en": "Have been uses plural agreement here.",
+            "ru": "Have been здесь требует множественного числа.",
+            "kk": "Have been мұнда көпше қиысуды қажет етеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-101",
+      "domain": "Standard English Conventions",
+      "skill": "boundaries",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The expedition had one remaining objective___ to measure the depth of the lake.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        ", and",
+        ";",
+        ":",
+        " because"
+      ],
+      "key": "C",
+      "answer_en": ":",
+      "explanation": {
+        "en": "The complete clause introduces a specification with a colon.",
+        "ru": "Законченная часть вводит уточнение двоеточием.",
+        "kk": "Толық бөлік нақтылауды қос нүктемен енгізеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A colon may follow a complete clause and introduce its specification, including a phrase.",
+          "ru": "Двоеточие может вводить уточнение после законченной части, в том числе фразу.",
+          "kk": "Қос нүкте толық бөліктен кейін нақтылау, соның ішінде тіркес енгізе алады."
+        },
+        "hint": {
+          "en": "Read the words before the blank alone.",
+          "ru": "Прочитай часть до пропуска отдельно.",
+          "kk": "Бос орын алдындағы бөлікті бөлек оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the words before the blank alone.",
+            "ru": "Прочитай часть до пропуска отдельно.",
+            "kk": "Бос орын алдындағы бөлікті бөлек оқы."
+          },
+          {
+            "en": "Is the infinitive phrase an independent sentence?",
+            "ru": "Инфинитивный оборот — самостоятельное предложение?",
+            "kk": "Инфинитив тіркесі дербес сөйлем бе?"
+          },
+          {
+            "en": "Choose punctuation introducing the content of the objective.",
+            "ru": "Выбери знак, раскрывающий содержание цели.",
+            "kk": "Мақсат мазмұнын ашатын белгіні таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read the words before the blank alone.",
+            "ru": "Прочитай часть до пропуска отдельно.",
+            "kk": "Бос орын алдындағы бөлікті бөлек оқы."
+          },
+          {
+            "en": "Is the infinitive phrase an independent sentence?",
+            "ru": "Инфинитивный оборот — самостоятельное предложение?",
+            "kk": "Инфинитив тіркесі дербес сөйлем бе?"
+          },
+          {
+            "en": "The complete clause introduces a specification with a colon.",
+            "ru": "Законченная часть вводит уточнение двоеточием.",
+            "kk": "Толық бөлік нақтылауды қос нүктемен енгізеді."
+          }
+        ],
+        "check": {
+          "en": "The complete clause introduces a specification with a colon.",
+          "ru": "Законченная часть вводит уточнение двоеточием.",
+          "kk": "Толық бөлік нақтылауды қос нүктемен енгізеді."
+        },
+        "trap": {
+          "en": "And does not correctly coordinate these unequal elements here.",
+          "ru": "And здесь не соединяет эти неравноправные элементы правильно.",
+          "kk": "And мұнда тең емес мүшелерді дұрыс қоспайды."
+        },
+        "alternative": {
+          "en": "Rewrite as The remaining objective was to measure the depth.",
+          "ru": "Перепиши: The remaining objective was to measure the depth.",
+          "kk": "The remaining objective was to measure the depth деп қайта жаз."
+        },
+        "mnemonic": {
+          "en": "Complete clause → specification.",
+          "ru": "Законченная часть → уточнение.",
+          "kk": "Толық бөлік → нақтылау."
+        },
+        "recall_prompt": {
+          "en": "Create a colon sentence followed by a phrase, not a clause.",
+          "ru": "Составь предложение с двоеточием перед фразой, а не самостоятельной частью.",
+          "kk": "Қос нүктеден кейін дербес сөйлем емес, тіркес жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The shop sells one specialty___ handmade soap. Choose ':' or ';'.",
+            "ru": "Выполни задание: The shop sells one specialty___ handmade soap. Choose ':' or ';'.",
+            "kk": "Тапсырманы орында: The shop sells one specialty___ handmade soap. Choose ':' or ';'."
+          },
+          "answer": ":",
+          "solution": {
+            "en": "The phrase specifies the specialty after a complete clause.",
+            "ru": "Фраза уточняет специализацию после законченной части.",
+            "kk": "Тіркес толық бөліктен кейін мамандануын нақтылайды."
+          }
+        },
+        "option_rationales": {
+          ":": {
+            "en": "The complete clause introduces a specification with a colon.",
+            "ru": "Законченная часть вводит уточнение двоеточием.",
+            "kk": "Толық бөлік нақтылауды қос нүктемен енгізеді."
+          },
+          ", and": {
+            "en": "And does not correctly coordinate these unequal elements here.",
+            "ru": "And здесь не соединяет эти неравноправные элементы правильно.",
+            "kk": "And мұнда тең емес мүшелерді дұрыс қоспайды."
+          },
+          ";": {
+            "en": "A semicolon would require an independent clause afterward here.",
+            "ru": "После точки с запятой здесь нужна самостоятельная часть.",
+            "kk": "Мұнда нүктелі үтірден кейін дербес бөлік қажет."
+          },
+          " because": {
+            "en": "Because needs an appropriate causal complement, not this specification.",
+            "ru": "Because требует причинного дополнения, а не такого уточнения.",
+            "kk": "Because мұндай нақтылауды емес, себептік толықтауышты қажет етеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-102",
+      "domain": "Standard English Conventions",
+      "skill": "form_structure_sense",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "By the time the train arrived yesterday, the maintenance crew ___ the track inspection. Choose the form that explicitly marks completion before the arrival.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        "had finished",
+        "has finished",
+        "will finish",
+        "finishes"
+      ],
+      "key": "A",
+      "answer_en": "had finished",
+      "explanation": {
+        "en": "Had finished places completion before arrival in the past.",
+        "ru": "Had finished помещает завершение до прибытия в прошлом.",
+        "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Past perfect marks completion before another past reference point.",
+          "ru": "Past perfect обозначает завершение до другой точки в прошлом.",
+          "kk": "Past perfect өткендегі басқа уақыт нүктесінен бұрын аяқталуды білдіреді."
+        },
+        "hint": {
+          "en": "Locate the past reference point.",
+          "ru": "Найди точку отсчёта в прошлом.",
+          "kk": "Өткендегі уақыт нүктесін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the past reference point.",
+            "ru": "Найди точку отсчёта в прошлом.",
+            "kk": "Өткендегі уақыт нүктесін тап."
+          },
+          {
+            "en": "Which action happened earlier?",
+            "ru": "Какое действие произошло раньше?",
+            "kk": "Қай әрекет бұрын болды?"
+          },
+          {
+            "en": "Choose the tense explicitly marking earlier completion.",
+            "ru": "Выбери время, явно отмечающее предшествующее завершение.",
+            "kk": "Бұрын аяқталуды нақты білдіретін шақты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Locate the past reference point.",
+            "ru": "Найди точку отсчёта в прошлом.",
+            "kk": "Өткендегі уақыт нүктесін тап."
+          },
+          {
+            "en": "Which action happened earlier?",
+            "ru": "Какое действие произошло раньше?",
+            "kk": "Қай әрекет бұрын болды?"
+          },
+          {
+            "en": "Had finished places completion before arrival in the past.",
+            "ru": "Had finished помещает завершение до прибытия в прошлом.",
+            "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+          }
+        ],
+        "check": {
+          "en": "Had finished places completion before arrival in the past.",
+          "ru": "Had finished помещает завершение до прибытия в прошлом.",
+          "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+        },
+        "trap": {
+          "en": "Has finished links to the present rather than that past reference point.",
+          "ru": "Has finished связано с настоящим, не той прошлой точкой.",
+          "kk": "Has finished сол өткен нүктемен емес, қазіргімен байланысты."
+        },
+        "alternative": {
+          "en": "Draw inspection completion before train arrival on a timeline.",
+          "ru": "Отметь завершение проверки до прибытия на шкале времени.",
+          "kk": "Уақыт сызығында тексеру аяқталуын пойыз келуінен бұрын белгіле."
+        },
+        "mnemonic": {
+          "en": "Earlier past → had + V3.",
+          "ru": "Более раннее прошлое → had + V3.",
+          "kk": "Бұрынғы өткен шақ → had + V3."
+        },
+        "recall_prompt": {
+          "en": "Describe two past events with the earlier one in past perfect.",
+          "ru": "Опиши два прошлых события с ранним в past perfect.",
+          "kk": "Екі өткен оқиғаның бұрынғысын past perfect арқылы сипатта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "By the time the guests arrived, we ___ dinner. (had prepared/will prepare)",
+            "ru": "Выполни задание: By the time the guests arrived, we ___ dinner. (had prepared/will prepare)",
+            "kk": "Тапсырманы орында: By the time the guests arrived, we ___ dinner. (had prepared/will prepare)"
+          },
+          "answer": "had prepared",
+          "solution": {
+            "en": "Preparation preceded a past arrival.",
+            "ru": "Подготовка предшествовала прибытию в прошлом.",
+            "kk": "Дайындау өткендегі келуден бұрын болды."
+          }
+        },
+        "option_rationales": {
+          "had finished": {
+            "en": "Had finished places completion before arrival in the past.",
+            "ru": "Had finished помещает завершение до прибытия в прошлом.",
+            "kk": "Had finished өткендегі келуден бұрын аяқталуды көрсетеді."
+          },
+          "has finished": {
+            "en": "Has finished links to the present rather than that past reference point.",
+            "ru": "Has finished связано с настоящим, не той прошлой точкой.",
+            "kk": "Has finished сол өткен нүктемен емес, қазіргімен байланысты."
+          },
+          "will finish": {
+            "en": "Will finish predicts a future action.",
+            "ru": "Will finish прогнозирует будущее действие.",
+            "kk": "Will finish болашақ әрекетті болжайды."
+          },
+          "finishes": {
+            "en": "Finishes is simple present.",
+            "ru": "Finishes — простое настоящее.",
+            "kk": "Finishes — жай осы шақ."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-103",
+      "domain": "Standard English Conventions",
+      "skill": "boundaries",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "Although the northern trail was closed for repairs___ the southern trail remained accessible.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        ";",
+        ":",
+        ",",
+        "."
+      ],
+      "key": "C",
+      "answer_en": ",",
+      "explanation": {
+        "en": "A comma separates the introductory although-clause from the main clause.",
+        "ru": "Запятая отделяет вводное придаточное с although от главной части.",
+        "kk": "Үтір although бағыныңқысын негізгі бөліктен бөледі."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An introductory dependent clause is followed by a comma before the main clause.",
+          "ru": "Вводное зависимое придаточное отделяется запятой от главной части.",
+          "kk": "Бастапқы бағыныңқы сөйлем негізгі бөліктен үтірмен бөлінеді."
+        },
+        "hint": {
+          "en": "Find the subordinating conjunction.",
+          "ru": "Найди подчинительный союз.",
+          "kk": "Бағыныңқылық жалғаулықты тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the subordinating conjunction.",
+            "ru": "Найди подчинительный союз.",
+            "kk": "Бағыныңқылық жалғаулықты тап."
+          },
+          {
+            "en": "Can the first clause stand alone as a complete statement?",
+            "ru": "Может ли первая часть быть самостоятельным утверждением?",
+            "kk": "Бірінші бөлік дербес тұжырым бола ма?"
+          },
+          {
+            "en": "Choose the boundary between a dependent introduction and the main clause.",
+            "ru": "Выбери границу между зависимым вступлением и главной частью.",
+            "kk": "Бағыныңқы кіріспе мен негізгі бөлік шекарасын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the subordinating conjunction.",
+            "ru": "Найди подчинительный союз.",
+            "kk": "Бағыныңқылық жалғаулықты тап."
+          },
+          {
+            "en": "Can the first clause stand alone as a complete statement?",
+            "ru": "Может ли первая часть быть самостоятельным утверждением?",
+            "kk": "Бірінші бөлік дербес тұжырым бола ма?"
+          },
+          {
+            "en": "A comma separates the introductory although-clause from the main clause.",
+            "ru": "Запятая отделяет вводное придаточное с although от главной части.",
+            "kk": "Үтір although бағыныңқысын негізгі бөліктен бөледі."
+          }
+        ],
+        "check": {
+          "en": "A comma separates the introductory although-clause from the main clause.",
+          "ru": "Запятая отделяет вводное придаточное с although от главной части.",
+          "kk": "Үтір although бағыныңқысын негізгі бөліктен бөледі."
+        },
+        "trap": {
+          "en": "The first clause is dependent, so a semicolon is unsuitable.",
+          "ru": "Первая часть зависимая, поэтому точка с запятой не подходит.",
+          "kk": "Бірінші бөлік бағыныңқы, сондықтан нүктелі үтір жарамайды."
+        },
+        "alternative": {
+          "en": "Reverse the order: The southern trail remained accessible although the northern trail was closed.",
+          "ru": "Поменяй порядок: The southern trail remained accessible although the northern trail was closed.",
+          "kk": "Ретін ауыстыр: The southern trail remained accessible although the northern trail was closed."
+        },
+        "mnemonic": {
+          "en": "Dependent opener, main clause.",
+          "ru": "Зависимое вступление, главная часть.",
+          "kk": "Бағыныңқы кіріспе, негізгі бөлік."
+        },
+        "recall_prompt": {
+          "en": "Write an although-clause followed by a complete main clause.",
+          "ru": "Напиши придаточное с although и полную главную часть.",
+          "kk": "Although бағыныңқысын және толық негізгі бөлікті жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Although the room was cold___ the class continued. Choose ',' or ';'.",
+            "ru": "Выполни задание: Although the room was cold___ the class continued. Choose ',' or ';'.",
+            "kk": "Тапсырманы орында: Although the room was cold___ the class continued. Choose ',' or ';'."
+          },
+          "answer": ",",
+          "solution": {
+            "en": "The introductory dependent clause needs a comma.",
+            "ru": "Вводное зависимое придаточное требует запятой.",
+            "kk": "Бастапқы бағыныңқыға үтір қажет."
+          }
+        },
+        "option_rationales": {
+          ",": {
+            "en": "A comma separates the introductory although-clause from the main clause.",
+            "ru": "Запятая отделяет вводное придаточное с although от главной части.",
+            "kk": "Үтір although бағыныңқысын негізгі бөліктен бөледі."
+          },
+          ";": {
+            "en": "The first clause is dependent, so a semicolon is unsuitable.",
+            "ru": "Первая часть зависимая, поэтому точка с запятой не подходит.",
+            "kk": "Бірінші бөлік бағыныңқы, сондықтан нүктелі үтір жарамайды."
+          },
+          ":": {
+            "en": "A colon here would follow an incomplete statement.",
+            "ru": "Двоеточие здесь следовало бы за незаконченным утверждением.",
+            "kk": "Қос нүкте мұнда толық емес тұжырымнан кейін болар еді."
+          },
+          ".": {
+            "en": "A period would leave a fragment before it.",
+            "ru": "Точка оставила бы фрагмент перед собой.",
+            "kk": "Нүкте алдындағы бөлікті толық емес қалдырар еді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-104",
+      "domain": "Standard English Conventions",
+      "skill": "form_structure_sense",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The researcher compared the growth rate of the young trees with ___ of the mature trees.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        "those",
+        "them",
+        "that",
+        "its"
+      ],
+      "key": "C",
+      "answer_en": "that",
+      "explanation": {
+        "en": "That stands for the growth rate.",
+        "ru": "That заменяет the growth rate.",
+        "kk": "That the growth rate тіркесін алмастырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A comparison should match equivalent quantities; singular that can substitute for a singular noun phrase.",
+          "ru": "Сравнение должно сопоставлять однородные величины; that может заменять именную группу в единственном числе.",
+          "kk": "Салыстыру біртекті шамаларды сәйкестендіреді; that жекеше есім тіркесін алмастыра алады."
+        },
+        "hint": {
+          "en": "Identify what quantity is being compared.",
+          "ru": "Найди сравниваемую величину.",
+          "kk": "Салыстырылатын шаманы тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify what quantity is being compared.",
+            "ru": "Найди сравниваемую величину.",
+            "kk": "Салыстырылатын шаманы тап."
+          },
+          {
+            "en": "Is growth rate singular or plural?",
+            "ru": "Growth rate в единственном или множественном числе?",
+            "kk": "Growth rate жекеше ме, көпше ме?"
+          },
+          {
+            "en": "Choose the substitute for the same singular quantity.",
+            "ru": "Выбери замену той же величины в единственном числе.",
+            "kk": "Сол жекеше шаманы алмастыратын сөзді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify what quantity is being compared.",
+            "ru": "Найди сравниваемую величину.",
+            "kk": "Салыстырылатын шаманы тап."
+          },
+          {
+            "en": "Is growth rate singular or plural?",
+            "ru": "Growth rate в единственном или множественном числе?",
+            "kk": "Growth rate жекеше ме, көпше ме?"
+          },
+          {
+            "en": "That stands for the growth rate.",
+            "ru": "That заменяет the growth rate.",
+            "kk": "That the growth rate тіркесін алмастырады."
+          }
+        ],
+        "check": {
+          "en": "That stands for the growth rate.",
+          "ru": "That заменяет the growth rate.",
+          "kk": "That the growth rate тіркесін алмастырады."
+        },
+        "trap": {
+          "en": "Those replaces plural nouns, not singular rate.",
+          "ru": "Those заменяет множественные существительные, не rate.",
+          "kk": "Those жекеше rate емес, көпше зат есімді алмастырады."
+        },
+        "alternative": {
+          "en": "Repeat the noun phrase: with the growth rate of the mature trees.",
+          "ru": "Повтори именную группу: with the growth rate of the mature trees.",
+          "kk": "Есім тіркесін қайтала: with the growth rate of the mature trees."
+        },
+        "mnemonic": {
+          "en": "Compare rate with rate, not rate with trees.",
+          "ru": "Сравни скорость со скоростью, а не с деревьями.",
+          "kk": "Жылдамдықты ағашпен емес, жылдамдықпен салыстыр."
+        },
+        "recall_prompt": {
+          "en": "Write a comparison of the price of one item with that of another.",
+          "ru": "Напиши сравнение цены одного предмета с ценой другого через that.",
+          "kk": "Бір зат бағасын екіншісінікімен that арқылы салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The population of town A exceeds ___ of town B. (that/those)",
+            "ru": "Выполни задание: The population of town A exceeds ___ of town B. (that/those)",
+            "kk": "Тапсырманы орында: The population of town A exceeds ___ of town B. (that/those)"
+          },
+          "answer": "that",
+          "solution": {
+            "en": "That substitutes for singular population.",
+            "ru": "That заменяет population в единственном числе.",
+            "kk": "That жекеше population сөзін алмастырады."
+          }
+        },
+        "option_rationales": {
+          "that": {
+            "en": "That stands for the growth rate.",
+            "ru": "That заменяет the growth rate.",
+            "kk": "That the growth rate тіркесін алмастырады."
+          },
+          "those": {
+            "en": "Those replaces plural nouns, not singular rate.",
+            "ru": "Those заменяет множественные существительные, не rate.",
+            "kk": "Those жекеше rate емес, көпше зат есімді алмастырады."
+          },
+          "them": {
+            "en": "Them would refer to objects or people and makes the comparison mismatched.",
+            "ru": "Them относилось бы к объектам или людям, нарушая сопоставимость.",
+            "kk": "Them нысанға не адамға қатысты болып, салыстыру сәйкестігін бұзады."
+          },
+          "its": {
+            "en": "Its is a possessive determiner and does not supply the needed noun phrase here.",
+            "ru": "Its — притяжательный определитель, не нужная именная группа.",
+            "kk": "Its тәуелдік анықтауыш, мұнда қажетті есім тіркесі емес."
+          }
+        }
+      }
     }
   ]
 }

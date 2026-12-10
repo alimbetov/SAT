@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1241,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1241,transfers);
+            assertEquals(1261,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1261,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -798,6 +798,20 @@ class ExtraLessonTest {
             assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
             for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("rw",n,lang,depth).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("rw",n,lang,transfer.get(n-65)).orElseThrow().correct(),"rw/"+n);
+            assertFalse(bank.checkTransfer("rw",n,lang,"wrong answer").orElseThrow().correct());
+        }
+    }
+    @Test void readingWritingReleaseR2E4(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var primary=java.util.List.of("Observers detected fewer pale lizards on pale rocks than on dark rocks.","The commission required a departure from her usual working process.","The share stayed at 20% in each month, so the claim is not supported.","The courtyard's flexible design accommodated uses beyond its original purpose.","Distributed practice was associated with better average delayed recall in this trial.","frugal","refine","It introduces a counterexample to the assumption in the first sentence.","By accepting the benefit of shade while suggesting a context-dependent alternative.","mixed","Consequently","Residents contributed recycled ceramic pieces for Mira's mural.","For example","Model Y is lighter than X but has a shorter battery life under the same test conditions.","Finally","is",":","had finished",",","that");
+        var transfer=java.util.List.of("A","A","25","A","A","frugal","refine","A","A","mixed","Consequently","A","For example","A","Finally","is",":","had prepared",",","that");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=85;n<=104;n++){
+            assertTrue(bank.check("rw",n,lang,primary.get(n-85)).correct(),"rw/"+n);
+            var e=bank.extra("rw",n,lang).orElseThrow();
+            assertEquals(4,e.options().size());
+            assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
+            for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("rw",n,lang,depth).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("rw",n,lang,transfer.get(n-85)).orElseThrow().correct(),"rw/"+n);
             assertFalse(bank.checkTransfer("rw",n,lang,"wrong answer").orElseThrow().correct());
         }
     }
