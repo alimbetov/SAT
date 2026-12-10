@@ -40,7 +40,29 @@ jobs:
           python3 scripts/build_skill_taxonomy.py --self-test --output skill-evidence/taxonomy.json
           python3 scripts/build_skill_taxonomy.py --output /tmp/taxonomy-repeat.json
           cmp skill-evidence/taxonomy.json /tmp/taxonomy-repeat.json
-          python3 -c 'import json; print(json.dumps(json.load(open("skill-evidence/taxonomy.json"))["summary"], indent=2))'
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          base = Path("skill-evidence")
+          taxonomy = json.loads((base / "taxonomy.json").read_text())
+          matrix = taxonomy["canonicalKnowledgeCoverageMatrix"]
+          manifest = taxonomy["independentReviewManifest"]
+          summary = taxonomy["summary"]
+          assert matrix["summary"]["auditedQuestions"] == summary["questions"]
+          assert matrix["summary"]["auditedCandidates"] == summary["microSkillCandidates"]
+          assert len(manifest["items"]) == summary["questions"]
+          assert matrix["summary"]["independentlyQualifiedCandidates"] == 0
+          assert all(item["decision"] == "PENDING" for item in manifest["items"])
+          for name, value in (
+              ("knowledge-coverage-matrix.json", matrix),
+              ("normalization-review-queue.json", matrix["normalizationReview"]),
+              ("independent-semantic-review-input.json", manifest),
+          ):
+              (base / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps(summary, indent=2))
+          print("Canonical knowledge coverage matrix:")
+          print(json.dumps(matrix["summary"], indent=2))
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: skill-taxonomy-${{ github.sha }}
