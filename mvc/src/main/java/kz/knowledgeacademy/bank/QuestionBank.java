@@ -26,7 +26,7 @@ public final class QuestionBank {
         new Bank("dg","Geometry & Trigonometry","canonical_legacy_drills_geo.json",80),
         new Bank("mm","Mixed Math Practice","canonical_legacy_math_mixed.json",80),
         new Bank("tm","Timed Math Practice (learning)","canonical_legacy_timed_math.json",44),
-        new Bank("ef","English Foundation","r13_3_english_foundation.json",60),
+        new Bank("ef","English Foundation","r13_3_english_foundation.json",72),
         new Bank("rw","SAT Reading & Writing","r13_4_sat_reading_writing.json",60),
         new Bank("de","English Diagnostic","canonical_legacy_english_d1.json",80),
         new Bank("pi","Diagnostic Pilot","canonical_legacy_diagnostic_pilot.json",25)

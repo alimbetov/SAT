@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original English foundation exercises; English target sentences intentionally not translated to preserve assessment. Trilingual instructions and explanations. CEFR labels provisional; independent linguistic review and semantic deduplication pending. Transfer responses are model answers. R13.5 author review: clarified immediate decision, explicit prohibition, formal American English register and model-answer transfer instructions. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending.",
+  "notes": "Original English foundation exercises; English target sentences intentionally not translated to preserve assessment. Trilingual instructions and explanations. CEFR labels provisional; independent linguistic review and semantic deduplication pending. Transfer responses are model answers. R13.5 author review: clarified immediate decision, explicit prohibition, formal American English register and model-answer transfer instructions. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R7.1B: 12 new English practice items (3 per provisional CEFR level), complete candidate EXTRA/H1–H3; independent review pending.",
   "questions": [
     {
       "id": "R13-EF-001",
@@ -7619,6 +7619,1530 @@
             "en": "The clause presents two alternatives.",
             "ru": "В придаточном представлены две альтернативы.",
             "kk": "Бағыныңқыда екі балама берілген."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-061",
+      "level": "A1",
+      "skill": "possessive_noun",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "This is the bicycle that belongs to one boy. It is the ___ bicycle.",
+      "options_en": [
+        "boys",
+        "boy's",
+        "boys'",
+        "boy"
+      ],
+      "key": "B",
+      "answer_en": "boy's",
+      "explanation": {
+        "en": "One boy owns the bicycle; boy's marks singular possession.",
+        "ru": "Велосипед принадлежит одному мальчику; boy's выражает принадлежность в единственном числе.",
+        "kk": "Велосипед бір ұл балаға тиесілі; boy's жекеше тәуелділікті білдіреді."
+      },
+      "transfer": {
+        "stem_en": "The coat belongs to one girl. It is the ___ coat.",
+        "answer_en": "girl's"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A singular noun normally takes apostrophe + s to show possession.",
+          "ru": "У существительного в единственном числе принадлежность обычно обозначается апострофом и s.",
+          "kk": "Жекеше зат есімнің тәуелділік мағынасы әдетте апостроф пен s арқылы беріледі."
+        },
+        "hint": {
+          "en": "Find the owner, not the object owned.",
+          "ru": "Найди владельца, а не предмет владения.",
+          "kk": "Иесін анықта, тиесілі затты емес."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the owner, not the object owned.",
+            "ru": "Найди владельца, а не предмет владения.",
+            "kk": "Иесін анықта, тиесілі затты емес."
+          },
+          {
+            "en": "The owner is exactly one boy.",
+            "ru": "Владелец — один мальчик.",
+            "kk": "Иесі — бір ұл бала."
+          },
+          {
+            "en": "Use the singular possessive ending, not the plural ending.",
+            "ru": "Используй окончание принадлежности единственного числа, а не множественного.",
+            "kk": "Көпше емес, жекеше тәуелдік формасын қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the owner, not the object owned.",
+            "ru": "Найди владельца, а не предмет владения.",
+            "kk": "Иесін анықта, тиесілі затты емес."
+          },
+          {
+            "en": "The owner is exactly one boy.",
+            "ru": "Владелец — один мальчик.",
+            "kk": "Иесі — бір ұл бала."
+          },
+          {
+            "en": "One boy owns the bicycle; boy's marks singular possession.",
+            "ru": "Велосипед принадлежит одному мальчику; boy's выражает принадлежность в единственном числе.",
+            "kk": "Велосипед бір ұл балаға тиесілі; boy's жекеше тәуелділікті білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: This is the bicycle that belongs to one boy. It is the boy's bicycle.",
+          "ru": "Проверь полный ответ: This is the bicycle that belongs to one boy. It is the boy's bicycle.",
+          "kk": "Толық жауапты тексер: This is the bicycle that belongs to one boy. It is the boy's bicycle."
+        },
+        "trap": {
+          "en": "Plural possessive, for multiple boys.",
+          "ru": "Принадлежность нескольким мальчикам.",
+          "kk": "Бірнеше ұл балаға тәуелділік."
+        },
+        "alternative": {
+          "en": "Use the singular possessive ending, not the plural ending.",
+          "ru": "Используй окончание принадлежности единственного числа, а не множественного.",
+          "kk": "Көпше емес, жекеше тәуелдік формасын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The coat belongs to one girl. It is the ___ coat.",
+            "ru": "Заполни пропуск или пропуски по условию: The coat belongs to one girl. It is the ___ coat.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: The coat belongs to one girl. It is the ___ coat."
+          },
+          "answer": "girl's",
+          "solution": {
+            "en": "One owner: girl + 's.",
+            "ru": "Одна владелица: girl + 's.",
+            "kk": "Бір иесі: girl + 's."
+          }
+        },
+        "option_rationales": {
+          "boys": {
+            "en": "Plural without possession.",
+            "ru": "Множественное число без принадлежности.",
+            "kk": "Тәуелдіксіз көпше түр."
+          },
+          "boy's": {
+            "en": "Correct singular possessive.",
+            "ru": "Верная форма принадлежности единственного числа.",
+            "kk": "Жекеше тәуелділіктің дұрыс түрі."
+          },
+          "boys'": {
+            "en": "Plural possessive, for multiple boys.",
+            "ru": "Принадлежность нескольким мальчикам.",
+            "kk": "Бірнеше ұл балаға тәуелділік."
+          },
+          "boy": {
+            "en": "Bare noun does not express the specified possession.",
+            "ru": "Существительное без апострофа не выражает указанную принадлежность.",
+            "kk": "Апострофсыз зат есім берілген тәуелділікті білдірмейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-062",
+      "level": "A1",
+      "skill": "prepositions_place",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The bank is on one side of the bakery and the library is on the other. The bakery is ___ the bank and the library.",
+      "options_en": [
+        "under",
+        "behind",
+        "above",
+        "between"
+      ],
+      "key": "D",
+      "answer_en": "between",
+      "explanation": {
+        "en": "The bakery separates the bank and the library, so between fits.",
+        "ru": "Пекарня расположена между банком и библиотекой, поэтому подходит between.",
+        "kk": "Наубайхана банк пен кітапхананың арасында, сондықтан between сәйкес."
+      },
+      "transfer": {
+        "stem_en": "A chair is in the middle of two tables. It is ___ the tables.",
+        "answer_en": "between"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Between locates something in the space separating two named points.",
+          "ru": "Between обозначает положение между двумя названными объектами.",
+          "kk": "Between екі аталған нысанның арасындағы орынды білдіреді."
+        },
+        "hint": {
+          "en": "Identify the object whose position is described.",
+          "ru": "Определи объект, положение которого описывается.",
+          "kk": "Орны сипатталған нысанды анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the object whose position is described.",
+            "ru": "Определи объект, положение которого описывается.",
+            "kk": "Орны сипатталған нысанды анықта."
+          },
+          {
+            "en": "Notice the two separate reference places.",
+            "ru": "Обрати внимание на два ориентира.",
+            "kk": "Екі бөлек бағдарға назар аудар."
+          },
+          {
+            "en": "Choose the preposition for the space separating two places.",
+            "ru": "Выбери предлог для пространства между двумя местами.",
+            "kk": "Екі жердің арасындағы кеңістікті білдіретін предлогты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the object whose position is described.",
+            "ru": "Определи объект, положение которого описывается.",
+            "kk": "Орны сипатталған нысанды анықта."
+          },
+          {
+            "en": "Notice the two separate reference places.",
+            "ru": "Обрати внимание на два ориентира.",
+            "kk": "Екі бөлек бағдарға назар аудар."
+          },
+          {
+            "en": "The bakery separates the bank and the library, so between fits.",
+            "ru": "Пекарня расположена между банком и библиотекой, поэтому подходит between.",
+            "kk": "Наубайхана банк пен кітапхананың арасында, сондықтан between сәйкес."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: The bank is on one side of the bakery and the library is on the other. The bakery is between the bank and the library.",
+          "ru": "Проверь полный ответ: The bank is on one side of the bakery and the library is on the other. The bakery is between the bank and the library.",
+          "kk": "Толық жауапты тексер: The bank is on one side of the bakery and the library is on the other. The bakery is between the bank and the library."
+        },
+        "trap": {
+          "en": "Below, not in the middle.",
+          "ru": "Под, а не посередине.",
+          "kk": "Арасында емес, астында."
+        },
+        "alternative": {
+          "en": "Choose the preposition for the space separating two places.",
+          "ru": "Выбери предлог для пространства между двумя местами.",
+          "kk": "Екі жердің арасындағы кеңістікті білдіретін предлогты таңда."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A chair is in the middle of two tables. It is ___ the tables.",
+            "ru": "Заполни пропуск или пропуски по условию: A chair is in the middle of two tables. It is ___ the tables.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: A chair is in the middle of two tables. It is ___ the tables."
+          },
+          "answer": "between",
+          "solution": {
+            "en": "The chair separates two reference objects.",
+            "ru": "Стул находится между двумя ориентирами.",
+            "kk": "Орындық екі бағдардың арасында."
+          }
+        },
+        "option_rationales": {
+          "under": {
+            "en": "Below, not in the middle.",
+            "ru": "Под, а не посередине.",
+            "kk": "Арасында емес, астында."
+          },
+          "behind": {
+            "en": "At the back; the text gives two sides.",
+            "ru": "Позади; условие задаёт две стороны.",
+            "kk": "Артында; шарт екі жақты береді."
+          },
+          "above": {
+            "en": "Higher than something.",
+            "ru": "Выше чего-либо.",
+            "kk": "Бір нәрседен жоғары."
+          },
+          "between": {
+            "en": "Correct: in the space separating them.",
+            "ru": "Верно: в пространстве между ними.",
+            "kk": "Дұрыс: олардың арасындағы кеңістікте."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-063",
+      "level": "A1",
+      "skill": "short_answers",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Are the classroom doors locked? — Yes, ___.",
+      "options_en": [
+        "they are",
+        "they do",
+        "it is",
+        "are they"
+      ],
+      "key": "A",
+      "answer_en": "they are",
+      "explanation": {
+        "en": "The question uses are and the plural subject doors, so the answer is they are.",
+        "ru": "Вопрос использует are и множественное doors, поэтому ответ they are.",
+        "kk": "Сұрақта are және көпше doors бар, сондықтан жауап they are."
+      },
+      "transfer": {
+        "stem_en": "Is the window open? — Yes, ___.",
+        "answer_en": "it is"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A short answer repeats the auxiliary and replaces the subject with the matching pronoun.",
+          "ru": "В кратком ответе повторяется вспомогательный глагол, а подлежащее заменяется подходящим местоимением.",
+          "kk": "Қысқа жауапта көмекші етістік қайталанып, бастауыш сәйкес есімдікпен ауыстырылады."
+        },
+        "hint": {
+          "en": "Find the verb at the start of the question.",
+          "ru": "Найди глагол в начале вопроса.",
+          "kk": "Сұрақ басындағы етістікті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the verb at the start of the question.",
+            "ru": "Найди глагол в начале вопроса.",
+            "kk": "Сұрақ басындағы етістікті тап."
+          },
+          {
+            "en": "Doors is plural; choose the matching pronoun.",
+            "ru": "Doors во множественном числе; выбери местоимение.",
+            "kk": "Doors көпше түрде; сәйкес есімдікті таңда."
+          },
+          {
+            "en": "Use affirmative statement order after Yes.",
+            "ru": "После Yes используй порядок утверждения.",
+            "kk": "Yes-тен кейін хабарлы сөйлем тәртібін қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the verb at the start of the question.",
+            "ru": "Найди глагол в начале вопроса.",
+            "kk": "Сұрақ басындағы етістікті тап."
+          },
+          {
+            "en": "Doors is plural; choose the matching pronoun.",
+            "ru": "Doors во множественном числе; выбери местоимение.",
+            "kk": "Doors көпше түрде; сәйкес есімдікті таңда."
+          },
+          {
+            "en": "The question uses are and the plural subject doors, so the answer is they are.",
+            "ru": "Вопрос использует are и множественное doors, поэтому ответ they are.",
+            "kk": "Сұрақта are және көпше doors бар, сондықтан жауап they are."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: Are the classroom doors locked? — Yes, they are.",
+          "ru": "Проверь полный ответ: Are the classroom doors locked? — Yes, they are.",
+          "kk": "Толық жауапты тексер: Are the classroom doors locked? — Yes, they are."
+        },
+        "trap": {
+          "en": "Do is not the auxiliary used in this question.",
+          "ru": "В вопросе нет вспомогательного do.",
+          "kk": "Бұл сұрақта do көмекшісі жоқ."
+        },
+        "alternative": {
+          "en": "Use affirmative statement order after Yes.",
+          "ru": "После Yes используй порядок утверждения.",
+          "kk": "Yes-тен кейін хабарлы сөйлем тәртібін қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Is the window open? — Yes, ___.",
+            "ru": "Заполни пропуск или пропуски по условию: Is the window open? — Yes, ___.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: Is the window open? — Yes, ___."
+          },
+          "answer": "it is",
+          "solution": {
+            "en": "Window is singular; repeat is after it.",
+            "ru": "Window в единственном числе; повтори is после it.",
+            "kk": "Window жекеше; it-тен кейін is қайтала."
+          }
+        },
+        "option_rationales": {
+          "they are": {
+            "en": "Correct: plural pronoun plus are.",
+            "ru": "Верно: множественное местоимение и are.",
+            "kk": "Дұрыс: көпше есімдік пен are."
+          },
+          "they do": {
+            "en": "Do is not the auxiliary used in this question.",
+            "ru": "В вопросе нет вспомогательного do.",
+            "kk": "Бұл сұрақта do көмекшісі жоқ."
+          },
+          "it is": {
+            "en": "It is singular, unlike doors.",
+            "ru": "It — единственное число, в отличие от doors.",
+            "kk": "It жекеше, doors көпше."
+          },
+          "are they": {
+            "en": "This is question order, not short-answer order.",
+            "ru": "Это порядок вопроса, а не краткого ответа.",
+            "kk": "Бұл сұрақ тәртібі, қысқа жауап емес."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-064",
+      "level": "A2",
+      "skill": "too_enough",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The box weighs 40 kg. I cannot lift it alone: it is ___ heavy for me to lift.",
+      "options_en": [
+        "enough",
+        "such",
+        "too",
+        "many"
+      ],
+      "key": "C",
+      "answer_en": "too",
+      "explanation": {
+        "en": "The weight prevents lifting, so too heavy to lift expresses the result.",
+        "ru": "Вес мешает поднять коробку, поэтому too heavy to lift передаёт результат.",
+        "kk": "Салмақ көтеруге кедергі, сондықтан too heavy to lift нәтижені білдіреді."
+      },
+      "transfer": {
+        "stem_en": "The tea is boiling hot. It is ___ hot to drink now.",
+        "answer_en": "too"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Too + adjective + infinitive expresses an excessive degree preventing an action.",
+          "ru": "Too + прилагательное + инфинитив выражает чрезмерную степень, мешающую действию.",
+          "kk": "Too + сын есім + инфинитив әрекетке кедергі болатын шамадан тыс дәрежені білдіреді."
+        },
+        "hint": {
+          "en": "Read the stated consequence: the speaker cannot lift it.",
+          "ru": "Прочитай следствие: говорящий не может поднять коробку.",
+          "kk": "Салдарын оқы: сөйлеуші қорапты көтере алмайды."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the stated consequence: the speaker cannot lift it.",
+            "ru": "Прочитай следствие: говорящий не может поднять коробку.",
+            "kk": "Салдарын оқы: сөйлеуші қорапты көтере алмайды."
+          },
+          {
+            "en": "Decide whether the weight is sufficient or excessive.",
+            "ru": "Определи, достаточен вес или чрезмерен.",
+            "kk": "Салмақ жеткілікті ме, әлде шамадан тыс па, анықта."
+          },
+          {
+            "en": "The missing word comes directly before the adjective heavy.",
+            "ru": "Пропуск стоит прямо перед прилагательным heavy.",
+            "kk": "Бос орын heavy сын есімінің алдында."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read the stated consequence: the speaker cannot lift it.",
+            "ru": "Прочитай следствие: говорящий не может поднять коробку.",
+            "kk": "Салдарын оқы: сөйлеуші қорапты көтере алмайды."
+          },
+          {
+            "en": "Decide whether the weight is sufficient or excessive.",
+            "ru": "Определи, достаточен вес или чрезмерен.",
+            "kk": "Салмақ жеткілікті ме, әлде шамадан тыс па, анықта."
+          },
+          {
+            "en": "The weight prevents lifting, so too heavy to lift expresses the result.",
+            "ru": "Вес мешает поднять коробку, поэтому too heavy to lift передаёт результат.",
+            "kk": "Салмақ көтеруге кедергі, сондықтан too heavy to lift нәтижені білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: The box weighs 40 kg. I cannot lift it alone: it is too heavy for me to lift.",
+          "ru": "Проверь полный ответ: The box weighs 40 kg. I cannot lift it alone: it is too heavy for me to lift.",
+          "kk": "Толық жауапты тексер: The box weighs 40 kg. I cannot lift it alone: it is too heavy for me to lift."
+        },
+        "trap": {
+          "en": "Many modifies countable plural nouns, not heavy.",
+          "ru": "Many определяет исчисляемые существительные во множественном числе, не heavy.",
+          "kk": "Many көпше саналатын зат есімдерді анықтайды, heavy сөзін емес."
+        },
+        "alternative": {
+          "en": "The missing word comes directly before the adjective heavy.",
+          "ru": "Пропуск стоит прямо перед прилагательным heavy.",
+          "kk": "Бос орын heavy сын есімінің алдында."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The tea is boiling hot. It is ___ hot to drink now.",
+            "ru": "Заполни пропуск или пропуски по условию: The tea is boiling hot. It is ___ hot to drink now.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: The tea is boiling hot. It is ___ hot to drink now."
+          },
+          "answer": "too",
+          "solution": {
+            "en": "The excessive temperature prevents drinking.",
+            "ru": "Слишком высокая температура мешает пить.",
+            "kk": "Шамадан тыс температура ішуге кедергі."
+          }
+        },
+        "option_rationales": {
+          "enough": {
+            "en": "Enough normally follows an adjective and means sufficient.",
+            "ru": "Enough обычно стоит после прилагательного и означает достаточность.",
+            "kk": "Enough әдетте сын есімнен кейін тұрып, жеткіліктілікті білдіреді."
+          },
+          "such": {
+            "en": "Such requires a noun phrase in this pattern.",
+            "ru": "Such в этой конструкции требует именной группы.",
+            "kk": "Such бұл құрылымда зат есімді тіркесті қажет етеді."
+          },
+          "too": {
+            "en": "Correct: excessive weight prevents lifting.",
+            "ru": "Верно: чрезмерный вес мешает поднять.",
+            "kk": "Дұрыс: артық салмақ көтеруге кедергі."
+          },
+          "many": {
+            "en": "Many modifies countable plural nouns, not heavy.",
+            "ru": "Many определяет исчисляемые существительные во множественном числе, не heavy.",
+            "kk": "Many көпше саналатын зат есімдерді анықтайды, heavy сөзін емес."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-065",
+      "level": "A2",
+      "skill": "equal_comparison",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The red rope and the blue rope are both exactly 5 metres long. The red rope is ___ the blue rope.",
+      "options_en": [
+        "longer than",
+        "as long as",
+        "the longest",
+        "as longer as"
+      ],
+      "key": "B",
+      "answer_en": "as long as",
+      "explanation": {
+        "en": "The equal lengths require as long as.",
+        "ru": "Одинаковые длины требуют as long as.",
+        "kk": "Бірдей ұзындықтар as long as құрылымын қажет етеді."
+      },
+      "transfer": {
+        "stem_en": "Both bags weigh 2 kg. This bag is ___ heavy ___ that one. Enter the two missing words separated by a space.",
+        "answer_en": "as as"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "As + positive adjective + as expresses equality of degree.",
+          "ru": "As + прилагательное в обычной форме + as выражает равенство степени.",
+          "kk": "As + сын есімнің жай шырайы + as дәреженің теңдігін білдіреді."
+        },
+        "hint": {
+          "en": "Compare the two given measurements.",
+          "ru": "Сравни два указанных измерения.",
+          "kk": "Берілген екі өлшемді салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the two given measurements.",
+            "ru": "Сравни два указанных измерения.",
+            "kk": "Берілген екі өлшемді салыстыр."
+          },
+          {
+            "en": "Neither rope is longer than the other.",
+            "ru": "Ни одна верёвка не длиннее другой.",
+            "kk": "Екі арқанның ешқайсысы екіншісінен ұзын емес."
+          },
+          {
+            "en": "Equality uses the basic adjective between two matching comparison words.",
+            "ru": "Для равенства используется обычная форма прилагательного между двумя одинаковыми словами сравнения.",
+            "kk": "Теңдік үшін сын есімнің жай түрі екі бірдей салыстыру сөзінің арасында тұрады."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Compare the two given measurements.",
+            "ru": "Сравни два указанных измерения.",
+            "kk": "Берілген екі өлшемді салыстыр."
+          },
+          {
+            "en": "Neither rope is longer than the other.",
+            "ru": "Ни одна верёвка не длиннее другой.",
+            "kk": "Екі арқанның ешқайсысы екіншісінен ұзын емес."
+          },
+          {
+            "en": "The equal lengths require as long as.",
+            "ru": "Одинаковые длины требуют as long as.",
+            "kk": "Бірдей ұзындықтар as long as құрылымын қажет етеді."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: The red rope and the blue rope are both exactly 5 metres long. The red rope is as long as the blue rope.",
+          "ru": "Проверь полный ответ: The red rope and the blue rope are both exactly 5 metres long. The red rope is as long as the blue rope.",
+          "kk": "Толық жауапты тексер: The red rope and the blue rope are both exactly 5 metres long. The red rope is as long as the blue rope."
+        },
+        "trap": {
+          "en": "Superlative does not fit before the second rope.",
+          "ru": "Превосходная степень не подходит перед второй верёвкой.",
+          "kk": "Күшейтпелі шырай екінші арқанның алдында сәйкес емес."
+        },
+        "alternative": {
+          "en": "Equality uses the basic adjective between two matching comparison words.",
+          "ru": "Для равенства используется обычная форма прилагательного между двумя одинаковыми словами сравнения.",
+          "kk": "Теңдік үшін сын есімнің жай түрі екі бірдей салыстыру сөзінің арасында тұрады."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Both bags weigh 2 kg. This bag is ___ heavy ___ that one. Enter the two missing words separated by a space.",
+            "ru": "Заполни пропуск или пропуски по условию: Both bags weigh 2 kg. This bag is ___ heavy ___ that one. Enter the two missing words separated by a space.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: Both bags weigh 2 kg. This bag is ___ heavy ___ that one. Enter the two missing words separated by a space."
+          },
+          "answer": "as as",
+          "solution": {
+            "en": "The equal weights require as heavy as.",
+            "ru": "Одинаковый вес требует as heavy as.",
+            "kk": "Бірдей салмақ as heavy as құрылымын талап етеді."
+          }
+        },
+        "option_rationales": {
+          "longer than": {
+            "en": "Claims unequal lengths.",
+            "ru": "Утверждает неравенство длин.",
+            "kk": "Ұзындықтар тең емес дейді."
+          },
+          "as long as": {
+            "en": "Correct equality pattern.",
+            "ru": "Верная конструкция равенства.",
+            "kk": "Теңдіктің дұрыс құрылымы."
+          },
+          "the longest": {
+            "en": "Superlative does not fit before the second rope.",
+            "ru": "Превосходная степень не подходит перед второй верёвкой.",
+            "kk": "Күшейтпелі шырай екінші арқанның алдында сәйкес емес."
+          },
+          "as longer as": {
+            "en": "Use long, not longer, inside as...as.",
+            "ru": "В as...as нужно long, а не longer.",
+            "kk": "As...as ішінде longer емес, long қолданылады."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-066",
+      "level": "A2",
+      "skill": "past_simple_question",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Which question correctly asks about a finished action yesterday?",
+      "options_en": [
+        "Did she wrote the email?",
+        "Does she write the email yesterday?",
+        "Did she writing the email?",
+        "Did she write the email?"
+      ],
+      "key": "D",
+      "answer_en": "Did she write the email?",
+      "explanation": {
+        "en": "Did carries past tense; write remains in base form.",
+        "ru": "Did выражает прошедшее время; write остаётся в начальной форме.",
+        "kk": "Did өткен шақты білдіреді; write бастапқы түрде қалады."
+      },
+      "transfer": {
+        "stem_en": "Did you ___ the tickets yesterday? (buy)",
+        "answer_en": "buy"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Past simple questions with ordinary verbs use did + subject + base verb.",
+          "ru": "Вопросы Past Simple с обычными глаголами строятся как did + подлежащее + начальная форма глагола.",
+          "kk": "Жай етістіктермен Past Simple сұрағы did + бастауыш + етістіктің негізгі түрі арқылы жасалады."
+        },
+        "hint": {
+          "en": "Yesterday places the action in the finished past.",
+          "ru": "Yesterday указывает на завершённое прошлое.",
+          "kk": "Yesterday аяқталған өткен шақты білдіреді."
+        },
+        "progressive_hints": [
+          {
+            "en": "Yesterday places the action in the finished past.",
+            "ru": "Yesterday указывает на завершённое прошлое.",
+            "kk": "Yesterday аяқталған өткен шақты білдіреді."
+          },
+          {
+            "en": "Find the past-tense auxiliary.",
+            "ru": "Найди вспомогательный глагол прошедшего времени.",
+            "kk": "Өткен шақ көмекшісін тап."
+          },
+          {
+            "en": "After that auxiliary, the main verb returns to its base form.",
+            "ru": "После этого вспомогательного глагола основной принимает начальную форму.",
+            "kk": "Осы көмекшіден кейін негізгі етістік бастапқы түріне қайтады."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Yesterday places the action in the finished past.",
+            "ru": "Yesterday указывает на завершённое прошлое.",
+            "kk": "Yesterday аяқталған өткен шақты білдіреді."
+          },
+          {
+            "en": "Find the past-tense auxiliary.",
+            "ru": "Найди вспомогательный глагол прошедшего времени.",
+            "kk": "Өткен шақ көмекшісін тап."
+          },
+          {
+            "en": "Did carries past tense; write remains in base form.",
+            "ru": "Did выражает прошедшее время; write остаётся в начальной форме.",
+            "kk": "Did өткен шақты білдіреді; write бастапқы түрде қалады."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: Did she write the email?",
+          "ru": "Проверь полный ответ: Did she write the email?",
+          "kk": "Толық жауапты тексер: Did she write the email?"
+        },
+        "trap": {
+          "en": "Past is marked twice: did and wrote.",
+          "ru": "Прошедшее время выражено дважды: did и wrote.",
+          "kk": "Өткен шақ екі рет белгіленген: did және wrote."
+        },
+        "alternative": {
+          "en": "After that auxiliary, the main verb returns to its base form.",
+          "ru": "После этого вспомогательного глагола основной принимает начальную форму.",
+          "kk": "Осы көмекшіден кейін негізгі етістік бастапқы түріне қайтады."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Did you ___ the tickets yesterday? (buy)",
+            "ru": "Заполни пропуск или пропуски по условию: Did you ___ the tickets yesterday? (buy)",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: Did you ___ the tickets yesterday? (buy)"
+          },
+          "answer": "buy",
+          "solution": {
+            "en": "Did already carries past tense.",
+            "ru": "Did уже выражает прошедшее время.",
+            "kk": "Did өткен шақты білдіріп тұр."
+          }
+        },
+        "option_rationales": {
+          "Did she wrote the email?": {
+            "en": "Past is marked twice: did and wrote.",
+            "ru": "Прошедшее время выражено дважды: did и wrote.",
+            "kk": "Өткен шақ екі рет белгіленген: did және wrote."
+          },
+          "Does she write the email yesterday?": {
+            "en": "Does marks present, not past.",
+            "ru": "Does выражает настоящее, не прошлое.",
+            "kk": "Does осы шақты білдіреді, өткен емес."
+          },
+          "Did she writing the email?": {
+            "en": "Writing is not the base form.",
+            "ru": "Writing не является начальной формой.",
+            "kk": "Writing бастапқы түр емес."
+          },
+          "Did she write the email?": {
+            "en": "Correct did + subject + base verb.",
+            "ru": "Верно: did + подлежащее + начальная форма.",
+            "kk": "Дұрыс: did + бастауыш + негізгі түр."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-067",
+      "level": "B1",
+      "skill": "modal_passive",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Under the new rules, every application must ___ by two reviewers before approval.",
+      "options_en": [
+        "check",
+        "be checked",
+        "have checking",
+        "been checked"
+      ],
+      "key": "B",
+      "answer_en": "be checked",
+      "explanation": {
+        "en": "The application receives checking, so must be checked is the modal passive.",
+        "ru": "Заявление проверяют, поэтому must be checked — модальная пассивная конструкция.",
+        "kk": "Өтінім тексеріледі, сондықтан must be checked — модаль ырықсыз етіс."
+      },
+      "transfer": {
+        "stem_en": "All bags should ___ before loading. (inspect; use the passive)",
+        "answer_en": "be inspected"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Modal passive uses modal + be + past participle.",
+          "ru": "Пассивная конструкция с модальным глаголом: modal + be + причастие прошедшего времени.",
+          "kk": "Модаль етістікті ырықсыз етіс: modal + be + өткен шақ есімшесі."
+        },
+        "hint": {
+          "en": "Is the application performing or receiving the action?",
+          "ru": "Заявление выполняет действие или над ним совершают действие?",
+          "kk": "Өтінім әрекетті орындай ма, әлде әрекет оған жасала ма?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Is the application performing or receiving the action?",
+            "ru": "Заявление выполняет действие или над ним совершают действие?",
+            "kk": "Өтінім әрекетті орындай ма, әлде әрекет оған жасала ма?"
+          },
+          {
+            "en": "The phrase by two reviewers names the agents.",
+            "ru": "By two reviewers называет исполнителей.",
+            "kk": "By two reviewers әрекет орындаушыларын атайды."
+          },
+          {
+            "en": "After must, use the base form of the passive auxiliary and the participle.",
+            "ru": "После must используй начальную форму пассивного вспомогательного глагола и причастие.",
+            "kk": "Must-тен кейін ырықсыз етіс көмекшісінің негізгі түрін және есімшені қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Is the application performing or receiving the action?",
+            "ru": "Заявление выполняет действие или над ним совершают действие?",
+            "kk": "Өтінім әрекетті орындай ма, әлде әрекет оған жасала ма?"
+          },
+          {
+            "en": "The phrase by two reviewers names the agents.",
+            "ru": "By two reviewers называет исполнителей.",
+            "kk": "By two reviewers әрекет орындаушыларын атайды."
+          },
+          {
+            "en": "The application receives checking, so must be checked is the modal passive.",
+            "ru": "Заявление проверяют, поэтому must be checked — модальная пассивная конструкция.",
+            "kk": "Өтінім тексеріледі, сондықтан must be checked — модаль ырықсыз етіс."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: Under the new rules, every application must be checked by two reviewers before approval.",
+          "ru": "Проверь полный ответ: Under the new rules, every application must be checked by two reviewers before approval.",
+          "kk": "Толық жауапты тексер: Under the new rules, every application must be checked by two reviewers before approval."
+        },
+        "trap": {
+          "en": "Not a grammatical modal passive.",
+          "ru": "Не образует грамматическую модальную пассивную форму.",
+          "kk": "Грамматикалық модаль ырықсыз түр емес."
+        },
+        "alternative": {
+          "en": "After must, use the base form of the passive auxiliary and the participle.",
+          "ru": "После must используй начальную форму пассивного вспомогательного глагола и причастие.",
+          "kk": "Must-тен кейін ырықсыз етіс көмекшісінің негізгі түрін және есімшені қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "All bags should ___ before loading. (inspect; use the passive)",
+            "ru": "Заполни пропуск или пропуски по условию: All bags should ___ before loading. (inspect; use the passive)",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: All bags should ___ before loading. (inspect; use the passive)"
+          },
+          "answer": "be inspected",
+          "solution": {
+            "en": "Should + be + inspected forms the passive.",
+            "ru": "Should + be + inspected образует пассив.",
+            "kk": "Should + be + inspected ырықсыз етіс жасайды."
+          }
+        },
+        "option_rationales": {
+          "check": {
+            "en": "Active verb incorrectly makes the application the checker.",
+            "ru": "Активный глагол ошибочно делает заявление проверяющим.",
+            "kk": "Белсенді етістік өтінімді тексеруші етеді."
+          },
+          "be checked": {
+            "en": "Correct modal passive.",
+            "ru": "Верная модальная пассивная форма.",
+            "kk": "Дұрыс модаль ырықсыз түр."
+          },
+          "have checking": {
+            "en": "Not a grammatical modal passive.",
+            "ru": "Не образует грамматическую модальную пассивную форму.",
+            "kk": "Грамматикалық модаль ырықсыз түр емес."
+          },
+          "been checked": {
+            "en": "Been requires another auxiliary here.",
+            "ru": "Been здесь требует другого вспомогательного глагола.",
+            "kk": "Been мұнда басқа көмекші етістікті қажет етеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-068",
+      "level": "B1",
+      "skill": "reported_command",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The instructor told us, 'Do not open the door.' Report the instruction: The instructor told us ___ the door.",
+      "options_en": [
+        "don't open",
+        "not opening",
+        "to not opened",
+        "not to open"
+      ],
+      "key": "D",
+      "answer_en": "not to open",
+      "explanation": {
+        "en": "Told us not to open reports the negative command.",
+        "ru": "Told us not to open передаёт отрицательную команду.",
+        "kk": "Told us not to open теріс бұйрықты жеткізеді."
+      },
+      "transfer": {
+        "stem_en": "The coach said to me, 'Do not run.' Complete: The coach told me ___ run.",
+        "answer_en": "not to"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Report negative commands with tell + object + not to + base verb.",
+          "ru": "Отрицательные команды передаются как tell + дополнение + not to + начальная форма.",
+          "kk": "Теріс бұйрық tell + толықтауыш + not to + негізгі етістік түрінде беріледі."
+        },
+        "hint": {
+          "en": "Identify the reporting verb and its object.",
+          "ru": "Определи глагол передачи речи и дополнение.",
+          "kk": "Төл сөзді жеткізетін етістік пен толықтауышты анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the reporting verb and its object.",
+            "ru": "Определи глагол передачи речи и дополнение.",
+            "kk": "Төл сөзді жеткізетін етістік пен толықтауышты анықта."
+          },
+          {
+            "en": "This is a negative command, not a statement.",
+            "ru": "Это отрицательная команда, а не утверждение.",
+            "kk": "Бұл хабарлы сөйлем емес, теріс бұйрық."
+          },
+          {
+            "en": "Use a negative infinitive after told us.",
+            "ru": "После told us используй отрицательный инфинитив.",
+            "kk": "Told us-тен кейін теріс инфинитив қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the reporting verb and its object.",
+            "ru": "Определи глагол передачи речи и дополнение.",
+            "kk": "Төл сөзді жеткізетін етістік пен толықтауышты анықта."
+          },
+          {
+            "en": "This is a negative command, not a statement.",
+            "ru": "Это отрицательная команда, а не утверждение.",
+            "kk": "Бұл хабарлы сөйлем емес, теріс бұйрық."
+          },
+          {
+            "en": "Told us not to open reports the negative command.",
+            "ru": "Told us not to open передаёт отрицательную команду.",
+            "kk": "Told us not to open теріс бұйрықты жеткізеді."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: The instructor told us, 'Do not open the door.' Report the instruction: The instructor told us not to open the door.",
+          "ru": "Проверь полный ответ: The instructor told us, 'Do not open the door.' Report the instruction: The instructor told us not to open the door.",
+          "kk": "Толық жауапты тексер: The instructor told us, 'Do not open the door.' Report the instruction: The instructor told us not to open the door."
+        },
+        "trap": {
+          "en": "Direct imperative cannot follow told us in this structure.",
+          "ru": "Прямое повеление не подходит после told us в этой конструкции.",
+          "kk": "Тікелей бұйрық told us-тен кейін бұл құрылымда сәйкес емес."
+        },
+        "alternative": {
+          "en": "Use a negative infinitive after told us.",
+          "ru": "После told us используй отрицательный инфинитив.",
+          "kk": "Told us-тен кейін теріс инфинитив қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The coach said to me, 'Do not run.' Complete: The coach told me ___ run.",
+            "ru": "Заполни пропуск или пропуски по условию: The coach said to me, 'Do not run.' Complete: The coach told me ___ run.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: The coach said to me, 'Do not run.' Complete: The coach told me ___ run."
+          },
+          "answer": "not to",
+          "solution": {
+            "en": "Use told + object + not to + verb.",
+            "ru": "Используй told + дополнение + not to + глагол.",
+            "kk": "Told + толықтауыш + not to + етістік қолдан."
+          }
+        },
+        "option_rationales": {
+          "don't open": {
+            "en": "Direct imperative cannot follow told us in this structure.",
+            "ru": "Прямое повеление не подходит после told us в этой конструкции.",
+            "kk": "Тікелей бұйрық told us-тен кейін бұл құрылымда сәйкес емес."
+          },
+          "not opening": {
+            "en": "Gerund does not fit the reporting pattern.",
+            "ru": "Герундий не подходит в этой модели передачи речи.",
+            "kk": "Герундий бұл хабарлау үлгісіне сәйкес емес."
+          },
+          "to not opened": {
+            "en": "Opened is not the infinitive base form.",
+            "ru": "Opened не является начальной формой инфинитива.",
+            "kk": "Opened инфинитивтің бастапқы түрі емес."
+          },
+          "not to open": {
+            "en": "Correct negative infinitive.",
+            "ru": "Верный отрицательный инфинитив.",
+            "kk": "Дұрыс теріс инфинитив."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-069",
+      "level": "B1",
+      "skill": "present_perfect_yet",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The parcel has not arrived ___. We are still waiting. Choose the usual word for an expected event that has not happened.",
+      "options_en": [
+        "since",
+        "ago",
+        "yet",
+        "ever since"
+      ],
+      "key": "C",
+      "answer_en": "yet",
+      "explanation": {
+        "en": "Has not arrived yet means the parcel remains expected.",
+        "ru": "Has not arrived yet означает, что посылку всё ещё ждут.",
+        "kk": "Has not arrived yet сәлемдеме әлі күтілетінін білдіреді."
+      },
+      "transfer": {
+        "stem_en": "The train has not left ___. We still have time to board.",
+        "answer_en": "yet"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Yet in a negative present-perfect clause signals an expected event that has not happened up to now.",
+          "ru": "Yet в отрицательном Present Perfect обозначает ожидаемое событие, ещё не произошедшее к настоящему.",
+          "kk": "Болымсыз Present Perfect-тегі yet осы уақытқа дейін болмаған күтілетін оқиғаны білдіреді."
+        },
+        "hint": {
+          "en": "Read has not arrived and still waiting together.",
+          "ru": "Прочитай has not arrived вместе со still waiting.",
+          "kk": "Has not arrived пен still waiting тіркестерін бірге оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read has not arrived and still waiting together.",
+            "ru": "Прочитай has not arrived вместе со still waiting.",
+            "kk": "Has not arrived пен still waiting тіркестерін бірге оқы."
+          },
+          {
+            "en": "The gap does not introduce a starting time or a finished past time.",
+            "ru": "Пропуск не вводит начальный момент или завершённое прошлое.",
+            "kk": "Бос орын бастапқы уақытты не аяқталған өткенді білдірмейді."
+          },
+          {
+            "en": "Choose the adverb typical at the end of a negative clause for something expected.",
+            "ru": "Выбери наречие, типичное в конце отрицания для ожидаемого события.",
+            "kk": "Күтілетін оқиға үшін болымсыз сөйлем соңына тән үстеуді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read has not arrived and still waiting together.",
+            "ru": "Прочитай has not arrived вместе со still waiting.",
+            "kk": "Has not arrived пен still waiting тіркестерін бірге оқы."
+          },
+          {
+            "en": "The gap does not introduce a starting time or a finished past time.",
+            "ru": "Пропуск не вводит начальный момент или завершённое прошлое.",
+            "kk": "Бос орын бастапқы уақытты не аяқталған өткенді білдірмейді."
+          },
+          {
+            "en": "Has not arrived yet means the parcel remains expected.",
+            "ru": "Has not arrived yet означает, что посылку всё ещё ждут.",
+            "kk": "Has not arrived yet сәлемдеме әлі күтілетінін білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: The parcel has not arrived yet. We are still waiting. Choose the usual word for an expected event that has not happened.",
+          "ru": "Проверь полный ответ: The parcel has not arrived yet. We are still waiting. Choose the usual word for an expected event that has not happened.",
+          "kk": "Толық жауапты тексер: The parcel has not arrived yet. We are still waiting. Choose the usual word for an expected event that has not happened."
+        },
+        "trap": {
+          "en": "Ever since requires a prior reference point absent here.",
+          "ru": "Ever since требует предшествующей точки отсчёта, которой здесь нет.",
+          "kk": "Ever since мұнда жоқ бұрынғы уақыт нүктесін қажет етеді."
+        },
+        "alternative": {
+          "en": "Choose the adverb typical at the end of a negative clause for something expected.",
+          "ru": "Выбери наречие, типичное в конце отрицания для ожидаемого события.",
+          "kk": "Күтілетін оқиға үшін болымсыз сөйлем соңына тән үстеуді таңда."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The train has not left ___. We still have time to board.",
+            "ru": "Заполни пропуск или пропуски по условию: The train has not left ___. We still have time to board.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: The train has not left ___. We still have time to board."
+          },
+          "answer": "yet",
+          "solution": {
+            "en": "The departure is expected but has not occurred.",
+            "ru": "Отправление ожидается, но ещё не произошло.",
+            "kk": "Жөнелу күтіледі, бірақ әлі болмаған."
+          }
+        },
+        "option_rationales": {
+          "since": {
+            "en": "Since needs a starting point in this context.",
+            "ru": "Since здесь требует начального момента.",
+            "kk": "Since мұнда бастапқы уақытты қажет етеді."
+          },
+          "ago": {
+            "en": "Ago normally follows a duration referring to finished past time.",
+            "ru": "Ago обычно следует за периодом, относящимся к завершённому прошлому.",
+            "kk": "Ago әдетте аяқталған өткен уақыт аралығынан кейін тұрады."
+          },
+          "yet": {
+            "en": "Correct for a still-expected event.",
+            "ru": "Верно для всё ещё ожидаемого события.",
+            "kk": "Әлі күтілетін оқиға үшін дұрыс."
+          },
+          "ever since": {
+            "en": "Ever since requires a prior reference point absent here.",
+            "ru": "Ever since требует предшествующей точки отсчёта, которой здесь нет.",
+            "kk": "Ever since мұнда жоқ бұрынғы уақыт нүктесін қажет етеді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-070",
+      "level": "B2",
+      "skill": "future_perfect",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "By the end of next June, the team ___ all twelve scheduled interviews. Choose the future perfect form.",
+      "options_en": [
+        "will have completed",
+        "will completing",
+        "had completed",
+        "has completed"
+      ],
+      "key": "A",
+      "answer_en": "will have completed",
+      "explanation": {
+        "en": "Will have completed places completion no later than the future deadline.",
+        "ru": "Will have completed помещает завершение не позднее будущего срока.",
+        "kk": "Will have completed аяқталуды болашақ мерзімнен кеш емес деп көрсетеді."
+      },
+      "transfer": {
+        "stem_en": "By Friday next week, she ___ the report. (finish; use future perfect)",
+        "answer_en": "will have finished"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Future perfect views an action as completed by a future reference time: will have + past participle.",
+          "ru": "Future Perfect представляет действие завершённым к будущему моменту: will have + причастие прошедшего времени.",
+          "kk": "Future Perfect әрекетті болашақ уақытқа дейін аяқталған деп көрсетеді: will have + өткен шақ есімшесі."
+        },
+        "hint": {
+          "en": "Identify the reference time at the end of next June.",
+          "ru": "Определи точку отсчёта в конце следующего июня.",
+          "kk": "Келесі маусымның соңындағы уақыт нүктесін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the reference time at the end of next June.",
+            "ru": "Определи точку отсчёта в конце следующего июня.",
+            "kk": "Келесі маусымның соңындағы уақыт нүктесін анықта."
+          },
+          {
+            "en": "The action must be viewed as completed by that time.",
+            "ru": "Действие рассматривается как завершённое к этому моменту.",
+            "kk": "Әрекет сол уақытқа дейін аяқталған деп қаралады."
+          },
+          {
+            "en": "Combine the future auxiliary with the perfect auxiliary and a participle.",
+            "ru": "Соедини вспомогательные глаголы будущего и перфекта с причастием.",
+            "kk": "Келер шақ пен перфект көмекшілерін есімшемен біріктір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the reference time at the end of next June.",
+            "ru": "Определи точку отсчёта в конце следующего июня.",
+            "kk": "Келесі маусымның соңындағы уақыт нүктесін анықта."
+          },
+          {
+            "en": "The action must be viewed as completed by that time.",
+            "ru": "Действие рассматривается как завершённое к этому моменту.",
+            "kk": "Әрекет сол уақытқа дейін аяқталған деп қаралады."
+          },
+          {
+            "en": "Will have completed places completion no later than the future deadline.",
+            "ru": "Will have completed помещает завершение не позднее будущего срока.",
+            "kk": "Will have completed аяқталуды болашақ мерзімнен кеш емес деп көрсетеді."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: By the end of next June, the team will have completed all twelve scheduled interviews. Choose the future perfect form.",
+          "ru": "Проверь полный ответ: By the end of next June, the team will have completed all twelve scheduled interviews. Choose the future perfect form.",
+          "kk": "Толық жауапты тексер: By the end of next June, the team will have completed all twelve scheduled interviews. Choose the future perfect form."
+        },
+        "trap": {
+          "en": "Will cannot directly take an -ing form.",
+          "ru": "Will не сочетается напрямую с формой -ing.",
+          "kk": "Will тікелей -ing түрімен тіркеспейді."
+        },
+        "alternative": {
+          "en": "Combine the future auxiliary with the perfect auxiliary and a participle.",
+          "ru": "Соедини вспомогательные глаголы будущего и перфекта с причастием.",
+          "kk": "Келер шақ пен перфект көмекшілерін есімшемен біріктір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "By Friday next week, she ___ the report. (finish; use future perfect)",
+            "ru": "Заполни пропуск или пропуски по условию: By Friday next week, she ___ the report. (finish; use future perfect)",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: By Friday next week, she ___ the report. (finish; use future perfect)"
+          },
+          "answer": "will have finished",
+          "solution": {
+            "en": "Will have + finished expresses completion by the future reference time.",
+            "ru": "Will have + finished выражает завершение к будущему моменту.",
+            "kk": "Will have + finished болашақ уақытқа дейін аяқталуды білдіреді."
+          }
+        },
+        "option_rationales": {
+          "will have completed": {
+            "en": "Correct future perfect.",
+            "ru": "Верная форма Future Perfect.",
+            "kk": "Future Perfect дұрыс түрі."
+          },
+          "will completing": {
+            "en": "Will cannot directly take an -ing form.",
+            "ru": "Will не сочетается напрямую с формой -ing.",
+            "kk": "Will тікелей -ing түрімен тіркеспейді."
+          },
+          "had completed": {
+            "en": "Past perfect requires a past reference time.",
+            "ru": "Past Perfect требует прошлой точки отсчёта.",
+            "kk": "Past Perfect өткен уақыт нүктесін қажет етеді."
+          },
+          "has completed": {
+            "en": "Present perfect relates to now, not the requested future reference time.",
+            "ru": "Present Perfect относится к настоящему, не к заданному будущему моменту.",
+            "kk": "Present Perfect осы уақытқа қатысты, берілген болашақ уақытқа емес."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-071",
+      "level": "B2",
+      "skill": "inversion_negative",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Under no circumstances ___ confidential files to outsiders. Choose the formal inverted construction.",
+      "options_en": [
+        "employees should send",
+        "should employees send",
+        "employees should sending",
+        "should send employees"
+      ],
+      "key": "B",
+      "answer_en": "should employees send",
+      "explanation": {
+        "en": "Should employees send follows the required formal inversion.",
+        "ru": "Should employees send соответствует требуемой формальной инверсии.",
+        "kk": "Should employees send талап етілетін ресми инверсияға сәйкес."
+      },
+      "transfer": {
+        "stem_en": "Under no circumstances ___ the password. (you / should / reveal; put in the correct order)",
+        "answer_en": "should you reveal"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Fronted negative restrictions trigger subject–auxiliary inversion in formal English.",
+          "ru": "Вынесенное в начало отрицательное ограничение вызывает инверсию подлежащего и вспомогательного глагола в формальном английском.",
+          "kk": "Басына шығарылған теріс шектеу ресми ағылшын тілінде бастауыш пен көмекші етістіктің инверсиясын тудырады."
+        },
+        "hint": {
+          "en": "Identify the negative expression at the start.",
+          "ru": "Определи отрицательное выражение в начале.",
+          "kk": "Басындағы теріс тіркесті анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the negative expression at the start.",
+            "ru": "Определи отрицательное выражение в начале.",
+            "kk": "Басындағы теріс тіркесті анықта."
+          },
+          {
+            "en": "Locate the modal auxiliary and the subject.",
+            "ru": "Найди модальный глагол и подлежащее.",
+            "kk": "Модаль көмекші мен бастауышты тап."
+          },
+          {
+            "en": "Place the auxiliary before the subject; keep the main verb after the subject.",
+            "ru": "Поставь вспомогательный глагол перед подлежащим, основной — после него.",
+            "kk": "Көмекшіні бастауыштың алдына, негізгі етістікті кейін қой."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the negative expression at the start.",
+            "ru": "Определи отрицательное выражение в начале.",
+            "kk": "Басындағы теріс тіркесті анықта."
+          },
+          {
+            "en": "Locate the modal auxiliary and the subject.",
+            "ru": "Найди модальный глагол и подлежащее.",
+            "kk": "Модаль көмекші мен бастауышты тап."
+          },
+          {
+            "en": "Should employees send follows the required formal inversion.",
+            "ru": "Should employees send соответствует требуемой формальной инверсии.",
+            "kk": "Should employees send талап етілетін ресми инверсияға сәйкес."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: Under no circumstances should employees send confidential files to outsiders. Choose the formal inverted construction.",
+          "ru": "Проверь полный ответ: Under no circumstances should employees send confidential files to outsiders. Choose the formal inverted construction.",
+          "kk": "Толық жауапты тексер: Under no circumstances should employees send confidential files to outsiders. Choose the formal inverted construction."
+        },
+        "trap": {
+          "en": "Modal should cannot be followed directly by sending.",
+          "ru": "После should нельзя напрямую поставить sending.",
+          "kk": "Should-тен кейін тікелей sending қойылмайды."
+        },
+        "alternative": {
+          "en": "Place the auxiliary before the subject; keep the main verb after the subject.",
+          "ru": "Поставь вспомогательный глагол перед подлежащим, основной — после него.",
+          "kk": "Көмекшіні бастауыштың алдына, негізгі етістікті кейін қой."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Under no circumstances ___ the password. (you / should / reveal; put in the correct order)",
+            "ru": "Заполни пропуск или пропуски по условию: Under no circumstances ___ the password. (you / should / reveal; put in the correct order)",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: Under no circumstances ___ the password. (you / should / reveal; put in the correct order)"
+          },
+          "answer": "should you reveal",
+          "solution": {
+            "en": "Negative fronting requires should + you + reveal.",
+            "ru": "Отрицательное начало требует should + you + reveal.",
+            "kk": "Теріс тіркес басында should + you + reveal тәртібі қажет."
+          }
+        },
+        "option_rationales": {
+          "employees should send": {
+            "en": "Ordinary statement order, not the required inversion.",
+            "ru": "Обычный порядок утверждения, не требуемая инверсия.",
+            "kk": "Жай хабарлы тәртіп, талап етілетін инверсия емес."
+          },
+          "should employees send": {
+            "en": "Correct auxiliary–subject–verb order.",
+            "ru": "Верный порядок: вспомогательный глагол, подлежащее, основной глагол.",
+            "kk": "Дұрыс тәртіп: көмекші, бастауыш, негізгі етістік."
+          },
+          "employees should sending": {
+            "en": "Modal should cannot be followed directly by sending.",
+            "ru": "После should нельзя напрямую поставить sending.",
+            "kk": "Should-тен кейін тікелей sending қойылмайды."
+          },
+          "should send employees": {
+            "en": "The subject must come between the modal and main verb.",
+            "ru": "Подлежащее должно стоять между модальным и основным глаголами.",
+            "kk": "Бастауыш модаль және негізгі етістіктердің арасында тұруы керек."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-072",
+      "level": "B2",
+      "skill": "contrast_concession",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "___ her lack of formal training, Leila completed the project successfully.",
+      "options_en": [
+        "Although",
+        "Even though",
+        "Despite",
+        "Because"
+      ],
+      "key": "C",
+      "answer_en": "Despite",
+      "explanation": {
+        "en": "Despite her lack of formal training expresses concession with a noun phrase.",
+        "ru": "Despite her lack of formal training выражает уступку с именной группой.",
+        "kk": "Despite her lack of formal training зат есімді тіркес арқылы қарсылықты білдіреді."
+      },
+      "transfer": {
+        "stem_en": "___ the limited budget, the team completed the work. Use a one-word concessive preposition.",
+        "answer_en": "Despite"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Despite takes a noun phrase or an -ing form, whereas although and even though introduce clauses.",
+          "ru": "Despite сочетается с именной группой или формой -ing, а although и even though вводят придаточные предложения.",
+          "kk": "Despite зат есімді тіркес не -ing түрімен тіркеседі, ал although және even though бағыныңқы сөйлем енгізеді."
+        },
+        "hint": {
+          "en": "Identify the contrast between lack of training and success.",
+          "ru": "Определи контраст между отсутствием подготовки и успехом.",
+          "kk": "Дайындықтың жоқтығы мен жетістіктің қарама-қайшылығын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the contrast between lack of training and success.",
+            "ru": "Определи контраст между отсутствием подготовки и успехом.",
+            "kk": "Дайындықтың жоқтығы мен жетістіктің қарама-қайшылығын анықта."
+          },
+          {
+            "en": "Her lack of formal training is a noun phrase, not a finite clause.",
+            "ru": "Her lack of formal training — именная группа, а не придаточное с личным глаголом.",
+            "kk": "Her lack of formal training — зат есімді тіркес, жіктелген етістігі бар сөйлем емес."
+          },
+          {
+            "en": "Choose a concessive preposition that accepts a noun phrase.",
+            "ru": "Выбери уступительный предлог, принимающий именную группу.",
+            "kk": "Зат есімді тіркеспен қолданылатын қарсылықты предлогты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the contrast between lack of training and success.",
+            "ru": "Определи контраст между отсутствием подготовки и успехом.",
+            "kk": "Дайындықтың жоқтығы мен жетістіктің қарама-қайшылығын анықта."
+          },
+          {
+            "en": "Her lack of formal training is a noun phrase, not a finite clause.",
+            "ru": "Her lack of formal training — именная группа, а не придаточное с личным глаголом.",
+            "kk": "Her lack of formal training — зат есімді тіркес, жіктелген етістігі бар сөйлем емес."
+          },
+          {
+            "en": "Despite her lack of formal training expresses concession with a noun phrase.",
+            "ru": "Despite her lack of formal training выражает уступку с именной группой.",
+            "kk": "Despite her lack of formal training зат есімді тіркес арқылы қарсылықты білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Check the complete answer: Despite her lack of formal training, Leila completed the project successfully.",
+          "ru": "Проверь полный ответ: Despite her lack of formal training, Leila completed the project successfully.",
+          "kk": "Толық жауапты тексер: Despite her lack of formal training, Leila completed the project successfully."
+        },
+        "trap": {
+          "en": "Because requires a clause; because of would express cause rather than contrast.",
+          "ru": "Because требует придаточного; because of выразило бы причину, а не контраст.",
+          "kk": "Because бағыныңқы сөйлемді қажет етеді; because of қарсылық емес, себеп білдірер еді."
+        },
+        "alternative": {
+          "en": "Choose a concessive preposition that accepts a noun phrase.",
+          "ru": "Выбери уступительный предлог, принимающий именную группу.",
+          "kk": "Зат есімді тіркеспен қолданылатын қарсылықты предлогты таңда."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "___ the limited budget, the team completed the work. Use a one-word concessive preposition.",
+            "ru": "Заполни пропуск или пропуски по условию: ___ the limited budget, the team completed the work. Use a one-word concessive preposition.",
+            "kk": "Шарт бойынша бос орынды немесе орындарды толтыр: ___ the limited budget, the team completed the work. Use a one-word concessive preposition."
+          },
+          "answer": "Despite",
+          "solution": {
+            "en": "Despite takes the noun phrase the limited budget.",
+            "ru": "Despite принимает именную группу the limited budget.",
+            "kk": "Despite the limited budget зат есімді тіркесімен қолданылады."
+          }
+        },
+        "option_rationales": {
+          "Although": {
+            "en": "Although needs a clause here, such as although she lacked training.",
+            "ru": "Although здесь требует придаточного, например although she lacked training.",
+            "kk": "Although мұнда although she lacked training сияқты бағыныңқы сөйлемді қажет етеді."
+          },
+          "Even though": {
+            "en": "Even though also needs a clause.",
+            "ru": "Even though также требует придаточного.",
+            "kk": "Even though та бағыныңқы сөйлемді қажет етеді."
+          },
+          "Despite": {
+            "en": "Correct concessive preposition before a noun phrase.",
+            "ru": "Верный уступительный предлог перед именной группой.",
+            "kk": "Зат есімді тіркес алдындағы дұрыс қарсылықты предлог."
+          },
+          "Because": {
+            "en": "Because requires a clause; because of would express cause rather than contrast.",
+            "ru": "Because требует придаточного; because of выразило бы причину, а не контраст.",
+            "kk": "Because бағыныңқы сөйлемді қажет етеді; because of қарсылық емес, себеп білдірер еді."
           }
         }
       }
