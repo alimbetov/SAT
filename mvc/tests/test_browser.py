@@ -61,6 +61,26 @@ class BrowserAcceptance(unittest.TestCase):
         form.locator('button[type=submit]').click()
         expect(self.page.locator("#extraLesson")).to_be_visible()
 
+    def test_ux_answer_first_and_optional_help(self):
+        for lang in ("ru", "kk", "en"):
+            for width in (390, 1280):
+                self.page.set_viewport_size({"width": width, "height": 844})
+                self.visit("/learn/fm/1?lang=" + lang)
+                form = self.page.locator("#mainAnswerForm")
+                tutor = self.page.locator("#qTutor")
+                expect(form).to_be_visible()
+                expect(tutor).to_be_visible()
+                self.assertTrue(form.evaluate("(e) => Boolean(e.compareDocumentPosition(document.getElementById('qTutor')) & Node.DOCUMENT_POSITION_FOLLOWING)"))
+                expect(self.page.locator(".tutor-settings")).not_to_have_attribute("open", "")
+                expect(self.page.locator(".guided-settings")).not_to_have_attribute("open", "")
+                expect(self.page.locator("#guidedOpen")).not_to_be_visible()
+                expect(self.page.locator("#extraLesson")).to_have_count(0)
+                self.page.locator(".guided-settings summary").click()
+                expect(self.page.locator("#guidedOpen")).to_be_visible()
+                self.page.locator(".guided-settings summary").click()
+                expect(self.page.locator("#guidedOpen")).not_to_be_visible()
+                self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+
     def test_fraction_lab_four_operations(self):
         self.labs()
         lab=self.page.locator("#fractionLab")
