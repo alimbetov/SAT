@@ -126,7 +126,17 @@
             "kk": "However-ден кейінгі мысалдарды пәндер бойынша топта.",
             "en": "Group the examples after However by subject."
           }
-        ]
+        ],
+        "mnemonic": {
+          "en": "Umbrella test: a main idea must cover the important details like an umbrella, without inventing new facts.",
+          "ru": "Тест зонта: главная мысль накрывает важные детали, не добавляя новых фактов.",
+          "kk": "Қолшатыр сынағы: негізгі ой маңызды деректерді қамтиды, жаңа дерек қоспайды."
+        },
+        "recall_prompt": {
+          "en": "Summarize the garden passage in one sentence without looking at the answer choices.",
+          "ru": "Не глядя на варианты, вырази главную мысль текста о садах одним предложением.",
+          "kk": "Нұсқаларға қарамай, бақтар туралы мәтіннің негізгі ойын бір сөйлеммен жеткіз."
+        }
       }
     },
     {
@@ -246,6 +256,16 @@
             "kk": "Келушілердің талғамы көрсетілмеген.",
             "en": "Visitor preferences are not stated."
           }
+        },
+        "mnemonic": {
+          "en": "Picture a museum label covering the whole display, not just one sculpture: the main idea must explain why unfinished and finished works appear together.",
+          "ru": "Представь табличку ко всей экспозиции, а не к одной скульптуре: главная мысль объясняет, зачем вместе показывают завершённые и незавершённые работы.",
+          "kk": "Бір мүсінге емес, бүкіл көрмеге арналған тақтайшаны елестет: негізгі ой аяқталған және аяқталмаған жұмыстарды бірге көрсету себебін түсіндіреді."
+        },
+        "recall_prompt": {
+          "en": "Explain how tool marks and revisions contribute to the passage's main idea.",
+          "ru": "Объясни, как следы инструментов и исправления помогают понять главную мысль.",
+          "kk": "Құрал іздері мен түзетулер негізгі ойды түсінуге қалай көмектесетінін түсіндір."
         }
       }
     },
@@ -366,6 +386,16 @@
             "kk": "Көшеттер әртүрлі емес, бірдей болды.",
             "en": "The seedlings were identical, not different species."
           }
+        },
+        "mnemonic": {
+          "en": "Compare all experimental conditions before choosing a summary; one extreme is not automatically best.",
+          "ru": "Перед обобщением сравни все условия эксперимента: крайнее значение не обязательно лучшее.",
+          "kk": "Жалпылау алдында барлық тәжірибе шарттарын салыстыр: шеткі мән міндетті түрде ең жақсы емес."
+        },
+        "recall_prompt": {
+          "en": "Describe the shade experiment's result and distinguish it from a universal claim about plants.",
+          "ru": "Опиши результат опыта с тенью и отличи его от универсального утверждения о растениях.",
+          "kk": "Көлеңке тәжірибесінің нәтижесін сипаттап, оны өсімдіктер туралы әмбебап тұжырымнан ажырат."
         }
       }
     },
@@ -486,6 +516,16 @@
             "kk": "Жазбалардың сенімсіздігі айтылмайды.",
             "en": "Unreliability is not asserted."
           }
+        },
+        "mnemonic": {
+          "en": "Two lenses on history: records give documented facts, interviews can add perspectives. The main idea can integrate both.",
+          "ru": "Две линзы истории: документы дают зафиксированные факты, интервью добавляют точки зрения. Главная мысль может объединять оба источника.",
+          "kk": "Тарихтың екі қыры: құжаттар тіркелген деректерді береді, сұхбаттар көзқарас қосады. Негізгі ой екеуін біріктіре алады."
+        },
+        "recall_prompt": {
+          "en": "Recall why digitizing records did not remove the value of interviews in the passage.",
+          "ru": "Вспомни, почему оцифровка документов не устранила ценность интервью в тексте.",
+          "kk": "Мәтінде құжаттарды цифрландыру сұхбат құндылығын неге жоймағанын еске түсір."
         }
       }
     },
@@ -7211,6 +7251,526 @@
             "ru": "Which связывает both of с methods.",
             "kk": "Which both of құрылымын methods-пен байланыстырады.",
             "en": "Which links both of to methods."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-061",
+      "domain": "Information and Ideas",
+      "skill": "inference",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "In a hypothetical study, researchers placed identical sound sensors at several locations along a river. Sensors near bridges recorded more noise than those farther away. The researchers did not measure the sources of the noise.",
+      "prompt_en": "Which conclusion is best supported?",
+      "options_en": [
+        "Noise levels differed by location, but the cause was not established.",
+        "Traffic on bridges caused all recorded noise.",
+        "The sensors near bridges were defective.",
+        "The river was silent away from bridges."
+      ],
+      "key": "A",
+      "answer_en": "Noise levels differed by location, but the cause was not established.",
+      "explanation": {
+        "en": "This restates the observed difference and preserves the limitation.",
+        "ru": "Это передаёт наблюдаемое различие и сохраняет ограничение.",
+        "kk": "Бұл байқалған айырманы және шектеуді сақтайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An inference must stay within the evidence; association does not establish causation.",
+          "ru": "Вывод должен оставаться в границах доказательств; связь не устанавливает причинность.",
+          "kk": "Қорытынды дәлел шегінен шықпауы тиіс; байланыс себептілікті дәлелдемейді."
+        },
+        "hint": {
+          "en": "What did the sensors actually measure?",
+          "ru": "Что именно измеряли датчики?",
+          "kk": "Датчиктер нақты нені өлшеді?"
+        },
+        "progressive_hints": [
+          {
+            "en": "What did the sensors actually measure?",
+            "ru": "Что именно измеряли датчики?",
+            "kk": "Датчиктер нақты нені өлшеді?"
+          },
+          {
+            "en": "Separate the observed location difference from an explanation of its cause.",
+            "ru": "Отдели наблюдаемое различие мест от объяснения причины.",
+            "kk": "Орындар арасындағы байқалған айырманы оның себебінен ажырат."
+          },
+          {
+            "en": "Reject claims about sources, defects or complete silence unless the passage establishes them.",
+            "ru": "Отбрось утверждения об источниках, дефектах или полной тишине без доказательств.",
+            "kk": "Мәтінде дәлелденбесе, шу көздері, ақау немесе толық тыныштық туралы тұжырымдарды алып таста."
+          }
+        ],
+        "steps": [
+          {
+            "en": "What did the sensors actually measure?",
+            "ru": "Что именно измеряли датчики?",
+            "kk": "Датчиктер нақты нені өлшеді?"
+          },
+          {
+            "en": "Separate the observed location difference from an explanation of its cause.",
+            "ru": "Отдели наблюдаемое различие мест от объяснения причины.",
+            "kk": "Орындар арасындағы байқалған айырманы оның себебінен ажырат."
+          },
+          {
+            "en": "This restates the observed difference and preserves the limitation.",
+            "ru": "Это передаёт наблюдаемое различие и сохраняет ограничение.",
+            "kk": "Бұл байқалған айырманы және шектеуді сақтайды."
+          }
+        ],
+        "check": {
+          "en": "This restates the observed difference and preserves the limitation.",
+          "ru": "Это передаёт наблюдаемое различие и сохраняет ограничение.",
+          "kk": "Бұл байқалған айырманы және шектеуді сақтайды."
+        },
+        "trap": {
+          "en": "The study did not identify traffic as the source.",
+          "ru": "Исследование не установило транспорт как источник.",
+          "kk": "Зерттеу көлікті шу көзі деп анықтамады."
+        },
+        "alternative": {
+          "en": "Reject claims about sources, defects or complete silence unless the passage establishes them.",
+          "ru": "Отбрось утверждения об источниках, дефектах или полной тишине без доказательств.",
+          "kk": "Мәтінде дәлелденбесе, шу көздері, ақау немесе толық тыныштық туралы тұжырымдарды алып таста."
+        },
+        "mnemonic": {
+          "en": "Evidence fence: observations inside, unsupported causes outside. Before selecting an inference, ask what was actually measured.",
+          "ru": "Забор доказательств: наблюдения внутри, недоказанные причины снаружи. Перед выводом спроси, что реально измерялось.",
+          "kk": "Дәлел қоршауы: бақылаулар ішінде, дәлелсіз себептер сыртында. Қорытынды алдында нақты не өлшенгенін сұра."
+        },
+        "recall_prompt": {
+          "en": "Invent an observation and a possible cause. Explain why the observation alone cannot prove that cause.",
+          "ru": "Придумай наблюдение и возможную причину. Объясни, почему наблюдение само по себе не доказывает причину.",
+          "kk": "Бақылау мен ықтимал себеп ойлап тап. Бақылаудың өзі себебін неге дәлелдемейтінін түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Plants near a path grew less than distant plants; soil quality was not measured. Which conclusion is supported? A) Growth differed by location. B) Soil quality caused the difference. Answer A or B.",
+            "ru": "Выполни задание: Plants near a path grew less than distant plants; soil quality was not measured. Which conclusion is supported? A) Growth differed by location. B) Soil quality caused the difference. Answer A or B.",
+            "kk": "Тапсырманы орында: Plants near a path grew less than distant plants; soil quality was not measured. Which conclusion is supported? A) Growth differed by location. B) Soil quality caused the difference. Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "en": "The observation supports a difference, not its cause.",
+            "ru": "Наблюдение подтверждает различие, но не его причину.",
+            "kk": "Бақылау айырманы растайды, бірақ себебін емес."
+          }
+        },
+        "option_rationales": {
+          "Noise levels differed by location, but the cause was not established.": {
+            "en": "This restates the observed difference and preserves the limitation.",
+            "ru": "Это передаёт наблюдаемое различие и сохраняет ограничение.",
+            "kk": "Бұл байқалған айырманы және шектеуді сақтайды."
+          },
+          "Traffic on bridges caused all recorded noise.": {
+            "en": "The study did not identify traffic as the source.",
+            "ru": "Исследование не установило транспорт как источник.",
+            "kk": "Зерттеу көлікті шу көзі деп анықтамады."
+          },
+          "The sensors near bridges were defective.": {
+            "en": "No sensor defect was reported.",
+            "ru": "Об ақаках датчиков не сообщалось.",
+            "kk": "Датчик ақауы туралы айтылмаған."
+          },
+          "The river was silent away from bridges.": {
+            "en": "Less noise is not the same as no noise.",
+            "ru": "Меньше шума не означает его отсутствие.",
+            "kk": "Шудың аз болуы оның жоқтығын білдірмейді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-062",
+      "domain": "Craft and Structure",
+      "skill": "words",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The editor asked the author to ___ the chapter by removing repetitions while preserving every essential argument.",
+      "prompt_en": "Which choice completes the text with the most logical and precise word?",
+      "options_en": [
+        "contradict",
+        "expand",
+        "condense",
+        "conceal"
+      ],
+      "key": "C",
+      "answer_en": "condense",
+      "explanation": {
+        "en": "Condense means express the material more briefly while preserving its core.",
+        "ru": "Condense означает выразить материал короче, сохраняя суть.",
+        "kk": "Condense материалдың мәнін сақтап, ықшам білдіруді білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Context determines precise word meaning: removing repetition while preserving ideas is condensation.",
+          "ru": "Контекст определяет точное значение: удаление повторов при сохранении идей — сокращение.",
+          "kk": "Мәнмәтін нақты мағынаны анықтайды: ойды сақтай отырып қайталауды жою — ықшамдау."
+        },
+        "hint": {
+          "en": "Find the action after by.",
+          "ru": "Найди действие после by.",
+          "kk": "By сөзінен кейінгі әрекетті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the action after by.",
+            "ru": "Найди действие после by.",
+            "kk": "By сөзінен кейінгі әрекетті тап."
+          },
+          {
+            "en": "Does the editor want more words or fewer?",
+            "ru": "Редактор хочет больше слов или меньше?",
+            "kk": "Редактор сөздердің көбейгенін бе, азайғанын ба қалайды?"
+          },
+          {
+            "en": "The essential arguments must remain visible and unchanged in meaning.",
+            "ru": "Главные доводы должны остаться видимыми и сохранить смысл.",
+            "kk": "Негізгі дәлелдер көрініп, мағынасын сақтауы керек."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the action after by.",
+            "ru": "Найди действие после by.",
+            "kk": "By сөзінен кейінгі әрекетті тап."
+          },
+          {
+            "en": "Does the editor want more words or fewer?",
+            "ru": "Редактор хочет больше слов или меньше?",
+            "kk": "Редактор сөздердің көбейгенін бе, азайғанын ба қалайды?"
+          },
+          {
+            "en": "Condense means express the material more briefly while preserving its core.",
+            "ru": "Condense означает выразить материал короче, сохраняя суть.",
+            "kk": "Condense материалдың мәнін сақтап, ықшам білдіруді білдіреді."
+          }
+        ],
+        "check": {
+          "en": "Condense means express the material more briefly while preserving its core.",
+          "ru": "Condense означает выразить материал короче, сохраняя суть.",
+          "kk": "Condense материалдың мәнін сақтап, ықшам білдіруді білдіреді."
+        },
+        "trap": {
+          "en": "Conceal means hide, not preserve the argument in a shorter text.",
+          "ru": "Conceal означает скрывать, а не сохранять довод в коротком тексте.",
+          "kk": "Conceal дәлелді қысқа мәтінде сақтауды емес, жасыруды білдіреді."
+        },
+        "alternative": {
+          "en": "The essential arguments must remain visible and unchanged in meaning.",
+          "ru": "Главные доводы должны остаться видимыми и сохранить смысл.",
+          "kk": "Негізгі дәлелдер көрініп, мағынасын сақтауы керек."
+        },
+        "mnemonic": {
+          "en": "Compression test: imagine a smaller suitcase containing the same essentials. Condense is shorter, not hidden or contradicted.",
+          "ru": "Тест сжатия: представь меньший чемодан с теми же необходимыми вещами. Condense — короче, не скрыто и не опровергнуто.",
+          "kk": "Ықшамдау сынағы: қажетті заттары сол күйінде қалған кіші чемоданды елестет. Condense — қысқа, жасырылған не теріске шығарылған емес."
+        },
+        "recall_prompt": {
+          "en": "Explain in English how to condense a paragraph without changing its claim.",
+          "ru": "Объясни по-английски, как сократить абзац, не изменив его утверждение.",
+          "kk": "Абзацты тұжырымын өзгертпей қалай ықшамдауға болатынын ағылшынша түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "To fit the report on one page without losing its findings, the team had to ___ it. (condense/contradict)",
+            "ru": "Выполни задание: To fit the report on one page without losing its findings, the team had to ___ it. (condense/contradict)",
+            "kk": "Тапсырманы орында: To fit the report on one page without losing its findings, the team had to ___ it. (condense/contradict)"
+          },
+          "answer": "condense",
+          "solution": {
+            "en": "The task is to shorten while preserving the findings.",
+            "ru": "Задача — сократить, сохранив результаты.",
+            "kk": "Міндет — нәтижелерді сақтай отырып қысқарту."
+          }
+        },
+        "option_rationales": {
+          "contradict": {
+            "en": "Contradict means oppose an assertion, not shorten it.",
+            "ru": "Contradict означает возражать утверждению, не сокращать его.",
+            "kk": "Contradict тұжырымға қарсы шығуды білдіреді, қысқартуды емес."
+          },
+          "expand": {
+            "en": "Expand means make larger, contrary to removing repetitions.",
+            "ru": "Expand означает расширять, что противоречит удалению повторов.",
+            "kk": "Expand кеңейтуді білдіреді, бұл қайталауды жоюға қайшы."
+          },
+          "condense": {
+            "en": "Condense means express the material more briefly while preserving its core.",
+            "ru": "Condense означает выразить материал короче, сохраняя суть.",
+            "kk": "Condense материалдың мәнін сақтап, ықшам білдіруді білдіреді."
+          },
+          "conceal": {
+            "en": "Conceal means hide, not preserve the argument in a shorter text.",
+            "ru": "Conceal означает скрывать, а не сохранять довод в коротком тексте.",
+            "kk": "Conceal дәлелді қысқа мәтінде сақтауды емес, жасыруды білдіреді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-063",
+      "domain": "Expression of Ideas",
+      "skill": "transition",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The research team planned to use printed maps during the expedition. The printing service canceled the order. ___, the team downloaded digital maps before departure.",
+      "prompt_en": "Which choice completes the text with the most logical transition?",
+      "options_en": [
+        "For example",
+        "Consequently",
+        "Nevertheless",
+        "Similarly"
+      ],
+      "key": "B",
+      "answer_en": "Consequently",
+      "explanation": {
+        "en": "Consequently connects the cancellation to the resulting new action.",
+        "ru": "Consequently связывает отмену с последующим действием.",
+        "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A transition can signal a consequence of a preceding event.",
+          "ru": "Связка может обозначать следствие предшествующего события.",
+          "kk": "Байланыстырушы сөз алдыңғы оқиғаның салдарын білдіре алады."
+        },
+        "hint": {
+          "en": "What changed the team's original plan?",
+          "ru": "Что изменило первоначальный план команды?",
+          "kk": "Топтың бастапқы жоспарын не өзгертті?"
+        },
+        "progressive_hints": [
+          {
+            "en": "What changed the team's original plan?",
+            "ru": "Что изменило первоначальный план команды?",
+            "kk": "Топтың бастапқы жоспарын не өзгертті?"
+          },
+          {
+            "en": "The final action responds to the cancellation.",
+            "ru": "Последнее действие является реакцией на отмену.",
+            "kk": "Соңғы әрекет тапсырыстың жойылуына жауап."
+          },
+          {
+            "en": "Choose the connector that marks cause followed by result.",
+            "ru": "Выбери связку, обозначающую причину и последствие.",
+            "kk": "Себептен кейін салдар келетінін білдіретін байланыстырушыны таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "What changed the team's original plan?",
+            "ru": "Что изменило первоначальный план команды?",
+            "kk": "Топтың бастапқы жоспарын не өзгертті?"
+          },
+          {
+            "en": "The final action responds to the cancellation.",
+            "ru": "Последнее действие является реакцией на отмену.",
+            "kk": "Соңғы әрекет тапсырыстың жойылуына жауап."
+          },
+          {
+            "en": "Consequently connects the cancellation to the resulting new action.",
+            "ru": "Consequently связывает отмену с последующим действием.",
+            "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+          }
+        ],
+        "check": {
+          "en": "Consequently connects the cancellation to the resulting new action.",
+          "ru": "Consequently связывает отмену с последующим действием.",
+          "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+        },
+        "trap": {
+          "en": "Nevertheless normally signals an opposing or unexpected continuation, not the direct response described.",
+          "ru": "Nevertheless обычно вводит противопоставление или неожиданный результат, а не описанную прямую реакцию.",
+          "kk": "Nevertheless әдетте тікелей жауапты емес, қарама-қайшы немесе күтпеген жалғасты білдіреді."
+        },
+        "alternative": {
+          "en": "Choose the connector that marks cause followed by result.",
+          "ru": "Выбери связку, обозначающую причину и последствие.",
+          "kk": "Себептен кейін салдар келетінін білдіретін байланыстырушыны таңда."
+        },
+        "mnemonic": {
+          "en": "Draw an arrow from cause to effect: consequently/therefore label the arrow. A contrast instead turns against an expectation.",
+          "ru": "Нарисуй стрелку от причины к следствию: consequently/therefore подписывают стрелку. Контраст, напротив, нарушает ожидание.",
+          "kk": "Себептен салдарға көрсеткі сыз: consequently/therefore көрсеткіні белгілейді. Қарсылық керісінше күтімге қарсы келеді."
+        },
+        "recall_prompt": {
+          "en": "Write two short sentences connected by consequently, then explain the cause and the effect.",
+          "ru": "Напиши два коротких предложения с consequently и объясни причину и следствие.",
+          "kk": "Consequently арқылы екі қысқа сөйлем жазып, себеп пен салдарды түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The battery failed. ___, the device stopped recording. (Consequently/Similarly)",
+            "ru": "Выполни задание: The battery failed. ___, the device stopped recording. (Consequently/Similarly)",
+            "kk": "Тапсырманы орында: The battery failed. ___, the device stopped recording. (Consequently/Similarly)"
+          },
+          "answer": "Consequently",
+          "solution": {
+            "en": "Stopping is the result of battery failure.",
+            "ru": "Остановка — следствие отказа батареи.",
+            "kk": "Тоқтау — батарея істен шығуының салдары."
+          }
+        },
+        "option_rationales": {
+          "For example": {
+            "en": "The download is not an example of cancellation.",
+            "ru": "Загрузка — не пример отмены.",
+            "kk": "Жүктеу тапсырыстың жойылуына мысал емес."
+          },
+          "Consequently": {
+            "en": "Consequently connects the cancellation to the resulting new action.",
+            "ru": "Consequently связывает отмену с последующим действием.",
+            "kk": "Consequently тапсырыстың жойылуын салдар болған әрекетпен байланыстырады."
+          },
+          "Nevertheless": {
+            "en": "Nevertheless normally signals an opposing or unexpected continuation, not the direct response described.",
+            "ru": "Nevertheless обычно вводит противопоставление или неожиданный результат, а не описанную прямую реакцию.",
+            "kk": "Nevertheless әдетте тікелей жауапты емес, қарама-қайшы немесе күтпеген жалғасты білдіреді."
+          },
+          "Similarly": {
+            "en": "Similarly requires a parallel case; no such comparison is made.",
+            "ru": "Similarly требует параллельного случая, которого здесь нет.",
+            "kk": "Similarly ұқсас жағдайды қажет етеді, мұнда салыстыру жоқ."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-RW-064",
+      "domain": "Standard English Conventions",
+      "skill": "boundaries",
+      "difficulty": "provisional_medium",
+      "type": "multiple_choice",
+      "passage_en": "The team made one change to its original plan ___ it moved the test to an indoor facility.",
+      "prompt_en": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options_en": [
+        ",",
+        " and,",
+        " because;",
+        ":"
+      ],
+      "key": "D",
+      "answer_en": ":",
+      "explanation": {
+        "en": "The colon introduces the specification of the change after a complete clause.",
+        "ru": "Двоеточие вводит уточнение изменения после законченного предложения.",
+        "kk": "Қос нүкте толық сөйлемнен кейін өзгерісті нақтылап тұр."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A colon can follow a complete clause to introduce its explanation or specification.",
+          "ru": "Двоеточие может стоять после законченного предложения перед его пояснением или уточнением.",
+          "kk": "Қос нүкте толық сөйлемнен кейін түсіндірме не нақтылау енгізе алады."
+        },
+        "hint": {
+          "en": "Read the words before the blank as a separate sentence.",
+          "ru": "Прочитай слова перед пропуском как отдельное предложение.",
+          "kk": "Бос орын алдындағы сөздерді бөлек сөйлем ретінде оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the words before the blank as a separate sentence.",
+            "ru": "Прочитай слова перед пропуском как отдельное предложение.",
+            "kk": "Бос орын алдындағы сөздерді бөлек сөйлем ретінде оқы."
+          },
+          {
+            "en": "The words after the blank explain what the change was.",
+            "ru": "Слова после пропуска поясняют, в чём состояло изменение.",
+            "kk": "Бос орыннан кейінгі сөздер өзгерістің қандай болғанын түсіндіреді."
+          },
+          {
+            "en": "Find punctuation that connects a complete clause to its specific explanation.",
+            "ru": "Найди знак, соединяющий законченный текст с его конкретным пояснением.",
+            "kk": "Толық сөйлемді нақты түсіндірмесімен байланыстыратын тыныс белгісін тап."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read the words before the blank as a separate sentence.",
+            "ru": "Прочитай слова перед пропуском как отдельное предложение.",
+            "kk": "Бос орын алдындағы сөздерді бөлек сөйлем ретінде оқы."
+          },
+          {
+            "en": "The words after the blank explain what the change was.",
+            "ru": "Слова после пропуска поясняют, в чём состояло изменение.",
+            "kk": "Бос орыннан кейінгі сөздер өзгерістің қандай болғанын түсіндіреді."
+          },
+          {
+            "en": "The colon introduces the specification of the change after a complete clause.",
+            "ru": "Двоеточие вводит уточнение изменения после законченного предложения.",
+            "kk": "Қос нүкте толық сөйлемнен кейін өзгерісті нақтылап тұр."
+          }
+        ],
+        "check": {
+          "en": "The colon introduces the specification of the change after a complete clause.",
+          "ru": "Двоеточие вводит уточнение изменения после законченного предложения.",
+          "kk": "Қос нүкте толық сөйлемнен кейін өзгерісті нақтылап тұр."
+        },
+        "trap": {
+          "en": "A comma alone incorrectly joins two independent clauses.",
+          "ru": "Одна запятая ошибочно соединяет два независимых предложения.",
+          "kk": "Жалғыз үтір екі дербес сөйлемді қате байланыстырады."
+        },
+        "alternative": {
+          "en": "Find punctuation that connects a complete clause to its specific explanation.",
+          "ru": "Найди знак, соединяющий законченный текст с его конкретным пояснением.",
+          "kk": "Толық сөйлемді нақты түсіндірмесімен байланыстыратын тыныс белгісін тап."
+        },
+        "mnemonic": {
+          "en": "Colon is a reveal sign: complete statement → here is what it means. Do not place it between a verb and its required object.",
+          "ru": "Двоеточие — знак раскрытия: законченное утверждение → вот что оно означает. Не разделяй им глагол и необходимое дополнение.",
+          "kk": "Қос нүкте — ашып көрсету белгісі: толық тұжырым → оның мәні. Онымен етістік пен міндетті толықтауышты бөлме."
+        },
+        "recall_prompt": {
+          "en": "Create a complete sentence followed by a colon and a specific explanation. Check that the part before the colon can stand alone.",
+          "ru": "Составь законченное предложение с двоеточием и конкретным пояснением. Проверь самостоятельность части до двоеточия.",
+          "kk": "Қос нүкте мен нақты түсіндірмесі бар толық сөйлем құра. Қос нүктеге дейінгі бөліктің дербестігін тексер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The notice gave one instruction ___ all visitors must wear a badge. Choose ':' or ','.",
+            "ru": "Выполни задание: The notice gave one instruction ___ all visitors must wear a badge. Choose ':' or ','.",
+            "kk": "Тапсырманы орында: The notice gave one instruction ___ all visitors must wear a badge. Choose ':' or ','."
+          },
+          "answer": ":",
+          "solution": {
+            "en": "The first clause is complete and the second specifies the instruction.",
+            "ru": "Первая часть закончена, вторая уточняет инструкцию.",
+            "kk": "Бірінші бөлік толық, екінші бөлік нұсқауды нақтылайды."
+          }
+        },
+        "option_rationales": {
+          ",": {
+            "en": "A comma alone incorrectly joins two independent clauses.",
+            "ru": "Одна запятая ошибочно соединяет два независимых предложения.",
+            "kk": "Жалғыз үтір екі дербес сөйлемді қате байланыстырады."
+          },
+          " and,": {
+            "en": "A comma directly after and is unjustified here.",
+            "ru": "Запятая сразу после and здесь не обоснована.",
+            "kk": "And сөзінен кейінгі үтір бұл жерде негізсіз."
+          },
+          " because;": {
+            "en": "A semicolon cannot immediately follow because in this construction.",
+            "ru": "В этой конструкции точка с запятой не может стоять сразу после because.",
+            "kk": "Бұл құрылымда нүктелі үтір because сөзінен кейін бірден қойылмайды."
+          },
+          ":": {
+            "en": "The colon introduces the specification of the change after a complete clause.",
+            "ru": "Двоеточие вводит уточнение изменения после законченного предложения.",
+            "kk": "Қос нүкте толық сөйлемнен кейін өзгерісті нақтылап тұр."
           }
         }
       }

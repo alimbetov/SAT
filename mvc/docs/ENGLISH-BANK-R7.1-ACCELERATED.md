@@ -11,3 +11,6 @@ Optional localized `pedagogy.mnemonic` and `pedagogy.recall_prompt` rendered in 
 
 ## R7.1D / MEM-R1–R2 author increment
 Eight additional EF items 077–084, two per provisional level. EF 84 (21 per level), English 244, global 1193. All eight have individual localized H1–H3, mnemonic, recall, four rationales and transfer; existing IDs and positions preserved. English memory coverage 17/244, target 700. Remaining English 456: 216 EF (54 per level), 240 RW. Existing exact/near-duplicate families and independent language review remain open; the article and agreement items are deliberate rule-level variations, not proof of semantic diversity. Exact-SHA CI pending.
+
+## R7.1E.1 / MEM-R1–R2
+Four original RW items 061–064 (one per domain), with localized H1–H3, mnemonic, recall, transfer and four rationales. Four existing RW items 001–004 receive memory anchors and recall, preserving their question fields and keys. RW 64, English 248, global 1197; English memory 25/248. Remaining English 452 (216 EF and 236 RW). Exact SHA CI and independent review pending. No claim of semantic uniqueness or retention calibration.
