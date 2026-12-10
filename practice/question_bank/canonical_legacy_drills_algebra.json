@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Imported original source questions and key explanations; may contain mixed English/Russian wording. No independent content review or translation. R5.4A: 40 linear-equation and two-variable algebra drills localized; original source keys retained. EN source explanations may contain mixed-language text.",
+  "notes": "Imported original source questions and key explanations; may contain mixed English/Russian wording. No independent content review or translation. R5.4A: 40 linear-equation and two-variable algebra drills localized; original source keys retained. EN source explanations may contain mixed-language text. R5.4B: all 100 algebra drills have KK/RU/EN stems, explanation fields, and localized MCQ choices. Original EN explanations preserved; mixed-language EN needs cleanup. Independent review pending.",
   "questions": [
     {
       "id": "PV2-DR-ALG-linear_equations-1-01",
@@ -1310,7 +1310,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: slope-intercept form; b is value at x=0."
+        "en": "Pattern: slope-intercept form; b is value at x=0.",
+        "ru": "При x=0 имеем y=7. Это свободный член, а 3 — скорость изменения.",
+        "kk": "x=0 кезінде y=7. Бұл бос мүше, ал 3 — өзгеру жылдамдығы."
       },
       "stem_en": "In y=3x+7, which number is the starting value?",
       "options_en": [
@@ -1320,7 +1322,35 @@
         "x"
       ],
       "key": "B",
-      "answer_en": "7"
+      "answer_en": "7",
+      "stem": {
+        "en": "In y=3x+7, which number is the starting value?",
+        "ru": "В y=3x+7 какое число является начальным значением?",
+        "kk": "y=3x+7 өрнегінде қай сан бастапқы мән?"
+      },
+      "options_localized": [
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        },
+        {
+          "en": "10",
+          "ru": "10",
+          "kk": "10"
+        },
+        {
+          "en": "x",
+          "ru": "x",
+          "kk": "x"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-02",
@@ -1332,7 +1362,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Constant additive change → linear."
+        "en": "Constant additive change → linear.",
+        "ru": "Прибавление 5 за каждый час даёт постоянную разность. Удвоение или рост на процент даёт постоянное отношение, а не разность.",
+        "kk": "Әр сағатта 5 қосу тұрақты айырма береді. Екі есе не пайыздық өсу тұрақты қатынас береді, айырма емес."
       },
       "stem_en": "Which description is linear?",
       "options_en": [
@@ -1342,7 +1374,35 @@
         "squares every input"
       ],
       "key": "B",
-      "answer_en": "increases by 5 every hour"
+      "answer_en": "increases by 5 every hour",
+      "stem": {
+        "en": "Which description is linear?",
+        "ru": "Какое описание соответствует линейному росту?",
+        "kk": "Қай сипаттама сызықтық өсуге сәйкес?"
+      },
+      "options_localized": [
+        {
+          "en": "doubles every hour",
+          "ru": "Удваивается каждый час",
+          "kk": "Әр сағатта екі еселенеді"
+        },
+        {
+          "en": "increases by 5 every hour",
+          "ru": "Растёт на 5 каждый час",
+          "kk": "Әр сағатта 5-ке өседі"
+        },
+        {
+          "en": "increases by 5% every hour",
+          "ru": "Растёт на 5% каждый час",
+          "kk": "Әр сағатта 5%-ға өседі"
+        },
+        {
+          "en": "squares every input",
+          "ru": "Возводит входное значение в квадрат",
+          "kk": "Әр кіріс мәнін квадраттайды"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-03",
@@ -1354,10 +1414,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Read m directly."
+        "en": "Read m directly.",
+        "ru": "В форме y=mx+b коэффициент m=−4.",
+        "kk": "y=mx+b түрінде m=−4."
       },
       "stem_en": "What is the slope of y=-4x+11?",
-      "answer": "-4"
+      "answer": "-4",
+      "stem": {
+        "en": "What is the slope of y=-4x+11?",
+        "ru": "Найдите наклон y=−4x+11.",
+        "kk": "y=−4x+11 түзуінің бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-04",
@@ -1369,10 +1437,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Function evaluation: substitute x=6."
+        "en": "Function evaluation: substitute x=6.",
+        "ru": "4·6−7=24−7=17.",
+        "kk": "4·6−7=24−7=17."
       },
       "stem_en": "If f(x)=4x-7, find f(6).",
-      "answer": "17"
+      "answer": "17",
+      "stem": {
+        "en": "If f(x)=4x-7, find f(6).",
+        "ru": "Если f(x)=4x−7, найдите f(6).",
+        "kk": "f(x)=4x−7 болса, f(6) мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-05",
@@ -1384,10 +1460,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Constant change: +6 in y for +2 in x."
+        "en": "Constant change: +6 in y for +2 in x.",
+        "ru": "(11−5)/(2−0)=6/2=3. Следующая пара даёт ту же величину.",
+        "kk": "(11−5)/(2−0)=6/2=3. Келесі жұп та осы мәнді береді."
       },
       "stem_en": "A table contains (0,5),(2,11),(4,17). Find the slope.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "A table contains (0,5),(2,11),(4,17). Find the slope.",
+        "ru": "В таблице точки (0,5),(2,11),(4,17). Найдите наклон.",
+        "kk": "Кестеде (0,5),(2,11),(4,17) нүктелері берілген. Бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-06",
@@ -1399,10 +1483,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slope 2; 5=2(2)+b."
+        "en": "Slope 2; 5=2(2)+b.",
+        "ru": "m=(13−5)/(6−2)=2; 5=2·2+b ⇒ b=1.",
+        "kk": "m=(13−5)/(6−2)=2; 5=2·2+b ⇒ b=1."
       },
       "stem_en": "Find the equation y=mx+b through (2,5) and (6,13). Enter b.",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "Find the equation y=mx+b through (2,5) and (6,13). Enter b.",
+        "ru": "Найдите уравнение y=mx+b через (2,5) и (6,13). Введите b.",
+        "kk": "(2,5) және (6,13) арқылы өтетін y=mx+b теңдеуін табыңыз. b енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-07",
@@ -1414,7 +1506,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slope in context = change in output per input unit."
+        "en": "Slope in context = change in output per input unit.",
+        "ru": "При увеличении t на минуту объём растёт на 8 литров. 120 — начальный объём.",
+        "kk": "t бір минутқа артқанда көлем 8 литрге өседі. 120 — бастапқы көлем."
       },
       "stem_en": "A(t)=120+8t models water in a tank. What does 8 mean?",
       "options_en": [
@@ -1424,7 +1518,35 @@
         "minutes"
       ],
       "key": "B",
-      "answer_en": "liters added per minute"
+      "answer_en": "liters added per minute",
+      "stem": {
+        "en": "A(t)=120+8t models water in a tank. What does 8 mean?",
+        "ru": "Модель A(t)=120+8t описывает воду в баке. Что означает 8?",
+        "kk": "A(t)=120+8t моделі ыдыстағы суды сипаттайды. 8 нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "initial liters",
+          "ru": "Начальный объём в литрах",
+          "kk": "Литрмен бастапқы көлем"
+        },
+        {
+          "en": "liters added per minute",
+          "ru": "Литров добавляется за минуту",
+          "kk": "Минутына қосылатын литр"
+        },
+        {
+          "en": "final liters",
+          "ru": "Конечный объём в литрах",
+          "kk": "Литрмен соңғы көлем"
+        },
+        {
+          "en": "minutes",
+          "ru": "Минуты",
+          "kk": "Минуттар"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-08",
@@ -1436,10 +1558,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "18+6x=9x."
+        "en": "18+6x=9x.",
+        "ru": "18+6x=9x ⇒ 3x=18 ⇒ x=6. Обе цены равны 54.",
+        "kk": "18+6x=9x ⇒ 3x=18 ⇒ x=6. Екі баға да 54."
       },
       "stem_en": "Plan A costs 18+6x; Plan B costs 9x. At what x do they cost the same?",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Plan A costs 18+6x; Plan B costs 9x. At what x do they cost the same?",
+        "ru": "Тариф A стоит 18+6x, тариф B — 9x. При каком x цены совпадают?",
+        "kk": "A тарифі 18+6x, B тарифі 9x тұрады. Қандай x кезінде бағалары тең?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-09",
@@ -1451,7 +1581,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Error code A/T: mixed order flips only one sign and corrupts slope."
+        "en": "Error code A/T: mixed order flips only one sign and corrupts slope.",
+        "ru": "Порядок точек в обеих разностях одинаков. Если поменять порядок только в одной, знак наклона ошибочно изменится.",
+        "kk": "Екі айырмада да нүктелердің реті бірдей. Тек біреуінде ретті өзгертсе, коэффициент таңбасы қате ауысады."
       },
       "stem_en": "When using m=(y2-y1)/(x2-x1), what must stay consistent?",
       "options_en": [
@@ -1461,7 +1593,35 @@
         "signs do not matter"
       ],
       "key": "C",
-      "answer_en": "the same point order in numerator and denominator"
+      "answer_en": "the same point order in numerator and denominator",
+      "stem": {
+        "en": "When using m=(y2-y1)/(x2-x1), what must stay consistent?",
+        "ru": "Что должно оставаться согласованным в формуле m=(y₂−y₁)/(x₂−x₁)?",
+        "kk": "m=(y₂−y₁)/(x₂−x₁) формуласында не бірдей ретпен алынуы тиіс?"
+      },
+      "options_localized": [
+        {
+          "en": "only numerator order",
+          "ru": "Только порядок в числителе",
+          "kk": "Тек алымдағы рет"
+        },
+        {
+          "en": "only denominator order",
+          "ru": "Только порядок в знаменателе",
+          "kk": "Тек бөлімдегі рет"
+        },
+        {
+          "en": "the same point order in numerator and denominator",
+          "ru": "Одинаковый порядок точек в алыме и знаменателе",
+          "kk": "Алым мен бөлімдегі нүктелердің бірдей реті"
+        },
+        {
+          "en": "signs do not matter",
+          "ru": "Знаки не важны",
+          "kk": "Таңбалар маңызды емес"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-1-10",
@@ -1473,10 +1633,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slope 3; 7=3(2)+b → b=1."
+        "en": "Slope 3; 7=3(2)+b → b=1.",
+        "ru": "m=(16−7)/3=3. 7=3·2+b ⇒ b=1=f(0).",
+        "kk": "m=(16−7)/3=3. 7=3·2+b ⇒ b=1=f(0)."
       },
       "stem_en": "A linear function has f(2)=7 and f(5)=16. Find f(0).",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "A linear function has f(2)=7 and f(5)=16. Find f(0).",
+        "ru": "Линейная функция имеет f(2)=7 и f(5)=16. Найдите f(0).",
+        "kk": "Сызықтық функция үшін f(2)=7 және f(5)=16. f(0) мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-01",
@@ -1488,7 +1656,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Constant first difference → linear candidate."
+        "en": "Constant first difference → linear candidate.",
+        "ru": "Постоянная первая разность при равных шагах соответствует линейной модели на этих точках.",
+        "kk": "Бірдей қадамдардағы тұрақты бірінші айырма осы нүктелер үшін сызықтық модельге сәйкес."
       },
       "stem_en": "A table has equal x-steps and equal y-differences. Which family should you test first?",
       "options_en": [
@@ -1498,7 +1668,35 @@
         "radical"
       ],
       "key": "A",
-      "answer_en": "linear"
+      "answer_en": "linear",
+      "stem": {
+        "en": "A table has equal x-steps and equal y-differences. Which family should you test first?",
+        "ru": "В таблице равные шаги x и равные разности y. Какой тип функции проверить первым?",
+        "kk": "Кестеде x қадамдары мен y айырмалары бірдей. Алдымен қандай функция түрін тексеру керек?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Экспоненциалдық"
+        },
+        {
+          "en": "quadratic",
+          "ru": "Квадратичная",
+          "kk": "Квадраттық"
+        },
+        {
+          "en": "radical",
+          "ru": "С корнем",
+          "kk": "Түбірлі"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-02",
@@ -1510,7 +1708,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Constant ratio 2 → exponential, not linear."
+        "en": "Constant ratio 2 → exponential, not linear.",
+        "ru": "10/5=20/10=40/20=2. Отношение постоянно, разности 5,10,20 различаются.",
+        "kk": "10/5=20/10=40/20=2. Қатынас тұрақты, ал 5,10,20 айырмалары әртүрлі."
       },
       "stem_en": "Values 5,10,20,40 occur for x=0,1,2,3. Which pattern is present?",
       "options_en": [
@@ -1520,7 +1720,35 @@
         "constant slope 5"
       ],
       "key": "B",
-      "answer_en": "constant ratio"
+      "answer_en": "constant ratio",
+      "stem": {
+        "en": "Values 5,10,20,40 occur for x=0,1,2,3. Which pattern is present?",
+        "ru": "При x=0,1,2,3 получены 5,10,20,40. Какая закономерность наблюдается?",
+        "kk": "x=0,1,2,3 кезінде 5,10,20,40 мәндері алынған. Қандай заңдылық бар?"
+      },
+      "options_localized": [
+        {
+          "en": "constant difference",
+          "ru": "Постоянная разность",
+          "kk": "Тұрақты айырма"
+        },
+        {
+          "en": "constant ratio",
+          "ru": "Постоянное отношение",
+          "kk": "Тұрақты қатынас"
+        },
+        {
+          "en": "no pattern",
+          "ru": "Нет закономерности",
+          "kk": "Заңдылық жоқ"
+        },
+        {
+          "en": "constant slope 5",
+          "ru": "Постоянный наклон 5",
+          "kk": "Тұрақты бұрыштық коэффициент 5"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-03",
@@ -1532,10 +1760,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "18/6=3."
+        "en": "18/6=3.",
+        "ru": "(32−14)/(9−3)=18/6=3.",
+        "kk": "(32−14)/(9−3)=18/6=3."
       },
       "stem_en": "A line passes through (3,14) and (9,32). Find its slope.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "A line passes through (3,14) and (9,32). Find its slope.",
+        "ru": "Прямая проходит через (3,14) и (9,32). Найдите наклон.",
+        "kk": "Түзу (3,14) және (9,32) арқылы өтеді. Бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-04",
@@ -1547,10 +1783,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "2.5x=20."
+        "en": "2.5x=20.",
+        "ru": "2,5x+4=24 ⇒ 2,5x=20 ⇒ x=8.",
+        "kk": "2,5x+4=24 ⇒ 2,5x=20 ⇒ x=8."
       },
       "stem_en": "If f(x)=2.5x+4, for what x is f(x)=24?",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "If f(x)=2.5x+4, for what x is f(x)=24?",
+        "ru": "Если f(x)=2,5x+4, при каком x значение f(x)=24?",
+        "kk": "f(x)=2,5x+4 болса, қандай x кезінде f(x)=24?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-05",
@@ -1562,10 +1806,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slope -12/6=-2; 9=-2(-2)+b → b=5."
+        "en": "Slope -12/6=-2; 9=-2(-2)+b → b=5.",
+        "ru": "m=(−3−9)/(4+2)=−2. 9=4+b ⇒ b=5.",
+        "kk": "m=(−3−9)/(4+2)=−2. 9=4+b ⇒ b=5."
       },
       "stem_en": "A linear function has f(-2)=9 and f(4)=-3. Find f(0).",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "A linear function has f(-2)=9 and f(4)=-3. Find f(0).",
+        "ru": "Линейная функция имеет f(−2)=9 и f(4)=−3. Найдите f(0).",
+        "kk": "Сызықтық функция үшін f(−2)=9 және f(4)=−3. f(0) мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-06",
@@ -1577,10 +1829,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Rate is 18/6, not 18. Error code R if units are ignored."
+        "en": "Rate is 18/6, not 18. Error code R if units are ignored.",
+        "ru": "Наклон — изменение y на единицу x: 18/6=3.",
+        "kk": "Бұрыштық коэффициент — x бірлігіне y өзгерісі: 18/6=3."
       },
       "stem_en": "y increases by 18 when x increases by 6. What is the slope?",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "y increases by 18 when x increases by 6. What is the slope?",
+        "ru": "y увеличивается на 18 при увеличении x на 6. Найдите наклон.",
+        "kk": "x 6-ға артқанда y 18-ге өседі. Бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-07",
@@ -1592,7 +1852,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Variable is in exponent."
+        "en": "Variable is in exponent.",
+        "ru": "В y=4(1,2)^x переменная находится в показателе степени. Это экспоненциальная функция; остальные линейные.",
+        "kk": "y=4(1,2)^x өрнегінде айнымалы дәреже көрсеткішінде. Бұл экспоненциалдық функция; қалғандары сызықтық."
       },
       "stem_en": "Which equation is **not** linear?",
       "options_en": [
@@ -1602,7 +1864,35 @@
         "y=7"
       ],
       "key": "C",
-      "answer_en": "y=4(1.2)^x"
+      "answer_en": "y=4(1.2)^x",
+      "stem": {
+        "en": "Which equation is **not** linear?",
+        "ru": "Какое уравнение не является линейным?",
+        "kk": "Қай теңдеу сызықтық емес?"
+      },
+      "options_localized": [
+        {
+          "en": "y=3x-1",
+          "ru": "y=3x-1",
+          "kk": "y=3x-1"
+        },
+        {
+          "en": "2x+y=8",
+          "ru": "2x+y=8",
+          "kk": "2x+y=8"
+        },
+        {
+          "en": "y=4(1.2)^x",
+          "ru": "y=4(1.2)^x",
+          "kk": "y=4(1.2)^x"
+        },
+        {
+          "en": "y=7",
+          "ru": "y=7",
+          "kk": "y=7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-08",
@@ -1614,10 +1904,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Intersection means equal outputs: 5x+2=2x+20."
+        "en": "Intersection means equal outputs: 5x+2=2x+20.",
+        "ru": "5x+2=2x+20 ⇒ 3x=18 ⇒ x=6. Обе функции дают 32.",
+        "kk": "5x+2=2x+20 ⇒ 3x=18 ⇒ x=6. Екі функция да 32 береді."
       },
       "stem_en": "Find the x-coordinate where 5x+2=2x+20 as an intersection of two linear functions.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Find the x-coordinate where 5x+2=2x+20 as an intersection of two linear functions.",
+        "ru": "Найдите абсциссу пересечения функций 5x+2 и 2x+20.",
+        "kk": "5x+2 және 2x+20 функцияларының қиылысу абсциссасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-09",
@@ -1629,10 +1927,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "(31-7)/(8-0)=24/8 dollars per mile."
+        "en": "(31-7)/(8-0)=24/8 dollars per mile.",
+        "ru": "(31−7)/8=3 доллара за милю. Фиксированная плата не входит в тариф за милю.",
+        "kk": "(31−7)/8=3 доллар/миль. Тұрақты ақы бір мильдің тарифіне кірмейді."
       },
       "stem_en": "A taxi costs $7 at 0 miles and $31 at 8 miles. Find the cost per mile.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "A taxi costs $7 at 0 miles and $31 at 8 miles. Find the cost per mile.",
+        "ru": "Такси стоит $7 при 0 миль и $31 при 8 милях. Найдите стоимость одной мили.",
+        "kk": "Такси құны 0 мильде $7, 8 мильде $31. Бір мильдің бағасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_functions-2-10",
@@ -1644,10 +1950,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slope 4, so f(x)=4x+3; solve 4x+3=51."
+        "en": "Slope 4, so f(x)=4x+3; solve 4x+3=51.",
+        "ru": "m=24/6=4; b=11−8=3. 4x+3=51 ⇒ x=12.",
+        "kk": "m=24/6=4; b=11−8=3. 4x+3=51 ⇒ x=12."
       },
       "stem_en": "A linear function satisfies f(2)=11 and f(8)=35. Find the value of x for which f(x)=51.",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "A linear function satisfies f(2)=11 and f(8)=35. Find the value of x for which f(x)=51.",
+        "ru": "Линейная функция удовлетворяет f(2)=11 и f(8)=35. При каком x значение f(x)=51?",
+        "kk": "Сызықтық функция f(2)=11 және f(8)=35 шарттарына сай. Қандай x кезінде f(x)=51?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-01",
@@ -1659,7 +1973,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Language cue: at least → ≥."
+        "en": "Language cue: at least → ≥.",
+        "ru": "Граница 18 включена, и разрешены большие числа: x≥18.",
+        "kk": "18 шекарасы кіреді және үлкен сандарға рұқсат: x≥18."
       },
       "stem_en": "“At least 18” translates to:",
       "options_en": [
@@ -1669,7 +1985,35 @@
         "x≤18"
       ],
       "key": "B",
-      "answer_en": "x≥18"
+      "answer_en": "x≥18",
+      "stem": {
+        "en": "“At least 18” translates to:",
+        "ru": "Как записать «не менее 18»?",
+        "kk": "«Кемінде 18» қалай жазылады?"
+      },
+      "options_localized": [
+        {
+          "en": "x>18",
+          "ru": "x>18",
+          "kk": "x>18"
+        },
+        {
+          "en": "x≥18",
+          "ru": "x≥18",
+          "kk": "x≥18"
+        },
+        {
+          "en": "x<18",
+          "ru": "x<18",
+          "kk": "x<18"
+        },
+        {
+          "en": "x≤18",
+          "ru": "x≤18",
+          "kk": "x≤18"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-02",
@@ -1681,7 +2025,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Language cue: no more than → ≤."
+        "en": "Language cue: no more than → ≤.",
+        "ru": "50 допустимо, больше 50 — нет: x≤50.",
+        "kk": "50 жарамды, 50-ден үлкені емес: x≤50."
       },
       "stem_en": "“No more than 50” translates to:",
       "options_en": [
@@ -1691,7 +2037,35 @@
         "x<50"
       ],
       "key": "C",
-      "answer_en": "x≤50"
+      "answer_en": "x≤50",
+      "stem": {
+        "en": "“No more than 50” translates to:",
+        "ru": "Как записать «не более 50»?",
+        "kk": "«50-ден аспайды» қалай жазылады?"
+      },
+      "options_localized": [
+        {
+          "en": "x≥50",
+          "ru": "x≥50",
+          "kk": "x≥50"
+        },
+        {
+          "en": "x>50",
+          "ru": "x>50",
+          "kk": "x>50"
+        },
+        {
+          "en": "x≤50",
+          "ru": "x≤50",
+          "kk": "x≤50"
+        },
+        {
+          "en": "x<50",
+          "ru": "x<50",
+          "kk": "x<50"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-03",
@@ -1703,10 +2077,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Solution is x<5."
+        "en": "Solution is x<5.",
+        "ru": "3x<15 ⇒ x<5. Граница 5, в решение не входит.",
+        "kk": "3x<15 ⇒ x<5. Шекара 5, шешімге кірмейді."
       },
       "stem_en": "Solve 3x+5<20. Enter the boundary value.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve 3x+5<20. Enter the boundary value.",
+        "ru": "Решите 3x+5<20. Введите граничное значение.",
+        "kk": "3x+5<20 теңсіздігін шешіңіз. Шекаралық мәнді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-04",
@@ -1718,10 +2100,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Solution is x<-4; sign reverses after division by -2."
+        "en": "Solution is x<-4; sign reverses after division by -2.",
+        "ru": "При делении на −2 знак меняется: x<−4. Граница −4.",
+        "kk": "−2-ге бөлгенде таңба өзгереді: x<−4. Шекара −4."
       },
       "stem_en": "Solve -2x>8. Enter the boundary value.",
-      "answer": "-4"
+      "answer": "-4",
+      "stem": {
+        "en": "Solve -2x>8. Enter the boundary value.",
+        "ru": "Решите −2x>8. Введите граничное значение.",
+        "kk": "−2x>8 теңсіздігін шешіңіз. Шекаралық мәнді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-05",
@@ -1733,7 +2123,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Read both inequalities at once."
+        "en": "Read both inequalities at once.",
+        "ru": "x одновременно больше 2 и не больше 7. 2 исключено, 7 включено.",
+        "kk": "x бір мезгілде 2-ден үлкен, 7-ден аспайды. 2 кірмейді, 7 кіреді."
       },
       "stem_en": "Which describes 2<x≤7?",
       "options_en": [
@@ -1743,7 +2135,35 @@
         "x≤2"
       ],
       "key": "B",
-      "answer_en": "x is greater than 2 and at most 7"
+      "answer_en": "x is greater than 2 and at most 7",
+      "stem": {
+        "en": "Which describes 2<x≤7?",
+        "ru": "Что означает 2<x≤7?",
+        "kk": "2<x≤7 теңсіздігі нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "x is outside 2 and 7",
+          "ru": "x вне промежутка от 2 до 7",
+          "kk": "x 2 мен 7 аралығынан тыс"
+        },
+        {
+          "en": "x is greater than 2 and at most 7",
+          "ru": "x больше 2 и не больше 7",
+          "kk": "x 2-ден үлкен және 7-ден аспайды"
+        },
+        {
+          "en": "x≥7",
+          "ru": "x≥7",
+          "kk": "x≥7"
+        },
+        {
+          "en": "x≤2",
+          "ru": "x≤2",
+          "kk": "x≤2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-06",
@@ -1755,7 +2175,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "4>3; strict boundary excludes equality."
+        "en": "4>3; strict boundary excludes equality.",
+        "ru": "Для (2,4) имеем 4>3. (2,3) лежит на исключённой границе; (2,2) и (3,4) не подходят.",
+        "kk": "(2,4) үшін 4>3. (2,3) кірмейтін шекарада; (2,2) және (3,4) сәйкес емес."
       },
       "stem_en": "Which point satisfies y>2x-1?",
       "options_en": [
@@ -1765,7 +2187,35 @@
         "(3,4)"
       ],
       "key": "C",
-      "answer_en": "(2,4)"
+      "answer_en": "(2,4)",
+      "stem": {
+        "en": "Which point satisfies y>2x-1?",
+        "ru": "Какая точка удовлетворяет y>2x−1?",
+        "kk": "Қай нүкте y>2x−1 теңсіздігін қанағаттандырады?"
+      },
+      "options_localized": [
+        {
+          "en": "(2,2)",
+          "ru": "(2,2)",
+          "kk": "(2,2)"
+        },
+        {
+          "en": "(2,3)",
+          "ru": "(2,3)",
+          "kk": "(2,3)"
+        },
+        {
+          "en": "(2,4)",
+          "ru": "(2,4)",
+          "kk": "(2,4)"
+        },
+        {
+          "en": "(3,4)",
+          "ru": "(3,4)",
+          "kk": "(3,4)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-07",
@@ -1777,10 +2227,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "-3x≤12 → x≥-4."
+        "en": "-3x≤12 → x≥-4.",
+        "ru": "−3x≤12 ⇒ x≥−4. Деление на −3 меняет знак; граница −4.",
+        "kk": "−3x≤12 ⇒ x≥−4. −3-ке бөлу таңбаны өзгертеді; шекара −4."
       },
       "stem_en": "Solve 5-3x≤17. Enter the boundary value.",
-      "answer": "-4"
+      "answer": "-4",
+      "stem": {
+        "en": "Solve 5-3x≤17. Enter the boundary value.",
+        "ru": "Решите 5−3x≤17. Введите граничное значение.",
+        "kk": "5−3x≤17 теңсіздігін шешіңіз. Шекаралық мәнді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-08",
@@ -1792,10 +2250,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "48+9n≤120."
+        "en": "48+9n≤120.",
+        "ru": "48+9n≤120 ⇒ 9n≤72 ⇒ n≤8. Максимум 8 целых тетрадей.",
+        "kk": "48+9n≤120 ⇒ 9n≤72 ⇒ n≤8. Ең көбі 8 бүтін дәптер."
       },
       "stem_en": "A student has $120. A calculator costs $48, notebooks $9 each. What is the greatest number of notebooks that can be bought?",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "A student has $120. A calculator costs $48, notebooks $9 each. What is the greatest number of notebooks that can be bought?",
+        "ru": "У ученика $120. Калькулятор стоит $48, тетрадь $9. Сколько тетрадей можно купить максимум после калькулятора?",
+        "kk": "Оқушыда $120 бар. Калькулятор $48, дәптер $9. Калькулятор алғаннан кейін ең көбі неше дәптер алуға болады?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-09",
@@ -1807,7 +2273,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: negative multiplication/division reverses order."
+        "en": "Pattern: negative multiplication/division reverses order.",
+        "ru": "Деление на отрицательное число обращает порядок: x≤−5. Положительность 20 не является причиной.",
+        "kk": "Теріс санға бөлу ретті кері өзгертеді: x≤−5. 20-ның оң болуы себеп емес."
       },
       "stem_en": "Why does the sign reverse in -4x≥20?",
       "options_en": [
@@ -1817,7 +2285,35 @@
         "it should not reverse"
       ],
       "key": "B",
-      "answer_en": "because we divide by a negative number"
+      "answer_en": "because we divide by a negative number",
+      "stem": {
+        "en": "Why does the sign reverse in -4x≥20?",
+        "ru": "Почему меняется знак при решении −4x≥20?",
+        "kk": "−4x≥20 теңсіздігін шешкенде таңба неге өзгереді?"
+      },
+      "options_localized": [
+        {
+          "en": "because 20 is positive",
+          "ru": "Потому что 20 положительно",
+          "kk": "20 оң болғандықтан"
+        },
+        {
+          "en": "because we divide by a negative number",
+          "ru": "Потому что делим на отрицательное число",
+          "kk": "Теріс санға бөлетіндіктен"
+        },
+        {
+          "en": "because x is unknown",
+          "ru": "Потому что x неизвестен",
+          "kk": "x белгісіз болғандықтан"
+        },
+        {
+          "en": "it should not reverse",
+          "ru": "Знак не должен меняться",
+          "kk": "Таңба өзгермеуі тиіс"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-1-10",
@@ -1829,10 +2325,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "15+7v≤64 → v≤7."
+        "en": "15+7v≤64 → v≤7.",
+        "ru": "15+7v≤64 ⇒ v≤7. Семь посещений стоят ровно $64.",
+        "kk": "15+7v≤64 ⇒ v≤7. Жеті рет келу дәл $64 тұрады."
       },
       "stem_en": "A club charges $15 plus $7 per visit. A member can spend at most $64. What is the greatest number of visits?",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "A club charges $15 plus $7 per visit. A member can spend at most $64. What is the greatest number of visits?",
+        "ru": "Клуб берёт $15 плюс $7 за посещение. Бюджет не более $64. Каково максимальное число посещений?",
+        "kk": "Клуб $15 және әр келуге $7 алады. Бюджет $64-тен аспайды. Ең көбі неше рет келуге болады?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-01",
@@ -1844,7 +2348,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: inequality with negative coefficient; sign flips only at division by negative."
+        "en": "Pattern: inequality with negative coefficient; sign flips only at division by negative.",
+        "ru": "Вычитание 3 знак сохраняет; деление на −6 обращает его: x≥−2.",
+        "kk": "3-ті азайту таңбаны сақтайды; −6-ға бөлу оны өзгертеді: x≥−2."
       },
       "stem_en": "In -6x+3≤15, what operation creates the critical sign decision?",
       "options_en": [
@@ -1854,7 +2360,35 @@
         "multiplying by 0"
       ],
       "key": "C",
-      "answer_en": "dividing by -6"
+      "answer_en": "dividing by -6",
+      "stem": {
+        "en": "In -6x+3≤15, what operation creates the critical sign decision?",
+        "ru": "В −6x+3≤15 при каком действии нужно менять знак?",
+        "kk": "−6x+3≤15 теңсіздігінде қай амал кезінде таңбаны өзгерту керек?"
+      },
+      "options_localized": [
+        {
+          "en": "adding 3",
+          "ru": "Прибавление 3",
+          "kk": "3-ті қосу"
+        },
+        {
+          "en": "subtracting 3",
+          "ru": "Вычитание 3",
+          "kk": "3-ті азайту"
+        },
+        {
+          "en": "dividing by -6",
+          "ru": "Деление на −6",
+          "kk": "−6-ға бөлу"
+        },
+        {
+          "en": "multiplying by 0",
+          "ru": "Умножение на 0",
+          "kk": "0-ге көбейту"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-02",
@@ -1866,7 +2400,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Strict inequality excludes boundary."
+        "en": "Strict inequality excludes boundary.",
+        "ru": "Строгое неравенство исключает равенство, поэтому границу рисуют пунктиром.",
+        "kk": "Қатаң теңсіздік теңдікті қамтымайды, сондықтан шекара үзік сызықпен салынады."
       },
       "stem_en": "For y<3x+2, should the boundary line be solid or dashed?",
       "options_en": [
@@ -1876,7 +2412,35 @@
         "vertical"
       ],
       "key": "B",
-      "answer_en": "dashed"
+      "answer_en": "dashed",
+      "stem": {
+        "en": "For y<3x+2, should the boundary line be solid or dashed?",
+        "ru": "Для y<3x+2 граничная прямая сплошная или пунктирная?",
+        "kk": "y<3x+2 үшін шекаралық түзу тұтас па, үзік пе?"
+      },
+      "options_localized": [
+        {
+          "en": "solid",
+          "ru": "Сплошная",
+          "kk": "Тұтас"
+        },
+        {
+          "en": "dashed",
+          "ru": "Пунктирная",
+          "kk": "Үзік"
+        },
+        {
+          "en": "invisible",
+          "ru": "Невидимая",
+          "kk": "Көрінбейтін"
+        },
+        {
+          "en": "vertical",
+          "ru": "Вертикальная",
+          "kk": "Тік"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-03",
@@ -1888,10 +2452,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Expand: -6x+3≤15 → -6x≤12 → x≥-2."
+        "en": "Expand: -6x+3≤15 → -6x≤12 → x≥-2.",
+        "ru": "−6x+3≤15 ⇒ −6x≤12 ⇒ x≥−2. Граница −2.",
+        "kk": "−6x+3≤15 ⇒ −6x≤12 ⇒ x≥−2. Шекара −2."
       },
       "stem_en": "Solve -3(2x-1)≤15. Enter the boundary value.",
-      "answer": "-2"
+      "answer": "-2",
+      "stem": {
+        "en": "Solve -3(2x-1)≤15. Enter the boundary value.",
+        "ru": "Решите −3(2x−1)≤15. Введите граничное значение.",
+        "kk": "−3(2x−1)≤15 теңсіздігін шешіңіз. Шекаралық мәнді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-04",
@@ -1903,7 +2475,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Subtract 1, divide by 2 across all three parts."
+        "en": "Subtract 1, divide by 2 across all three parts.",
+        "ru": "Вычитаем 1 во всех трёх частях: 4≤2x<12. Делим на 2: 2≤x<6.",
+        "kk": "Үш бөліктен де 1-ді азайтамыз: 4≤2x<12. 2-ге бөлеміз: 2≤x<6."
       },
       "stem_en": "Which interval solves 5≤2x+1<13?",
       "options_en": [
@@ -1913,7 +2487,35 @@
         "x≤2"
       ],
       "key": "A",
-      "answer_en": "2≤x<6"
+      "answer_en": "2≤x<6",
+      "stem": {
+        "en": "Which interval solves 5≤2x+1<13?",
+        "ru": "Какой интервал решает 5≤2x+1<13?",
+        "kk": "5≤2x+1<13 теңсіздігін қай аралық шешеді?"
+      },
+      "options_localized": [
+        {
+          "en": "2≤x<6",
+          "ru": "2≤x<6",
+          "kk": "2≤x<6"
+        },
+        {
+          "en": "2<x≤6",
+          "ru": "2<x≤6",
+          "kk": "2<x≤6"
+        },
+        {
+          "en": "x<2 or x≥6",
+          "ru": "x<2 или x≥6",
+          "kk": "x<2 немесе x≥6"
+        },
+        {
+          "en": "x≤2",
+          "ru": "x≤2",
+          "kk": "x≤2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-05",
@@ -1925,10 +2527,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "120+35w≥500 → w≥10.857...; context requires whole weeks."
+        "en": "120+35w≥500 → w≥10.857...; context requires whole weeks.",
+        "ru": "120+35w≥500 ⇒ w≥380/35≈10,86. Округляем вверх: 11 недель. За 10 недель только $470.",
+        "kk": "120+35w≥500 ⇒ w≥380/35≈10,86. Жоғары дөңгелектейміз: 11 апта. 10 аптада тек $470."
       },
       "stem_en": "A student has $120 saved and adds $35 per week. What is the least whole number of weeks needed to reach at least $500?",
-      "answer": "11"
+      "answer": "11",
+      "stem": {
+        "en": "A student has $120 saved and adds $35 per week. What is the least whole number of weeks needed to reach at least $500?",
+        "ru": "У ученика $120, он откладывает $35 в неделю. Сколько полных недель нужно минимум, чтобы накопить не менее $500?",
+        "kk": "Оқушыда $120 бар, апта сайын $35 жинайды. Кемінде $500 жинауға ең аз неше толық апта керек?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-06",
@@ -1940,7 +2550,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "5=2(2)+1; strict > excludes equality."
+        "en": "5=2(2)+1; strict > excludes equality.",
+        "ru": "5=2·2+1. Точка на границе, а строгое > её исключает.",
+        "kk": "5=2·2+1. Нүкте шекарада, ал қатаң > оны қамтымайды."
       },
       "stem_en": "Does the point (2,5) satisfy y>2x+1?",
       "options_en": [
@@ -1950,7 +2562,35 @@
         "impossible to tell"
       ],
       "key": "B",
-      "answer_en": "no, it is exactly on the boundary"
+      "answer_en": "no, it is exactly on the boundary",
+      "stem": {
+        "en": "Does the point (2,5) satisfy y>2x+1?",
+        "ru": "Удовлетворяет ли (2,5) условию y>2x+1?",
+        "kk": "(2,5) нүктесі y>2x+1 шартын қанағаттандыра ма?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no, it is exactly on the boundary",
+          "ru": "Нет, точно на границе",
+          "kk": "Жоқ, дәл шекарада"
+        },
+        {
+          "en": "no, because x is positive",
+          "ru": "Нет, поскольку x положителен",
+          "kk": "Жоқ, x оң болғандықтан"
+        },
+        {
+          "en": "impossible to tell",
+          "ru": "Невозможно определить",
+          "kk": "Анықтау мүмкін емес"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-07",
@@ -1962,7 +2602,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "(3,3) meets both. Boundary reasoning matters."
+        "en": "(3,3) meets both. Boundary reasoning matters.",
+        "ru": "(3,3): 3≥3 и 3<4. (4,4) нарушает второе, (5,2) первое, (1,5) второе.",
+        "kk": "(3,3): 3≥3 және 3<4. (4,4) екінші, (5,2) бірінші, (1,5) екінші шартқа сай емес."
       },
       "stem_en": "Which point satisfies both y≥x and y<4?",
       "options_en": [
@@ -1972,7 +2614,35 @@
         "(1,5)"
       ],
       "key": "A",
-      "answer_en": "(3,3)"
+      "answer_en": "(3,3)",
+      "stem": {
+        "en": "Which point satisfies both y≥x and y<4?",
+        "ru": "Какая точка удовлетворяет одновременно y≥x и y<4?",
+        "kk": "Қай нүкте y≥x және y<4 шарттарының екеуін де қанағаттандырады?"
+      },
+      "options_localized": [
+        {
+          "en": "(3,3)",
+          "ru": "(3,3)",
+          "kk": "(3,3)"
+        },
+        {
+          "en": "(4,4)",
+          "ru": "(4,4)",
+          "kk": "(4,4)"
+        },
+        {
+          "en": "(5,2)",
+          "ru": "(5,2)",
+          "kk": "(5,2)"
+        },
+        {
+          "en": "(1,5)",
+          "ru": "(1,5)",
+          "kk": "(1,5)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-08",
@@ -1984,10 +2654,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "ax>6; for positive a, x>6/a; set 6/a=2."
+        "en": "ax>6; for positive a, x>6/a; set 6/a=2.",
+        "ru": "ax>6 ⇒ x>6/a. Граница 6/a=2, значит a=3.",
+        "kk": "ax>6 ⇒ x>6/a. Шекара 6/a=2, демек a=3."
       },
       "stem_en": "For positive a, the inequality ax+4>10 has solution x>2. Find a.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "For positive a, the inequality ax+4>10 has solution x>2. Find a.",
+        "ru": "При положительном a неравенство ax+4>10 имеет решение x>2. Найдите a.",
+        "kk": "Оң a үшін ax+4>10 теңсіздігінің шешімі x>2. a мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-09",
@@ -1999,10 +2677,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "-5x>15 → x<-3."
+        "en": "-5x>15 → x<-3.",
+        "ru": "−5x>15 ⇒ x<−3. Граница −3 исключена.",
+        "kk": "−5x>15 ⇒ x<−3. −3 шекарасы кірмейді."
       },
       "stem_en": "Solve 2-5x>17. Enter the boundary value.",
-      "answer": "-3"
+      "answer": "-3",
+      "stem": {
+        "en": "Solve 2-5x>17. Enter the boundary value.",
+        "ru": "Решите 2−5x>17. Введите граничное значение.",
+        "kk": "2−5x>17 теңсіздігін шешіңіз. Шекаралық мәнді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-linear_inequalities-2-10",
@@ -2014,10 +2700,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Revenue: 480+12a≥960 → a≥40; total constraint gives a≤40, so exactly 40."
+        "en": "Revenue: 480+12a≥960 → a≥40; total constraint gives a≤40, so exactly 40.",
+        "ru": "480+12a≥960 ⇒ a≥40; 60+a≤100 ⇒ a≤40. Только a=40 удовлетворяет обоим условиям.",
+        "kk": "480+12a≥960 ⇒ a≥40; 60+a≤100 ⇒ a≤40. Тек a=40 екі шартқа сай."
       },
       "stem_en": "Student tickets cost $8, adult tickets $12. At least $960 revenue is required. If exactly 60 student tickets are sold and at most 100 total tickets may be sold, what is the minimum number of adult tickets?",
-      "answer": "40"
+      "answer": "40",
+      "stem": {
+        "en": "Student tickets cost $8, adult tickets $12. At least $960 revenue is required. If exactly 60 student tickets are sold and at most 100 total tickets may be sold, what is the minimum number of adult tickets?",
+        "ru": "Ученические билеты стоят $8, взрослые $12. Нужно не менее $960 выручки. Продано ровно 60 ученических билетов, всего разрешено не более 100. Минимум взрослых билетов?",
+        "kk": "Оқушы билеті $8, ересек билеті $12. Кемінде $960 түсім керек. Дәл 60 оқушы билеті сатылды, жалпы саны 100-ден аспайды. Ересек билетінің ең аз саны?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-01",
@@ -2029,7 +2723,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Pattern: isolated variable → substitution."
+        "en": "Pattern: isolated variable → substitution.",
+        "ru": "y уже выражен через x. Подставляем 2x+1 вместо y во второе уравнение.",
+        "kk": "y x арқылы өрнектелген. Екінші теңдеудегі y орнына 2x+1 қоямыз."
       },
       "stem_en": "If one equation is already y=2x+1, which method is usually most natural?",
       "options_en": [
@@ -2039,7 +2735,35 @@
         "unit conversion"
       ],
       "key": "A",
-      "answer_en": "substitution"
+      "answer_en": "substitution",
+      "stem": {
+        "en": "If one equation is already y=2x+1, which method is usually most natural?",
+        "ru": "Если одно уравнение уже имеет вид y=2x+1, какой метод обычно удобнее?",
+        "kk": "Бір теңдеу y=2x+1 түрінде болса, әдетте қай әдіс ыңғайлы?"
+      },
+      "options_localized": [
+        {
+          "en": "substitution",
+          "ru": "Подстановка",
+          "kk": "Орнына қою"
+        },
+        {
+          "en": "elimination",
+          "ru": "Исключение переменной",
+          "kk": "Айнымалыны жою"
+        },
+        {
+          "en": "quadratic formula",
+          "ru": "Формула квадратного уравнения",
+          "kk": "Квадрат теңдеу формуласы"
+        },
+        {
+          "en": "unit conversion",
+          "ru": "Преобразование единиц",
+          "kk": "Өлшем бірліктерін түрлендіру"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-02",
@@ -2051,7 +2775,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Opposite coefficients → elimination."
+        "en": "Opposite coefficients → elimination.",
+        "ru": "При сложении уравнений +y и −y взаимно уничтожаются. Это метод исключения.",
+        "kk": "Теңдеулерді қосқанда +y және −y жойылады. Бұл айнымалыны жою әдісі."
       },
       "stem_en": "If one equation has +y and the other -y, which method is immediately attractive?",
       "options_en": [
@@ -2061,7 +2787,35 @@
         "percentage change"
       ],
       "key": "B",
-      "answer_en": "elimination"
+      "answer_en": "elimination",
+      "stem": {
+        "en": "If one equation has +y and the other -y, which method is immediately attractive?",
+        "ru": "Если в одном уравнении +y, а в другом −y, какой метод наиболее удобен?",
+        "kk": "Бір теңдеуде +y, екіншісінде −y болса, қай әдіс ең ыңғайлы?"
+      },
+      "options_localized": [
+        {
+          "en": "substitution",
+          "ru": "Подстановка",
+          "kk": "Орнына қою"
+        },
+        {
+          "en": "elimination",
+          "ru": "Исключение переменной",
+          "kk": "Айнымалыны жою"
+        },
+        {
+          "en": "factoring",
+          "ru": "Разложение на множители",
+          "kk": "Көбейткіштерге жіктеу"
+        },
+        {
+          "en": "percentage change",
+          "ru": "Процентное изменение",
+          "kk": "Пайыздық өзгеріс"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-03",
@@ -2073,10 +2827,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Add equations: 2x=10."
+        "en": "Add equations: 2x=10.",
+        "ru": "Складываем: 2x=10 ⇒ x=5. Тогда y=4; обе части проверяются.",
+        "kk": "Қосамыз: 2x=10 ⇒ x=5. Сонда y=4; екі теңдеу де орындалады."
       },
       "stem_en": "For x+y=9 and x-y=1, find x.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "For x+y=9 and x-y=1, find x.",
+        "ru": "Для x+y=9 и x−y=1 найдите x.",
+        "kk": "x+y=9 және x−y=1 жүйесінде x мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-04",
@@ -2088,10 +2850,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Substitute x=5-y."
+        "en": "Substitute x=5-y.",
+        "ru": "Вычитаем удвоенное второе уравнение: y=13−10=3. Тогда x=2.",
+        "kk": "Екінші теңдеудің екі есесін азайтамыз: y=13−10=3. Сонда x=2."
       },
       "stem_en": "For 2x+3y=13 and x+y=5, find y.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "For 2x+3y=13 and x+y=5, find y.",
+        "ru": "Для 2x+3y=13 и x+y=5 найдите y.",
+        "kk": "2x+3y=13 және x+y=5 жүйесінде y мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-05",
@@ -2103,7 +2873,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Same slope, different intercepts → parallel."
+        "en": "Same slope, different intercepts → parallel.",
+        "ru": "Наклоны одинаковы, свободные члены различны. Прямые параллельны; решений 0.",
+        "kk": "Бұрыштық коэффициенттері тең, бос мүшелері әртүрлі. Түзулер параллель; шешім саны 0."
       },
       "stem_en": "How many solutions do y=2x+1 and y=2x-4 have?",
       "options_en": [
@@ -2113,7 +2885,35 @@
         "infinitely many"
       ],
       "key": "A",
-      "answer_en": "0"
+      "answer_en": "0",
+      "stem": {
+        "en": "How many solutions do y=2x+1 and y=2x-4 have?",
+        "ru": "Сколько решений у y=2x+1 и y=2x−4?",
+        "kk": "y=2x+1 және y=2x−4 жүйесінің неше шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-06",
@@ -2125,7 +2925,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Second equation simplifies to first."
+        "en": "Second equation simplifies to first.",
+        "ru": "Делим второе уравнение на 2: y=3x−1. Прямые совпадают, решений бесконечно много.",
+        "kk": "Екінші теңдеуді 2-ге бөлеміз: y=3x−1. Түзулер беттеседі, шешімдер шексіз көп."
       },
       "stem_en": "How many solutions do y=3x-1 and 2y=6x-2 have?",
       "options_en": [
@@ -2135,7 +2937,35 @@
         "infinitely many"
       ],
       "key": "D",
-      "answer_en": "infinitely many"
+      "answer_en": "infinitely many",
+      "stem": {
+        "en": "How many solutions do y=3x-1 and 2y=6x-2 have?",
+        "ru": "Сколько решений у y=3x−1 и 2y=6x−2?",
+        "kk": "y=3x−1 және 2y=6x−2 жүйесінің неше шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-07",
@@ -2147,10 +2977,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Substitute y=x+2: 3x+2=11."
+        "en": "Substitute y=x+2: 3x+2=11.",
+        "ru": "Подставляем: 2x+x+2=11 ⇒ 3x=9 ⇒ x=3. Тогда y=5.",
+        "kk": "Орнына қоямыз: 2x+x+2=11 ⇒ 3x=9 ⇒ x=3. Сонда y=5."
       },
       "stem_en": "Solve y=x+2 and 2x+y=11. Find x.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve y=x+2 and 2x+y=11. Find x.",
+        "ru": "Решите y=x+2 и 2x+y=11. Найдите x.",
+        "kk": "y=x+2 және 2x+y=11 жүйесін шешіңіз. x мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-08",
@@ -2162,10 +3000,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Model s+a=120, 6s+10a=920."
+        "en": "Model s+a=120, 6s+10a=920.",
+        "ru": "s+a=120; 6s+10a=920. Подставляем a=120−s: 1200−4s=920 ⇒ s=70.",
+        "kk": "s+a=120; 6s+10a=920. a=120−s мәнін қоямыз: 1200−4s=920 ⇒ s=70."
       },
       "stem_en": "A school sold 120 tickets. Student tickets cost $6, adult tickets $10, and revenue was $920. How many student tickets were sold?",
-      "answer": "70"
+      "answer": "70",
+      "stem": {
+        "en": "A school sold 120 tickets. Student tickets cost $6, adult tickets $10, and revenue was $920. How many student tickets were sold?",
+        "ru": "Школа продала 120 билетов: ученические по $6, взрослые по $10. Выручка $920. Сколько ученических билетов продано?",
+        "kk": "Мектеп 120 билет сатты: оқушы билеті $6, ересек билеті $10. Түсім $920. Неше оқушы билеті сатылды?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-09",
@@ -2177,7 +3023,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Geometry of systems: parallel distinct lines."
+        "en": "Geometry of systems: parallel distinct lines.",
+        "ru": "Они параллельны и не совпадают. Общих точек и решений нет.",
+        "kk": "Олар параллель және беттеспейді. Ортақ нүктелері де, шешімдері де жоқ."
       },
       "stem_en": "Two lines have the same slope but different y-intercepts. The system has:",
       "options_en": [
@@ -2187,7 +3035,35 @@
         "always (0,0)"
       ],
       "key": "B",
-      "answer_en": "no solution"
+      "answer_en": "no solution",
+      "stem": {
+        "en": "Two lines have the same slope but different y-intercepts. The system has:",
+        "ru": "Две прямые имеют одинаковый наклон, но разные свободные члены. Сколько решений у системы?",
+        "kk": "Екі түзудің бұрыштық коэффициенттері бірдей, бос мүшелері әртүрлі. Жүйенің неше шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "one solution",
+          "ru": "Одно решение",
+          "kk": "Бір шешім"
+        },
+        {
+          "en": "no solution",
+          "ru": "Нет решений",
+          "kk": "Шешімі жоқ"
+        },
+        {
+          "en": "infinitely many solutions",
+          "ru": "Бесконечно много решений",
+          "kk": "Шешімдер шексіз көп"
+        },
+        {
+          "en": "always (0,0)",
+          "ru": "Всегда (0,0)",
+          "kk": "Әрқашан (0,0)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-1-10",
@@ -2199,10 +3075,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "No solution requires equal slopes and different intercepts."
+        "en": "No solution requires equal slopes and different intercepts.",
+        "ru": "Нужны равные наклоны и различные свободные члены. k=3, а 2≠−4.",
+        "kk": "Бұрыштық коэффициенттер тең, бос мүшелер әртүрлі болуы керек. k=3, ал 2≠−4."
       },
       "stem_en": "For what k do y=kx+2 and y=3x-4 have no solution?",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "For what k do y=kx+2 and y=3x-4 have no solution?",
+        "ru": "При каком k система y=kx+2 и y=3x−4 не имеет решений?",
+        "kk": "Қандай k кезінде y=kx+2 және y=3x−4 жүйесінің шешімі жоқ?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-01",
@@ -2214,7 +3098,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Opposite y-coefficients → elimination."
+        "en": "Opposite y-coefficients → elimination.",
+        "ru": "Складываем уравнения: y исчезает, остаётся 8x=24.",
+        "kk": "Теңдеулерді қосамыз: y жойылады, 8x=24 қалады."
       },
       "stem_en": "For 3x+2y=14 and 5x-2y=10, which first move is shortest?",
       "options_en": [
@@ -2224,7 +3110,35 @@
         "divide everything by x"
       ],
       "key": "A",
-      "answer_en": "add equations"
+      "answer_en": "add equations",
+      "stem": {
+        "en": "For 3x+2y=14 and 5x-2y=10, which first move is shortest?",
+        "ru": "Для 3x+2y=14 и 5x−2y=10 какой первый шаг самый короткий?",
+        "kk": "3x+2y=14 және 5x−2y=10 үшін ең қысқа алғашқы қадам қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "add equations",
+          "ru": "Сложить уравнения",
+          "kk": "Теңдеулерді қосу"
+        },
+        {
+          "en": "solve both for y",
+          "ru": "Выразить y в обоих",
+          "kk": "Екі теңдеуде y-ті өрнектеу"
+        },
+        {
+          "en": "graph by hand",
+          "ru": "Построить графики вручную",
+          "kk": "Графиктерді қолмен салу"
+        },
+        {
+          "en": "divide everything by x",
+          "ru": "Разделить всё на x",
+          "kk": "Барлығын x-ке бөлу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-02",
@@ -2236,7 +3150,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "y already isolated."
+        "en": "y already isolated.",
+        "ru": "y уже выражен. Подстановка даёт 2x+4x−3=15, без дополнительного преобразования.",
+        "kk": "y өрнектелген. Орнына қою 2x+4x−3=15 береді, қосымша түрлендіру қажет емес."
       },
       "stem_en": "For y=4x-3 and 2x+y=15, which method is shortest?",
       "options_en": [
@@ -2246,7 +3162,35 @@
         "factoring"
       ],
       "key": "A",
-      "answer_en": "substitution"
+      "answer_en": "substitution",
+      "stem": {
+        "en": "For y=4x-3 and 2x+y=15, which method is shortest?",
+        "ru": "Для y=4x−3 и 2x+y=15 какой метод самый короткий?",
+        "kk": "y=4x−3 және 2x+y=15 үшін қай әдіс ең қысқа?"
+      },
+      "options_localized": [
+        {
+          "en": "substitution",
+          "ru": "Подстановка",
+          "kk": "Орнына қою"
+        },
+        {
+          "en": "elimination after multiplying both by 100",
+          "ru": "Исключение после умножения обоих на 100",
+          "kk": "Екеуін 100-ге көбейтіп, айнымалыны жою"
+        },
+        {
+          "en": "distance formula",
+          "ru": "Формула расстояния",
+          "kk": "Қашықтық формуласы"
+        },
+        {
+          "en": "factoring",
+          "ru": "Разложение на множители",
+          "kk": "Көбейткіштерге жіктеу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-03",
@@ -2258,10 +3202,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Add equations: 8x=24."
+        "en": "Add equations: 8x=24.",
+        "ru": "Складываем: 8x=24 ⇒ x=3. Тогда 2y=5 и y=2,5.",
+        "kk": "Қосамыз: 8x=24 ⇒ x=3. Сонда 2y=5 және y=2,5."
       },
       "stem_en": "Solve 3x+2y=14, 5x-2y=10. Find x.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve 3x+2y=14, 5x-2y=10. Find x.",
+        "ru": "Решите 3x+2y=14, 5x−2y=10. Найдите x.",
+        "kk": "3x+2y=14, 5x−2y=10 жүйесін шешіңіз. x табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-04",
@@ -2273,10 +3225,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Equations must be identical; match x-coefficients."
+        "en": "Equations must be identical; match x-coefficients.",
+        "ru": "Коэффициенты при y и константы совпадают. При k=3 совпадут и коэффициенты при x.",
+        "kk": "y коэффициенттері мен тұрақты мүшелер сәйкес. k=3 кезінде x коэффициенттері де сәйкес болады."
       },
       "stem_en": "For what k do kx+2y=6 and 3x+2y=6 have infinitely many solutions?",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "For what k do kx+2y=6 and 3x+2y=6 have infinitely many solutions?",
+        "ru": "При каком k система kx+2y=6 и 3x+2y=6 имеет бесконечно много решений?",
+        "kk": "Қандай k кезінде kx+2y=6 және 3x+2y=6 жүйесінің шешімдері шексіз көп?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-05",
@@ -2288,10 +3248,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Slopes equal when -2/k=-1/2; constants make distinct lines."
+        "en": "Slopes equal when -2/k=-1/2; constants make distinct lines.",
+        "ru": "Удваиваем второе: 2x+4y=14. При k=4 левая часть совпадает с первой, но 8≠14: противоречие.",
+        "kk": "Екінші теңдеуді екі еселейміз: 2x+4y=14. k=4 кезінде сол жақтар тең, бірақ 8≠14: қайшылық."
       },
       "stem_en": "For what k do 2x+ky=8 and x+2y=7 have no solution?",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "For what k do 2x+ky=8 and x+2y=7 have no solution?",
+        "ru": "При каком k система 2x+ky=8 и x+2y=7 не имеет решений?",
+        "kk": "Қандай k кезінде 2x+ky=8 және x+2y=7 жүйесінің шешімі жоқ?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-06",
@@ -2303,7 +3271,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "System solution is a pair satisfying both conditions. Error code K."
+        "en": "System solution is a pair satisfying both conditions. Error code K.",
+        "ru": "Решение системы обязано удовлетворять обоим уравнениям, а не только одному.",
+        "kk": "Жүйенің шешімі тек бір теңдеуді емес, екі теңдеуді де қанағаттандыруы тиіс."
       },
       "stem_en": "A student solves only the first equation of a system and stops. What has not been checked?",
       "options_en": [
@@ -2313,7 +3283,35 @@
         "whether units are metric"
       ],
       "key": "A",
-      "answer_en": "whether the pair satisfies both equations"
+      "answer_en": "whether the pair satisfies both equations",
+      "stem": {
+        "en": "A student solves only the first equation of a system and stops. What has not been checked?",
+        "ru": "Ученик решает только первое уравнение системы и останавливается. Что он не проверил?",
+        "kk": "Оқушы жүйенің тек бірінші теңдеуін шешіп тоқтады. Нені тексермеді?"
+      },
+      "options_localized": [
+        {
+          "en": "whether the pair satisfies both equations",
+          "ru": "Удовлетворяет ли пара обоим уравнениям",
+          "kk": "Жұп екі теңдеуді де қанағаттандыра ма"
+        },
+        {
+          "en": "whether x is positive",
+          "ru": "Положителен ли x",
+          "kk": "x оң ба"
+        },
+        {
+          "en": "whether slope exists",
+          "ru": "Существует ли наклон",
+          "kk": "Бұрыштық коэффициент бар ма"
+        },
+        {
+          "en": "whether units are metric",
+          "ru": "Метрические ли единицы",
+          "kk": "Өлшем бірліктері метрлік пе"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-07",
@@ -2325,7 +3323,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Identity after valid elimination indicates dependent equations."
+        "en": "Identity after valid elimination indicates dependent equations.",
+        "ru": "Для эквивалентных линейных уравнений с двумя переменными тождество означает зависимость: бесконечно много решений, если оставшееся уравнение совместно.",
+        "kk": "Екі айнымалысы бар мәндес сызықтық теңдеулерде тепе-теңдік тәуелділікті білдіреді: қалған теңдеу үйлесімді болса, шешімдер шексіз көп."
       },
       "stem_en": "A system reduces to 0=0. This means:",
       "options_en": [
@@ -2335,7 +3335,35 @@
         "x=0 only"
       ],
       "key": "C",
-      "answer_en": "infinitely many solutions if equations are equivalent"
+      "answer_en": "infinitely many solutions if equations are equivalent",
+      "stem": {
+        "en": "A system reduces to 0=0. This means:",
+        "ru": "При исключении переменной система сводится к 0=0. Что это означает?",
+        "kk": "Айнымалыны жойғанда жүйе 0=0 теңдігіне келеді. Бұл нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "no solution",
+          "ru": "Нет решений",
+          "kk": "Шешімі жоқ"
+        },
+        {
+          "en": "exactly one solution",
+          "ru": "Ровно одно решение",
+          "kk": "Дәл бір шешім"
+        },
+        {
+          "en": "infinitely many solutions if equations are equivalent",
+          "ru": "Бесконечно много решений, если уравнения эквивалентны",
+          "kk": "Теңдеулер мәндес болса, шешімдер шексіз көп"
+        },
+        {
+          "en": "x=0 only",
+          "ru": "Только x=0",
+          "kk": "Тек x=0"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-08",
@@ -2347,10 +3375,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "a+s=30, 12a+8s=300."
+        "en": "a+s=30, 12a+8s=300.",
+        "ru": "a+s=30; 12a+8s=300. Вычитаем 8(a+s)=240: 4a=60 ⇒ a=15.",
+        "kk": "a+s=30; 12a+8s=300. 8(a+s)=240 теңдігін азайтамыз: 4a=60 ⇒ a=15."
       },
       "stem_en": "Adult tickets cost $12, student tickets $8. A group buys 30 tickets for $300. How many adult tickets were bought?",
-      "answer": "15"
+      "answer": "15",
+      "stem": {
+        "en": "Adult tickets cost $12, student tickets $8. A group buys 30 tickets for $300. How many adult tickets were bought?",
+        "ru": "Взрослые билеты стоят $12, ученические $8. Группа купила 30 билетов за $300. Сколько взрослых билетов?",
+        "kk": "Ересек билеті $12, оқушы билеті $8. Топ 30 билетке $300 төледі. Неше ересек билеті?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-09",
@@ -2362,10 +3398,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Set models equal: 25+4m=10+7m."
+        "en": "Set models equal: 25+4m=10+7m.",
+        "ru": "25+4m=10+7m ⇒ 15=3m ⇒ m=5. Обе цены 45.",
+        "kk": "25+4m=10+7m ⇒ 15=3m ⇒ m=5. Екі баға да 45."
       },
       "stem_en": "Plan A costs 25+4m; Plan B costs 10+7m. At what m are costs equal?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Plan A costs 25+4m; Plan B costs 10+7m. At what m are costs equal?",
+        "ru": "Тариф A стоит 25+4m, B стоит 10+7m. При каком m цены равны?",
+        "kk": "A тарифі 25+4m, B тарифі 10+7m тұрады. Қандай m кезінде бағалар тең?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ALG-systems_of_equations-2-10",
@@ -2377,10 +3421,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Second equation gives y=2; first gives 2k+4=10."
+        "en": "Second equation gives y=2; first gives 2k+4=10.",
+        "ru": "6−y=4 ⇒ y=2. В первом уравнении 2k+4=10 ⇒ k=3.",
+        "kk": "6−y=4 ⇒ y=2. Бірінші теңдеуде 2k+4=10 ⇒ k=3."
       },
       "stem_en": "The system kx+2y=10 and 3x-y=4 has a solution with x=2. Find k.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "The system kx+2y=10 and 3x-y=4 has a solution with x=2. Find k.",
+        "ru": "Система kx+2y=10 и 3x−y=4 имеет решение с x=2. Найдите k.",
+        "kk": "kx+2y=10 және 3x−y=4 жүйесінің шешімінде x=2. k мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     }
   ]
 }
