@@ -1,0 +1,33 @@
+# SAT Training Simulator — R1
+
+## Local launch
+
+From the repository root, run:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:8080/simulator/ in the same machine's browser. The HTML must be served over HTTP, not opened as a local file. This is a local demo, not a hosted service.
+
+- 50 Avengers/Marvel-themed demonstration profiles; fixed IDs, no passwords.
+- Four R13 banks, 200 candidate questions, with independent local browser progress per hero.
+- First-attempt accuracy is not overwritten by retries. Latest answers, attempt history, today's activity, skill-level misses and a local leaderboard are available.
+- Suggested weak-skill practice prioritizes an unanswered item in a skill with prior errors, then an incorrectly answered item; this is a heuristic, not a psychometrically validated diagnosis.
+- Self-reviewed mathematical equivalence is not an automatic correct answer. No official SAT score is produced.
+- Progress is localStorage only, not server authentication, not synchronized between devices. Anyone with access to the browser can select another profile. Do not use for high-stakes assessments or personal student data. The source banks expose answer keys.
+- Syntax and seven isolated logic checks passed on c2cb79e5f3c8e966b8d11da92b797bd71b8ad615; browser end-to-end and CI qualification remain pending.
+
+## Bank adequacy review
+
+As documented: historical Practice V2 624 math questions and Diagnostic D1 225 questions (125 math, 100 English). R13 files read directly: 40 Math Foundation, 60 SAT Math, 40 English Foundation, 60 SAT R&W. Total nominal inventory 1049, not a verified deduplicated total; 200 are currently available in the simulator. Exclude localized pilot and control exercises from this sum.
+
+Official reference: https://satsuite.collegeboard.org/sat/whats-on-the-test/structure — 44 Math and 54 R&W, 70 and 64 minutes respectively; each section is two modules with second-stage adaptation.
+Math: https://satsuite.collegeboard.org/k12-educators/about/alignment/math
+R&W: https://satsuite.collegeboard.org/k12-educators/about/alignment/reading
+
+R13 matches the broad domain distribution, but 60 Math and 60 R&W yield at most one disjoint full form. Math items are all constructed response, 49 L3 and 11 L4 by provisional internal labels; R&W has no validated difficulty tiers and only three quantitative evidence items, expressed as text rather than authentic graphics. R13 contains 40/200 transfer exercises. Independent review, cross-bank deduplication, canonical integration, and actual CI acceptance remain open.
+
+Recommendation: qualify R13 first and import reviewed historical material, then prioritize original R&W passages with stronger distractors, charts, literary/scientific/humanities texts and difficulty tiers; Math needs graphical reasoning, two-variable inequalities, experiments/observational studies, variability, and realistic mixed-format tasks. Reserve at least four disjoint full-length internal mock forms (176 Math + 216 R&W) outside instructional practice. This is an engineering target, not a College Board requirement. Use official Bluebook practice for external calibration, not a raw-to-scaled score conversion: https://satsuite.collegeboard.org/practice/bluebook .
+
+Next: R1.1 browser E2E isolation and scoring tests, Docker serving, canonical reviewed-bank import, R13.5 pedagogical qualification, then R14 targeted R&W expansion.
