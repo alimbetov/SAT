@@ -1383,6 +1383,82 @@
         "ru": "При делении на отрицательное число знак неравенства меняется.",
         "kk": "Теріс санға бөлгенде теңсіздік белгісі кері өзгереді.",
         "en": "Reverse the inequality when dividing by a negative number."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Dividing an inequality by a negative number reverses its direction.",
+          "ru": "Деление неравенства на отрицательное число меняет знак на противоположный.",
+          "kk": "Теңсіздікті теріс санға бөлгенде белгі кері өзгереді."
+        },
+        "hint": {
+          "en": "Subtract the constant on both sides.",
+          "ru": "Вычти постоянное число из обеих частей.",
+          "kk": "Екі жақтан тұрақты санды азайт."
+        },
+        "progressive_hints": [
+          {
+            "en": "Subtract the constant on both sides.",
+            "ru": "Вычти постоянное число из обеих частей.",
+            "kk": "Екі жақтан тұрақты санды азайт."
+          },
+          {
+            "en": "Isolate the product of x and its coefficient.",
+            "ru": "Выдели произведение x и коэффициента.",
+            "kk": "x пен коэффициенттің көбейтіндісін жеке қалдыр."
+          },
+          {
+            "en": "Check the sign of the divisor before dividing.",
+            "ru": "Перед делением проверь знак делителя.",
+            "kk": "Бөлер алдында бөлгіштің таңбасын тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "−3x+7>19",
+            "ru": "−3x+7>19",
+            "kk": "−3x+7>19"
+          },
+          {
+            "en": "−3x>12",
+            "ru": "−3x>12",
+            "kk": "−3x>12"
+          },
+          {
+            "en": "x<−4",
+            "ru": "x<−4",
+            "kk": "x<−4"
+          }
+        ],
+        "check": {
+          "en": "x=−5: 22>19; x=−4: 19=19",
+          "ru": "x=−5: 22>19; x=−4: 19=19",
+          "kk": "x=−5: 22>19; x=−4: 19=19"
+        },
+        "trap": {
+          "en": "Do not preserve the inequality direction when dividing by −3.",
+          "ru": "При делении на −3 нельзя сохранять направление знака.",
+          "kk": "−3-ке бөлгенде теңсіздік бағытын сақтауға болмайды."
+        },
+        "alternative": {
+          "en": "Add 3x to both sides to avoid division by a negative number.",
+          "ru": "Прибавь 3x к обеим частям, чтобы избежать деления на отрицательное число.",
+          "kk": "Теріс санға бөлмеу үшін екі жаққа 3x қос."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve −2x+5>17. Enter the boundary value of x, not the inequality.",
+            "ru": "Реши −2x+5>17. Введи граничное значение x, а не неравенство.",
+            "kk": "−2x+5>17 теңсіздігін шеш. Теңсіздік емес, x шекаралық мәнін енгіз."
+          },
+          "answer": "-6",
+          "solution": {
+            "en": "−2x>12; x<−6",
+            "ru": "−2x>12; x<−6",
+            "kk": "−2x>12; x<−6"
+          }
+        }
       }
     },
     {
@@ -1403,6 +1479,82 @@
         "ru": "Прибавьте 1 и разделите на 3; правая граница не включается.",
         "kk": "1 қосып, 3-ке бөліңіз; оң жақ шекара кірмейді.",
         "en": "Add 1 and divide by 3; the upper endpoint is excluded."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A compound inequality must hold on both sides simultaneously.",
+          "ru": "Двойное неравенство должно выполняться с обеих сторон одновременно.",
+          "kk": "Қос теңсіздіктің екі жағы бір уақытта орындалуы керек."
+        },
+        "hint": {
+          "en": "Add 1 to all three expressions.",
+          "ru": "Ко всем трём частям прибавь 1.",
+          "kk": "Үш бөлігіне де 1 қос."
+        },
+        "progressive_hints": [
+          {
+            "en": "Add 1 to all three expressions.",
+            "ru": "Ко всем трём частям прибавь 1.",
+            "kk": "Үш бөлігіне де 1 қос."
+          },
+          {
+            "en": "Divide all three parts by the positive coefficient.",
+            "ru": "Раздели все три части на положительный коэффициент.",
+            "kk": "Үш бөлігін де оң коэффициентке бөл."
+          },
+          {
+            "en": "List integers, respecting open and closed endpoints.",
+            "ru": "Выпиши целые числа с учётом строгих и нестрогих границ.",
+            "kk": "Қатаң және қатаң емес шекараларды ескеріп, бүтін сандарды жаз."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2≤3x−1<14",
+            "ru": "2≤3x−1<14",
+            "kk": "2≤3x−1<14"
+          },
+          {
+            "en": "3≤3x<15",
+            "ru": "3≤3x<15",
+            "kk": "3≤3x<15"
+          },
+          {
+            "en": "1≤x<5; {1,2,3,4}",
+            "ru": "1≤x<5; {1,2,3,4}",
+            "kk": "1≤x<5; {1,2,3,4}"
+          }
+        ],
+        "check": {
+          "en": "x=1: 2≤2<14; x=5: 14<14 is false",
+          "ru": "x=1: 2≤2<14; x=5: 14<14 is false",
+          "kk": "x=1: 2≤2<14; x=5: 14<14 is false"
+        },
+        "trap": {
+          "en": "Do not count the excluded upper endpoint.",
+          "ru": "Не включай исключённую правую границу.",
+          "kk": "Кірмейтін жоғарғы шекараны санама."
+        },
+        "alternative": {
+          "en": "Draw a number line with a closed left endpoint and an open right endpoint.",
+          "ru": "Нарисуй числовую прямую с закрашенной левой и открытой правой границей.",
+          "kk": "Сан түзуінде сол шекараны бояп, оң шекараны ашық белгіле."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How many integers satisfy 5≤2x+1<13?",
+            "ru": "Сколько целых чисел удовлетворяют 5≤2x+1<13?",
+            "kk": "5≤2x+1<13 теңсіздігін неше бүтін сан қанағаттандырады?"
+          },
+          "answer": "4",
+          "solution": {
+            "en": "4≤2x<12; 2≤x<6; {2,3,4,5}",
+            "ru": "4≤2x<12; 2≤x<6; {2,3,4,5}",
+            "kk": "4≤2x<12; 2≤x<6; {2,3,4,5}"
+          }
+        }
       }
     },
     {
@@ -1423,6 +1575,82 @@
         "ru": "Верхняя граница нецелая; выбираем целое число ниже неё.",
         "kk": "Жоғарғы шек бүтін емес; одан төмен ең үлкен бүтін санды таңдаңыз.",
         "en": "Take the greatest integer not exceeding the upper bound."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For an integer maximum under a noninteger upper bound, take the floor.",
+          "ru": "Для максимального целого при нецелой верхней границе округляй вниз.",
+          "kk": "Жоғарғы шек бүтін болмаса, ең үлкен бүтін мәнді төмен қарай дөңгелекте."
+        },
+        "hint": {
+          "en": "Subtract the fixed cost from the limit.",
+          "ru": "Из лимита вычти постоянную величину.",
+          "kk": "Шектен тұрақты шаманы азайт."
+        },
+        "progressive_hints": [
+          {
+            "en": "Subtract the fixed cost from the limit.",
+            "ru": "Из лимита вычти постоянную величину.",
+            "kk": "Шектен тұрақты шаманы азайт."
+          },
+          {
+            "en": "Divide the remaining allowance by the per-unit cost.",
+            "ru": "Остаток раздели на стоимость единицы.",
+            "kk": "Қалған шаманы бірлік құнына бөл."
+          },
+          {
+            "en": "Choose the largest integer that stays within the bound.",
+            "ru": "Выбери наибольшее целое, не превышающее границу.",
+            "kk": "Шекарадан аспайтын ең үлкен бүтін санды таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "12n≤95",
+            "ru": "12n≤95",
+            "kk": "12n≤95"
+          },
+          {
+            "en": "n≤95/12≈7.9167",
+            "ru": "n≤95/12≈7.9167",
+            "kk": "n≤95/12≈7.9167"
+          },
+          {
+            "en": "n_max=7",
+            "ru": "n_max=7",
+            "kk": "n_max=7"
+          }
+        ],
+        "check": {
+          "en": "45+12×7=129≤140; 45+12×8=141>140",
+          "ru": "45+12×7=129≤140; 45+12×8=141>140",
+          "kk": "45+12×7=129≤140; 45+12×8=141>140"
+        },
+        "trap": {
+          "en": "Rounding to the nearest integer can exceed the limit.",
+          "ru": "Округление до ближайшего целого может нарушить ограничение.",
+          "kk": "Жақын бүтінге дөңгелектеу шектен асыруы мүмкін."
+        },
+        "alternative": {
+          "en": "Try consecutive integers around the bound.",
+          "ru": "Проверь соседние целые около границы.",
+          "kk": "Шекара маңындағы көршілес бүтіндерді тексер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the greatest nonnegative integer n satisfying 30+9n≤100.",
+            "ru": "Найди наибольшее неотрицательное целое n при 30+9n≤100.",
+            "kk": "30+9n≤100 шартындағы ең үлкен теріс емес бүтін n-ді тап."
+          },
+          "answer": "7",
+          "solution": {
+            "en": "9n≤70; n≤70/9; max=7",
+            "ru": "9n≤70; n≤70/9; max=7",
+            "kk": "9n≤70; n≤70/9; max=7"
+          }
+        }
       }
     },
     {
@@ -1443,6 +1671,82 @@
         "ru": "Приравняйте функции, найдите x, затем вычислите значение y.",
         "kk": "Функцияларды теңестіріп, x-ті табыңыз, кейін y мәнін есептеңіз.",
         "en": "Equate the functions, solve for x, then evaluate the common output."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "At an intersection, both functions have the same input and output.",
+          "ru": "В точке пересечения обе функции имеют одинаковые аргумент и значение.",
+          "kk": "Қиылысу нүктесінде екі функцияның аргументі мен мәні бірдей."
+        },
+        "hint": {
+          "en": "Set the two expressions equal.",
+          "ru": "Приравняй два выражения.",
+          "kk": "Екі өрнекті теңестір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Set the two expressions equal.",
+            "ru": "Приравняй два выражения.",
+            "kk": "Екі өрнекті теңестір."
+          },
+          {
+            "en": "Solve the equation for x.",
+            "ru": "Реши уравнение относительно x.",
+            "kk": "Теңдеуді x бойынша шеш."
+          },
+          {
+            "en": "Substitute x into either function to find y.",
+            "ru": "x подставь в любую функцию для получения y.",
+            "kk": "y-ті табу үшін x-ті кез келген функцияға қой."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2x−3=−x+12",
+            "ru": "2x−3=−x+12",
+            "kk": "2x−3=−x+12"
+          },
+          {
+            "en": "3x=15; x=5",
+            "ru": "3x=15; x=5",
+            "kk": "3x=15; x=5"
+          },
+          {
+            "en": "y=2×5−3=7",
+            "ru": "y=2×5−3=7",
+            "kk": "y=2×5−3=7"
+          }
+        ],
+        "check": {
+          "en": "g(5)=−5+12=7",
+          "ru": "g(5)=−5+12=7",
+          "kk": "g(5)=−5+12=7"
+        },
+        "trap": {
+          "en": "The requested value is y, not x.",
+          "ru": "Требуется значение y, а не x.",
+          "kk": "x емес, y мәні сұралады."
+        },
+        "alternative": {
+          "en": "Use simultaneous equations for the two lines.",
+          "ru": "Реши систему уравнений двух прямых.",
+          "kk": "Екі түзудің теңдеулер жүйесін шеш."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the common output where f(x)=3x+1 and g(x)=−x+13 intersect.",
+            "ru": "Найди общую ординату пересечения f(x)=3x+1 и g(x)=−x+13.",
+            "kk": "f(x)=3x+1 және g(x)=−x+13 қиылысуындағы ортақ y мәнін тап."
+          },
+          "answer": "10",
+          "solution": {
+            "en": "4x=12; x=3; y=10",
+            "ru": "4x=12; x=3; y=10",
+            "kk": "4x=12; x=3; y=10"
+          }
+        }
       }
     },
     {
@@ -1463,6 +1767,82 @@
         "ru": "Значение функции при x=4 равно −7; решите уравнение относительно a.",
         "kk": "x=4 кезіндегі функция мәні −7; a бойынша теңдеуді шешіңіз.",
         "en": "Use the given function value to solve for a."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A known input-output pair determines the missing coefficient in a linear formula.",
+          "ru": "Известная пара аргумент–значение определяет неизвестный коэффициент линейной функции.",
+          "kk": "Белгілі аргумент пен мән жұбы сызықтық функцияның белгісіз коэффициентін анықтайды."
+        },
+        "hint": {
+          "en": "Replace x with the given input.",
+          "ru": "Замени x заданным аргументом.",
+          "kk": "x-тің орнына берілген аргументті қой."
+        },
+        "progressive_hints": [
+          {
+            "en": "Replace x with the given input.",
+            "ru": "Замени x заданным аргументом.",
+            "kk": "x-тің орнына берілген аргументті қой."
+          },
+          {
+            "en": "Set the resulting expression equal to the given output.",
+            "ru": "Полученное выражение приравняй к заданному значению.",
+            "kk": "Алынған өрнекті берілген мәнге теңестір."
+          },
+          {
+            "en": "Isolate the coefficient a.",
+            "ru": "Вырази коэффициент a.",
+            "kk": "a коэффициентін жеке шығар."
+          }
+        ],
+        "steps": [
+          {
+            "en": "f(4)=4a+5=−7",
+            "ru": "f(4)=4a+5=−7",
+            "kk": "f(4)=4a+5=−7"
+          },
+          {
+            "en": "4a=−12",
+            "ru": "4a=−12",
+            "kk": "4a=−12"
+          },
+          {
+            "en": "a=−3",
+            "ru": "a=−3",
+            "kk": "a=−3"
+          }
+        ],
+        "check": {
+          "en": "−3×4+5=−7",
+          "ru": "−3×4+5=−7",
+          "kk": "−3×4+5=−7"
+        },
+        "trap": {
+          "en": "Do not treat f(4) as multiplication by f.",
+          "ru": "Не воспринимай f(4) как произведение f на 4.",
+          "kk": "f(4)-ті f пен 4-тің көбейтіндісі деп қабылдама."
+        },
+        "alternative": {
+          "en": "The slope equals the change in output divided by the change in input: (−7−5)/4.",
+          "ru": "Наклон равен изменению значения, делённому на изменение аргумента: (−7−5)/4.",
+          "kk": "Көлбеулік мән өзгерісінің аргумент өзгерісіне қатынасы: (−7−5)/4."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "If f(x)=ax−2 and f(3)=13, find a.",
+            "ru": "Если f(x)=ax−2 и f(3)=13, найди a.",
+            "kk": "f(x)=ax−2 және f(3)=13 болса, a тап."
+          },
+          "answer": "5",
+          "solution": {
+            "en": "3a−2=13; a=5",
+            "ru": "3a−2=13; a=5",
+            "kk": "3a−2=13; a=5"
+          }
+        }
       }
     },
     {
@@ -1483,6 +1863,82 @@
         "ru": "Найдите наклон по двум значениям, затем вычислите свободный член.",
         "kk": "Екі мән арқылы көлбеулік коэффициентін, кейін бос мүшені табыңыз.",
         "en": "Find the slope from two values, then recover the intercept."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Two points determine the slope and intercept of a linear function.",
+          "ru": "Две точки определяют наклон и свободный член линейной функции.",
+          "kk": "Екі нүкте сызықтық функцияның көлбеулігі мен бос мүшесін анықтайды."
+        },
+        "hint": {
+          "en": "Find the change in output and the change in input.",
+          "ru": "Найди изменения значения и аргумента.",
+          "kk": "Мән мен аргумент өзгерістерін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the change in output and the change in input.",
+            "ru": "Найди изменения значения и аргумента.",
+            "kk": "Мән мен аргумент өзгерістерін тап."
+          },
+          {
+            "en": "Divide the output change by the input change.",
+            "ru": "Изменение значения раздели на изменение аргумента.",
+            "kk": "Мән өзгерісін аргумент өзгерісіне бөл."
+          },
+          {
+            "en": "Use one point to solve for the intercept.",
+            "ru": "Используй одну точку для нахождения свободного члена.",
+            "kk": "Бос мүшені табу үшін бір нүктені қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "m=(24−9)/(7−2)=3",
+            "ru": "m=(24−9)/(7−2)=3",
+            "kk": "m=(24−9)/(7−2)=3"
+          },
+          {
+            "en": "9=3×2+b",
+            "ru": "9=3×2+b",
+            "kk": "9=3×2+b"
+          },
+          {
+            "en": "b=3; f(0)=3",
+            "ru": "b=3; f(0)=3",
+            "kk": "b=3; f(0)=3"
+          }
+        ],
+        "check": {
+          "en": "3×7+3=24",
+          "ru": "3×7+3=24",
+          "kk": "3×7+3=24"
+        },
+        "trap": {
+          "en": "The slope alone does not specify f(0).",
+          "ru": "Сам по себе наклон не определяет f(0).",
+          "kk": "Көлбеулік өздігінен f(0)-ді анықтамайды."
+        },
+        "alternative": {
+          "en": "Work backward from x=2 to x=0 using the constant rate of change.",
+          "ru": "От x=2 вернись к x=0 с постоянной скоростью изменения.",
+          "kk": "Тұрақты өзгеру қарқынымен x=2-ден x=0-ге қайт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For linear f, f(3)=14 and f(8)=34. Find f(0).",
+            "ru": "Для линейной f: f(3)=14 и f(8)=34. Найди f(0).",
+            "kk": "Сызықтық f үшін f(3)=14 және f(8)=34. f(0)-ді тап."
+          },
+          "answer": "2",
+          "solution": {
+            "en": "m=20/5=4; b=14−12=2",
+            "ru": "m=20/5=4; b=14−12=2",
+            "kk": "m=20/5=4; b=14−12=2"
+          }
+        }
       }
     },
     {
@@ -1503,6 +1959,82 @@
         "ru": "Для тождества постоянные члены должны совпадать после раскрытия скобок.",
         "kk": "Тепе-теңдік болуы үшін жақшаны ашқаннан кейін тұрақты мүшелер тең болуы керек.",
         "en": "For an identity, constants must agree after expansion."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A linear equation is an identity when both coefficients and constant terms agree.",
+          "ru": "Линейное уравнение является тождеством, когда совпадают коэффициенты и постоянные члены.",
+          "kk": "Сызықтық теңдеу коэффициенттері мен тұрақты мүшелері сәйкес болса, тепе-теңдік болады."
+        },
+        "hint": {
+          "en": "Expand the left side.",
+          "ru": "Раскрой левую часть.",
+          "kk": "Сол жақтағы жақшаны аш."
+        },
+        "progressive_hints": [
+          {
+            "en": "Expand the left side.",
+            "ru": "Раскрой левую часть.",
+            "kk": "Сол жақтағы жақшаны аш."
+          },
+          {
+            "en": "Compare the coefficients of x.",
+            "ru": "Сравни коэффициенты при x.",
+            "kk": "x коэффициенттерін салыстыр."
+          },
+          {
+            "en": "Set the constant terms equal.",
+            "ru": "Приравняй постоянные члены.",
+            "kk": "Тұрақты мүшелерді теңестір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "4x−4a=4x+12",
+            "ru": "4x−4a=4x+12",
+            "kk": "4x−4a=4x+12"
+          },
+          {
+            "en": "−4a=12",
+            "ru": "−4a=12",
+            "kk": "−4a=12"
+          },
+          {
+            "en": "a=−3",
+            "ru": "a=−3",
+            "kk": "a=−3"
+          }
+        ],
+        "check": {
+          "en": "4(x+3)=4x+12",
+          "ru": "4(x+3)=4x+12",
+          "kk": "4(x+3)=4x+12"
+        },
+        "trap": {
+          "en": "Equal x coefficients alone are insufficient if constants differ.",
+          "ru": "Равенства коэффициентов при x недостаточно, если константы различны.",
+          "kk": "Тұрақтылар әртүрлі болса, x коэффициенттерінің теңдігі жеткіліксіз."
+        },
+        "alternative": {
+          "en": "Set x=0 to find the necessary constant, then verify the identity.",
+          "ru": "Подставь x=0 для нахождения константы, затем проверь тождество.",
+          "kk": "Тұрақтыны табу үшін x=0 қойып, кейін тепе-теңдікті тексер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For what a does 5(x−a)=5x−20 have infinitely many solutions?",
+            "ru": "При каком a у 5(x−a)=5x−20 бесконечно много решений?",
+            "kk": "Қандай a кезінде 5(x−a)=5x−20 теңдеуінің шешімдері шексіз көп?"
+          },
+          "answer": "4",
+          "solution": {
+            "en": "−5a=−20; a=4",
+            "ru": "−5a=−20; a=4",
+            "kk": "−5a=−20; a=4"
+          }
+        }
       }
     },
     {
