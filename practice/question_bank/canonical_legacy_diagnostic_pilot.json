@@ -801,7 +801,105 @@
         "en": "In the present tense, I takes am: I am ready. Is agrees with third-person singular subjects; are agrees with plural subjects and you."
       },
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Be в настоящем: I am; he/she/it is; you/we/they are.",
+          "kk": "Be осы шақта: I am; he/she/it is; you/we/they are.",
+          "en": "Present be: I am; he/she/it is; you/we/they are."
+        },
+        "hint": {
+          "ru": "Подлежащее — I.",
+          "kk": "Бастауыш — I.",
+          "en": "The subject is I."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Подлежащее — I.",
+            "kk": "Бастауыш — I.",
+            "en": "The subject is I."
+          },
+          {
+            "ru": "Be в настоящем: I am; he/she/it is; you/we/they are.",
+            "kk": "Be осы шақта: I am; he/she/it is; you/we/they are.",
+            "en": "Present be: I am; he/she/it is; you/we/they are."
+          },
+          {
+            "ru": "Сравни I ... ready и She ... ready.",
+            "kk": "I ... ready және She ... ready салыстыр.",
+            "en": "Compare I ... ready and She ... ready."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Подлежащее — I.",
+            "kk": "Бастауыш — I.",
+            "en": "The subject is I."
+          },
+          {
+            "ru": "Be в настоящем: I am; he/she/it is; you/we/they are.",
+            "kk": "Be осы шақта: I am; he/she/it is; you/we/they are.",
+            "en": "Present be: I am; he/she/it is; you/we/they are."
+          },
+          {
+            "ru": "С местоимением I в настоящем времени используем am → I am ready. Ошибка is/are — неверное согласование.",
+            "kk": "Осы шақта I есімдігімен am қолданылады: I am ready. Is үшінші жақтың жекеше түріне, are көпше бастауыштарға және you есімдігіне сәйкес.",
+            "en": "In the present tense, I takes am: I am ready. Is agrees with third-person singular subjects; are agrees with plural subjects and you."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: I am ready for class.",
+          "kk": "Тексер: I am ready for class.",
+          "en": "Check: I am ready for class."
+        },
+        "trap": {
+          "ru": "Is используется с he/she/it.",
+          "kk": "Is he/she/it-пен қолданылады.",
+          "en": "Is agrees with he/she/it."
+        },
+        "alternative": {
+          "ru": "Сравни I ... ready и She ... ready.",
+          "kk": "I ... ready және She ... ready салыстыр.",
+          "en": "Compare I ... ready and She ... ready."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I ___ happy today. (am/is/are)",
+            "kk": "Бос орынды толтыр: I ___ happy today. (am/is/are)",
+            "en": "Complete: I ___ happy today. (am/is/are)"
+          },
+          "answer": "am",
+          "solution": {
+            "ru": "Be в настоящем: I am; he/she/it is; you/we/they are. I am happy today. (am/is/are)",
+            "kk": "Be осы шақта: I am; he/she/it is; you/we/they are. I am happy today. (am/is/are)",
+            "en": "Present be: I am; he/she/it is; you/we/they are. I am happy today. (am/is/are)"
+          }
+        },
+        "option_rationales": {
+          "is": {
+            "ru": "Is используется с he/she/it.",
+            "kk": "Is he/she/it-пен қолданылады.",
+            "en": "Is agrees with he/she/it."
+          },
+          "am": {
+            "ru": "Am согласуется с I.",
+            "kk": "Am I-мен қиысады.",
+            "en": "Am agrees with I."
+          },
+          "are": {
+            "ru": "Are используется с you/we/they.",
+            "kk": "Are you/we/they-мен қолданылады.",
+            "en": "Are agrees with you/we/they."
+          },
+          "be": {
+            "ru": "Be не личная форма здесь.",
+            "kk": "Be мұнда жіктелген форма емес.",
+            "en": "Be is not finite here."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-01-Q2",
@@ -826,7 +924,105 @@
         "en": "My friends is a plural subject, so use are: My friends are in the library. Is is used with singular third-person subjects."
       },
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Be: третье лицо единственного числа is; множественное are.",
+          "kk": "Be: үшінші жақ жекеше is; көпше are.",
+          "en": "Present be: singular third person is; plural are."
+        },
+        "hint": {
+          "ru": "My friends обозначает несколько людей.",
+          "kk": "My friends бірнеше адамды білдіреді.",
+          "en": "My friends is plural."
+        },
+        "progressive_hints": [
+          {
+            "ru": "My friends обозначает несколько людей.",
+            "kk": "My friends бірнеше адамды білдіреді.",
+            "en": "My friends is plural."
+          },
+          {
+            "ru": "Be: третье лицо единственного числа is; множественное are.",
+            "kk": "Be: үшінші жақ жекеше is; көпше are.",
+            "en": "Present be: singular third person is; plural are."
+          },
+          {
+            "ru": "Замени friends местоимением they.",
+            "kk": "Friends орнына they қой.",
+            "en": "Replace friends with they."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "My friends обозначает несколько людей.",
+            "kk": "My friends бірнеше адамды білдіреді.",
+            "en": "My friends is plural."
+          },
+          {
+            "ru": "Be: третье лицо единственного числа is; множественное are.",
+            "kk": "Be: үшінші жақ жекеше is; көпше are.",
+            "en": "Present be: singular third person is; plural are."
+          },
+          {
+            "ru": "My friends — множественное число, поэтому are, а не is.",
+            "kk": "My friends — көпше бастауыш, сондықтан are керек: My friends are in the library. Is жекеше бастауышқа қолданылады.",
+            "en": "My friends is a plural subject, so use are: My friends are in the library. Is is used with singular third-person subjects."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: My friends are in the library now.",
+          "kk": "Тексер: My friends are in the library now.",
+          "en": "Check: My friends are in the library now."
+        },
+        "trap": {
+          "ru": "Is относится к одному лицу или предмету.",
+          "kk": "Is бір адамға не затқа қатысты.",
+          "en": "Is is third-person singular."
+        },
+        "alternative": {
+          "ru": "Замени friends местоимением they.",
+          "kk": "Friends орнына they қой.",
+          "en": "Replace friends with they."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: My books ___ on the shelf. (is/are)",
+            "kk": "Бос орынды толтыр: My books ___ on the shelf. (is/are)",
+            "en": "Complete: My books ___ on the shelf. (is/are)"
+          },
+          "answer": "are",
+          "solution": {
+            "ru": "Be: третье лицо единственного числа is; множественное are. My books are on the shelf. (is/are)",
+            "kk": "Be: үшінші жақ жекеше is; көпше are. My books are on the shelf. (is/are)",
+            "en": "Present be: singular third person is; plural are. My books are on the shelf. (is/are)"
+          }
+        },
+        "option_rationales": {
+          "are": {
+            "ru": "Are согласуется с friends.",
+            "kk": "Are friends-пен қиысады.",
+            "en": "Are agrees with friends."
+          },
+          "is": {
+            "ru": "Is относится к одному лицу или предмету.",
+            "kk": "Is бір адамға не затқа қатысты.",
+            "en": "Is is third-person singular."
+          },
+          "am": {
+            "ru": "Am относится только к I.",
+            "kk": "Am тек I-ге қатысты.",
+            "en": "Am agrees only with I."
+          },
+          "be": {
+            "ru": "Be не личная форма.",
+            "kk": "Be жіктелген форма емес.",
+            "en": "Be is not finite."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-01-Q3",
@@ -851,7 +1047,105 @@
         "en": "This answer is singular. The calculation has an error, so use is not (isn't). Don't cannot replace the linking verb be here."
       },
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отрицание be: is not/isn't для третьего лица единственного числа, are not/aren't для множественного.",
+          "kk": "Be болымсыздығы: үшінші жақ жекеше is not/isn't, көпше are not/aren't.",
+          "en": "Negative be: is not/isn't for singular; are not/aren't for plural."
+        },
+        "hint": {
+          "ru": "Ошибка в вычислении означает, что ответ неверен; answer — один предмет.",
+          "kk": "Есептегі қате жауаптың дұрыс еместігін білдіреді; answer жекеше.",
+          "en": "The error means the answer is not correct; answer is singular."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ошибка в вычислении означает, что ответ неверен; answer — один предмет.",
+            "kk": "Есептегі қате жауаптың дұрыс еместігін білдіреді; answer жекеше.",
+            "en": "The error means the answer is not correct; answer is singular."
+          },
+          {
+            "ru": "Отрицание be: is not/isn't для третьего лица единственного числа, are not/aren't для множественного.",
+            "kk": "Be болымсыздығы: үшінші жақ жекеше is not/isn't, көпше are not/aren't.",
+            "en": "Negative be: is not/isn't for singular; are not/aren't for plural."
+          },
+          {
+            "ru": "Сравни This book isn't new и These books aren't new.",
+            "kk": "This book isn't new және These books aren't new салыстыр.",
+            "en": "Compare This book isn't new and These books aren't new."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ошибка в вычислении означает, что ответ неверен; answer — один предмет.",
+            "kk": "Есептегі қате жауаптың дұрыс еместігін білдіреді; answer жекеше.",
+            "en": "The error means the answer is not correct; answer is singular."
+          },
+          {
+            "ru": "Отрицание be: is not/isn't для третьего лица единственного числа, are not/aren't для множественного.",
+            "kk": "Be болымсыздығы: үшінші жақ жекеше is not/isn't, көпше are not/aren't.",
+            "en": "Negative be: is not/isn't for singular; are not/aren't for plural."
+          },
+          {
+            "ru": "С единственным числом this answer правильное отрицание is not/isn't. don't не заменяет связку be.",
+            "kk": "This answer — жекеше бастауыш. Қате есеп туралы айтылғандықтан is not (isn't) қажет. Don't бұл жерде be байланыстырушы етістігін алмастырмайды.",
+            "en": "This answer is singular. The calculation has an error, so use is not (isn't). Don't cannot replace the linking verb be here."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: This answer isn't correct; the calculation has an error.",
+          "kk": "Тексер: This answer isn't correct; the calculation has an error.",
+          "en": "Check: This answer isn't correct; the calculation has an error."
+        },
+        "trap": {
+          "ru": "Aren't требует plural или you.",
+          "kk": "Aren't көпше түрді не you-ді қажет етеді.",
+          "en": "Aren't requires plural or you."
+        },
+        "alternative": {
+          "ru": "Сравни This book isn't new и These books aren't new.",
+          "kk": "This book isn't new және These books aren't new салыстыр.",
+          "en": "Compare This book isn't new and These books aren't new."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: This result ___ correct. (isn't/aren't)",
+            "kk": "Бос орынды толтыр: This result ___ correct. (isn't/aren't)",
+            "en": "Complete: This result ___ correct. (isn't/aren't)"
+          },
+          "answer": "isn't",
+          "solution": {
+            "ru": "Отрицание be: is not/isn't для третьего лица единственного числа, are not/aren't для множественного. This result isn't correct. (isn't/aren't)",
+            "kk": "Be болымсыздығы: үшінші жақ жекеше is not/isn't, көпше are not/aren't. This result isn't correct. (isn't/aren't)",
+            "en": "Negative be: is not/isn't for singular; are not/aren't for plural. This result isn't correct. (isn't/aren't)"
+          }
+        },
+        "option_rationales": {
+          "isn't": {
+            "ru": "Isn't согласуется с answer и выражает отрицание.",
+            "kk": "Isn't answer-пен қиысып, болымсыздықты білдіреді.",
+            "en": "Isn't agrees with answer and negates it."
+          },
+          "aren't": {
+            "ru": "Aren't требует plural или you.",
+            "kk": "Aren't көпше түрді не you-ді қажет етеді.",
+            "en": "Aren't requires plural or you."
+          },
+          "don't": {
+            "ru": "Don't не заменяет связку be.",
+            "kk": "Don't be байланыстырғышын алмастырмайды.",
+            "en": "Don't cannot replace linking be."
+          },
+          "not": {
+            "ru": "Not без be недостаточно.",
+            "kk": "Not be-сіз жеткіліксіз.",
+            "en": "Not alone lacks finite be."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-01-Q4",
@@ -876,7 +1170,105 @@
         "en": "In a yes/no question with be, place the finite verb before the subject: Is the problem difficult? The singular subject the problem takes is."
       },
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Общий вопрос с be: личная форма be + подлежащее + дополнение или характеристика?",
+          "kk": "Be жалпы сұрағы: жіктелген be + бастауыш + сипаттама?",
+          "en": "Yes/no be question: finite be + subject + complement?"
+        },
+        "hint": {
+          "ru": "The problem — единственное число; difficult описывает состояние.",
+          "kk": "The problem жекеше; difficult күйді сипаттайды.",
+          "en": "The problem is singular; difficult describes a state."
+        },
+        "progressive_hints": [
+          {
+            "ru": "The problem — единственное число; difficult описывает состояние.",
+            "kk": "The problem жекеше; difficult күйді сипаттайды.",
+            "en": "The problem is singular; difficult describes a state."
+          },
+          {
+            "ru": "Общий вопрос с be: личная форма be + подлежащее + дополнение или характеристика?",
+            "kk": "Be жалпы сұрағы: жіктелген be + бастауыш + сипаттама?",
+            "en": "Yes/no be question: finite be + subject + complement?"
+          },
+          {
+            "ru": "Сначала составь утверждение The problem ... difficult, затем переставь связку.",
+            "kk": "Алдымен The problem ... difficult хабарлы сөйлемін құрып, байланыстырғышты алдына шығар.",
+            "en": "Form The problem ... difficult, then invert be."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "The problem — единственное число; difficult описывает состояние.",
+            "kk": "The problem жекеше; difficult күйді сипаттайды.",
+            "en": "The problem is singular; difficult describes a state."
+          },
+          {
+            "ru": "Общий вопрос с be: личная форма be + подлежащее + дополнение или характеристика?",
+            "kk": "Be жалпы сұрағы: жіктелген be + бастауыш + сипаттама?",
+            "en": "Yes/no be question: finite be + subject + complement?"
+          },
+          {
+            "ru": "Общий вопрос со связкой be: Is + subject + adjective? → Is the problem difficult?.",
+            "kk": "Be етістігі бар жалпы сұрақта жіктелген етістік бастауыштың алдында тұрады: Is the problem difficult? The problem жекеше болғандықтан is қолданылады.",
+            "en": "In a yes/no question with be, place the finite verb before the subject: Is the problem difficult? The singular subject the problem takes is."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Is the problem difficult?",
+          "kk": "Тексер: Is the problem difficult?",
+          "en": "Check: Is the problem difficult?"
+        },
+        "trap": {
+          "ru": "Do требует смыслового глагола.",
+          "kk": "Do мағыналы етістікті қажет етеді.",
+          "en": "Do needs a lexical verb."
+        },
+        "alternative": {
+          "ru": "Сначала составь утверждение The problem ... difficult, затем переставь связку.",
+          "kk": "Алдымен The problem ... difficult хабарлы сөйлемін құрып, байланыстырғышты алдына шығар.",
+          "en": "Form The problem ... difficult, then invert be."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ your room clean? (Is/Are)",
+            "kk": "Бос орынды толтыр: ___ your room clean? (Is/Are)",
+            "en": "Complete: ___ your room clean? (Is/Are)"
+          },
+          "answer": "Is",
+          "solution": {
+            "ru": "Общий вопрос с be: личная форма be + подлежащее + дополнение или характеристика? Is your room clean? (Is/Are)",
+            "kk": "Be жалпы сұрағы: жіктелген be + бастауыш + сипаттама? Is your room clean? (Is/Are)",
+            "en": "Yes/no be question: finite be + subject + complement? Is your room clean? (Is/Are)"
+          }
+        },
+        "option_rationales": {
+          "Do": {
+            "ru": "Do требует смыслового глагола.",
+            "kk": "Do мағыналы етістікті қажет етеді.",
+            "en": "Do needs a lexical verb."
+          },
+          "Are": {
+            "ru": "Are не согласуется с problem.",
+            "kk": "Are problem-мен қиыспайды.",
+            "en": "Are disagrees with problem."
+          },
+          "Is": {
+            "ru": "Is согласуется с problem и стоит первым.",
+            "kk": "Is problem-мен қиысып, бірінші тұрады.",
+            "en": "Is agrees with problem and precedes it."
+          },
+          "Am": {
+            "ru": "Am требует I.",
+            "kk": "Am I-ді қажет етеді.",
+            "en": "Am requires I."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-01-Q5",
@@ -901,7 +1293,105 @@
         "en": "My sister and I refers to two people, equivalent to we. The plural subject takes are."
       },
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Составное подлежащее с and обычно требует множественной формы be.",
+          "kk": "And арқылы байланысқан бастауыш әдетте be көпше формасын қажет етеді.",
+          "en": "A coordinated subject with and usually takes plural be."
+        },
+        "hint": {
+          "ru": "My sister and I — два человека.",
+          "kk": "My sister and I екі адамды білдіреді.",
+          "en": "My sister and I refers to two people."
+        },
+        "progressive_hints": [
+          {
+            "ru": "My sister and I — два человека.",
+            "kk": "My sister and I екі адамды білдіреді.",
+            "en": "My sister and I refers to two people."
+          },
+          {
+            "ru": "Составное подлежащее с and обычно требует множественной формы be.",
+            "kk": "And арқылы байланысқан бастауыш әдетте be көпше формасын қажет етеді.",
+            "en": "A coordinated subject with and usually takes plural be."
+          },
+          {
+            "ru": "Замени My sister and I одним местоимением.",
+            "kk": "My sister and I орнына бір есімдік қой.",
+            "en": "Replace My sister and I with one pronoun."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "My sister and I — два человека.",
+            "kk": "My sister and I екі адамды білдіреді.",
+            "en": "My sister and I refers to two people."
+          },
+          {
+            "ru": "Составное подлежащее с and обычно требует множественной формы be.",
+            "kk": "And арқылы байланысқан бастауыш әдетте be көпше формасын қажет етеді.",
+            "en": "A coordinated subject with and usually takes plural be."
+          },
+          {
+            "ru": "My sister and I — составное подлежащее (мы), поэтому are.",
+            "kk": "My sister and I екі адамды білдіреді, яғни we. Көпше бастауышпен are қолданылады.",
+            "en": "My sister and I refers to two people, equivalent to we. The plural subject takes are."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: My sister and I are ready for the exam.",
+          "kk": "Тексер: My sister and I are ready for the exam.",
+          "en": "Check: My sister and I are ready for the exam."
+        },
+        "trap": {
+          "ru": "Am подходит только для I отдельно.",
+          "kk": "Am тек жеке I-мен қолданылады.",
+          "en": "Am agrees with I alone."
+        },
+        "alternative": {
+          "ru": "Замени My sister and I одним местоимением.",
+          "kk": "My sister and I орнына бір есімдік қой.",
+          "en": "Replace My sister and I with one pronoun."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: My brother and I ___ at home. (am/is/are)",
+            "kk": "Бос орынды толтыр: My brother and I ___ at home. (am/is/are)",
+            "en": "Complete: My brother and I ___ at home. (am/is/are)"
+          },
+          "answer": "are",
+          "solution": {
+            "ru": "Составное подлежащее с and обычно требует множественной формы be. My brother and I are at home. (am/is/are)",
+            "kk": "And арқылы байланысқан бастауыш әдетте be көпше формасын қажет етеді. My brother and I are at home. (am/is/are)",
+            "en": "A coordinated subject with and usually takes plural be. My brother and I are at home. (am/is/are)"
+          }
+        },
+        "option_rationales": {
+          "am": {
+            "ru": "Am подходит только для I отдельно.",
+            "kk": "Am тек жеке I-мен қолданылады.",
+            "en": "Am agrees with I alone."
+          },
+          "is": {
+            "ru": "Is требует единственного числа.",
+            "kk": "Is жекеше түрді қажет етеді.",
+            "en": "Is requires singular agreement."
+          },
+          "are": {
+            "ru": "Are соответствует we.",
+            "kk": "Are we-ге сәйкес.",
+            "en": "Are agrees with we."
+          },
+          "be": {
+            "ru": "Be не личная форма.",
+            "kk": "Be жіктелген форма емес.",
+            "en": "Be is not finite."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-02-Q1",

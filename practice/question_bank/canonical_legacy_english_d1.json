@@ -1256,7 +1256,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "There is + единственное число; there are + множественное.",
+          "kk": "There is + жекеше түр; there are + көпше түр.",
+          "en": "There is + singular; there are + plural."
+        },
+        "hint": {
+          "ru": "A book — один предмет.",
+          "kk": "A book — бір зат.",
+          "en": "A book is singular."
+        },
+        "progressive_hints": [
+          {
+            "ru": "A book — один предмет.",
+            "kk": "A book — бір зат.",
+            "en": "A book is singular."
+          },
+          {
+            "ru": "There is + единственное число; there are + множественное.",
+            "kk": "There is + жекеше түр; there are + көпше түр.",
+            "en": "There is + singular; there are + plural."
+          },
+          {
+            "ru": "Сравни a lamp и two lamps после there.",
+            "kk": "There-ден кейін a lamp пен two lamps салыстыр.",
+            "en": "Compare a lamp and two lamps after there."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "A book — один предмет.",
+            "kk": "A book — бір зат.",
+            "en": "A book is singular."
+          },
+          {
+            "ru": "There is + единственное число; there are + множественное.",
+            "kk": "There is + жекеше түр; there are + көпше түр.",
+            "en": "There is + singular; there are + plural."
+          },
+          {
+            "en": "Singular countable noun 'a book' follows 'There is'.",
+            "ru": "A book — один предмет. В конструкции существования используем There is + существительное в единственном числе.",
+            "kk": "A book — бір зат. Бар болуды білдіретін құрылым: There is + жекеше зат есім."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: There is a book on the desk.",
+          "kk": "Тексер: There is a book on the desk.",
+          "en": "Check: There is a book on the desk."
+        },
+        "trap": {
+          "ru": "Are требует множественного числа.",
+          "kk": "Are көпше түрді қажет етеді.",
+          "en": "Are needs a plural noun."
+        },
+        "alternative": {
+          "ru": "Сравни a lamp и two lamps после there.",
+          "kk": "There-ден кейін a lamp пен two lamps салыстыр.",
+          "en": "Compare a lamp and two lamps after there."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ a pencil on the floor. (There is/There are)",
+            "kk": "Бос орынды толтыр: ___ a pencil on the floor. (There is/There are)",
+            "en": "Complete: ___ a pencil on the floor. (There is/There are)"
+          },
+          "answer": "There is",
+          "solution": {
+            "ru": "There is + единственное число; there are + множественное. There is a pencil on the floor. (There is/There are)",
+            "kk": "There is + жекеше түр; there are + көпше түр. There is a pencil on the floor. (There is/There are)",
+            "en": "There is + singular; there are + plural. There is a pencil on the floor. (There is/There are)"
+          }
+        },
+        "option_rationales": {
+          "There are": {
+            "ru": "Are требует множественного числа.",
+            "kk": "Are көпше түрді қажет етеді.",
+            "en": "Are needs a plural noun."
+          },
+          "There is": {
+            "ru": "Is согласуется с a book.",
+            "kk": "Is a book сөзімен қиысады.",
+            "en": "Is agrees with a book."
+          },
+          "They is": {
+            "ru": "They is нарушает согласование.",
+            "kk": "They is қиысуды бұзады.",
+            "en": "They is has invalid agreement."
+          },
+          "It have": {
+            "ru": "It have не является конструкцией наличия.",
+            "kk": "It have бар болу құрылымы емес.",
+            "en": "It have is not existential."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-04-Q2",
@@ -1281,7 +1379,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "There is + единственное число; there are + множественное.",
+          "kk": "There is + жекеше түр; there are + көпше түр.",
+          "en": "There is + singular; there are + plural."
+        },
+        "hint": {
+          "ru": "Three chairs — несколько предметов.",
+          "kk": "Three chairs — бірнеше зат.",
+          "en": "Three chairs is plural."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Three chairs — несколько предметов.",
+            "kk": "Three chairs — бірнеше зат.",
+            "en": "Three chairs is plural."
+          },
+          {
+            "ru": "There is + единственное число; there are + множественное.",
+            "kk": "There is + жекеше түр; there are + көпше түр.",
+            "en": "There is + singular; there are + plural."
+          },
+          {
+            "ru": "Сравни one chair и three chairs.",
+            "kk": "One chair және three chairs салыстыр.",
+            "en": "Compare one chair and three chairs."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Three chairs — несколько предметов.",
+            "kk": "Three chairs — бірнеше зат.",
+            "en": "Three chairs is plural."
+          },
+          {
+            "ru": "There is + единственное число; there are + множественное.",
+            "kk": "There is + жекеше түр; there are + көпше түр.",
+            "en": "There is + singular; there are + plural."
+          },
+          {
+            "en": "Plural 'three chairs' takes 'There are'.",
+            "ru": "Three chairs — множественное число. Стандартная форма: There are three chairs.",
+            "kk": "Three chairs — көпше түр. Дұрыс құрылым: There are three chairs."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: There are three chairs in this room.",
+          "kk": "Тексер: There are three chairs in this room.",
+          "en": "Check: There are three chairs in this room."
+        },
+        "trap": {
+          "ru": "Is не согласуется с chairs.",
+          "kk": "Is chairs-пен қиыспайды.",
+          "en": "Is disagrees with chairs."
+        },
+        "alternative": {
+          "ru": "Сравни one chair и three chairs.",
+          "kk": "One chair және three chairs салыстыр.",
+          "en": "Compare one chair and three chairs."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ four books on the shelf. (There is/There are)",
+            "kk": "Бос орынды толтыр: ___ four books on the shelf. (There is/There are)",
+            "en": "Complete: ___ four books on the shelf. (There is/There are)"
+          },
+          "answer": "There are",
+          "solution": {
+            "ru": "There is + единственное число; there are + множественное. There are four books on the shelf. (There is/There are)",
+            "kk": "There is + жекеше түр; there are + көпше түр. There are four books on the shelf. (There is/There are)",
+            "en": "There is + singular; there are + plural. There are four books on the shelf. (There is/There are)"
+          }
+        },
+        "option_rationales": {
+          "There is": {
+            "ru": "Is не согласуется с chairs.",
+            "kk": "Is chairs-пен қиыспайды.",
+            "en": "Is disagrees with chairs."
+          },
+          "It are": {
+            "ru": "It are нарушает согласование.",
+            "kk": "It are қиысуды бұзады.",
+            "en": "It are has invalid agreement."
+          },
+          "There are": {
+            "ru": "Are согласуется с chairs.",
+            "kk": "Are chairs-пен қиысады.",
+            "en": "Are agrees with chairs."
+          },
+          "There have": {
+            "ru": "There have не выражает наличие здесь.",
+            "kk": "There have мұнда бар болуды білдірмейді.",
+            "en": "There have is not existential here."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-04-Q3",
@@ -1306,7 +1502,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Under — под; on — на поверхности; above — над; between — между двумя.",
+          "kk": "Under — астында; on — үстінде; above — жоғарыда; between — екі зат арасында.",
+          "en": "Under = below; on = on the surface; above = higher; between = in the middle of two."
+        },
+        "hint": {
+          "ru": "Below its surface уточняет положение относительно столешницы.",
+          "kk": "Below its surface үстел бетіне қатысты орынды нақтылайды.",
+          "en": "Below its surface specifies position relative to the tabletop."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Below its surface уточняет положение относительно столешницы.",
+            "kk": "Below its surface үстел бетіне қатысты орынды нақтылайды.",
+            "en": "Below its surface specifies position relative to the tabletop."
+          },
+          {
+            "ru": "Under — под; on — на поверхности; above — над; between — между двумя.",
+            "kk": "Under — астында; on — үстінде; above — жоғарыда; between — екі зат арасында.",
+            "en": "Under = below; on = on the surface; above = higher; between = in the middle of two."
+          },
+          {
+            "ru": "Представь мяч под стулом и мяч на стуле.",
+            "kk": "Орындық астындағы және үстіндегі допты елестет.",
+            "en": "Imagine a ball below a chair and one on its seat."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Below its surface уточняет положение относительно столешницы.",
+            "kk": "Below its surface үстел бетіне қатысты орынды нақтылайды.",
+            "en": "Below its surface specifies position relative to the tabletop."
+          },
+          {
+            "ru": "Under — под; on — на поверхности; above — над; between — между двумя.",
+            "kk": "Under — астында; on — үстінде; above — жоғарыда; between — екі зат арасында.",
+            "en": "Under = below; on = on the surface; above = higher; between = in the middle of two."
+          },
+          {
+            "en": "'Under' means below the table; 'on' would mean on its upper surface.",
+            "ru": "Below its surface означает ниже поверхности. Under the table — под столом, on the table — на столе.",
+            "kk": "Below its surface бетінен төмен дегенді білдіреді. Under the table — үстел астында, on the table — үстел үстінде."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: The cat is sleeping under the table, below its surface.",
+          "kk": "Тексер: The cat is sleeping under the table, below its surface.",
+          "en": "Check: The cat is sleeping under the table, below its surface."
+        },
+        "trap": {
+          "ru": "On означает на поверхности.",
+          "kk": "On бетінде дегенді білдіреді.",
+          "en": "On means on the surface."
+        },
+        "alternative": {
+          "ru": "Представь мяч под стулом и мяч на стуле.",
+          "kk": "Орындық астындағы және үстіндегі допты елестет.",
+          "en": "Imagine a ball below a chair and one on its seat."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The shoes are ___ the bed, below it. (on/under)",
+            "kk": "Бос орынды толтыр: The shoes are ___ the bed, below it. (on/under)",
+            "en": "Complete: The shoes are ___ the bed, below it. (on/under)"
+          },
+          "answer": "under",
+          "solution": {
+            "ru": "Under — под; on — на поверхности; above — над; between — между двумя. The shoes are under the bed, below it. (on/under)",
+            "kk": "Under — астында; on — үстінде; above — жоғарыда; between — екі зат арасында. The shoes are under the bed, below it. (on/under)",
+            "en": "Under = below; on = on the surface; above = higher; between = in the middle of two. The shoes are under the bed, below it. (on/under)"
+          }
+        },
+        "option_rationales": {
+          "on": {
+            "ru": "On означает на поверхности.",
+            "kk": "On бетінде дегенді білдіреді.",
+            "en": "On means on the surface."
+          },
+          "under": {
+            "ru": "Under означает ниже предмета.",
+            "kk": "Under заттың астында дегенді білдіреді.",
+            "en": "Under means below the object."
+          },
+          "above": {
+            "ru": "Above означает выше.",
+            "kk": "Above жоғары дегенді білдіреді.",
+            "en": "Above means higher."
+          },
+          "between": {
+            "ru": "Between требует двух ориентиров.",
+            "kk": "Between екі бағдарды қажет етеді.",
+            "en": "Between needs two reference points."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-04-Q4",
@@ -1331,7 +1625,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отрицание: there are not = there aren't; there is not = there isn't.",
+          "kk": "Болымсыздық: there are not = there aren't; there is not = there isn't.",
+          "en": "There are not = there aren't; there is not = there isn't."
+        },
+        "hint": {
+          "ru": "Any apples — множественное число; предложение отрицательное.",
+          "kk": "Any apples көпше түрде; сөйлем болымсыз.",
+          "en": "Any apples is plural; the sentence is negative."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Any apples — множественное число; предложение отрицательное.",
+            "kk": "Any apples көпше түрде; сөйлем болымсыз.",
+            "en": "Any apples is plural; the sentence is negative."
+          },
+          {
+            "ru": "Отрицание: there are not = there aren't; there is not = there isn't.",
+            "kk": "Болымсыздық: there are not = there aren't; there is not = there isn't.",
+            "en": "There are not = there aren't; there is not = there isn't."
+          },
+          {
+            "ru": "Сравни отрицания для одного яблока и нескольких яблок.",
+            "kk": "Бір алма мен бірнеше алмаға қатысты болымсыздықты салыстыр.",
+            "en": "Compare negatives for one apple and several apples."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Any apples — множественное число; предложение отрицательное.",
+            "kk": "Any apples көпше түрде; сөйлем болымсыз.",
+            "en": "Any apples is plural; the sentence is negative."
+          },
+          {
+            "ru": "Отрицание: there are not = there aren't; there is not = there isn't.",
+            "kk": "Болымсыздық: there are not = there aren't; there is not = there isn't.",
+            "en": "There are not = there aren't; there is not = there isn't."
+          },
+          {
+            "en": "Plural 'apples' with 'any' in a negative existential sentence takes 'There aren't'.",
+            "ru": "Apples — множественное число. Отрицание конструкции there are: there aren't any apples.",
+            "kk": "Apples — көпше түр. There are құрылымының болымсыз түрі: there aren't any apples."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: There aren't any apples left in the basket.",
+          "kk": "Тексер: There aren't any apples left in the basket.",
+          "en": "Check: There aren't any apples left in the basket."
+        },
+        "trap": {
+          "ru": "Isn't требует единственного числа.",
+          "kk": "Isn't жекеше түрді қажет етеді.",
+          "en": "Isn't needs singular agreement."
+        },
+        "alternative": {
+          "ru": "Сравни отрицания для одного яблока и нескольких яблок.",
+          "kk": "Бір алма мен бірнеше алмаға қатысты болымсыздықты салыстыр.",
+          "en": "Compare negatives for one apple and several apples."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: There ___ any oranges left. (isn't/aren't)",
+            "kk": "Бос орынды толтыр: There ___ any oranges left. (isn't/aren't)",
+            "en": "Complete: There ___ any oranges left. (isn't/aren't)"
+          },
+          "answer": "aren't",
+          "solution": {
+            "ru": "Отрицание: there are not = there aren't; there is not = there isn't. There aren't any oranges left. (isn't/aren't)",
+            "kk": "Болымсыздық: there are not = there aren't; there is not = there isn't. There aren't any oranges left. (isn't/aren't)",
+            "en": "There are not = there aren't; there is not = there isn't. There aren't any oranges left. (isn't/aren't)"
+          }
+        },
+        "option_rationales": {
+          "isn't": {
+            "ru": "Isn't требует единственного числа.",
+            "kk": "Isn't жекеше түрді қажет етеді.",
+            "en": "Isn't needs singular agreement."
+          },
+          "aren't": {
+            "ru": "Aren't согласуется с apples.",
+            "kk": "Aren't apples-пен қиысады.",
+            "en": "Aren't agrees with apples."
+          },
+          "don't": {
+            "ru": "Don't не заменяет be в конструкции there.",
+            "kk": "Don't there құрылымында be-ді алмастырмайды.",
+            "en": "Don't cannot replace existential be."
+          },
+          "doesn't": {
+            "ru": "Doesn't не заменяет be и не согласуется с plural.",
+            "kk": "Doesn't be-ді алмастырмайды және көпшемен қиыспайды.",
+            "en": "Doesn't cannot replace be and disagrees with plural."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-04-Q5",
@@ -1356,7 +1748,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "There is + единственное число; there are + множественное.",
+          "kk": "There is + жекеше түр; there are + көпше түр.",
+          "en": "There is + singular; there are + plural."
+        },
+        "hint": {
+          "ru": "Сравни количество окон в каждом варианте.",
+          "kk": "Әр нұсқадағы терезе санын салыстыр.",
+          "en": "Compare the number of windows in each option."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравни количество окон в каждом варианте.",
+            "kk": "Әр нұсқадағы терезе санын салыстыр.",
+            "en": "Compare the number of windows in each option."
+          },
+          {
+            "ru": "There is + единственное число; there are + множественное.",
+            "kk": "There is + жекеше түр; there are + көпше түр.",
+            "en": "There is + singular; there are + plural."
+          },
+          {
+            "ru": "Проверь согласование be с существительным после него.",
+            "kk": "Be мен одан кейінгі зат есімнің қиысуын тексер.",
+            "en": "Check agreement between be and the following noun."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни количество окон в каждом варианте.",
+            "kk": "Әр нұсқадағы терезе санын салыстыр.",
+            "en": "Compare the number of windows in each option."
+          },
+          {
+            "ru": "There is + единственное число; there are + множественное.",
+            "kk": "There is + жекеше түр; there are + көпше түр.",
+            "en": "There is + singular; there are + plural."
+          },
+          {
+            "en": "Plural 'two windows' requires 'There are two windows'.",
+            "ru": "Two windows — два окна. Для множественного числа требуется there are, не there is.",
+            "kk": "Two windows — екі терезе. Көпше түрде there is емес, there are керек."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: There are two windows.",
+          "kk": "Тексер: There are two windows.",
+          "en": "Check: There are two windows."
+        },
+        "trap": {
+          "ru": "Is не согласуется с two windows.",
+          "kk": "Is two windows-пен қиыспайды.",
+          "en": "Is disagrees with two windows."
+        },
+        "alternative": {
+          "ru": "Проверь согласование be с существительным после него.",
+          "kk": "Be мен одан кейінгі зат есімнің қиысуын тексер.",
+          "en": "Check agreement between be and the following noun."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: There ___ two doors. (is/are)",
+            "kk": "Бос орынды толтыр: There ___ two doors. (is/are)",
+            "en": "Complete: There ___ two doors. (is/are)"
+          },
+          "answer": "are",
+          "solution": {
+            "ru": "There is + единственное число; there are + множественное. There are two doors. (is/are)",
+            "kk": "There is + жекеше түр; there are + көпше түр. There are two doors. (is/are)",
+            "en": "There is + singular; there are + plural. There are two doors. (is/are)"
+          }
+        },
+        "option_rationales": {
+          "There is two windows.": {
+            "ru": "Is не согласуется с two windows.",
+            "kk": "Is two windows-пен қиыспайды.",
+            "en": "Is disagrees with two windows."
+          },
+          "There are a window.": {
+            "ru": "Are не согласуется с a window.",
+            "kk": "Are a window-пен қиыспайды.",
+            "en": "Are disagrees with a window."
+          },
+          "There are two windows.": {
+            "ru": "Are соответствует two windows.",
+            "kk": "Are two windows-ке сәйкес.",
+            "en": "Are matches two windows."
+          },
+          "There be two windows.": {
+            "ru": "Be не личная форма в этом утверждении.",
+            "kk": "Be бұл хабарлы сөйлемде жіктелген форма емес.",
+            "en": "Be is not a finite form here."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-05-Q1",
@@ -1381,7 +1871,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "My + существительное; mine употребляется самостоятельно.",
+          "kk": "My + зат есім; mine дербес қолданылады.",
+          "en": "My + noun; mine stands alone."
+        },
+        "hint": {
+          "ru": "Notebook стоит после пропуска; владелец — говорящий.",
+          "kk": "Notebook бос орыннан кейін тұр; иесі — сөйлеуші.",
+          "en": "Notebook follows the blank; the speaker owns it."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Notebook стоит после пропуска; владелец — говорящий.",
+            "kk": "Notebook бос орыннан кейін тұр; иесі — сөйлеуші.",
+            "en": "Notebook follows the blank; the speaker owns it."
+          },
+          {
+            "ru": "My + существительное; mine употребляется самостоятельно.",
+            "kk": "My + зат есім; mine дербес қолданылады.",
+            "en": "My + noun; mine stands alone."
+          },
+          {
+            "ru": "Сравни This is my pen и This pen is mine.",
+            "kk": "This is my pen және This pen is mine салыстыр.",
+            "en": "Compare This is my pen and This pen is mine."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Notebook стоит после пропуска; владелец — говорящий.",
+            "kk": "Notebook бос орыннан кейін тұр; иесі — сөйлеуші.",
+            "en": "Notebook follows the blank; the speaker owns it."
+          },
+          {
+            "ru": "My + существительное; mine употребляется самостоятельно.",
+            "kk": "My + зат есім; mine дербес қолданылады.",
+            "en": "My + noun; mine stands alone."
+          },
+          {
+            "en": "A possessive determiner before a noun is 'my'; 'mine' stands without the noun.",
+            "ru": "Перед существительным notebook нужен притяжательный определитель my. Mine используется самостоятельно: It is mine.",
+            "kk": "Notebook зат есімінің алдында my тәуелдік анықтауышы керек. Mine жеке қолданылады: It is mine."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: This notebook belongs to me. It is my notebook.",
+          "kk": "Тексер: This notebook belongs to me. It is my notebook.",
+          "en": "Check: This notebook belongs to me. It is my notebook."
+        },
+        "trap": {
+          "ru": "Mine употребляется самостоятельно.",
+          "kk": "Mine дербес қолданылады.",
+          "en": "Mine stands alone."
+        },
+        "alternative": {
+          "ru": "Сравни This is my pen и This pen is mine.",
+          "kk": "This is my pen және This pen is mine салыстыр.",
+          "en": "Compare This is my pen and This pen is mine."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: This is ___ bag; it belongs to me. (my/mine)",
+            "kk": "Бос орынды толтыр: This is ___ bag; it belongs to me. (my/mine)",
+            "en": "Complete: This is ___ bag; it belongs to me. (my/mine)"
+          },
+          "answer": "my",
+          "solution": {
+            "ru": "My + существительное; mine употребляется самостоятельно. This is my bag; it belongs to me. (my/mine)",
+            "kk": "My + зат есім; mine дербес қолданылады. This is my bag; it belongs to me. (my/mine)",
+            "en": "My + noun; mine stands alone. This is my bag; it belongs to me. (my/mine)"
+          }
+        },
+        "option_rationales": {
+          "my": {
+            "ru": "My определяет notebook.",
+            "kk": "My notebook сөзін анықтайды.",
+            "en": "My modifies notebook."
+          },
+          "mine": {
+            "ru": "Mine употребляется самостоятельно.",
+            "kk": "Mine дербес қолданылады.",
+            "en": "Mine stands alone."
+          },
+          "me": {
+            "ru": "Me — объектное местоимение.",
+            "kk": "Me толықтауыш есімдігі.",
+            "en": "Me is an object pronoun."
+          },
+          "I": {
+            "ru": "I — субъектное местоимение.",
+            "kk": "I бастауыш есімдігі.",
+            "en": "I is a subject pronoun."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-05-Q2",
@@ -1406,7 +1994,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "His может употребляться самостоятельно как притяжательное местоимение.",
+          "kk": "His тәуелдік есімдігі ретінде дербес қолданыла алады.",
+          "en": "His can stand alone as a possessive pronoun."
+        },
+        "hint": {
+          "ru": "Omar — владелец; после пропуска нет существительного.",
+          "kk": "Omar иесі; бос орыннан кейін зат есім жоқ.",
+          "en": "Omar owns the shoes; no noun follows the blank."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Omar — владелец; после пропуска нет существительного.",
+            "kk": "Omar иесі; бос орыннан кейін зат есім жоқ.",
+            "en": "Omar owns the shoes; no noun follows the blank."
+          },
+          {
+            "ru": "His может употребляться самостоятельно как притяжательное местоимение.",
+            "kk": "His тәуелдік есімдігі ретінде дербес қолданыла алады.",
+            "en": "His can stand alone as a possessive pronoun."
+          },
+          {
+            "ru": "Сравни They are my shoes и They are mine.",
+            "kk": "They are my shoes және They are mine салыстыр.",
+            "en": "Compare They are my shoes and They are mine."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Omar — владелец; после пропуска нет существительного.",
+            "kk": "Omar иесі; бос орыннан кейін зат есім жоқ.",
+            "en": "Omar owns the shoes; no noun follows the blank."
+          },
+          {
+            "ru": "His может употребляться самостоятельно как притяжательное местоимение.",
+            "kk": "His тәуелдік есімдігі ретінде дербес қолданыла алады.",
+            "en": "His can stand alone as a possessive pronoun."
+          },
+          {
+            "en": "The possessive pronoun 'his' stands alone: 'They are his'.",
+            "ru": "His — притяжательное местоимение, обозначающее принадлежность Омару. He — подлежащее, him — дополнение.",
+            "kk": "His Омарға тиесілі екенін білдіретін тәуелдік есімдігі. He — бастауыш, him — толықтауыш."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Those shoes belong to Omar. They are his.",
+          "kk": "Тексер: Those shoes belong to Omar. They are his.",
+          "en": "Check: Those shoes belong to Omar. They are his."
+        },
+        "trap": {
+          "ru": "He — субъектная форма.",
+          "kk": "He бастауыш формасы.",
+          "en": "He is a subject form."
+        },
+        "alternative": {
+          "ru": "Сравни They are my shoes и They are mine.",
+          "kk": "They are my shoes және They are mine салыстыр.",
+          "en": "Compare They are my shoes and They are mine."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: This coat belongs to Ali. It is ___. (he/him/his)",
+            "kk": "Бос орынды толтыр: This coat belongs to Ali. It is ___. (he/him/his)",
+            "en": "Complete: This coat belongs to Ali. It is ___. (he/him/his)"
+          },
+          "answer": "his",
+          "solution": {
+            "ru": "His может употребляться самостоятельно как притяжательное местоимение. This coat belongs to Ali. It is his. (he/him/his)",
+            "kk": "His тәуелдік есімдігі ретінде дербес қолданыла алады. This coat belongs to Ali. It is his. (he/him/his)",
+            "en": "His can stand alone as a possessive pronoun. This coat belongs to Ali. It is his. (he/him/his)"
+          }
+        },
+        "option_rationales": {
+          "he": {
+            "ru": "He — субъектная форма.",
+            "kk": "He бастауыш формасы.",
+            "en": "He is a subject form."
+          },
+          "him": {
+            "ru": "Him — объектная форма.",
+            "kk": "Him толықтауыш формасы.",
+            "en": "Him is an object form."
+          },
+          "his": {
+            "ru": "His выражает принадлежность Омару.",
+            "kk": "His Омарға тиесілікті білдіреді.",
+            "en": "His expresses Omar's ownership."
+          },
+          "her": {
+            "ru": "Her не соответствует владельцу и не стоит самостоятельно в притяжательном значении.",
+            "kk": "Her иесіне сәйкес емес және тәуелдік мағынада дербес тұрмайды.",
+            "en": "Her mismatches the owner and is not an independent possessive."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-05-Q3",
@@ -1431,7 +2117,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Модальный can + основная форма; без -s и to.",
+          "kk": "Can модаль етістігі + негізгі форма; -s және to жоқ.",
+          "en": "Modal can + base verb; no -s or to."
+        },
+        "hint": {
+          "ru": "Very well указывает на способность плавать.",
+          "kk": "Very well жүзу қабілетін білдіреді.",
+          "en": "Very well describes swimming ability."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Very well указывает на способность плавать.",
+            "kk": "Very well жүзу қабілетін білдіреді.",
+            "en": "Very well describes swimming ability."
+          },
+          {
+            "ru": "Модальный can + основная форма; без -s и to.",
+            "kk": "Can модаль етістігі + негізгі форма; -s және to жоқ.",
+            "en": "Modal can + base verb; no -s or to."
+          },
+          {
+            "ru": "Сравни She runs и She can run.",
+            "kk": "She runs және She can run салыстыр.",
+            "en": "Compare She runs and She can run."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Very well указывает на способность плавать.",
+            "kk": "Very well жүзу қабілетін білдіреді.",
+            "en": "Very well describes swimming ability."
+          },
+          {
+            "ru": "Модальный can + основная форма; без -s и to.",
+            "kk": "Can модаль етістігі + негізгі форма; -s және to жоқ.",
+            "en": "Modal can + base verb; no -s or to."
+          },
+          {
+            "en": "Modal 'can' has no -s and takes a base verb: 'She can swim'.",
+            "ru": "Can — модальный глагол: не получает -s и требует базовой формы без to. She can swim.",
+            "kk": "Can — модаль етістік: -s жалғанбайды және to-сыз негізгі форма керек. She can swim."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: She can swim very well.",
+          "kk": "Тексер: She can swim very well.",
+          "en": "Check: She can swim very well."
+        },
+        "trap": {
+          "ru": "Cans ошибочно добавляет -s к модальному глаголу.",
+          "kk": "Cans модаль етістікке қате -s қосады.",
+          "en": "Cans incorrectly adds -s to a modal."
+        },
+        "alternative": {
+          "ru": "Сравни She runs и She can run.",
+          "kk": "She runs және She can run салыстыр.",
+          "en": "Compare She runs and She can run."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: He ___ play chess. (can/cans)",
+            "kk": "Бос орынды толтыр: He ___ play chess. (can/cans)",
+            "en": "Complete: He ___ play chess. (can/cans)"
+          },
+          "answer": "can",
+          "solution": {
+            "ru": "Модальный can + основная форма; без -s и to. He can play chess. (can/cans)",
+            "kk": "Can модаль етістігі + негізгі форма; -s және to жоқ. He can play chess. (can/cans)",
+            "en": "Modal can + base verb; no -s or to. He can play chess. (can/cans)"
+          }
+        },
+        "option_rationales": {
+          "cans": {
+            "ru": "Cans ошибочно добавляет -s к модальному глаголу.",
+            "kk": "Cans модаль етістікке қате -s қосады.",
+            "en": "Cans incorrectly adds -s to a modal."
+          },
+          "can": {
+            "ru": "Can + swim выражает способность.",
+            "kk": "Can + swim қабілетті білдіреді.",
+            "en": "Can + swim expresses ability."
+          },
+          "is can": {
+            "ru": "Is can неверно соединяет be и модальный глагол.",
+            "kk": "Is can be мен модаль етістікті қате біріктіреді.",
+            "en": "Is can incorrectly combines be and the modal."
+          },
+          "can to": {
+            "ru": "Can to требует лишнего to.",
+            "kk": "Can to артық to қосады.",
+            "en": "Can to adds an unnecessary to."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-05-Q4",
@@ -1456,7 +2240,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Can + подлежащее + основная форма? Do не требуется.",
+          "kk": "Can + бастауыш + негізгі форма? Do қажет емес.",
+          "en": "Can + subject + base verb? No do-support."
+        },
+        "hint": {
+          "ru": "Нужно построить нейтральный общий вопрос о способности.",
+          "kk": "Қабілет туралы бейтарап жалпы сұрақ құру керек.",
+          "en": "Form a neutral yes/no question about ability."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Нужно построить нейтральный общий вопрос о способности.",
+            "kk": "Қабілет туралы бейтарап жалпы сұрақ құру керек.",
+            "en": "Form a neutral yes/no question about ability."
+          },
+          {
+            "ru": "Can + подлежащее + основная форма? Do не требуется.",
+            "kk": "Can + бастауыш + негізгі форма? Do қажет емес.",
+            "en": "Can + subject + base verb? No do-support."
+          },
+          {
+            "ru": "Сравни You can swim и Can you swim?",
+            "kk": "You can swim және Can you swim? салыстыр.",
+            "en": "Compare You can swim and Can you swim?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Нужно построить нейтральный общий вопрос о способности.",
+            "kk": "Қабілет туралы бейтарап жалпы сұрақ құру керек.",
+            "en": "Form a neutral yes/no question about ability."
+          },
+          {
+            "ru": "Can + подлежащее + основная форма? Do не требуется.",
+            "kk": "Can + бастауыш + негізгі форма? Do қажет емес.",
+            "en": "Can + subject + base verb? No do-support."
+          },
+          {
+            "en": "A neutral ability question places modal before subject: 'Can you ride...?'",
+            "ru": "В нейтральном общем вопросе can ставится перед подлежащим: Can you ride...? Вспомогательное do не требуется.",
+            "kk": "Бейтарап жалпы сұрақта can бастауыштың алдына қойылады: Can you ride...? Do көмекші етістігі қажет емес."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Can you ride a bicycle?",
+          "kk": "Тексер: Can you ride a bicycle?",
+          "en": "Check: Can you ride a bicycle?"
+        },
+        "trap": {
+          "ru": "You can сохраняет порядок утверждения, не нейтрального вопроса.",
+          "kk": "You can хабарлы сөйлемнің ретін сақтайды.",
+          "en": "You can retains statement order, not neutral question order."
+        },
+        "alternative": {
+          "ru": "Сравни You can swim и Can you swim?",
+          "kk": "You can swim және Can you swim? салыстыр.",
+          "en": "Compare You can swim and Can you swim?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ you speak French? (Can/Do can)",
+            "kk": "Бос орынды толтыр: ___ you speak French? (Can/Do can)",
+            "en": "Complete: ___ you speak French? (Can/Do can)"
+          },
+          "answer": "Can",
+          "solution": {
+            "ru": "Can + подлежащее + основная форма? Do не требуется. Can you speak French? (Can/Do can)",
+            "kk": "Can + бастауыш + негізгі форма? Do қажет емес. Can you speak French? (Can/Do can)",
+            "en": "Can + subject + base verb? No do-support. Can you speak French? (Can/Do can)"
+          }
+        },
+        "option_rationales": {
+          "Can you ride a bicycle?": {
+            "ru": "Can перед you — правильная инверсия.",
+            "kk": "Can you алдында дұрыс инверсия жасайды.",
+            "en": "Can before you gives correct inversion."
+          },
+          "You can ride a bicycle?": {
+            "ru": "You can сохраняет порядок утверждения, не нейтрального вопроса.",
+            "kk": "You can хабарлы сөйлемнің ретін сақтайды.",
+            "en": "You can retains statement order, not neutral question order."
+          },
+          "Do can you ride a bicycle?": {
+            "ru": "Do can сочетает два ненужных вспомогательных глагола.",
+            "kk": "Do can екі көмекшіні орынсыз біріктіреді.",
+            "en": "Do can improperly combines auxiliaries."
+          },
+          "Can ride you a bicycle?": {
+            "ru": "Can ride you ставит смысловой глагол перед подлежащим.",
+            "kk": "Can ride you мағыналы етістікті бастауыш алдына қояды.",
+            "en": "Can ride you misplaces the lexical verb."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-05-Q5",
@@ -1481,7 +2363,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вопрос Present Simple: do/does + подлежащее + основная форма.",
+          "kk": "Present Simple сұрағы: do/does + бастауыш + негізгі форма.",
+          "en": "Present simple question: do/does + subject + base verb."
+        },
+        "hint": {
+          "ru": "Parents — множественное число, live — смысловой глагол.",
+          "kk": "Parents көпше түрде, live мағыналы етістік.",
+          "en": "Parents is plural and live is a lexical verb."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Parents — множественное число, live — смысловой глагол.",
+            "kk": "Parents көпше түрде, live мағыналы етістік.",
+            "en": "Parents is plural and live is a lexical verb."
+          },
+          {
+            "ru": "Вопрос Present Simple: do/does + подлежащее + основная форма.",
+            "kk": "Present Simple сұрағы: do/does + бастауыш + негізгі форма.",
+            "en": "Present simple question: do/does + subject + base verb."
+          },
+          {
+            "ru": "Сравни вопрос о двух людях и об одном человеке.",
+            "kk": "Екі адам және бір адам туралы сұрақтарды салыстыр.",
+            "en": "Compare a question about two people and one person."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Parents — множественное число, live — смысловой глагол.",
+            "kk": "Parents көпше түрде, live мағыналы етістік.",
+            "en": "Parents is plural and live is a lexical verb."
+          },
+          {
+            "ru": "Вопрос Present Simple: do/does + подлежащее + основная форма.",
+            "kk": "Present Simple сұрағы: do/does + бастауыш + негізгі форма.",
+            "en": "Present simple question: do/does + subject + base verb."
+          },
+          {
+            "en": "'Parents' is plural, so Present Simple question uses 'Do ... live?'",
+            "ru": "Parents — множественное число. Вопрос Present Simple образуется с do + subject + live.",
+            "kk": "Parents — көпше бастауыш. Present Simple сұрағы do + subject + live арқылы құрылады."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Do your parents live nearby?",
+          "kk": "Тексер: Do your parents live nearby?",
+          "en": "Check: Do your parents live nearby?"
+        },
+        "trap": {
+          "ru": "Does требует третьего лица единственного числа.",
+          "kk": "Does үшінші жақ жекеше түрін қажет етеді.",
+          "en": "Does needs third-person singular."
+        },
+        "alternative": {
+          "ru": "Сравни вопрос о двух людях и об одном человеке.",
+          "kk": "Екі адам және бір адам туралы сұрақтарды салыстыр.",
+          "en": "Compare a question about two people and one person."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ your friends study here? (Do/Does)",
+            "kk": "Бос орынды толтыр: ___ your friends study here? (Do/Does)",
+            "en": "Complete: ___ your friends study here? (Do/Does)"
+          },
+          "answer": "Do",
+          "solution": {
+            "ru": "Вопрос Present Simple: do/does + подлежащее + основная форма. Do your friends study here? (Do/Does)",
+            "kk": "Present Simple сұрағы: do/does + бастауыш + негізгі форма. Do your friends study here? (Do/Does)",
+            "en": "Present simple question: do/does + subject + base verb. Do your friends study here? (Do/Does)"
+          }
+        },
+        "option_rationales": {
+          "Does": {
+            "ru": "Does требует третьего лица единственного числа.",
+            "kk": "Does үшінші жақ жекеше түрін қажет етеді.",
+            "en": "Does needs third-person singular."
+          },
+          "Are": {
+            "ru": "Are не сочетается здесь с base live.",
+            "kk": "Are мұнда live негізгі формасымен үйлеспейді.",
+            "en": "Are cannot combine with base live here."
+          },
+          "Do": {
+            "ru": "Do согласуется с parents.",
+            "kk": "Do parents-пен қиысады.",
+            "en": "Do agrees with parents."
+          },
+          "Is": {
+            "ru": "Is не согласуется и не образует нужного вопроса.",
+            "kk": "Is қиыспайды әрі қажетті сұрақты жасамайды.",
+            "en": "Is disagrees and does not form the required question."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-01-Q1",
