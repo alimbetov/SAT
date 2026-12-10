@@ -138,7 +138,9 @@ class MvcIntegrationTest {
         assertTrue(reload.contains("data-depth=\"2\""));
         assertTrue(get(b,route).body().contains("data-depth=\"0\""));
         String result=path(redirect(post(a,route,form(reload,"0"))));
-        assertTrue(get(a,result).body().contains("H2"));
+        String resultHtml=get(a,result).body();
+        assertTrue(resultHtml.contains("data-assistance=\"2\""));
+        assertTrue(resultHtml.contains("Assisted attempt"));
         assertTrue(get(a,result).body().contains("exact cause"));
         assertTrue(get(a,route).body().contains("data-depth=\"0\""));
         String modePage=get(a,route).body();
@@ -156,7 +158,9 @@ class MvcIntegrationTest {
         assertTrue(get(b,route).body().contains("data-depth=\"0\""));
         assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
         String result=path(redirect(post(a,route,form(get(a,route).body(),"7/8"))));
-        assertTrue(get(a,result).body().contains("H4"));
+        String resultHtml=get(a,result).body();
+        assertTrue(resultHtml.contains("data-assistance=\"4\""));
+        assertTrue(resultHtml.contains("Assisted attempt"));
         assertTrue(get(a,route).body().contains("data-depth=\"0\""));
     }
     @Test void knowledgeMapIsRenderedAndOwnerScoped() throws Exception {
