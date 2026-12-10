@@ -21,3 +21,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R6.2F B2 diagnostic closure
 25 author candidate EXTRA lessons in B2, 100/100 English diagnostic with H1–H3. Global EXTRA 840/1149 after parallel Quality Engineering additions (baseline 815, not 784). Exact CI and independent review pending. Fraction and equation original commits both passed their two qualification workflows.
+
+## R4.2A Linear equations
+20/100 algebra drills now have individual H1–H3 (H2 retains prior authored hint). Main question data and transfer keys unchanged. Independent hint leakage review remains pending.

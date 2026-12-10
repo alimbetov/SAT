@@ -287,6 +287,13 @@ class ExtraLessonTest {
             for(int n=21;n<=25;n++){assertTrue(bank.checkTransfer("pi",n,lang,pilot.get(n-21)).orElseThrow().correct(),"pi/"+n);assertEquals(4,bank.extra("pi",n,lang).orElseThrow().options().size());for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("pi",n,lang,h).orElseThrow().isBlank());}
         }
     }
+    @Test void algebraLinearEquationsProgressiveHints(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"ru","kk","en"})for(int n=1;n<=20;n++){
+            assertTrue(bank.extra("da",n,lang).isPresent());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("da",n,lang,h).orElseThrow().isBlank(),"da/"+n);
+        }
+    }
     @Test void transferUsesSeparateAnswer(){
         var bank=new QuestionBank(new ObjectMapper());
         assertTrue(bank.checkTransfer("fm",1,"en","5/6").orElseThrow().correct());
