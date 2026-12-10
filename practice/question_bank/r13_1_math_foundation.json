@@ -1145,7 +1145,17 @@
             "kk": "3+4 мәнін тауып, 2-ге көбейт, кейін 18-ден азайт.",
             "en": "Find 3+4, multiply by 2, then subtract from 18."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Скобки → степени → умножение и деление → сложение и вычитание.",
+          "kk": "Жақша → дәреже → көбейту мен бөлу → қосу мен азайту.",
+          "en": "Parentheses → powers → multiplication and division → addition and subtraction."
+        },
+        "recall_prompt": {
+          "ru": "Объясни порядок действий в 20−3(2+4).",
+          "kk": "20−3(2+4) өрнегіндегі амалдардың ретін түсіндір.",
+          "en": "Explain the order of operations in 20−3(2+4)."
+        }
       }
     },
     {
@@ -1240,7 +1250,17 @@
             "ru": "Перемножь общие простые множители, взяв меньшую степень каждого.",
             "kk": "Әр ортақ жай көбейткіштің кіші дәрежесін алып көбейт."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "НОД: самое большое число, которое делит оба числа без остатка.",
+          "kk": "ЕҮОБ: екі санды да қалдықсыз бөлетін ең үлкен сан.",
+          "en": "GCD: the greatest number dividing both integers exactly."
+        },
+        "recall_prompt": {
+          "ru": "Как найти НОД(20,30) по общим делителям?",
+          "kk": "20 мен 30-дың ЕҮОБ-ын ортақ бөлгіштер арқылы қалай табасың?",
+          "en": "How can you find gcd(20,30) using common divisors?"
+        }
       }
     },
     {
@@ -1335,7 +1355,17 @@
             "kk": "Кездесетін әр жай көбейткішті ең үлкен дәрежесімен ал.",
             "en": "Use every prime factor at its greatest exponent."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "НОК: первое положительное число, кратное обоим.",
+          "kk": "ЕКОЕ: екі санға да еселі ең кіші оң сан.",
+          "en": "LCM: the smallest positive multiple of both numbers."
+        },
+        "recall_prompt": {
+          "ru": "Чем отличается поиск НОК(8,12) от поиска НОД?",
+          "kk": "8 бен 12-нің ЕКОЕ-ын табу ЕҮОБ-ын табудан қалай ерекшеленеді?",
+          "en": "How does finding lcm(8,12) differ from finding the gcd?"
+        }
       }
     },
     {
@@ -1430,7 +1460,17 @@
             "kk": "Қатынастың екі мүшесін бірдей бөлгішке бөл.",
             "en": "Divide both ratio terms by the same divisor."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Отношение сокращается как дробь: дели обе части на общий делитель.",
+          "kk": "Қатынасты бөлшек сияқты қысқарт: екі мүшесін ортақ бөлгішке бөл.",
+          "en": "Reduce a ratio like a fraction: divide both parts by a common factor."
+        },
+        "recall_prompt": {
+          "ru": "Почему 15:25 и 3:5 описывают одинаковое отношение?",
+          "kk": "15:25 пен 3:5 неге бірдей қатынасты білдіреді?",
+          "en": "Why do 15:25 and 3:5 represent the same ratio?"
+        }
       }
     },
     {
@@ -1525,7 +1565,17 @@
             "kk": "45-ті үлестер қосындысына бөл де, нәтижені кіші үлеске көбейт.",
             "en": "Divide 45 by total shares and multiply by the smaller share."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Сложи доли отношения, найди одну долю, умножь на нужное число долей.",
+          "kk": "Қатынас мүшелерін қос, бір үлесті тап, қажетті үлес санына көбейт.",
+          "en": "Add ratio parts, find one share, multiply by the required shares."
+        },
+        "recall_prompt": {
+          "ru": "Как разделить 56 предметов в отношении 3:4?",
+          "kk": "56 затты 3:4 қатынасында қалай бөлесің?",
+          "en": "How would you partition 56 objects in a 3:4 ratio?"
+        }
       }
     },
     {
@@ -1620,7 +1670,17 @@
             "kk": "Бір дәптердің бағасын 7-ге көбейт.",
             "en": "Multiply one notebook's price by 7."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Цена за единицу — мост между двумя количествами.",
+          "kk": "Бірлік бағасы — екі мөлшерді байланыстыратын көпір.",
+          "en": "Unit price bridges the two quantities."
+        },
+        "recall_prompt": {
+          "ru": "Как найти цену 9 тетрадей, если 4 стоят 1200 тенге?",
+          "kk": "4 дәптер 1200 теңге тұрса, 9 дәптердің бағасын қалай табасың?",
+          "en": "How would you price 9 notebooks if 4 cost 1200 tenge?"
+        }
       }
     },
     {
@@ -1715,7 +1775,17 @@
             "kk": "30 ÷ 2,5 мәнін есепте; бірлігі км/сағ.",
             "en": "Calculate 30 ÷ 2.5; units are km/h."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Скорость = путь ÷ время; единицы должны согласоваться.",
+          "kk": "Жылдамдық = жол ÷ уақыт; өлшем бірліктері сәйкес болсын.",
+          "en": "Speed = distance ÷ time; keep the units consistent."
+        },
+        "recall_prompt": {
+          "ru": "Как найти среднюю скорость за 90 минут пути в 18 км?",
+          "kk": "90 минутта 18 км жүрсе, орташа жылдамдықты қалай табасың?",
+          "en": "How would you find average speed for 18 km in 90 minutes?"
+        }
       }
     },
     {
@@ -1810,7 +1880,17 @@
             "kk": "240-ты алынған бөлшекке көбейт.",
             "en": "Multiply 240 by that fraction."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Процент означает «из ста»: p% = p/100.",
+          "kk": "Пайыз «жүзден» дегенді білдіреді: p% = p/100.",
+          "en": "Percent means per hundred: p% = p/100."
+        },
+        "recall_prompt": {
+          "ru": "Объясни, как найти 12% от 250.",
+          "kk": "250 санының 12%-ын қалай табатыныңды түсіндір.",
+          "en": "Explain how to find 12% of 250."
+        }
       }
     },
     {
@@ -1905,7 +1985,17 @@
             "kk": "100%-дан 25%-ды азайтып, бастапқы бағаны қалған үлеске көбейт.",
             "en": "Subtract 25% from 100% and multiply the original price by the remaining fraction."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Скидка d% оставляет (100−d)% цены.",
+          "kk": "d% жеңілдік бастапқы бағаның (100−d)%-ын қалдырады.",
+          "en": "A d% discount leaves (100−d)% of the original price."
+        },
+        "recall_prompt": {
+          "ru": "Как найти цену после скидки 35%, не вычисляя скидку отдельно?",
+          "kk": "35% жеңілдіктен кейінгі бағаны жеңілдікті бөлек есептемей қалай табасың?",
+          "en": "How can you find the sale price after 35% off without computing the discount separately?"
+        }
       }
     },
     {
@@ -2000,7 +2090,17 @@
             "kk": "Айырманы 500-ге бөл, кейін 100%-ға көбейт.",
             "en": "Divide the difference by 500, then multiply by 100%."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Процент изменения: разница ÷ исходное значение × 100%.",
+          "kk": "Пайыздық өзгеріс: айырма ÷ бастапқы мән × 100%.",
+          "en": "Percent change: difference ÷ original value × 100%."
+        },
+        "recall_prompt": {
+          "ru": "Почему рост с 80 до 100 и падение со 100 до 80 имеют разные проценты?",
+          "kk": "80-нен 100-ге өсу мен 100-ден 80-ге кему неге әртүрлі пайыз береді?",
+          "en": "Why do a rise from 80 to 100 and a fall from 100 to 80 have different percentages?"
+        }
       }
     },
     {
@@ -2095,7 +2195,17 @@
             "kk": "0,8x = 4800 теңдеуін жазып, екі жағын 0,8-ге бөл.",
             "en": "Write 0.8x = 4800 and divide both sides by 0.8."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Обратная скидка: известна оставшаяся доля, дели на неё.",
+          "kk": "Кері жеңілдік: қалған үлес белгілі, бағаны сол үлеске бөл.",
+          "en": "Reverse a discount by dividing the sale price by the remaining fraction."
+        },
+        "recall_prompt": {
+          "ru": "Как восстановить исходную цену 7200 после скидки 10%?",
+          "kk": "10% жеңілдіктен кейін 7200 теңге болса, бастапқы бағаны қалай табасың?",
+          "en": "How would you recover the original price from 7200 after 10% off?"
+        }
       }
     },
     {
@@ -2190,7 +2300,17 @@
             "kk": "Теңдіктің екі жағынан 13-ті азайт.",
             "en": "Subtract 13 from both sides."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Равенство — весы: одно действие с обеими сторонами.",
+          "kk": "Теңдеу — таразы: екі жағына да бірдей амал қолдан.",
+          "en": "An equation is a balance: perform the same operation on both sides."
+        },
+        "recall_prompt": {
+          "ru": "Как изолировать x в x+9=17, сохраняя равенство?",
+          "kk": "x+9=17 теңдеуінде теңдікті сақтап x-ті қалай оқшаулайсың?",
+          "en": "How do you isolate x in x+9=17 while preserving equality?"
+        }
       }
     },
     {
@@ -2285,7 +2405,17 @@
             "kk": "Екі жаққа 7 қосып, кейін 5-ке бөл.",
             "en": "Add 7 to both sides, then divide by 5."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Отменяй действия в обратном порядке: сначала прибавление, затем деление.",
+          "kk": "Амалдарды кері ретпен орында: алдымен қос, кейін бөл.",
+          "en": "Undo the operations in reverse: add first, then divide."
+        },
+        "recall_prompt": {
+          "ru": "Какими двумя действиями решается 4x−3=21?",
+          "kk": "4x−3=21 теңдеуін қандай екі амалмен шешесің?",
+          "en": "Which two operations solve 4x−3=21?"
+        }
       }
     },
     {
@@ -2380,7 +2510,17 @@
             "kk": "Бөлгеннен кейін екі жақтан 4-ті азайт.",
             "en": "After dividing, subtract 4 from both sides."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Если скобка умножена на число, можно сначала разделить обе части.",
+          "kk": "Жақша санға көбейтілсе, алдымен теңдеудің екі жағын сол санға бөлуге болады.",
+          "en": "When a bracket is multiplied by a number, divide both sides first."
+        },
+        "recall_prompt": {
+          "ru": "Как решить 5(x−2)=30 без раскрытия скобок?",
+          "kk": "5(x−2)=30 теңдеуін жақшаны ашпай қалай шешесің?",
+          "en": "How can you solve 5(x−2)=30 without expanding the bracket?"
+        }
       }
     },
     {
@@ -2505,7 +2645,17 @@
             "kk": "Екі жақтан 4x пен 2-ні азайтып, қалған коэффициентке бөл.",
             "en": "Subtract 4x and 2 from both sides, then divide by the remaining coefficient."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Перенеси x в одну сторону, числа в другую одинаковыми действиями.",
+          "kk": "Екі жаққа бірдей амал қолданып, x-терді бір жаққа, сандарды екінші жаққа жина.",
+          "en": "Collect x terms on one side and constants on the other using equal operations."
+        },
+        "recall_prompt": {
+          "ru": "Объясни первый шаг решения 8x+1=3x+16.",
+          "kk": "8x+1=3x+16 теңдеуін шешудің алғашқы қадамын түсіндір.",
+          "en": "Explain the first step in solving 8x+1=3x+16."
+        }
       }
     },
     {
@@ -2600,7 +2750,17 @@
             "kk": "4−2 коэффициенттерін азайтып, 3+5 тұрақтыларын қос.",
             "en": "Subtract coefficients 4−2 and add constants 3+5."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Подобные слагаемые: одинаковая буквенная часть, складываются коэффициенты.",
+          "kk": "Ұқсас мүшелердің әріптік бөлігі бірдей, коэффициенттерін қос.",
+          "en": "Like terms share the same variable part; add their coefficients."
+        },
+        "recall_prompt": {
+          "ru": "Почему 3a+2a² нельзя заменить на 5a?",
+          "kk": "3a+2a² өрнегін неге 5a-ға алмастыруға болмайды?",
+          "en": "Why can 3a+2a² not be replaced by 5a?"
+        }
       }
     },
     {
@@ -2695,7 +2855,17 @@
             "kk": "Алдымен (−2)² квадратын есепте, кейін 3-ке көбейтіп, (−2)-ні азайт.",
             "en": "Square (−2), multiply by 3, then subtract (−2)."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Отрицательное значение подставляй в скобках; степень вычисляй первой.",
+          "kk": "Теріс мәнді жақшаға алып қой; дәрежені алдымен есепте.",
+          "en": "Substitute negative values in parentheses; evaluate powers first."
+        },
+        "recall_prompt": {
+          "ru": "Чем (−3)² отличается от −3²?",
+          "kk": "(−3)² пен −3² несімен ерекшеленеді?",
+          "en": "How does (−3)² differ from −3²?"
+        }
       }
     },
     {
@@ -2790,7 +2960,17 @@
             "kk": "34-ті 2-ге бөліп, белгілі 11 ұзындықты азайт.",
             "en": "Divide 34 by 2 and subtract the known length 11."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Половина периметра прямоугольника — длина плюс ширина.",
+          "kk": "Тіктөртбұрыш периметрінің жартысы — ұзындық пен еннің қосындысы.",
+          "en": "Half a rectangle's perimeter equals length plus width."
+        },
+        "recall_prompt": {
+          "ru": "Как найти ширину при P=46 см и длине 15 см?",
+          "kk": "P=46 см, ұзындығы 15 см болса, енін қалай табасың?",
+          "en": "How do you find the width when P=46 cm and length is 15 cm?"
+        }
       }
     },
     {
@@ -2885,7 +3065,17 @@
             "kk": "12 табанды 7 перпендикуляр биіктікке көбейтіп, 2-ге бөл.",
             "en": "Multiply base 12 by perpendicular height 7 and halve."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Треугольник — половина параллелограмма: A=bh/2.",
+          "kk": "Үшбұрыш — параллелограмның жартысы: A=bh/2.",
+          "en": "A triangle is half a parallelogram: A=bh/2."
+        },
+        "recall_prompt": {
+          "ru": "Почему в формуле площади высота должна быть перпендикулярна основанию?",
+          "kk": "Аудан формуласында биіктік негізге неге перпендикуляр болуы керек?",
+          "en": "Why must the height be perpendicular to the base in the area formula?"
+        }
       }
     },
     {
@@ -2980,7 +3170,17 @@
             "kk": "48° пен 67°-ты қосып, қосындыны 180°-тан азайт.",
             "en": "Add 48° and 67°, then subtract from 180°."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "В треугольнике три внутренних угла дают 180°.",
+          "kk": "Үшбұрыштың үш ішкі бұрышының қосындысы 180°.",
+          "en": "A triangle's three interior angles sum to 180°."
+        },
+        "recall_prompt": {
+          "ru": "Как найти третий угол, если два угла 35° и 85°?",
+          "kk": "Екі бұрыш 35° және 85° болса, үшіншісін қалай табасың?",
+          "en": "How do you find the third angle given 35° and 85°?"
+        }
       }
     },
     {
@@ -3075,7 +3275,17 @@
             "kk": "4×4×4 есепте; өлшем бірлігі кубтық.",
             "en": "Calculate 4×4×4; units are cubic."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Куб: длина × ширина × высота = a³, единицы кубические.",
+          "kk": "Текше: ұзындық × ен × биіктік = a³, өлшем бірлігі текшелік.",
+          "en": "Cube: length × width × height = a³, in cubic units."
+        },
+        "recall_prompt": {
+          "ru": "Во сколько раз изменится объём куба при удвоении ребра?",
+          "kk": "Текшенің қыры екі еселенсе, көлемі неше есе өзгереді?",
+          "en": "How does a cube's volume change when its edge doubles?"
+        }
       }
     },
     {
@@ -3170,7 +3380,17 @@
             "kk": "8×6 көбейтіндісінен 2×3 көбейтіндісін азайт.",
             "en": "Subtract 2×3 from 8×6."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Оставшаяся площадь = исходная площадь − вырезанная площадь.",
+          "kk": "Қалған аудан = бастапқы аудан − қиылып алынған аудан.",
+          "en": "Remaining area = original area − removed area."
+        },
+        "recall_prompt": {
+          "ru": "Как найти площадь фигуры, вырезав прямоугольник 2×4 из прямоугольника 9×5?",
+          "kk": "9×5 тіктөртбұрыштан 2×4 тіктөртбұрыш қиылса, қалған ауданды қалай табасың?",
+          "en": "How would you find the remaining area after cutting a 2×4 rectangle from a 9×5 rectangle?"
+        }
       }
     },
     {
@@ -3265,7 +3485,17 @@
             "kk": "Нүктені тік осьтің сол жағына және көлденең осьтің жоғары жағына қойып, ширек нөмірін анықта.",
             "en": "Plot left of the vertical axis and above the horizontal axis; identify the quadrant."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Квадранты идут против часовой стрелки: (+,+), (−,+), (−,−), (+,−).",
+          "kk": "Ширектер сағат тіліне қарсы реттеледі: (+,+), (−,+), (−,−), (+,−).",
+          "en": "Quadrants run counterclockwise: (+,+), (−,+), (−,−), (+,−)."
+        },
+        "recall_prompt": {
+          "ru": "В какой четверти точка (4,−7) и почему?",
+          "kk": "(4,−7) нүктесі қай ширекте және неге?",
+          "en": "Which quadrant contains (4,−7), and why?"
+        }
       }
     },
     {
@@ -3360,7 +3590,17 @@
             "kk": "5−(−2) айырмасының модулін есепте.",
             "en": "Compute the absolute difference 5−(−2)."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "При одинаковом y расстояние по горизонтали равно |x₂−x₁|.",
+          "kk": "y бірдей болса, көлденең қашықтық |x₂−x₁|-ге тең.",
+          "en": "With equal y, horizontal distance is |x₂−x₁|."
+        },
+        "recall_prompt": {
+          "ru": "Как найти расстояние между (−6,2) и (3,2)?",
+          "kk": "(−6,2) және (3,2) нүктелерінің арақашықтығын қалай табасың?",
+          "en": "How would you find the distance between (−6,2) and (3,2)?"
+        }
       }
     },
     {
@@ -3455,7 +3695,17 @@
             "kk": "9−4 айырмасын тауып, 19-ға қос.",
             "en": "Find 9−4 and add it to 19."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Арифметическая последовательность: один и тот же шаг между соседями.",
+          "kk": "Арифметикалық тізбек: көршілес мүшелер арасындағы айырма тұрақты.",
+          "en": "An arithmetic sequence has the same difference between neighbors."
+        },
+        "recall_prompt": {
+          "ru": "Как проверить, является ли 12, 8, 4, 0 арифметической последовательностью?",
+          "kk": "12, 8, 4, 0 тізбегінің арифметикалық екенін қалай тексересің?",
+          "en": "How would you check whether 12, 8, 4, 0 is an arithmetic sequence?"
+        }
       }
     },
     {
@@ -3572,7 +3822,17 @@
             "kk": "x=0,1,2 үшін алдымен x-ті екі еселеп, кейін 3 қос; ретімен жаз.",
             "en": "For x=0,1,2 double x, then add 3; record in order."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Функция — машина: каждому входу x соответствует один выход y.",
+          "kk": "Функция — машина: әр x кірісіне бір y шығысы сәйкес келеді.",
+          "en": "A function is a machine: each input x has one output y."
+        },
+        "recall_prompt": {
+          "ru": "Как заполнить таблицу y=3x−1 для x=−1,0,1?",
+          "kk": "x=−1,0,1 үшін y=3x−1 кестесін қалай толтырасың?",
+          "en": "How would you fill a table for y=3x−1 at x=−1,0,1?"
+        }
       }
     },
     {
@@ -3667,7 +3927,17 @@
             "kk": "Екі 7-ні қоса алғанда бес санды қосып, 5-ке бөл.",
             "en": "Add all five numbers, including both 7s, and divide by 5."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Среднее — равное распределение суммы между всеми наблюдениями.",
+          "kk": "Орташа — қосындыны барлық бақылауға тең бөлу.",
+          "en": "Mean redistributes the total equally among all observations."
+        },
+        "recall_prompt": {
+          "ru": "Почему при нахождении среднего повторяющиеся значения тоже учитываются?",
+          "kk": "Орташа мәнді тапқанда қайталанатын мәндер неге есепке алынады?",
+          "en": "Why must repeated values also be counted when finding the mean?"
+        }
       }
     },
     {
@@ -3762,7 +4032,17 @@
             "kk": "Төрт мән болса, ортадағы екі санның арифметикалық ортасын тап.",
             "en": "With four values, average the two middle ones."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Медиана: сначала сортировка; при чётном числе значений усредни два центральных.",
+          "kk": "Медиана: алдымен ретте; мәндер саны жұп болса, ортадағы екеуінің ортасын тап.",
+          "en": "Median: sort first; with an even count, average the two middle values."
+        },
+        "recall_prompt": {
+          "ru": "Как найти медиану 10,2,6,8,4,12?",
+          "kk": "10,2,6,8,4,12 сандарының медианасын қалай табасың?",
+          "en": "How would you find the median of 10,2,6,8,4,12?"
+        }
       }
     },
     {
@@ -3857,7 +4137,17 @@
             "kk": "Алымға көк шарлар санын, бөлімге көк пен қызыл шарлар қосындысын қой.",
             "en": "Use blue balls in the numerator and total blue plus red balls in the denominator."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "При равновозможных исходах вероятность = благоприятные ÷ все.",
+          "kk": "Тең ықтималды нәтижелерде ықтималдық = қолайлы нәтижелер ÷ барлық нәтижелер.",
+          "en": "For equally likely outcomes, probability = favorable outcomes ÷ all outcomes."
+        },
+        "recall_prompt": {
+          "ru": "Почему вероятность события не может быть больше 1?",
+          "kk": "Оқиғаның ықтималдығы неге 1-ден үлкен бола алмайды?",
+          "en": "Why can an event probability not exceed 1?"
+        }
       }
     },
     {
@@ -3952,7 +4242,17 @@
             "kk": "Квадраты 81 болатын теріс емес санды тап және 2×2×2-ні бөлек есепте.",
             "en": "Find the nonnegative number whose square is 81, and separately calculate 2×2×2."
           }
-        ]
+        ],
+        "mnemonic": {
+          "ru": "Корень отменяет квадрат неотрицательного числа; степень — повторное умножение.",
+          "kk": "Түбір теріс емес санның квадратын кері қайтарады; дәреже — қайталанатын көбейту.",
+          "en": "A square root undoes squaring a nonnegative number; powers are repeated multiplication."
+        },
+        "recall_prompt": {
+          "ru": "Вычисли и объясни порядок действий в √49+3².",
+          "kk": "√49+3² өрнегін есептеп, амалдар ретін түсіндір.",
+          "en": "Calculate √49+3² and explain the order of operations."
+        }
       }
     }
   ]
