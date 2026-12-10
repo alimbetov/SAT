@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations. Independent review and translation pending. R5.6B.1: 20 area/volume drills localized; original keys preserved.",
+  "notes": "Original source questions and key explanations. Independent review and translation pending. R5.6B.1: 20 area/volume drills localized; original keys preserved. R5.6B.2: circles and lines/angles/triangles localized, including two documented source corrections (degenerate triangle and nonvertical slopes).",
   "questions": [
     {
       "id": "PV2-DR-GEO-area_volume-1-01",
@@ -618,10 +618,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "d=2r."
+        "ru": "d=2r=14.",
+        "kk": "d=2r=14.",
+        "en": "d=2r=14."
       },
       "stem_en": "Circle radius7. Find diameter.",
-      "answer": "14"
+      "answer": "14",
+      "stem": {
+        "en": "Circle radius7. Find diameter.",
+        "ru": "Радиус окружности 7. Найдите диаметр.",
+        "kk": "Шеңбер радиусы 7. Диаметрін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-02",
@@ -633,10 +641,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "2πr."
+        "ru": "C=2πr=10π; k=10.",
+        "kk": "C=2πr=10π; k=10.",
+        "en": "C=2πr=10π; k=10."
       },
       "stem_en": "Circle radius5 has circumference kπ. Find k.",
-      "answer": "10"
+      "answer": "10",
+      "stem": {
+        "en": "Circle radius5 has circumference kπ. Find k.",
+        "ru": "Длина окружности радиуса 5 равна kπ. Найдите k.",
+        "kk": "Радиусы 5 шеңбердің ұзындығы kπ. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-03",
@@ -648,10 +664,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "πr²."
+        "ru": "A=πr²=25π; k=25.",
+        "kk": "A=πr²=25π; k=25.",
+        "en": "A=πr²=25π; k=25."
       },
       "stem_en": "Circle radius5 has area kπ. Find k.",
-      "answer": "25"
+      "answer": "25",
+      "stem": {
+        "en": "Circle radius5 has area kπ. Find k.",
+        "ru": "Площадь круга радиуса 5 равна kπ. Найдите k.",
+        "kk": "Радиусы 5 дөңгелектің ауданы kπ. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-04",
@@ -663,7 +687,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "degrees×π/180."
+        "ru": "180°=π рад; 60·π/180=π/3.",
+        "kk": "180°=π рад; 60·π/180=π/3.",
+        "en": "180°=π radians; 60·π/180=π/3."
       },
       "stem_en": "60° in radians?",
       "options_en": [
@@ -673,7 +699,35 @@
         "3π"
       ],
       "key": "B",
-      "answer_en": "π/3"
+      "answer_en": "π/3",
+      "stem": {
+        "en": "60° in radians?",
+        "ru": "Выразите 60° в радианах.",
+        "kk": "60° бұрышын радианмен өрнектеңіз."
+      },
+      "options_localized": [
+        {
+          "en": "π/6",
+          "ru": "π/6",
+          "kk": "π/6"
+        },
+        {
+          "en": "π/3",
+          "ru": "π/3",
+          "kk": "π/3"
+        },
+        {
+          "en": "2π/3",
+          "ru": "2π/3",
+          "kk": "2π/3"
+        },
+        {
+          "en": "3π",
+          "ru": "3π",
+          "kk": "3π"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-05",
@@ -685,7 +739,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "center signs reverse inside parentheses."
+        "ru": "Стандартная форма (x−h)²+(y−k)²=r². h=3, k=−2.",
+        "kk": "Стандартты түрі (x−h)²+(y−k)²=r². h=3, k=−2.",
+        "en": "Compare standard form: h=3, k=−2."
       },
       "stem_en": "Center of (x-3)²+(y+2)²=25?",
       "options_en": [
@@ -695,7 +751,35 @@
         "(-3,-2)"
       ],
       "key": "C",
-      "answer_en": "(3,-2)"
+      "answer_en": "(3,-2)",
+      "stem": {
+        "en": "Center of (x-3)²+(y+2)²=25?",
+        "ru": "Найдите центр окружности (x−3)²+(y+2)²=25.",
+        "kk": "(x−3)²+(y+2)²=25 шеңберінің центрін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(3,2)",
+          "ru": "(3,2)",
+          "kk": "(3,2)"
+        },
+        {
+          "en": "(-3,2)",
+          "ru": "(-3,2)",
+          "kk": "(-3,2)"
+        },
+        {
+          "en": "(3,-2)",
+          "ru": "(3,-2)",
+          "kk": "(3,-2)"
+        },
+        {
+          "en": "(-3,-2)",
+          "ru": "(-3,-2)",
+          "kk": "(-3,-2)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-06",
@@ -707,10 +791,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sqrt RHS."
+        "ru": "r²=25; положительный радиус 5.",
+        "kk": "r²=25; оң радиус 5.",
+        "en": "r²=25, so the radius is 5."
       },
       "stem_en": "Radius of (x-3)²+(y+2)²=25?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Radius of (x-3)²+(y+2)²=25?",
+        "ru": "Найдите радиус окружности (x−3)²+(y+2)²=25.",
+        "kk": "(x−3)²+(y+2)²=25 шеңберінің радиусын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-07",
@@ -722,10 +814,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "72/360 of20π."
+        "ru": "72/360=1/5 окружности. s=20π/5=4π.",
+        "kk": "72/360=1/5 шеңбер. s=20π/5=4π.",
+        "en": "The arc is 1/5 of the circumference 20π, so s=4π."
       },
       "stem_en": "Radius10, central angle72°. Arc length=kπ. Find k.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Radius10, central angle72°. Arc length=kπ. Find k.",
+        "ru": "Радиус 10, центральный угол 72°. Длина дуги kπ. Найдите k.",
+        "kk": "Радиус 10, центрлік бұрыш 72°. Доға ұзындығы kπ. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-08",
@@ -737,10 +837,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "inscribed half central."
+        "ru": "Вписанный угол равен половине центрального угла той же дуги: 50°.",
+        "kk": "Іштей сызылған бұрыш сол доғаның центрлік бұрышының жартысына тең: 50°.",
+        "en": "An inscribed angle equals half the central angle subtending the same arc: 50°."
       },
       "stem_en": "Central angle100° and inscribed angle intercept same arc. Find inscribed angle.",
-      "answer": "50"
+      "answer": "50",
+      "stem": {
+        "en": "Central angle100° and inscribed angle intercept same arc. Find inscribed angle.",
+        "ru": "Центральный угол 100° и вписанный угол опираются на одну дугу. Найдите вписанный угол.",
+        "kk": "100° центрлік бұрыш пен іштей сызылған бұрыш бір доғаға тіреледі. Іштей сызылған бұрышты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-09",
@@ -752,7 +860,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "tangent-radius theorem."
+        "ru": "Радиус перпендикулярен касательной в точке касания.",
+        "kk": "Радиус жанасу нүктесінде жанамаға перпендикуляр.",
+        "en": "The radius is perpendicular to the tangent at the point of tangency."
       },
       "stem_en": "Radius to tangent point is:",
       "options_en": [
@@ -762,7 +872,35 @@
         "unrelated"
       ],
       "key": "B",
-      "answer_en": "perpendicular to tangent"
+      "answer_en": "perpendicular to tangent",
+      "stem": {
+        "en": "Radius to tangent point is:",
+        "ru": "Как расположен радиус, проведённый в точку касания, относительно касательной?",
+        "kk": "Жанасу нүктесіне жүргізілген радиус жанамаға қатысты қалай орналасқан?"
+      },
+      "options_localized": [
+        {
+          "en": "parallel to tangent",
+          "ru": "Параллелен касательной",
+          "kk": "Жанамаға параллель"
+        },
+        {
+          "en": "perpendicular to tangent",
+          "ru": "Перпендикулярен касательной",
+          "kk": "Жанамаға перпендикуляр"
+        },
+        {
+          "en": "same line",
+          "ru": "Та же прямая",
+          "kk": "Сол түзу"
+        },
+        {
+          "en": "unrelated",
+          "ru": "Нет связи",
+          "kk": "Байланыс жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-1-10",
@@ -774,10 +912,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "point (1/2,√3/2)."
+        "ru": "y=sin(π/3)=√3/2. Под корнем 3.",
+        "kk": "y=sin(π/3)=√3/2. Түбір астында 3.",
+        "en": "y=sin(π/3)=√3/2; radicand 3."
       },
       "stem_en": "On unit circle θ=π/3. Find y-coordinate coefficient in √3/2; enter numerator under the radical.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "On unit circle θ=π/3. Find y-coordinate coefficient in √3/2; enter numerator under the radical.",
+        "ru": "На единичной окружности θ=π/3. Ордината равна √3/2. Введите число под корнем.",
+        "kk": "Бірлік шеңберде θ=π/3. Ордината √3/2-ге тең. Түбір астындағы санды енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-01",
@@ -789,10 +935,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "×180/π."
+        "ru": "(3π/4)·180/π=135°.",
+        "kk": "(3π/4)·180/π=135°.",
+        "en": "(3π/4)·180/π=135°."
       },
       "stem_en": "Convert 3π/4 radians to degrees.",
-      "answer": "135"
+      "answer": "135",
+      "stem": {
+        "en": "Convert 3π/4 radians to degrees.",
+        "ru": "Переведите 3π/4 радиан в градусы.",
+        "kk": "3π/4 радианды градусқа айналдырыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-02",
@@ -804,10 +958,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "6π/3."
+        "ru": "s=6·π/3=2π; k=2.",
+        "kk": "s=6·π/3=2π; k=2.",
+        "en": "s=6·π/3=2π; k=2."
       },
       "stem_en": "Arc formula s=rθ, r=6, θ=π/3. Arc=kπ; find k.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "Arc formula s=rθ, r=6, θ=π/3. Arc=kπ; find k.",
+        "ru": "Длина дуги s=rθ, r=6, θ=π/3. Если s=kπ, найдите k.",
+        "kk": "Доға ұзындығы s=rθ, r=6, θ=π/3. s=kπ болса, k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-03",
@@ -819,10 +981,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "quarter of36π."
+        "ru": "Четверть круга: (90/360)·36π=9π.",
+        "kk": "Дөңгелектің төрттен бірі: (90/360)·36π=9π.",
+        "en": "A quarter of 36π is 9π."
       },
       "stem_en": "Sector radius6, angle90°. Area=kπ; find k.",
-      "answer": "9"
+      "answer": "9",
+      "stem": {
+        "en": "Sector radius6, angle90°. Area=kπ; find k.",
+        "ru": "Радиус сектора 6, угол 90°. Площадь kπ. Найдите k.",
+        "kk": "Сектор радиусы 6, бұрышы 90°. Ауданы kπ. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-04",
@@ -834,10 +1004,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "complete square → (x-3)²+(y+2)²=25."
+        "ru": "Выделяем квадраты: (x−3)²+(y+2)²=12+9+4=25; r=5.",
+        "kk": "Толық квадраттар: (x−3)²+(y+2)²=12+9+4=25; r=5.",
+        "en": "Complete squares: (x−3)²+(y+2)²=25; r=5."
       },
       "stem_en": "x²+y²-6x+4y-12=0. Find radius.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "x²+y²-6x+4y-12=0. Find radius.",
+        "ru": "Найдите радиус x²+y²−6x+4y−12=0.",
+        "kk": "x²+y²−6x+4y−12=0 шеңберінің радиусын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-05",
@@ -849,7 +1027,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "distance5."
+        "ru": "3²+4²=25, значит точка на окружности.",
+        "kk": "3²+4²=25, демек нүкте шеңберде.",
+        "en": "3²+4²=25, so the point is on the circle."
       },
       "stem_en": "Point (3,4) relative to circle x²+y²=25:",
       "options_en": [
@@ -859,7 +1039,35 @@
         "center"
       ],
       "key": "A",
-      "answer_en": "on"
+      "answer_en": "on",
+      "stem": {
+        "en": "Point (3,4) relative to circle x²+y²=25:",
+        "ru": "Где расположена точка (3,4) относительно окружности x²+y²=25?",
+        "kk": "(3,4) нүктесі x²+y²=25 шеңберіне қатысты қайда орналасқан?"
+      },
+      "options_localized": [
+        {
+          "en": "on",
+          "ru": "На окружности",
+          "kk": "Шеңберде"
+        },
+        {
+          "en": "inside",
+          "ru": "Внутри",
+          "kk": "Ішінде"
+        },
+        {
+          "en": "outside",
+          "ru": "Снаружи",
+          "kk": "Сыртында"
+        },
+        {
+          "en": "center",
+          "ru": "В центре",
+          "kk": "Центрде"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-06",
@@ -871,10 +1079,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "right triangle 5-12-13."
+        "ru": "Радиус и касательная перпендикулярны. L=√(13²−5²)=12.",
+        "kk": "Радиус пен жанама перпендикуляр. L=√(13²−5²)=12.",
+        "en": "Radius and tangent form a right angle: L=√(13²−5²)=12."
       },
       "stem_en": "Circle radius5. External point is13 from center. Tangent length from point to circle?",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "Circle radius5. External point is13 from center. Tangent length from point to circle?",
+        "ru": "Радиус окружности 5. Внешняя точка удалена от центра на 13. Найдите длину отрезка касательной от точки до касания.",
+        "kk": "Шеңбер радиусы 5. Сыртқы нүкте центрден 13 қашықтықта. Нүктеден жанасуға дейінгі жанама кесіндісін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-07",
@@ -886,7 +1102,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "radian requirement."
+        "ru": "θ в радианах. Для градусов сначала умножаем угол на π/180.",
+        "kk": "θ радианмен. Градус үшін алдымен бұрышты π/180-ге көбейтеміз.",
+        "en": "θ must be in radians; convert degrees using π/180 first."
       },
       "stem_en": "In s=rθ, θ must be:",
       "options_en": [
@@ -896,7 +1114,35 @@
         "slope"
       ],
       "key": "B",
-      "answer_en": "radians"
+      "answer_en": "radians",
+      "stem": {
+        "en": "In s=rθ, θ must be:",
+        "ru": "В формуле s=rθ в каких единицах измеряется θ?",
+        "kk": "s=rθ формуласында θ қай бірлікпен өлшенеді?"
+      },
+      "options_localized": [
+        {
+          "en": "degrees only",
+          "ru": "Только градусы",
+          "kk": "Тек градус"
+        },
+        {
+          "en": "radians",
+          "ru": "Радианы",
+          "kk": "Радиан"
+        },
+        {
+          "en": "percent",
+          "ru": "Проценты",
+          "kk": "Пайыз"
+        },
+        {
+          "en": "slope",
+          "ru": "Угловой коэффициент",
+          "kk": "Бұрыштық коэффициент"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-08",
@@ -908,7 +1154,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "(cos,sin)."
+        "ru": "x=cos(π/4)=√2/2.",
+        "kk": "x=cos(π/4)=√2/2.",
+        "en": "x=cos(π/4)=√2/2."
       },
       "stem_en": "Unit circle at θ=π/4 has x-coordinate:",
       "options_en": [
@@ -918,7 +1166,35 @@
         "1"
       ],
       "key": "B",
-      "answer_en": "√2/2"
+      "answer_en": "√2/2",
+      "stem": {
+        "en": "Unit circle at θ=π/4 has x-coordinate:",
+        "ru": "Найдите абсциссу точки единичной окружности при θ=π/4.",
+        "kk": "θ=π/4 кезінде бірлік шеңбер нүктесінің абсциссасын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "1/2",
+          "ru": "1/2",
+          "kk": "1/2"
+        },
+        {
+          "en": "√2/2",
+          "ru": "√2/2",
+          "kk": "√2/2"
+        },
+        {
+          "en": "√3/2",
+          "ru": "√3/2",
+          "kk": "√3/2"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-09",
@@ -930,7 +1206,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "standard form."
+        "ru": "(x−(−2))²+(y−3)²=4²=16.",
+        "kk": "(x−(−2))²+(y−3)²=4²=16.",
+        "en": "(x+2)²+(y−3)²=16."
       },
       "stem_en": "Circle center(-2,3), radius4. Which equation?",
       "options_en": [
@@ -940,7 +1218,35 @@
         "x²+y²=16"
       ],
       "key": "A",
-      "answer_en": "(x+2)²+(y-3)²=16"
+      "answer_en": "(x+2)²+(y-3)²=16",
+      "stem": {
+        "en": "Circle center(-2,3), radius4. Which equation?",
+        "ru": "Центр окружности (−2,3), радиус 4. Каково уравнение?",
+        "kk": "Шеңбер центрі (−2,3), радиусы 4. Теңдеуі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "(x+2)²+(y-3)²=16",
+          "ru": "(x+2)²+(y-3)²=16",
+          "kk": "(x+2)²+(y-3)²=16"
+        },
+        {
+          "en": "(x-2)²+(y+3)²=16",
+          "ru": "(x-2)²+(y+3)²=16",
+          "kk": "(x-2)²+(y+3)²=16"
+        },
+        {
+          "en": "(x+2)²+(y-3)²=4",
+          "ru": "(x+2)²+(y-3)²=4",
+          "kk": "(x+2)²+(y-3)²=4"
+        },
+        {
+          "en": "x²+y²=16",
+          "ru": "x²+y²=16",
+          "kk": "x²+y²=16"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-circles-2-10",
@@ -952,10 +1258,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "complete square center(-2,3)."
+        "ru": "(x+2)²+(y−3)²=25. Центр (−2,3); сумма 1.",
+        "kk": "(x+2)²+(y−3)²=25. Центр (−2,3); қосынды 1.",
+        "en": "Complete squares to get center (−2,3); sum 1."
       },
       "stem_en": "x²+y²+4x-6y-12=0 has center (h,k). Find h+k.",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "x²+y²+4x-6y-12=0 has center (h,k). Find h+k.",
+        "ru": "Центр x²+y²+4x−6y−12=0 равен (h,k). Найдите h+k.",
+        "kk": "x²+y²+4x−6y−12=0 шеңберінің центрі (h,k). h+k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-01",
@@ -967,10 +1281,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sum180."
+        "ru": "x=180−65=115.",
+        "kk": "x=180−65=115.",
+        "en": "x=180−65=115."
       },
       "stem_en": "Supplementary angles are65° and x°. Find x.",
-      "answer": "115"
+      "answer": "115",
+      "stem": {
+        "en": "Supplementary angles are65° and x°. Find x.",
+        "ru": "Сумма углов 65° и x° равна 180°. Найдите x.",
+        "kk": "65° және x° бұрыштарының қосындысы 180°. x табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-02",
@@ -982,10 +1304,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "vertical angles equal."
+        "ru": "Вертикальные углы равны: 112°.",
+        "kk": "Вертикаль бұрыштар тең: 112°.",
+        "en": "Vertical angles are equal: 112°."
       },
       "stem_en": "One vertical angle is112°. Find opposite vertical angle.",
-      "answer": "112"
+      "answer": "112",
+      "stem": {
+        "en": "One vertical angle is112°. Find opposite vertical angle.",
+        "ru": "Один из вертикальных углов 112°. Найдите противоположный вертикальный угол.",
+        "kk": "Вертикаль бұрыштардың біреуі 112°. Оған қарсы вертикаль бұрышты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-03",
@@ -997,10 +1327,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "triangle sum180."
+        "ru": "180−45−55=80.",
+        "kk": "180−45−55=80.",
+        "en": "180−45−55=80."
       },
       "stem_en": "Triangle angles45°,55°,x°. Find x.",
-      "answer": "80"
+      "answer": "80",
+      "stem": {
+        "en": "Triangle angles45°,55°,x°. Find x.",
+        "ru": "Углы треугольника 45°,55°,x°. Найдите x.",
+        "kk": "Үшбұрыш бұрыштары 45°,55°,x°. x табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-04",
@@ -1012,10 +1350,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "exterior equals sum remote interior."
+        "ru": "Внешний угол равен их сумме: 40+65=105°.",
+        "kk": "Сыртқы бұрыш олардың қосындысына тең: 40+65=105°.",
+        "en": "Exterior angle equals the sum of remote interior angles: 105°."
       },
       "stem_en": "A triangle exterior angle has remote interior angles40° and65°. Find exterior angle.",
-      "answer": "105"
+      "answer": "105",
+      "stem": {
+        "en": "A triangle exterior angle has remote interior angles40° and65°. Find exterior angle.",
+        "ru": "Два внутренних угла треугольника, несмежных с внешним, равны 40° и 65°. Найдите внешний угол.",
+        "kk": "Үшбұрыштың сыртқы бұрышымен сыбайлас емес ішкі бұрыштары 40° және 65°. Сыртқы бұрышты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-05",
@@ -1027,7 +1373,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "parallel+transversal pattern."
+        "ru": "Соответственные углы равны.",
+        "kk": "Сәйкес бұрыштар тең.",
+        "en": "Corresponding angles are equal."
       },
       "stem_en": "With parallel lines, corresponding angles are:",
       "options_en": [
@@ -1037,7 +1385,35 @@
         "unrelated"
       ],
       "key": "A",
-      "answer_en": "equal"
+      "answer_en": "equal",
+      "stem": {
+        "en": "With parallel lines, corresponding angles are:",
+        "ru": "Как соотносятся соответственные углы при параллельных прямых и секущей?",
+        "kk": "Параллель түзулер мен қиюшыдағы сәйкес бұрыштар қалай байланысады?"
+      },
+      "options_localized": [
+        {
+          "en": "equal",
+          "ru": "Равны",
+          "kk": "Тең"
+        },
+        {
+          "en": "always90",
+          "ru": "Всегда 90°",
+          "kk": "Әрқашан 90°"
+        },
+        {
+          "en": "supplementary only",
+          "ru": "Только в сумме 180°",
+          "kk": "Тек қосындысы 180°"
+        },
+        {
+          "en": "unrelated",
+          "ru": "Нет связи",
+          "kk": "Байланыс жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-06",
@@ -1049,10 +1425,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "scale factor3."
+        "ru": "Масштаб 9/3=3; 5·3=15.",
+        "kk": "Масштаб 9/3=3; 5·3=15.",
+        "en": "Scale factor 9/3=3; 5·3=15."
       },
       "stem_en": "Similar triangles: corresponding sides3 and9. Smaller other side5. Find larger corresponding side.",
-      "answer": "15"
+      "answer": "15",
+      "stem": {
+        "en": "Similar triangles: corresponding sides3 and9. Smaller other side5. Find larger corresponding side.",
+        "ru": "У подобных треугольников соответственные стороны 3 и 9. Другая сторона меньшего 5. Найдите соответствующую сторону большего.",
+        "kk": "Ұқсас үшбұрыштардың сәйкес қабырғалары 3 және 9. Кішісінің басқа қабырғасы 5. Үлкенінің сәйкес қабырғасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-07",
@@ -1064,7 +1448,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "same shape means equal angles."
+        "ru": "Нет, подобие сохраняет углы; длины масштабируются.",
+        "kk": "Жоқ, ұқсастық бұрыштарды сақтайды; ұзындықтар масштабталады.",
+        "en": "No. Similarity preserves angles and scales lengths."
       },
       "stem_en": "Similarity changes corresponding angles?",
       "options_en": [
@@ -1072,7 +1458,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Similarity changes corresponding angles?",
+        "ru": "Изменяются ли соответственные углы при подобии?",
+        "kk": "Ұқсастық кезінде сәйкес бұрыштар өзгере ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-08",
@@ -1084,7 +1488,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "included-angle cue."
+        "ru": "SAS — две стороны и угол между ними (первый признак равенства).",
+        "kk": "SAS — екі қабырға және олардың арасындағы бұрыш (теңдіктің бірінші белгісі).",
+        "en": "SAS: two sides and their included angle establish congruence."
       },
       "stem_en": "Two sides and included angle equal proves:",
       "options_en": [
@@ -1094,7 +1500,35 @@
         "none"
       ],
       "key": "B",
-      "answer_en": "SAS"
+      "answer_en": "SAS",
+      "stem": {
+        "en": "Two sides and included angle equal proves:",
+        "ru": "Равны две соответственные стороны и угол между ними. Какой признак равенства треугольников?",
+        "kk": "Екі сәйкес қабырға және олардың арасындағы бұрыш тең. Үшбұрыштар теңдігінің қай белгісі?"
+      },
+      "options_localized": [
+        {
+          "en": "SSS",
+          "ru": "SSS — три стороны",
+          "kk": "SSS — үш қабырға"
+        },
+        {
+          "en": "SAS",
+          "ru": "SAS — две стороны и угол между ними",
+          "kk": "SAS — екі қабырға және аралық бұрыш"
+        },
+        {
+          "en": "AAA congruence",
+          "ru": "AAA — равенство по трём углам",
+          "kk": "AAA — үш бұрыш бойынша теңдік"
+        },
+        {
+          "en": "none",
+          "ru": "Ни один",
+          "kk": "Ешқайсысы"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-09",
@@ -1106,7 +1540,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "diagram ≠ proof."
+        "ru": "Нет. Используем только данные условия, отметки или доказанные свойства.",
+        "kk": "Жоқ. Тек шарт деректерін, белгілерді немесе дәлелденген қасиеттерді қолданамыз.",
+        "en": "No. Use stated facts, markings, or proved properties."
       },
       "stem_en": "SAT diagram looks isosceles but has no marks saying so. May you assume equal sides?",
       "options_en": [
@@ -1114,7 +1550,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "SAT diagram looks isosceles but has no marks saying so. May you assume equal sides?",
+        "ru": "На рисунке SAT треугольник кажется равнобедренным, но равенство сторон не отмечено. Можно ли его предполагать?",
+        "kk": "SAT сызбасындағы үшбұрыш теңбүйірлі көрінеді, бірақ қабырғалар теңдігі белгіленбеген. Оны болжауға бола ма?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-1-10",
@@ -1126,10 +1580,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "9x=180, x20, largest4x."
+        "ru": "9x=180 ⇒ x=20; 4x=80°.",
+        "kk": "9x=180 ⇒ x=20; 4x=80°.",
+        "en": "9x=180 gives x=20; largest angle 80°."
       },
       "stem_en": "Triangle angles are 2x,3x,4x. Find largest angle.",
-      "answer": "80"
+      "answer": "80",
+      "stem": {
+        "en": "Triangle angles are 2x,3x,4x. Find largest angle.",
+        "ru": "Углы треугольника 2x,3x,4x. Найдите наибольший.",
+        "kk": "Үшбұрыш бұрыштары 2x,3x,4x. Ең үлкенін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-01",
@@ -1141,10 +1603,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "alternate interior equal."
+        "ru": "Накрест лежащие углы равны: 68°.",
+        "kk": "Айқыш бұрыштар тең: 68°.",
+        "en": "Alternate interior angles are equal: 68°."
       },
       "stem_en": "Alternate interior angle is68° on parallel lines. Find its equal partner.",
-      "answer": "68"
+      "answer": "68",
+      "stem": {
+        "en": "Alternate interior angle is68° on parallel lines. Find its equal partner.",
+        "ru": "Один накрест лежащий внутренний угол при параллельных прямых равен 68°. Найдите другой.",
+        "kk": "Параллель түзулердегі ішкі айқыш бұрыштың біреуі 68°. Екіншісін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-02",
@@ -1156,10 +1626,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "remaining140 split equally."
+        "ru": "(180−40)/2=70°.",
+        "kk": "(180−40)/2=70°.",
+        "en": "(180−40)/2=70°."
       },
       "stem_en": "Isosceles triangle vertex angle40°. Find each base angle.",
-      "answer": "70"
+      "answer": "70",
+      "stem": {
+        "en": "Isosceles triangle vertex angle40°. Find each base angle.",
+        "ru": "Угол при вершине равнобедренного треугольника 40°. Найдите каждый угол при основании.",
+        "kk": "Теңбүйірлі үшбұрыштың төбе бұрышы 40°. Табандағы әр бұрышты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-03",
@@ -1171,10 +1649,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "remote interior sum130."
+        "ru": "130−50=80°.",
+        "kk": "130−50=80°.",
+        "en": "130−50=80°."
       },
       "stem_en": "Exterior angle130°, one remote interior50°. Find other remote interior angle.",
-      "answer": "80"
+      "answer": "80",
+      "stem": {
+        "en": "Exterior angle130°, one remote interior50°. Find other remote interior angle.",
+        "ru": "Внешний угол 130°, один несмежный внутренний 50°. Найдите другой.",
+        "kk": "Сыртқы бұрыш 130°, сыбайлас емес ішкі бұрыштың бірі 50°. Екіншісін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-04",
@@ -1186,10 +1672,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "perimeter scales linearly."
+        "ru": "Периметр масштабируется линейно: 24·2,5=60.",
+        "kk": "Периметр сызықтық өзгереді: 24·2,5=60.",
+        "en": "Perimeter scales linearly: 24·2.5=60."
       },
       "stem_en": "Similar triangles have side scale factor2.5. Smaller perimeter24. Find larger perimeter.",
-      "answer": "60"
+      "answer": "60",
+      "stem": {
+        "en": "Similar triangles have side scale factor2.5. Smaller perimeter24. Find larger perimeter.",
+        "ru": "Коэффициент подобия треугольников 2,5. Периметр меньшего 24. Найдите периметр большего.",
+        "kk": "Үшбұрыштардың ұқсастық коэффициенті 2,5. Кішісінің периметрі 24. Үлкенінің периметрін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-05",
@@ -1201,7 +1695,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "SSS."
+        "ru": "SSS — равенство по трём сторонам.",
+        "kk": "SSS — үш қабырға бойынша теңдік.",
+        "en": "SSS establishes congruence by three sides."
       },
       "stem_en": "Three corresponding sides equal proves:",
       "options_en": [
@@ -1211,7 +1707,35 @@
         "similarity only"
       ],
       "key": "A",
-      "answer_en": "SSS"
+      "answer_en": "SSS",
+      "stem": {
+        "en": "Three corresponding sides equal proves:",
+        "ru": "Три соответственные стороны равны. Какой признак равенства?",
+        "kk": "Үш сәйкес қабырға тең. Теңдіктің қай белгісі?"
+      },
+      "options_localized": [
+        {
+          "en": "SSS",
+          "ru": "SSS — три стороны",
+          "kk": "SSS — үш қабырға"
+        },
+        {
+          "en": "SAS",
+          "ru": "SAS — две стороны и угол между ними",
+          "kk": "SAS — екі қабырға және аралық бұрыш"
+        },
+        {
+          "en": "AAA",
+          "ru": "AAA — три угла",
+          "kk": "AAA — үш бұрыш"
+        },
+        {
+          "en": "similarity only",
+          "ru": "Только подобие",
+          "kk": "Тек ұқсастық"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-06",
@@ -1223,7 +1747,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "AAA preserves shape, not size."
+        "ru": "Подобие, но не обязательно равенство размеров.",
+        "kk": "Ұқсастықты, бірақ өлшемдердің теңдігін міндетті түрде емес.",
+        "en": "Similarity, not necessarily congruence."
       },
       "stem_en": "AAA proves:",
       "options_en": [
@@ -1233,7 +1759,35 @@
         "equal side lengths"
       ],
       "key": "B",
-      "answer_en": "similarity"
+      "answer_en": "similarity",
+      "stem": {
+        "en": "AAA proves:",
+        "ru": "Что доказывает равенство трёх соответственных углов AAA?",
+        "kk": "AAA үш сәйкес бұрыштың теңдігі нені дәлелдейді?"
+      },
+      "options_localized": [
+        {
+          "en": "congruence",
+          "ru": "Равенство треугольников",
+          "kk": "Үшбұрыштар теңдігі"
+        },
+        {
+          "en": "similarity",
+          "ru": "Подобие",
+          "kk": "Ұқсастық"
+        },
+        {
+          "en": "perpendicularity",
+          "ru": "Перпендикулярность",
+          "kk": "Перпендикулярлық"
+        },
+        {
+          "en": "equal side lengths",
+          "ru": "Равенство длин сторон",
+          "kk": "Қабырғалар ұзындығының теңдігі"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-07",
@@ -1245,10 +1799,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "supplementary."
+        "ru": "Их сумма 180°; 180−117=63°.",
+        "kk": "Қосындысы 180°; 180−117=63°.",
+        "en": "Their sum is 180°; the other is 63°."
       },
       "stem_en": "Same-side interior angles on parallel lines: one is117°. Find the other.",
-      "answer": "63"
+      "answer": "63",
+      "stem": {
+        "en": "Same-side interior angles on parallel lines: one is117°. Find the other.",
+        "ru": "Односторонние внутренние углы при параллельных прямых: один 117°. Найдите второй.",
+        "kk": "Параллель түзулердегі ішкі тұстас бұрыштардың біреуі 117°. Екіншісін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-08",
@@ -1260,10 +1822,22 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "scale factor14/4=3.5."
+        "ru": "Коэффициент 14/4=3,5. Искомая сторона 6·3,5=21.",
+        "kk": "Коэффициент 14/4=3,5. Ізделетін қабырға 6·3,5=21.",
+        "en": "Scale factor 14/4=3.5; required side 6·3.5=21."
       },
-      "stem_en": "Similar triangles have small sides4,6,10 and larger side corresponding to4 equal14. Find larger side corresponding to6.",
-      "answer": "21"
+      "stem_en": "Similar triangles have small sides 4,6,8 and the larger side corresponding to 4 equals 14. Find the larger side corresponding to 6.",
+      "answer": "21",
+      "source_correction": {
+        "original_stem_en": "Similar triangles have small sides4,6,10 and larger side corresponding to4 equal14. Find larger side corresponding to6.",
+        "reason": "4+6=10 is degenerate; replace third side by 8; target answer unchanged"
+      },
+      "stem": {
+        "en": "Similar triangles have small sides 4,6,8 and the larger side corresponding to 4 equals 14. Find the larger side corresponding to 6.",
+        "ru": "У меньшего из подобных треугольников стороны 4,6,8. Сторона большего, соответствующая 4, равна 14. Найдите сторону, соответствующую 6.",
+        "kk": "Ұқсас үшбұрыштардың кішісінің қабырғалары 4,6,8. 4-ке сәйкес үлкен қабырға 14. 6-ға сәйкес қабырғаны табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-09",
@@ -1275,9 +1849,11 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "parallel slope pattern."
+        "ru": "Коэффициенты равны. Вертикальные прямые тоже могут быть параллельны, но их наклон не определён.",
+        "kk": "Коэффициенттері тең. Вертикаль түзулер де параллель болуы мүмкін, бірақ бұрыштық коэффициенттері анықталмаған.",
+        "en": "Nonvertical parallel lines have equal slopes. Vertical lines have undefined slopes."
       },
-      "stem_en": "Parallel lines in coordinate plane have:",
+      "stem_en": "Nonvertical parallel lines in the coordinate plane have:",
       "options_en": [
         "equal slopes",
         "negative reciprocal slopes",
@@ -1285,7 +1861,39 @@
         "slopes product -1"
       ],
       "key": "A",
-      "answer_en": "equal slopes"
+      "answer_en": "equal slopes",
+      "source_correction": {
+        "original_stem_en": "Parallel lines in coordinate plane have:",
+        "reason": "Restrict to nonvertical lines because vertical slopes are undefined"
+      },
+      "stem": {
+        "en": "Nonvertical parallel lines in the coordinate plane have:",
+        "ru": "Как соотносятся угловые коэффициенты двух невертикальных параллельных прямых?",
+        "kk": "Екі вертикаль емес параллель түзудің бұрыштық коэффициенттері қалай байланысады?"
+      },
+      "options_localized": [
+        {
+          "en": "equal slopes",
+          "ru": "Равные угловые коэффициенты",
+          "kk": "Тең бұрыштық коэффициенттер"
+        },
+        {
+          "en": "negative reciprocal slopes",
+          "ru": "Отрицательные обратные коэффициенты",
+          "kk": "Теріс кері коэффициенттер"
+        },
+        {
+          "en": "equal intercepts always",
+          "ru": "Всегда равные свободные члены",
+          "kk": "Әрқашан тең бос мүшелер"
+        },
+        {
+          "en": "slopes product -1",
+          "ru": "Произведение коэффициентов −1",
+          "kk": "Коэффициенттер көбейтіндісі −1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-lines_angles_triangles-2-10",
@@ -1297,10 +1905,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "length factor sqrt25=5."
+        "ru": "Линейный масштаб √25=5; 7·5=35.",
+        "kk": "Сызықтық масштаб √25=5; 7·5=35.",
+        "en": "Linear scale √25=5; 7·5=35."
       },
       "stem_en": "Similar triangles have area ratio25:1. A corresponding small side is7. Find large corresponding side.",
-      "answer": "35"
+      "answer": "35",
+      "stem": {
+        "en": "Similar triangles have area ratio25:1. A corresponding small side is7. Find large corresponding side.",
+        "ru": "Отношение площадей подобных треугольников 25:1. Соответствующая меньшая сторона 7. Найдите большую.",
+        "kk": "Ұқсас үшбұрыштар аудандарының қатынасы 25:1. Сәйкес кіші қабырға 7. Үлкенін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-GEO-right_triangles_trigonometry-1-01",
