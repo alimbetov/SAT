@@ -1,0 +1,150 @@
+{
+  "version": "reserve-r1",
+  "status": "author_candidate",
+  "questions": [
+    {
+      "id": "RES-R1-M01",
+      "subject": "math",
+      "skill": "fractions",
+      "stem": {
+        "ru": "Вычисли 7/15 + 2/9.",
+        "kk": "7/15 + 2/9 мәнін есепте.",
+        "en": "Calculate 7/15 + 2/9."
+      },
+      "answer": "31/45",
+      "solution": "21/45 + 10/45 = 31/45"
+    },
+    {
+      "id": "RES-R1-M02",
+      "subject": "math",
+      "skill": "equations",
+      "stem": {
+        "ru": "Реши 7(x−2)=3x+18.",
+        "kk": "7(x−2)=3x+18 теңдеуін шеш.",
+        "en": "Solve 7(x−2)=3x+18."
+      },
+      "answer": "8",
+      "solution": "7x−14=3x+18; 4x=32; x=8"
+    },
+    {
+      "id": "RES-R1-M03",
+      "subject": "math",
+      "skill": "percent",
+      "stem": {
+        "ru": "Цена 240 увеличилась на 15%, затем уменьшилась на 10%. Найди итоговую цену.",
+        "kk": "240 бағасы 15%-ға өсіп, кейін 10%-ға төмендеді. Соңғы бағаны тап.",
+        "en": "A price of 240 rises by 15%, then falls by 10%. Find the final price."
+      },
+      "answer": "248.4",
+      "solution": "240 × 1.15 × 0.9 = 248.4"
+    },
+    {
+      "id": "RES-R1-M04",
+      "subject": "math",
+      "skill": "coordinates",
+      "stem": {
+        "ru": "Найди угловой коэффициент прямой через (−3, 8) и (5, −4).",
+        "kk": "(−3, 8) және (5, −4) нүктелері арқылы өтетін түзудің көлбеулік коэффициентін тап.",
+        "en": "Find the slope of the line through (−3, 8) and (5, −4)."
+      },
+      "answer": "-3/2",
+      "solution": "(−4−8)/(5−(−3))=−12/8=−3/2"
+    },
+    {
+      "id": "RES-R1-M05",
+      "subject": "math",
+      "skill": "geometry",
+      "stem": {
+        "ru": "Прямоугольник имеет периметр 54, длина на 5 больше ширины. Найди площадь.",
+        "kk": "Тіктөртбұрыштың периметрі 54, ұзындығы енінен 5-ке артық. Ауданын тап.",
+        "en": "A rectangle has perimeter 54 and length 5 more than its width. Find its area."
+      },
+      "answer": "176",
+      "solution": "w+(w+5)=27; w=11; l=16; A=176"
+    },
+    {
+      "id": "RES-R1-M06",
+      "subject": "math",
+      "skill": "statistics",
+      "stem": {
+        "ru": "Среднее пяти чисел равно 18. После добавления числа 30 найди новое среднее.",
+        "kk": "Бес санның орташа мәні 18. 30 санын қосқаннан кейін жаңа орташа мәнді тап.",
+        "en": "Five numbers average 18. After adding 30, find the new mean."
+      },
+      "answer": "20",
+      "solution": "(5×18+30)/6=20"
+    },
+    {
+      "id": "RES-R1-C01",
+      "subject": "cs",
+      "skill": "binary",
+      "stem": {
+        "ru": "Переведи двоичное число 11010101 в десятичное.",
+        "kk": "11010101 екілік санын ондық жүйеге ауыстыр.",
+        "en": "Convert binary 11010101 to decimal."
+      },
+      "answer": "213",
+      "solution": "128+64+16+4+1=213"
+    },
+    {
+      "id": "RES-R1-C02",
+      "subject": "cs",
+      "skill": "loop_accumulator",
+      "stem": {
+        "ru": "Чему равно s после Python-кода? s=1; затем для i=2,3,4 выполняется s=s*i+1.",
+        "kk": "Python кодынан кейін s неге тең? s=1; i=2,3,4 үшін s=s*i+1 орындалады.",
+        "en": "What is s after Python code initializes s=1 and runs s=s*i+1 for i=2,3,4?"
+      },
+      "answer": "41",
+      "solution": "1×2+1=3; 3×3+1=10; 10×4+1=41"
+    },
+    {
+      "id": "RES-R1-C03",
+      "subject": "cs",
+      "skill": "stack_lifo",
+      "stem": {
+        "ru": "Пустой стек: push(9), push(4), pop(), push(7), push(2), pop(). Какое число на вершине?",
+        "kk": "Бос стек: push(9), push(4), pop(), push(7), push(2), pop(). Төбесінде қандай сан?",
+        "en": "Empty stack: push(9), push(4), pop(), push(7), push(2), pop(). What is the top value?"
+      },
+      "answer": "7",
+      "solution": "[9] → [9,4] → [9] → [9,7] → [9,7,2] → [9,7]"
+    },
+    {
+      "id": "RES-R1-C04",
+      "subject": "cs",
+      "skill": "sql_aggregation",
+      "stem": {
+        "ru": "Таблица T содержит значения v: 6, NULL, 11, 6, NULL. Что вернёт SELECT COUNT(v) FROM T?",
+        "kk": "T кестесіндегі v мәндері: 6, NULL, 11, 6, NULL. SELECT COUNT(v) FROM T не қайтарады?",
+        "en": "Table T has v values 6, NULL, 11, 6, NULL. What does SELECT COUNT(v) FROM T return?"
+      },
+      "answer": "3",
+      "solution": "COUNT(v) = COUNT(6,11,6) = 3"
+    },
+    {
+      "id": "RES-R1-C05",
+      "subject": "cs",
+      "skill": "binary_search_steps",
+      "stem": {
+        "ru": "В отсортированном массиве из 15 элементов сколько максимум сравнений с серединой нужно стандартному двоичному поиску?",
+        "kk": "15 элементі бар сұрыпталған массивте стандартты екілік іздеу ортасымен ең көбі неше салыстыру жасайды?",
+        "en": "For a sorted array of 15 elements, what is the maximum number of midpoint comparisons in standard binary search?"
+      },
+      "answer": "4",
+      "solution": "15 → 7 → 3 → 1; 4"
+    },
+    {
+      "id": "RES-R1-C06",
+      "subject": "cs",
+      "skill": "python_list_alias",
+      "stem": {
+        "ru": "Python: a=[8,3]; b=a; b.append(5); a[0]=2. Чему равно sum(b)?",
+        "kk": "Python: a=[8,3]; b=a; b.append(5); a[0]=2. sum(b) неге тең?",
+        "en": "Python: a=[8,3]; b=a; b.append(5); a[0]=2. What is sum(b)?"
+      },
+      "answer": "10",
+      "solution": "a=b=[2,3,5]; 2+3+5=10"
+    }
+  ]
+}

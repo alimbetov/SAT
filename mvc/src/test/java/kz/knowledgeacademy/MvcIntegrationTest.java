@@ -129,6 +129,22 @@ class MvcIntegrationTest {
         assertTrue(get(b,"/?lang=en").body().contains("id=\"xpValue\">0 XP"));
         assertTrue(get(a,"/review?lang=en").body().contains("id=\"dueCount\">0"));
     }
+    @Test void reserveExposureReplayAndOwnerIsolation() throws Exception {
+        var a=browser();var b=browser();
+        String home=get(a,"/assessment?lang=en").body();
+        String start="subject=math&csrf="+field(home,"csrf");
+        String issued=path(redirect(post(a,"/assessment/start?lang=en",start)));
+        assertEquals(issued,path(redirect(post(a,"/assessment/start?lang=en",start))));
+        assertEquals(404,get(b,issued).statusCode());
+        var page=get(a,issued);assertEquals(200,page.statusCode());assertFalse(page.body().contains("31/45"));
+        String answer="answer=31%2F45&csrf="+field(page.body(),"csrf");
+        redirect(post(a,issued,answer));redirect(post(a,issued,answer));
+        assertEquals(409,post(a,issued,answer.replace("31%2F45","0")).statusCode());
+        assertTrue(get(a,issued).body().contains("id=\"reserveResult\""));
+        assertNotEquals(issued,path(redirect(post(a,"/assessment/start?lang=en",start))));
+        assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
+        assertEquals(404,get(a,"/reserve/reserve-r1.json").statusCode());
+    }
     @Test void concurrentSubmissionsOnlyOneFirstAttempt() throws Exception {
         var c=browser();String route="/learn/fm/1?lang=en";
         String one=form(get(c,route).body(),"7/8"),two=form(get(c,route).body(),"7/8");
