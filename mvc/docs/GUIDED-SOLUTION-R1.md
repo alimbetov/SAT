@@ -42,3 +42,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R4.2C Linear functions
 20 further hint sequences (algebra 60/100), H2 retains previous author hint. No changes to main questions or transfer keys. Independent editorial review pending.
+
+## R4.2D–E inequalities and systems
+40 additional task-specific H1/H3 sequences; retained earlier H2 author hint. Algebra 100/100 structural coverage. Existing question and transfer keys unchanged. Independent leakage and editorial qualification pending.

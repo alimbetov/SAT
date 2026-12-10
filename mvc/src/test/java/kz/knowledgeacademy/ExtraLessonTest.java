@@ -396,6 +396,13 @@ class ExtraLessonTest {
             for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("da",n,lang,depth).orElseThrow().isBlank(),"da/"+n);
         }
     }
+    @Test void algebraInequalitiesAndSystemsProgressiveHints(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"ru","kk","en"})for(int n=61;n<=100;n++){
+            assertTrue(bank.extra("da",n,lang).isPresent());
+            for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("da",n,lang,depth).orElseThrow().isBlank(),"da/"+n);
+        }
+    }
     @Test void transferUsesSeparateAnswer(){
         var bank=new QuestionBank(new ObjectMapper());
         assertTrue(bank.checkTransfer("fm",1,"en","5/6").orElseThrow().correct());
