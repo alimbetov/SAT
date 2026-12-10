@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "status": "AUTHOR_PREFLIGHT_ONLY",
+  "source_commit": "0d0bdc1e4fda820b3d390211b3be23fc2d768960",
+  "source_blob_sha": "37a7d75d46928e35aae72376a40e6ff0677aaf65",
+  "summary": {
+    "items": 120,
+    "structural_pass": 120,
+    "exact_prompt_passage_duplicates": 0,
+    "exact_transfer_prompt_duplicates": 0,
+    "key_counts": {
+      "C": 30,
+      "A": 30,
+      "B": 30,
+      "D": 30
+    },
+    "author_sample_key_checks": 10,
+    "independent_qualified": 0
+  },
+  "sample": [
+    {
+      "id": "R13-RW-001",
+      "key": "C",
+      "author_key_check": "CONSISTENT",
+      "reason": "Garden use across subjects supported; alternatives unrelated/unsupported.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-002",
+      "key": "A",
+      "author_key_check": "CONSISTENT",
+      "reason": "Unfinished works reveal artistic decisions; alternatives unsupported.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-003",
+      "key": "A",
+      "author_key_check": "CONSISTENT",
+      "reason": "Moderate shade for tested plants; caveat retained; alternatives overgeneralize.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-004",
+      "key": "C",
+      "author_key_check": "CONSISTENT",
+      "reason": "Oral history adds social context; alternatives unsupported.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-005",
+      "key": "A",
+      "author_key_check": "CONSISTENT",
+      "reason": "Flexible furniture enables different activities; alternatives unsupported.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-006",
+      "key": "B",
+      "author_key_check": "CONSISTENT",
+      "reason": "Quotation explicitly prioritizes repair over purchase; other choices irrelevant.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-007",
+      "key": "A",
+      "author_key_check": "CONSISTENT",
+      "reason": "Quotation directly contrasts public confidence and private doubt.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-008",
+      "key": "C",
+      "author_key_check": "CONSISTENT",
+      "reason": "Previously quiet students speak more after intervention; alternatives irrelevant.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-009",
+      "key": "C",
+      "author_key_check": "CONSISTENT",
+      "reason": "Quotation explicitly describes tangible objects expressing abstract concepts.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    },
+    {
+      "id": "R13-RW-010",
+      "key": "B",
+      "author_key_check": "CONSISTENT",
+      "reason": "Absolute changes A=30, B=45, C=20; B greatest.",
+      "difficulty_candidate": "EASY",
+      "difficulty_status": "UNVALIDATED_AUTHOR_ESTIMATE",
+      "independent_decision": "PENDING"
+    }
+  ],
+  "limitations": [
+    "Exact string comparisons do not exclude paraphrase or semantic family overlap.",
+    "Sample key review not a full 7-criterion review; no translation/distractor quality certification.",
+    "Difficulty labels are author estimates; do not modify bank or treat as calibrated.",
+    "Remaining 110 key checks and all independent decisions pending."
+  ]
+}
