@@ -2823,6 +2823,82 @@
         "ru": "При возведении степени в степень показатели перемножаются, при делении вычитаются.",
         "kk": "Дәрежені дәрежеге шығарғанда көрсеткіштер көбейтіледі, бөлгенде азайтылады.",
         "en": "Multiply exponents under a power and subtract them in a quotient."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Power of a product distributes over factors; division subtracts like-base exponents.",
+          "ru": "Степень произведения распределяется по множителям; при делении показатели одинаковых оснований вычитаются.",
+          "kk": "Көбейтіндінің дәрежесі көбейткіштерге таралады; бөлгенде бірдей негіз көрсеткіштері азаяды."
+        },
+        "hint": {
+          "en": "Square every factor of the numerator.",
+          "ru": "Возведи в квадрат каждый множитель числителя.",
+          "kk": "Алымның әр көбейткішін квадратта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Square every factor of the numerator.",
+            "ru": "Возведи в квадрат каждый множитель числителя.",
+            "kk": "Алымның әр көбейткішін квадратта."
+          },
+          {
+            "en": "Multiply the exponents by two.",
+            "ru": "Умножь показатели на два.",
+            "kk": "Көрсеткіштерді екіге көбейт."
+          },
+          {
+            "en": "Subtract the denominator exponents and cancel constants.",
+            "ru": "Вычти показатели знаменателя и сократи числа.",
+            "kk": "Бөлім көрсеткіштерін азайтып, тұрақтыларды қысқарт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(2x³y²)²=4x⁶y⁴",
+            "ru": "(2x³y²)²=4x⁶y⁴",
+            "kk": "(2x³y²)²=4x⁶y⁴"
+          },
+          {
+            "en": "4x⁶y⁴/(4xy)=x^(6−1)y^(4−1)",
+            "ru": "4x⁶y⁴/(4xy)=x^(6−1)y^(4−1)",
+            "kk": "4x⁶y⁴/(4xy)=x^(6−1)y^(4−1)"
+          },
+          {
+            "en": "x⁵y³, xy≠0",
+            "ru": "x⁵y³, xy≠0",
+            "kk": "x⁵y³, xy≠0"
+          }
+        ],
+        "check": {
+          "en": "x=2,y=1: 256/8=32=2⁵",
+          "ru": "x=2,y=1: 256/8=32=2⁵",
+          "kk": "x=2,y=1: 256/8=32=2⁵"
+        },
+        "trap": {
+          "en": "Do not square only the variables or add exponents during division.",
+          "ru": "Не возводи в квадрат только переменные и не складывай показатели при делении.",
+          "kk": "Тек айнымалыларды квадраттама және бөлгенде көрсеткіштерді қоспа."
+        },
+        "alternative": {
+          "en": "Expand as two identical products before canceling.",
+          "ru": "Раскрой квадрат как два одинаковых произведения, затем сократи.",
+          "kk": "Квадратты екі бірдей көбейтінді ретінде ашып, қысқарт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Simplify (3x²y)²/(9xy), xy≠0. Enter the exponent of x.",
+            "ru": "Упрости (3x²y)²/(9xy), xy≠0. Введи показатель x.",
+            "kk": "(3x²y)²/(9xy), xy≠0 ықшамда. x көрсеткішін енгіз."
+          },
+          "answer": "3",
+          "solution": {
+            "en": "9x⁴y²/(9xy)=x³y",
+            "ru": "9x⁴y²/(9xy)=x³y",
+            "kk": "9x⁴y²/(9xy)=x³y"
+          }
+        }
       }
     },
     {
@@ -2843,6 +2919,82 @@
         "ru": "Множитель роста равен 1 плюс доля прироста.",
         "kk": "Өсу коэффициенті 1 мен өсім үлесінің қосындысына тең.",
         "en": "A growth factor equals 1 plus the growth rate."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An exponential multiplier greater than 1 represents growth of multiplier minus 1 per period.",
+          "ru": "Показательному множителю больше 1 соответствует рост на множитель минус 1 за период.",
+          "kk": "1-ден үлкен экспоненциал көбейткіш бір кезеңде көбейткіштен 1-ді азайтқан өсімді білдіреді."
+        },
+        "hint": {
+          "en": "Identify the base of the exponential term.",
+          "ru": "Определи основание степени.",
+          "kk": "Дәреже негізін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the base of the exponential term.",
+            "ru": "Определи основание степени.",
+            "kk": "Дәреже негізін анықта."
+          },
+          {
+            "en": "Separate the original 100% from the multiplier.",
+            "ru": "Отдели исходные 100% от множителя.",
+            "kk": "Көбейткіштен бастапқы 100%-ды ажырат."
+          },
+          {
+            "en": "Convert the remaining decimal to a percentage.",
+            "ru": "Переведи оставшуюся десятичную дробь в проценты.",
+            "kk": "Қалған ондық бөлшекті пайызға айналдыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "b=1.15",
+            "ru": "b=1.15",
+            "kk": "b=1.15"
+          },
+          {
+            "en": "r=b−1=0.15",
+            "ru": "r=b−1=0.15",
+            "kk": "r=b−1=0.15"
+          },
+          {
+            "en": "100r=15%",
+            "ru": "100r=15%",
+            "kk": "100r=15%"
+          }
+        ],
+        "check": {
+          "en": "200×1.15=230; (230−200)/200=0.15",
+          "ru": "200×1.15=230; (230−200)/200=0.15",
+          "kk": "200×1.15=230; (230−200)/200=0.15"
+        },
+        "trap": {
+          "en": "115% is the new relative amount, not the increase.",
+          "ru": "115% — новое относительное значение, а не прирост.",
+          "kk": "115% — өсім емес, жаңа салыстырмалы мән."
+        },
+        "alternative": {
+          "en": "Compare consecutive terms Q(t+1)/Q(t).",
+          "ru": "Сравни соседние значения Q(t+1)/Q(t).",
+          "kk": "Көршілес Q(t+1)/Q(t) мәндерін салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For 350×1.08^t, enter the growth percentage as a number.",
+            "ru": "Для 350×1.08^t введи процент роста числом.",
+            "kk": "350×1.08^t үшін өсу пайызын санмен енгіз."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "(1.08−1)×100=8",
+            "ru": "(1.08−1)×100=8",
+            "kk": "(1.08−1)×100=8"
+          }
+        }
       }
     },
     {
@@ -2863,6 +3015,82 @@
         "ru": "Разделите на 800, представьте 1/8 как (1/2)³ и приравняйте показатели.",
         "kk": "800-ге бөліп, 1/8-ді (1/2)³ түрінде жазыңыз да, көрсеткіштерді теңестіріңіз.",
         "en": "Divide by 800 and match exponents with the same base."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Translate exponential decay into a count of equal half-life periods.",
+          "ru": "Показательное уменьшение переводи в число одинаковых периодов полураспада.",
+          "kk": "Экспоненциал кемуді бірдей жартылай кему кезеңдерінің санына айналдыр."
+        },
+        "hint": {
+          "en": "Divide both sides by the initial quantity.",
+          "ru": "Раздели обе части на начальное значение.",
+          "kk": "Екі жағын бастапқы мәнге бөл."
+        },
+        "progressive_hints": [
+          {
+            "en": "Divide both sides by the initial quantity.",
+            "ru": "Раздели обе части на начальное значение.",
+            "kk": "Екі жағын бастапқы мәнге бөл."
+          },
+          {
+            "en": "Express the resulting fraction as a power of one half.",
+            "ru": "Запиши полученную дробь как степень одной второй.",
+            "kk": "Алынған бөлшекті бір екіншінің дәрежесі түрінде жаз."
+          },
+          {
+            "en": "Equate exponents and solve for t.",
+            "ru": "Приравняй показатели и найди t.",
+            "kk": "Көрсеткіштерді теңестіріп, t тап."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(1/2)^(t/3)=100/800=1/8",
+            "ru": "(1/2)^(t/3)=100/800=1/8",
+            "kk": "(1/2)^(t/3)=100/800=1/8"
+          },
+          {
+            "en": "1/8=(1/2)³",
+            "ru": "1/8=(1/2)³",
+            "kk": "1/8=(1/2)³"
+          },
+          {
+            "en": "t/3=3; t=9",
+            "ru": "t/3=3; t=9",
+            "kk": "t/3=3; t=9"
+          }
+        ],
+        "check": {
+          "en": "800→400→200→100 in 3 periods of 3",
+          "ru": "800→400→200→100 in 3 periods of 3",
+          "kk": "800→400→200→100 in 3 periods of 3"
+        },
+        "trap": {
+          "en": "Three halvings are not three time units here.",
+          "ru": "Три уменьшения вдвое здесь не равны трём единицам времени.",
+          "kk": "Үш рет екі есе кему мұнда үш уақыт бірлігі емес."
+        },
+        "alternative": {
+          "en": "Make a table at t=0,3,6,9.",
+          "ru": "Составь таблицу при t=0,3,6,9.",
+          "kk": "t=0,3,6,9 үшін кесте құр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve 640×(1/2)^(t/4)=40.",
+            "ru": "Реши 640×(1/2)^(t/4)=40.",
+            "kk": "640×(1/2)^(t/4)=40 теңдеуін шеш."
+          },
+          "answer": "16",
+          "solution": {
+            "en": "40/640=1/16=(1/2)⁴; t=16",
+            "ru": "40/640=1/16=(1/2)⁴; t=16",
+            "kk": "40/640=1/16=(1/2)⁴; t=16"
+          }
+        }
       }
     },
     {
@@ -2883,6 +3111,82 @@
         "ru": "При x=0 получаем a=6; из b²=9 берём положительный корень.",
         "kk": "x=0 кезінде a=6; b²=9 теңдеуінің оң түбірін аламыз.",
         "en": "Use f(0)=6, then take the positive square root of 9."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The initial value of ab^x is a, and the ratio over two units is b².",
+          "ru": "Начальное значение ab^x равно a, а отношение за два шага равно b².",
+          "kk": "ab^x бастапқы мәні a, екі қадамдағы қатынас b²."
+        },
+        "hint": {
+          "en": "Evaluate f(0) using b⁰=1.",
+          "ru": "Вычисли f(0), используя b⁰=1.",
+          "kk": "b⁰=1 арқылы f(0)-ді есепте."
+        },
+        "progressive_hints": [
+          {
+            "en": "Evaluate f(0) using b⁰=1.",
+            "ru": "Вычисли f(0), используя b⁰=1.",
+            "kk": "b⁰=1 арқылы f(0)-ді есепте."
+          },
+          {
+            "en": "Substitute the other given function value.",
+            "ru": "Подставь второе данное значение функции.",
+            "kk": "Функцияның екінші берілген мәнін қой."
+          },
+          {
+            "en": "Take the positive square root to find b.",
+            "ru": "Извлеки положительный квадратный корень, чтобы найти b.",
+            "kk": "b-ны табу үшін оң квадрат түбірді ал."
+          }
+        ],
+        "steps": [
+          {
+            "en": "a=6",
+            "ru": "a=6",
+            "kk": "a=6"
+          },
+          {
+            "en": "6b²=54; b²=9",
+            "ru": "6b²=54; b²=9",
+            "kk": "6b²=54; b²=9"
+          },
+          {
+            "en": "b=3 because b>0",
+            "ru": "b=3 because b>0",
+            "kk": "b=3 because b>0"
+          }
+        ],
+        "check": {
+          "en": "6×3²=54",
+          "ru": "6×3²=54",
+          "kk": "6×3²=54"
+        },
+        "trap": {
+          "en": "The ratio 54/6 is b², not b.",
+          "ru": "Отношение 54/6 равно b², а не b.",
+          "kk": "54/6 қатынасы b емес, b²."
+        },
+        "alternative": {
+          "en": "Compare f(2)/f(0) directly.",
+          "ru": "Сразу сравни f(2)/f(0).",
+          "kk": "f(2)/f(0) қатынасын бірден салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "f(x)=ab^x, f(0)=5, f(2)=80, b>0. Find b.",
+            "ru": "f(x)=ab^x, f(0)=5, f(2)=80, b>0. Найди b.",
+            "kk": "f(x)=ab^x, f(0)=5, f(2)=80, b>0. b тап."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "b²=80/5=16; b=4",
+            "ru": "b²=80/5=16; b=4",
+            "kk": "b²=80/5=16; b=4"
+          }
+        }
       }
     },
     {
@@ -2903,6 +3207,82 @@
         "ru": "Исключите нулевой знаменатель, затем перемножьте крест-накрест.",
         "kk": "Нөлдік бөлімді алып тастап, айқыш көбейтіңіз.",
         "en": "Exclude a zero denominator before cross-multiplication."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Solve a rational equation by multiplying through by a nonzero denominator.",
+          "ru": "Решай дробное уравнение умножением на ненулевой знаменатель.",
+          "kk": "Бөлшек теңдеуді нөл емес бөлімге көбейтіп шеш."
+        },
+        "hint": {
+          "en": "Exclude the denominator zero.",
+          "ru": "Исключи ноль знаменателя.",
+          "kk": "Бөлімнің нөлін алып таста."
+        },
+        "progressive_hints": [
+          {
+            "en": "Exclude the denominator zero.",
+            "ru": "Исключи ноль знаменателя.",
+            "kk": "Бөлімнің нөлін алып таста."
+          },
+          {
+            "en": "Cross-multiply the two fractions.",
+            "ru": "Перемножь дроби крест-накрест.",
+            "kk": "Бөлшектерді айқыш көбейт."
+          },
+          {
+            "en": "Isolate x and check the excluded value.",
+            "ru": "Вырази x и проверь запрещённое значение.",
+            "kk": "x-ті жеке шығарып, тыйым салынған мәнді тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x≠1",
+            "ru": "x≠1",
+            "kk": "x≠1"
+          },
+          {
+            "en": "6=x−1",
+            "ru": "6=x−1",
+            "kk": "6=x−1"
+          },
+          {
+            "en": "x=7",
+            "ru": "x=7",
+            "kk": "x=7"
+          }
+        ],
+        "check": {
+          "en": "3/(7−1)=1/2",
+          "ru": "3/(7−1)=1/2",
+          "kk": "3/(7−1)=1/2"
+        },
+        "trap": {
+          "en": "Do not multiply only one side.",
+          "ru": "Не умножай только одну сторону.",
+          "kk": "Тек бір жағын көбейтпе."
+        },
+        "alternative": {
+          "en": "Invert both nonzero sides: (x−1)/3=2.",
+          "ru": "Обрати обе ненулевые части: (x−1)/3=2.",
+          "kk": "Екі нөл емес жағын кері айналдыр: (x−1)/3=2."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve 5/(x+2)=1/3.",
+            "ru": "Реши 5/(x+2)=1/3.",
+            "kk": "5/(x+2)=1/3 теңдеуін шеш."
+          },
+          "answer": "13",
+          "solution": {
+            "en": "15=x+2; x=13≠−2",
+            "ru": "15=x+2; x=13≠−2",
+            "kk": "15=x+2; x=13≠−2"
+          }
+        }
       }
     },
     {
@@ -2923,6 +3303,82 @@
         "ru": "Умножьте обе части на x−3 и проверьте допустимость решения.",
         "kk": "Екі жақты x−3-ке көбейтіп, шешімнің жарамдылығын тексеріңіз.",
         "en": "Multiply by x−3 and check that the solution is in the domain."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Clear the denominator, solve the linear equation and verify the domain.",
+          "ru": "Устрани знаменатель, реши линейное уравнение и проверь область определения.",
+          "kk": "Бөлімнен арылып, сызықтық теңдеуді шеш және анықталу облысын тексер."
+        },
+        "hint": {
+          "en": "Find the excluded value.",
+          "ru": "Найди запрещённое значение.",
+          "kk": "Тыйым салынған мәнді тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the excluded value.",
+            "ru": "Найди запрещённое значение.",
+            "kk": "Тыйым салынған мәнді тап."
+          },
+          {
+            "en": "Multiply both sides by x−3.",
+            "ru": "Умножь обе части на x−3.",
+            "kk": "Екі жағын x−3-ке көбейт."
+          },
+          {
+            "en": "Expand and collect the x terms.",
+            "ru": "Раскрой скобки и собери члены с x.",
+            "kk": "Жақшаны ашып, x мүшелерін жина."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x≠3",
+            "ru": "x≠3",
+            "kk": "x≠3"
+          },
+          {
+            "en": "x+2=2x−6",
+            "ru": "x+2=2x−6",
+            "kk": "x+2=2x−6"
+          },
+          {
+            "en": "x=8",
+            "ru": "x=8",
+            "kk": "x=8"
+          }
+        ],
+        "check": {
+          "en": "(8+2)/(8−3)=2",
+          "ru": "(8+2)/(8−3)=2",
+          "kk": "(8+2)/(8−3)=2"
+        },
+        "trap": {
+          "en": "Remember that 2 multiplies both x and −3.",
+          "ru": "Помни, что 2 умножается и на x, и на −3.",
+          "kk": "2 саны x пен −3-тің екеуіне де көбейтіледі."
+        },
+        "alternative": {
+          "en": "Rewrite the left side as 1+5/(x−3).",
+          "ru": "Перепиши левую часть как 1+5/(x−3).",
+          "kk": "Сол жағын 1+5/(x−3) түрінде жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve (x+5)/(x−1)=3.",
+            "ru": "Реши (x+5)/(x−1)=3.",
+            "kk": "(x+5)/(x−1)=3 теңдеуін шеш."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "x+5=3x−3; x=4≠1",
+            "ru": "x+5=3x−3; x=4≠1",
+            "kk": "x+5=3x−3; x=4≠1"
+          }
+        }
       }
     },
     {
@@ -2943,6 +3399,82 @@
         "ru": "Возведите обе части в квадрат и проверьте решение в исходном уравнении.",
         "kk": "Екі жақты квадраттап, шешімді бастапқы теңдеуде тексеріңіз.",
         "en": "Square both sides and verify in the original equation."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Square both sides of a radical equation and verify the result.",
+          "ru": "Возведи обе части уравнения с корнем в квадрат и проверь результат.",
+          "kk": "Түбірлі теңдеудің екі жағын квадраттап, нәтижені тексер."
+        },
+        "hint": {
+          "en": "Check that the right side is nonnegative.",
+          "ru": "Проверь, что правая часть неотрицательна.",
+          "kk": "Оң жақ теріс емес екенін тексер."
+        },
+        "progressive_hints": [
+          {
+            "en": "Check that the right side is nonnegative.",
+            "ru": "Проверь, что правая часть неотрицательна.",
+            "kk": "Оң жақ теріс емес екенін тексер."
+          },
+          {
+            "en": "Square the entire radical and the right side.",
+            "ru": "Возведи в квадрат весь корень и правую часть.",
+            "kk": "Бүкіл түбірді және оң жағын квадратта."
+          },
+          {
+            "en": "Solve the linear equation and substitute back.",
+            "ru": "Реши линейное уравнение и подставь обратно.",
+            "kk": "Сызықтық теңдеуді шешіп, қайта қой."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2x+1≥0",
+            "ru": "2x+1≥0",
+            "kk": "2x+1≥0"
+          },
+          {
+            "en": "2x+1=49",
+            "ru": "2x+1=49",
+            "kk": "2x+1=49"
+          },
+          {
+            "en": "x=24",
+            "ru": "x=24",
+            "kk": "x=24"
+          }
+        ],
+        "check": {
+          "en": "√(2×24+1)=√49=7",
+          "ru": "√(2×24+1)=√49=7",
+          "kk": "√(2×24+1)=√49=7"
+        },
+        "trap": {
+          "en": "Squaring 7 gives 49, not 14.",
+          "ru": "Квадрат 7 равен 49, а не 14.",
+          "kk": "7 квадраты 49, 14 емес."
+        },
+        "alternative": {
+          "en": "Find the radicand required for square root 7, then solve.",
+          "ru": "Найди подкоренное число для корня 7, затем реши.",
+          "kk": "Түбірі 7 болатын түбір астындағы санды тауып, шеш."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve √(3x+4)=8.",
+            "ru": "Реши √(3x+4)=8.",
+            "kk": "√(3x+4)=8 теңдеуін шеш."
+          },
+          "answer": "20",
+          "solution": {
+            "en": "3x+4=64; x=20; √64=8",
+            "ru": "3x+4=64; x=20; √64=8",
+            "kk": "3x+4=64; x=20; √64=8"
+          }
+        }
       }
     },
     {
