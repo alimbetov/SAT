@@ -176,7 +176,35 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#options button")).to_have_count(4)
         self.page.locator("#options button").first.click()
         self.page.locator("#check").click()
-        expect(self.page.locator("#explanation")).to_contain_text("English — перевод пока не готов")
+        expect(self.page.locator("#explanation")).to_contain_text("7-ні азайтып")
+        expect(self.page.locator("#explanation")).not_to_contain_text("перевод пока не готов")
+
+    def test_r81_legacy_cs_extra_trace_and_mcq_rationales(self):
+        self.select_hero("Iron Man")
+        self.change_bank("cs", "CS-001")
+        for _ in range(4):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-005")
+        expect(self.page.locator("#extraHint")).to_be_visible()
+        self.answer_math("14")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#extraLesson")).to_be_visible()
+        trace = self.page.locator(".trace-table")
+        expect(trace.locator("tbody tr")).to_have_count(1)
+        for _ in range(2):
+            self.page.get_by_role("button", name="Следующий шаг", exact=True).click()
+        expect(trace.locator("tbody tr.active")).to_contain_text("14")
+        self.page.locator("#extraTransferLabel").click()
+        expect(self.page.locator("#extraTransferSolution")).to_contain_text("12")
+        for _ in range(8):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-013")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        for lang, phrase in (("ru", "долговременного хранения"), ("kk", "ұзақ мерзімді"), ("en", "persistent storage")):
+            self.page.locator("#lang").select_option(lang)
+            expect(self.page.locator("#extraBody")).to_contain_text(phrase)
+            expect(self.page.locator("#extraBody li")).to_have_count(7)
 
     def test_all_historical_banks_and_cs_extra(self):
         self.select_hero("Iron Man")
