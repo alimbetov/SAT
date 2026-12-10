@@ -415,6 +415,13 @@ class ExtraLessonTest {
             assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
         }
     }
+    @Test void advancedAbsoluteValueProgressiveHints(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"ru","kk","en"})for(int n=1;n<=20;n++){
+            assertTrue(bank.extra("dv",n,lang).isPresent());
+            for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("dv",n,lang,depth).orElseThrow().isBlank(),"dv/"+n);
+        }
+    }
     @Test void transferUsesSeparateAnswer(){
         var bank=new QuestionBank(new ObjectMapper());
         assertTrue(bank.checkTransfer("fm",1,"en","5/6").orElseThrow().correct());

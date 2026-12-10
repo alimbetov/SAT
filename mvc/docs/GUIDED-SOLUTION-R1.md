@@ -48,3 +48,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R6.4A.1 English Foundation expansion
 12 original questions appended to EF, preserving the first 40 IDs/positions. Three per provisional CEFR level. All have EXTRA, H1–H3, four option rationales and transfer. Registry counts and validation/tests updated: 52 EF, 212 English, 1161 total, 989 EXTRA. Independent language review, cross-bank semantic deduplication and exact-SHA CI pending. Future expansion must preserve question positions and explicit inventory gates.
+
+## R4.3A Absolute value
+20 individual H1–H3 sequences. H2 retains existing author hint. Existing IDs and keys retained, including known duplicate stems. Independent editorial and leakage review pending.
