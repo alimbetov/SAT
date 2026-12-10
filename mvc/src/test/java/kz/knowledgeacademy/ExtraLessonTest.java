@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1105,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1105,transfers);
+            assertEquals(1121,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1121,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -168,7 +168,7 @@ class ExtraLessonTest {
             // EXTRA transfer uses a noun phrase, unlike the legacy transfer with a clause.
             assertFalse(bank.checkTransfer("ef",33,lang,"Although").orElseThrow().correct());
         }
-        assertTrue(bank.progressiveHint("tm",29,"en",1).isEmpty());
+        assertFalse(bank.progressiveHint("tm",44,"en",1).orElseThrow().isBlank());
     }
     @Test void mixedAlgebraExtraR72A(){
         var bank=new QuestionBank(new ObjectMapper());
@@ -560,6 +560,17 @@ class ExtraLessonTest {
             assertFalse(bank.checkTransfer("tm",n,lang,"wrong answer").orElseThrow().correct());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("tm",n,lang,h).orElseThrow().isBlank());
             if(n==17||n==18||n==20||n==22)assertEquals(4,bank.extra("tm",n,lang).orElseThrow().options().size());
+        }
+    }
+    @Test void timedMathModuleTwoFinalClosure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("-7","9","4","10","45","7/2","4","4","78","3/28","2","-5","15","10","3","5/13");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=29;n<=44;n++){
+            assertTrue(bank.checkTransfer("tm",n,lang,keys.get(n-29)).orElseThrow().correct(),"tm/"+n);
+            assertFalse(bank.checkTransfer("tm",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("tm",n,lang,h).orElseThrow().isBlank());
+            if(java.util.Set.of(29,32,33,36,39,42,43,44).contains(n))
+                assertEquals(4,bank.extra("tm",n,lang).orElseThrow().options().size());
         }
     }
     @Test void transferUsesSeparateAnswer(){

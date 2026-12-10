@@ -3648,7 +3648,105 @@
           "kk": "(8,13)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Complete the square to find the vertex.",
+          "ru": "Выдели полный квадрат для нахождения вершины.",
+          "kk": "Төбені табу үшін толық квадрат бөл."
+        },
+        "hint": {
+          "en": "Find half the coefficient of x.",
+          "ru": "Коэффициент при x раздели пополам.",
+          "kk": "x коэффициентін екіге бөл."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find half the coefficient of x.",
+            "ru": "Коэффициент при x раздели пополам.",
+            "kk": "x коэффициентін екіге бөл."
+          },
+          {
+            "en": "Add and subtract its square.",
+            "ru": "Прибавь и вычти его квадрат.",
+            "kk": "Оның квадратын қосып, азайт."
+          },
+          {
+            "en": "Read the vertex from (x−h)²+k.",
+            "ru": "Считай вершину из (x−h)²+k.",
+            "kk": "(x−h)²+k түрінен төбені анықта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²−8x+13=x²−8x+16−16+13",
+            "ru": "x²−8x+13=x²−8x+16−16+13",
+            "kk": "x²−8x+13=x²−8x+16−16+13"
+          },
+          {
+            "en": "y=(x−4)²−3",
+            "ru": "y=(x−4)²−3",
+            "kk": "y=(x−4)²−3"
+          },
+          {
+            "en": "(h,k)=(4,−3)",
+            "ru": "(h,k)=(4,−3)",
+            "kk": "(h,k)=(4,−3)"
+          }
+        ],
+        "check": {
+          "en": "y(4)=−3; y(3)=−2",
+          "ru": "y(4)=−3; y(3)=−2",
+          "kk": "y(4)=−3; y(3)=−2"
+        },
+        "trap": {
+          "en": "Do not confuse −8 with the vertex coordinate.",
+          "ru": "Не путай −8 с координатой вершины.",
+          "kk": "−8-ді төбе координатасымен шатастырма."
+        },
+        "alternative": {
+          "en": "Use x=−b/(2a), then substitute.",
+          "ru": "Используй x=−b/(2a), затем подставь.",
+          "kk": "x=−b/(2a) формуласын қолданып, орнына қой."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the y-coordinate of the vertex of y=x²+6x+2.",
+            "ru": "Найди y-координату вершины y=x²+6x+2.",
+            "kk": "y=x²+6x+2 төбесінің y координатасын тап."
+          },
+          "answer": "-7",
+          "solution": {
+            "en": "y=(x+3)²−7",
+            "ru": "y=(x+3)²−7",
+            "kk": "y=(x+3)²−7"
+          }
+        },
+        "option_rationales": {
+          "(4,-3)": {
+            "en": "Correct vertex.",
+            "ru": "Верная вершина.",
+            "kk": "Дұрыс төбе."
+          },
+          "(-4,-3)": {
+            "en": "Wrong horizontal sign.",
+            "ru": "Неверный знак x.",
+            "kk": "x таңбасы қате."
+          },
+          "(4,3)": {
+            "en": "Wrong vertical sign.",
+            "ru": "Неверный знак y.",
+            "kk": "y таңбасы қате."
+          },
+          "(8,13)": {
+            "en": "Uses coefficients as coordinates.",
+            "ru": "Коэффициенты приняты за координаты.",
+            "kk": "Коэффициенттер координата деп алынған."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-08",
@@ -3673,7 +3771,83 @@
         "ru": "Корни x²−9x+14=0 равны 2 и r. Найдите r.",
         "kk": "x²−9x+14=0 түбірлері 2 және r. r табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For a monic quadratic the roots sum to −b and multiply to c.",
+          "ru": "У приведённого квадратного уравнения сумма корней −b, произведение c.",
+          "kk": "Келтірілген квадрат теңдеуде түбірлер қосындысы −b, көбейтіндісі c."
+        },
+        "hint": {
+          "en": "Identify the coefficient of x.",
+          "ru": "Найди коэффициент при x.",
+          "kk": "x коэффициентін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the coefficient of x.",
+            "ru": "Найди коэффициент при x.",
+            "kk": "x коэффициентін анықта."
+          },
+          {
+            "en": "Write the sum of the two roots.",
+            "ru": "Запиши сумму двух корней.",
+            "kk": "Екі түбірдің қосындысын жаз."
+          },
+          {
+            "en": "Subtract the known root from that sum.",
+            "ru": "Вычти известный корень из суммы.",
+            "kk": "Қосындыдан белгілі түбірді азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2+r=9",
+            "ru": "2+r=9",
+            "kk": "2+r=9"
+          },
+          {
+            "en": "r=9−2",
+            "ru": "r=9−2",
+            "kk": "r=9−2"
+          },
+          {
+            "en": "r=7; 2×7=14",
+            "ru": "r=7; 2×7=14",
+            "kk": "r=7; 2×7=14"
+          }
+        ],
+        "check": {
+          "en": "7²−9×7+14=0",
+          "ru": "7²−9×7+14=0",
+          "kk": "7²−9×7+14=0"
+        },
+        "trap": {
+          "en": "The sum is +9, not −9.",
+          "ru": "Сумма +9, а не −9.",
+          "kk": "Қосынды +9, −9 емес."
+        },
+        "alternative": {
+          "en": "Factor as (x−2)(x−r).",
+          "ru": "Разложи как (x−2)(x−r).",
+          "kk": "(x−2)(x−r) түрінде жікте."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "One root of x²−13x+36=0 is 4. Find the other.",
+            "ru": "Один корень x²−13x+36=0 равен 4. Найди другой.",
+            "kk": "x²−13x+36=0 теңдеуінің бір түбірі 4. Екіншісін тап."
+          },
+          "answer": "9",
+          "solution": {
+            "en": "4+r=13; r=9",
+            "ru": "4+r=13; r=9",
+            "kk": "4+r=13; r=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-09",
@@ -3698,7 +3872,83 @@
         "ru": "Если (x−2) — множитель P(x)=x³+kx²−4x−8, найдите k.",
         "kk": "(x−2) P(x)=x³+kx²−4x−8 көбейткіші болса, k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A factor x−a implies P(a)=0.",
+          "ru": "Множитель x−a означает P(a)=0.",
+          "kk": "x−a көбейткіші P(a)=0 екенін білдіреді."
+        },
+        "hint": {
+          "en": "Which x makes x−2 zero?",
+          "ru": "При каком x множитель x−2 равен нулю?",
+          "kk": "Қандай x кезінде x−2 нөл болады?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which x makes x−2 zero?",
+            "ru": "При каком x множитель x−2 равен нулю?",
+            "kk": "Қандай x кезінде x−2 нөл болады?"
+          },
+          {
+            "en": "Substitute that value into the polynomial.",
+            "ru": "Это значение подставь в многочлен.",
+            "kk": "Осы мәнді көпмүшеге қой."
+          },
+          {
+            "en": "Solve the resulting equation in k.",
+            "ru": "Реши полученное уравнение по k.",
+            "kk": "Алынған теңдеуді k бойынша шеш."
+          }
+        ],
+        "steps": [
+          {
+            "en": "P(2)=0",
+            "ru": "P(2)=0",
+            "kk": "P(2)=0"
+          },
+          {
+            "en": "8+4k−8−8=0",
+            "ru": "8+4k−8−8=0",
+            "kk": "8+4k−8−8=0"
+          },
+          {
+            "en": "4k=8; k=2",
+            "ru": "4k=8; k=2",
+            "kk": "4k=8; k=2"
+          }
+        ],
+        "check": {
+          "en": "P(2)=8+8−8−8=0",
+          "ru": "P(2)=8+8−8−8=0",
+          "kk": "P(2)=8+8−8−8=0"
+        },
+        "trap": {
+          "en": "Substitute +2, not −2.",
+          "ru": "Подставляй +2, а не −2.",
+          "kk": "−2 емес, +2 қой."
+        },
+        "alternative": {
+          "en": "Divide the polynomial by x−2 and set the remainder to zero.",
+          "ru": "Раздели многочлен на x−2 и приравняй остаток к нулю.",
+          "kk": "Көпмүшені x−2-ге бөліп, қалдықты нөлге теңестір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "If x−3 divides x³+kx−39, find k.",
+            "ru": "Если x−3 делит x³+kx−39, найди k.",
+            "kk": "x−3 көбейткіші x³+kx−39 көпмүшесін бөлсе, k тап."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "27+3k−39=0; k=4",
+            "ru": "27+3k−39=0; k=4",
+            "kk": "27+3k−39=0; k=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-10",
@@ -3752,7 +4002,105 @@
           "kk": "42%"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Compound growth multiplies by (1+r) each year.",
+          "ru": "При сложном росте каждый год умножаем на (1+r).",
+          "kk": "Күрделі өсімде жыл сайын (1+r)-ге көбейтеміз."
+        },
+        "hint": {
+          "en": "Divide the final value by the initial value.",
+          "ru": "Конечное значение раздели на начальное.",
+          "kk": "Соңғы мәнді бастапқы мәнге бөл."
+        },
+        "progressive_hints": [
+          {
+            "en": "Divide the final value by the initial value.",
+            "ru": "Конечное значение раздели на начальное.",
+            "kk": "Соңғы мәнді бастапқы мәнге бөл."
+          },
+          {
+            "en": "Take the positive square root for two years.",
+            "ru": "За два года извлеки положительный квадратный корень.",
+            "kk": "Екі жыл үшін оң квадрат түбір ал."
+          },
+          {
+            "en": "Subtract 1 to get the rate.",
+            "ru": "Темп роста получи вычитанием 1.",
+            "kk": "Өсу қарқынын алу үшін 1-ді азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "400(1+r)²=484",
+            "ru": "400(1+r)²=484",
+            "kk": "400(1+r)²=484"
+          },
+          {
+            "en": "(1+r)²=1.21; 1+r=1.1",
+            "ru": "(1+r)²=1.21; 1+r=1.1",
+            "kk": "(1+r)²=1.21; 1+r=1.1"
+          },
+          {
+            "en": "r=0.1=10%",
+            "ru": "r=0.1=10%",
+            "kk": "r=0.1=10%"
+          }
+        ],
+        "check": {
+          "en": "400×1.1×1.1=484",
+          "ru": "400×1.1×1.1=484",
+          "kk": "400×1.1×1.1=484"
+        },
+        "trap": {
+          "en": "21% is the total growth, not the annual rate.",
+          "ru": "21% — общий рост, а не годовой.",
+          "kk": "21% — жалпы өсім, жылдық емес."
+        },
+        "alternative": {
+          "en": "Check candidate rates by multiplying twice.",
+          "ru": "Проверь варианты двукратным умножением.",
+          "kk": "Нұсқаларды екі рет көбейтіп тексер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A value grows from 1000 to 1210 in two years. Enter the annual growth rate as a number of percent.",
+            "ru": "Величина выросла с 1000 до 1210 за два года. Введи годовой процент числом.",
+            "kk": "Шама екі жылда 1000-нан 1210-ға өсті. Жылдық пайызды санмен енгіз."
+          },
+          "answer": "10",
+          "solution": {
+            "en": "√(1210/1000)−1=0.1",
+            "ru": "√(1210/1000)−1=0.1",
+            "kk": "√(1210/1000)−1=0.1"
+          }
+        },
+        "option_rationales": {
+          "5%": {
+            "en": "5% gives 441, not 484.",
+            "ru": "5% даёт 441, не 484.",
+            "kk": "5% 441 береді, 484 емес."
+          },
+          "10%": {
+            "en": "Correct: 400×1.1²=484.",
+            "ru": "Верно: 400×1.1²=484.",
+            "kk": "Дұрыс: 400×1.1²=484."
+          },
+          "21%": {
+            "en": "Total rather than annual growth.",
+            "ru": "Общий, а не годовой рост.",
+            "kk": "Жалпы өсім, жылдық емес."
+          },
+          "42%": {
+            "en": "Overstates the annual rate.",
+            "ru": "Завышает годовой темп.",
+            "kk": "Жылдық өсімді асырады."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-11",
@@ -3806,7 +4154,105 @@
           "kk": "2^{3x+2}"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Adding exponents corresponds to multiplying powers of the same base.",
+          "ru": "Сложение показателей соответствует умножению степеней одного основания.",
+          "kk": "Көрсеткіштерді қосу бір негіздің дәрежелерін көбейтуге сәйкес."
+        },
+        "hint": {
+          "en": "Split x+2 into x and 2.",
+          "ru": "Раздели показатель x+2 на x и 2.",
+          "kk": "x+2 көрсеткішін x пен 2-ге бөл."
+        },
+        "progressive_hints": [
+          {
+            "en": "Split x+2 into x and 2.",
+            "ru": "Раздели показатель x+2 на x и 2.",
+            "kk": "x+2 көрсеткішін x пен 2-ге бөл."
+          },
+          {
+            "en": "Apply a^(m+n)=a^m×a^n.",
+            "ru": "Примени a^(m+n)=a^m×a^n.",
+            "kk": "a^(m+n)=a^m×a^n ережесін қолдан."
+          },
+          {
+            "en": "Multiply the constant factors.",
+            "ru": "Перемножь постоянные множители.",
+            "kk": "Тұрақты көбейткіштерді көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "3×2^(x+2)=3×2^x×2²",
+            "ru": "3×2^(x+2)=3×2^x×2²",
+            "kk": "3×2^(x+2)=3×2^x×2²"
+          },
+          {
+            "en": "3×2²=12",
+            "ru": "3×2²=12",
+            "kk": "3×2²=12"
+          },
+          {
+            "en": "12×2^x",
+            "ru": "12×2^x",
+            "kk": "12×2^x"
+          }
+        ],
+        "check": {
+          "en": "x=0: 3×4=12",
+          "ru": "x=0: 3×4=12",
+          "kk": "x=0: 3×4=12"
+        },
+        "trap": {
+          "en": "Do not turn the additive shift into a change of base.",
+          "ru": "Не заменяй прибавление в показателе изменением основания.",
+          "kk": "Көрсеткіштің қосындысын негізді өзгертумен алмастырма."
+        },
+        "alternative": {
+          "en": "Compare values at x=0 and x=1 to reject distractors.",
+          "ru": "Сравни значения при x=0 и x=1, чтобы исключить неверные варианты.",
+          "kk": "Қате нұсқаларды алып тастау үшін x=0 және x=1 мәндерін салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "5×3^(x+2)=k×3^x. Find k.",
+            "ru": "5×3^(x+2)=k×3^x. Найди k.",
+            "kk": "5×3^(x+2)=k×3^x. k-ны тап."
+          },
+          "answer": "45",
+          "solution": {
+            "en": "5×3²=45",
+            "ru": "5×3²=45",
+            "kk": "5×3²=45"
+          }
+        },
+        "option_rationales": {
+          "12\\cdot2^x": {
+            "en": "Correct expansion.",
+            "ru": "Верное разложение.",
+            "kk": "Дұрыс жіктеу."
+          },
+          "6\\cdot2^x": {
+            "en": "Uses 2 instead of 2².",
+            "ru": "Вместо 2² используется 2.",
+            "kk": "2² орнына 2 қолданылған."
+          },
+          "3\\cdot4^x": {
+            "en": "Changes the base incorrectly.",
+            "ru": "Неверно меняет основание.",
+            "kk": "Негізді қате өзгертеді."
+          },
+          "2^{3x+2}": {
+            "en": "Incorrectly multiplies the exponent by 3.",
+            "ru": "Неверно умножает показатель на 3.",
+            "kk": "Көрсеткішті 3-ке қате көбейтеді."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-12",
@@ -3831,7 +4277,83 @@
         "ru": "Решите (x+1)/(x−2)=2.",
         "kk": "(x+1)/(x−2)=2 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Clear the denominator only after excluding its zero.",
+          "ru": "Устраняй знаменатель после исключения его нуля.",
+          "kk": "Бөлімнің нөлін алып тастаған соң ғана бөлімнен арыл."
+        },
+        "hint": {
+          "en": "Find the excluded x.",
+          "ru": "Найди запрещённое x.",
+          "kk": "Тыйым салынған x-ті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the excluded x.",
+            "ru": "Найди запрещённое x.",
+            "kk": "Тыйым салынған x-ті тап."
+          },
+          {
+            "en": "Multiply both sides by x−2.",
+            "ru": "Обе части умножь на x−2.",
+            "kk": "Екі жағын x−2-ге көбейт."
+          },
+          {
+            "en": "Collect x terms and verify.",
+            "ru": "Собери слагаемые с x и проверь.",
+            "kk": "x мүшелерін жинап, тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x≠2",
+            "ru": "x≠2",
+            "kk": "x≠2"
+          },
+          {
+            "en": "x+1=2(x−2)=2x−4",
+            "ru": "x+1=2(x−2)=2x−4",
+            "kk": "x+1=2(x−2)=2x−4"
+          },
+          {
+            "en": "x=5",
+            "ru": "x=5",
+            "kk": "x=5"
+          }
+        ],
+        "check": {
+          "en": "(5+1)/(5−2)=2",
+          "ru": "(5+1)/(5−2)=2",
+          "kk": "(5+1)/(5−2)=2"
+        },
+        "trap": {
+          "en": "The excluded value cannot be a solution.",
+          "ru": "Запрещённое значение не может быть решением.",
+          "kk": "Тыйым салынған мән шешім бола алмайды."
+        },
+        "alternative": {
+          "en": "Rewrite (x+1)/(x−2)=1+3/(x−2).",
+          "ru": "Перепиши (x+1)/(x−2)=1+3/(x−2).",
+          "kk": "(x+1)/(x−2)=1+3/(x−2) деп қайта жаз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve (x+4)/(x−1)=3.",
+            "ru": "Реши (x+4)/(x−1)=3.",
+            "kk": "(x+4)/(x−1)=3 теңдеуін шеш."
+          },
+          "answer": "7/2",
+          "solution": {
+            "en": "x+4=3x−3; x=7/2≠1",
+            "ru": "x+4=3x−3; x=7/2≠1",
+            "kk": "x+4=3x−3; x=7/2≠1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-13",
@@ -3856,7 +4378,83 @@
         "ru": "Решите √(2x+3)=x.",
         "kk": "√(2x+3)=x теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Squaring can introduce extraneous roots; the square root is nonnegative.",
+          "ru": "Возведение в квадрат может дать посторонние корни; квадратный корень неотрицателен.",
+          "kk": "Квадраттау бөгде түбір беруі мүмкін; квадрат түбір теріс емес."
+        },
+        "hint": {
+          "en": "The right side must be nonnegative.",
+          "ru": "Правая часть должна быть неотрицательной.",
+          "kk": "Оң жағы теріс емес болуы керек."
+        },
+        "progressive_hints": [
+          {
+            "en": "The right side must be nonnegative.",
+            "ru": "Правая часть должна быть неотрицательной.",
+            "kk": "Оң жағы теріс емес болуы керек."
+          },
+          {
+            "en": "Square both sides and rearrange.",
+            "ru": "Возведи обе части в квадрат и перенеси члены.",
+            "kk": "Екі жағын квадраттап, мүшелерді тасымалда."
+          },
+          {
+            "en": "Check both quadratic candidates in the original.",
+            "ru": "Проверь оба корня в исходном уравнении.",
+            "kk": "Екі түбірді бастапқы теңдеуде тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x≥0; 2x+3=x²",
+            "ru": "x≥0; 2x+3=x²",
+            "kk": "x≥0; 2x+3=x²"
+          },
+          {
+            "en": "x²−2x−3=(x−3)(x+1)=0",
+            "ru": "x²−2x−3=(x−3)(x+1)=0",
+            "kk": "x²−2x−3=(x−3)(x+1)=0"
+          },
+          {
+            "en": "x=3; x=−1 excluded",
+            "ru": "x=3; x=−1 excluded",
+            "kk": "x=3; x=−1 excluded"
+          }
+        ],
+        "check": {
+          "en": "√(2×3+3)=3; √1≠−1",
+          "ru": "√(2×3+3)=3; √1≠−1",
+          "kk": "√(2×3+3)=3; √1≠−1"
+        },
+        "trap": {
+          "en": "A root of the squared equation need not solve the original.",
+          "ru": "Корень квадратичного уравнения может не подходить исходному.",
+          "kk": "Квадрат теңдеудің түбірі бастапқы теңдеуге сай келмеуі мүмкін."
+        },
+        "alternative": {
+          "en": "Compare the graphs of y=√(2x+3) and y=x for x≥0.",
+          "ru": "Сравни графики y=√(2x+3) и y=x при x≥0.",
+          "kk": "x≥0 үшін y=√(2x+3) және y=x графиктерін салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve √(3x+4)=x.",
+            "ru": "Реши √(3x+4)=x.",
+            "kk": "√(3x+4)=x теңдеуін шеш."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "x²−3x−4=(x−4)(x+1); x=4; √16=4",
+            "ru": "x²−3x−4=(x−4)(x+1); x=4; √16=4",
+            "kk": "x²−3x−4=(x−4)(x+1); x=4; √16=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-14",
@@ -3910,7 +4508,105 @@
           "kk": "x>7"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Absolute value less than a positive radius describes the interior of an interval.",
+          "ru": "Модуль меньше положительного радиуса описывает внутренность интервала.",
+          "kk": "Модуль оң радиустан кіші болса, аралықтың ішін сипаттайды."
+        },
+        "hint": {
+          "en": "Interpret the absolute value as distance from 4.",
+          "ru": "Рассмотри модуль как расстояние от 4.",
+          "kk": "Модульді 4-тен қашықтық деп түсін."
+        },
+        "progressive_hints": [
+          {
+            "en": "Interpret the absolute value as distance from 4.",
+            "ru": "Рассмотри модуль как расстояние от 4.",
+            "kk": "Модульді 4-тен қашықтық деп түсін."
+          },
+          {
+            "en": "Write a double inequality for x−4.",
+            "ru": "Запиши двойное неравенство для x−4.",
+            "kk": "x−4 үшін қос теңсіздік жаз."
+          },
+          {
+            "en": "Add 4 to all three parts.",
+            "ru": "Ко всем трём частям прибавь 4.",
+            "kk": "Үш бөлігіне де 4 қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "−3<x−4<3",
+            "ru": "−3<x−4<3",
+            "kk": "−3<x−4<3"
+          },
+          {
+            "en": "−3+4<x<3+4",
+            "ru": "−3+4<x<3+4",
+            "kk": "−3+4<x<3+4"
+          },
+          {
+            "en": "1<x<7",
+            "ru": "1<x<7",
+            "kk": "1<x<7"
+          }
+        ],
+        "check": {
+          "en": "4 satisfies the inequality; endpoints 1 and 7 do not.",
+          "ru": "4 подходит, а границы 1 и 7 не подходят.",
+          "kk": "4 сәйкес келеді, 1 және 7 шекаралары сәйкес келмейді."
+        },
+        "trap": {
+          "en": "Strict inequality excludes both endpoints.",
+          "ru": "Строгое неравенство исключает обе границы.",
+          "kk": "Қатаң теңсіздік екі шекараны да қамтымайды."
+        },
+        "alternative": {
+          "en": "Draw an open interval centered at 4 with radius 3.",
+          "ru": "Нарисуй открытый интервал с центром 4 и радиусом 3.",
+          "kk": "Центрі 4, радиусы 3 ашық аралық сыз."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The distance from x to 9 is less than 5. Enter the lower endpoint.",
+            "ru": "Расстояние от x до 9 меньше 5. Введи нижнюю границу.",
+            "kk": "x-тен 9-ға дейінгі қашықтық 5-тен кіші. Төменгі шекараны енгіз."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "9−5=4",
+            "ru": "9−5=4",
+            "kk": "9−5=4"
+          }
+        },
+        "option_rationales": {
+          "x<1 or x>7": {
+            "en": "Outside the interval, not inside.",
+            "ru": "Вне интервала, а не внутри.",
+            "kk": "Аралықтың іші емес, сырты."
+          },
+          "1<x<7": {
+            "en": "Correct open interval.",
+            "ru": "Верный открытый интервал.",
+            "kk": "Дұрыс ашық аралық."
+          },
+          "-3<x<3": {
+            "en": "Ignores the center shift.",
+            "ru": "Не учитывает сдвиг центра.",
+            "kk": "Центр ығысуын ескермейді."
+          },
+          "x>7": {
+            "en": "Only values beyond the upper endpoint.",
+            "ru": "Только значения за верхней границей.",
+            "kk": "Тек жоғарғы шекарадан асатын мәндер."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-15",
@@ -3935,7 +4631,83 @@
         "ru": "В классе 20 учеников со средним баллом 70, в другом 30 со средним 80. Найдите средний балл всех 50 учеников.",
         "kk": "20 оқушының орташа балы 70, басқа 30 оқушыныкі 80. Барлық 50 оқушының орташа балын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Combined mean weights each group by its size.",
+          "ru": "Общее среднее учитывает численность каждой группы.",
+          "kk": "Жалпы орташа әр топтың санын ескереді."
+        },
+        "hint": {
+          "en": "Find the total score in each class.",
+          "ru": "Найди сумму баллов каждого класса.",
+          "kk": "Әр сынып балдарының қосындысын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the total score in each class.",
+            "ru": "Найди сумму баллов каждого класса.",
+            "kk": "Әр сынып балдарының қосындысын тап."
+          },
+          {
+            "en": "Add the two totals.",
+            "ru": "Сложи две суммы.",
+            "kk": "Екі қосындыны қос."
+          },
+          {
+            "en": "Divide by the total number of students.",
+            "ru": "Раздели на общее число учеников.",
+            "kk": "Оқушылардың жалпы санына бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "20×70=1400",
+            "ru": "20×70=1400",
+            "kk": "20×70=1400"
+          },
+          {
+            "en": "30×80=2400; total=3800",
+            "ru": "30×80=2400; total=3800",
+            "kk": "30×80=2400; total=3800"
+          },
+          {
+            "en": "3800/50=76",
+            "ru": "3800/50=76",
+            "kk": "3800/50=76"
+          }
+        ],
+        "check": {
+          "en": "76 lies between the class means and is closer to 80.",
+          "ru": "76 находится между средними и ближе к 80.",
+          "kk": "76 орташа мәндер арасында, 80-ге жақын."
+        },
+        "trap": {
+          "en": "Do not average the two means without considering group sizes.",
+          "ru": "Не усредняй средние без учёта размеров групп.",
+          "kk": "Топ өлшемдерін ескермей орташаларды орташалама."
+        },
+        "alternative": {
+          "en": "Use weights 20/50 and 30/50.",
+          "ru": "Используй веса 20/50 и 30/50.",
+          "kk": "20/50 және 30/50 салмақтарын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Ten students average 60; thirty average 84. Find the combined mean.",
+            "ru": "10 учеников имеют среднее 60, 30 — 84. Найди общее среднее.",
+            "kk": "10 оқушының орташа балы 60, 30 оқушыныкі 84. Жалпы орташаны тап."
+          },
+          "answer": "78",
+          "solution": {
+            "en": "(10×60+30×84)/40=78",
+            "ru": "(10×60+30×84)/40=78",
+            "kk": "(10×60+30×84)/40=78"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-16",
@@ -3960,7 +4732,83 @@
         "ru": "В мешке 4 красных и 6 синих шаров. Два выбирают без возвращения. Вероятность двух красных? Введите дробь или десятичное число.",
         "kk": "Қапта 4 қызыл және 6 көк шар бар. Екеуі қайтарусыз алынады. Екі қызылдың ықтималдығы қандай? Бөлшек не ондық сан енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Without replacement the population and favorable count change after the first draw.",
+          "ru": "Без возвращения после первого выбора меняются общее и благоприятное числа.",
+          "kk": "Қайтарусыз таңдауда бірінші алудан кейін жалпы және қолайлы сандар өзгереді."
+        },
+        "hint": {
+          "en": "Find the probability of red on the first draw.",
+          "ru": "Найди вероятность красного при первом выборе.",
+          "kk": "Бірінші алуда қызылдың ықтималдығын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the probability of red on the first draw.",
+            "ru": "Найди вероятность красного при первом выборе.",
+            "kk": "Бірінші алуда қызылдың ықтималдығын тап."
+          },
+          {
+            "en": "Assume a red ball was removed and update both counts.",
+            "ru": "Предположи, что красный шар убрали, и обнови оба числа.",
+            "kk": "Қызыл шар алынды деп, екі санды жаңарт."
+          },
+          {
+            "en": "Multiply the conditional probabilities.",
+            "ru": "Перемножь условные вероятности.",
+            "kk": "Шартты ықтималдықтарды көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "P(R₁)=4/10",
+            "ru": "P(R₁)=4/10",
+            "kk": "P(R₁)=4/10"
+          },
+          {
+            "en": "P(R₂|R₁)=3/9",
+            "ru": "P(R₂|R₁)=3/9",
+            "kk": "P(R₂|R₁)=3/9"
+          },
+          {
+            "en": "P(R₁∩R₂)=4/10×3/9=2/15",
+            "ru": "P(R₁∩R₂)=4/10×3/9=2/15",
+            "kk": "P(R₁∩R₂)=4/10×3/9=2/15"
+          }
+        ],
+        "check": {
+          "en": "C(4,2)/C(10,2)=6/45=2/15",
+          "ru": "C(4,2)/C(10,2)=6/45=2/15",
+          "kk": "C(4,2)/C(10,2)=6/45=2/15"
+        },
+        "trap": {
+          "en": "Do not use 4/10 for both draws.",
+          "ru": "Не используй 4/10 для обоих выборов.",
+          "kk": "Екі алу үшін де 4/10 қолданба."
+        },
+        "alternative": {
+          "en": "Count favorable unordered pairs over all pairs.",
+          "ru": "Раздели число благоприятных неупорядоченных пар на число всех пар.",
+          "kk": "Қолайлы реттелмеген жұптар санын барлық жұптар санына бөл."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A bag has 5 green and 3 yellow balls. Draw two without replacement. Find the probability both are yellow.",
+            "ru": "В мешке 5 зелёных и 3 жёлтых шара. Два выбирают без возвращения. Найди вероятность двух жёлтых.",
+            "kk": "Қапта 5 жасыл және 3 сары шар бар. Екеуі қайтарусыз алынады. Екі сарының ықтималдығын тап."
+          },
+          "answer": "3/28",
+          "solution": {
+            "en": "3/8×2/7=3/28",
+            "ru": "3/8×2/7=3/28",
+            "kk": "3/8×2/7=3/28"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-17",
@@ -4014,7 +4862,105 @@
           "kk": "Іріктеме көлемі іріктемелік өзгергіштікке байланысты емес."
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For similar sampling conditions, uncertainty in a proportion typically scales as 1/√n.",
+          "ru": "При сходных условиях неопределённость доли обычно пропорциональна 1/√n.",
+          "kk": "Ұқсас іріктеу шарттарында үлес белгісіздігі әдетте 1/√n шамасына пропорционал."
+        },
+        "hint": {
+          "en": "Compare the two sample sizes.",
+          "ru": "Сравни размеры выборок.",
+          "kk": "Екі іріктеменің көлемін салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the two sample sizes.",
+            "ru": "Сравни размеры выборок.",
+            "kk": "Екі іріктеменің көлемін салыстыр."
+          },
+          {
+            "en": "Recall how standard error depends on n.",
+            "ru": "Вспомни зависимость стандартной ошибки от n.",
+            "kk": "Стандарт қателіктің n-ге тәуелділігін еске түсір."
+          },
+          {
+            "en": "Larger n reduces typical sampling variability, all else equal.",
+            "ru": "При прочих равных большее n уменьшает типичную выборочную изменчивость.",
+            "kk": "Басқа шарттар бірдей болса, үлкен n іріктеу өзгергіштігін азайтады."
+          }
+        ],
+        "steps": [
+          {
+            "en": "nB/nA=1600/100=16",
+            "ru": "nB/nA=1600/100=16",
+            "kk": "nB/nA=1600/100=16"
+          },
+          {
+            "en": "√16=4",
+            "ru": "√16=4",
+            "kk": "√16=4"
+          },
+          {
+            "en": "Typical margin B ≈ margin A/4",
+            "ru": "Typical margin B ≈ margin A/4",
+            "kk": "Typical margin B ≈ margin A/4"
+          }
+        ],
+        "check": {
+          "en": "1/√100=0.1; 1/√1600=0.025",
+          "ru": "1/√100=0.1; 1/√1600=0.025",
+          "kk": "1/√100=0.1; 1/√1600=0.025"
+        },
+        "trap": {
+          "en": "Large samples do not automatically remove selection bias.",
+          "ru": "Большая выборка не устраняет автоматически смещение отбора.",
+          "kk": "Үлкен іріктеме іріктеу ығысуын автоматты жоймайды."
+        },
+        "alternative": {
+          "en": "Think of averaging more independent observations under the same design.",
+          "ru": "Представь усреднение большего числа независимых наблюдений при том же дизайне.",
+          "kk": "Сол дизайнда көбірек тәуелсіз бақылауды орташалауды елестет."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Sample size increases from 200 to 800 under the same conditions. By what factor does typical standard error decrease?",
+            "ru": "При одинаковых условиях объём выборки вырос с 200 до 800. Во сколько раз уменьшается типичная стандартная ошибка?",
+            "kk": "Бірдей шартта іріктеме көлемі 200-ден 800-ге өсті. Стандарт қателік әдетте неше есе азаяды?"
+          },
+          "answer": "2",
+          "solution": {
+            "en": "√(800/200)=2",
+            "ru": "√(800/200)=2",
+            "kk": "√(800/200)=2"
+          }
+        },
+        "option_rationales": {
+          "Sample A should generally have the smaller margin of error.": {
+            "en": "Reverses the sample-size relationship.",
+            "ru": "Обращает зависимость от объёма выборки.",
+            "kk": "Іріктеме көлеміне тәуелділікті кері аударады."
+          },
+          "Sample B should generally have the smaller margin of error.": {
+            "en": "Correct under similar conditions.",
+            "ru": "При сходных условиях верно.",
+            "kk": "Ұқсас шарттарда дұрыс."
+          },
+          "Both must have identical margins of error.": {
+            "en": "No guarantee of identical margins.",
+            "ru": "Равенство погрешностей не гарантировано.",
+            "kk": "Қателік шектерінің теңдігіне кепілдік жоқ."
+          },
+          "Sample size has no connection to sampling variability.": {
+            "en": "Sample size affects sampling variability.",
+            "ru": "Размер выборки влияет на изменчивость.",
+            "kk": "Іріктеме көлемі өзгергіштікке әсер етеді."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-18",
@@ -4039,7 +4985,83 @@
         "ru": "Квадратичная модель предсказывает 27, наблюдаемое значение 30. Найдите остаток: наблюдаемое минус прогноз.",
         "kk": "Квадраттық модель 27 болжайды, бақыланған мән 30. Қалдықты табыңыз: бақыланған минус болжам."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A residual is observed minus predicted, regardless of model type.",
+          "ru": "Остаток — наблюдаемое минус прогноз независимо от вида модели.",
+          "kk": "Модель түріне қарамастан қалдық — бақыланған мән минус болжам."
+        },
+        "hint": {
+          "en": "Identify the observed value.",
+          "ru": "Определи наблюдаемое значение.",
+          "kk": "Бақыланған мәнді анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the observed value.",
+            "ru": "Определи наблюдаемое значение.",
+            "kk": "Бақыланған мәнді анықта."
+          },
+          {
+            "en": "Identify the predicted value.",
+            "ru": "Определи прогноз.",
+            "kk": "Болжамды анықта."
+          },
+          {
+            "en": "Subtract predicted from observed.",
+            "ru": "Из наблюдаемого вычти прогноз.",
+            "kk": "Бақыланған мәннен болжамды азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "y=30",
+            "ru": "y=30",
+            "kk": "y=30"
+          },
+          {
+            "en": "ŷ=27",
+            "ru": "ŷ=27",
+            "kk": "ŷ=27"
+          },
+          {
+            "en": "e=y−ŷ=30−27=3",
+            "ru": "e=y−ŷ=30−27=3",
+            "kk": "e=y−ŷ=30−27=3"
+          }
+        ],
+        "check": {
+          "en": "27+3=30",
+          "ru": "27+3=30",
+          "kk": "27+3=30"
+        },
+        "trap": {
+          "en": "Reversing the subtraction reverses the sign.",
+          "ru": "Перестановка слагаемых меняет знак остатка.",
+          "kk": "Азайту ретін ауыстыру қалдық таңбасын өзгертеді."
+        },
+        "alternative": {
+          "en": "A point above the model has a positive vertical residual.",
+          "ru": "Точка над графиком модели имеет положительный вертикальный остаток.",
+          "kk": "Модель графигінің үстіндегі нүктенің тік қалдығы оң."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A model predicts 19; the observation is 14. Find the residual.",
+            "ru": "Прогноз 19, наблюдение 14. Найди остаток.",
+            "kk": "Болжам 19, бақылау 14. Қалдықты тап."
+          },
+          "answer": "-5",
+          "solution": {
+            "en": "14−19=−5",
+            "ru": "14−19=−5",
+            "kk": "14−19=−5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-19",
@@ -4064,7 +5086,83 @@
         "ru": "Прямоугольный треугольник со сторонами 6,8,10 подобен большему с гипотенузой 15. Найдите сторону, соответствующую 8.",
         "kk": "6,8,10 қабырғалы тікбұрышты үшбұрыш гипотенузасы 15 болатын үлкен үшбұрышқа ұқсас. 8-ге сәйкес қабырғаны табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Similar triangles have one common ratio of corresponding lengths.",
+          "ru": "Подобные треугольники имеют единое отношение соответствующих длин.",
+          "kk": "Ұқсас үшбұрыштардың сәйкес ұзындықтарының ортақ қатынасы бар."
+        },
+        "hint": {
+          "en": "Match the two hypotenuses.",
+          "ru": "Сопоставь гипотенузы.",
+          "kk": "Екі гипотенузаны сәйкестендір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Match the two hypotenuses.",
+            "ru": "Сопоставь гипотенузы.",
+            "kk": "Екі гипотенузаны сәйкестендір."
+          },
+          {
+            "en": "Find the scale factor from small to large.",
+            "ru": "Найди коэффициент от меньшего к большему.",
+            "kk": "Кішіден үлкенге коэффициентті тап."
+          },
+          {
+            "en": "Multiply the corresponding leg by that factor.",
+            "ru": "Соответствующий катет умножь на коэффициент.",
+            "kk": "Сәйкес катетті коэффициентке көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "k=15/10",
+            "ru": "k=15/10",
+            "kk": "k=15/10"
+          },
+          {
+            "en": "k=1.5",
+            "ru": "k=1.5",
+            "kk": "k=1.5"
+          },
+          {
+            "en": "8×1.5=12",
+            "ru": "8×1.5=12",
+            "kk": "8×1.5=12"
+          }
+        ],
+        "check": {
+          "en": "9²+12²=15²",
+          "ru": "9²+12²=15²",
+          "kk": "9²+12²=15²"
+        },
+        "trap": {
+          "en": "Do not add the difference between hypotenuses to the leg.",
+          "ru": "Не прибавляй к катету разность гипотенуз.",
+          "kk": "Катетке гипотенузалар айырмасын қоспа."
+        },
+        "alternative": {
+          "en": "Solve 8/10=L/15 as a proportion.",
+          "ru": "Реши пропорцию 8/10=L/15.",
+          "kk": "8/10=L/15 пропорциясын шеш."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A 5–12–13 triangle is enlarged to hypotenuse 39. Find the corresponding side to 5.",
+            "ru": "Треугольник 5–12–13 увеличен до гипотенузы 39. Найди сторону, соответствующую 5.",
+            "kk": "5–12–13 үшбұрышы гипотенузасы 39-ға дейін үлкейтілді. 5-ке сәйкес қабырғаны тап."
+          },
+          "answer": "15",
+          "solution": {
+            "en": "5×39/13=15",
+            "ru": "5×39/13=15",
+            "kk": "5×39/13=15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-20",
@@ -4118,7 +5216,105 @@
           "kk": "(-3,-1/2)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A point lies on a circle exactly when its squared distance to the center equals r².",
+          "ru": "Точка лежит на окружности тогда и только тогда, когда квадрат расстояния до центра равен r².",
+          "kk": "Нүкте центрге дейінгі қашықтық квадраты r²-қа тең болғанда ғана шеңберде жатады."
+        },
+        "hint": {
+          "en": "Write the circle equation.",
+          "ru": "Запиши уравнение окружности.",
+          "kk": "Шеңбер теңдеуін жаз."
+        },
+        "progressive_hints": [
+          {
+            "en": "Write the circle equation.",
+            "ru": "Запиши уравнение окружности.",
+            "kk": "Шеңбер теңдеуін жаз."
+          },
+          {
+            "en": "Substitute the coordinates of each candidate.",
+            "ru": "Подставь координаты каждого варианта.",
+            "kk": "Әр нұсқаның координаталарын қой."
+          },
+          {
+            "en": "Look for squared distance 25.",
+            "ru": "Найди квадрат расстояния 25.",
+            "kk": "Қашықтық квадраты 25 болатын нұсқаны тап."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(x−2)²+(y+1)²=25",
+            "ru": "(x−2)²+(y+1)²=25",
+            "kk": "(x−2)²+(y+1)²=25"
+          },
+          {
+            "en": "(5−2)²+(3+1)²=9+16",
+            "ru": "(5−2)²+(3+1)²=9+16",
+            "kk": "(5−2)²+(3+1)²=9+16"
+          },
+          {
+            "en": "25=25; (5,3)",
+            "ru": "25=25; (5,3)",
+            "kk": "25=25; (5,3)"
+          }
+        ],
+        "check": {
+          "en": "√(3²+4²)=5",
+          "ru": "√(3²+4²)=5",
+          "kk": "√(3²+4²)=5"
+        },
+        "trap": {
+          "en": "Use coordinate differences from the center, not from the origin.",
+          "ru": "Используй разности координат от центра, а не от начала координат.",
+          "kk": "Координаталар айырмасын бас нүктеден емес, центрден ал."
+        },
+        "alternative": {
+          "en": "Plot the center and use a 3–4–5 right triangle.",
+          "ru": "Отметь центр и используй прямоугольный треугольник 3–4–5.",
+          "kk": "Центрді белгілеп, 3–4–5 тікбұрышты үшбұрышын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A circle centered at (−1,2) passes through (5,10). Find its radius.",
+            "ru": "Окружность с центром (−1,2) проходит через (5,10). Найди радиус.",
+            "kk": "Центрі (−1,2) шеңбер (5,10) нүктесінен өтеді. Радиусын тап."
+          },
+          "answer": "10",
+          "solution": {
+            "en": "√(6²+8²)=10",
+            "ru": "√(6²+8²)=10",
+            "kk": "√(6²+8²)=10"
+          }
+        },
+        "option_rationales": {
+          "(2,5)": {
+            "en": "Squared distance is 36.",
+            "ru": "Квадрат расстояния 36.",
+            "kk": "Қашықтық квадраты 36."
+          },
+          "(5,3)": {
+            "en": "Squared distance is 25.",
+            "ru": "Квадрат расстояния 25.",
+            "kk": "Қашықтық квадраты 25."
+          },
+          "(6,3)": {
+            "en": "Squared distance is 32.",
+            "ru": "Квадрат расстояния 32.",
+            "kk": "Қашықтық квадраты 32."
+          },
+          "(-3,-1/2)": {
+            "en": "Squared distance is 25.25, not 25.",
+            "ru": "Квадрат расстояния 25,25, не 25.",
+            "kk": "Қашықтық квадраты 25 емес, 25.25."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-21",
@@ -4172,7 +5368,105 @@
           "kk": "6π"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Arc length is radius times central angle in radians.",
+          "ru": "Длина дуги равна радиусу, умноженному на центральный угол в радианах.",
+          "kk": "Доға ұзындығы радиус пен радиандағы центрлік бұрыштың көбейтіндісіне тең."
+        },
+        "hint": {
+          "en": "Check that the angle is given in radians.",
+          "ru": "Убедись, что угол дан в радианах.",
+          "kk": "Бұрыш радианмен берілгенін тексер."
+        },
+        "progressive_hints": [
+          {
+            "en": "Check that the angle is given in radians.",
+            "ru": "Убедись, что угол дан в радианах.",
+            "kk": "Бұрыш радианмен берілгенін тексер."
+          },
+          {
+            "en": "Use s=rθ.",
+            "ru": "Примени s=rθ.",
+            "kk": "s=rθ формуласын қолдан."
+          },
+          {
+            "en": "Simplify the product while retaining π.",
+            "ru": "Упрости произведение, сохраняя π.",
+            "kk": "π-ді сақтап, көбейтіндіні ықшамда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "s=rθ",
+            "ru": "s=rθ",
+            "kk": "s=rθ"
+          },
+          {
+            "en": "s=6×π/3",
+            "ru": "s=6×π/3",
+            "kk": "s=6×π/3"
+          },
+          {
+            "en": "s=2π",
+            "ru": "s=2π",
+            "kk": "s=2π"
+          }
+        ],
+        "check": {
+          "en": "θ/(2π)=1/6; circumference=12π; arc=2π",
+          "ru": "θ/(2π)=1/6; circumference=12π; arc=2π",
+          "kk": "θ/(2π)=1/6; circumference=12π; arc=2π"
+        },
+        "trap": {
+          "en": "Do not use the sector area formula for arc length.",
+          "ru": "Не используй формулу площади сектора для длины дуги.",
+          "kk": "Доға ұзындығына сектор ауданы формуласын қолданба."
+        },
+        "alternative": {
+          "en": "Find the fraction of the circumference represented by the angle.",
+          "ru": "Найди долю длины окружности, соответствующую углу.",
+          "kk": "Бұрышқа сәйкес шеңбер ұзындығының үлесін тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A circle has radius 12 and central angle π/4. Arc length is kπ. Find k.",
+            "ru": "Радиус 12, центральный угол π/4. Длина дуги kπ. Найди k.",
+            "kk": "Радиус 12, центрлік бұрыш π/4. Доға ұзындығы kπ. k тап."
+          },
+          "answer": "3",
+          "solution": {
+            "en": "12×π/4=3π",
+            "ru": "12×π/4=3π",
+            "kk": "12×π/4=3π"
+          }
+        },
+        "option_rationales": {
+          "π": {
+            "en": "Half the correct length.",
+            "ru": "Половина верной длины.",
+            "kk": "Дұрыс ұзындықтың жартысы."
+          },
+          "2π": {
+            "en": "Correct arc length.",
+            "ru": "Верная длина дуги.",
+            "kk": "Дұрыс доға ұзындығы."
+          },
+          "3π": {
+            "en": "Uses an incorrect factor of the circumference.",
+            "ru": "Неверная доля окружности.",
+            "kk": "Шеңбер ұзындығының қате үлесі."
+          },
+          "6π": {
+            "en": "Fails to divide by 3.",
+            "ru": "Не делит на 3.",
+            "kk": "3-ке бөлмейді."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-2-22",
@@ -4226,7 +5520,105 @@
           "kk": "4/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Tangent gives opposite/adjacent; sine gives opposite/hypotenuse.",
+          "ru": "Тангенс — противолежащий катет к прилежащему; синус — к гипотенузе.",
+          "kk": "Тангенс — қарсы катеттің іргелеске қатынасы; синус — қарсы катеттің гипотенузаға қатынасы."
+        },
+        "hint": {
+          "en": "Use 3 and 4 as proportional leg lengths.",
+          "ru": "Возьми 3 и 4 как пропорциональные длины катетов.",
+          "kk": "3 пен 4-ті пропорционал катет ұзындықтары ретінде ал."
+        },
+        "progressive_hints": [
+          {
+            "en": "Use 3 and 4 as proportional leg lengths.",
+            "ru": "Возьми 3 и 4 как пропорциональные длины катетов.",
+            "kk": "3 пен 4-ті пропорционал катет ұзындықтары ретінде ал."
+          },
+          {
+            "en": "Find the proportional hypotenuse with Pythagoras.",
+            "ru": "Найди пропорциональную гипотенузу по Пифагору.",
+            "kk": "Пифагор бойынша пропорционал гипотенузаны тап."
+          },
+          {
+            "en": "Divide the opposite leg by that hypotenuse.",
+            "ru": "Противолежащий катет раздели на гипотенузу.",
+            "kk": "Қарсы катетті гипотенузаға бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "opposite:adjacent=3:4",
+            "ru": "opposite:adjacent=3:4",
+            "kk": "opposite:adjacent=3:4"
+          },
+          {
+            "en": "hypotenuse=√(3²+4²)=5",
+            "ru": "hypotenuse=√(3²+4²)=5",
+            "kk": "hypotenuse=√(3²+4²)=5"
+          },
+          {
+            "en": "sin θ=3/5",
+            "ru": "sin θ=3/5",
+            "kk": "sin θ=3/5"
+          }
+        ],
+        "check": {
+          "en": "(3/5)/(4/5)=3/4",
+          "ru": "(3/5)/(4/5)=3/4",
+          "kk": "(3/5)/(4/5)=3/4"
+        },
+        "trap": {
+          "en": "Do not confuse tangent with sine or cosine.",
+          "ru": "Не путай тангенс с синусом или косинусом.",
+          "kk": "Тангенсті синуспен не косинуспен шатастырма."
+        },
+        "alternative": {
+          "en": "Use sin²θ+cos²θ=1 and sinθ/cosθ=3/4.",
+          "ru": "Используй sin²θ+cos²θ=1 и sinθ/cosθ=3/4.",
+          "kk": "sin²θ+cos²θ=1 және sinθ/cosθ=3/4 қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For acute θ with tan θ=5/12, find sin θ.",
+            "ru": "Для острого θ с tan θ=5/12 найди sin θ.",
+            "kk": "tan θ=5/12 болатын сүйір θ үшін sin θ тап."
+          },
+          "answer": "5/13",
+          "solution": {
+            "en": "√(5²+12²)=13; sin θ=5/13",
+            "ru": "√(5²+12²)=13; sin θ=5/13",
+            "kk": "√(5²+12²)=13; sin θ=5/13"
+          }
+        },
+        "option_rationales": {
+          "3/5": {
+            "en": "Correct opposite/hypotenuse.",
+            "ru": "Верное отношение катета к гипотенузе.",
+            "kk": "Қарсы катеттің гипотенузаға дұрыс қатынасы."
+          },
+          "4/5": {
+            "en": "This is cosine.",
+            "ru": "Это косинус.",
+            "kk": "Бұл косинус."
+          },
+          "3/4": {
+            "en": "This is tangent.",
+            "ru": "Это тангенс.",
+            "kk": "Бұл тангенс."
+          },
+          "4/3": {
+            "en": "This is cotangent and exceeds 1.",
+            "ru": "Это котангенс, больше 1.",
+            "kk": "Бұл котангенс, 1-ден үлкен."
+          }
+        }
+      }
     }
   ]
 }
