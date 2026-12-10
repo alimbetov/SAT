@@ -1,0 +1,7 @@
+# R1B / R1C candidate / R2A queue
+
+Exact source commit: 6397f4ee197022d38a28cac4792ec3b6c3c9c191. All 14 canonical banks read, declared counts and unique IDs checked. Source registry unchanged. All 1301 classified by purpose, not independently validated. Counts: {"scopeCounts":{"PREREQUISITE":272,"SAT_MATH_CANDIDATE":809,"OUTSIDE_SAT":100,"SAT_RW_CANDIDATE":120},"states":{"NOT_APPLICABLE":372,"PENDING_CONTENT_REVIEW":334,"AUTHOR_CANDIDATE":595},"domains":{"Algebra":166,"Advanced Math":266,"Problem-Solving and Data Analysis":204,"Geometry and Trigonometry":129,"Information and Ideas":31,"Craft and Structure":32,"Expression of Ideas":27,"Standard English Conventions":30},"difficulty":{"L3":49,"L4":11,"UNLABELED":125,"Easy":157,"Medium":274,"Hard":166,"750–800":27}}.
+
+R1C: metadata-based proposed mappings only; ambiguous skills and timed items remain pending content review. No claim of official skill coverage until independently verified. Editorial Hard and 750–800 labels do not imply calibrated score bands.
+
+R2A: 120 review queue entries are PENDING, bound to source blob and ID. Independent reviewer must check key, evidence, distractors, authenticity, translation, transfer and difficulty; record identity, evidence and decision. Revisions invalidate stale evidence. R2B plan 120→180→240→300 is a proposed quota, not admitted content. No question or runtime changes. R1A and this increment require separate exact-SHA CI acceptance; no claim of passing CI in this file.
