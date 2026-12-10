@@ -1,3 +1,6 @@
 # MATH-EXTRA-GAZ-R1
 
 R1.1: first 20 linear equations. Existing stems/keys preserved; trilingual authored candidate concepts, hints, worked steps, checks, traps, alternatives, per-option rationales and separate transfers. Math notation is language neutral where appropriate. This is 20/100 Algebra, 187/849 math, 291/1149 total EXTRA. Independent pedagogical review and exact-SHA CI pending. R1.2–R1.5: two-variable equations, linear functions, inequalities, systems (20 each).
+
+## R1.2–R1.5
+80 additional lessons covering two-variable linear equations, linear functions, inequalities, and systems of equations (20 each). All 100 Algebra Drill records now have EXTRA author-candidate material. Shared localized concept/hint/trap rules by concept, individual worked calculations, checks, alternatives and separate transfer exercises. Exact source question fields remain unchanged; original 100 question keys preserved. Math 267/849 and overall 371/1149 structurally covered. CI and independent pedagogical/linguistic review pending; no new graph JSON models added in this increment (graphing described as an alternative method). Tests verify per-question transfer grading, option rationale counts, language and mapping, not independent proof of learning.

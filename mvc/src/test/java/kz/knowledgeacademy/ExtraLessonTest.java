@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(291,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(291,transfers);
+            assertEquals(371,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(371,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -37,6 +37,19 @@ class ExtraLessonTest {
             assertFalse(bank.checkTransfer("da",n,lang,"wrong answer").orElseThrow().correct());
             var q=bank.question("da",n,lang);
             assertEquals(q.options().size(),lesson.options().size());
+        }
+    }
+    @Test void remainingAlgebraSkillsExtraAndTransferKeys(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var expected=java.util.List.of("7","1","6","5","-2","11","11","3.75","2/5","8","2","-3/2","4","6","-6","0","9","5","-2/3","3","9","7","-6","37","2","3","12","6","2","1","5","3","5/2","10","9","-3","3","7","4","9","1","0","6","-5","0","1","-3","7","-4","6","-3","0","-3","4","7","1","1","4","-3","20","4","8","9","2","0","infinite","5","40","0","-4","4","5","6","5","6","1","infinite","20","6","16/3");
+        assertEquals(80,expected.size());
+        for(String lang:new String[]{"ru","kk","en"})for(int n=21;n<=100;n++){
+            var lesson=bank.extra("da",n,lang).orElseThrow();
+            assertEquals(3,lesson.steps().size(),"da/"+n);
+            assertTrue(bank.checkTransfer("da",n,lang,expected.get(n-21)).orElseThrow().correct(),"da/"+n);
+            assertFalse(bank.checkTransfer("da",n,lang,"wrong answer").orElseThrow().correct());
+            assertEquals(bank.question("da",n,lang).options().size(),lesson.options().size());
+            assertFalse(bank.question("da",n,lang).hint().isBlank());
         }
     }
     @Test void transferUsesSeparateAnswer(){
