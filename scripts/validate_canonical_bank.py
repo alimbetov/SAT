@@ -90,14 +90,18 @@ def main():
             grades = Counter(q.get("grade") for q in qs)
             require(grades[6] == grades[9] and sum(grades.values()) == len(qs), "CS grade balance")
             require(all(localized(q["explanation"]) and localized(q["stem"]) for q in qs), "CS localization")
+        if bank_id == "dm":
+            require(all(localized(q["explanation"]) and localized(q["stem"]) and all(localized(o) for o in q["options_localized"]) for q in qs), "math diagnostic localization regression")
+        if bank_id == "de":
+            require(all(localized(q["explanation"]) for q in qs), "English diagnostic localization regression")
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1101, "inventory regression")
-    require(metrics["trilingual"] >= 417, "trilingual coverage regression")
-    require(metrics["extra"] >= 48, "EXTRA coverage regression")
-    require(metrics["trace"] >= 3, "trace coverage regression")
-    require(metrics["graph"] >= 1, "graph coverage regression")
+    require(len(ids) >= 1103, "inventory regression")
+    require(metrics["trilingual"] >= 479, "trilingual coverage regression")
+    require(metrics["extra"] >= 56, "EXTRA coverage regression")
+    require(metrics["trace"] >= 5, "trace coverage regression")
+    require(metrics["graph"] >= 2, "graph coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
     print("NOT COVERED: independent correctness, translation quality, semantic duplicates, mastery or official SAT score.")
 
