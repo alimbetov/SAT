@@ -105,6 +105,135 @@ SPLIT_CANDIDATES = {
         "R13-SM-030": "math.adv.equivalent_expressions",
     },
 }
+# Topic-level author mapping based on the stems of all 124 mixed/timed items.
+# Distinct source groups remain distinct until micro-skill review.
+MIXED_TIMED_TOPICS = {
+    "mm": {
+        "Linear equation": "math.alg.linear_equations",
+        "Infinite solutions": "math.alg.linear_equations",
+        "Number of solutions": "math.alg.linear_equations",
+        "Slope": "math.alg.linear_functions",
+        "y-intercept": "math.alg.linear_functions",
+        "Equation of a line": "math.alg.linear_functions",
+        "x-intercept": "math.alg.linear_equations_two_variables",
+        "Parallel lines": "math.alg.linear_functions",
+        "Perpendicular lines": "math.alg.linear_functions",
+        "Linear system": "math.alg.systems_of_equations",
+        "System number of solutions": "math.alg.systems_of_equations",
+        "Inequality": "math.alg.linear_inequalities",
+        "Word problem / inequality": "math.alg.linear_inequalities",
+        "Inequality in two variables": "math.alg.linear_inequalities",
+        "Linear function": "math.alg.linear_functions",
+        "Slope interpretation": "math.alg.linear_functions",
+        "Parameter / infinite solutions": "math.alg.linear_equations",
+        "Word problem": "math.alg.linear_equations",
+        "Quadratic roots": "math.adv.quadratics",
+        "Vertex": "math.adv.quadratics",
+        "Discriminant / parameter": "math.adv.quadratics",
+        "Factoring": "math.adv.equivalent_expressions",
+        "Equivalent expressions": "math.adv.rational_expressions_equations",
+        "Factor theorem": "math.adv.polynomial_functions",
+        "Remainder theorem": "math.adv.polynomial_functions",
+        "Exponential growth": "math.adv.exponential_functions",
+        "Exponential decay": "math.adv.exponential_functions",
+        "Exponential equation": "math.adv.exponential_functions",
+        "Rational equation": "math.adv.rational_expressions_equations",
+        "Rational restrictions": "math.adv.rational_expressions_equations",
+        "Radical equation": "math.adv.radicals_and_radical_equations",
+        "Extraneous solution": "math.adv.radicals_and_radical_equations",
+        "Absolute value": "math.adv.absolute_value",
+        "Nonlinear system": "math.adv.nonlinear_equations_systems",
+        "Line-parabola intersections": "math.adv.nonlinear_equations_systems",
+        "Quadratic representation": "math.adv.quadratics",
+        "Parameter / roots": "math.adv.quadratics",
+        "Rational + quadratic reasoning": "math.adv.rational_expressions_equations",
+        "Ratio": "math.psd.ratios_rates_units",
+        "Unit rate": "math.psd.ratios_rates_units",
+        "Unit conversion": "math.psd.ratios_rates_units",
+        "Percentage increase": "math.psd.percentages",
+        "Reverse percentage": "math.psd.percentages",
+        "Percent change": "math.psd.percentages",
+        "Mean": "math.psd.one_variable_statistics",
+        "Missing value from mean": "math.psd.one_variable_statistics",
+        "Median": "math.psd.one_variable_statistics",
+        "IQR": "math.psd.one_variable_statistics",
+        "Standard deviation": "math.psd.one_variable_statistics",
+        "Scatterplot association": "math.psd.two_variable_data_scatterplots",
+        "Linear model": "math.psd.two_variable_data_scatterplots",
+        "Residual": "math.psd.two_variable_data_scatterplots",
+        "Probability": "math.psd.probability_conditional_probability",
+        "Conditional probability": "math.psd.probability_conditional_probability",
+        "Sampling": "math.psd.sampling_margin_of_error",
+        "Margin of error": "math.psd.sampling_margin_of_error",
+        "Sample size / margin of error": "math.psd.sampling_margin_of_error",
+        "Experiment / causation": "math.psd.observational_studies_experiments",
+        "Rectangle area": "math.geo.area_volume",
+        "Perimeter": "math.geo.area_volume",
+        "Triangle area": "math.geo.area_volume",
+        "Surface area": "math.geo.area_volume",
+        "Circle circumference": "math.geo.circles",
+        "Circle area": "math.geo.circles",
+        "Arc length": "math.geo.circles",
+        "Sector area": "math.geo.circles",
+        "Tangent": "math.geo.circles",
+        "Circle equation": "math.geo.circles",
+        "Completing the square": "math.geo.circles",
+        "Triangle angles": "math.geo.lines_angles_triangles",
+        "Exterior angle": "math.geo.lines_angles_triangles",
+        "Similar triangles": "math.geo.lines_angles_triangles",
+        "Pythagorean theorem": "math.geo.right_triangles_trigonometry",
+        "45-45-90 triangle": "math.geo.right_triangles_trigonometry",
+        "30-60-90 triangle": "math.geo.right_triangles_trigonometry",
+        "Sine": "math.geo.right_triangles_trigonometry",
+        "Complementary trig": "math.geo.right_triangles_trigonometry",
+        "Degrees/radians": "math.geo.right_triangles_trigonometry"
+    },
+    "tm": {
+        "Linear equation": "math.alg.linear_equations",
+        "Slope": "math.alg.linear_functions",
+        "Linear equation/function": "math.alg.linear_functions",
+        "System of equations": "math.alg.systems_of_equations",
+        "Linear inequality": "math.alg.linear_inequalities",
+        "Factoring": "math.adv.equivalent_expressions",
+        "Quadratic roots": "math.adv.quadratics",
+        "Vertex": "math.adv.quadratics",
+        "Exponential equation": "math.adv.exponential_functions",
+        "Exponential decay": "math.adv.exponential_functions",
+        "Radical equation": "math.adv.radicals_and_radical_equations",
+        "Rational restriction": "math.adv.rational_expressions_equations",
+        "Percent decrease": "math.psd.percentages",
+        "Mean / outlier": "math.psd.one_variable_statistics",
+        "Margin of error": "math.psd.sampling_margin_of_error",
+        "Pythagorean theorem": "math.geo.right_triangles_trigonometry",
+        "30-60-90 triangle": "math.geo.right_triangles_trigonometry",
+        "Circle area": "math.geo.circles",
+        "Circle equation": "math.geo.circles",
+        "Linear model": "math.alg.linear_functions",
+        "Discriminant / parameter": "math.adv.quadratics",
+        "Experiment design": "math.psd.observational_studies_experiments",
+        "Linear parameter / infinite solutions": "math.alg.linear_equations",
+        "Perpendicular lines": "math.alg.linear_functions",
+        "Linear system": "math.alg.systems_of_equations",
+        "Linear inequality / word problem": "math.alg.linear_inequalities",
+        "Linear function from two points": "math.alg.linear_functions",
+        "Quadratic vertex": "math.adv.quadratics",
+        "Roots / coefficient relationships": "math.adv.quadratics",
+        "Factor theorem / parameter": "math.adv.polynomial_functions",
+        "Exponential growth": "math.adv.exponential_functions",
+        "Equivalent exponential expression": "math.adv.exponential_functions",
+        "Rational equation": "math.adv.rational_expressions_equations",
+        "Radical equation / extraneous candidate": "math.adv.radicals_and_radical_equations",
+        "Absolute-value inequality": "math.adv.absolute_value",
+        "Weighted mean": "math.psd.one_variable_statistics",
+        "Probability without replacement": "math.psd.probability_conditional_probability",
+        "Sample size / margin of error": "math.psd.sampling_margin_of_error",
+        "Residual": "math.psd.two_variable_data_scatterplots",
+        "Similar triangles": "math.geo.lines_angles_triangles",
+        "Circle / distance": "math.geo.circles",
+        "Arc length in radians": "math.geo.circles",
+        "Trigonometry": "math.geo.right_triangles_trigonometry"
+    }
+}
 METRICS = ("extra", "hints", "mnemonic", "recall", "transfer")
 
 
@@ -115,6 +244,8 @@ def raw_id(bank, skill):
 
 
 def topic_candidate(bank, skill):
+    if bank in MIXED_TIMED_TOPICS:
+        return MIXED_TIMED_TOPICS[bank].get(skill)
     if bank == "fm" and skill in FOUNDATION_TOPICS:
         return "math.foundation." + skill
     if bank == "sm":
@@ -236,6 +367,11 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
+    assert len(MIXED_TIMED_TOPICS["mm"]) == 78
+    assert len(MIXED_TIMED_TOPICS["tm"]) == 43
+    assert topic_candidate("mm", "Linear model") == "math.psd.two_variable_data_scatterplots"
+    assert topic_candidate("tm", "Linear model") == "math.alg.linear_functions"
+    assert topic_candidate("mm", "Completing the square") == "math.geo.circles"
     assert len(SAT_MATH_TOPICS) == 48
     assert len(FOUNDATION_TOPICS) == 16
     assert len(set(SPLIT_CANDIDATES[("sm", "inequality_count")].values())) == 2
