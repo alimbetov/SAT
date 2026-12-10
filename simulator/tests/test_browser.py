@@ -44,6 +44,18 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#bank").select_option(bank)
         expect(self.page.locator("#meta")).to_contain_text(prefix)
 
+    def test_external_sat_resources_localized(self):
+        self.select_hero("Iron Man")
+        for lang, title in [("ru", "Дополнительные ресурсы SAT"), ("kk", "Қосымша SAT ресурстары"), ("en", "Additional SAT resources")]:
+            self.page.locator("#lang").select_option(lang)
+            expect(self.page.locator("#satResourcesTitle")).to_have_text(title)
+            for selector, href in [("#khanAcademyLink", "https://www.khanacademy.org/test-prep"), ("#bluebookLink", "https://satsuite.collegeboard.org/practice/bluebook")]:
+                link = self.page.locator(selector)
+                expect(link).to_be_visible()
+                expect(link).to_have_attribute("href", href)
+                expect(link).to_have_attribute("target", "_blank")
+                expect(link).to_have_attribute("rel", "noopener noreferrer")
+
     def test_profile_choice_permutation_pilot(self):
         self.select_hero("Iron Man")
         self.change_bank("de", "D1-EN-A1-02-Q1")
