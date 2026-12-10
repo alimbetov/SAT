@@ -1,4 +1,22 @@
-# SAT Training Simulator — R1
+# SAT Training Simulator — Family MVP
+
+## Current family launch
+
+The current shared bank has 1,301 IDs in 14 JSON files: 849 math, 352 English (including 120 SAT R&W), 100 school CS. All 1,301 have structured trilingual explanations, worked steps, three progressive hints and transfer exercises; 452 have mnemonic and recall fields. These are structural counts, not independent academic acceptance. The 50 hero IDs and the existing localStorage key remain unchanged. Grade 6 and 9 optional routes recommend existing banks and choose the explanation style; they do not restrict the catalog or assert a fully grade-aligned curriculum. The BLUEPRINTS bank is not imported in this release.
+
+From the root of the SAT repository:
+
+```sh
+docker compose -f simulator/compose.yaml up -d --build --force-recreate --wait
+```
+
+Open http://localhost:8080/simulator/ and hard-refresh if an older page is cached. Select a different hero per child. Select Grade 6 Foundation or Grade 9 SAT Bridge and the explanation language. Existing progress is retained only at the same browser origin, provided browser data is not cleared. No password or cross-device synchronization. Do not enter identifying student information or use as a protected exam.
+
+Optional trusted private home LAN only: set SAT_BIND to the computer's LAN address (and optionally SAT_PORT), recreate the container and open that address from a device on the same network. Restrict firewall access to the home network; do not forward the port on a router or expose it to the Internet. Each device/browser/origin has its own progress. The default binds only to loopback.
+
+The earlier R1–R8 sections below are historical snapshots, not current inventory. Exact-commit CI and family usability review are required before labeling this release accepted.
+
+## Historical R1 documentation
 
 ## Local launch
 

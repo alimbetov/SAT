@@ -962,5 +962,61 @@ class SimulatorTests(unittest.TestCase):
         self.change_bank("ef", "R13-EF-001")
         expect(self.page.locator("#questionPanel")).to_be_visible()
 
+    def test_family_full_bank_inventory_and_trilingual_pedagogy(self):
+        expect(self.page.locator("#familyInventory")).to_contain_text("1301")
+        result = self.page.evaluate("""async () => {
+            const ids = new Set(), totals = {questions:0, explanations:0, lessons:0, hints:0, transfers:0, memory:0};
+            const tri = x => ["kk","ru","en"].every(l => typeof x?.[l] === "string" && x[l].trim());
+            for(const [title,file,count] of Object.values(sources)){
+                const response = await fetch("../practice/question_bank/"+file,{cache:"no-store"});
+                if(!response.ok) throw Error(file+" "+response.status);
+                const {questions} = await response.json();
+                if(questions.length!==count) throw Error(file+" count");
+                for(const q of questions){
+                    if(!q.id||ids.has(q.id))throw Error("Duplicate "+q.id);
+                    ids.add(q.id); totals.questions++;
+                    const p=q.pedagogy||{};
+                    if(tri(q.explanation))totals.explanations++;
+                    if(tri(p.concept)&&p.steps?.length&&p.steps.every(tri))totals.lessons++;
+                    if(p.progressive_hints?.length===3&&p.progressive_hints.every(tri))totals.hints++;
+                    if(tri(p.transfer?.prompt)&&tri(p.transfer?.solution)&&String(p.transfer?.answer??"").trim())totals.transfers++;
+                    if(tri(p.mnemonic)&&tri(p.recall_prompt))totals.memory++;
+                }
+            }
+            return totals;
+        }""")
+        self.assertEqual(result["questions"],1301)
+        for field in ("explanations","lessons","hints","transfers"):
+            self.assertEqual(result[field],result["questions"],field)
+        self.assertGreaterEqual(result["memory"],452)
+
+    def test_family_routes_are_optional_localized_and_profile_scoped(self):
+        self.select_hero("Iron Man")
+        self.answer_math("7/8")
+        self.page.locator("#familyRouteSelect").select_option("grade6")
+        expect(self.page.locator("#familyRouteBanks button")).to_have_count(6)
+        expect(self.page.locator("#coachAge")).to_have_value("junior")
+        self.page.locator('#familyRouteBanks button[data-bank="cs"]').click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-001")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#familyRouteTitle")).to_have_text("Оқу бағыты")
+        self.page.reload()
+        self.select_hero("Iron Man")
+        expect(self.page.locator("#familyRouteSelect")).to_have_value("grade6")
+        expect(self.page.locator("#bank")).to_have_value("cs")
+        self.assertEqual(self.page.evaluate("state().answers['R13-FM-001'].correct"),True)
+        self.page.locator("#logout").click()
+        self.select_hero("Black Widow")
+        expect(self.page.locator("#familyRouteSelect")).to_have_value("free")
+        self.page.locator("#familyRouteSelect").select_option("grade9")
+        expect(self.page.locator("#familyRouteBanks button")).to_have_count(9)
+        expect(self.page.locator("#coachAge")).to_have_value("senior")
+        self.page.locator('#familyRouteBanks button[data-bank="rw"]').click()
+        expect(self.page.locator("#meta")).to_contain_text("R13-RW-001")
+        self.page.locator("#bank").select_option("ef")
+        expect(self.page.locator("#meta")).to_contain_text("R13-EF-001")
+        self.page.set_viewport_size({"width": 360, "height": 800})
+        self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
