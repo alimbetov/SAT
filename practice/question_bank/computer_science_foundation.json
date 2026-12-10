@@ -1,0 +1,907 @@
+{
+  "schema_version": "cs-foundation/1",
+  "status": "candidate",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3.",
+  "questions": [
+    {
+      "id": "CS-001",
+      "subject": "Computer Science",
+      "skill": "information_units",
+      "grade": 6,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сколько бит в 3 байтах?",
+        "kk": "3 байтта неше бит бар?",
+        "en": "How many bits are in 3 bytes?"
+      },
+      "answer": "24",
+      "explanation": {
+        "ru": "1 байт = 8 бит. Умножаем 3 на 8. Бит — одна двоичная позиция, а байт — группа из восьми бит.",
+        "kk": "1 байт = 8 бит. 3-ті 8-ге көбейтеміз. Бит — бір екілік разряд, байт — сегіз биттен тұратын топ.",
+        "en": "1 byte = 8 bits. Multiply 3 by 8. A bit is one binary digit; a byte groups eight bits."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Сколько бит в 5 байтах?",
+          "kk": "5 байтта неше бит бар?",
+          "en": "How many bits are in 5 bytes?"
+        },
+        "answer": "40"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-002",
+      "subject": "Computer Science",
+      "skill": "information_units",
+      "grade": 6,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Файл занимает 2 КиБ (KiB). Сколько это байт?",
+        "kk": "Файл 2 КиБ (KiB) орын алады. Бұл неше байт?",
+        "en": "A file occupies 2 KiB. How many bytes is that?"
+      },
+      "answer": "2048",
+      "explanation": {
+        "ru": "1 КиБ = 1024 байта, в отличие от 1 кБ = 1000 байт. Поэтому 2 × 1024 = 2048.",
+        "kk": "1 КиБ = 1024 байт, ал 1 кБ = 1000 байт. Сондықтан 2 × 1024 = 2048.",
+        "en": "1 KiB = 1024 bytes, unlike 1 kB = 1000 bytes. Thus 2 × 1024 = 2048."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Сколько байт в 4 КиБ?",
+          "kk": "4 КиБ-та неше байт бар?",
+          "en": "How many bytes are in 4 KiB?"
+        },
+        "answer": "4096"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-003",
+      "subject": "Computer Science",
+      "skill": "binary",
+      "grade": 6,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Переведи двоичное число 1011₂ в десятичную систему.",
+        "kk": "1011₂ екілік санын ондық жүйеге ауыстыр.",
+        "en": "Convert binary 1011₂ to decimal."
+      },
+      "answer": "11",
+      "explanation": {
+        "ru": "Разряды справа налево имеют веса 1, 2, 4, 8. Вычисляем 1×8+0×4+1×2+1×1=11. Нулевой разряд не добавляет ничего.",
+        "kk": "Оңнан солға қарай разрядтардың салмақтары 1, 2, 4, 8. 1×8+0×4+1×2+1×1=11. Нөлдік разряд мән қоспайды.",
+        "en": "From right to left, place values are 1, 2, 4, 8. Compute 1×8+0×4+1×2+1×1=11. A zero digit contributes nothing."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Переведи 1101₂ в десятичную систему.",
+          "kk": "1101₂ санын ондық жүйеге ауыстыр.",
+          "en": "Convert 1101₂ to decimal."
+        },
+        "answer": "13"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-004",
+      "subject": "Computer Science",
+      "skill": "binary",
+      "grade": 6,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Запиши десятичное число 18 в двоичной системе (без индекса).",
+        "kk": "18 ондық санын екілік жүйеде жаз (индекссіз).",
+        "en": "Write decimal 18 in binary (digits only)."
+      },
+      "answer": "10010",
+      "explanation": {
+        "ru": "18=16+2=2⁴+2¹. Ставим единицы в разрядах 16 и 2, остальные нули: 10010.",
+        "kk": "18=16+2=2⁴+2¹. 16 және 2 разрядтарына бірлік, қалғандарына нөл қоямыз: 10010.",
+        "en": "18=16+2=2⁴+2¹. Set the 16 and 2 places to 1, and the others to 0: 10010."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Запиши 21 в двоичной системе.",
+          "kk": "21 санын екілік жүйеде жаз.",
+          "en": "Write 21 in binary."
+        },
+        "answer": "10101"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-005",
+      "subject": "Computer Science",
+      "skill": "variables",
+      "grade": 6,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Какое значение x после выполнения кода Python?\nx = 4\nx = x + 3\nx = x * 2",
+        "kk": "Python коды орындалғаннан кейін x мәні қандай?\nx = 4\nx = x + 3\nx = x * 2",
+        "en": "What is x after the Python code executes?\nx = 4\nx = x + 3\nx = x * 2"
+      },
+      "answer": "14",
+      "explanation": {
+        "ru": "Присваивание заменяет текущее значение. Сначала x=4, затем x=7, после умножения x=14. Знак = в Python здесь не математическое равенство.",
+        "kk": "Меншіктеу ағымдағы мәнді ауыстырады. Алдымен x=4, кейін x=7, көбейткеннен кейін x=14. Мұндағы = математикалық теңдік емес.",
+        "en": "Assignment replaces the current value. First x=4, then x=7, then x=14. Here = is assignment, not mathematical equality."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Чему равно x после x=5; x=x-2; x=x*4?",
+          "kk": "x=5; x=x-2; x=x*4 амалдарынан кейін x неге тең?",
+          "en": "What is x after x=5; x=x-2; x=x*4?"
+        },
+        "answer": "12"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-006",
+      "subject": "Computer Science",
+      "skill": "integer_arithmetic",
+      "grade": 6,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Чему равно 17 % 5 в Python?",
+        "kk": "Python тілінде 17 % 5 неге тең?",
+        "en": "What is 17 % 5 in Python?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Оператор % возвращает остаток. 17=5×3+2, значит остаток 2. Это не вычисление процентов.",
+        "kk": "% операторы қалдықты қайтарады. 17=5×3+2, демек қалдық 2. Бұл пайыз есептеу емес.",
+        "en": "The % operator returns the remainder. 17=5×3+2, so the remainder is 2. It is not a percentage operation."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Вычисли 29 % 6.",
+          "kk": "29 % 6 мәнін есепте.",
+          "en": "Evaluate 29 % 6."
+        },
+        "answer": "5"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-007",
+      "subject": "Computer Science",
+      "skill": "loops",
+      "grade": 9,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\ns = 0\nfor i in range(1, 5):\n    s += i\nprint(s)",
+        "kk": "Python не шығарады?\ns = 0\nfor i in range(1, 5):\n    s += i\nprint(s)",
+        "en": "What does Python print?\ns = 0\nfor i in range(1, 5):\n    s += i\nprint(s)"
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "range(1,5) содержит 1,2,3,4; правая граница исключена. Сумма меняется 0→1→3→6→10.",
+        "kk": "range(1,5) құрамында 1,2,3,4 бар; оң шекара кірмейді. Қосынды 0→1→3→6→10 болып өзгереді.",
+        "en": "range(1,5) yields 1,2,3,4; the stop value is excluded. The running sum is 0→1→3→6→10."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Чему равна сумма значений range(2,6)?",
+          "kk": "range(2,6) мәндерінің қосындысы қандай?",
+          "en": "What is the sum of range(2,6)?"
+        },
+        "answer": "14"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-008",
+      "subject": "Computer Science",
+      "skill": "loops",
+      "grade": 9,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сколько раз выполнится тело цикла for i in range(2, 10, 3)?",
+        "kk": "for i in range(2, 10, 3) циклінің денесі неше рет орындалады?",
+        "en": "How many times does the body of for i in range(2, 10, 3) execute?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Начало 2, шаг 3, граница 10 не включается. Значения 2,5,8; следующее 11 уже вне диапазона.",
+        "kk": "Басы 2, қадамы 3, 10 шекарасы кірмейді. Мәндер 2,5,8; келесі 11 диапазоннан тыс.",
+        "en": "Start at 2, step by 3, and exclude 10. Values are 2,5,8; the next value 11 is outside the range."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Сколько итераций у range(1, 12, 4)?",
+          "kk": "range(1, 12, 4) неше рет орындалады?",
+          "en": "How many iterations does range(1, 12, 4) produce?"
+        },
+        "answer": "3"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-009",
+      "subject": "Computer Science",
+      "skill": "lists",
+      "grade": 9,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Дан список a = [4, 7, 9, 12]. Чему равно a[2]?",
+        "kk": "a = [4, 7, 9, 12] тізімі берілген. a[2] мәні қандай?",
+        "en": "Given a = [4, 7, 9, 12], what is a[2]?"
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Python использует индексацию с нуля: a[0]=4, a[1]=7, a[2]=9. Индекс 2 обозначает третий элемент.",
+        "kk": "Python индекстеуді нөлден бастайды: a[0]=4, a[1]=7, a[2]=9. 2 индексі үшінші элементті білдіреді.",
+        "en": "Python uses zero-based indexing: a[0]=4, a[1]=7, a[2]=9. Index 2 denotes the third element."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Для b=[8,3,6,1] найди b[1].",
+          "kk": "b=[8,3,6,1] үшін b[1] мәнін тап.",
+          "en": "For b=[8,3,6,1], find b[1]."
+        },
+        "answer": "3"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-010",
+      "subject": "Computer Science",
+      "skill": "functions",
+      "grade": 9,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что вернёт вызов f(4)?\ndef f(x):\n    return 2*x + 1",
+        "kk": "f(4) шақыруы қандай мән қайтарады?\ndef f(x):\n    return 2*x + 1",
+        "en": "What does f(4) return?\ndef f(x):\n    return 2*x + 1"
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Аргумент 4 подставляется в параметр x. Возвращаемое значение 2×4+1=9. return передаёт значение вызывающему коду.",
+        "kk": "4 аргументі x параметріне беріледі. Қайтарылатын мән 2×4+1=9. return мәнді шақырған кодқа береді.",
+        "en": "The argument 4 becomes parameter x. The returned value is 2×4+1=9. return passes the value back to the caller."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Для той же функции найди f(7).",
+          "kk": "Сол функция үшін f(7) мәнін тап.",
+          "en": "For the same function, find f(7)."
+        },
+        "answer": "15"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-011",
+      "subject": "Computer Science",
+      "skill": "spreadsheets",
+      "grade": 6,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В ячейках A1:A3 числа 4, 6, 8. Чему равен результат =AVERAGE(A1:A3)?",
+        "kk": "A1:A3 ұяшықтарында 4, 6, 8 сандары бар. =AVERAGE(A1:A3) нәтижесі қандай?",
+        "en": "Cells A1:A3 contain 4, 6, 8. What is =AVERAGE(A1:A3)?"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "AVERAGE вычисляет среднее арифметическое: (4+6+8)/3=6. Диапазон A1:A3 включает обе границы.",
+        "kk": "AVERAGE арифметикалық ортаны есептейді: (4+6+8)/3=6. A1:A3 ауқымына екі шекара да кіреді.",
+        "en": "AVERAGE computes the arithmetic mean: (4+6+8)/3=6. A1:A3 includes both endpoints."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Найди среднее 2, 5, 8 в электронной таблице.",
+          "kk": "Электрондық кестеде 2, 5, 8 сандарының ортасын тап.",
+          "en": "Find the spreadsheet average of 2, 5, 8."
+        },
+        "answer": "5"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-012",
+      "subject": "Computer Science",
+      "skill": "algorithm_complexity",
+      "grade": 9,
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В худшем случае линейный поиск проверяет все элементы списка из 80 элементов. Сколько сравнений с искомым значением он выполнит?",
+        "kk": "Ең нашар жағдайда сызықтық іздеу 80 элементтің бәрін тексереді. Ізделетін мәнмен неше салыстыру орындалады?",
+        "en": "In the worst case, linear search checks all 80 list elements. How many comparisons with the target does it perform?"
+      },
+      "answer": "80",
+      "explanation": {
+        "ru": "Линейный поиск сравнивает искомое значение с каждым элементом по очереди. При отсутствии цели проверяет все 80. Рост числа сравнений линейный O(n).",
+        "kk": "Сызықтық іздеу ізделетін мәнді әр элементпен кезекпен салыстырады. Мән жоқ болса, 80 элементтің бәрі тексеріледі. Салыстыру саны сызықтық O(n) өседі.",
+        "en": "Linear search compares the target with each element in turn. If absent, all 80 are checked. The number of comparisons grows linearly, O(n)."
+      },
+      "transfer": {
+        "prompt": {
+          "ru": "Сколько сравнений в худшем случае для 150 элементов?",
+          "kk": "150 элемент үшін ең нашар жағдайда неше салыстыру қажет?",
+          "en": "How many worst-case comparisons for 150 elements?"
+        },
+        "answer": "150"
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-013",
+      "subject": "Computer Science",
+      "skill": "hardware",
+      "grade": 6,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Какой компонент хранит данные временно во время работы программ?",
+        "kk": "Бағдарламалар жұмыс істеп тұрған кезде деректерді қай компонент уақытша сақтайды?",
+        "en": "Which component temporarily stores data while programs run?"
+      },
+      "options_en": [
+        "SSD",
+        "RAM",
+        "Monitor",
+        "Keyboard"
+      ],
+      "options_localized": [
+        {
+          "ru": "SSD",
+          "kk": "SSD",
+          "en": "SSD"
+        },
+        {
+          "ru": "Оперативная память (RAM)",
+          "kk": "Жедел жад (RAM)",
+          "en": "RAM"
+        },
+        {
+          "ru": "Монитор",
+          "kk": "Монитор",
+          "en": "Monitor"
+        },
+        {
+          "ru": "Клавиатура",
+          "kk": "Пернетақта",
+          "en": "Keyboard"
+        }
+      ],
+      "key": "B",
+      "answer_en": "RAM",
+      "explanation": {
+        "ru": "RAM хранит рабочие данные и обычно теряет их при отключении питания. SSD предназначен для долговременного хранения, монитор выводит информацию, клавиатура вводит.",
+        "kk": "RAM жұмыс деректерін сақтайды және қуат өшкенде әдетте олар жоғалады. SSD ұзақ мерзімді сақтауға арналған, монитор ақпаратты шығарады, пернетақта енгізеді.",
+        "en": "RAM holds working data and normally loses it when power is removed. SSD is persistent storage; a monitor outputs information and a keyboard provides input."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-014",
+      "subject": "Computer Science",
+      "skill": "files",
+      "grade": 6,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Какой тип файла обычно содержит табличные данные в текстовом виде?",
+        "kk": "Қай файл түрінде кестелік деректер әдетте мәтін түрінде сақталады?",
+        "en": "Which file type commonly contains tabular data as plain text?"
+      },
+      "options_en": [
+        "PNG",
+        "MP3",
+        "CSV",
+        "EXE"
+      ],
+      "options_localized": [
+        {
+          "ru": "PNG",
+          "kk": "PNG",
+          "en": "PNG"
+        },
+        {
+          "ru": "MP3",
+          "kk": "MP3",
+          "en": "MP3"
+        },
+        {
+          "ru": "CSV",
+          "kk": "CSV",
+          "en": "CSV"
+        },
+        {
+          "ru": "EXE",
+          "kk": "EXE",
+          "en": "EXE"
+        }
+      ],
+      "key": "C",
+      "answer_en": "CSV",
+      "explanation": {
+        "ru": "CSV хранит строки и поля, разделённые разделителем, часто запятой. PNG — изображение, MP3 — звук, EXE — исполняемый файл Windows.",
+        "kk": "CSV жолдар мен бөлгіш арқылы бөлінген өрістерді сақтайды, жиі үтір қолданылады. PNG — кескін, MP3 — дыбыс, EXE — Windows орындалатын файлы.",
+        "en": "CSV stores rows and fields separated by a delimiter, often a comma. PNG is an image, MP3 audio, and EXE a Windows executable."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-015",
+      "subject": "Computer Science",
+      "skill": "logic",
+      "grade": 6,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Чему равно выражение True and False в Python?",
+        "kk": "Python тілінде True and False өрнегі неге тең?",
+        "en": "What is True and False in Python?"
+      },
+      "options_en": [
+        "True",
+        "False",
+        "None",
+        "Error"
+      ],
+      "options_localized": [
+        {
+          "ru": "True",
+          "kk": "True",
+          "en": "True"
+        },
+        {
+          "ru": "False",
+          "kk": "False",
+          "en": "False"
+        },
+        {
+          "ru": "None",
+          "kk": "None",
+          "en": "None"
+        },
+        {
+          "ru": "Ошибка",
+          "kk": "Қате",
+          "en": "Error"
+        }
+      ],
+      "key": "B",
+      "answer_en": "False",
+      "explanation": {
+        "ru": "AND истинно только при истинности обоих операндов. Здесь второй операнд False, поэтому результат False. OR дал бы True.",
+        "kk": "AND екі операнд та ақиқат болғанда ғана ақиқат. Екінші операнд False, сондықтан нәтиже False. OR нәтижесі True болар еді.",
+        "en": "AND is true only when both Boolean operands are true. Here the second is False, so the result is False. OR would yield True."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-016",
+      "subject": "Computer Science",
+      "skill": "conditionals",
+      "grade": 9,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Что выведет код Python?\nx = 7\nif x > 10:\n    print('A')\nelif x > 5:\n    print('B')\nelse:\n    print('C')",
+        "kk": "Python коды не шығарады?\nx = 7\nif x > 10:\n    print('A')\nelif x > 5:\n    print('B')\nelse:\n    print('C')",
+        "en": "What does this Python code print?\nx = 7\nif x > 10:\n    print('A')\nelif x > 5:\n    print('B')\nelse:\n    print('C')"
+      },
+      "options_en": [
+        "A",
+        "C",
+        "A and B",
+        "B"
+      ],
+      "options_localized": [
+        {
+          "ru": "A",
+          "kk": "A",
+          "en": "A"
+        },
+        {
+          "ru": "C",
+          "kk": "C",
+          "en": "C"
+        },
+        {
+          "ru": "A и B",
+          "kk": "A және B",
+          "en": "A and B"
+        },
+        {
+          "ru": "B",
+          "kk": "B",
+          "en": "B"
+        }
+      ],
+      "key": "D",
+      "answer_en": "B",
+      "explanation": {
+        "ru": "7>10 ложно, 7>5 истинно. Выполняется ветка elif. В цепочке if/elif/else выполняется только первая подходящая ветка.",
+        "kk": "7>10 жалған, 7>5 ақиқат. elif тармағы орындалады. if/elif/else тізбегінде алғашқы сәйкес тармақ қана орындалады.",
+        "en": "7>10 is false; 7>5 is true. The elif branch runs. An if/elif/else chain executes only the first matching branch."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-017",
+      "subject": "Computer Science",
+      "skill": "networking",
+      "grade": 9,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Какова основная задача DNS?",
+        "kk": "DNS-тің негізгі қызметі қандай?",
+        "en": "What is a primary purpose of DNS?"
+      },
+      "options_en": [
+        "Resolve domain names to IP addresses",
+        "Encrypt every network packet",
+        "Store all web pages",
+        "Measure CPU speed"
+      ],
+      "options_localized": [
+        {
+          "ru": "Сопоставлять доменные имена с IP-адресами",
+          "kk": "Домен атауларын IP мекенжайларымен сәйкестендіру",
+          "en": "Resolve domain names to IP addresses"
+        },
+        {
+          "ru": "Шифровать каждый сетевой пакет",
+          "kk": "Әр желілік пакетті шифрлау",
+          "en": "Encrypt every network packet"
+        },
+        {
+          "ru": "Хранить все веб-страницы",
+          "kk": "Барлық веб-беттерді сақтау",
+          "en": "Store all web pages"
+        },
+        {
+          "ru": "Измерять скорость процессора",
+          "kk": "Процессор жылдамдығын өлшеу",
+          "en": "Measure CPU speed"
+        }
+      ],
+      "key": "A",
+      "answer_en": "Resolve domain names to IP addresses",
+      "explanation": {
+        "ru": "DNS позволяет получить адрес по имени хоста. Он не заменяет шифрование TLS, веб-сервер или мониторинг процессора.",
+        "kk": "DNS хост атауы бойынша мекенжай алуға мүмкіндік береді. Ол TLS шифрлауын, веб-серверді немесе процессор мониторингін алмастырмайды.",
+        "en": "DNS resolves hostnames to addresses. It does not replace TLS encryption, a web server, or CPU monitoring."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-018",
+      "subject": "Computer Science",
+      "skill": "cybersecurity",
+      "grade": 6,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Пришло неожиданное письмо с просьбой войти в аккаунт по ссылке. Как безопаснее поступить?",
+        "kk": "Сілтеме арқылы аккаунтқа кіруді сұрайтын күтпеген хат келді. Қауіпсіз әрекет қандай?",
+        "en": "An unexpected email asks you to sign in through a link. What is the safer action?"
+      },
+      "options_en": [
+        "Enter your password via the link",
+        "Forward it to every friend",
+        "Open the official site independently and verify the request",
+        "Send your password to the sender"
+      ],
+      "options_localized": [
+        {
+          "ru": "Ввести пароль по ссылке",
+          "kk": "Сілтеме арқылы құпиясөз енгізу",
+          "en": "Enter your password via the link"
+        },
+        {
+          "ru": "Переслать письмо всем друзьям",
+          "kk": "Хатты барлық достарға жіберу",
+          "en": "Forward it to every friend"
+        },
+        {
+          "ru": "Открыть официальный сайт самостоятельно и проверить запрос",
+          "kk": "Ресми сайтты өзің ашып, сұрауды тексеру",
+          "en": "Open the official site independently and verify the request"
+        },
+        {
+          "ru": "Сообщить пароль отправителю",
+          "kk": "Жіберушіге құпиясөз айту",
+          "en": "Send your password to the sender"
+        }
+      ],
+      "key": "C",
+      "answer_en": "Open the official site independently and verify the request",
+      "explanation": {
+        "ru": "Неожиданная ссылка может вести на поддельный сайт. Независимый переход на официальный ресурс снижает риск фишинга. Пароли нельзя отправлять посторонним.",
+        "kk": "Күтпеген сілтеме жалған сайтқа апаруы мүмкін. Ресми ресурсқа өз бетіңше өту фишинг қаупін азайтады. Құпиясөзді бөгде адамға жіберуге болмайды.",
+        "en": "Unexpected links may lead to fake sites. Independently opening the official site reduces phishing risk. Do not send passwords to others."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-019",
+      "subject": "Computer Science",
+      "skill": "databases",
+      "grade": 9,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Какое свойство первичного ключа реляционной таблицы обязательно?",
+        "kk": "Реляциялық кестедегі бастапқы кілттің қандай қасиеті міндетті?",
+        "en": "What property must a relational table's primary key have?"
+      },
+      "options_en": [
+        "All values are identical",
+        "Uniquely identifies a row and cannot contain NULL",
+        "Always consists of text",
+        "Always has exactly one column"
+      ],
+      "options_localized": [
+        {
+          "ru": "Все значения одинаковы",
+          "kk": "Барлық мән бірдей",
+          "en": "All values are identical"
+        },
+        {
+          "ru": "Уникально идентифицирует строку и не содержит NULL",
+          "kk": "Жолды бірегей анықтайды және NULL болмайды",
+          "en": "Uniquely identifies a row and cannot contain NULL"
+        },
+        {
+          "ru": "Всегда является текстом",
+          "kk": "Әрқашан мәтін болады",
+          "en": "Always consists of text"
+        },
+        {
+          "ru": "Всегда состоит из одного столбца",
+          "kk": "Әрқашан бір бағаннан тұрады",
+          "en": "Always has exactly one column"
+        }
+      ],
+      "key": "B",
+      "answer_en": "Uniquely identifies a row and cannot contain NULL",
+      "explanation": {
+        "ru": "Первичный ключ однозначно определяет запись; его столбцы не допускают NULL. Он может быть числовым, текстовым или составным.",
+        "kk": "Бастапқы кілт жазбаны бірегей анықтайды; оның бағандары NULL қабылдамайды. Ол сандық, мәтіндік не құрамдас болуы мүмкін.",
+        "en": "A primary key uniquely identifies a record; its columns cannot be NULL. It may be numeric, textual or composite."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-020",
+      "subject": "Computer Science",
+      "skill": "sql",
+      "grade": 9,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Какой SQL-запрос выбирает только строки с score не меньше 80?",
+        "kk": "Қай SQL сұрауы score мәні 80-нен кем емес жолдарды ғана таңдайды?",
+        "en": "Which SQL query selects only rows with score at least 80?"
+      },
+      "options_en": [
+        "SELECT * FROM students WHERE score >= 80",
+        "SELECT * FROM students WHERE score < 80",
+        "SELECT * FROM students ORDER BY score",
+        "SELECT * FROM students WHERE score = 80"
+      ],
+      "options_localized": [
+        {
+          "ru": "SELECT * FROM students WHERE score >= 80",
+          "kk": "SELECT * FROM students WHERE score >= 80",
+          "en": "SELECT * FROM students WHERE score >= 80"
+        },
+        {
+          "ru": "SELECT * FROM students WHERE score < 80",
+          "kk": "SELECT * FROM students WHERE score < 80",
+          "en": "SELECT * FROM students WHERE score < 80"
+        },
+        {
+          "ru": "SELECT * FROM students ORDER BY score",
+          "kk": "SELECT * FROM students ORDER BY score",
+          "en": "SELECT * FROM students ORDER BY score"
+        },
+        {
+          "ru": "SELECT * FROM students WHERE score = 80",
+          "kk": "SELECT * FROM students WHERE score = 80",
+          "en": "SELECT * FROM students WHERE score = 80"
+        }
+      ],
+      "key": "A",
+      "answer_en": "SELECT * FROM students WHERE score >= 80",
+      "explanation": {
+        "ru": "WHERE фильтрует строки, >= включает 80 и все большие значения. ORDER BY лишь сортирует; =80 исключает результаты выше 80.",
+        "kk": "WHERE жолдарды сүзеді, >= 80-ді және одан жоғары мәндерді қамтиды. ORDER BY тек сұрыптайды; =80 80-нен жоғары нәтижелерді алып тастайды.",
+        "en": "WHERE filters rows; >= includes 80 and larger values. ORDER BY only sorts; =80 excludes results above 80."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-021",
+      "subject": "Computer Science",
+      "skill": "algorithms",
+      "grade": 9,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Какое условие необходимо для обычного двоичного поиска в массиве?",
+        "kk": "Массивтегі кәдімгі екілік іздеу үшін қандай шарт қажет?",
+        "en": "What condition is required for ordinary binary search in an array?"
+      },
+      "options_en": [
+        "All elements must be negative",
+        "The size must be exactly 100",
+        "Elements must be sorted by the search key",
+        "The array must contain no numbers"
+      ],
+      "options_localized": [
+        {
+          "ru": "Все элементы должны быть отрицательными",
+          "kk": "Барлық элемент теріс болуы керек",
+          "en": "All elements must be negative"
+        },
+        {
+          "ru": "Размер должен быть ровно 100",
+          "kk": "Өлшемі дәл 100 болуы керек",
+          "en": "The size must be exactly 100"
+        },
+        {
+          "ru": "Элементы должны быть упорядочены по ключу поиска",
+          "kk": "Элементтер іздеу кілті бойынша реттелуі керек",
+          "en": "Elements must be sorted by the search key"
+        },
+        {
+          "ru": "В массиве не должно быть чисел",
+          "kk": "Массивте сандар болмауы керек",
+          "en": "The array must contain no numbers"
+        }
+      ],
+      "key": "C",
+      "answer_en": "Elements must be sorted by the search key",
+      "explanation": {
+        "ru": "Двоичный поиск отбрасывает половину диапазона на основании сравнения со средним элементом. Это корректно только при известном порядке элементов.",
+        "kk": "Екілік іздеу ортаңғы элементпен салыстыру арқылы ауқымның жартысын алып тастайды. Бұл элементтердің реті белгілі болғанда ғана дұрыс.",
+        "en": "Binary search discards half the interval based on the middle element comparison. This works only when the ordering is known."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-022",
+      "subject": "Computer Science",
+      "skill": "debugging",
+      "grade": 9,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Python сообщает IndexError при обращении a[3] к списку a=[10,20,30]. Почему?",
+        "kk": "Python a=[10,20,30] тізіміндегі a[3] сұрауында IndexError береді. Неліктен?",
+        "en": "Python raises IndexError when a[3] is accessed for a=[10,20,30]. Why?"
+      },
+      "options_en": [
+        "Numbers cannot be stored in a list",
+        "Index 3 is outside the list",
+        "The list needs sorting",
+        "Python does not support lists"
+      ],
+      "options_localized": [
+        {
+          "ru": "Числа нельзя хранить в списке",
+          "kk": "Сандарды тізімде сақтауға болмайды",
+          "en": "Numbers cannot be stored in a list"
+        },
+        {
+          "ru": "В списке отсутствует индекс 3",
+          "kk": "Тізімде 3 индексі жоқ",
+          "en": "Index 3 is outside the list"
+        },
+        {
+          "ru": "Список нужно сортировать",
+          "kk": "Тізімді сұрыптау керек",
+          "en": "The list needs sorting"
+        },
+        {
+          "ru": "Python не поддерживает списки",
+          "kk": "Python тізімдерді қолдамайды",
+          "en": "Python does not support lists"
+        }
+      ],
+      "key": "B",
+      "answer_en": "Index 3 is outside the list",
+      "explanation": {
+        "ru": "Для трёх элементов допустимы неотрицательные индексы 0,1,2. Индекс 3 обращается за пределы списка. Последний элемент — a[2] или a[-1].",
+        "kk": "Үш элемент үшін теріс емес жарамды индекстер 0,1,2. 3 индексі тізім шегінен шығады. Соңғы элемент — a[2] немесе a[-1].",
+        "en": "For three elements, valid nonnegative indices are 0,1,2. Index 3 is out of bounds. The last element is a[2] or a[-1]."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-023",
+      "subject": "Computer Science",
+      "skill": "data_privacy",
+      "grade": 6,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "Какой набор данных не стоит публиковать в открытом школьном проекте без разрешения?",
+        "kk": "Қай деректерді рұқсатсыз ашық мектеп жобасында жарияламаған жөн?",
+        "en": "Which data should not be published in an open school project without permission?"
+      },
+      "options_en": [
+        "A fictional list of colors",
+        "Public mathematical formulas",
+        "Randomly generated numbers",
+        "Students' private phone numbers and addresses"
+      ],
+      "options_localized": [
+        {
+          "ru": "Вымышленный список цветов",
+          "kk": "Ойдан шығарылған түстер тізімі",
+          "en": "A fictional list of colors"
+        },
+        {
+          "ru": "Публичные математические формулы",
+          "kk": "Жалпыға қолжетімді математикалық формулалар",
+          "en": "Public mathematical formulas"
+        },
+        {
+          "ru": "Случайно сгенерированные числа",
+          "kk": "Кездейсоқ жасалған сандар",
+          "en": "Randomly generated numbers"
+        },
+        {
+          "ru": "Личные телефоны и адреса учеников",
+          "kk": "Оқушылардың жеке телефондары мен мекенжайлары",
+          "en": "Students' private phone numbers and addresses"
+        }
+      ],
+      "key": "D",
+      "answer_en": "Students' private phone numbers and addresses",
+      "explanation": {
+        "ru": "Телефоны и адреса относятся к персональным данным. Для демонстрации используют вымышленные записи или обезличенные данные, а не личные контакты.",
+        "kk": "Телефондар мен мекенжайлар дербес деректерге жатады. Демонстрация үшін жеке байланыс деректері емес, ойдан шығарылған немесе иесіздендірілген деректер қолданылады.",
+        "en": "Phone numbers and addresses are personal data. Use fictional or de-identified data for demonstrations, not private contact details."
+      },
+      "quality": "candidate"
+    },
+    {
+      "id": "CS-024",
+      "subject": "Computer Science",
+      "skill": "ai_literacy",
+      "grade": 9,
+      "type": "multiple_choice",
+      "stem": {
+        "ru": "ИИ предложил убедительный, но не проверенный факт. Как лучше использовать его в докладе?",
+        "kk": "ЖИ сенімді көрінетін, бірақ тексерілмеген дерек ұсынды. Оны баяндамада қалай қолданған дұрыс?",
+        "en": "An AI system produces a convincing but unverified fact. How should you use it in a report?"
+      },
+      "options_en": [
+        "Treat it as true because the answer sounds confident",
+        "Verify against a reliable primary source and cite it",
+        "Remove all references",
+        "Invent a research author"
+      ],
+      "options_localized": [
+        {
+          "ru": "Считать факт истинным, потому что ответ уверенный",
+          "kk": "Жауап сенімді болғандықтан оны шын деп санау",
+          "en": "Treat it as true because the answer sounds confident"
+        },
+        {
+          "ru": "Проверить по надёжному первоисточнику и указать источник",
+          "kk": "Сенімді бастапқы дереккөзден тексеріп, дереккөзді көрсету",
+          "en": "Verify against a reliable primary source and cite it"
+        },
+        {
+          "ru": "Удалить все ссылки",
+          "kk": "Барлық сілтемені жою",
+          "en": "Remove all references"
+        },
+        {
+          "ru": "Придумать автора исследования",
+          "kk": "Зерттеу авторын ойдан шығару",
+          "en": "Invent a research author"
+        }
+      ],
+      "key": "B",
+      "answer_en": "Verify against a reliable primary source and cite it",
+      "explanation": {
+        "ru": "Генеративный ИИ может создавать правдоподобные ошибки. Проверка первоисточника, даты и контекста важнее уверенного тона ответа.",
+        "kk": "Генеративті ЖИ шындыққа ұқсас қателер жасай алады. Бастапқы дереккөзді, күнін және мәнмәтінді тексеру жауаптың сенімді үнінен маңызды.",
+        "en": "Generative AI can produce plausible errors. Checking the primary source, date and context matters more than confident wording."
+      },
+      "quality": "candidate"
+    }
+  ]
+}
