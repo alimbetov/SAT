@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending.",
+  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending.",
   "questions": [
     {
       "id": "R13-FM-001",
@@ -20,6 +20,65 @@
         "kk": "Ортақ бөлім 8.",
         "ru": "Общий знаменатель 8.",
         "en": "Common denominator 8."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дробь показывает количество равных частей одного целого. Складывать можно только части одинакового размера. Четверть — это две восьмых.",
+          "kk": "Бөлшек бір бүтіннің тең бөліктерінің санын көрсетеді. Өлшемдері бірдей бөліктерді ғана тікелей қосуға болады. Төрттен бір бөлік — сегізден екі бөлік.",
+          "en": "A fraction counts equal-sized parts of one whole. Only like-sized parts can be added directly. One quarter equals two eighths."
+        },
+        "hint": {
+          "ru": "Представь шоколадку из 8 одинаковых долек. Сколько долек составляет 3/4?",
+          "kk": "8 тең бөліктен тұратын шоколадты елестет. 3/4 неше бөлікке тең?",
+          "en": "Imagine a bar divided into 8 equal pieces. How many pieces make 3/4?"
+        },
+        "steps": [
+          {
+            "ru": "Находим общий знаменатель: 8 делится на 4 и на 8.",
+            "kk": "Ортақ бөлімді табамыз: 8 саны 4-ке де, 8-ге де бөлінеді.",
+            "en": "Find a common denominator: 8 is divisible by both 4 and 8."
+          },
+          {
+            "ru": "Умножаем числитель и знаменатель 3/4 на 2: 3/4 = 6/8. Размер дроби не меняется.",
+            "kk": "3/4 бөлшегінің алымы мен бөлімін 2-ге көбейтеміз: 3/4 = 6/8. Бөлшектің мәні өзгермейді.",
+            "en": "Multiply numerator and denominator by 2: 3/4 = 6/8. Its value stays the same."
+          },
+          {
+            "ru": "Складываем 6 восьмых и 1 восьмую: 7/8. Знаменатель остаётся 8.",
+            "kk": "Сегізден алты мен сегізден бірді қосамыз: 7/8. Бөлім 8 болып қалады.",
+            "en": "Add six eighths and one eighth: 7/8. The denominator remains 8."
+          }
+        ],
+        "check": {
+          "ru": "7/8 больше 3/4, но меньше 1. Это соответствует добавлению небольшой положительной дроби.",
+          "kk": "7/8 саны 3/4-тен үлкен, бірақ 1-ден кіші. Бұл кіші оң бөлшекті қосуға сәйкес келеді.",
+          "en": "7/8 is greater than 3/4 but less than 1, as expected after adding a small positive fraction."
+        },
+        "trap": {
+          "ru": "Ошибка: (3+1)/(4+8)=4/12. Знаменатели описывают размер части, а не количество частей. Такой ответ даже меньше 3/4.",
+          "kk": "Қате: (3+1)/(4+8)=4/12. Бөлім бөліктің өлшемін білдіреді, бөліктердің санын емес. Бұл жауап 3/4-тен де кіші.",
+          "en": "Trap: (3+1)/(4+8)=4/12. Denominators describe part size, not the number of parts. This result is even smaller than 3/4."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 2/3 + 1/6.",
+            "kk": "2/3 + 1/6 мәнін есепте.",
+            "en": "Calculate 2/3 + 1/6."
+          },
+          "answer": "5/6",
+          "solution": {
+            "ru": "2/3 = 4/6; 4/6 + 1/6 = 5/6.",
+            "kk": "2/3 = 4/6; 4/6 + 1/6 = 5/6.",
+            "en": "2/3 = 4/6; 4/6 + 1/6 = 5/6."
+          }
+        },
+        "alternative": {
+          "ru": "На числовой прямой стартуй в точке 6/8 и сделай один шаг длиной 1/8.",
+          "kk": "Сан түзуінде 6/8 нүктесінен бастап, ұзындығы 1/8 болатын бір қадам жаса.",
+          "en": "On a number line, start at 6/8 and move one step of length 1/8."
+        }
       }
     },
     {
@@ -39,6 +98,65 @@
         "kk": "Ортақ бөлім 12.",
         "ru": "Общий знаменатель 12.",
         "en": "Common denominator 12."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вычитание дробей — удаление частей одинакового размера. Для 6 и 4 наименьший общий знаменатель равен 12.",
+          "kk": "Бөлшектерді азайту — өлшемдері бірдей бөліктерді алып тастау. 6 мен 4-тің ең кіші ортақ бөлімі 12.",
+          "en": "Subtracting fractions removes like-sized parts. The least common denominator of 6 and 4 is 12."
+        },
+        "hint": {
+          "ru": "Выпиши кратные 6 и 4. Какое первое положительное число встречается в обоих списках?",
+          "kk": "6 мен 4-тің еселіктерін жаз. Екі тізімде де кездесетін алғашқы оң сан қандай?",
+          "en": "List multiples of 6 and 4. What is the first positive number in both lists?"
+        },
+        "steps": [
+          {
+            "ru": "5/6 = 10/12: умножаем числитель и знаменатель на 2.",
+            "kk": "5/6 = 10/12: алым мен бөлімді 2-ге көбейтеміз.",
+            "en": "5/6 = 10/12: multiply numerator and denominator by 2."
+          },
+          {
+            "ru": "1/4 = 3/12: умножаем числитель и знаменатель на 3.",
+            "kk": "1/4 = 3/12: алым мен бөлімді 3-ке көбейтеміз.",
+            "en": "1/4 = 3/12: multiply numerator and denominator by 3."
+          },
+          {
+            "ru": "10/12 − 3/12 = 7/12. Числа 7 и 12 не имеют общего делителя больше 1.",
+            "kk": "10/12 − 3/12 = 7/12. 7 мен 12-нің 1-ден үлкен ортақ бөлгіші жоқ.",
+            "en": "10/12 − 3/12 = 7/12. The numbers 7 and 12 have no common factor greater than 1."
+          }
+        ],
+        "check": {
+          "ru": "Обратная операция: 7/12 + 1/4 = 7/12 + 3/12 = 10/12 = 5/6.",
+          "kk": "Кері амал: 7/12 + 1/4 = 7/12 + 3/12 = 10/12 = 5/6.",
+          "en": "Inverse operation: 7/12 + 1/4 = 7/12 + 3/12 = 10/12 = 5/6."
+        },
+        "trap": {
+          "ru": "Нельзя вычитать знаменатели. Результат (5−1)/(6−4)=2 больше исходной дроби, хотя мы вычитаем положительное число.",
+          "kk": "Бөлімдерді азайтуға болмайды. (5−1)/(6−4)=2 бастапқы бөлшектен үлкен, ал біз оң санды азайтып жатырмыз.",
+          "en": "Do not subtract denominators. (5−1)/(6−4)=2 is larger than the starting fraction even though we subtract a positive number."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 7/8 − 1/6.",
+            "kk": "7/8 − 1/6 мәнін есепте.",
+            "en": "Calculate 7/8 − 1/6."
+          },
+          "answer": "17/24",
+          "solution": {
+            "ru": "НОК(8,6)=24; 21/24 − 4/24 = 17/24.",
+            "kk": "ЕКОЕ(8,6)=24; 21/24 − 4/24 = 17/24.",
+            "en": "LCM(8,6)=24; 21/24 − 4/24 = 17/24."
+          }
+        },
+        "alternative": {
+          "ru": "Можно взять любой общий знаменатель, например 24: 20/24 − 6/24 = 14/24 = 7/12. Наименьший знаменатель просто удобнее.",
+          "kk": "Кез келген ортақ бөлімді алуға болады, мысалы 24: 20/24 − 6/24 = 14/24 = 7/12. Ең кіші бөлім есептеуді жеңілдетеді.",
+          "en": "Any common denominator works, such as 24: 20/24 − 6/24 = 14/24 = 7/12. The least one is just more convenient."
+        }
       }
     },
     {
