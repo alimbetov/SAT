@@ -44,6 +44,69 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#bank").select_option(bank)
         expect(self.page.locator("#meta")).to_contain_text(prefix)
 
+    def test_learning_evidence_excludes_legacy_help_and_retries(self):
+        self.select_hero("Iron Man")
+        data = self.page.evaluate("""() => {
+            const qs=['A','B','C','D'].map(id=>({id,skill:'fractions'}));
+            const st={history:[{id:'A',first:true,correct:true},
+              {id:'B',first:true,correct:true,assistance:2},
+              {id:'C',first:true,correct:false,assistance:0},
+              {id:'C',first:false,correct:true,assistance:0},
+              {id:'D',first:true,correct:true,assistance:0}],answers:{}};
+            return learningEvidence(qs,st,'fractions');
+        }""")
+        self.assertEqual(data, {"attempted":4,"independent":2,"correct":1,"assisted":1,"unknown":1})
+
+    def test_adaptive_difficulty_requires_evidence_and_comparable_scale(self):
+        self.select_hero("Iron Man")
+        data = self.page.evaluate("""() => {
+            const qs=[{id:'A',skill:'x',difficulty:'L2'},{id:'B',skill:'x',difficulty:'L1'},
+              {id:'C',skill:'x',difficulty:'L2'},{id:'D',skill:'x',difficulty:'L1'},
+              {id:'E',skill:'x',difficulty:'L3'},{id:'F',skill:'x',difficulty:'Hard'},
+              {id:'G',skill:'x',difficulty:'L2'}];
+            const st={answers:{A:{correct:true},B:{correct:true},C:{correct:true}},
+              history:['A','B','C'].map(id=>({id,first:true,correct:true,assistance:0}))};
+            const good=adaptiveTarget(qs,st,'A');
+            st.history.forEach(e=>e.assistance=2);
+            const unknown=adaptiveTarget(qs,st,'A');
+            st.history.forEach(e=>{e.assistance=0;e.correct=false;});
+            const low=adaptiveTarget(qs,st,'A');
+            return [good,unknown,low];
+        }""")
+        self.assertEqual(data,[{"index":4,"kind":"related","retry":False,"adaptive":True},
+                               {"index":3,"kind":"related","retry":False},
+                               {"index":3,"kind":"related","retry":False,"adaptive":True}])
+
+    def test_review_intervals_and_early_retry_do_not_extend(self):
+        self.select_hero("Iron Man")
+        data = self.page.evaluate("""() => {
+            const qs=[{id:'A'}], day=86400000, start=Date.parse('2026-01-01T00:00:00Z');
+            const st={answers:{A:{correct:true}},history:[]};
+            const add=(d,correct=true,assistance=0)=>st.history.push({id:'A',at:new Date(start+d*day).toISOString(),correct,assistance});
+            add(0);add(.5);const early=reviewPlan(qs,st,start+day)[0];
+            add(1);const second=reviewPlan(qs,st,start+day)[0];
+            add(4);const third=reviewPlan(qs,st,start+4*day)[0];
+            add(5,false);const reset=reviewPlan(qs,st,start+5*day)[0];
+            return [early.interval,(early.due-start)/day,second.interval,third.interval,reset.interval];
+        }""")
+        self.assertEqual(data,[1,1,3,7,1])
+
+    def test_age_mode_persists_without_restricting_bank(self):
+        self.select_hero("Iron Man")
+        self.page.locator("#coachLearning summary").click()
+        self.page.locator("#coachAge").select_option("junior")
+        self.page.locator("#coachHint").click()
+        expect(self.page.locator("#coachDetails")).to_contain_text("Нарисуй схему")
+        self.page.locator("#coachAge").select_option("senior")
+        self.page.locator("#coachHint").click()
+        expect(self.page.locator("#coachDetails")).to_contain_text("ограничения")
+        self.page.reload()
+        self.select_hero("Iron Man")
+        self.page.locator("#coachLearning summary").click()
+        expect(self.page.locator("#coachAge")).to_have_value("senior")
+        self.change_bank("cs","CS-001")
+        expect(self.page.locator("#coachAge")).to_have_value("senior")
+
     def test_tutor_staged_hints_persist_and_record_assistance(self):
         self.select_hero("Iron Man")
         self.page.locator("#coachHint").click()
