@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained.",
   "questions": [
     {
       "id": "CS-001",
@@ -3252,6 +3252,272 @@
             "kk": "Енді төрт тапсырыстың бәрі сәйкес келеді.",
             "en": "All four orders now match."
           }
+        }
+      }
+    },
+    {
+      "id": "CS-053",
+      "grade": 6,
+      "subject": "Computer Science",
+      "skill": "binary_carry_trace",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сложи 111₂ и 001₂. Запиши двоичный результат без индекса.",
+        "kk": "111₂ және 001₂ сандарын қос. Екілік нәтижені индекссіз жаз.",
+        "en": "Add 111₂ and 001₂. Write the binary result without a subscript."
+      },
+      "answer": "1000",
+      "explanation": {
+        "ru": "Двоичный разряд хранит 0 или 1. Сумму 2 записываем как 0 с переносом 1, а сумму 3 — как 1 с переносом 1.",
+        "kk": "Екілік разряд 0 немесе 1 сақтайды. 2 қосындысын 0 және 1 тасымалы, ал 3 қосындысын 1 және 1 тасымалы түрінде жазамыз.",
+        "en": "A binary column stores 0 or 1. A sum of 2 gives digit 0 and carry 1; a sum of 3 gives digit 1 and carry 1."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Двоичный разряд хранит 0 или 1. Сумму 2 записываем как 0 с переносом 1, а сумму 3 — как 1 с переносом 1.",
+          "kk": "Екілік разряд 0 немесе 1 сақтайды. 2 қосындысын 0 және 1 тасымалы, ал 3 қосындысын 1 және 1 тасымалы түрінде жазамыз.",
+          "en": "A binary column stores 0 or 1. A sum of 2 gives digit 0 and carry 1; a sum of 3 gives digit 1 and carry 1."
+        },
+        "hint": {
+          "ru": "Начни справа и учитывай перенос в каждом следующем разряде.",
+          "kk": "Оң жақтан баста және әр келесі разрядта тасымалды ескер.",
+          "en": "Start at the right and include the carry in every next column."
+        },
+        "steps": [
+          {
+            "ru": "Единицы: 1+1=2. Записываем 0, перенос 1.",
+            "kk": "Бірліктер: 1+1=2. 0 жазамыз, тасымал 1.",
+            "en": "Ones: 1+1=2. Write 0, carry 1."
+          },
+          {
+            "ru": "Разряды 2 и 4: в каждом 1+0+1=2, снова цифра 0 и перенос 1.",
+            "kk": "2 және 4 разрядтарында 1+0+1=2, қайтадан 0 цифры және 1 тасымалы.",
+            "en": "In the 2 and 4 columns, 1+0+1=2 each time, producing digit 0 and carry 1."
+          },
+          {
+            "ru": "Оставшийся перенос образует разряд 8. Результат 1000₂.",
+            "kk": "Қалған тасымал 8 разрядын құрайды. Нәтиже 1000₂.",
+            "en": "The final carry forms the 8 column. Result: 1000₂."
+          }
+        ],
+        "check": {
+          "ru": "111₂=7; 001₂=1; 1000₂=8. Проверка 7+1=8.",
+          "kk": "111₂=7; 001₂=1; 1000₂=8. Тексеру 7+1=8.",
+          "en": "111₂=7; 001₂=1; 1000₂=8. Check: 7+1=8."
+        },
+        "trap": {
+          "ru": "Не теряй последний перенос. Три нуля без ведущей единицы означали бы 0, а не 8.",
+          "kk": "Соңғы тасымалды жоғалтпа. Алдыңғы бірліксіз үш нөл 8 емес, 0 болар еді.",
+          "en": "Do not lose the final carry. Three zeros without the leading one would mean 0, not 8."
+        },
+        "alternative": {
+          "ru": "В десятичной системе 7+1=8. Так как 8=2³, двоичная запись 1000.",
+          "kk": "Ондық жүйеде 7+1=8. 8=2³ болғандықтан, екілік жазылуы 1000.",
+          "en": "In decimal, 7+1=8. Since 8=2³, its binary representation is 1000."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сложи 1011₂ и 0001₂.",
+            "kk": "1011₂ және 0001₂ сандарын қос.",
+            "en": "Add 1011₂ and 0001₂."
+          },
+          "answer": "1100",
+          "solution": {
+            "ru": "11+1=12=8+4, то есть 1100₂.",
+            "kk": "11+1=12=8+4, яғни 1100₂.",
+            "en": "11+1=12=8+4, or 1100₂."
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Перенос по разрядам",
+            "kk": "Разрядтар бойынша тасымал",
+            "en": "Column carries"
+          },
+          "columns": [
+            {
+              "ru": "Вес разряда",
+              "kk": "Разряд салмағы",
+              "en": "Place value"
+            },
+            {
+              "ru": "Сумма",
+              "kk": "Қосынды",
+              "en": "Sum"
+            },
+            {
+              "ru": "Цифра",
+              "kk": "Цифр",
+              "en": "Digit"
+            },
+            {
+              "ru": "Перенос",
+              "kk": "Тасымал",
+              "en": "Carry"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "1+1+0=2",
+              "0",
+              "1"
+            ],
+            [
+              "2",
+              "1+0+1=2",
+              "0",
+              "1"
+            ],
+            [
+              "4",
+              "1+0+1=2",
+              "0",
+              "1"
+            ],
+            [
+              "8",
+              "0+0+1=1",
+              "1",
+              "0"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-054",
+      "grade": 9,
+      "subject": "Computer Science",
+      "skill": "euclid_algorithm_trace",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\na, b = 48, 18\nwhile b != 0:\n    a, b = b, a % b\nprint(a)",
+        "kk": "Python не шығарады?\na, b = 48, 18\nwhile b != 0:\n    a, b = b, a % b\nprint(a)",
+        "en": "What does Python print?\na, b = 48, 18\nwhile b != 0:\n    a, b = b, a % b\nprint(a)"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Алгоритм Евклида использует равенство НОД(a,b)=НОД(b,a mod b). Когда остаток нулевой, последний ненулевой делитель — НОД. Python вычисляет обе правые части до присваивания.",
+        "kk": "Евклид алгоритмі ЕҮОБ(a,b)=ЕҮОБ(b,a mod b) теңдігін қолданады. Қалдық нөл болғанда соңғы нөлден өзге бөлгіш — ЕҮОБ. Python меншіктеуге дейін екі оң жақ өрнекті есептейді.",
+        "en": "Euclid's algorithm uses gcd(a,b)=gcd(b,a mod b). When the remainder reaches zero, the last nonzero divisor is the GCD. Python evaluates both right-hand expressions before assignment."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Алгоритм Евклида использует равенство НОД(a,b)=НОД(b,a mod b). Когда остаток нулевой, последний ненулевой делитель — НОД. Python вычисляет обе правые части до присваивания.",
+          "kk": "Евклид алгоритмі ЕҮОБ(a,b)=ЕҮОБ(b,a mod b) теңдігін қолданады. Қалдық нөл болғанда соңғы нөлден өзге бөлгіш — ЕҮОБ. Python меншіктеуге дейін екі оң жақ өрнекті есептейді.",
+          "en": "Euclid's algorithm uses gcd(a,b)=gcd(b,a mod b). When the remainder reaches zero, the last nonzero divisor is the GCD. Python evaluates both right-hand expressions before assignment."
+        },
+        "hint": {
+          "ru": "Вычисли 48 % 18, затем замени пару на (18, остаток).",
+          "kk": "48 % 18 мәнін есептеп, жұпты (18, қалдық) түріне ауыстыр.",
+          "en": "Compute 48 % 18, then replace the pair with (18, remainder)."
+        },
+        "steps": [
+          {
+            "ru": "48=2·18+12, поэтому (a,b) становится (18,12).",
+            "kk": "48=2·18+12, сондықтан (a,b) жұбы (18,12) болады.",
+            "en": "48=2·18+12, so (a,b) becomes (18,12)."
+          },
+          {
+            "ru": "18=1·12+6, затем (a,b)=(12,6).",
+            "kk": "18=1·12+6, кейін (a,b)=(12,6).",
+            "en": "18=1·12+6, then (a,b)=(12,6)."
+          },
+          {
+            "ru": "12=2·6+0; новая пара (6,0). Условие ложно, print(a) выводит 6.",
+            "kk": "12=2·6+0; жаңа жұп (6,0). Шарт жалған, print(a) 6 шығарады.",
+            "en": "12=2·6+0; new pair (6,0). The condition is false; print(a) outputs 6."
+          }
+        ],
+        "check": {
+          "ru": "48/6=8 и 18/6=3. Числа 8 и 3 взаимно просты.",
+          "kk": "48/6=8 және 18/6=3. 8 және 3 өзара жай.",
+          "en": "48/6=8 and 18/6=3. The numbers 8 and 3 are coprime."
+        },
+        "trap": {
+          "ru": "Не заменяй одновременное присваивание двумя последовательными a=b; b=a%b: во второй строке a уже изменено.",
+          "kk": "Бір мезгілде меншіктеуді a=b; b=a%b деген екі кезекті амалға ауыстырма: екінші жолда a өзгеріп қойған.",
+          "en": "Do not replace simultaneous assignment with a=b; b=a%b: on the second line a has already changed."
+        },
+        "alternative": {
+          "ru": "Разложение: 48=2⁴·3, 18=2·3². Общие множители дают 2·3=6.",
+          "kk": "Жіктеу: 48=2⁴·3, 18=2·3². Ортақ көбейткіштер 2·3=6 береді.",
+          "en": "Factor: 48=2⁴·3, 18=2·3². Common factors give 2·3=6."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что выведет тот же алгоритм при a=84, b=30?",
+            "kk": "a=84, b=30 болса, сол алгоритм не шығарады?",
+            "en": "What does the same algorithm output for a=84, b=30?"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "(84,30)→(30,24)→(24,6)→(6,0), вывод 6.",
+            "kk": "(84,30)→(30,24)→(24,6)→(6,0), нәтиже 6.",
+            "en": "(84,30)→(30,24)→(24,6)→(6,0), output 6."
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Алгоритм Евклида",
+            "kk": "Евклид алгоритмі",
+            "en": "Euclidean algorithm"
+          },
+          "columns": [
+            {
+              "ru": "Шаг",
+              "kk": "Қадам",
+              "en": "Step"
+            },
+            {
+              "ru": "a",
+              "kk": "a",
+              "en": "a"
+            },
+            {
+              "ru": "b",
+              "kk": "b",
+              "en": "b"
+            },
+            {
+              "ru": "Остаток",
+              "kk": "Қалдық",
+              "en": "Remainder"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "48",
+              "18",
+              "12"
+            ],
+            [
+              "2",
+              "18",
+              "12",
+              "6"
+            ],
+            [
+              "3",
+              "12",
+              "6",
+              "0"
+            ],
+            [
+              "4",
+              "6",
+              "0",
+              "—"
+            ]
+          ]
         }
       }
     }
