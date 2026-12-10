@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Historical timed modules imported as learning practice, not a protected exam reserve. Original source keys and solutions; translations and independent review pending.",
+  "notes": "Historical timed modules imported as learning practice, not a protected exam reserve. Original source keys and solutions; translations and independent review pending. R5.6C.2: all 44 timed practice questions localized; original keys retained. These are learning candidates, not calibrated exam reserve.",
   "questions": [
     {
       "id": "PV2-TIMED-1-01",
@@ -15,7 +15,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 1,
       "explanation": {
-        "en": "7x-5=30\\Rightarrow7x=35\\Rightarrow x=5"
+        "ru": "Прибавляем 5: 7x=35. Делим на 7: x=5.",
+        "kk": "5 қосамыз: 7x=35. 7-ге бөлеміз: x=5.",
+        "en": "Add 5, then divide by 7: x=5."
       },
       "stem_en": "What value of x satisfies\n\n7x-5=30?",
       "options_en": [
@@ -25,7 +27,35 @@
         "25"
       ],
       "key": "B",
-      "answer_en": "5"
+      "answer_en": "5",
+      "stem": {
+        "en": "What value of x satisfies\n\n7x-5=30?",
+        "ru": "Какое x удовлетворяет 7x−5=30?",
+        "kk": "7x−5=30 теңдеуін қандай x қанағаттандырады?"
+      },
+      "options_localized": [
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "5",
+          "ru": "5",
+          "kk": "5"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        },
+        {
+          "en": "25",
+          "ru": "25",
+          "kk": "25"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-02",
@@ -39,10 +69,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 2,
       "explanation": {
-        "en": "m=\\frac{12-4}{5-1}=\\frac84=2"
+        "ru": "m=(12−4)/(5−1)=2.",
+        "kk": "m=(12−4)/(5−1)=2.",
+        "en": "Slope is the rise over run: 8/4=2."
       },
       "stem_en": "A line passes through (1,4) and (5,12). What is the slope of the line?",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "A line passes through (1,4) and (5,12). What is the slope of the line?",
+        "ru": "Прямая проходит через (1,4) и (5,12). Найдите наклон.",
+        "kk": "Түзу (1,4) және (5,12) арқылы өтеді. Бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-03",
@@ -56,7 +94,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 3,
       "explanation": {
-        "en": "Slope-intercept form is y=mx+b, so m=-3, b=8."
+        "ru": "В форме y=mx+b подставляем m=−3 и b=8: y=−3x+8.",
+        "kk": "y=mx+b түріне m=−3 және b=8 қоямыз: y=−3x+8.",
+        "en": "Use slope-intercept form y=mx+b: y=−3x+8."
       },
       "stem_en": "Which equation represents a line with slope -3 and y-intercept 8?",
       "options_en": [
@@ -66,7 +106,35 @@
         "y=-8x+3"
       ],
       "key": "B",
-      "answer_en": "y=-3x+8"
+      "answer_en": "y=-3x+8",
+      "stem": {
+        "en": "Which equation represents a line with slope -3 and y-intercept 8?",
+        "ru": "Выберите уравнение прямой с наклоном −3 и ординатой пересечения оси y, равной 8.",
+        "kk": "Бұрыштық коэффициенті −3, y осімен қиылысу ординатасы 8 болатын түзудің теңдеуін таңдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "y=8x-3",
+          "ru": "y=8x-3",
+          "kk": "y=8x-3"
+        },
+        {
+          "en": "y=-3x+8",
+          "ru": "y=-3x+8",
+          "kk": "y=-3x+8"
+        },
+        {
+          "en": "y=3x-8",
+          "ru": "y=3x-8",
+          "kk": "y=3x-8"
+        },
+        {
+          "en": "y=-8x+3",
+          "ru": "y=-8x+3",
+          "kk": "y=-8x+3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-04",
@@ -80,10 +148,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 4,
       "explanation": {
-        "en": "Add the equations:\n2x=14\\Rightarrow x=7"
+        "ru": "Складываем: 2x=14 ⇒ x=7.",
+        "kk": "Қосамыз: 2x=14 ⇒ x=7.",
+        "en": "Add both equations: 2x=14, x=7."
       },
       "stem_en": "Solve for x:\n\n\\begin{cases}\nx+y=11\\\\\nx-y=3\n\\end{cases}",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "Solve for x:\n\n\\begin{cases}\nx+y=11\\\\\nx-y=3\n\\end{cases}",
+        "ru": "Найдите x в системе x+y=11; x−y=3.",
+        "kk": "x+y=11; x−y=3 жүйесінде x табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-05",
@@ -97,7 +173,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 5,
       "explanation": {
-        "en": "-2x+4\\le10\n-2x\\le6\nDivide by -2 and reverse the inequality:\nx\\ge-3"
+        "ru": "−2x≤6. Делим на −2 и меняем знак: x≥−3.",
+        "kk": "−2x≤6. −2-ге бөліп, белгіні өзгертеміз: x≥−3.",
+        "en": "Subtract 4, divide by −2 and reverse the inequality: x≥−3."
       },
       "stem_en": "Solve the inequality:\n\n-2x+4\\le10",
       "options_en": [
@@ -107,7 +185,35 @@
         "x\\ge3"
       ],
       "key": "B",
-      "answer_en": "x\\ge-3"
+      "answer_en": "x\\ge-3",
+      "stem": {
+        "en": "Solve the inequality:\n\n-2x+4\\le10",
+        "ru": "Решите −2x+4≤10.",
+        "kk": "−2x+4≤10 теңсіздігін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "x\\le-3",
+          "ru": "x\\le-3",
+          "kk": "x\\le-3"
+        },
+        {
+          "en": "x\\ge-3",
+          "ru": "x\\ge-3",
+          "kk": "x\\ge-3"
+        },
+        {
+          "en": "x\\le3",
+          "ru": "x\\le3",
+          "kk": "x\\le3"
+        },
+        {
+          "en": "x\\ge3",
+          "ru": "x\\ge3",
+          "kk": "x\\ge3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-06",
@@ -121,7 +227,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 6,
       "explanation": {
-        "en": "Find two numbers whose product is 12 and sum is 7: 3 and 4."
+        "ru": "Числа 3 и 4 дают сумму 7 и произведение 12: (x+3)(x+4).",
+        "kk": "3 және 4 сандарының қосындысы 7, көбейтіндісі 12: (x+3)(x+4).",
+        "en": "Find factors 3 and 4 with sum 7 and product 12."
       },
       "stem_en": "Which expression is equivalent to\n\nx^2+7x+12?",
       "options_en": [
@@ -131,7 +239,35 @@
         "(x-2)(x-6)"
       ],
       "key": "A",
-      "answer_en": "(x+3)(x+4)"
+      "answer_en": "(x+3)(x+4)",
+      "stem": {
+        "en": "Which expression is equivalent to\n\nx^2+7x+12?",
+        "ru": "Какое выражение равносильно x²+7x+12?",
+        "kk": "Қай өрнек x²+7x+12-ге теңбе-тең?"
+      },
+      "options_localized": [
+        {
+          "en": "(x+3)(x+4)",
+          "ru": "(x+3)(x+4)",
+          "kk": "(x+3)(x+4)"
+        },
+        {
+          "en": "(x-3)(x-4)",
+          "ru": "(x-3)(x-4)",
+          "kk": "(x-3)(x-4)"
+        },
+        {
+          "en": "(x+2)(x+6)",
+          "ru": "(x+2)(x+6)",
+          "kk": "(x+2)(x+6)"
+        },
+        {
+          "en": "(x-2)(x-6)",
+          "ru": "(x-2)(x-6)",
+          "kk": "(x-2)(x-6)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-07",
@@ -145,10 +281,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 7,
       "explanation": {
-        "en": "x^2-8x+15=(x-3)(x-5)\nLarger root: 5."
+        "ru": "(x−3)(x−5)=0. Корни 3 и 5; больший 5.",
+        "kk": "(x−3)(x−5)=0. Түбірлер 3 және 5; үлкені 5.",
+        "en": "Factor to get roots 3 and 5; larger 5."
       },
       "stem_en": "What is the larger solution of\n\nx^2-8x+15=0?",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "What is the larger solution of\n\nx^2-8x+15=0?",
+        "ru": "Найдите больший корень x²−8x+15=0.",
+        "kk": "x²−8x+15=0 теңдеуінің үлкен түбірін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-08",
@@ -162,7 +306,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 8,
       "explanation": {
-        "en": "In y=(x-h)^2+k, the vertex is (h,k). Here h=-2, k=-9."
+        "ru": "Квадрат обращается в ноль при x=−2; y=−9.",
+        "kk": "Квадрат x=−2 кезінде нөл; y=−9.",
+        "en": "The square vanishes at x=−2, giving vertex (−2,−9)."
       },
       "stem_en": "The graph of\n\ny=(x+2)^2-9\n\nhas vertex at",
       "options_en": [
@@ -172,7 +318,35 @@
         "(2,9)"
       ],
       "key": "B",
-      "answer_en": "(-2,-9)"
+      "answer_en": "(-2,-9)",
+      "stem": {
+        "en": "The graph of\n\ny=(x+2)^2-9\n\nhas vertex at",
+        "ru": "Найдите вершину графика y=(x+2)²−9.",
+        "kk": "y=(x+2)²−9 графигінің төбесін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(2,-9)",
+          "ru": "(2,-9)",
+          "kk": "(2,-9)"
+        },
+        {
+          "en": "(-2,-9)",
+          "ru": "(-2,-9)",
+          "kk": "(-2,-9)"
+        },
+        {
+          "en": "(-2,9)",
+          "ru": "(-2,9)",
+          "kk": "(-2,9)"
+        },
+        {
+          "en": "(2,9)",
+          "ru": "(2,9)",
+          "kk": "(2,9)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-09",
@@ -186,10 +360,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 9,
       "explanation": {
-        "en": "27=3^3\nso x=3."
+        "ru": "27=3³, значит x=3.",
+        "kk": "27=3³, демек x=3.",
+        "en": "27=3³, so x=3."
       },
       "stem_en": "If\n\n3^{x}=27,\n\nwhat is x?",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "If\n\n3^{x}=27,\n\nwhat is x?",
+        "ru": "Если 3^x=27, найдите x.",
+        "kk": "3^x=27 болса, x табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-10",
@@ -203,7 +385,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 10,
       "explanation": {
-        "en": "A 12% decrease leaves 88% = 0.88 each year."
+        "ru": "Остаётся 88% каждый год: 900(0,88)^t.",
+        "kk": "Жыл сайын 88% қалады: 900(0,88)^t.",
+        "en": "Retain 88% each year: 900(0.88)^t."
       },
       "stem_en": "A quantity begins at 900 and decreases by 12% each year. Which model represents the quantity after t years?",
       "options_en": [
@@ -213,7 +397,35 @@
         "900-12t"
       ],
       "key": "B",
-      "answer_en": "900(0.88)^t"
+      "answer_en": "900(0.88)^t",
+      "stem": {
+        "en": "A quantity begins at 900 and decreases by 12% each year. Which model represents the quantity after t years?",
+        "ru": "Начальное значение 900, ежегодное снижение 12%. Выберите модель через t лет.",
+        "kk": "Бастапқы мән 900, жыл сайын 12%-ға кемиді. t жылдан кейінгі модельді таңдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "900(1.12)^t",
+          "ru": "900(1.12)^t",
+          "kk": "900(1.12)^t"
+        },
+        {
+          "en": "900(0.88)^t",
+          "ru": "900(0.88)^t",
+          "kk": "900(0.88)^t"
+        },
+        {
+          "en": "900(0.12)^t",
+          "ru": "900(0.12)^t",
+          "kk": "900(0.12)^t"
+        },
+        {
+          "en": "900-12t",
+          "ru": "900-12t",
+          "kk": "900-12t"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-11",
@@ -227,10 +439,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 11,
       "explanation": {
-        "en": "\\sqrt{x+1}=5\\Rightarrow x+1=25\\Rightarrow x=24"
+        "ru": "x+1=25 ⇒ x=24. Проверка √25=5.",
+        "kk": "x+1=25 ⇒ x=24. Тексеру √25=5.",
+        "en": "Square both sides: x=24; verify √25=5."
       },
       "stem_en": "Solve:\n\n\\sqrt{x+1}=5",
-      "answer": "24"
+      "answer": "24",
+      "stem": {
+        "en": "Solve:\n\n\\sqrt{x+1}=5",
+        "ru": "Решите √(x+1)=5.",
+        "kk": "√(x+1)=5 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-12",
@@ -244,7 +464,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 12,
       "explanation": {
-        "en": "x^2-16=(x-4)(x+4)\nso x≠4,-4."
+        "ru": "Знаменатель (x−4)(x+4) обнуляется при ±4.",
+        "kk": "Бөлім (x−4)(x+4) ±4 кезінде нөлге тең.",
+        "en": "Factor the denominator; exclude −4 and 4."
       },
       "stem_en": "For\n\n\\frac{x+1}{x^2-16},\n\nwhich values are excluded from the domain?",
       "options_en": [
@@ -254,7 +476,35 @@
         "-1 and 1"
       ],
       "key": "C",
-      "answer_en": "-4 and 4"
+      "answer_en": "-4 and 4",
+      "stem": {
+        "en": "For\n\n\\frac{x+1}{x^2-16},\n\nwhich values are excluded from the domain?",
+        "ru": "Какие x исключены из области определения (x+1)/(x²−16)?",
+        "kk": "(x+1)/(x²−16) өрнегінің анықталу облысынан қандай x алынып тасталады?"
+      },
+      "options_localized": [
+        {
+          "en": "-1 only",
+          "ru": "Только −1",
+          "kk": "Тек −1"
+        },
+        {
+          "en": "4 only",
+          "ru": "Только 4",
+          "kk": "Тек 4"
+        },
+        {
+          "en": "-4 and 4",
+          "ru": "−4 и 4",
+          "kk": "−4 және 4"
+        },
+        {
+          "en": "-1 and 1",
+          "ru": "−1 и 1",
+          "kk": "−1 және 1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-13",
@@ -268,10 +518,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 13,
       "explanation": {
-        "en": "150(0.80)=120"
+        "ru": "150·0,8=120.",
+        "kk": "150·0,8=120.",
+        "en": "Multiply by the remaining fraction 0.8: 120."
       },
       "stem_en": "A jacket originally costs $150 and is discounted by 20%. What is the sale price, in dollars?",
-      "answer": "120"
+      "answer": "120",
+      "stem": {
+        "en": "A jacket originally costs $150 and is discounted by 20%. What is the sale price, in dollars?",
+        "ru": "Куртка стоила $150. Скидка 20%. Найдите цену в долларах.",
+        "kk": "Күрте $150 тұрды. Жеңілдік 20%. Бағасын доллармен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-14",
@@ -285,7 +543,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 14,
       "explanation": {
-        "en": "The high value 20 pulls the **mean** upward much more than the median."
+        "ru": "Среднее учитывает величину каждого наблюдения. Медиана определяется позицией, число наблюдений не зависит от их величины.",
+        "kk": "Арифметикалық орта әр бақылаудың шамасын ескереді. Медиана орынға тәуелді, бақылаулар саны олардың шамасына тәуелсіз.",
+        "en": "Mean uses each magnitude; median depends on rank and count does not depend on magnitude."
       },
       "stem_en": "The data set is\n\n4, 6, 7, 8, 20\n\nWhich statistic is most affected by the value 20?",
       "options_en": [
@@ -295,7 +555,35 @@
         "Mode"
       ],
       "key": "B",
-      "answer_en": "Mean"
+      "answer_en": "Mean",
+      "stem": {
+        "en": "The data set is\n\n4, 6, 7, 8, 20\n\nWhich statistic is most affected by the value 20?",
+        "ru": "Дан набор 4,6,7,8,20. Какой статистический показатель наиболее чувствителен к значению 20?",
+        "kk": "4,6,7,8,20 деректер жиыны берілген. Қай статистикалық көрсеткіш 20 мәніне ең сезімтал?"
+      },
+      "options_localized": [
+        {
+          "en": "Median",
+          "ru": "Медиана",
+          "kk": "Медиана"
+        },
+        {
+          "en": "Mean",
+          "ru": "Среднее арифметическое",
+          "kk": "Арифметикалық орта"
+        },
+        {
+          "en": "Number of observations",
+          "ru": "Количество наблюдений",
+          "kk": "Бақылаулар саны"
+        },
+        {
+          "en": "Mode",
+          "ru": "Мода",
+          "kk": "Мода"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-15",
@@ -309,7 +597,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 15,
       "explanation": {
-        "en": "54% ± 3% → 51% to 57%"
+        "ru": "54−3=51%, 54+3=57%.",
+        "kk": "54−3=51%, 54+3=57%.",
+        "en": "Subtract and add 3 percentage points: 51%–57%."
       },
       "stem_en": "A survey of 500 randomly selected voters estimates that 54% support a proposal, with a margin of error of ±3 percentage points. Which interval is consistent with the estimate?",
       "options_en": [
@@ -319,7 +609,35 @@
         "54%–60%"
       ],
       "key": "B",
-      "answer_en": "51%–57%"
+      "answer_en": "51%–57%",
+      "stem": {
+        "en": "A survey of 500 randomly selected voters estimates that 54% support a proposal, with a margin of error of ±3 percentage points. Which interval is consistent with the estimate?",
+        "ru": "Случайный опрос 500 избирателей дал 54% поддержки, погрешность ±3 процентных пункта. Выберите интервал.",
+        "kk": "500 сайлаушының кездейсоқ сауалнамасында қолдау 54%, қателік шегі ±3 пайыздық тармақ. Аралықты таңдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "48%–51%",
+          "ru": "48%–51%",
+          "kk": "48%–51%"
+        },
+        {
+          "en": "51%–57%",
+          "ru": "51%–57%",
+          "kk": "51%–57%"
+        },
+        {
+          "en": "53%–55%",
+          "ru": "53%–55%",
+          "kk": "53%–55%"
+        },
+        {
+          "en": "54%–60%",
+          "ru": "54%–60%",
+          "kk": "54%–60%"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-16",
@@ -333,10 +651,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 16,
       "explanation": {
-        "en": "9^2+12^2=81+144=225=15^2"
+        "ru": "c=√(81+144)=15.",
+        "kk": "c=√(81+144)=15.",
+        "en": "Pythagorean theorem gives √225=15."
       },
       "stem_en": "A right triangle has legs of lengths 9 and 12. What is the length of the hypotenuse?",
-      "answer": "15"
+      "answer": "15",
+      "stem": {
+        "en": "A right triangle has legs of lengths 9 and 12. What is the length of the hypotenuse?",
+        "ru": "Катеты прямоугольного треугольника 9 и 12. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыш катеттері 9 және 12. Гипотенузасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-17",
@@ -350,7 +676,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 17,
       "explanation": {
-        "en": "In a 30-60-90 triangle, hypotenuse = 2 × shortest side = 12."
+        "ru": "Отношение 1:√3:2, гипотенуза 2·6=12.",
+        "kk": "Қатынас 1:√3:2, гипотенуза 2·6=12.",
+        "en": "The hypotenuse is twice the shortest leg: 12."
       },
       "stem_en": "In a 30°-60°-90° triangle, the shortest side has length 6. What is the hypotenuse?",
       "options_en": [
@@ -360,7 +688,35 @@
         "12"
       ],
       "key": "D",
-      "answer_en": "12"
+      "answer_en": "12",
+      "stem": {
+        "en": "In a 30°-60°-90° triangle, the shortest side has length 6. What is the hypotenuse?",
+        "ru": "В треугольнике 30°–60°–90° короткий катет 6. Найдите гипотенузу.",
+        "kk": "30°–60°–90° үшбұрышының қысқа катеті 6. Гипотенузасын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "6",
+          "ru": "6",
+          "kk": "6"
+        },
+        {
+          "en": "6√2",
+          "ru": "6√2",
+          "kk": "6√2"
+        },
+        {
+          "en": "6√3",
+          "ru": "6√3",
+          "kk": "6√3"
+        },
+        {
+          "en": "12",
+          "ru": "12",
+          "kk": "12"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-18",
@@ -374,7 +730,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 18,
       "explanation": {
-        "en": "A=\\pi r^2=25\\pi"
+        "ru": "A=πr²=25π.",
+        "kk": "A=πr²=25π.",
+        "en": "Area = πr²=25π."
       },
       "stem_en": "A circle has radius 5. What is its area?",
       "options_en": [
@@ -384,7 +742,35 @@
         "50π"
       ],
       "key": "C",
-      "answer_en": "25π"
+      "answer_en": "25π",
+      "stem": {
+        "en": "A circle has radius 5. What is its area?",
+        "ru": "Радиус круга 5. Найдите площадь.",
+        "kk": "Дөңгелектің радиусы 5. Ауданын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "5π",
+          "ru": "5π",
+          "kk": "5π"
+        },
+        {
+          "en": "10π",
+          "ru": "10π",
+          "kk": "10π"
+        },
+        {
+          "en": "25π",
+          "ru": "25π",
+          "kk": "25π"
+        },
+        {
+          "en": "50π",
+          "ru": "50π",
+          "kk": "50π"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-19",
@@ -398,10 +784,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 19,
       "explanation": {
-        "en": "Circle form is (x-h)^2+(y-k)^2=r^2. Here r^2=49, so r=7."
+        "ru": "r²=49, положительный радиус 7.",
+        "kk": "r²=49, оң радиус 7.",
+        "en": "The right side is r², so r=7."
       },
       "stem_en": "A circle is represented by\n\n(x-4)^2+(y+1)^2=49.\n\nWhat is its radius?",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "A circle is represented by\n\n(x-4)^2+(y+1)^2=49.\n\nWhat is its radius?",
+        "ru": "Окружность (x−4)²+(y+1)²=49. Найдите радиус.",
+        "kk": "(x−4)²+(y+1)²=49 шеңберінің радиусын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-20",
@@ -415,7 +809,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 20,
       "explanation": {
-        "en": "Fixed fee = y-intercept 6; rate per mile = slope 2.5:\nC=2.5m+6"
+        "ru": "Фиксированная часть 6, переменная 2,5m: C=2,5m+6.",
+        "kk": "Тұрақты бөлік 6, айнымалы 2,5m: C=2,5m+6.",
+        "en": "Add fixed fee and variable cost: C=2.5m+6."
       },
       "stem_en": "A taxi charges a fixed fee of $6 plus $2.50 per mile. Which function gives total cost C for m miles?",
       "options_en": [
@@ -425,7 +821,35 @@
         "C=6-2.5m"
       ],
       "key": "B",
-      "answer_en": "C=2.5m+6"
+      "answer_en": "C=2.5m+6",
+      "stem": {
+        "en": "A taxi charges a fixed fee of $6 plus $2.50 per mile. Which function gives total cost C for m miles?",
+        "ru": "Такси берёт $6 фиксированно и $2,50 за милю. Какая функция задаёт стоимость C для m миль?",
+        "kk": "Такси тұрақты $6 және әр мильге $2,50 алады. m миль үшін C құнын қай функция береді?"
+      },
+      "options_localized": [
+        {
+          "en": "C=6m+2.5",
+          "ru": "C=6m+2.5",
+          "kk": "C=6m+2.5"
+        },
+        {
+          "en": "C=2.5m+6",
+          "ru": "C=2.5m+6",
+          "kk": "C=2.5m+6"
+        },
+        {
+          "en": "C=8.5m",
+          "ru": "C=8.5m",
+          "kk": "C=8.5m"
+        },
+        {
+          "en": "C=6-2.5m",
+          "ru": "C=6-2.5m",
+          "kk": "C=6-2.5m"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-21",
@@ -439,10 +863,18 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 21,
       "explanation": {
-        "en": "Exactly one real solution means discriminant D=0:\n(-10)^2-4(1)(k)=0\n100-4k=0\\Rightarrow k=25"
+        "ru": "D=100−4k=0 ⇒ k=25.",
+        "kk": "D=100−4k=0 ⇒ k=25.",
+        "en": "One distinct real root requires D=0; k=25."
       },
       "stem_en": "For what value of k does\n\nx^2-10x+k=0\n\nhave exactly one real solution?",
-      "answer": "25"
+      "answer": "25",
+      "stem": {
+        "en": "For what value of k does\n\nx^2-10x+k=0\n\nhave exactly one real solution?",
+        "ru": "При каком k у x²−10x+k=0 ровно один действительный корень?",
+        "kk": "Қандай k кезінде x²−10x+k=0 теңдеуінің дәл бір нақты түбірі бар?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-1-22",
@@ -456,7 +888,9 @@
       "answer_source_blob": "0bee78ce76c6b946885a847baa34589e84c86aed",
       "source_number": 22,
       "explanation": {
-        "en": "Random assignment helps balance confounding/lurking variables between treatment groups and supports causal inference."
+        "ru": "Оно в среднем уравновешивает исходные факторы между группами и усиливает причинный вывод. Представительность не гарантируется.",
+        "kk": "Ол топтар арасындағы бастапқы факторларды орта есеппен теңестіріп, себептік қорытындыны күшейтеді. Өкілдікке кепілдік бермейді.",
+        "en": "Random assignment balances baseline factors on average and strengthens causal inference, not representativeness."
       },
       "stem_en": "A researcher randomly assigns participants to either a treatment group or a control group. Why is random assignment important?",
       "options_en": [
@@ -466,7 +900,35 @@
         "It eliminates all sampling error."
       ],
       "key": "B",
-      "answer_en": "It helps balance lurking variables between treatment groups and strengthens causal inference."
+      "answer_en": "It helps balance lurking variables between treatment groups and strengthens causal inference.",
+      "stem": {
+        "en": "A researcher randomly assigns participants to either a treatment group or a control group. Why is random assignment important?",
+        "ru": "Исследователь случайно распределяет участников в экспериментальную и контрольную группы. Зачем нужно случайное распределение?",
+        "kk": "Зерттеуші қатысушыларды тәжірибелік және бақылау топтарына кездейсоқ бөледі. Кездейсоқ бөлу не үшін қажет?"
+      },
+      "options_localized": [
+        {
+          "en": "It guarantees a representative sample of the entire population.",
+          "ru": "Гарантирует представительную выборку всей совокупности.",
+          "kk": "Бүкіл жиынтықтың өкілді іріктемесіне кепілдік береді."
+        },
+        {
+          "en": "It helps balance lurking variables between treatment groups and strengthens causal inference.",
+          "ru": "Помогает уравновесить скрытые факторы между группами и усиливает причинный вывод.",
+          "kk": "Топтар арасындағы жасырын факторларды теңестіруге көмектесіп, себептік қорытындыны күшейтеді."
+        },
+        {
+          "en": "It guarantees that the treatment will work.",
+          "ru": "Гарантирует эффективность воздействия.",
+          "kk": "Әсердің тиімділігіне кепілдік береді."
+        },
+        {
+          "en": "It eliminates all sampling error.",
+          "ru": "Устраняет все выборочные ошибки.",
+          "kk": "Барлық іріктемелік қатені жояды."
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-01",
@@ -480,10 +942,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 1,
       "explanation": {
-        "en": "For infinitely many solutions, coefficients and constants must match:\n\na-2=4\\Rightarrow a=6."
+        "ru": "Для тождества a−2=4 ⇒ a=6.",
+        "kk": "Тепе-теңдік үшін a−2=4 ⇒ a=6.",
+        "en": "Match coefficients: a−2=4, a=6."
       },
       "stem_en": "For what value of a does\n\n(a-2)x+5=4x+5\n\nhave infinitely many solutions?",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "For what value of a does\n\n(a-2)x+5=4x+5\n\nhave infinitely many solutions?",
+        "ru": "При каком a у (a−2)x+5=4x+5 бесконечно много решений?",
+        "kk": "Қандай a кезінде (a−2)x+5=4x+5 теңдеуінің шешімдері шексіз көп?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-02",
@@ -497,7 +967,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 2,
       "explanation": {
-        "en": "A perpendicular slope is the negative reciprocal of -1/3, so it is 3."
+        "ru": "m⊥=−1/(−1/3)=3.",
+        "kk": "m⊥=−1/(−1/3)=3.",
+        "en": "Take the negative reciprocal: 3."
       },
       "stem_en": "The line\n\n2x+6y=12\n\nhas slope -1/3. What is the slope of a line perpendicular to it?",
       "options_en": [
@@ -507,7 +979,35 @@
         "3"
       ],
       "key": "D",
-      "answer_en": "3"
+      "answer_en": "3",
+      "stem": {
+        "en": "The line\n\n2x+6y=12\n\nhas slope -1/3. What is the slope of a line perpendicular to it?",
+        "ru": "Прямая 2x+6y=12 имеет наклон −1/3. Найдите наклон перпендикулярной прямой.",
+        "kk": "2x+6y=12 түзуінің бұрыштық коэффициенті −1/3. Перпендикуляр түзудің коэффициентін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "-3",
+          "ru": "-3",
+          "kk": "-3"
+        },
+        {
+          "en": "-1/3",
+          "ru": "-1/3",
+          "kk": "-1/3"
+        },
+        {
+          "en": "1/3",
+          "ru": "1/3",
+          "kk": "1/3"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-03",
@@ -521,10 +1021,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 3,
       "explanation": {
-        "en": "Substitute y=x+2:\n\n3x+2(x+2)=16\n\n5x=12\\Rightarrow x=\\frac{12}{5}."
+        "ru": "3x+2(x+2)=16 ⇒ 5x=12 ⇒ x=12/5.",
+        "kk": "3x+2(x+2)=16 ⇒ 5x=12 ⇒ x=12/5.",
+        "en": "Substitute y=x+2 and solve: x=12/5."
       },
       "stem_en": "For the system\n\n\\begin{cases}\n3x+2y=16\\\\\ny=x+2\n\\end{cases}\n\nwhat is the value of x?",
-      "answer": "12/5"
+      "answer": "12/5",
+      "stem": {
+        "en": "For the system\n\n\\begin{cases}\n3x+2y=16\\\\\ny=x+2\n\\end{cases}\n\nwhat is the value of x?",
+        "ru": "В системе 3x+2y=16; y=x+2 найдите x.",
+        "kk": "3x+2y=16; y=x+2 жүйесінде x табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-04",
@@ -538,10 +1046,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 4,
       "explanation": {
-        "en": "65+30h\\le245\n\n30h\\le180\\Rightarrow h\\le6."
+        "ru": "65+30h≤245 ⇒ h≤6; максимум 6.",
+        "kk": "65+30h≤245 ⇒ h≤6; максимум 6.",
+        "en": "The budget leaves 180 for hourly work; 180/30=6."
       },
       "stem_en": "A repair service charges a fixed fee of $65 plus $30 per hour. A customer can spend at most $245. What is the greatest whole number of hours the customer can purchase?",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "A repair service charges a fixed fee of $65 plus $30 per hour. A customer can spend at most $245. What is the greatest whole number of hours the customer can purchase?",
+        "ru": "Ремонт стоит $65 фиксированно и $30 в час. Бюджет не более $245. Найдите максимальное целое число часов.",
+        "kk": "Жөндеу тұрақты $65 және сағатына $30 тұрады. Бюджет $245-тен аспайды. Ең үлкен бүтін сағат санын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-05",
@@ -555,10 +1071,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 5,
       "explanation": {
-        "en": "Slope:\n\nm=\\frac{16-7}{5-2}=3.\n\nMoving from x=5 to x=8 adds 3 units of x, so output increases by 3×3=9:\n\nf(8)=16+9=25."
+        "ru": "Наклон (16−7)/(5−2)=3. f(8)=16+3·3=25.",
+        "kk": "Коэффициент (16−7)/(5−2)=3. f(8)=16+3·3=25.",
+        "en": "Slope 3; three further input units add 9, so 25."
       },
       "stem_en": "A linear function satisfies\n\nf(2)=7\n\nand\n\nf(5)=16.\n\nWhat is f(8)?",
-      "answer": "25"
+      "answer": "25",
+      "stem": {
+        "en": "A linear function satisfies\n\nf(2)=7\n\nand\n\nf(5)=16.\n\nWhat is f(8)?",
+        "ru": "Линейная функция удовлетворяет f(2)=7 и f(5)=16. Найдите f(8).",
+        "kk": "Сызықтық функция f(2)=7 және f(5)=16 шарттарын қанағаттандырады. f(8) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-06",
@@ -572,7 +1096,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 6,
       "explanation": {
-        "en": "One real solution means D=0:\n\n(k-2)^2-36=0\n\nk-2=\\pm6\n\nk=8\\text{ or }k=-4."
+        "ru": "D=(k−2)²−36=0 ⇒ k−2=±6 ⇒ k=8 или −4.",
+        "kk": "D=(k−2)²−36=0 ⇒ k−2=±6 ⇒ k=8 немесе −4.",
+        "en": "Set D=0: k−2=±6, giving 8 and −4."
       },
       "stem_en": "For which values of k does\n\nx^2+(k-2)x+9=0\n\nhave exactly one real solution?",
       "options_en": [
@@ -582,7 +1108,35 @@
         "k=6 or k=-6"
       ],
       "key": "C",
-      "answer_en": "k=8 or k=-4"
+      "answer_en": "k=8 or k=-4",
+      "stem": {
+        "en": "For which values of k does\n\nx^2+(k-2)x+9=0\n\nhave exactly one real solution?",
+        "ru": "При каких k у x²+(k−2)x+9=0 ровно один действительный корень?",
+        "kk": "Қандай k мәндерінде x²+(k−2)x+9=0 теңдеуінің дәл бір нақты түбірі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "k=8 only",
+          "ru": "Только k=8",
+          "kk": "Тек k=8"
+        },
+        {
+          "en": "k=-4 only",
+          "ru": "Только k=−4",
+          "kk": "Тек k=−4"
+        },
+        {
+          "en": "k=8 or k=-4",
+          "ru": "k=8 или k=−4",
+          "kk": "k=8 немесе k=−4"
+        },
+        {
+          "en": "k=6 or k=-6",
+          "ru": "k=6 или k=−6",
+          "kk": "k=6 немесе k=−6"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-07",
@@ -596,7 +1150,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 7,
       "explanation": {
-        "en": "Complete the square:\n\nx^2-8x+13=(x-4)^2-3.\n\nVertex: (4,-3)."
+        "ru": "y=(x−4)²−3, вершина (4,−3).",
+        "kk": "y=(x−4)²−3, төбесі (4,−3).",
+        "en": "Complete the square: vertex (4,−3)."
       },
       "stem_en": "What is the vertex of\n\ny=x^2-8x+13?",
       "options_en": [
@@ -606,7 +1162,35 @@
         "(8,13)"
       ],
       "key": "A",
-      "answer_en": "(4,-3)"
+      "answer_en": "(4,-3)",
+      "stem": {
+        "en": "What is the vertex of\n\ny=x^2-8x+13?",
+        "ru": "Найдите вершину y=x²−8x+13.",
+        "kk": "y=x²−8x+13 параболасының төбесін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(4,-3)",
+          "ru": "(4,-3)",
+          "kk": "(4,-3)"
+        },
+        {
+          "en": "(-4,-3)",
+          "ru": "(-4,-3)",
+          "kk": "(-4,-3)"
+        },
+        {
+          "en": "(4,3)",
+          "ru": "(4,3)",
+          "kk": "(4,3)"
+        },
+        {
+          "en": "(8,13)",
+          "ru": "(8,13)",
+          "kk": "(8,13)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-08",
@@ -620,10 +1204,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 8,
       "explanation": {
-        "en": "For x^2-9x+14, the sum of roots is 9. Therefore 2+r=9, so r=7."
+        "ru": "По Виету сумма 9: r=9−2=7. Произведение 2·7=14.",
+        "kk": "Виет бойынша қосынды 9: r=9−2=7. Көбейтінді 2·7=14.",
+        "en": "Vieta gives r=9−2=7; check product 14."
       },
       "stem_en": "The roots of\n\nx^2-9x+14=0\n\nare 2 and r. What is r?",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "The roots of\n\nx^2-9x+14=0\n\nare 2 and r. What is r?",
+        "ru": "Корни x²−9x+14=0 равны 2 и r. Найдите r.",
+        "kk": "x²−9x+14=0 түбірлері 2 және r. r табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-09",
@@ -637,10 +1229,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 9,
       "explanation": {
-        "en": "Factor theorem: P(2)=0.\n\n8+4k-8-8=0\n\n4k=8\\Rightarrow k=2."
+        "ru": "P(2)=8+4k−8−8=4k−8=0 ⇒ k=2.",
+        "kk": "P(2)=8+4k−8−8=4k−8=0 ⇒ k=2.",
+        "en": "Factor theorem: P(2)=4k−8=0, so k=2."
       },
       "stem_en": "If (x-2) is a factor of\n\nP(x)=x^3+kx^2-4x-8,\n\nwhat is the value of k?",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "If (x-2) is a factor of\n\nP(x)=x^3+kx^2-4x-8,\n\nwhat is the value of k?",
+        "ru": "Если (x−2) — множитель P(x)=x³+kx²−4x−8, найдите k.",
+        "kk": "(x−2) P(x)=x³+kx²−4x−8 көбейткіші болса, k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-10",
@@ -654,7 +1254,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 10,
       "explanation": {
-        "en": "400(1+r)^2=484\n\n(1+r)^2=1.21\n\n1+r=1.10\\Rightarrow r=0.10=10\\%."
+        "ru": "400(1+r)²=484 ⇒ 1+r=√1,21=1,1 ⇒ r=10%.",
+        "kk": "400(1+r)²=484 ⇒ 1+r=√1,21=1,1 ⇒ r=10%.",
+        "en": "Annual multiplier √(484/400)=1.1, giving 10%."
       },
       "stem_en": "A quantity grows from 400 to 484 in exactly 2 years at a constant annual percentage rate. What is the annual growth rate?",
       "options_en": [
@@ -664,7 +1266,35 @@
         "42%"
       ],
       "key": "B",
-      "answer_en": "10%"
+      "answer_en": "10%",
+      "stem": {
+        "en": "A quantity grows from 400 to 484 in exactly 2 years at a constant annual percentage rate. What is the annual growth rate?",
+        "ru": "Величина выросла с 400 до 484 за 2 года при постоянном годовом проценте. Найдите годовой темп роста.",
+        "kk": "Шама тұрақты жылдық пайызбен 2 жылда 400-ден 484-ке өсті. Жылдық өсу пайызын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "5%",
+          "ru": "5%",
+          "kk": "5%"
+        },
+        {
+          "en": "10%",
+          "ru": "10%",
+          "kk": "10%"
+        },
+        {
+          "en": "21%",
+          "ru": "21%",
+          "kk": "21%"
+        },
+        {
+          "en": "42%",
+          "ru": "42%",
+          "kk": "42%"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-11",
@@ -678,7 +1308,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 11,
       "explanation": {
-        "en": "3\\cdot2^{x+2}=3\\cdot2^x\\cdot2^2=12\\cdot2^x."
+        "ru": "2^(x+2)=2^x·2². Поэтому 3·4·2^x=12·2^x.",
+        "kk": "2^(x+2)=2^x·2². Сондықтан 3·4·2^x=12·2^x.",
+        "en": "Use exponent addition: 3·2^x·4=12·2^x."
       },
       "stem_en": "Which expression is equivalent to\n\n3\\cdot2^{x+2}?",
       "options_en": [
@@ -688,7 +1320,35 @@
         "2^{3x+2}"
       ],
       "key": "A",
-      "answer_en": "12\\cdot2^x"
+      "answer_en": "12\\cdot2^x",
+      "stem": {
+        "en": "Which expression is equivalent to\n\n3\\cdot2^{x+2}?",
+        "ru": "Какое выражение равносильно 3·2^(x+2)?",
+        "kk": "Қай өрнек 3·2^(x+2)-ге теңбе-тең?"
+      },
+      "options_localized": [
+        {
+          "en": "12\\cdot2^x",
+          "ru": "12\\cdot2^x",
+          "kk": "12\\cdot2^x"
+        },
+        {
+          "en": "6\\cdot2^x",
+          "ru": "6\\cdot2^x",
+          "kk": "6\\cdot2^x"
+        },
+        {
+          "en": "3\\cdot4^x",
+          "ru": "3\\cdot4^x",
+          "kk": "3\\cdot4^x"
+        },
+        {
+          "en": "2^{3x+2}",
+          "ru": "2^{3x+2}",
+          "kk": "2^{3x+2}"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-12",
@@ -702,10 +1362,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 12,
       "explanation": {
-        "en": "x+1=2(x-2)=2x-4\n\nx=5."
+        "ru": "x≠2. x+1=2x−4 ⇒ x=5. Проверка 6/3=2.",
+        "kk": "x≠2. x+1=2x−4 ⇒ x=5. Тексеру 6/3=2.",
+        "en": "Exclude 2; cross-multiply to get x=5 and verify."
       },
       "stem_en": "Solve:\n\n\\frac{x+1}{x-2}=2",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve:\n\n\\frac{x+1}{x-2}=2",
+        "ru": "Решите (x+1)/(x−2)=2.",
+        "kk": "(x+1)/(x−2)=2 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-13",
@@ -719,10 +1387,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 13,
       "explanation": {
-        "en": "Square both sides:\n\n2x+3=x^2\n\nx^2-2x-3=0\n\nCandidates are 3 and -1. The original equation requires the right side x to be nonnegative, so only x=3 works."
+        "ru": "x≥0. x²−2x−3=(x−3)(x+1)=0. Только 3 проходит проверку.",
+        "kk": "x≥0. x²−2x−3=(x−3)(x+1)=0. Тек 3 тексеруден өтеді.",
+        "en": "Require x≥0; squaring gives roots 3 and −1; only 3 works."
       },
       "stem_en": "Solve:\n\n\\sqrt{2x+3}=x",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve:\n\n\\sqrt{2x+3}=x",
+        "ru": "Решите √(2x+3)=x.",
+        "kk": "√(2x+3)=x теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-14",
@@ -736,7 +1412,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 14,
       "explanation": {
-        "en": "|x-4|<3\n\nmeans\n\n-3<x-4<3\n\nso\n\n1<x<7."
+        "ru": "−3<x−4<3 ⇒ 1<x<7; границы не включены.",
+        "kk": "−3<x−4<3 ⇒ 1<x<7; шекаралар кірмейді.",
+        "en": "Distance from 4 is less than 3: 1<x<7."
       },
       "stem_en": "Which inequality is equivalent to\n\n|x-4|<3?",
       "options_en": [
@@ -746,7 +1424,35 @@
         "x>7"
       ],
       "key": "B",
-      "answer_en": "1<x<7"
+      "answer_en": "1<x<7",
+      "stem": {
+        "en": "Which inequality is equivalent to\n\n|x-4|<3?",
+        "ru": "Какое неравенство равносильно |x−4|<3?",
+        "kk": "|x−4|<3 теңсіздігіне қай теңсіздік мәндес?"
+      },
+      "options_localized": [
+        {
+          "en": "x<1 or x>7",
+          "ru": "x<1 или x>7",
+          "kk": "x<1 немесе x>7"
+        },
+        {
+          "en": "1<x<7",
+          "ru": "1<x<7",
+          "kk": "1<x<7"
+        },
+        {
+          "en": "-3<x<3",
+          "ru": "-3<x<3",
+          "kk": "-3<x<3"
+        },
+        {
+          "en": "x>7",
+          "ru": "x>7",
+          "kk": "x>7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-15",
@@ -760,10 +1466,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 15,
       "explanation": {
-        "en": "Use total points, not average of the two averages:\n\n\\frac{20(70)+30(80)}{50}=\\frac{3800}{50}=76."
+        "ru": "(20·70+30·80)/50=76. Веса — размеры классов.",
+        "kk": "(20·70+30·80)/50=76. Салмақтар — сыныптар саны.",
+        "en": "Weighted mean: (20·70+30·80)/50=76."
       },
       "stem_en": "A class of 20 students has an average score of 70. Another class of 30 students has an average score of 80. What is the average score of all 50 students combined?",
-      "answer": "76"
+      "answer": "76",
+      "stem": {
+        "en": "A class of 20 students has an average score of 70. Another class of 30 students has an average score of 80. What is the average score of all 50 students combined?",
+        "ru": "В классе 20 учеников со средним баллом 70, в другом 30 со средним 80. Найдите средний балл всех 50 учеников.",
+        "kk": "20 оқушының орташа балы 70, басқа 30 оқушыныкі 80. Барлық 50 оқушының орташа балын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-16",
@@ -777,10 +1491,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 16,
       "explanation": {
-        "en": "P(RR)=\\frac4{10}\\cdot\\frac3{9}=\\frac{12}{90}=\\frac2{15}."
+        "ru": "4/10·3/9=12/90=2/15.",
+        "kk": "4/10·3/9=12/90=2/15.",
+        "en": "Without replacement, multiply 4/10 by 3/9 to obtain 2/15."
       },
       "stem_en": "A bag contains 4 red balls and 6 blue balls. Two balls are drawn without replacement. What is the probability that both balls are red? Enter a fraction or decimal.",
-      "answer": "2/15"
+      "answer": "2/15",
+      "stem": {
+        "en": "A bag contains 4 red balls and 6 blue balls. Two balls are drawn without replacement. What is the probability that both balls are red? Enter a fraction or decimal.",
+        "ru": "В мешке 4 красных и 6 синих шаров. Два выбирают без возвращения. Вероятность двух красных? Введите дробь или десятичное число.",
+        "kk": "Қапта 4 қызыл және 6 көк шар бар. Екеуі қайтарусыз алынады. Екі қызылдың ықтималдығы қандай? Бөлшек не ондық сан енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-17",
@@ -794,7 +1516,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 17,
       "explanation": {
-        "en": "A much larger random sample generally has lower sampling variability and a smaller margin of error."
+        "ru": "Большая выборка B обычно имеет меньшую стандартную ошибку и погрешность; при стандартных предпосылках примерно в 4 раза.",
+        "kk": "Үлкен B іріктемесінің стандартты қатесі мен қателік шегі әдетте кішірек; қалыпты алғышарттарда шамамен 4 есе.",
+        "en": "B generally has a smaller margin; under standard assumptions it is about one quarter as large."
       },
       "stem_en": "Two independent random samples estimate the same population proportion. Sample A has n=100; Sample B has n=1600. Under otherwise similar conditions, which statement is most reasonable?",
       "options_en": [
@@ -804,7 +1528,35 @@
         "Sample size has no connection to sampling variability."
       ],
       "key": "B",
-      "answer_en": "Sample B should generally have the smaller margin of error."
+      "answer_en": "Sample B should generally have the smaller margin of error.",
+      "stem": {
+        "en": "Two independent random samples estimate the same population proportion. Sample A has n=100; Sample B has n=1600. Under otherwise similar conditions, which statement is most reasonable?",
+        "ru": "Две независимые случайные выборки оценивают одну долю: A n=100, B n=1600. При прочих равных какое утверждение наиболее разумно?",
+        "kk": "Екі тәуелсіз кездейсоқ іріктеме бір үлесті бағалайды: A n=100, B n=1600. Басқа шарттар бірдей болса, қай тұжырым орынды?"
+      },
+      "options_localized": [
+        {
+          "en": "Sample A should generally have the smaller margin of error.",
+          "ru": "У выборки A обычно меньше погрешность.",
+          "kk": "A іріктемесінің қателік шегі әдетте кіші."
+        },
+        {
+          "en": "Sample B should generally have the smaller margin of error.",
+          "ru": "У выборки B обычно меньше погрешность.",
+          "kk": "B іріктемесінің қателік шегі әдетте кіші."
+        },
+        {
+          "en": "Both must have identical margins of error.",
+          "ru": "Погрешности обязательно одинаковы.",
+          "kk": "Қателік шектері міндетті түрде бірдей."
+        },
+        {
+          "en": "Sample size has no connection to sampling variability.",
+          "ru": "Размер выборки не связан с выборочной изменчивостью.",
+          "kk": "Іріктеме көлемі іріктемелік өзгергіштікке байланысты емес."
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-18",
@@ -818,10 +1570,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 18,
       "explanation": {
-        "en": "residual=observed-predicted=30-27=3."
+        "ru": "30−27=3.",
+        "kk": "30−27=3.",
+        "en": "Observed minus predicted = 3."
       },
       "stem_en": "A quadratic model predicts a value of 27, while the observed value is 30. What is the residual observed - predicted?",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "A quadratic model predicts a value of 27, while the observed value is 30. What is the residual observed - predicted?",
+        "ru": "Квадратичная модель предсказывает 27, наблюдаемое значение 30. Найдите остаток: наблюдаемое минус прогноз.",
+        "kk": "Квадраттық модель 27 болжайды, бақыланған мән 30. Қалдықты табыңыз: бақыланған минус болжам."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-19",
@@ -835,10 +1595,18 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 19,
       "explanation": {
-        "en": "Scale factor:\n\n\\frac{15}{10}=1.5.\n\nCorresponding side:\n\n8(1.5)=12."
+        "ru": "Масштаб 15/10=1,5. Искомая сторона 8·1,5=12.",
+        "kk": "Масштаб 15/10=1,5. Ізделетін қабырға 8·1,5=12.",
+        "en": "Scale factor 15/10=1.5; required side 12."
       },
       "stem_en": "A right triangle with side lengths 6, 8, 10 is similar to a larger triangle whose hypotenuse is 15. What is the length corresponding to the side of length 8?",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "A right triangle with side lengths 6, 8, 10 is similar to a larger triangle whose hypotenuse is 15. What is the length corresponding to the side of length 8?",
+        "ru": "Прямоугольный треугольник со сторонами 6,8,10 подобен большему с гипотенузой 15. Найдите сторону, соответствующую 8.",
+        "kk": "6,8,10 қабырғалы тікбұрышты үшбұрыш гипотенузасы 15 болатын үлкен үшбұрышқа ұқсас. 8-ге сәйкес қабырғаны табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-20",
@@ -852,7 +1620,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 20,
       "explanation": {
-        "en": "For (5,3), displacement from center (2,-1) is (3,4):\n\n\\sqrt{3^2+4^2}=5,\n\nequal to the radius."
+        "ru": "Для (5,3): (5−2)²+(3+1)²=9+16=25. Расстояние до центра 5.",
+        "kk": "(5,3) үшін (5−2)²+(3+1)²=9+16=25. Центрге дейінгі қашықтық 5.",
+        "en": "For (5,3), squared distance to center equals 25."
       },
       "stem_en": "A circle has center (2,-1) and radius 5. Which point lies on the circle?",
       "options_en": [
@@ -862,7 +1632,35 @@
         "(-3,-1/2)"
       ],
       "key": "B",
-      "answer_en": "(5,3)"
+      "answer_en": "(5,3)",
+      "stem": {
+        "en": "A circle has center (2,-1) and radius 5. Which point lies on the circle?",
+        "ru": "Центр окружности (2,−1), радиус 5. Какая точка лежит на окружности?",
+        "kk": "Шеңбер центрі (2,−1), радиусы 5. Қай нүкте шеңберде жатыр?"
+      },
+      "options_localized": [
+        {
+          "en": "(2,5)",
+          "ru": "(2,5)",
+          "kk": "(2,5)"
+        },
+        {
+          "en": "(5,3)",
+          "ru": "(5,3)",
+          "kk": "(5,3)"
+        },
+        {
+          "en": "(6,3)",
+          "ru": "(6,3)",
+          "kk": "(6,3)"
+        },
+        {
+          "en": "(-3,-1/2)",
+          "ru": "(-3,-1/2)",
+          "kk": "(-3,-1/2)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-21",
@@ -876,7 +1674,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 21,
       "explanation": {
-        "en": "When θ is in radians:\n\ns=r\\theta=6\\left(\\frac\\pi3\\right)=2\\pi."
+        "ru": "s=rθ=6·π/3=2π.",
+        "kk": "s=rθ=6·π/3=2π.",
+        "en": "Use s=rθ with radians: 2π."
       },
       "stem_en": "A circle has radius 6. What is the arc length subtended by a central angle of π/3 radians?",
       "options_en": [
@@ -886,7 +1686,35 @@
         "6π"
       ],
       "key": "B",
-      "answer_en": "2π"
+      "answer_en": "2π",
+      "stem": {
+        "en": "A circle has radius 6. What is the arc length subtended by a central angle of π/3 radians?",
+        "ru": "Радиус окружности 6. Найдите длину дуги с центральным углом π/3 радиан.",
+        "kk": "Шеңбер радиусы 6. Центрлік бұрышы π/3 радиан болатын доға ұзындығын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "π",
+          "ru": "π",
+          "kk": "π"
+        },
+        {
+          "en": "2π",
+          "ru": "2π",
+          "kk": "2π"
+        },
+        {
+          "en": "3π",
+          "ru": "3π",
+          "kk": "3π"
+        },
+        {
+          "en": "6π",
+          "ru": "6π",
+          "kk": "6π"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-TIMED-2-22",
@@ -900,7 +1728,9 @@
       "answer_source_blob": "ef373280a32e52865802d2a1bb980e9348eaaa41",
       "source_number": 22,
       "explanation": {
-        "en": "tan θ=3/4 corresponds to a 3-4-5 right triangle, so\n\n\\sin\\theta=\\frac35."
+        "ru": "Катеты относятся как 3:4, гипотенуза 5 по Пифагору. sin θ=3/5.",
+        "kk": "Катеттер қатынасы 3:4, Пифагор бойынша гипотенуза 5. sin θ=3/5.",
+        "en": "Use a 3–4–5 triangle: opposite/hypotenuse=3/5."
       },
       "stem_en": "For an acute angle θ in a right triangle,\n\n\\tan\\theta=\\frac34.\n\nWhat is sin θ?",
       "options_en": [
@@ -910,7 +1740,35 @@
         "4/3"
       ],
       "key": "A",
-      "answer_en": "3/5"
+      "answer_en": "3/5",
+      "stem": {
+        "en": "For an acute angle θ in a right triangle,\n\n\\tan\\theta=\\frac34.\n\nWhat is sin θ?",
+        "ru": "Для острого угла θ прямоугольного треугольника tan θ=3/4. Найдите sin θ.",
+        "kk": "Тікбұрышты үшбұрыштың θ сүйір бұрышы үшін tan θ=3/4. sin θ табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "3/5",
+          "ru": "3/5",
+          "kk": "3/5"
+        },
+        {
+          "en": "4/5",
+          "ru": "4/5",
+          "kk": "4/5"
+        },
+        {
+          "en": "3/4",
+          "ru": "3/4",
+          "kk": "3/4"
+        },
+        {
+          "en": "4/3",
+          "ru": "4/3",
+          "kk": "4/3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     }
   ]
 }
