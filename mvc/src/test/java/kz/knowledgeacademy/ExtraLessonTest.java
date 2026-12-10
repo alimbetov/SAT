@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1017,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1017,transfers);
+            assertEquals(1020,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1020,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -168,7 +168,7 @@ class ExtraLessonTest {
             // EXTRA transfer uses a noun phrase, unlike the legacy transfer with a clause.
             assertFalse(bank.checkTransfer("ef",33,lang,"Although").orElseThrow().correct());
         }
-        assertTrue(bank.progressiveHint("mm",21,"en",1).isEmpty());
+        assertTrue(bank.progressiveHint("mm",24,"en",1).isEmpty());
     }
     @Test void mixedAlgebraExtraR72A(){
         var bank=new QuestionBank(new ObjectMapper());
@@ -192,6 +192,18 @@ class ExtraLessonTest {
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("mm",n,lang,h).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("mm",n,lang,transfers.get(n-7)).orElseThrow().correct(),"mm/"+n);
             assertFalse(bank.checkTransfer("mm",n,lang,"wrong answer").orElseThrow().correct());
+        }
+    }
+    @Test void mixedAdvancedExtraR72A3Pilot(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var transfers=java.util.List.of("5","-6","25");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=21;n<=23;n++){
+            var lesson=bank.extra("mm",n,lang).orElseThrow();
+            assertEquals(3,lesson.steps().size());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("mm",n,lang,h).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("mm",n,lang,transfers.get(n-21)).orElseThrow().correct(),"mm/"+n);
+            assertFalse(bank.checkTransfer("mm",n,lang,"wrong answer").orElseThrow().correct());
+            if(n==22)assertEquals(4,lesson.options().size());
         }
     }
     @Test void diagnosticA1ProgressiveHintsAndTransfers(){

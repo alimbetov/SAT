@@ -2565,7 +2565,83 @@
         "ru": "Найдите больший корень x²−5x+6=0.",
         "kk": "x²−5x+6=0 теңдеуінің үлкен түбірін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A product is zero only when at least one factor is zero; compare the two roots.",
+          "ru": "Произведение равно нулю, если хотя бы один множитель равен нулю; затем сравни корни.",
+          "kk": "Көбейтінді нөлге тең болса, кемінде бір көбейткіш нөлге тең; содан кейін түбірлерді салыстыр."
+        },
+        "hint": {
+          "en": "Look for two numbers whose product is 6 and whose sum is −5.",
+          "ru": "Найди два числа с произведением 6 и суммой −5.",
+          "kk": "Көбейтіндісі 6, қосындысы −5 болатын екі санды ізде."
+        },
+        "progressive_hints": [
+          {
+            "en": "Look for two numbers whose product is 6 and whose sum is −5.",
+            "ru": "Найди два числа с произведением 6 и суммой −5.",
+            "kk": "Көбейтіндісі 6, қосындысы −5 болатын екі санды ізде."
+          },
+          {
+            "en": "Use those numbers to write two linear factors.",
+            "ru": "Эти числа помогут разложить трёхчлен на два линейных множителя.",
+            "kk": "Осы сандарды пайдаланып, өрнекті екі сызықтық көбейткішке жікте."
+          },
+          {
+            "en": "Set each factor equal to zero separately, then compare the solutions.",
+            "ru": "Приравняй каждый множитель к нулю отдельно и сравни решения.",
+            "kk": "Әр көбейткішті жеке нөлге теңестіріп, шешімдерді салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Factor: x²−5x+6=(x−2)(x−3).",
+            "ru": "Разложение: x²−5x+6=(x−2)(x−3).",
+            "kk": "Жіктеу: x²−5x+6=(x−2)(x−3)."
+          },
+          {
+            "en": "The zero-product rule gives x=2 or x=3.",
+            "ru": "По правилу нулевого произведения x=2 или x=3.",
+            "kk": "Нөлдік көбейтінді ережесі бойынша x=2 немесе x=3."
+          },
+          {
+            "en": "Since 3>2, the larger solution is 3.",
+            "ru": "Так как 3>2, больший корень — 3.",
+            "kk": "3>2 болғандықтан, үлкен түбір — 3."
+          }
+        ],
+        "check": {
+          "en": "2²−5·2+6=0 and 3²−5·3+6=0.",
+          "ru": "2²−5·2+6=0 и 3²−5·3+6=0.",
+          "kk": "2²−5·2+6=0 және 3²−5·3+6=0."
+        },
+        "trap": {
+          "en": "Do not stop after finding the first root; the question asks for the larger one.",
+          "ru": "Не останавливайся на первом найденном корне: требуется больший.",
+          "kk": "Бірінші табылған түбірмен тоқтама: үлкен түбір сұралған."
+        },
+        "alternative": {
+          "en": "Use x=(5±√(25−24))/2 to obtain both roots.",
+          "ru": "По формуле корней x=(5±√(25−24))/2 получи оба корня.",
+          "kk": "x=(5±√(25−24))/2 формуласы арқылы екі түбірді тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the larger root of x²−9x+20=0.",
+            "ru": "Найди больший корень x²−9x+20=0.",
+            "kk": "x²−9x+20=0 теңдеуінің үлкен түбірін тап."
+          },
+          "answer": "5",
+          "solution": {
+            "en": "(x−4)(x−5)=0; roots 4 and 5; larger: 5.",
+            "ru": "(x−4)(x−5)=0; корни 4 и 5; больший — 5.",
+            "kk": "(x−4)(x−5)=0; түбірлері 4 және 5; үлкені — 5."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-02",
@@ -2617,7 +2693,105 @@
           "kk": "(-4,7)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "In vertex form y=(x−h)²+k, the vertex occurs where the squared term is zero.",
+          "ru": "В форме y=(x−h)²+k вершина находится там, где квадрат равен нулю.",
+          "kk": "y=(x−h)²+k түрінде параболаның төбесі квадрат нөлге тең болған нүктеде орналасады."
+        },
+        "hint": {
+          "en": "A square is never negative. When does it reach its minimum?",
+          "ru": "Квадрат неотрицателен. Когда он принимает минимальное значение?",
+          "kk": "Квадрат теріс болмайды. Ол ең кіші мәніне қашан жетеді?"
+        },
+        "progressive_hints": [
+          {
+            "en": "A square is never negative. When does it reach its minimum?",
+            "ru": "Квадрат неотрицателен. Когда он принимает минимальное значение?",
+            "kk": "Квадрат теріс болмайды. Ол ең кіші мәніне қашан жетеді?"
+          },
+          {
+            "en": "Set the expression inside the square equal to zero.",
+            "ru": "Приравняй выражение внутри квадрата к нулю.",
+            "kk": "Квадрат ішіндегі өрнекті нөлге теңестір."
+          },
+          {
+            "en": "Substitute the resulting x into the original function to find y.",
+            "ru": "Подставь найденный x в исходную функцию, чтобы найти y.",
+            "kk": "Табылған x мәнін бастапқы функцияға қойып, y мәнін анықта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "The squared term is minimized at x−4=0.",
+            "ru": "Квадрат минимален при x−4=0.",
+            "kk": "Квадрат x−4=0 кезінде ең кіші мәнге ие."
+          },
+          {
+            "en": "Solving gives x=4.",
+            "ru": "Отсюда x=4.",
+            "kk": "Осыдан x=4."
+          },
+          {
+            "en": "At x=4, y=0−7=−7; vertex (4,−7).",
+            "ru": "При x=4 получаем y=0−7=−7; вершина (4,−7).",
+            "kk": "x=4 кезінде y=0−7=−7; төбесі (4,−7)."
+          }
+        ],
+        "check": {
+          "en": "Every y≥−7; equality holds at x=4.",
+          "ru": "Всегда y≥−7; равенство при x=4.",
+          "kk": "Әрқашан y≥−7; теңдік x=4 кезінде орындалады."
+        },
+        "trap": {
+          "en": "The sign inside the parentheses is opposite to h; the sign outside is the sign of k.",
+          "ru": "Знак внутри скобок противоположен знаку h; внешний знак соответствует k.",
+          "kk": "Жақша ішіндегі таңба h таңбасына қарама-қарсы; сыртқы таңба k таңбасына сәйкес."
+        },
+        "alternative": {
+          "en": "Expand to x²−8x+9 and use the axis formula x=−b/(2a)=4.",
+          "ru": "Раскрой скобки до x²−8x+9 и найди ось по формуле x=−b/(2a)=4.",
+          "kk": "Жақшаны ашып, x²−8x+9 ал; осьті x=−b/(2a)=4 формуласымен тап."
+        },
+        "option_rationales": {
+          "(-4,-7)": {
+            "en": "Wrong horizontal sign: at x=−4 the square equals 64.",
+            "ru": "Неверный знак x: при x=−4 квадрат равен 64.",
+            "kk": "x таңбасы қате: x=−4 кезінде квадрат 64-ке тең."
+          },
+          "(4,-7)": {
+            "en": "Correct: the square is zero at x=4, leaving −7.",
+            "ru": "Верно: при x=4 квадрат нулевой, остаётся −7.",
+            "kk": "Дұрыс: x=4 кезінде квадрат нөл, −7 қалады."
+          },
+          "(4,7)": {
+            "en": "Wrong vertical sign: the constant is −7, not +7.",
+            "ru": "Неверный знак y: константа −7, не +7.",
+            "kk": "y таңбасы қате: тұрақты −7, +7 емес."
+          },
+          "(-4,7)": {
+            "en": "Both coordinates have the wrong signs.",
+            "ru": "Обе координаты имеют неверные знаки.",
+            "kk": "Екі координатаның да таңбасы қате."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "What is the x-coordinate of the vertex of y=(x+6)²+2?",
+            "ru": "Какова x-координата вершины y=(x+6)²+2?",
+            "kk": "y=(x+6)²+2 параболасының төбесінің x координатасы қандай?"
+          },
+          "answer": "-6",
+          "solution": {
+            "en": "x+6=0 ⇒ x=−6.",
+            "ru": "x+6=0 ⇒ x=−6.",
+            "kk": "x+6=0 ⇒ x=−6."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-03",
@@ -2640,7 +2814,83 @@
         "ru": "При каком k у x²+4x+k=0 ровно один действительный корень?",
         "kk": "Қандай k кезінде x²+4x+k=0 теңдеуінің дәл бір нақты түбірі бар?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A real quadratic has exactly one distinct real root when its discriminant is zero.",
+          "ru": "У квадратного уравнения ровно один действительный корень, когда дискриминант равен нулю.",
+          "kk": "Дискриминант нөлге тең болғанда квадрат теңдеудің дәл бір нақты түбірі болады."
+        },
+        "hint": {
+          "en": "Think about the condition for a repeated real root.",
+          "ru": "Вспомни условие существования кратного действительного корня.",
+          "kk": "Еселік нақты түбірдің болу шартын еске түсір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Think about the condition for a repeated real root.",
+            "ru": "Вспомни условие существования кратного действительного корня.",
+            "kk": "Еселік нақты түбірдің болу шартын еске түсір."
+          },
+          {
+            "en": "Identify a, b and c, then form b²−4ac.",
+            "ru": "Определи a, b и c, затем составь b²−4ac.",
+            "kk": "a, b және c коэффициенттерін анықтап, b²−4ac өрнегін құр."
+          },
+          {
+            "en": "Set the discriminant to zero and isolate k.",
+            "ru": "Приравняй дискриминант к нулю и вырази k.",
+            "kk": "Дискриминантты нөлге теңестіріп, k мәнін тап."
+          }
+        ],
+        "steps": [
+          {
+            "en": "a=1, b=4, c=k.",
+            "ru": "a=1, b=4, c=k.",
+            "kk": "a=1, b=4, c=k."
+          },
+          {
+            "en": "D=4²−4·1·k=16−4k.",
+            "ru": "D=4²−4·1·k=16−4k.",
+            "kk": "D=4²−4·1·k=16−4k."
+          },
+          {
+            "en": "D=0 ⇒ 16−4k=0 ⇒ k=4.",
+            "ru": "D=0 ⇒ 16−4k=0 ⇒ k=4.",
+            "kk": "D=0 ⇒ 16−4k=0 ⇒ k=4."
+          }
+        ],
+        "check": {
+          "en": "With k=4, the equation is (x+2)²=0, so x=−2 is the only root.",
+          "ru": "При k=4 получаем (x+2)²=0, единственный корень x=−2.",
+          "kk": "k=4 кезінде (x+2)²=0, жалғыз түбір x=−2."
+        },
+        "trap": {
+          "en": "D>0 gives two distinct real roots; D<0 gives none.",
+          "ru": "D>0 даёт два различных действительных корня, D<0 — ни одного.",
+          "kk": "D>0 болса екі түрлі нақты түбір бар, D<0 болса нақты түбір жоқ."
+        },
+        "alternative": {
+          "en": "Complete the square: (x+2)²=4−k. Exactly one root requires the right side to be zero.",
+          "ru": "Выдели квадрат: (x+2)²=4−k. Для единственного корня правая часть должна быть нулём.",
+          "kk": "Толық квадратқа келтір: (x+2)²=4−k. Жалғыз түбір үшін оң жақ нөл болуы керек."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For what k does x²−10x+k=0 have exactly one real solution?",
+            "ru": "При каком k у x²−10x+k=0 ровно один действительный корень?",
+            "kk": "Қандай k кезінде x²−10x+k=0 теңдеуінің дәл бір нақты түбірі бар?"
+          },
+          "answer": "25",
+          "solution": {
+            "en": "D=100−4k=0 ⇒ k=25; (x−5)²=0.",
+            "ru": "D=100−4k=0 ⇒ k=25; (x−5)²=0.",
+            "kk": "D=100−4k=0 ⇒ k=25; (x−5)²=0."
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-04",
