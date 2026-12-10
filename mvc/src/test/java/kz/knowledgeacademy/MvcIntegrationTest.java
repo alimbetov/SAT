@@ -145,6 +145,45 @@ class MvcIntegrationTest {
         assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
         assertEquals(404,get(a,"/reserve/reserve-r1.json").statusCode());
     }
+    @Test void reserveRejectsForeignWritesAndInvalidInput() throws Exception {
+        var a=browser();var b=browser();
+        String ca=field(get(a,"/assessment?lang=en").body(),"csrf");
+        String cb=field(get(b,"/assessment?lang=en").body(),"csrf");
+        assertEquals(400,post(a,"/assessment/start?lang=en","subject=other&csrf="+ca).statusCode());
+        assertEquals(403,post(a,"/assessment/start?lang=en","subject=math&csrf=bad").statusCode());
+        assertEquals(400,get(a,"/assessment?lang=xx").statusCode());
+        String issued=path(redirect(post(a,"/assessment/start?lang=en","subject=math&csrf="+ca)));
+        assertEquals(404,post(b,issued,"answer=31%2F45&csrf="+cb).statusCode());
+        assertEquals(403,post(a,issued,"answer=31%2F45&csrf=bad").statusCode());
+        assertEquals(400,post(a,issued,"answer=%20&csrf="+ca).statusCode());
+        assertEquals(400,post(a,issued,"answer="+"1".repeat(2001)+"&csrf="+ca).statusCode());
+        assertTrue(get(a,issued).body().contains("id=\"reserveForm\""));
+        assertFalse(get(a,issued).body().contains("id=\"reserveResult\""));
+    }
+    @Test void reserveExhaustionAndConcurrentIssuanceAndSubmission() throws Exception {
+        var a=browser();
+        String csrf=field(get(a,"/assessment?lang=en").body(),"csrf");
+        String start="subject=cs&csrf="+csrf,route="/assessment/start?lang=en";
+        String first;
+        try(var pool=Executors.newVirtualThreadPerTaskExecutor()){
+            var x=pool.submit(()->post(a,route,start));var y=pool.submit(()->post(a,route,start));
+            first=path(redirect(x.get(15,TimeUnit.SECONDS)));
+            assertEquals(first,path(redirect(y.get(15,TimeUnit.SECONDS))));
+            var p=pool.submit(()->post(a,first,"answer=213&csrf="+csrf));
+            var q=pool.submit(()->post(a,first,"answer=0&csrf="+csrf));
+            var statuses=java.util.List.of(p.get(15,TimeUnit.SECONDS).statusCode(),q.get(15,TimeUnit.SECONDS).statusCode());
+            assertTrue(statuses.contains(303));assertTrue(statuses.contains(409));
+        }
+        var issued=new java.util.HashSet<String>();issued.add(first);
+        for(int i=1;i<6;i++){
+            String next=path(redirect(post(a,route,start)));assertTrue(issued.add(next));redirect(post(a,next,"answer=0&csrf="+csrf));
+        }
+        assertEquals("/assessment?lang=en",path(redirect(post(a,route,start))));
+        assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
+        assertTrue(get(a,"/?lang=en").body().contains("id=\"xpValue\">0 XP"));
+        String math=path(redirect(post(a,route,"subject=math&csrf="+csrf)));
+        assertTrue(get(a,math).body().contains("RES-R1-M01"));
+    }
     @Test void labsPageAndModulesAreAvailable() throws Exception {
         var c=browser();for(String lang:new String[]{"ru","kk","en"})assertEquals(200,get(c,"/labs?lang="+lang).statusCode());
         assertEquals(400,get(c,"/labs?lang=xx").statusCode());
