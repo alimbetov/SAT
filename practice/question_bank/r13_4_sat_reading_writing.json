@@ -2,7 +2,7 @@
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
   "source_specification": "https://satsuite.collegeboard.org/k12-educators/about/alignment/reading",
-  "notes": "Original practice, not official SAT items. Fictional and hypothetical data explicitly identified. English passages and options retained for assessment. Difficulty labels provisional. Full distractor rationales, transfer items, visual data representations, independent review and cross-bank deduplication pending.",
+  "notes": "Original practice, not official SAT items. Fictional and hypothetical data explicitly identified. English passages and options retained for assessment. Difficulty labels provisional. Full distractor rationales, transfer items, visual data representations, independent review and cross-bank deduplication pending. R13.5: corrected sentence reference, clarified two grammar contexts, balanced noncyclic key order; static option order is not a substitute for runtime shuffling.",
   "questions": [
     {
       "id": "R13-RW-001",
@@ -57,12 +57,12 @@
       "passage_en": "In a hypothetical field study, researchers planted identical seedlings in plots with different amounts of shade. Moderate shade produced the greatest growth, while both deep shade and full sun produced smaller plants. The researchers cautioned that other species might respond differently.",
       "prompt_en": "Which choice best summarizes the finding?",
       "options_en": [
+        "Moderate shade benefited the tested seedlings, but the result may not apply universally.",
         "All plants require deep shade.",
         "Sunlight always reduces growth.",
-        "The study compared different species.",
-        "Moderate shade benefited the tested seedlings, but the result may not apply universally."
+        "The study compared different species."
       ],
-      "key": "D",
+      "key": "A",
       "answer_en": "Moderate shade benefited the tested seedlings, but the result may not apply universally.",
       "explanation": {
         "en": "The middle condition was best for this species; generalization is limited.",
@@ -80,11 +80,11 @@
       "prompt_en": "What is the main idea?",
       "options_en": [
         "Digital records make interviews unnecessary.",
-        "Oral histories complement written records by providing social context.",
         "Interviews are always more accurate than documents.",
+        "Oral histories complement written records by providing social context.",
         "Property records are unreliable."
       ],
-      "key": "B",
+      "key": "C",
       "answer_en": "Oral histories complement written records by providing social context.",
       "explanation": {
         "en": "Interviews supply information absent from documents.",
@@ -101,12 +101,12 @@
       "passage_en": "A fictional library introduced movable furniture rather than building new rooms. Readers could arrange tables for individual study in the morning and group discussions in the afternoon. The change allowed the same space to serve different needs.",
       "prompt_en": "Which choice best states the main idea?",
       "options_en": [
+        "Flexible furniture made a single space more versatile.",
         "Group study requires a new building.",
         "Readers disliked individual study.",
-        "Flexible furniture made a single space more versatile.",
         "Furniture reduced library opening hours."
       ],
-      "key": "C",
+      "key": "A",
       "answer_en": "Flexible furniture made a single space more versatile.",
       "explanation": {
         "en": "Reconfiguration enables multiple uses.",
@@ -123,12 +123,12 @@
       "passage_en": "A student claims that the narrator values repairing objects more than replacing them. In an original fictional scene, the narrator examines a damaged clock that belonged to her grandfather.",
       "prompt_en": "Which quotation most directly supports the claim?",
       "options_en": [
-        "I could have bought a new clock, but restoring this one mattered more to me.",
         "The clock stood beside the window.",
+        "I could have bought a new clock, but restoring this one mattered more to me.",
         "The window faced the garden.",
         "My grandfather owned several books."
       ],
-      "key": "A",
+      "key": "B",
       "answer_en": "I could have bought a new clock, but restoring this one mattered more to me.",
       "explanation": {
         "en": "The quotation explicitly contrasts replacement with repair.",
@@ -145,12 +145,12 @@
       "passage_en": "A student argues that a fictional explorer was uncertain about her route despite appearing confident to others.",
       "prompt_en": "Which quotation most directly supports the argument?",
       "options_en": [
+        "She assured the group that the path was correct, though privately she doubted the map.",
         "She packed two notebooks.",
         "Her companions carried water.",
-        "The mountains were visible at sunrise.",
-        "She assured the group that the path was correct, though privately she doubted the map."
+        "The mountains were visible at sunrise."
       ],
-      "key": "D",
+      "key": "A",
       "answer_en": "She assured the group that the path was correct, though privately she doubted the map.",
       "explanation": {
         "en": "The assurance contrasts with private doubt.",
@@ -168,11 +168,11 @@
       "prompt_en": "Which hypothetical finding most directly supports the proposal?",
       "options_en": [
         "The classroom walls were repainted.",
-        "Previously quiet students contributed more comments after the routine began than before.",
         "The most talkative students remained talkative.",
+        "Previously quiet students contributed more comments after the routine began than before.",
         "The teacher used the same textbook."
       ],
-      "key": "B",
+      "key": "C",
       "answer_en": "Previously quiet students contributed more comments after the routine began than before.",
       "explanation": {
         "en": "The evidence measures the target group and outcome.",
@@ -211,12 +211,12 @@
       "passage_en": "A hypothetical survey recorded weekly visits to three parks before and after new paths were installed. Park A: 120 before, 150 after. Park B: 90 before, 135 after. Park C: 200 before, 220 after.",
       "prompt_en": "Which claim is supported by the data?",
       "options_en": [
-        "Park B had the largest absolute increase.",
         "Park C had the largest increase.",
+        "Park B had the largest absolute increase.",
         "Park A lost visitors.",
         "All parks gained exactly 30 visits."
       ],
-      "key": "A",
+      "key": "B",
       "answer_en": "Park B had the largest absolute increase.",
       "explanation": {
         "en": "The increases are 30, 45, and 20; B is largest.",
@@ -235,10 +235,10 @@
       "options_en": [
         "High only",
         "Medium only",
-        "All three equally",
-        "Low only"
+        "Low only",
+        "All three equally"
       ],
-      "key": "D",
+      "key": "C",
       "answer_en": "Low only",
       "explanation": {
         "en": "The efficiencies are 50, 45, and 40 lumens per watt.",
@@ -255,12 +255,12 @@
       "passage_en": "A hypothetical archive cataloged 80 letters in January, 120 in February, and 100 in March. Of these, 20, 60, and 30 respectively were translated.",
       "prompt_en": "Which month had the highest proportion of translated letters?",
       "options_en": [
-        "January",
         "February",
+        "January",
         "March",
         "All months had the same proportion."
       ],
-      "key": "B",
+      "key": "A",
       "answer_en": "February",
       "explanation": {
         "en": "The proportions are 25%, 50%, and 30%.",
@@ -322,11 +322,11 @@
       "prompt_en": "Which inference is best supported?",
       "options_en": [
         "The app is ineffective for everyone.",
+        "Notifications may be an important part of the app's observed benefit.",
         "All users enabled notifications.",
-        "The trial proves notifications help every person.",
-        "Notifications may be an important part of the app's observed benefit."
+        "The trial proves notifications help every person."
       ],
-      "key": "D",
+      "key": "B",
       "answer_en": "Notifications may be an important part of the app's observed benefit.",
       "explanation": {
         "en": "The pattern suggests notifications matter, without proving universal causation.",
@@ -344,11 +344,11 @@
       "prompt_en": "Which inference is best supported?",
       "options_en": [
         "The editor opposed all translation.",
-        "The editor sought to preserve cultural meaning while helping readers understand.",
         "Footnotes were forbidden.",
-        "The expressions had no cultural significance."
+        "The expressions had no cultural significance.",
+        "The editor sought to preserve cultural meaning while helping readers understand."
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": "The editor sought to preserve cultural meaning while helping readers understand.",
       "explanation": {
         "en": "Keeping expressions and explaining them serves both goals.",
@@ -365,12 +365,12 @@
       "passage_en": "The researcher sought to ___ the preliminary result by repeating the experiment under identical conditions.",
       "prompt_en": "Which choice completes the text with the most precise word?",
       "options_en": [
+        "verify",
         "conceal",
         "invent",
-        "verify",
         "dismiss"
       ],
-      "key": "C",
+      "key": "A",
       "answer_en": "verify",
       "explanation": {
         "en": "Verify means establish whether the result is correct.",
@@ -410,11 +410,11 @@
       "prompt_en": "Which choice is most precise?",
       "options_en": [
         "inevitable",
+        "tentative",
         "unrelated",
-        "exhaustive",
-        "tentative"
+        "exhaustive"
       ],
-      "key": "D",
+      "key": "B",
       "answer_en": "tentative",
       "explanation": {
         "en": "Tentative means provisional, not final.",
@@ -432,11 +432,11 @@
       "prompt_en": "Which choice is most precise?",
       "options_en": [
         "amplify",
-        "dampen",
         "document",
+        "dampen",
         "imitate"
       ],
-      "key": "B",
+      "key": "C",
       "answer_en": "dampen",
       "explanation": {
         "en": "Dampen means reduce the intensity of vibration.",
@@ -453,12 +453,12 @@
       "passage_en": "The two reports are not identical, but their central findings ___: both indicate that delays increased after the schedule changed.",
       "prompt_en": "Which choice is most precise?",
       "options_en": [
+        "converge",
         "vanish",
         "conflict",
-        "converge",
         "alternate"
       ],
-      "key": "C",
+      "key": "A",
       "answer_en": "converge",
       "explanation": {
         "en": "Converge means arrive at similar conclusions.",
@@ -475,12 +475,12 @@
       "passage_en": "The author uses a familiar household example to make an otherwise ___ mathematical concept easier to understand.",
       "prompt_en": "Which choice is most precise?",
       "options_en": [
-        "abstract",
         "routine",
         "literal",
-        "physical"
+        "physical",
+        "abstract"
       ],
-      "key": "A",
+      "key": "D",
       "answer_en": "abstract",
       "explanation": {
         "en": "Abstract contrasts with the concrete household example.",
@@ -497,12 +497,12 @@
       "passage_en": "The new evidence did not overturn the theory, but it did ___ its scope by showing that the theory applies only under certain conditions.",
       "prompt_en": "Which choice is most precise?",
       "options_en": [
+        "restrict",
         "celebrate",
         "duplicate",
-        "restore",
-        "restrict"
+        "restore"
       ],
-      "key": "D",
+      "key": "A",
       "answer_en": "restrict",
       "explanation": {
         "en": "Restrict means limit the range of application.",
@@ -516,21 +516,22 @@
       "skill": "purpose",
       "difficulty": "provisional_medium",
       "type": "multiple_choice",
-      "passage_en": "The following passage is fictional. A gardener observed that one corner of her garden remained wet long after rain. She tested the soil there and discovered a dense clay layer beneath the surface. She then installed a drainage channel.",
+      "passage_en": "A gardener observed that one corner of her garden remained wet long after rain. She tested the soil there and discovered a dense clay layer beneath the surface. She then installed a drainage channel.",
       "prompt_en": "What is the function of the second sentence?",
       "options_en": [
         "It introduces an unrelated topic.",
-        "It explains how the gardener identified a possible cause.",
         "It rejects the initial observation.",
+        "It explains how the gardener identified a possible cause.",
         "It describes the final repair."
       ],
-      "key": "B",
+      "key": "C",
       "answer_en": "It explains how the gardener identified a possible cause.",
       "explanation": {
         "en": "The test links the observation to a possible cause.",
         "ru": "Проверка связывает наблюдение с возможной причиной.",
         "kk": "Тексеру бақылауды ықтимал себеппен байланыстырады."
-      }
+      },
+      "context": "fictional"
     },
     {
       "id": "R13-RW-025",
@@ -541,12 +542,12 @@
       "passage_en": "A fictional essay opens: 'A map can tell us where a road leads, but not what a traveler notices along the way.' The essay then discusses how personal diaries supplement geographic records.",
       "prompt_en": "What is the main purpose of the opening sentence?",
       "options_en": [
+        "To introduce a contrast between geographic and personal information",
         "To list types of roads",
         "To argue that maps are useless",
-        "To introduce a contrast between geographic and personal information",
         "To define a technical surveying method"
       ],
-      "key": "C",
+      "key": "A",
       "answer_en": "To introduce a contrast between geographic and personal information",
       "explanation": {
         "en": "The contrast frames the discussion of diaries.",
@@ -563,12 +564,12 @@
       "passage_en": "A hypothetical report describes a device that consumes less energy than its predecessor. The report adds, however, that the device costs twice as much to manufacture.",
       "prompt_en": "What is the function of the second sentence?",
       "options_en": [
-        "To qualify the initial advantage by introducing a drawback",
         "To demonstrate that energy use increased",
+        "To qualify the initial advantage by introducing a drawback",
         "To explain the device's color",
         "To repeat the initial claim without change"
       ],
-      "key": "A",
+      "key": "B",
       "answer_en": "To qualify the initial advantage by introducing a drawback",
       "explanation": {
         "en": "The second sentence adds a trade-off.",
@@ -587,10 +588,10 @@
       "options_en": [
         "To claim music and prose are identical",
         "To establish a historical date",
-        "To criticize all writers",
-        "To clarify revision through a familiar parallel"
+        "To clarify revision through a familiar parallel",
+        "To criticize all writers"
       ],
-      "key": "D",
+      "key": "C",
       "answer_en": "To clarify revision through a familiar parallel",
       "explanation": {
         "en": "The analogy explains revision.",
@@ -608,11 +609,11 @@
       "prompt_en": "Which choice best describes the structure?",
       "options_en": [
         "A chronological list of unrelated inventions",
-        "An initial proposal, a setback, and a response",
         "A comparison of two biographies",
-        "A conclusion followed by evidence against it"
+        "A conclusion followed by evidence against it",
+        "An initial proposal, a setback, and a response"
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": "An initial proposal, a setback, and a response",
       "explanation": {
         "en": "The sequence is proposal, failure, and correction.",
@@ -629,12 +630,12 @@
       "passage_en": "An original passage about textile repair begins with a detailed example of a torn sleeve being rewoven. It then explains the broader principles of matching fibers and preserving fabric strength.",
       "prompt_en": "What is the role of the opening example?",
       "options_en": [
+        "To provide a concrete instance before explaining general principles",
         "To prove all fabrics are identical",
         "To introduce a competing topic",
-        "To provide a concrete instance before explaining general principles",
         "To present a conclusion unrelated to the rest"
       ],
-      "key": "C",
+      "key": "A",
       "answer_en": "To provide a concrete instance before explaining general principles",
       "explanation": {
         "en": "The specific case prepares readers for the general explanation.",
@@ -651,12 +652,12 @@
       "passage_en": "Text 1: A fictional planner argues that adding bus routes is the best way to improve public transport access. Text 2: Another planner argues that frequent service on existing routes matters more than adding routes that run rarely.",
       "prompt_en": "How would the author of Text 2 most likely respond to Text 1?",
       "options_en": [
-        "By suggesting that service frequency should take priority over route expansion",
         "By rejecting public transport entirely",
         "By agreeing that every new route is beneficial",
-        "By discussing bicycle manufacturing"
+        "By discussing bicycle manufacturing",
+        "By suggesting that service frequency should take priority over route expansion"
       ],
-      "key": "A",
+      "key": "D",
       "answer_en": "By suggesting that service frequency should take priority over route expansion",
       "explanation": {
         "en": "Text 2 prioritizes frequency over expansion.",
@@ -675,10 +676,10 @@
       "options_en": [
         "Text 2 rejects all archives.",
         "Text 2 claims digital images are always superior.",
-        "The texts address unrelated topics.",
-        "Text 2 accepts the benefit while identifying a limitation."
+        "Text 2 accepts the benefit while identifying a limitation.",
+        "The texts address unrelated topics."
       ],
-      "key": "D",
+      "key": "C",
       "answer_en": "Text 2 accepts the benefit while identifying a limitation.",
       "explanation": {
         "en": "The curator agrees but qualifies the claim.",
@@ -696,11 +697,11 @@
       "prompt_en": "What do both authors agree on?",
       "options_en": [
         "Beginners should never see examples.",
-        "Worked examples can help learners at the beginning.",
         "Independent practice is harmful.",
+        "Worked examples can help learners at the beginning.",
         "Examples are unnecessary at every stage."
       ],
-      "key": "B",
+      "key": "C",
       "answer_en": "Worked examples can help learners at the beginning.",
       "explanation": {
         "en": "Both explicitly endorse initial examples.",
@@ -718,11 +719,11 @@
       "prompt_en": "How does Text 2 develop the explanation in Text 1?",
       "options_en": [
         "It denies that the population declined.",
-        "It changes the subject to urban planning.",
         "It adds a potential contributing factor.",
+        "It changes the subject to urban planning.",
         "It proves drought was the sole cause."
       ],
-      "key": "C",
+      "key": "B",
       "answer_en": "It adds a potential contributing factor.",
       "explanation": {
         "en": "Text 2 adds drought without excluding habitat loss.",
@@ -763,10 +764,10 @@
       "options_en": [
         "Nevertheless",
         "In contrast",
-        "For instance",
-        "Consequently"
+        "Consequently",
+        "For instance"
       ],
-      "key": "D",
+      "key": "C",
       "answer_en": "Consequently",
       "explanation": {
         "en": "Rerouting is a consequence of the closure.",
@@ -784,11 +785,11 @@
       "prompt_en": "Which transition is most logical?",
       "options_en": [
         "Instead",
-        "For example",
         "Nevertheless",
-        "Conversely"
+        "Conversely",
+        "For example"
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": "For example",
       "explanation": {
         "en": "Glass illustrates the general statement.",
@@ -806,11 +807,11 @@
       "prompt_en": "Which transition is most logical?",
       "options_en": [
         "Therefore",
-        "Specifically",
         "By contrast",
+        "Specifically",
         "As a result"
       ],
-      "key": "C",
+      "key": "B",
       "answer_en": "By contrast",
       "explanation": {
         "en": "The studies differ in what they measure.",
@@ -827,12 +828,12 @@
       "passage_en": "The revised instrument is more accurate than the original. ___, it requires less energy to operate.",
       "prompt_en": "Which transition is most logical?",
       "options_en": [
-        "Moreover",
         "Nonetheless",
         "Instead",
-        "Conversely"
+        "Conversely",
+        "Moreover"
       ],
-      "key": "A",
+      "key": "D",
       "answer_en": "Moreover",
       "explanation": {
         "en": "The second sentence adds another benefit.",
@@ -851,10 +852,10 @@
       "options_en": [
         "Similarly",
         "For this reason alone",
-        "In conclusion",
-        "Instead"
+        "Instead",
+        "In conclusion"
       ],
-      "key": "D",
+      "key": "C",
       "answer_en": "Instead",
       "explanation": {
         "en": "The second action replaces abandonment.",
@@ -872,11 +873,11 @@
       "prompt_en": "The student wants to compare the opening dates. Which choice best uses the notes?",
       "options_en": [
         "Both archives are free.",
-        "Luma opened three years before River.",
         "Luma contains 4,000 photographs.",
-        "River contains fewer photographs."
+        "River contains fewer photographs.",
+        "Luma opened three years before River."
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": "Luma opened three years before River.",
       "explanation": {
         "en": "The answer directly compares opening dates.",
@@ -893,12 +894,12 @@
       "passage_en": "Notes (fictional): Project Cedar used 12 sensors. Project Pine used 20 sensors. Both measured temperature hourly. Cedar ran for 30 days; Pine ran for 30 days.",
       "prompt_en": "The student wants to emphasize a similarity in measurement procedure. Which choice is best?",
       "options_en": [
+        "Both projects measured temperature hourly.",
         "Pine used more sensors.",
         "Cedar used 12 sensors.",
-        "Both projects measured temperature hourly.",
         "Both projects were named after trees."
       ],
-      "key": "C",
+      "key": "A",
       "answer_en": "Both projects measured temperature hourly.",
       "explanation": {
         "en": "Hourly measurement is the shared procedure.",
@@ -915,12 +916,12 @@
       "passage_en": "Notes (fictional): The artist Nara created a mural in 2019. It covers 80 square meters. It depicts local birds. It was painted on a community center.",
       "prompt_en": "The student wants to introduce the mural's subject to an audience unfamiliar with it. Which choice is best?",
       "options_en": [
-        "Nara's mural depicts local birds.",
         "Nara worked in 2019.",
+        "Nara's mural depicts local birds.",
         "The mural covers 80 square meters.",
         "The community center has a wall."
       ],
-      "key": "A",
+      "key": "B",
       "answer_en": "Nara's mural depicts local birds.",
       "explanation": {
         "en": "The goal is the depicted subject, not date or size.",
@@ -938,11 +939,11 @@
       "prompt_en": "The student wants to highlight Nova's cost advantage without implying better filtration. Which choice is best?",
       "options_en": [
         "Nova removes more particles than Atlas.",
+        "Nova costs less than Atlas while removing the same percentage of particles in the test.",
         "Atlas costs less than Nova.",
-        "Both filters remove all particles.",
-        "Nova costs less than Atlas while removing the same percentage of particles in the test."
+        "Both filters remove all particles."
       ],
-      "key": "D",
+      "key": "B",
       "answer_en": "Nova costs less than Atlas while removing the same percentage of particles in the test.",
       "explanation": {
         "en": "The answer preserves equal performance and lower cost.",
@@ -960,11 +961,11 @@
       "prompt_en": "The student wants to explain the program's purpose and mechanism. Which choice is best?",
       "options_en": [
         "The exchange began in April.",
-        "To encourage home gardening, the library distributed donated seeds free of charge.",
         "Residents visited the library.",
-        "The library charged for seeds."
+        "The library charged for seeds.",
+        "To encourage home gardening, the library distributed donated seeds free of charge."
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": "To encourage home gardening, the library distributed donated seeds free of charge.",
       "explanation": {
         "en": "The answer combines goal and mechanism.",
@@ -982,11 +983,11 @@
       "prompt_en": "The student wants to report the result without overgeneralizing. Which choice is best?",
       "options_en": [
         "Curtains always lower temperatures by 4°C.",
-        "Room B was colder all day.",
         "Room A was cooler at noon in this comparison, but nighttime temperatures were not measured.",
+        "Room B was colder all day.",
         "The study proved curtains work in every climate."
       ],
-      "key": "C",
+      "key": "B",
       "answer_en": "Room A was cooler at noon in this comparison, but nighttime temperatures were not measured.",
       "explanation": {
         "en": "The answer states the measured result and limitation.",
@@ -1003,12 +1004,12 @@
       "passage_en": "The samples were stored in separate containers ___ each container was labeled with a unique code.",
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
-        ";",
         ",",
         "no punctuation",
-        "and,"
+        "and,",
+        ";"
       ],
-      "key": "A",
+      "key": "D",
       "answer_en": ";",
       "explanation": {
         "en": "A semicolon joins two independent clauses.",
@@ -1025,12 +1026,12 @@
       "passage_en": "The survey included three categories ___ transportation, housing, and education.",
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
+        ":",
         ";",
         ", and",
-        "no punctuation",
-        ":"
+        "no punctuation"
       ],
-      "key": "D",
+      "key": "A",
       "answer_en": ":",
       "explanation": {
         "en": "A colon after a complete clause introduces a list.",
@@ -1048,11 +1049,11 @@
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
         ";",
-        ",",
         ":",
-        "no punctuation"
+        "no punctuation",
+        ","
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": ",",
       "explanation": {
         "en": "The nonrestrictive relative clause needs a closing comma.",
@@ -1066,15 +1067,15 @@
       "skill": "boundaries",
       "difficulty": "provisional_medium",
       "type": "multiple_choice",
-      "passage_en": "After the technicians completed the inspection ___ they restarted the equipment.",
+      "passage_en": "After the technicians completed the detailed inspection of every component in the equipment ___ they restarted the system.",
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
         ";",
-        ":",
         ",",
+        ":",
         "no punctuation"
       ],
-      "key": "C",
+      "key": "B",
       "answer_en": ",",
       "explanation": {
         "en": "An introductory dependent clause is followed by a comma.",
@@ -1091,12 +1092,12 @@
       "passage_en": "The pond froze overnight ___ the temperature had fallen well below zero.",
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
-        "because",
         ",",
+        "because",
         "no punctuation",
         "because,"
       ],
-      "key": "A",
+      "key": "B",
       "answer_en": "because",
       "explanation": {
         "en": "Because introduces the reason in a dependent clause.",
@@ -1154,15 +1155,15 @@
       "skill": "form",
       "difficulty": "provisional_medium",
       "type": "multiple_choice",
-      "passage_en": "The collection of rare manuscripts ___ stored in a temperature-controlled room.",
+      "passage_en": "At present, the collection of rare manuscripts ___ stored in a temperature-controlled room.",
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
         "are",
-        "have been",
         "is",
+        "have been",
         "were"
       ],
-      "key": "C",
+      "key": "B",
       "answer_en": "is",
       "explanation": {
         "en": "The singular head noun collection controls agreement.",
@@ -1179,12 +1180,12 @@
       "passage_en": "By the time the guests arrived, the organizers ___ all the chairs.",
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
-        "had arranged",
         "will arrange",
         "arranges",
-        "are arranging"
+        "are arranging",
+        "had arranged"
       ],
-      "key": "A",
+      "key": "D",
       "answer_en": "had arranged",
       "explanation": {
         "en": "Past perfect marks the earlier completed past action.",
@@ -1203,10 +1204,10 @@
       "options_en": [
         "scientist's",
         "scientists",
-        "scientist",
-        "scientists'"
+        "scientists'",
+        "scientist"
       ],
-      "key": "D",
+      "key": "C",
       "answer_en": "scientists'",
       "explanation": {
         "en": "Plural possessive scientists' places the apostrophe after s.",
@@ -1224,11 +1225,11 @@
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
         "dividing",
-        "divide",
         "divided",
-        "divides"
+        "divides",
+        "divide"
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": "divide",
       "explanation": {
         "en": "Parallel verbs after must use the base form.",
@@ -1267,12 +1268,12 @@
       "passage_en": "Each of the three instruments ___ a separate calibration certificate.",
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
-        "has",
         "have",
         "having",
-        "are having"
+        "are having",
+        "has"
       ],
-      "key": "A",
+      "key": "D",
       "answer_en": "has",
       "explanation": {
         "en": "Each is singular and takes has.",
@@ -1290,11 +1291,11 @@
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
         "those",
+        "that",
         "they",
-        "itself",
-        "that"
+        "itself"
       ],
-      "key": "D",
+      "key": "B",
       "answer_en": "that",
       "explanation": {
         "en": "That substitutes for the singular noun accuracy.",
@@ -1312,11 +1313,11 @@
       "prompt_en": "Which choice conforms to Standard English conventions?",
       "options_en": [
         "them",
-        "which",
         "that",
-        "who"
+        "who",
+        "which"
       ],
-      "key": "B",
+      "key": "D",
       "answer_en": "which",
       "explanation": {
         "en": "Both of which introduces a relative clause referring to methods.",
