@@ -1362,7 +1362,24 @@
           "ru": "Графический метод: наклон первой прямой −2/3. При k=6 наклон второй −4/6=−2/3, но пересечения с осью y равны 3 и 10/3.",
           "kk": "Графиктік әдіс: бірінші түзудің көлбеулігі −2/3. k=6 кезінде екіншісі −4/6=−2/3, бірақ y осімен қиылысулары 3 және 10/3.",
           "en": "Graphical method: the first slope is −2/3. At k=6 the second is −4/6=−2/3, but y-intercepts are 3 and 10/3."
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the ratios of the x coefficients.",
+            "ru": "Сравни отношения коэффициентов при x.",
+            "kk": "x коэффициенттерінің қатынасын салыстыр."
+          },
+          {
+            "en": "For parallel lines, the y coefficients must have the same ratio.",
+            "ru": "У параллельных прямых коэффициенты при y должны иметь то же отношение.",
+            "kk": "Параллель түзулерде y коэффициенттерінің қатынасы да бірдей болуы керек."
+          },
+          {
+            "en": "Compare the constant terms after scaling the first equation.",
+            "ru": "Сравни правые части после масштабирования первого уравнения.",
+            "kk": "Бірінші теңдеуді масштабтағаннан кейін оң жақтарын салыстыр."
+          }
+        ]
       }
     },
     {
@@ -3558,7 +3575,24 @@
           "ru": "Графически ищем пересечения y=√(x+6) и y=x. При x<0 пересечение невозможно; при x≥0 условие эквивалентно квадратному уравнению.",
           "kk": "Графикте y=√(x+6) және y=x қиылысуларын іздейміз. x<0 кезінде қиылысу мүмкін емес; x≥0 кезінде шарт квадрат теңдеуге теңмәнді.",
           "en": "Graphically seek intersections of y=√(x+6) and y=x. No intersection is possible for x<0; on x≥0 squaring is equivalent."
-        }
+        },
+        "progressive_hints": [
+          {
+            "en": "The right side must be nonnegative.",
+            "ru": "Правая часть должна быть неотрицательной.",
+            "kk": "Оң жақ теріс емес болуы керек."
+          },
+          {
+            "en": "Square both sides and move all terms to one side.",
+            "ru": "Возведи обе части в квадрат и перенеси члены в одну сторону.",
+            "kk": "Екі жағын квадраттап, мүшелерді бір жаққа көшір."
+          },
+          {
+            "en": "Factor the quadratic and check candidates in the original equation.",
+            "ru": "Разложи квадратное уравнение и проверь корни в исходном.",
+            "kk": "Квадрат теңдеуді жіктеп, түбірлерді бастапқы теңдеуде тексер."
+          }
+        ]
       }
     },
     {
@@ -3579,6 +3613,82 @@
         "ru": "Модуль даёт две ветви: выражение равно 9 или −9.",
         "kk": "Модуль екі жағдай береді: өрнек 9-ға немесе −9-ға тең.",
         "en": "Solve both branches of the absolute-value equation."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An absolute-value equation with positive right side has two branches.",
+          "ru": "Уравнение с модулем и положительной правой частью имеет две ветви.",
+          "kk": "Оң жақ бөлігі оң болатын модуль теңдеуінің екі тармағы бар."
+        },
+        "hint": {
+          "en": "Consider both signs of the expression inside the modulus.",
+          "ru": "Рассмотри оба знака под модулем.",
+          "kk": "Модуль ішіндегі өрнектің екі таңбасын қара."
+        },
+        "progressive_hints": [
+          {
+            "en": "Consider both signs of the expression inside the modulus.",
+            "ru": "Рассмотри оба знака под модулем.",
+            "kk": "Модуль ішіндегі өрнектің екі таңбасын қара."
+          },
+          {
+            "en": "Write two linear equations with right sides 9 and −9.",
+            "ru": "Запиши два линейных уравнения с правыми частями 9 и −9.",
+            "kk": "Оң жақтары 9 және −9 болатын екі сызықтық теңдеу жаз."
+          },
+          {
+            "en": "Solve both and select the smaller root.",
+            "ru": "Реши оба и выбери меньший корень.",
+            "kk": "Екеуін шешіп, кіші түбірді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2x−5=9 or 2x−5=−9",
+            "ru": "2x−5=9 or 2x−5=−9",
+            "kk": "2x−5=9 or 2x−5=−9"
+          },
+          {
+            "en": "2x=14 or 2x=−4",
+            "ru": "2x=14 or 2x=−4",
+            "kk": "2x=14 or 2x=−4"
+          },
+          {
+            "en": "x=7 or −2; min=−2",
+            "ru": "x=7 or −2; min=−2",
+            "kk": "x=7 or −2; min=−2"
+          }
+        ],
+        "check": {
+          "en": "abs(2×(−2)−5)=9",
+          "ru": "abs(2×(−2)−5)=9",
+          "kk": "abs(2×(−2)−5)=9"
+        },
+        "trap": {
+          "en": "The negative branch must not be discarded.",
+          "ru": "Отрицательную ветвь нельзя отбрасывать.",
+          "kk": "Теріс тармақты алып тастауға болмайды."
+        },
+        "alternative": {
+          "en": "Interpret the expression as a distance from 2.5.",
+          "ru": "Интерпретируй условие как расстояние от 2,5.",
+          "kk": "Шартты 2,5-тен қашықтық ретінде түсіндір."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The absolute value of 3x−4 is 8. Find the smaller root.",
+            "ru": "Модуль 3x−4 равен 8. Найди меньший корень.",
+            "kk": "3x−4 модулі 8-ге тең. Кіші түбірді тап."
+          },
+          "answer": "-4/3",
+          "solution": {
+            "en": "3x−4=−8 ⇒ x=−4/3",
+            "ru": "3x−4=−8 ⇒ x=−4/3",
+            "kk": "3x−4=−8 ⇒ x=−4/3"
+          }
+        }
       }
     },
     {
@@ -3599,6 +3709,82 @@
         "ru": "Расстояние от x до 4 не больше 3; посчитайте целые точки вместе с границами.",
         "kk": "x пен 4 арасындағы қашықтық 3-тен аспайды; шекараларымен бірге бүтін сандарды санаңыз.",
         "en": "Interpret absolute value as distance and count both endpoints."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A non-strict absolute-value bound includes both endpoints.",
+          "ru": "Нестрогое ограничение модуля включает обе границы.",
+          "kk": "Модульдің қатаң емес шектеуі екі шекараны да қамтиды."
+        },
+        "hint": {
+          "en": "Interpret the condition as distance at most 3 from 4.",
+          "ru": "Условие означает расстояние от 4 не больше 3.",
+          "kk": "Шарт 4-тен қашықтық 3-тен аспайтынын білдіреді."
+        },
+        "progressive_hints": [
+          {
+            "en": "Interpret the condition as distance at most 3 from 4.",
+            "ru": "Условие означает расстояние от 4 не больше 3.",
+            "kk": "Шарт 4-тен қашықтық 3-тен аспайтынын білдіреді."
+          },
+          {
+            "en": "Write the corresponding closed interval.",
+            "ru": "Запиши соответствующий замкнутый интервал.",
+            "kk": "Сәйкес жабық аралықты жаз."
+          },
+          {
+            "en": "Count the integers including both endpoints.",
+            "ru": "Посчитай целые числа вместе с обеими границами.",
+            "kk": "Екі шекараны қоса бүтін сандарды сана."
+          }
+        ],
+        "steps": [
+          {
+            "en": "−3≤x−4≤3",
+            "ru": "−3≤x−4≤3",
+            "kk": "−3≤x−4≤3"
+          },
+          {
+            "en": "1≤x≤7",
+            "ru": "1≤x≤7",
+            "kk": "1≤x≤7"
+          },
+          {
+            "en": "7−1+1=7",
+            "ru": "7−1+1=7",
+            "kk": "7−1+1=7"
+          }
+        ],
+        "check": {
+          "en": "x=1,2,3,4,5,6,7",
+          "ru": "x=1,2,3,4,5,6,7",
+          "kk": "x=1,2,3,4,5,6,7"
+        },
+        "trap": {
+          "en": "Subtracting endpoints without adding one misses an integer.",
+          "ru": "Разность границ без прибавления единицы пропускает одно число.",
+          "kk": "Шекаралар айырмасына бір қоспасаң, бір сан жетіспейді."
+        },
+        "alternative": {
+          "en": "Mark the seven integer points on a number line.",
+          "ru": "Отметь семь целых точек на числовой прямой.",
+          "kk": "Сан түзуінде жеті бүтін нүктені белгіле."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How many integers are at distance at most 4 from 10?",
+            "ru": "Сколько целых чисел находятся на расстоянии не более 4 от 10?",
+            "kk": "10-нан қашықтығы 4-тен аспайтын неше бүтін сан бар?"
+          },
+          "answer": "9",
+          "solution": {
+            "en": "6≤x≤14; 14−6+1=9",
+            "ru": "6≤x≤14; 14−6+1=9",
+            "kk": "6≤x≤14; 14−6+1=9"
+          }
+        }
       }
     },
     {
@@ -3619,6 +3805,82 @@
         "ru": "Приравняйте выражения для y и сложите найденные значения x.",
         "kk": "y үшін берілген өрнектерді теңестіріп, табылған x мәндерін қосыңыз.",
         "en": "Equate the expressions for y and sum the resulting x-values."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Equating the two graphs produces a quadratic in x; Vieta gives the sum of roots.",
+          "ru": "Приравнивание графиков даёт квадратное уравнение по x; сумма корней находится по Виету.",
+          "kk": "Графиктерді теңестіру x бойынша квадрат теңдеу береді; түбірлер қосындысы Виет бойынша табылады."
+        },
+        "hint": {
+          "en": "Set the two expressions for y equal.",
+          "ru": "Приравняй два выражения для y.",
+          "kk": "y үшін екі өрнекті теңестір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Set the two expressions for y equal.",
+            "ru": "Приравняй два выражения для y.",
+            "kk": "y үшін екі өрнекті теңестір."
+          },
+          {
+            "en": "Move all terms to one side.",
+            "ru": "Перенеси все члены в одну сторону.",
+            "kk": "Барлық мүшелерді бір жаққа көшір."
+          },
+          {
+            "en": "Use the negative linear coefficient for the sum of roots.",
+            "ru": "Для суммы корней используй противоположный линейный коэффициент.",
+            "kk": "Түбірлер қосындысына сызықтық коэффициенттің қарама-қарсысын қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²=3x+4",
+            "ru": "x²=3x+4",
+            "kk": "x²=3x+4"
+          },
+          {
+            "en": "x²−3x−4=0",
+            "ru": "x²−3x−4=0",
+            "kk": "x²−3x−4=0"
+          },
+          {
+            "en": "x₁+x₂=3",
+            "ru": "x₁+x₂=3",
+            "kk": "x₁+x₂=3"
+          }
+        ],
+        "check": {
+          "en": "(x−4)(x+1)=0; 4+(−1)=3",
+          "ru": "(x−4)(x+1)=0; 4+(−1)=3",
+          "kk": "(x−4)(x+1)=0; 4+(−1)=3"
+        },
+        "trap": {
+          "en": "The problem asks for the sum of x-coordinates, not y-coordinates.",
+          "ru": "Нужна сумма координат x, а не y.",
+          "kk": "y емес, x координаталарының қосындысы қажет."
+        },
+        "alternative": {
+          "en": "Factor and add the two individual roots.",
+          "ru": "Разложи на множители и сложи два корня.",
+          "kk": "Көбейткіштерге жіктеп, екі түбірді қос."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the sum of x-coordinates where y=x² and y=5x+6 intersect.",
+            "ru": "Найди сумму x-координат пересечений y=x² и y=5x+6.",
+            "kk": "y=x² және y=5x+6 қиылысуларының x координаталарының қосындысын тап."
+          },
+          "answer": "5",
+          "solution": {
+            "en": "x²−5x−6=(x−6)(x+1); 6−1=5",
+            "ru": "x²−5x−6=(x−6)(x+1); 6−1=5",
+            "kk": "x²−5x−6=(x−6)(x+1); 6−1=5"
+          }
+        }
       }
     },
     {
@@ -3639,6 +3901,82 @@
         "ru": "После приравнивания получается полный квадрат; единственный корень даёт одну точку.",
         "kk": "Өрнектерді теңестіргенде толық квадрат шығады; бір түбір бір нүкте береді.",
         "en": "Equating the curves gives a perfect square with one distinct root."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A zero discriminant means exactly one distinct intersection of a line and parabola.",
+          "ru": "Нулевой дискриминант означает одну различную точку пересечения прямой и параболы.",
+          "kk": "Нөлдік дискриминант түзу мен параболаның бір ғана қиылысу нүктесін білдіреді."
+        },
+        "hint": {
+          "en": "Equate the two y expressions.",
+          "ru": "Приравняй два выражения для y.",
+          "kk": "y үшін екі өрнекті теңестір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Equate the two y expressions.",
+            "ru": "Приравняй два выражения для y.",
+            "kk": "y үшін екі өрнекті теңестір."
+          },
+          {
+            "en": "Bring the result to standard quadratic form.",
+            "ru": "Приведи результат к стандартному квадратному виду.",
+            "kk": "Нәтижені стандарт квадрат түріне келтір."
+          },
+          {
+            "en": "Check the discriminant or complete the square.",
+            "ru": "Проверь дискриминант или выдели квадрат.",
+            "kk": "Дискриминантты тексер немесе толық квадрат бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²+2=6x−7",
+            "ru": "x²+2=6x−7",
+            "kk": "x²+2=6x−7"
+          },
+          {
+            "en": "x²−6x+9=(x−3)²=0",
+            "ru": "x²−6x+9=(x−3)²=0",
+            "kk": "x²−6x+9=(x−3)²=0"
+          },
+          {
+            "en": "x=3; one intersection",
+            "ru": "x=3; one intersection",
+            "kk": "x=3; one intersection"
+          }
+        ],
+        "check": {
+          "en": "y=11 from both equations at x=3",
+          "ru": "y=11 from both equations at x=3",
+          "kk": "y=11 from both equations at x=3"
+        },
+        "trap": {
+          "en": "A repeated root gives one point, not two.",
+          "ru": "Кратный корень даёт одну точку, не две.",
+          "kk": "Еселі түбір екі емес, бір нүкте береді."
+        },
+        "alternative": {
+          "en": "Use the tangent line interpretation at the vertex of the difference.",
+          "ru": "Рассмотри касание, используя вершину разности функций.",
+          "kk": "Функциялар айырмасының төбесі арқылы жанасуды қара."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How many intersections do y=x²+4 and y=4x have?",
+            "ru": "Сколько пересечений у y=x²+4 и y=4x?",
+            "kk": "y=x²+4 және y=4x неше рет қиылысады?"
+          },
+          "answer": "1",
+          "solution": {
+            "en": "x²−4x+4=(x−2)²=0",
+            "ru": "x²−4x+4=(x−2)²=0",
+            "kk": "x²−4x+4=(x−2)²=0"
+          }
+        }
       }
     },
     {
@@ -3659,6 +3997,82 @@
         "ru": "Разложите на (x−2)(x−a); поскольку 7 не равно 2, a равно 7.",
         "kk": "(x−2)(x−a) түрінде жіктеңіз; 7 саны 2-ге тең емес, сондықтан a=7.",
         "en": "Factor into (x−2)(x−a); the given root 7 must equal a."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Substitute the given root before solving for the parameter.",
+          "ru": "Подставь заданный корень перед решением относительно параметра.",
+          "kk": "Параметрді шешпес бұрын берілген түбірді қой."
+        },
+        "hint": {
+          "en": "Replace each x with 7.",
+          "ru": "Замени каждый x на 7.",
+          "kk": "Әр x орнына 7 қой."
+        },
+        "progressive_hints": [
+          {
+            "en": "Replace each x with 7.",
+            "ru": "Замени каждый x на 7.",
+            "kk": "Әр x орнына 7 қой."
+          },
+          {
+            "en": "Distribute −7 across a+2.",
+            "ru": "Раскрой −7(a+2).",
+            "kk": "−7(a+2) жақшасын аш."
+          },
+          {
+            "en": "Collect parameter terms and solve.",
+            "ru": "Собери члены с параметром и реши.",
+            "kk": "Параметр мүшелерін жинап, шеш."
+          }
+        ],
+        "steps": [
+          {
+            "en": "49−7(a+2)+2a=0",
+            "ru": "49−7(a+2)+2a=0",
+            "kk": "49−7(a+2)+2a=0"
+          },
+          {
+            "en": "35−5a=0",
+            "ru": "35−5a=0",
+            "kk": "35−5a=0"
+          },
+          {
+            "en": "a=7",
+            "ru": "a=7",
+            "kk": "a=7"
+          }
+        ],
+        "check": {
+          "en": "49−9×7+14=0",
+          "ru": "49−9×7+14=0",
+          "kk": "49−9×7+14=0"
+        },
+        "trap": {
+          "en": "The factor −7 applies to both a and 2.",
+          "ru": "Множитель −7 относится и к a, и к 2.",
+          "kk": "−7 көбейткіші a мен 2-ге де қолданылады."
+        },
+        "alternative": {
+          "en": "Recognize (x−a)(x−2)=0; x=7 cannot equal 2.",
+          "ru": "Распознай (x−a)(x−2)=0; x=7 не равно 2.",
+          "kk": "(x−a)(x−2)=0 екенін таны; x=7 саны 2-ге тең емес."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "If x=9 is a root of x²−(b+3)x+3b=0, find b.",
+            "ru": "Если x=9 — корень x²−(b+3)x+3b=0, найди b.",
+            "kk": "x=9 саны x²−(b+3)x+3b=0 түбірі болса, b тап."
+          },
+          "answer": "9",
+          "solution": {
+            "en": "(x−b)(x−3)=0 ⇒ b=9",
+            "ru": "(x−b)(x−3)=0 ⇒ b=9",
+            "kk": "(x−b)(x−3)=0 ⇒ b=9"
+          }
+        }
       }
     },
     {
@@ -3679,6 +4093,82 @@
         "ru": "Переведите минуты в часы до вычисления скорости.",
         "kk": "Жылдамдықты есептемес бұрын минутты сағатқа айналдырыңыз.",
         "en": "Convert minutes to hours before dividing distance by time."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Speed is distance divided by elapsed time in compatible units.",
+          "ru": "Скорость — расстояние, делённое на время в согласованных единицах.",
+          "kk": "Жылдамдық — үйлесімді өлшемдердегі қашықтықтың уақытқа қатынасы."
+        },
+        "hint": {
+          "en": "Convert 12 minutes to hours.",
+          "ru": "Переведи 12 минут в часы.",
+          "kk": "12 минутты сағатқа айналдыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Convert 12 minutes to hours.",
+            "ru": "Переведи 12 минут в часы.",
+            "kk": "12 минутты сағатқа айналдыр."
+          },
+          {
+            "en": "Divide distance in kilometers by time in hours.",
+            "ru": "Километры раздели на часы.",
+            "kk": "Километрді сағатқа бөл."
+          },
+          {
+            "en": "Check the units of the resulting rate.",
+            "ru": "Проверь единицы полученной скорости.",
+            "kk": "Алынған жылдамдықтың өлшемін тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "12/60=0.2 h",
+            "ru": "12/60=0.2 h",
+            "kk": "12/60=0.2 h"
+          },
+          {
+            "en": "3.6/0.2=18",
+            "ru": "3.6/0.2=18",
+            "kk": "3.6/0.2=18"
+          },
+          {
+            "en": "v=18 km/h",
+            "ru": "v=18 km/h",
+            "kk": "v=18 km/h"
+          }
+        ],
+        "check": {
+          "en": "18×0.2=3.6",
+          "ru": "18×0.2=3.6",
+          "kk": "18×0.2=3.6"
+        },
+        "trap": {
+          "en": "Dividing by 12 without conversion yields km/min.",
+          "ru": "Деление на 12 без перевода даёт км/мин.",
+          "kk": "12-ге түрлендірмей бөлу км/мин береді."
+        },
+        "alternative": {
+          "en": "Scale 12 minutes to 60 minutes by multiplying distance by 5.",
+          "ru": "Увеличь время с 12 до 60 минут, умножив расстояние на 5.",
+          "kk": "12 минуттан 60 минутқа өту үшін қашықтықты 5-ке көбейт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A cyclist covers 7.5 km in 25 minutes. Find speed in km/h.",
+            "ru": "Велосипедист проехал 7,5 км за 25 минут. Найди скорость в км/ч.",
+            "kk": "Велосипедші 25 минутта 7,5 км жүрді. км/сағ жылдамдығын тап."
+          },
+          "answer": "18",
+          "solution": {
+            "en": "7.5×60/25=18",
+            "ru": "7.5×60/25=18",
+            "kk": "7.5×60/25=18"
+          }
+        }
       }
     },
     {
@@ -3699,6 +4189,82 @@
         "ru": "Сравните конечную цену с первоначальной, а не с промежуточной.",
         "kk": "Соңғы бағаны аралық бағамен емес, бастапқы бағамен салыстырыңыз.",
         "en": "Compare the final price with the original price."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Percent decrease relative to the original uses the original as denominator.",
+          "ru": "Процент уменьшения относительно исходного использует исходное значение в знаменателе.",
+          "kk": "Бастапқы мәнге қатысты пайыздық кему бөлімде бастапқы мәнді қолданады."
+        },
+        "hint": {
+          "en": "Compare the first and final prices.",
+          "ru": "Сравни начальную и конечную цены.",
+          "kk": "Бастапқы және соңғы бағаларды салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the first and final prices.",
+            "ru": "Сравни начальную и конечную цены.",
+            "kk": "Бастапқы және соңғы бағаларды салыстыр."
+          },
+          {
+            "en": "Find their difference.",
+            "ru": "Найди их разность.",
+            "kk": "Олардың айырмасын тап."
+          },
+          {
+            "en": "Divide by the original and multiply by 100.",
+            "ru": "Раздели на исходную цену и умножь на 100.",
+            "kk": "Бастапқы бағаға бөліп, 100-ге көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "100−96=4",
+            "ru": "100−96=4",
+            "kk": "100−96=4"
+          },
+          {
+            "en": "4/100=0.04",
+            "ru": "4/100=0.04",
+            "kk": "4/100=0.04"
+          },
+          {
+            "en": "0.04×100=4%",
+            "ru": "0.04×100=4%",
+            "kk": "0.04×100=4%"
+          }
+        ],
+        "check": {
+          "en": "100×0.96=96",
+          "ru": "100×0.96=96",
+          "kk": "100×0.96=96"
+        },
+        "trap": {
+          "en": "A 20% increase followed by a 20% decrease does not cancel.",
+          "ru": "Рост на 20% и снижение на 20% не взаимоуничтожаются.",
+          "kk": "20% өсу мен 20% кему бірін-бірі жоймайды."
+        },
+        "alternative": {
+          "en": "Multiply the successive factors 1.2×0.8.",
+          "ru": "Перемножь последовательные коэффициенты 1,2×0,8.",
+          "kk": "Кезекті 1,2×0,8 коэффициенттерін көбейт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A price goes from 200 to 240 to 180. Enter the percent below the original as a number.",
+            "ru": "Цена меняется с 200 до 240 до 180. Введи процент снижения от исходной цены числом.",
+            "kk": "Баға 200-ден 240-қа, кейін 180-ге өзгерді. Бастапқы бағадан кему пайызын санмен енгіз."
+          },
+          "answer": "10",
+          "solution": {
+            "en": "(200−180)/200×100=10",
+            "ru": "(200−180)/200×100=10",
+            "kk": "(200−180)/200×100=10"
+          }
+        }
       }
     },
     {
@@ -3719,6 +4285,82 @@
         "ru": "Восстановите общую сумму из среднего и количества, затем вычтите известную сумму.",
         "kk": "Орташа мән мен санынан жалпы қосындыны тауып, белгілі қосындыны азайтыңыз.",
         "en": "Recover the total from mean times count, then subtract the known sum."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The sum equals the mean times the number of values.",
+          "ru": "Сумма равна среднему, умноженному на количество значений.",
+          "kk": "Қосынды орташа мән мен мәндер санының көбейтіндісіне тең."
+        },
+        "hint": {
+          "en": "Find the total of all five numbers.",
+          "ru": "Найди сумму всех пяти чисел.",
+          "kk": "Бес санның жалпы қосындысын тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the total of all five numbers.",
+            "ru": "Найди сумму всех пяти чисел.",
+            "kk": "Бес санның жалпы қосындысын тап."
+          },
+          {
+            "en": "Subtract the known subtotal.",
+            "ru": "Вычти известную частичную сумму.",
+            "kk": "Белгілі бөліктік қосындыны азайт."
+          },
+          {
+            "en": "Check the mean using the restored total.",
+            "ru": "Восстанови общее среднее для проверки.",
+            "kk": "Тексеру үшін жалпы орташаны қайта есепте."
+          }
+        ],
+        "steps": [
+          {
+            "en": "5×18=90",
+            "ru": "5×18=90",
+            "kk": "5×18=90"
+          },
+          {
+            "en": "90−67=23",
+            "ru": "90−67=23",
+            "kk": "90−67=23"
+          },
+          {
+            "en": "fifth=23",
+            "ru": "fifth=23",
+            "kk": "fifth=23"
+          }
+        ],
+        "check": {
+          "en": "(67+23)/5=18",
+          "ru": "(67+23)/5=18",
+          "kk": "(67+23)/5=18"
+        },
+        "trap": {
+          "en": "Do not subtract 67 from the mean itself.",
+          "ru": "Не вычитай 67 из самого среднего.",
+          "kk": "67-ні орташа мәннің өзінен азайтпа."
+        },
+        "alternative": {
+          "en": "Write (67+x)/5=18 and solve.",
+          "ru": "Запиши (67+x)/5=18 и реши.",
+          "kk": "(67+x)/5=18 жазып, шеш."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Six values have mean 14; five sum to 65. Find the sixth.",
+            "ru": "Среднее шести чисел 14; сумма пяти 65. Найди шестое.",
+            "kk": "Алты санның орташа мәні 14; бесеуінің қосындысы 65. Алтыншысын тап."
+          },
+          "answer": "19",
+          "solution": {
+            "en": "6×14−65=19",
+            "ru": "6×14−65=19",
+            "kk": "6×14−65=19"
+          }
+        }
       }
     },
     {
@@ -3739,6 +4381,82 @@
         "ru": "При добавлении одинаковой величины максимум и минимум изменяются одинаково.",
         "kk": "Бірдей сан қосылғанда максимум мен минимум бірдей өзгереді.",
         "en": "Adding a constant shifts maximum and minimum equally, preserving range."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Adding a constant to all values shifts both extremes equally; range is unchanged.",
+          "ru": "Прибавление константы ко всем значениям одинаково сдвигает минимум и максимум; размах неизменен.",
+          "kk": "Барлық мәнге тұрақты сан қосу минимум мен максимумды бірдей жылжытады; ауқым өзгермейді."
+        },
+        "hint": {
+          "en": "Compute the original maximum minus minimum.",
+          "ru": "Вычисли исходный максимум минус минимум.",
+          "kk": "Бастапқы максимумнан минимумды азайт."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compute the original maximum minus minimum.",
+            "ru": "Вычисли исходный максимум минус минимум.",
+            "kk": "Бастапқы максимумнан минимумды азайт."
+          },
+          {
+            "en": "Compute the range after shifting all values.",
+            "ru": "После сдвига всех значений вычисли размах.",
+            "kk": "Барлық мәнді жылжытқаннан кейін ауқымды есепте."
+          },
+          {
+            "en": "Compare the two ranges.",
+            "ru": "Сравни оба размаха.",
+            "kk": "Екі ауқымды салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "10−2=8",
+            "ru": "10−2=8",
+            "kk": "10−2=8"
+          },
+          {
+            "en": "15−7=8",
+            "ru": "15−7=8",
+            "kk": "15−7=8"
+          },
+          {
+            "en": "8−8=0",
+            "ru": "8−8=0",
+            "kk": "8−8=0"
+          }
+        ],
+        "check": {
+          "en": "(max+5)−(min+5)=max−min",
+          "ru": "(max+5)−(min+5)=max−min",
+          "kk": "(max+5)−(min+5)=max−min"
+        },
+        "trap": {
+          "en": "The mean changes by 5, but the range does not.",
+          "ru": "Среднее меняется на 5, размах — нет.",
+          "kk": "Орташа 5-ке өзгереді, ауқым өзгермейді."
+        },
+        "alternative": {
+          "en": "Cancel the equal added constants algebraically.",
+          "ru": "Алгебраически сократи одинаковые прибавленные числа.",
+          "kk": "Бірдей қосылған сандарды алгебралық қысқарт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Subtract 7 from every value of a data set. By how much does its range change?",
+            "ru": "Из каждого значения набора вычитают 7. На сколько меняется размах?",
+            "kk": "Деректердің әр мәнінен 7 азайтылды. Ауқым қаншаға өзгереді?"
+          },
+          "answer": "0",
+          "solution": {
+            "en": "(max−7)−(min−7)=max−min",
+            "ru": "(max−7)−(min−7)=max−min",
+            "kk": "(max−7)−(min−7)=max−min"
+          }
+        }
       }
     },
     {
@@ -3759,6 +4477,82 @@
         "ru": "Остаток равен наблюдаемому значению минус прогноз модели.",
         "kk": "Қалдық нақты мәннен модель болжамын азайту арқылы табылады.",
         "en": "Residual equals observed minus predicted."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Residual is observed value minus predicted value.",
+          "ru": "Остаток — наблюдаемое значение минус прогноз.",
+          "kk": "Қалдық — бақыланған мән минус болжам."
+        },
+        "hint": {
+          "en": "Evaluate the fitted equation at x=10.",
+          "ru": "Вычисли модель при x=10.",
+          "kk": "Модельді x=10 кезінде есепте."
+        },
+        "progressive_hints": [
+          {
+            "en": "Evaluate the fitted equation at x=10.",
+            "ru": "Вычисли модель при x=10.",
+            "kk": "Модельді x=10 кезінде есепте."
+          },
+          {
+            "en": "Identify the actual observation.",
+            "ru": "Определи фактическое наблюдение.",
+            "kk": "Нақты бақылауды анықта."
+          },
+          {
+            "en": "Subtract the prediction from the observation.",
+            "ru": "Из наблюдения вычти прогноз.",
+            "kk": "Бақылаудан болжамды азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "ŷ=1.8×10+4=22",
+            "ru": "ŷ=1.8×10+4=22",
+            "kk": "ŷ=1.8×10+4=22"
+          },
+          {
+            "en": "y=25",
+            "ru": "y=25",
+            "kk": "y=25"
+          },
+          {
+            "en": "e=25−22=3",
+            "ru": "e=25−22=3",
+            "kk": "e=25−22=3"
+          }
+        ],
+        "check": {
+          "en": "22+3=25",
+          "ru": "22+3=25",
+          "kk": "22+3=25"
+        },
+        "trap": {
+          "en": "Reversing subtraction changes the sign.",
+          "ru": "Обратный порядок вычитания меняет знак.",
+          "kk": "Азайту ретін ауыстыру таңбаны өзгертеді."
+        },
+        "alternative": {
+          "en": "Think of the signed vertical gap from the fitted line to the point.",
+          "ru": "Представь вертикальное расстояние со знаком от линии модели до точки.",
+          "kk": "Модель түзуінен нүктеге дейінгі таңбалы тік аралықты елестет."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A model predicts ŷ=2x+1; at x=6 the observation is 10. Find the residual.",
+            "ru": "Модель ŷ=2x+1; при x=6 наблюдение 10. Найди остаток.",
+            "kk": "Модель ŷ=2x+1; x=6 кезінде бақылау 10. Қалдықты тап."
+          },
+          "answer": "-3",
+          "solution": {
+            "en": "10−(2×6+1)=−3",
+            "ru": "10−(2×6+1)=−3",
+            "kk": "10−(2×6+1)=−3"
+          }
+        }
       }
     },
     {
@@ -3779,6 +4573,82 @@
         "ru": "Условная вероятность равна вероятности пересечения, делённой на вероятность условия.",
         "kk": "Шартты ықтималдық қиылысу ықтималдығының шарт ықтималдығына қатынасына тең.",
         "en": "Divide joint probability by the conditioning event probability."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Conditional probability restricts the reference population to the given event.",
+          "ru": "Условная вероятность ограничивает исходное множество заданным событием.",
+          "kk": "Шартты ықтималдық бастапқы жиынды берілген оқиғамен шектейді."
+        },
+        "hint": {
+          "en": "Identify which event is given as a condition.",
+          "ru": "Определи, какое событие задано как условие.",
+          "kk": "Қай оқиға шарт ретінде берілгенін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify which event is given as a condition.",
+            "ru": "Определи, какое событие задано как условие.",
+            "kk": "Қай оқиға шарт ретінде берілгенін анықта."
+          },
+          {
+            "en": "Use the intersection as the favorable probability.",
+            "ru": "В качестве благоприятной вероятности используй пересечение.",
+            "kk": "Қолайлы ықтималдық ретінде қиылысуды қолдан."
+          },
+          {
+            "en": "Divide by the probability of the conditioning event.",
+            "ru": "Раздели на вероятность события-условия.",
+            "kk": "Шарт оқиғасының ықтималдығына бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "P(B given A)=P(A∩B)/P(A)",
+            "ru": "P(B given A)=P(A∩B)/P(A)",
+            "kk": "P(B given A)=P(A∩B)/P(A)"
+          },
+          {
+            "en": "(9/60)/(24/60)=9/24",
+            "ru": "(9/60)/(24/60)=9/24",
+            "kk": "(9/60)/(24/60)=9/24"
+          },
+          {
+            "en": "9/24=3/8",
+            "ru": "9/24=3/8",
+            "kk": "9/24=3/8"
+          }
+        ],
+        "check": {
+          "en": "24×(3/8)=9",
+          "ru": "24×(3/8)=9",
+          "kk": "24×(3/8)=9"
+        },
+        "trap": {
+          "en": "Do not divide by the entire population after conditioning.",
+          "ru": "После введения условия не дели на всю совокупность.",
+          "kk": "Шарт берілген соң бүкіл жиынға бөлме."
+        },
+        "alternative": {
+          "en": "Imagine 24 A cases, of which 9 also belong to B.",
+          "ru": "Представь 24 случая A, из которых 9 также относятся к B.",
+          "kk": "24 A жағдайының 9-ы B-ға да тиесілі деп елестет."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Among 35 members of group A, 14 also belong to group B. Find the conditional probability of B given A.",
+            "ru": "Из 35 участников группы A 14 входят также в B. Найди условную вероятность B при A.",
+            "kk": "A тобының 35 мүшесінің 14-і B тобына да кіреді. A шартымен B ықтималдығын тап."
+          },
+          "answer": "2/5",
+          "solution": {
+            "en": "14/35=2/5",
+            "ru": "14/35=2/5",
+            "kk": "14/35=2/5"
+          }
+        }
       }
     },
     {
@@ -3799,6 +4669,82 @@
         "ru": "Умножьте выборочную долю на размер генеральной совокупности; это оценка.",
         "kk": "Таңдама үлесін жалпы жиынтық санына көбейтіңіз; бұл бағалау.",
         "en": "Multiply the sample proportion by population size; the result is an estimate."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A representative random sample proportion can estimate a population count.",
+          "ru": "Доля в репрезентативной случайной выборке позволяет оценить численность в совокупности.",
+          "kk": "Өкілді кездейсоқ іріктеме үлесі жиындағы санды бағалауға мүмкіндік береді."
+        },
+        "hint": {
+          "en": "Calculate the sample proportion.",
+          "ru": "Вычисли выборочную долю.",
+          "kk": "Іріктеме үлесін есепте."
+        },
+        "progressive_hints": [
+          {
+            "en": "Calculate the sample proportion.",
+            "ru": "Вычисли выборочную долю.",
+            "kk": "Іріктеме үлесін есепте."
+          },
+          {
+            "en": "Multiply the proportion by the population size.",
+            "ru": "Умножь долю на размер совокупности.",
+            "kk": "Үлесті жалпы жиын көлеміне көбейт."
+          },
+          {
+            "en": "Interpret the result as an estimate, not an exact census.",
+            "ru": "Считай результат оценкой, не точной переписью.",
+            "kk": "Нәтижені нақты санақ емес, бағалау деп қабылда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "p̂=70/200=0.35",
+            "ru": "p̂=70/200=0.35",
+            "kk": "p̂=70/200=0.35"
+          },
+          {
+            "en": "N=1200",
+            "ru": "N=1200",
+            "kk": "N=1200"
+          },
+          {
+            "en": "1200×0.35=420",
+            "ru": "1200×0.35=420",
+            "kk": "1200×0.35=420"
+          }
+        ],
+        "check": {
+          "en": "420/1200=0.35",
+          "ru": "420/1200=0.35",
+          "kk": "420/1200=0.35"
+        },
+        "trap": {
+          "en": "The sample count 70 is not the population estimate.",
+          "ru": "Выборочные 70 — не оценка численности всей совокупности.",
+          "kk": "Іріктемедегі 70 бүкіл жиынның бағаланған саны емес."
+        },
+        "alternative": {
+          "en": "Use the scale factor 1200/200=6.",
+          "ru": "Используй коэффициент 1200/200=6.",
+          "kk": "1200/200=6 коэффициентін қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A random sample finds 45 supporters among 150 people. Estimate supporters among 900 people.",
+            "ru": "В случайной выборке 45 сторонников из 150. Оцени число среди 900 человек.",
+            "kk": "Кездейсоқ іріктемеде 150 адамның 45-і қолдайды. 900 адам арасындағы санды бағала."
+          },
+          "answer": "270",
+          "solution": {
+            "en": "900×45/150=270",
+            "ru": "900×45/150=270",
+            "kk": "900×45/150=270"
+          }
+        }
       }
     },
     {
@@ -3819,6 +4765,82 @@
         "ru": "Прибавьте три процентных пункта, а не три процента от 48.",
         "kk": "48-дің үш пайызын емес, үш пайыздық тармақты қосыңыз.",
         "en": "Add three percentage points, not three percent of 48."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Margin in percentage points is added directly to the estimate for the upper endpoint.",
+          "ru": "Погрешность в процентных пунктах непосредственно прибавляется к оценке для верхней границы.",
+          "kk": "Жоғарғы шекара үшін пайыздық тармақтағы қателік бағаға тікелей қосылады."
+        },
+        "hint": {
+          "en": "Identify the point estimate.",
+          "ru": "Определи точечную оценку.",
+          "kk": "Нүктелік бағалауды анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the point estimate.",
+            "ru": "Определи точечную оценку.",
+            "kk": "Нүктелік бағалауды анықта."
+          },
+          {
+            "en": "Identify the margin in percentage points.",
+            "ru": "Определи погрешность в процентных пунктах.",
+            "kk": "Пайыздық тармақтағы қателік шегін анықта."
+          },
+          {
+            "en": "Use addition for the upper endpoint.",
+            "ru": "Для верхней границы используй сложение.",
+            "kk": "Жоғарғы шекара үшін қосуды қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "48%−3 points=45%",
+            "ru": "48%−3 points=45%",
+            "kk": "48%−3 points=45%"
+          },
+          {
+            "en": "48%+3 points=51%",
+            "ru": "48%+3 points=51%",
+            "kk": "48%+3 points=51%"
+          },
+          {
+            "en": "interval: 45%–51%",
+            "ru": "interval: 45%–51%",
+            "kk": "interval: 45%–51%"
+          }
+        ],
+        "check": {
+          "en": "51−48=3 points",
+          "ru": "51−48=3 points",
+          "kk": "51−48=3 points"
+        },
+        "trap": {
+          "en": "Three percentage points is not 3% of 48%.",
+          "ru": "Три процентных пункта — не 3% от 48%.",
+          "kk": "Үш пайыздық тармақ 48%-дың 3%-ы емес."
+        },
+        "alternative": {
+          "en": "Represent the interval on a percent number line.",
+          "ru": "Изобрази интервал на процентной шкале.",
+          "kk": "Аралықты пайыздық сан түзуінде көрсет."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Estimate 62% with margin ±4 percentage points. Enter the upper endpoint as a number of percent.",
+            "ru": "Оценка 62%, погрешность ±4 п.п. Введи верхнюю границу числом процентов.",
+            "kk": "Баға 62%, қателік ±4 пайыздық тармақ. Жоғарғы шекараны пайыз санымен енгіз."
+          },
+          "answer": "66",
+          "solution": {
+            "en": "62+4=66",
+            "ru": "62+4=66",
+            "kk": "62+4=66"
+          }
+        }
       }
     },
     {
@@ -3839,6 +4861,82 @@
         "ru": "Умножьте среднее каждой группы на её размер, сложите суммы и разделите на общее количество.",
         "kk": "Әр топтың орташа мәнін санына көбейтіп, қосындыларды қосып, жалпы санға бөліңіз.",
         "en": "Weight each mean by its group size and divide by total count."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A combined mean weights each group by its number of observations.",
+          "ru": "Общее среднее взвешивает группы по числу наблюдений.",
+          "kk": "Жалпы орташа топтарды бақылаулар саны бойынша салмақтайды."
+        },
+        "hint": {
+          "en": "Recover the total sum of each group.",
+          "ru": "Восстанови сумму каждой группы.",
+          "kk": "Әр топтың қосындысын қалпына келтір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Recover the total sum of each group.",
+            "ru": "Восстанови сумму каждой группы.",
+            "kk": "Әр топтың қосындысын қалпына келтір."
+          },
+          {
+            "en": "Add sums and group sizes separately.",
+            "ru": "Отдельно сложи суммы и размеры групп.",
+            "kk": "Қосындылар мен топ көлемдерін бөлек қос."
+          },
+          {
+            "en": "Divide the combined sum by the combined size.",
+            "ru": "Раздели общую сумму на общий размер.",
+            "kk": "Жалпы қосындыны жалпы санға бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "12×15=180; 8×25=200",
+            "ru": "12×15=180; 8×25=200",
+            "kk": "12×15=180; 8×25=200"
+          },
+          {
+            "en": "180+200=380; 12+8=20",
+            "ru": "180+200=380; 12+8=20",
+            "kk": "180+200=380; 12+8=20"
+          },
+          {
+            "en": "380/20=19",
+            "ru": "380/20=19",
+            "kk": "380/20=19"
+          }
+        ],
+        "check": {
+          "en": "15<19<25; closer to 15",
+          "ru": "15<19<25; closer to 15",
+          "kk": "15<19<25; closer to 15"
+        },
+        "trap": {
+          "en": "A simple average of the two means assumes equal group sizes.",
+          "ru": "Простое среднее двух средних предполагает равные размеры групп.",
+          "kk": "Екі орташаның жай ортасы топ көлемдері тең деп болжайды."
+        },
+        "alternative": {
+          "en": "Use the weights 12/20 and 8/20.",
+          "ru": "Используй веса 12/20 и 8/20.",
+          "kk": "12/20 және 8/20 салмақтарын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A group of 5 averages 20; a group of 15 averages 32. Find the combined mean.",
+            "ru": "Группа из 5 имеет среднее 20, группа из 15 — 32. Найди общее среднее.",
+            "kk": "5 адамдық топтың орташа мәні 20, 15 адамдық топтікі 32. Жалпы орташаны тап."
+          },
+          "answer": "29",
+          "solution": {
+            "en": "(5×20+15×32)/20=29",
+            "ru": "(5×20+15×32)/20=29",
+            "kk": "(5×20+15×32)/20=29"
+          }
+        }
       }
     },
     {

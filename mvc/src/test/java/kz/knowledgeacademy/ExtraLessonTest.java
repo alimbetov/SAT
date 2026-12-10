@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1146,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1146,transfers);
+            assertEquals(1160,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1160,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -613,6 +613,20 @@ class ExtraLessonTest {
             assertTrue(bank.checkTransfer("sm",n,lang,entry.getValue()).orElseThrow().correct(),"sm/"+n);
             assertFalse(bank.checkTransfer("sm",n,lang,"wrong answer").orElseThrow().correct());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void satMathAdvancedAndDataClosureR72C4(){
+        var bank=new QuestionBank(new ObjectMapper());
+        java.util.Map<Integer,String> keys=java.util.Map.ofEntries(java.util.Map.entry(38,"-4/3"),java.util.Map.entry(39,"9"),java.util.Map.entry(40,"5"),java.util.Map.entry(41,"1"),java.util.Map.entry(42,"9"),java.util.Map.entry(43,"18"),java.util.Map.entry(44,"10"),java.util.Map.entry(45,"19"),java.util.Map.entry(46,"0"),java.util.Map.entry(47,"-3"),java.util.Map.entry(48,"2/5"),java.util.Map.entry(49,"270"),java.util.Map.entry(50,"66"),java.util.Map.entry(51,"29"));
+        for(String lang:new String[]{"ru","kk","en"}){
+            for(var entry:keys.entrySet()){
+                int n=entry.getKey();
+                assertTrue(bank.checkTransfer("sm",n,lang,entry.getValue()).orElseThrow().correct(),"sm/"+n);
+                assertFalse(bank.checkTransfer("sm",n,lang,"wrong answer").orElseThrow().correct());
+                for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank());
+            }
+            for(int n:new int[]{14,37})for(int h=1;h<=3;h++)
+                assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank());
         }
     }
     @Test void transferUsesSeparateAnswer(){
