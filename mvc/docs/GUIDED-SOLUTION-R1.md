@@ -63,3 +63,6 @@ Six existing items PV2-MIX-ALG-01–06 receive original task-specific EXTRA, H1�
 
 ## Knowledge Academy R7.2A.3 — Mixed Advanced Mathematics pilot
 Three existing items PV2-MIX-ADV-01–03 receive task-specific trilingual EXTRA, H1–H3, worked steps, verification, trap, alternative and transfer; ADV-02 has four option rationales. All source fields and keys unchanged. Mixed Math 23/80; Mathematics EXTRA 700/849; Global EXTRA 1020/1169; individual hints 518/1169 based on previous inventory. Added JVM transfer assertions and moved fallback fixtures to ADV-04 (position 24). Author reference checks only; independent editorial/leakage review and exact-SHA CI pending.
+
+## Knowledge Academy R7.2A.3 — Mixed Advanced Mathematics closure
+17 additional task-specific trilingual EXTRA and H1–H3 for PV2-MIX-ADV-04–20, including verification, alternative methods, error clinics, transfer and all MCQ rationales. Mixed Advanced 20/20, Mixed Math 40/80, Mathematics EXTRA 717/849, Global EXTRA 1037/1169, individual hints 535/1169 based on previous inventory. Original questions, IDs, options and answer keys unchanged; updated JVM count and transfer assertions and browser fallback to uncovered PSD-01 (position 41). Author checks only; exact successor CI and independent editorial/leakage review pending.

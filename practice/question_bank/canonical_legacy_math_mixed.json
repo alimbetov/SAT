@@ -2942,7 +2942,105 @@
           "kk": "(x+9)(x-1)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Difference of squares: a²−b²=(a−b)(a+b).",
+          "ru": "Разность квадратов: a²−b²=(a−b)(a+b).",
+          "kk": "Квадраттар айырымы: a²−b²=(a−b)(a+b)."
+        },
+        "hint": {
+          "en": "Recognize two squares separated by subtraction.",
+          "ru": "Распознай два квадрата со знаком минус.",
+          "kk": "Азайту таңбасымен бөлінген екі квадратты таны."
+        },
+        "progressive_hints": [
+          {
+            "en": "Recognize two squares separated by subtraction.",
+            "ru": "Распознай два квадрата со знаком минус.",
+            "kk": "Азайту таңбасымен бөлінген екі квадратты таны."
+          },
+          {
+            "en": "Identify the positive square root of the constant.",
+            "ru": "Найди положительный квадратный корень константы.",
+            "kk": "Тұрақты санның оң квадрат түбірін тап."
+          },
+          {
+            "en": "Use conjugate factors; the middle terms must cancel.",
+            "ru": "Используй сопряжённые множители: средние члены должны сократиться.",
+            "kk": "Түйіндес көбейткіштерді қолдан: ортаңғы мүшелер қысқаруы керек."
+          }
+        ],
+        "steps": [
+          {
+            "en": "9=3²",
+            "ru": "9=3²",
+            "kk": "9=3²"
+          },
+          {
+            "en": "x²−9=x²−3²",
+            "ru": "x²−9=x²−3²",
+            "kk": "x²−9=x²−3²"
+          },
+          {
+            "en": "x²−3²=(x−3)(x+3)",
+            "ru": "x²−3²=(x−3)(x+3)",
+            "kk": "x²−3²=(x−3)(x+3)"
+          }
+        ],
+        "check": {
+          "en": "(x−3)(x+3)=x²+3x−3x−9=x²−9",
+          "ru": "(x−3)(x+3)=x²+3x−3x−9=x²−9",
+          "kk": "(x−3)(x+3)=x²+3x−3x−9=x²−9"
+        },
+        "trap": {
+          "en": "A squared binomial has a middle term.",
+          "ru": "Квадрат двучлена содержит средний член.",
+          "kk": "Екімүшенің квадратында ортаңғы мүше бар."
+        },
+        "alternative": {
+          "en": "Find the zeros ±3 and reconstruct the monic quadratic.",
+          "ru": "Найди нули ±3 и восстанови приведённый трёхчлен.",
+          "kk": "±3 нөлдерін тауып, бас коэффициенті 1 болатын үшмүшені құр."
+        },
+        "option_rationales": {
+          "(x-9)(x+1)": {
+            "en": "x²−8x−9≠x²−9",
+            "ru": "x²−8x−9≠x²−9",
+            "kk": "x²−8x−9≠x²−9"
+          },
+          "(x-3)^2": {
+            "en": "x²−6x+9≠x²−9",
+            "ru": "x²−6x+9≠x²−9",
+            "kk": "x²−6x+9≠x²−9"
+          },
+          "(x-3)(x+3)": {
+            "en": "x²−9=x²−9",
+            "ru": "x²−9=x²−9",
+            "kk": "x²−9=x²−9"
+          },
+          "(x+9)(x-1)": {
+            "en": "x²+8x−9≠x²−9",
+            "ru": "x²+8x−9≠x²−9",
+            "kk": "x²+8x−9≠x²−9"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Evaluate (t−5)(t+5) at t=8.",
+            "ru": "Вычисли (t−5)(t+5) при t=8.",
+            "kk": "t=8 кезінде (t−5)(t+5) мәнін есепте."
+          },
+          "answer": "39",
+          "solution": {
+            "en": "8²−5²=64−25=39",
+            "ru": "8²−5²=64−25=39",
+            "kk": "8²−5²=64−25=39"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-05",
@@ -2994,7 +3092,105 @@
           "kk": "x^2+3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Cancel only nonzero common factors in a fraction.",
+          "ru": "Сокращать можно только ненулевые общие множители дроби.",
+          "kk": "Бөлшектің тек нөлден өзгеше ортақ көбейткіштерін қысқартуға болады."
+        },
+        "hint": {
+          "en": "Find a factor common to both numerator terms.",
+          "ru": "Найди общий множитель двух членов числителя.",
+          "kk": "Алымның екі мүшесіне ортақ көбейткішті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find a factor common to both numerator terms.",
+            "ru": "Найди общий множитель двух членов числителя.",
+            "kk": "Алымның екі мүшесіне ортақ көбейткішті тап."
+          },
+          {
+            "en": "Factor the numerator before canceling.",
+            "ru": "Разложи числитель на множители до сокращения.",
+            "kk": "Қысқартпас бұрын алымды көбейткіштерге жікте."
+          },
+          {
+            "en": "Cancel the entire denominator factor, retaining the original restriction.",
+            "ru": "Сократи весь множитель знаменателя, сохранив исходное ограничение.",
+            "kk": "Бастапқы шектеуді сақтап, бөлімнің толық көбейткішін қысқарт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2x²+6x=2x(x+3)",
+            "ru": "2x²+6x=2x(x+3)",
+            "kk": "2x²+6x=2x(x+3)"
+          },
+          {
+            "en": "(2x(x+3))/(2x)=x+3",
+            "ru": "(2x(x+3))/(2x)=x+3",
+            "kk": "(2x(x+3))/(2x)=x+3"
+          },
+          {
+            "en": "x≠0",
+            "ru": "x≠0",
+            "kk": "x≠0"
+          }
+        ],
+        "check": {
+          "en": "x=2: (8+12)/4=5=2+3",
+          "ru": "x=2: (8+12)/4=5=2+3",
+          "kk": "x=2: (8+12)/4=5=2+3"
+        },
+        "trap": {
+          "en": "Do not cancel x across addition without factoring.",
+          "ru": "Не сокращай x через сумму без разложения.",
+          "kk": "Қосындыны жіктемей x-ті қысқартпа."
+        },
+        "alternative": {
+          "en": "Divide each numerator term by 2x separately.",
+          "ru": "Раздели каждый член числителя на 2x отдельно.",
+          "kk": "Алымның әр мүшесін 2x-ке жеке бөл."
+        },
+        "option_rationales": {
+          "x+3": {
+            "en": "2x(x+3)/(2x)=x+3",
+            "ru": "2x(x+3)/(2x)=x+3",
+            "kk": "2x(x+3)/(2x)=x+3"
+          },
+          "x+6": {
+            "en": "x=2: 8≠5",
+            "ru": "x=2: 8≠5",
+            "kk": "x=2: 8≠5"
+          },
+          "2x+3": {
+            "en": "x=2: 7≠5",
+            "ru": "x=2: 7≠5",
+            "kk": "x=2: 7≠5"
+          },
+          "x^2+3": {
+            "en": "x=2: 7≠5",
+            "ru": "x=2: 7≠5",
+            "kk": "x=2: 7≠5"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For t≠0, evaluate (3t²+12t)/(3t) at t=2.",
+            "ru": "При t≠0 вычисли (3t²+12t)/(3t) для t=2.",
+            "kk": "t≠0 болғанда t=2 үшін (3t²+12t)/(3t) мәнін тап."
+          },
+          "answer": "6",
+          "solution": {
+            "en": "(3t(t+4))/(3t)=t+4=6",
+            "ru": "(3t(t+4))/(3t)=t+4=6",
+            "kk": "(3t(t+4))/(3t)=t+4=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-06",
@@ -3017,7 +3213,83 @@
         "ru": "Если (x−2) — множитель P(x)=x²+kx−6, найдите k.",
         "kk": "(x−2) P(x)=x²+kx−6 көпмүшесінің көбейткіші болса, k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Factor theorem: x−a divides P(x) exactly when P(a)=0.",
+          "ru": "Теорема о множителе: x−a делит P(x), если P(a)=0.",
+          "kk": "Көбейткіш теоремасы: P(a)=0 болса, x−a өрнегі P(x)-ті бөледі."
+        },
+        "hint": {
+          "en": "Identify the zero of the stated linear factor.",
+          "ru": "Найди нуль указанного линейного множителя.",
+          "kk": "Берілген сызықтық көбейткіштің нөлін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the zero of the stated linear factor.",
+            "ru": "Найди нуль указанного линейного множителя.",
+            "kk": "Берілген сызықтық көбейткіштің нөлін тап."
+          },
+          {
+            "en": "Substitute that zero into P(x).",
+            "ru": "Подставь этот нуль в P(x).",
+            "kk": "Осы нөлді P(x)-ке қой."
+          },
+          {
+            "en": "Set the resulting expression equal to zero and isolate k.",
+            "ru": "Приравняй полученное выражение к нулю и вырази k.",
+            "kk": "Алынған өрнекті нөлге теңестіріп, k-ны тап."
+          }
+        ],
+        "steps": [
+          {
+            "en": "P(2)=2²+2k−6",
+            "ru": "P(2)=2²+2k−6",
+            "kk": "P(2)=2²+2k−6"
+          },
+          {
+            "en": "4+2k−6=0",
+            "ru": "4+2k−6=0",
+            "kk": "4+2k−6=0"
+          },
+          {
+            "en": "2k=2 ⇒ k=1",
+            "ru": "2k=2 ⇒ k=1",
+            "kk": "2k=2 ⇒ k=1"
+          }
+        ],
+        "check": {
+          "en": "(x−2)(x+3)=x²+x−6",
+          "ru": "(x−2)(x+3)=x²+x−6",
+          "kk": "(x−2)(x+3)=x²+x−6"
+        },
+        "trap": {
+          "en": "A factor implies zero remainder, not P(−2)=0.",
+          "ru": "Множитель означает нулевой остаток, а не P(−2)=0.",
+          "kk": "Көбейткіш қалдықтың нөл болуын білдіреді, P(−2)=0 емес."
+        },
+        "alternative": {
+          "en": "Write P(x)=(x−2)(x+b), compare the constant and linear coefficients.",
+          "ru": "Запиши P(x)=(x−2)(x+b), сравни свободный и линейный коэффициенты.",
+          "kk": "P(x)=(x−2)(x+b) деп жазып, тұрақты және сызықтық коэффициенттерді салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "If x−3 divides x²+kx−12, find k.",
+            "ru": "Если x−3 делит x²+kx−12, найди k.",
+            "kk": "x−3 өрнегі x²+kx−12-ні бөлсе, k-ны тап."
+          },
+          "answer": "1",
+          "solution": {
+            "en": "9+3k−12=0 ⇒ k=1",
+            "ru": "9+3k−12=0 ⇒ k=1",
+            "kk": "9+3k−12=0 ⇒ k=1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-07",
@@ -3040,7 +3312,83 @@
         "ru": "Найдите остаток от деления P(x)=x³−4x+5 на (x−2).",
         "kk": "P(x)=x³−4x+5 көпмүшесін (x−2)-ге бөлгендегі қалдықты табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Remainder theorem: division by x−a leaves remainder P(a).",
+          "ru": "Теорема об остатке: при делении на x−a остаток равен P(a).",
+          "kk": "Қалдық теоремасы: x−a-ға бөлгендегі қалдық P(a)-ға тең."
+        },
+        "hint": {
+          "en": "Find the zero of the divisor.",
+          "ru": "Найди нуль делителя.",
+          "kk": "Бөлгіштің нөлін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the zero of the divisor.",
+            "ru": "Найди нуль делителя.",
+            "kk": "Бөлгіштің нөлін тап."
+          },
+          {
+            "en": "Evaluate the polynomial at that input.",
+            "ru": "Вычисли многочлен при найденном аргументе.",
+            "kk": "Табылған аргументте көпмүшенің мәнін есепте."
+          },
+          {
+            "en": "Keep the constant term and combine all terms.",
+            "ru": "Учти свободный член и сложи все слагаемые.",
+            "kk": "Тұрақты мүшені ескеріп, барлық мүшені қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x−2=0 ⇒ x=2",
+            "ru": "x−2=0 ⇒ x=2",
+            "kk": "x−2=0 ⇒ x=2"
+          },
+          {
+            "en": "P(2)=2³−4·2+5",
+            "ru": "P(2)=2³−4·2+5",
+            "kk": "P(2)=2³−4·2+5"
+          },
+          {
+            "en": "8−8+5=5",
+            "ru": "8−8+5=5",
+            "kk": "8−8+5=5"
+          }
+        ],
+        "check": {
+          "en": "P(x)=(x−2)(x²+2x)+5",
+          "ru": "P(x)=(x−2)(x²+2x)+5",
+          "kk": "P(x)=(x−2)(x²+2x)+5"
+        },
+        "trap": {
+          "en": "The remainder is not the quotient or the coefficient of x.",
+          "ru": "Остаток — не частное и не коэффициент при x.",
+          "kk": "Қалдық бөлінді де, x коэффициенті де емес."
+        },
+        "alternative": {
+          "en": "Synthetic division of coefficients 1,0,−4,5 by 2 yields remainder 5.",
+          "ru": "Схема Горнера для 1,0,−4,5 при 2 даёт остаток 5.",
+          "kk": "1,0,−4,5 коэффициенттеріне 2 бойынша Горнер схемасы 5 қалдығын береді."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the remainder of x³−3x+2 divided by x−3.",
+            "ru": "Найди остаток от деления x³−3x+2 на x−3.",
+            "kk": "x³−3x+2-ні x−3-ке бөлгендегі қалдықты тап."
+          },
+          "answer": "20",
+          "solution": {
+            "en": "P(3)=27−9+2=20",
+            "ru": "P(3)=27−9+2=20",
+            "kk": "P(3)=27−9+2=20"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-08",
@@ -3092,7 +3440,105 @@
           "kk": "500+8t"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Repeated percentage growth multiplies the current amount by 1+r each period.",
+          "ru": "При процентном росте текущая величина каждый период умножается на 1+r.",
+          "kk": "Пайыздық өсу кезінде ағымдағы шама әр кезеңде 1+r-ге көбейтіледі."
+        },
+        "hint": {
+          "en": "Identify the initial amount at t=0.",
+          "ru": "Определи начальную величину при t=0.",
+          "kk": "t=0 кезіндегі бастапқы шаманы анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the initial amount at t=0.",
+            "ru": "Определи начальную величину при t=0.",
+            "kk": "t=0 кезіндегі бастапқы шаманы анықта."
+          },
+          {
+            "en": "Convert the annual percentage to a decimal and add it to 1.",
+            "ru": "Годовой процент переведи в десятичную дробь и прибавь к 1.",
+            "kk": "Жылдық пайызды ондық бөлшекке айналдырып, 1-ге қос."
+          },
+          {
+            "en": "Use the annual multiplier as a power with exponent t.",
+            "ru": "Возведи годовой множитель в степень t.",
+            "kk": "Жылдық көбейткішті t дәрежесіне шығар."
+          }
+        ],
+        "steps": [
+          {
+            "en": "P(0)=500",
+            "ru": "P(0)=500",
+            "kk": "P(0)=500"
+          },
+          {
+            "en": "r=8/100=0.08",
+            "ru": "r=8/100=0.08",
+            "kk": "r=8/100=0.08"
+          },
+          {
+            "en": "P(t)=500(1+0.08)^t=500(1.08)^t",
+            "ru": "P(t)=500(1+0.08)^t=500(1.08)^t",
+            "kk": "P(t)=500(1+0.08)^t=500(1.08)^t"
+          }
+        ],
+        "check": {
+          "en": "P(1)=540; 540−500=40=0.08·500",
+          "ru": "P(1)=540; 540−500=40=0.08·500",
+          "kk": "P(1)=540; 540−500=40=0.08·500"
+        },
+        "trap": {
+          "en": "Eight percent is not eight individuals every year.",
+          "ru": "Восемь процентов — не восемь человек ежегодно.",
+          "kk": "Сегіз пайыз жыл сайын сегіз адам деген сөз емес."
+        },
+        "alternative": {
+          "en": "Use recurrence P(t+1)=1.08P(t) and iterate from 500.",
+          "ru": "Используй рекурсию P(t+1)=1.08P(t) с начальным 500.",
+          "kk": "P(t+1)=1.08P(t) рекурсиясын 500-ден бастап қолдан."
+        },
+        "option_rationales": {
+          "500(0.92)^t": {
+            "en": "P(1)=460<500",
+            "ru": "P(1)=460<500",
+            "kk": "P(1)=460<500"
+          },
+          "500(1.08)^t": {
+            "en": "P(0)=500; P(1)=540",
+            "ru": "P(0)=500; P(1)=540",
+            "kk": "P(0)=500; P(1)=540"
+          },
+          "508^t": {
+            "en": "P(0)=1≠500",
+            "ru": "P(0)=1≠500",
+            "kk": "P(0)=1≠500"
+          },
+          "500+8t": {
+            "en": "P(1)=508≠540",
+            "ru": "P(1)=508≠540",
+            "kk": "P(1)=508≠540"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A population of 200 grows by 10% annually. Find its size after 2 years.",
+            "ru": "Население 200 растёт на 10% в год. Найди численность через 2 года.",
+            "kk": "200 адамнан тұратын халық жылына 10% өседі. 2 жылдан кейінгі санын тап."
+          },
+          "answer": "242",
+          "solution": {
+            "en": "200·1.1²=242",
+            "ru": "200·1.1²=242",
+            "kk": "200·1.1²=242"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-09",
@@ -3144,7 +3590,105 @@
           "kk": "1200-15t"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Repeated depreciation retains the fraction 1−r of the current value each period.",
+          "ru": "При амортизации каждый период сохраняется доля 1−r текущей стоимости.",
+          "kk": "Құнның төмендеуі кезінде әр кезеңде ағымдағы құнның 1−r үлесі сақталады."
+        },
+        "hint": {
+          "en": "Identify the starting value and the lost fraction.",
+          "ru": "Определи начальную стоимость и теряемую долю.",
+          "kk": "Бастапқы құн мен жоғалатын үлесті анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the starting value and the lost fraction.",
+            "ru": "Определи начальную стоимость и теряемую долю.",
+            "kk": "Бастапқы құн мен жоғалатын үлесті анықта."
+          },
+          {
+            "en": "Subtract the loss fraction from one to get the retained fraction.",
+            "ru": "Вычти потерянную долю из единицы, получив оставшуюся долю.",
+            "kk": "Қалатын үлесті табу үшін жоғалатын үлесті бірден азайт."
+          },
+          {
+            "en": "Raise the retention multiplier to the number of years.",
+            "ru": "Возведи коэффициент сохранения в степень числа лет.",
+            "kk": "Сақталу коэффициентін жылдар саны дәрежесіне шығар."
+          }
+        ],
+        "steps": [
+          {
+            "en": "V(0)=1200",
+            "ru": "V(0)=1200",
+            "kk": "V(0)=1200"
+          },
+          {
+            "en": "r=15/100=0.15",
+            "ru": "r=15/100=0.15",
+            "kk": "r=15/100=0.15"
+          },
+          {
+            "en": "V(t)=1200(1−0.15)^t=1200(0.85)^t",
+            "ru": "V(t)=1200(1−0.15)^t=1200(0.85)^t",
+            "kk": "V(t)=1200(1−0.15)^t=1200(0.85)^t"
+          }
+        ],
+        "check": {
+          "en": "V(1)=1020; 1200−1020=180=0.15·1200",
+          "ru": "V(1)=1020; 1200−1020=180=0.15·1200",
+          "kk": "V(1)=1020; 1200−1020=180=0.15·1200"
+        },
+        "trap": {
+          "en": "Do not confuse the lost 15% with the retained 85%.",
+          "ru": "Не путай потерянные 15% с оставшимися 85%.",
+          "kk": "Жоғалған 15% бен қалған 85%-ды шатастырма."
+        },
+        "alternative": {
+          "en": "Use recurrence V(t+1)=V(t)−0.15V(t).",
+          "ru": "Используй рекурсию V(t+1)=V(t)−0.15V(t).",
+          "kk": "V(t+1)=V(t)−0.15V(t) рекурсиясын қолдан."
+        },
+        "option_rationales": {
+          "1200(1.15)^t": {
+            "en": "V(1)=1380>1200",
+            "ru": "V(1)=1380>1200",
+            "kk": "V(1)=1380>1200"
+          },
+          "1200(0.15)^t": {
+            "en": "V(1)=180≠1020",
+            "ru": "V(1)=180≠1020",
+            "kk": "V(1)=180≠1020"
+          },
+          "1200(0.85)^t": {
+            "en": "V(1)=1020",
+            "ru": "V(1)=1020",
+            "kk": "V(1)=1020"
+          },
+          "1200-15t": {
+            "en": "V(1)=1185≠1020",
+            "ru": "V(1)=1185≠1020",
+            "kk": "V(1)=1185≠1020"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "An asset worth 800 loses 25% each year. Find its value after two years.",
+            "ru": "Актив стоимостью 800 дешевеет на 25% в год. Найди стоимость через два года.",
+            "kk": "Құны 800 болатын актив жылына 25% арзандайды. Екі жылдан кейінгі құнын тап."
+          },
+          "answer": "450",
+          "solution": {
+            "en": "800·0.75²=450",
+            "ru": "800·0.75²=450",
+            "kk": "800·0.75²=450"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-10",
@@ -3167,7 +3711,83 @@
         "ru": "Решите 2^(x+1)=16.",
         "kk": "2^(x+1)=16 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For positive base b≠1, equal powers of b have equal exponents.",
+          "ru": "Для положительного основания b≠1 равенство степеней означает равенство показателей.",
+          "kk": "Оң b≠1 негізі үшін дәрежелер тең болса, көрсеткіштер тең."
+        },
+        "hint": {
+          "en": "Express 16 as a power of 2.",
+          "ru": "Представь 16 степенью двойки.",
+          "kk": "16-ны 2-нің дәрежесі түрінде жаз."
+        },
+        "progressive_hints": [
+          {
+            "en": "Express 16 as a power of 2.",
+            "ru": "Представь 16 степенью двойки.",
+            "kk": "16-ны 2-нің дәрежесі түрінде жаз."
+          },
+          {
+            "en": "Once the bases match, compare the exponents.",
+            "ru": "Когда основания совпадут, сравни показатели.",
+            "kk": "Негіздер бірдей болғанда көрсеткіштерді теңестір."
+          },
+          {
+            "en": "Solve the resulting linear equation for x.",
+            "ru": "Реши получившееся линейное уравнение относительно x.",
+            "kk": "Алынған сызықтық теңдеуді x бойынша шеш."
+          }
+        ],
+        "steps": [
+          {
+            "en": "16=2⁴",
+            "ru": "16=2⁴",
+            "kk": "16=2⁴"
+          },
+          {
+            "en": "2^(x+1)=2⁴ ⇒ x+1=4",
+            "ru": "2^(x+1)=2⁴ ⇒ x+1=4",
+            "kk": "2^(x+1)=2⁴ ⇒ x+1=4"
+          },
+          {
+            "en": "x=3",
+            "ru": "x=3",
+            "kk": "x=3"
+          }
+        ],
+        "check": {
+          "en": "2^(3+1)=16",
+          "ru": "2^(3+1)=16",
+          "kk": "2^(3+1)=16"
+        },
+        "trap": {
+          "en": "Do not equate the exponent to 16 itself.",
+          "ru": "Не приравнивай показатель к самому числу 16.",
+          "kk": "Дәреже көрсеткішін 16 санының өзіне теңестірме."
+        },
+        "alternative": {
+          "en": "Take log₂ of both sides: x+1=log₂16.",
+          "ru": "Возьми log₂ обеих частей: x+1=log₂16.",
+          "kk": "Екі жақтан log₂ ал: x+1=log₂16."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve 3^(x+2)=81.",
+            "ru": "Реши 3^(x+2)=81.",
+            "kk": "3^(x+2)=81 теңдеуін шеш."
+          },
+          "answer": "2",
+          "solution": {
+            "en": "81=3⁴ ⇒ x+2=4 ⇒ x=2",
+            "ru": "81=3⁴ ⇒ x+2=4 ⇒ x=2",
+            "kk": "81=3⁴ ⇒ x+2=4 ⇒ x=2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-11",
@@ -3190,7 +3810,83 @@
         "ru": "Решите 3/(x−1)=6.",
         "kk": "3/(x−1)=6 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A rational equation requires nonzero denominators; multiply by the denominator only on its allowed domain.",
+          "ru": "В рациональном уравнении знаменатель ненулевой; умножать на него можно в допустимой области.",
+          "kk": "Рационал теңдеудің бөлімі нөл емес; оған тек анықталу облысында көбейтуге болады."
+        },
+        "hint": {
+          "en": "Exclude the input that makes the denominator zero.",
+          "ru": "Исключи значение, обнуляющее знаменатель.",
+          "kk": "Бөлімді нөлге айналдыратын мәнді алып таста."
+        },
+        "progressive_hints": [
+          {
+            "en": "Exclude the input that makes the denominator zero.",
+            "ru": "Исключи значение, обнуляющее знаменатель.",
+            "kk": "Бөлімді нөлге айналдыратын мәнді алып таста."
+          },
+          {
+            "en": "Multiply both sides by the allowed denominator.",
+            "ru": "Умножь обе части на допустимый знаменатель.",
+            "kk": "Екі жақты рұқсат етілген бөлімге көбейт."
+          },
+          {
+            "en": "Divide by the coefficient, then isolate x.",
+            "ru": "Раздели на коэффициент, затем вырази x.",
+            "kk": "Коэффициентке бөліп, x-ті жеке қалдыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x≠1",
+            "ru": "x≠1",
+            "kk": "x≠1"
+          },
+          {
+            "en": "3=6(x−1)",
+            "ru": "3=6(x−1)",
+            "kk": "3=6(x−1)"
+          },
+          {
+            "en": "x−1=1/2 ⇒ x=3/2",
+            "ru": "x−1=1/2 ⇒ x=3/2",
+            "kk": "x−1=1/2 ⇒ x=3/2"
+          }
+        ],
+        "check": {
+          "en": "3/(3/2−1)=3/(1/2)=6",
+          "ru": "3/(3/2−1)=3/(1/2)=6",
+          "kk": "3/(3/2−1)=3/(1/2)=6"
+        },
+        "trap": {
+          "en": "Keep x≠1 even after clearing the fraction.",
+          "ru": "Сохраняй x≠1 после устранения дроби.",
+          "kk": "Бөлшекті жойғаннан кейін де x≠1 шартын сақта."
+        },
+        "alternative": {
+          "en": "Invert both nonzero sides: (x−1)/3=1/6.",
+          "ru": "Обрати обе ненулевые части: (x−1)/3=1/6.",
+          "kk": "Екі нөлден өзгеше жақтың кері мәнін ал: (x−1)/3=1/6."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve 8/(t−2)=4.",
+            "ru": "Реши 8/(t−2)=4.",
+            "kk": "8/(t−2)=4 теңдеуін шеш."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "t≠2; 8=4(t−2) ⇒ t=4",
+            "ru": "t≠2; 8=4(t−2) ⇒ t=4",
+            "kk": "t≠2; 8=4(t−2) ⇒ t=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-12",
@@ -3242,7 +3938,105 @@
           "kk": "−2 және 2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A rational expression is undefined exactly when its denominator is zero.",
+          "ru": "Рациональное выражение не определено там, где знаменатель равен нулю.",
+          "kk": "Рационал өрнек бөлімі нөлге тең болғанда анықталмайды."
+        },
+        "hint": {
+          "en": "Focus on the denominator rather than the numerator.",
+          "ru": "Смотри на знаменатель, а не числитель.",
+          "kk": "Алымға емес, бөлімге назар аудар."
+        },
+        "progressive_hints": [
+          {
+            "en": "Focus on the denominator rather than the numerator.",
+            "ru": "Смотри на знаменатель, а не числитель.",
+            "kk": "Алымға емес, бөлімге назар аудар."
+          },
+          {
+            "en": "Factor the denominator as a difference of squares.",
+            "ru": "Знаменатель разложи как разность квадратов.",
+            "kk": "Бөлімді квадраттар айырымы түрінде жікте."
+          },
+          {
+            "en": "Set each denominator factor to zero and exclude both inputs.",
+            "ru": "Приравняй каждый множитель знаменателя к нулю и исключи оба значения.",
+            "kk": "Бөлімнің әр көбейткішін нөлге теңестіріп, екі мәнді де алып таста."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²−9=0",
+            "ru": "x²−9=0",
+            "kk": "x²−9=0"
+          },
+          {
+            "en": "(x−3)(x+3)=0",
+            "ru": "(x−3)(x+3)=0",
+            "kk": "(x−3)(x+3)=0"
+          },
+          {
+            "en": "x=−3 or x=3",
+            "ru": "x=−3 или x=3",
+            "kk": "x=−3 немесе x=3"
+          }
+        ],
+        "check": {
+          "en": "(-3)²−9=0; 3²−9=0",
+          "ru": "(-3)²−9=0; 3²−9=0",
+          "kk": "(-3)²−9=0; 3²−9=0"
+        },
+        "trap": {
+          "en": "A zero numerator can be allowed if the denominator is nonzero.",
+          "ru": "Нулевой числитель допустим при ненулевом знаменателе.",
+          "kk": "Бөлім нөлден өзгеше болса, алымның нөл болуы рұқсат."
+        },
+        "alternative": {
+          "en": "Solve x²=9 directly by taking both square roots.",
+          "ru": "Реши x²=9, учитывая оба квадратных корня.",
+          "kk": "x²=9 теңдеуін екі квадрат түбірді ескеріп шеш."
+        },
+        "option_rationales": {
+          "-2 only": {
+            "en": "(-2)²−9=−5≠0",
+            "ru": "(-2)²−9=−5≠0",
+            "kk": "(-2)²−9=−5≠0"
+          },
+          "3 only": {
+            "en": "−3 is also excluded.",
+            "ru": "−3 тоже исключается.",
+            "kk": "−3 те алынып тасталады."
+          },
+          "-3 and 3": {
+            "en": "(-3)²−9=3²−9=0",
+            "ru": "(-3)²−9=3²−9=0",
+            "kk": "(-3)²−9=3²−9=0"
+          },
+          "-2 and 2": {
+            "en": "(±2)²−9=−5≠0",
+            "ru": "(±2)²−9=−5≠0",
+            "kk": "(±2)²−9=−5≠0"
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How many real inputs are excluded from (t+1)/(t²−16)?",
+            "ru": "Сколько действительных значений исключено для (t+1)/(t²−16)?",
+            "kk": "(t+1)/(t²−16) өрнегінен неше нақты мән алынып тасталады?"
+          },
+          "answer": "2",
+          "solution": {
+            "en": "t²−16=0 ⇒ t=±4; 2 inputs",
+            "ru": "t²−16=0 ⇒ t=±4; 2 значения",
+            "kk": "t²−16=0 ⇒ t=±4; 2 мән"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-13",
@@ -3265,7 +4059,83 @@
         "ru": "Решите √(x+5)=4.",
         "kk": "√(x+5)=4 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The principal square root is nonnegative; squaring an equation requires checking its solution.",
+          "ru": "Арифметический квадратный корень неотрицателен; после возведения в квадрат нужна проверка.",
+          "kk": "Арифметикалық квадрат түбір теріс емес; квадраттағаннан кейін шешімді тексеру қажет."
+        },
+        "hint": {
+          "en": "Check that the right-hand side is nonnegative.",
+          "ru": "Убедись, что правая часть неотрицательна.",
+          "kk": "Оң жақтың теріс емес екенін тексер."
+        },
+        "progressive_hints": [
+          {
+            "en": "Check that the right-hand side is nonnegative.",
+            "ru": "Убедись, что правая часть неотрицательна.",
+            "kk": "Оң жақтың теріс емес екенін тексер."
+          },
+          {
+            "en": "Square both sides to remove the radical.",
+            "ru": "Возведи обе части в квадрат, чтобы убрать корень.",
+            "kk": "Түбірден құтылу үшін екі жақты квадратта."
+          },
+          {
+            "en": "Isolate x and test it in the original radical equation.",
+            "ru": "Вырази x и проверь в исходном уравнении с корнем.",
+            "kk": "x-ті тауып, бастапқы түбірлі теңдеуде тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x+5≥0",
+            "ru": "x+5≥0",
+            "kk": "x+5≥0"
+          },
+          {
+            "en": "x+5=4²=16",
+            "ru": "x+5=4²=16",
+            "kk": "x+5=4²=16"
+          },
+          {
+            "en": "x=11",
+            "ru": "x=11",
+            "kk": "x=11"
+          }
+        ],
+        "check": {
+          "en": "√(11+5)=√16=4",
+          "ru": "√(11+5)=√16=4",
+          "kk": "√(11+5)=√16=4"
+        },
+        "trap": {
+          "en": "Squaring does not mean replacing √(x+5) by x alone.",
+          "ru": "Возведение в квадрат не заменяет √(x+5) одним x.",
+          "kk": "Квадраттау √(x+5)-ті тек x-пен алмастырмайды."
+        },
+        "alternative": {
+          "en": "Ask which radicand has principal square root 4, then subtract 5.",
+          "ru": "Определи подкоренное число с корнем 4 и вычти 5.",
+          "kk": "Квадрат түбірі 4 болатын түбір астындағы санды тауып, 5-ті азайт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve √(t−3)=5.",
+            "ru": "Реши √(t−3)=5.",
+            "kk": "√(t−3)=5 теңдеуін шеш."
+          },
+          "answer": "28",
+          "solution": {
+            "en": "t−3=25 ⇒ t=28; √25=5",
+            "ru": "t−3=25 ⇒ t=28; √25=5",
+            "kk": "t−3=25 ⇒ t=28; √25=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-14",
@@ -3288,7 +4158,83 @@
         "ru": "Решите √x=x−2.",
         "kk": "√x=x−2 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Squaring may introduce extraneous roots; both sides of √x=x−2 must be nonnegative.",
+          "ru": "Квадратирование может дать посторонние корни; обе части √x=x−2 должны быть неотрицательны.",
+          "kk": "Квадраттау бөгде түбірлер тудыруы мүмкін; √x=x−2 екі жағы да теріс емес болуы керек."
+        },
+        "hint": {
+          "en": "Determine when the right side can equal a principal square root.",
+          "ru": "Определи, когда правая часть может равняться арифметическому корню.",
+          "kk": "Оң жақ арифметикалық түбірге қашан тең бола алатынын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Determine when the right side can equal a principal square root.",
+            "ru": "Определи, когда правая часть может равняться арифметическому корню.",
+            "kk": "Оң жақ арифметикалық түбірге қашан тең бола алатынын анықта."
+          },
+          {
+            "en": "Square the equation and rearrange into a quadratic.",
+            "ru": "Возведи уравнение в квадрат и приведи к квадратному виду.",
+            "kk": "Теңдеуді квадраттап, квадрат теңдеу түріне келтір."
+          },
+          {
+            "en": "Factor, then reject any root failing the original equation.",
+            "ru": "Разложи на множители и отбрось корни, не удовлетворяющие исходному уравнению.",
+            "kk": "Көбейткіштерге жіктеп, бастапқы теңдеуді қанағаттандырмайтын түбірлерді алып таста."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x≥2; x=(x−2)²",
+            "ru": "x≥2; x=(x−2)²",
+            "kk": "x≥2; x=(x−2)²"
+          },
+          {
+            "en": "x²−5x+4=0 ⇒ (x−1)(x−4)=0",
+            "ru": "x²−5x+4=0 ⇒ (x−1)(x−4)=0",
+            "kk": "x²−5x+4=0 ⇒ (x−1)(x−4)=0"
+          },
+          {
+            "en": "x=1 violates x≥2; x=4",
+            "ru": "x=1 нарушает x≥2; x=4",
+            "kk": "x=1 мәні x≥2 шартын бұзады; x=4"
+          }
+        ],
+        "check": {
+          "en": "√4=2=4−2; √1=1≠−1",
+          "ru": "√4=2=4−2; √1=1≠−1",
+          "kk": "√4=2=4−2; √1=1≠−1"
+        },
+        "trap": {
+          "en": "A root of the squared equation is only a candidate.",
+          "ru": "Корень уравнения после квадратирования — только кандидат.",
+          "kk": "Квадратталған теңдеудің түбірі тек үміткер."
+        },
+        "alternative": {
+          "en": "Set u=√x≥0; u²−u−2=0, so u=2 and x=u²=4.",
+          "ru": "Положи u=√x≥0; u²−u−2=0, значит u=2 и x=u²=4.",
+          "kk": "u=√x≥0 деп ал; u²−u−2=0, сонда u=2 және x=u²=4."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve √t=t−6.",
+            "ru": "Реши √t=t−6.",
+            "kk": "√t=t−6 теңдеуін шеш."
+          },
+          "answer": "9",
+          "solution": {
+            "en": "t≥6; t²−13t+36=(t−4)(t−9)=0; √9=3=9−6",
+            "ru": "t≥6; t²−13t+36=(t−4)(t−9)=0; √9=3=9−6",
+            "kk": "t≥6; t²−13t+36=(t−4)(t−9)=0; √9=3=9−6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-15",
@@ -3311,7 +4257,83 @@
         "ru": "У |2x−3|=7 два решения. Найдите их сумму.",
         "kk": "|2x−3|=7 теңдеуінің екі шешімі бар. Қосындысын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An absolute value equation |u|=c with c>0 has branches u=c and u=−c.",
+          "ru": "Уравнение |u|=c при c>0 имеет ветви u=c и u=−c.",
+          "kk": "c>0 болғанда |u|=c теңдеуінің u=c және u=−c тармақтары бар."
+        },
+        "hint": {
+          "en": "Interpret absolute value as distance from zero.",
+          "ru": "Пойми модуль как расстояние от нуля.",
+          "kk": "Модульді нөлден қашықтық ретінде түсін."
+        },
+        "progressive_hints": [
+          {
+            "en": "Interpret absolute value as distance from zero.",
+            "ru": "Пойми модуль как расстояние от нуля.",
+            "kk": "Модульді нөлден қашықтық ретінде түсін."
+          },
+          {
+            "en": "Write two linear equations with opposite right-hand sides.",
+            "ru": "Запиши два линейных уравнения с противоположными правыми частями.",
+            "kk": "Оң жақтары қарама-қарсы екі сызықтық теңдеу жаз."
+          },
+          {
+            "en": "Solve both branches and add their solutions.",
+            "ru": "Реши обе ветви и сложи их решения.",
+            "kk": "Екі тармақты шешіп, шешімдерін қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2x−3=7 or 2x−3=−7",
+            "ru": "2x−3=7 или 2x−3=−7",
+            "kk": "2x−3=7 немесе 2x−3=−7"
+          },
+          {
+            "en": "x=5 or x=−2",
+            "ru": "x=5 или x=−2",
+            "kk": "x=5 немесе x=−2"
+          },
+          {
+            "en": "5+(−2)=3",
+            "ru": "5+(−2)=3",
+            "kk": "5+(−2)=3"
+          }
+        ],
+        "check": {
+          "en": "|2·5−3|=7; |2·(−2)−3|=7",
+          "ru": "|2·5−3|=7; |2·(−2)−3|=7",
+          "kk": "|2·5−3|=7; |2·(−2)−3|=7"
+        },
+        "trap": {
+          "en": "The negative branch is not optional; do not add the two absolute values.",
+          "ru": "Отрицательная ветвь обязательна; не складывай два модуля.",
+          "kk": "Теріс тармақты ұмытпа; екі модульді қоспа."
+        },
+        "alternative": {
+          "en": "The roots are symmetric about x=3/2, so their sum is twice that midpoint.",
+          "ru": "Корни симметричны относительно x=3/2, поэтому сумма равна удвоенной середине.",
+          "kk": "Түбірлер x=3/2 нүктесіне симметриялы, сондықтан қосындысы орта нүктенің екі есесіне тең."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the sum of solutions of |3t−12|=9.",
+            "ru": "Найди сумму решений |3t−12|=9.",
+            "kk": "|3t−12|=9 теңдеуінің шешімдерінің қосындысын тап."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "3t−12=±9 ⇒ t=7 or 1; 7+1=8",
+            "ru": "3t−12=±9 ⇒ t=7 или 1; 7+1=8",
+            "kk": "3t−12=±9 ⇒ t=7 немесе 1; 7+1=8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-16",
@@ -3363,7 +4385,105 @@
           "kk": "4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A system solution is a point satisfying both equations, so count their intersections.",
+          "ru": "Решение системы — точка, удовлетворяющая обоим уравнениям; считай пересечения.",
+          "kk": "Жүйенің шешімі екі теңдеуді де қанағаттандыратын нүкте; қиылысуларды сана."
+        },
+        "hint": {
+          "en": "Both expressions equal y; equate them.",
+          "ru": "Оба выражения равны y; приравняй их.",
+          "kk": "Екі өрнек те y-ке тең; оларды теңестір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Both expressions equal y; equate them.",
+            "ru": "Оба выражения равны y; приравняй их.",
+            "kk": "Екі өрнек те y-ке тең; оларды теңестір."
+          },
+          {
+            "en": "Solve the resulting square equation using both signs.",
+            "ru": "Реши уравнение с квадратом, учитывая оба знака.",
+            "kk": "Квадрат теңдеуін екі таңбаны ескеріп шеш."
+          },
+          {
+            "en": "Each distinct x gives one point with the required y.",
+            "ru": "Каждое отдельное x задаёт одну точку с требуемым y.",
+            "kk": "Әр бөлек x қажетті y мәні бар бір нүктені береді."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²=4",
+            "ru": "x²=4",
+            "kk": "x²=4"
+          },
+          {
+            "en": "x=−2 or x=2",
+            "ru": "x=−2 или x=2",
+            "kk": "x=−2 немесе x=2"
+          },
+          {
+            "en": "(−2,4),(2,4) ⇒ 2",
+            "ru": "(−2,4),(2,4) ⇒ 2",
+            "kk": "(−2,4),(2,4) ⇒ 2"
+          }
+        ],
+        "check": {
+          "en": "(-2)²=2²=4",
+          "ru": "(-2)²=2²=4",
+          "kk": "(-2)²=2²=4"
+        },
+        "trap": {
+          "en": "Do not confuse y=4 with four solutions.",
+          "ru": "Не путай y=4 с четырьмя решениями.",
+          "kk": "y=4 мәнін төрт шешіммен шатастырма."
+        },
+        "alternative": {
+          "en": "Graph the upward parabola and the horizontal line; count the crossings.",
+          "ru": "Построй параболу и горизонтальную прямую; посчитай пересечения.",
+          "kk": "Жоғары ашылған парабола мен көлденең түзуді салып, қиылысуларды сана."
+        },
+        "option_rationales": {
+          "0": {
+            "en": "Two points exist: (−2,4),(2,4).",
+            "ru": "Две точки существуют: (−2,4),(2,4).",
+            "kk": "Екі нүкте бар: (−2,4),(2,4)."
+          },
+          "1": {
+            "en": "Both signs of the root work.",
+            "ru": "Подходят оба знака корня.",
+            "kk": "Түбірдің екі таңбасы да жарайды."
+          },
+          "2": {
+            "en": "(−2,4),(2,4)",
+            "ru": "(−2,4),(2,4)",
+            "kk": "(−2,4),(2,4)"
+          },
+          "4": {
+            "en": "There are two roots of x²=4, not four.",
+            "ru": "У x²=4 два корня, не четыре.",
+            "kk": "x²=4 теңдеуінің төрт емес, екі түбірі бар."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How many real solutions satisfy y=t² and y=−1?",
+            "ru": "Сколько действительных решений у y=t² и y=−1?",
+            "kk": "y=t² және y=−1 жүйесінің неше нақты шешімі бар?"
+          },
+          "answer": "0",
+          "solution": {
+            "en": "t²≥0 ⇒ t²=−1 impossible",
+            "ru": "t²≥0 ⇒ t²=−1 невозможно",
+            "kk": "t²≥0 ⇒ t²=−1 мүмкін емес"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-17",
@@ -3386,7 +4506,83 @@
         "ru": "Найдите положительную абсциссу пересечения y=x² и y=2x+3.",
         "kk": "y=x² және y=2x+3 графиктерінің қиылысуының оң абсциссасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Equating two function values gives the x-coordinates of their intersections.",
+          "ru": "Приравнивание значений функций даёт x-координаты их пересечений.",
+          "kk": "Екі функцияның мәнін теңестіру қиылысу нүктелерінің x координаталарын береді."
+        },
+        "hint": {
+          "en": "Eliminate y by equating the right sides.",
+          "ru": "Исключи y, приравняв правые части.",
+          "kk": "Оң жақтарды теңестіріп, y-ті жой."
+        },
+        "progressive_hints": [
+          {
+            "en": "Eliminate y by equating the right sides.",
+            "ru": "Исключи y, приравняв правые части.",
+            "kk": "Оң жақтарды теңестіріп, y-ті жой."
+          },
+          {
+            "en": "Move all terms to one side and factor the quadratic.",
+            "ru": "Перенеси всё в одну часть и разложи квадратный трёхчлен.",
+            "kk": "Барлық мүшені бір жаққа көшіріп, квадрат үшмүшені жікте."
+          },
+          {
+            "en": "Select the positive root and verify both functions agree there.",
+            "ru": "Выбери положительный корень и проверь совпадение значений функций.",
+            "kk": "Оң түбірді таңдап, екі функция мәндерінің теңдігін тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²=2x+3",
+            "ru": "x²=2x+3",
+            "kk": "x²=2x+3"
+          },
+          {
+            "en": "x²−2x−3=(x−3)(x+1)=0",
+            "ru": "x²−2x−3=(x−3)(x+1)=0",
+            "kk": "x²−2x−3=(x−3)(x+1)=0"
+          },
+          {
+            "en": "x=−1 or x=3; positive x=3",
+            "ru": "x=−1 или x=3; положительный x=3",
+            "kk": "x=−1 немесе x=3; оң мәні x=3"
+          }
+        ],
+        "check": {
+          "en": "3²=9=2·3+3",
+          "ru": "3²=9=2·3+3",
+          "kk": "3²=9=2·3+3"
+        },
+        "trap": {
+          "en": "The question asks for x, not the y-coordinate 9.",
+          "ru": "Требуется x, а не y-координата 9.",
+          "kk": "y координатасы 9 емес, x сұралған."
+        },
+        "alternative": {
+          "en": "Use the quadratic formula x=(2±√16)/2.",
+          "ru": "Используй формулу корней x=(2±√16)/2.",
+          "kk": "x=(2±√16)/2 түбір формуласын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the positive x-coordinate where y=x² and y=3x+4 intersect.",
+            "ru": "Найди положительную x-координату пересечения y=x² и y=3x+4.",
+            "kk": "y=x² және y=3x+4 қиылысуының оң x координатасын тап."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "x²−3x−4=(x−4)(x+1)=0 ⇒ x=4",
+            "ru": "x²−3x−4=(x−4)(x+1)=0 ⇒ x=4",
+            "kk": "x²−3x−4=(x−4)(x+1)=0 ⇒ x=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-18",
@@ -3438,7 +4634,105 @@
           "kk": "mx+b"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Vertex form displays the extremum directly: k is the minimum for a>0 and maximum for a<0.",
+          "ru": "Вершинная форма показывает экстремум: k — минимум при a>0 и максимум при a<0.",
+          "kk": "Төбелік түр экстремумды көрсетеді: a>0 болса k минимум, a<0 болса максимум."
+        },
+        "hint": {
+          "en": "Think about where a squared expression is zero.",
+          "ru": "Вспомни, где квадрат выражения равен нулю.",
+          "kk": "Өрнектің квадраты қай жерде нөл болатынын ойла."
+        },
+        "progressive_hints": [
+          {
+            "en": "Think about where a squared expression is zero.",
+            "ru": "Вспомни, где квадрат выражения равен нулю.",
+            "kk": "Өрнектің квадраты қай жерде нөл болатынын ойла."
+          },
+          {
+            "en": "Find the form with a shifted square and a vertical offset.",
+            "ru": "Найди форму со сдвинутым квадратом и вертикальным смещением.",
+            "kk": "Ығысқан квадрат пен тік ығысуы бар түрді тап."
+          },
+          {
+            "en": "The vertical offset is attained when the square vanishes; the sign of a determines the extremum type.",
+            "ru": "Вертикальное смещение достигается при нулевом квадрате; знак a определяет тип экстремума.",
+            "kk": "Квадрат нөл болғанда тік ығысу мәні алынады; a таңбасы экстремум түрін анықтайды."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(x−h)²≥0",
+            "ru": "(x−h)²≥0",
+            "kk": "(x−h)²≥0"
+          },
+          {
+            "en": "x=h ⇒ a(x−h)²+k=k",
+            "ru": "x=h ⇒ a(x−h)²+k=k",
+            "kk": "x=h ⇒ a(x−h)²+k=k"
+          },
+          {
+            "en": "a>0: y≥k; a<0: y≤k",
+            "ru": "a>0: y≥k; a<0: y≤k",
+            "kk": "a>0: y≥k; a<0: y≤k"
+          }
+        ],
+        "check": {
+          "en": "At x=h, y=k; any other x changes y by a(x−h)².",
+          "ru": "При x=h значение y=k; при другом x изменение равно a(x−h)².",
+          "kk": "x=h кезінде y=k; басқа x кезінде өзгеріс a(x−h)²-ке тең."
+        },
+        "trap": {
+          "en": "The constant c in standard form is the y-intercept, not generally the extremum.",
+          "ru": "Константа c в стандартной форме — пересечение с осью y, а не обязательно экстремум.",
+          "kk": "Стандарт түрдегі c — y осімен қиылысу, міндетті түрде экстремум емес."
+        },
+        "alternative": {
+          "en": "For standard form use x=−b/(2a), then compute the corresponding y.",
+          "ru": "Для стандартной формы используй x=−b/(2a), затем вычисли y.",
+          "kk": "Стандарт түр үшін x=−b/(2a) тауып, тиісті y мәнін есепте."
+        },
+        "option_rationales": {
+          "ax^2+bx+c": {
+            "en": "Requires x=−b/(2a) and substitution.",
+            "ru": "Нужно найти x=−b/(2a) и подставить.",
+            "kk": "x=−b/(2a) тауып, орнына қою қажет."
+          },
+          "a(x-r_1)(x-r_2)": {
+            "en": "Shows roots, not the extremal value directly.",
+            "ru": "Показывает корни, не само значение экстремума.",
+            "kk": "Түбірлерді көрсетеді, экстремум мәнін тікелей көрсетпейді."
+          },
+          "a(x-h)^2+k": {
+            "en": "At x=h, y=k.",
+            "ru": "При x=h, y=k.",
+            "kk": "x=h кезінде y=k."
+          },
+          "mx+b": {
+            "en": "Linear form is not quadratic.",
+            "ru": "Линейная форма не квадратная.",
+            "kk": "Сызықтық түр квадраттық емес."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the maximum value of y=−2(t−3)²+11.",
+            "ru": "Найди максимум y=−2(t−3)²+11.",
+            "kk": "y=−2(t−3)²+11 функциясының ең үлкен мәнін тап."
+          },
+          "answer": "11",
+          "solution": {
+            "en": "−2(t−3)²≤0; equality at t=3 ⇒ y=11",
+            "ru": "−2(t−3)²≤0; равенство при t=3 ⇒ y=11",
+            "kk": "−2(t−3)²≤0; теңдік t=3 кезінде ⇒ y=11"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-19",
@@ -3461,7 +4755,83 @@
         "ru": "Корни x²−6x+k=0 различаются на 4. Найдите k.",
         "kk": "x²−6x+k=0 түбірлерінің айырмасы 4. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For a monic quadratic, the roots have sum −b and product c (Vieta's formulas).",
+          "ru": "Для приведённого квадратного уравнения сумма корней −b, произведение c (формулы Виета).",
+          "kk": "Келтірілген квадрат теңдеуде түбірлер қосындысы −b, көбейтіндісі c (Виет формулалары)."
+        },
+        "hint": {
+          "en": "Use the coefficient of x to determine the sum of the roots.",
+          "ru": "По коэффициенту при x найди сумму корней.",
+          "kk": "x коэффициенті арқылы түбірлер қосындысын анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Use the coefficient of x to determine the sum of the roots.",
+            "ru": "По коэффициенту при x найди сумму корней.",
+            "kk": "x коэффициенті арқылы түбірлер қосындысын анықта."
+          },
+          {
+            "en": "Combine the known sum with the given difference to determine both roots.",
+            "ru": "Используй известную сумму и разность, чтобы найти оба корня.",
+            "kk": "Белгілі қосынды мен айырым арқылы екі түбірді тап."
+          },
+          {
+            "en": "Multiply the two roots to obtain the constant term.",
+            "ru": "Перемножь два корня, чтобы получить свободный член.",
+            "kk": "Тұрақты мүшені табу үшін екі түбірді көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "r+s=6; r−s=4 (r≥s)",
+            "ru": "r+s=6; r−s=4 (r≥s)",
+            "kk": "r+s=6; r−s=4 (r≥s)"
+          },
+          {
+            "en": "2r=10 ⇒ r=5; s=1",
+            "ru": "2r=10 ⇒ r=5; s=1",
+            "kk": "2r=10 ⇒ r=5; s=1"
+          },
+          {
+            "en": "k=rs=5",
+            "ru": "k=rs=5",
+            "kk": "k=rs=5"
+          }
+        ],
+        "check": {
+          "en": "(x−5)(x−1)=x²−6x+5",
+          "ru": "(x−5)(x−1)=x²−6x+5",
+          "kk": "(x−5)(x−1)=x²−6x+5"
+        },
+        "trap": {
+          "en": "The difference of roots is not their product.",
+          "ru": "Разность корней — не их произведение.",
+          "kk": "Түбірлер айырымы олардың көбейтіндісі емес."
+        },
+        "alternative": {
+          "en": "For a=1, root separation is √D; D=36−4k=16 gives k=5.",
+          "ru": "При a=1 расстояние между корнями √D; D=36−4k=16 даёт k=5.",
+          "kk": "a=1 кезінде түбірлер арасы √D; D=36−4k=16 теңдеуінен k=5."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The roots of t²−10t+k=0 differ by 6. Find k.",
+            "ru": "Корни t²−10t+k=0 отличаются на 6. Найди k.",
+            "kk": "t²−10t+k=0 теңдеуінің түбірлері 6-ға ерекшеленеді. k-ны тап."
+          },
+          "answer": "16",
+          "solution": {
+            "en": "r+s=10; r−s=6 ⇒ r=8,s=2; k=16",
+            "ru": "r+s=10; r−s=6 ⇒ r=8,s=2; k=16",
+            "kk": "r+s=10; r−s=6 ⇒ r=8,s=2; k=16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-20",
@@ -3484,7 +4854,83 @@
         "ru": "При x≠2 решите (x²−4)/(x−2)=7.",
         "kk": "x≠2 кезінде (x²−4)/(x−2)=7 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Factor a difference of squares and cancel only when the original denominator is nonzero.",
+          "ru": "Разложи разность квадратов и сокращай только при ненулевом исходном знаменателе.",
+          "kk": "Квадраттар айырымын жіктеп, бастапқы бөлім нөл емес кезде ғана қысқарт."
+        },
+        "hint": {
+          "en": "Recognize the numerator as a difference of squares.",
+          "ru": "Распознай в числителе разность квадратов.",
+          "kk": "Алымдағы квадраттар айырымын таны."
+        },
+        "progressive_hints": [
+          {
+            "en": "Recognize the numerator as a difference of squares.",
+            "ru": "Распознай в числителе разность квадратов.",
+            "kk": "Алымдағы квадраттар айырымын таны."
+          },
+          {
+            "en": "Factor and cancel the common nonzero factor.",
+            "ru": "Разложи и сократи общий ненулевой множитель.",
+            "kk": "Жіктеп, ортақ нөлден өзгеше көбейткішті қысқарт."
+          },
+          {
+            "en": "Solve the simplified linear equation and check the exclusion.",
+            "ru": "Реши упрощённое линейное уравнение и проверь ограничение.",
+            "kk": "Ықшамдалған сызықтық теңдеуді шешіп, шектеуді тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²−4=(x−2)(x+2), x≠2",
+            "ru": "x²−4=(x−2)(x+2), x≠2",
+            "kk": "x²−4=(x−2)(x+2), x≠2"
+          },
+          {
+            "en": "(x−2)(x+2)/(x−2)=x+2=7",
+            "ru": "(x−2)(x+2)/(x−2)=x+2=7",
+            "kk": "(x−2)(x+2)/(x−2)=x+2=7"
+          },
+          {
+            "en": "x=5",
+            "ru": "x=5",
+            "kk": "x=5"
+          }
+        ],
+        "check": {
+          "en": "(5²−4)/(5−2)=21/3=7",
+          "ru": "(5²−4)/(5−2)=21/3=7",
+          "kk": "(5²−4)/(5−2)=21/3=7"
+        },
+        "trap": {
+          "en": "The canceled value x=2 stays excluded.",
+          "ru": "Сокращённое значение x=2 остаётся исключённым.",
+          "kk": "Қысқартылған x=2 мәні рұқсат етілмейді."
+        },
+        "alternative": {
+          "en": "Multiply by x−2: x²−7x+10=0 ⇒ (x−2)(x−5)=0; reject x=2.",
+          "ru": "Умножь на x−2: x²−7x+10=0 ⇒ (x−2)(x−5)=0; исключи x=2.",
+          "kk": "x−2-ге көбейт: x²−7x+10=0 ⇒ (x−2)(x−5)=0; x=2-ні алып таста."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For t≠3, solve (t²−9)/(t−3)=11.",
+            "ru": "При t≠3 реши (t²−9)/(t−3)=11.",
+            "kk": "t≠3 кезінде (t²−9)/(t−3)=11 теңдеуін шеш."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "t+3=11 ⇒ t=8; (64−9)/(8−3)=11",
+            "ru": "t+3=11 ⇒ t=8; (64−9)/(8−3)=11",
+            "kk": "t+3=11 ⇒ t=8; (64−9)/(8−3)=11"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-PSD-01",

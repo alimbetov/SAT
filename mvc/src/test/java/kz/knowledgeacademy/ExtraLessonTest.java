@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1020,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1020,transfers);
+            assertEquals(1037,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1037,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -168,7 +168,7 @@ class ExtraLessonTest {
             // EXTRA transfer uses a noun phrase, unlike the legacy transfer with a clause.
             assertFalse(bank.checkTransfer("ef",33,lang,"Although").orElseThrow().correct());
         }
-        assertTrue(bank.progressiveHint("mm",24,"en",1).isEmpty());
+        assertTrue(bank.progressiveHint("mm",41,"en",1).isEmpty());
     }
     @Test void mixedAlgebraExtraR72A(){
         var bank=new QuestionBank(new ObjectMapper());
@@ -204,6 +204,18 @@ class ExtraLessonTest {
             assertTrue(bank.checkTransfer("mm",n,lang,transfers.get(n-21)).orElseThrow().correct(),"mm/"+n);
             assertFalse(bank.checkTransfer("mm",n,lang,"wrong answer").orElseThrow().correct());
             if(n==22)assertEquals(4,lesson.options().size());
+        }
+    }
+    @Test void mixedAdvancedExtraR72A3Closure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var transfers=java.util.List.of("39","6","1","20","242","450","2","4","2","28","9","8","0","4","11","16","8");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=24;n<=40;n++){
+            var lesson=bank.extra("mm",n,lang).orElseThrow();
+            assertEquals(3,lesson.steps().size(),"mm/"+n);
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("mm",n,lang,h).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("mm",n,lang,transfers.get(n-24)).orElseThrow().correct(),"mm/"+n);
+            assertFalse(bank.checkTransfer("mm",n,lang,"wrong answer").orElseThrow().correct());
+            assertEquals(bank.question("mm",n,lang).options().size(),lesson.options().size(),"mm/"+n);
         }
     }
     @Test void diagnosticA1ProgressiveHintsAndTransfers(){
