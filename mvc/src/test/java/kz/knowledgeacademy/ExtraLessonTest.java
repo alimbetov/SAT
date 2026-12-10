@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(940,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(940,transfers);
+            assertEquals(950,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(950,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -168,7 +168,7 @@ class ExtraLessonTest {
             // EXTRA transfer uses a noun phrase, unlike the legacy transfer with a clause.
             assertFalse(bank.checkTransfer("ef",33,lang,"Although").orElseThrow().correct());
         }
-        assertTrue(bank.progressiveHint("sm",3,"en",1).isEmpty());
+        assertTrue(bank.progressiveHint("mm",1,"en",1).isEmpty());
     }
     @Test void diagnosticA1ProgressiveHintsAndTransfers(){
         var bank=new QuestionBank(new ObjectMapper());
@@ -356,6 +356,15 @@ class ExtraLessonTest {
             String key=keys.get(n-17);
             assertTrue(bank.checkTransfer("rw",n,lang,key).orElseThrow().correct(),"rw/"+n);
             assertFalse(bank.checkTransfer("rw",n,lang,key.equals("A")?"B":"A").orElseThrow().correct());
+        }
+    }
+    @Test void qualityGazSatMathLinearCore(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.List.of("3","7","1","8","-9","-3","3/2","-13","4","-3/4");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<keys.size();i++){
+            int n=i+1;assertTrue(bank.checkTransfer("sm",n,lang,keys.get(i)).orElseThrow().correct(),"sm/"+n);
+            assertFalse(bank.checkTransfer("sm",n,lang,"wrong answer").orElseThrow().correct());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank());
         }
     }
     @Test void transferUsesSeparateAnswer(){
