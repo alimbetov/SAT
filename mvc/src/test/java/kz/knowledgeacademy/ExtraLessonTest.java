@@ -304,6 +304,18 @@ class ExtraLessonTest {
             }
         }
     }
+    @Test void computerScienceProgressiveHintsR74A2(){
+        var bank=new QuestionBank(new ObjectMapper());
+        int[] positions={21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40};
+        for(String lang:new String[]{"ru","kk","en"})for(int n:positions){
+            var hints=new java.util.HashSet<String>();
+            for(int depth=1;depth<=3;depth++){
+                String hint=bank.progressiveHint("cs",n,lang,depth).orElseThrow();
+                assertFalse(hint.isBlank(),"cs/"+n+"/"+depth+"/"+lang);
+                assertTrue(hints.add(hint),"duplicate hint cs/"+n+"/"+lang);
+            }
+        }
+    }
     @Test void diagnosticA1ProgressiveHintsAndTransfers(){
         var bank=new QuestionBank(new ObjectMapper());
         var keys=java.util.List.of("watches","drink","play","does","does","an","children","those","an","the");

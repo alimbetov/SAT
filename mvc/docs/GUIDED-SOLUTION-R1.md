@@ -90,3 +90,6 @@ Timed closure at 1c80546d reached 44/44. Three original task-specific EXTRA and 
 
 ## Knowledge Academy R7.4A.1 — Computer Science progressive teaching
 Added individual trilingual H1–H3 to CS-001, CS-002, CS-003, CS-004, CS-005, CS-006, CS-007, CS-008, CS-009, CS-010, CS-011, CS-012, CS-013, CS-014, CS-015, CS-016, CS-017, CS-018, CS-019, CS-020. All other original question and EXTRA fields retained. CS individual hints 20/100. JVM existence/nonblank/distinct-depth assertions for every new sequence in three languages. No independent semantic acceptance claimed.
+
+## Knowledge Academy R7.4A.2 — Computer Science progressive teaching
+Added individual trilingual H1–H3 to CS-021, CS-022, CS-023, CS-024, CS-025, CS-026, CS-027, CS-028, CS-029, CS-030, CS-031, CS-032, CS-033, CS-034, CS-035, CS-036, CS-037, CS-038, CS-039, CS-040. All other original question and EXTRA fields retained. CS individual hints 40/100. JVM checks for nonblank and distinct levels in each locale. Independent review and exact-SHA CI pending.
