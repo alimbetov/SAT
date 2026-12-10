@@ -9,3 +9,6 @@ R1–R3 exact SHA c87f89b passed Simulator 48501667763 and MVC 48501667764. Auth
 
 ## R6.1A–D English Foundation closure
 40/40 EXTRA and progressive hints; 40/40 math foundation progressive hints. Existing question IDs and main answer keys unchanged. English A2/B1/B2 adds 29 lessons, 30 hint sequences; R6.1A adds 7 lessons. Global 709/1149. Transfer keys checked by author reference assertions; no independent language review yet. CI successor pending. Some hints state the target rule explicitly; independent leakage review required.
+
+## R6.2A and math pilot
+Added ten diagnostic A1 EXTRA lessons (Present Simple, articles/plurals/demonstratives), ten hint sequences and five pilot linear-equation hint sequences. Global 719/1149; English 52/200, diagnostic 10/100, authored progressive hints 95. Main IDs and keys unchanged. Foundation predecessor CI not yet accepted at creation; successor CI and independent editorial review pending.

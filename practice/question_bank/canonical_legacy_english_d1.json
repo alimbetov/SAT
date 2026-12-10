@@ -26,7 +26,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Simple: с he/she/it глагол принимает -s/-es.",
+          "kk": "Present Simple: he/she/it есімдіктерімен етістік -s/-es жалғауын алады.",
+          "en": "Present simple: he/she/it takes -s/-es."
+        },
+        "hint": {
+          "ru": "Every morning обозначает привычку.",
+          "kk": "Every morning күнделікті әдетті білдіреді.",
+          "en": "Every morning signals a routine."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Every morning обозначает привычку.",
+            "kk": "Every morning күнделікті әдетті білдіреді.",
+            "en": "Every morning signals a routine."
+          },
+          {
+            "ru": "Present Simple: с he/she/it глагол принимает -s/-es.",
+            "kk": "Present Simple: he/she/it есімдіктерімен етістік -s/-es жалғауын алады.",
+            "en": "Present simple: he/she/it takes -s/-es."
+          },
+          {
+            "ru": "Сравни I watch и she watches.",
+            "kk": "I watch және she watches салыстыр.",
+            "en": "Compare I watch and she watches."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Every morning обозначает привычку.",
+            "kk": "Every morning күнделікті әдетті білдіреді.",
+            "en": "Every morning signals a routine."
+          },
+          {
+            "ru": "Present Simple: с he/she/it глагол принимает -s/-es.",
+            "kk": "Present Simple: he/she/it есімдіктерімен етістік -s/-es жалғауын алады.",
+            "en": "Present simple: he/she/it takes -s/-es."
+          },
+          {
+            "ru": "Sara = she; go → goes. Сара каждое утро ездит в школу на автобусе.",
+            "kk": "Sara = she; go → goes. Сара күн сайын таңертең мектепке автобуспен барады.",
+            "en": "Sara = she; go becomes goes for a regular action."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: Every morning Sara goes to school by bus.",
+          "kk": "Толық сөйлемді тексер: Every morning Sara goes to school by bus.",
+          "en": "Check the complete sentence: Every morning Sara goes to school by bus."
+        },
+        "trap": {
+          "ru": "Go не имеет окончания третьего лица.",
+          "kk": "Go үшінші жақ жалғауынсыз.",
+          "en": "Go lacks third-person agreement."
+        },
+        "alternative": {
+          "ru": "Сравни I watch и she watches.",
+          "kk": "I watch және she watches салыстыр.",
+          "en": "Compare I watch and she watches."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Every evening Amir ___ TV. (watch)",
+            "kk": "Бос орынды толтыр: Every evening Amir ___ TV. (watch)",
+            "en": "Complete: Every evening Amir ___ TV. (watch)"
+          },
+          "answer": "watches",
+          "solution": {
+            "ru": "Amir = he; watch → watches.",
+            "kk": "Amir = he; watch → watches.",
+            "en": "Amir is singular; watch takes -es."
+          }
+        },
+        "option_rationales": {
+          "go": {
+            "ru": "Go не имеет окончания третьего лица.",
+            "kk": "Go үшінші жақ жалғауынсыз.",
+            "en": "Go lacks third-person agreement."
+          },
+          "goes": {
+            "ru": "Goes согласуется с Sara.",
+            "kk": "Goes Sara бастауышымен қиысады.",
+            "en": "Goes agrees with Sara."
+          },
+          "going": {
+            "ru": "Going требует вспомогательного be.",
+            "kk": "Going be көмекшісін қажет етеді.",
+            "en": "Going needs auxiliary be."
+          },
+          "is go": {
+            "ru": "Is go не образует правильного сказуемого.",
+            "kk": "Is go дұрыс баяндауыш жасамайды.",
+            "en": "Is go is not a valid verb phrase."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-02-Q2",
@@ -51,7 +149,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В Present Simple с I/you/we/they употребляется основная форма глагола.",
+          "kk": "Present Simple-де I/you/we/they негізгі етістік формасымен қолданылады.",
+          "en": "With I/you/we/they, present simple uses the base form."
+        },
+        "hint": {
+          "ru": "My parents — два человека, не один.",
+          "kk": "My parents бір емес, бірнеше адамды білдіреді.",
+          "en": "My parents is a plural subject."
+        },
+        "progressive_hints": [
+          {
+            "ru": "My parents — два человека, не один.",
+            "kk": "My parents бір емес, бірнеше адамды білдіреді.",
+            "en": "My parents is a plural subject."
+          },
+          {
+            "ru": "В Present Simple с I/you/we/they употребляется основная форма глагола.",
+            "kk": "Present Simple-де I/you/we/they негізгі етістік формасымен қолданылады.",
+            "en": "With I/you/we/they, present simple uses the base form."
+          },
+          {
+            "ru": "Сравни My sister reads и My sisters read.",
+            "kk": "My sister reads және My sisters read салыстыр.",
+            "en": "Compare My sister reads and My sisters read."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "My parents — два человека, не один.",
+            "kk": "My parents бір емес, бірнеше адамды білдіреді.",
+            "en": "My parents is a plural subject."
+          },
+          {
+            "ru": "В Present Simple с I/you/we/they употребляется основная форма глагола.",
+            "kk": "Present Simple-де I/you/we/they негізгі етістік формасымен қолданылады.",
+            "en": "With I/you/we/they, present simple uses the base form."
+          },
+          {
+            "ru": "Parents = they, поэтому drink без -s. Мои родители пьют кофе по утрам.",
+            "kk": "Parents = they, сондықтан drink -s жалғауынсыз. Ата-анам таңертең кофе ішеді.",
+            "en": "Parents = they, so use drink without -s."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: My parents drink coffee in the morning.",
+          "kk": "Толық сөйлемді тексер: My parents drink coffee in the morning.",
+          "en": "Check the complete sentence: My parents drink coffee in the morning."
+        },
+        "trap": {
+          "ru": "Drinks требует he/she/it.",
+          "kk": "Drinks he/she/it формасын қажет етеді.",
+          "en": "Drinks requires a third-person singular subject."
+        },
+        "alternative": {
+          "ru": "Сравни My sister reads и My sisters read.",
+          "kk": "My sister reads және My sisters read салыстыр.",
+          "en": "Compare My sister reads and My sisters read."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: My cousins ___ tea after dinner. (drink)",
+            "kk": "Бос орынды толтыр: My cousins ___ tea after dinner. (drink)",
+            "en": "Complete: My cousins ___ tea after dinner. (drink)"
+          },
+          "answer": "drink",
+          "solution": {
+            "ru": "Cousins = they; нужна основная форма.",
+            "kk": "Cousins = they; негізгі форма қажет.",
+            "en": "Cousins is plural; use the base form."
+          }
+        },
+        "option_rationales": {
+          "drinks": {
+            "ru": "Drinks требует he/she/it.",
+            "kk": "Drinks he/she/it формасын қажет етеді.",
+            "en": "Drinks requires a third-person singular subject."
+          },
+          "is drink": {
+            "ru": "Is drink неверная конструкция и согласование.",
+            "kk": "Is drink құрылымы мен қиысуы қате.",
+            "en": "Is drink has invalid structure and agreement."
+          },
+          "drink": {
+            "ru": "Drink — основная форма для plural subject.",
+            "kk": "Drink көпше бастауышқа сай негізгі форма.",
+            "en": "Drink is the base form for a plural subject."
+          },
+          "drinking": {
+            "ru": "Drinking без be не образует сказуемое.",
+            "kk": "Drinking be-сіз баяндауыш болмайды.",
+            "en": "Drinking lacks an auxiliary."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-02-Q3",
@@ -76,7 +272,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После do/does смысловой глагол остаётся в основной форме.",
+          "kk": "Do/does-тен кейін мағыналы етістік негізгі формада қалады.",
+          "en": "After do/does, the lexical verb stays in base form."
+        },
+        "hint": {
+          "ru": "Does уже стоит в начале вопроса.",
+          "kk": "Does сұрақтың басында тұр.",
+          "en": "Does is already supplied at the start of the question."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Does уже стоит в начале вопроса.",
+            "kk": "Does сұрақтың басында тұр.",
+            "en": "Does is already supplied at the start of the question."
+          },
+          {
+            "ru": "После do/does смысловой глагол остаётся в основной форме.",
+            "kk": "Do/does-тен кейін мағыналы етістік негізгі формада қалады.",
+            "en": "After do/does, the lexical verb stays in base form."
+          },
+          {
+            "ru": "Сравни She likes music и Does she like music?",
+            "kk": "She likes music және Does she like music? салыстыр.",
+            "en": "Compare She likes music and Does she like music?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Does уже стоит в начале вопроса.",
+            "kk": "Does сұрақтың басында тұр.",
+            "en": "Does is already supplied at the start of the question."
+          },
+          {
+            "ru": "После do/does смысловой глагол остаётся в основной форме.",
+            "kk": "Do/does-тен кейін мағыналы етістік негізгі формада қалады.",
+            "en": "After do/does, the lexical verb stays in base form."
+          },
+          {
+            "ru": "Does несёт согласование с he, поэтому speak без -s. Он говорит дома по-английски?",
+            "kk": "Does he-мен қиысады, сондықтан speak -s жалғауынсыз. Ол үйде ағылшынша сөйлей ме?",
+            "en": "Does carries agreement; speak remains in base form."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: Does he speak English at home?",
+          "kk": "Толық сөйлемді тексер: Does he speak English at home?",
+          "en": "Check the complete sentence: Does he speak English at home?"
+        },
+        "trap": {
+          "ru": "Speaks повторно маркирует третье лицо.",
+          "kk": "Speaks үшінші жақты қайта белгілейді.",
+          "en": "Speaks duplicates the agreement marking."
+        },
+        "alternative": {
+          "ru": "Сравни She likes music и Does she like music?",
+          "kk": "She likes music және Does she like music? салыстыр.",
+          "en": "Compare She likes music and Does she like music?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Does your sister ___ chess? (play)",
+            "kk": "Бос орынды толтыр: Does your sister ___ chess? (play)",
+            "en": "Complete: Does your sister ___ chess? (play)"
+          },
+          "answer": "play",
+          "solution": {
+            "ru": "Does уже согласован; play остаётся V1.",
+            "kk": "Does қиысып тұр; play V1 болып қалады.",
+            "en": "Does carries agreement; play remains V1."
+          }
+        },
+        "option_rationales": {
+          "speak": {
+            "ru": "Speak — правильная основная форма.",
+            "kk": "Speak дұрыс негізгі форма.",
+            "en": "Speak is the correct base form."
+          },
+          "speaks": {
+            "ru": "Speaks повторно маркирует третье лицо.",
+            "kk": "Speaks үшінші жақты қайта белгілейді.",
+            "en": "Speaks duplicates the agreement marking."
+          },
+          "speaking": {
+            "ru": "Speaking не основная форма.",
+            "kk": "Speaking негізгі форма емес.",
+            "en": "Speaking is not the base form."
+          },
+          "spoke": {
+            "ru": "Spoke — прошедшая форма.",
+            "kk": "Spoke өткен шақ формасы.",
+            "en": "Spoke is past tense."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-02-Q4",
@@ -101,7 +395,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Simple negative: do/does + not + V1.",
+          "kk": "Present Simple болымсыздығы: do/does + not + V1.",
+          "en": "Present simple negative: do/does + not + base verb."
+        },
+        "hint": {
+          "ru": "My brother = he; not указывает на отрицание.",
+          "kk": "My brother = he; not болымсыздықты көрсетеді.",
+          "en": "My brother = he; not signals negation."
+        },
+        "progressive_hints": [
+          {
+            "ru": "My brother = he; not указывает на отрицание.",
+            "kk": "My brother = he; not болымсыздықты көрсетеді.",
+            "en": "My brother = he; not signals negation."
+          },
+          {
+            "ru": "Present Simple negative: do/does + not + V1.",
+            "kk": "Present Simple болымсыздығы: do/does + not + V1.",
+            "en": "Present simple negative: do/does + not + base verb."
+          },
+          {
+            "ru": "Сравни They do not eat и He does not eat.",
+            "kk": "They do not eat және He does not eat салыстыр.",
+            "en": "Compare They do not eat and He does not eat."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "My brother = he; not указывает на отрицание.",
+            "kk": "My brother = he; not болымсыздықты көрсетеді.",
+            "en": "My brother = he; not signals negation."
+          },
+          {
+            "ru": "Present Simple negative: do/does + not + V1.",
+            "kk": "Present Simple болымсыздығы: do/does + not + V1.",
+            "en": "Present simple negative: do/does + not + base verb."
+          },
+          {
+            "ru": "Brother — единственное число, поэтому does not like. Мой брат не любит острую пищу.",
+            "kk": "Brother жекеше түрде, сондықтан does not like. Ағам ащы тағамды ұнатпайды.",
+            "en": "Singular brother requires does not like."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: My brother does not like spicy food.",
+          "kk": "Толық сөйлемді тексер: My brother does not like spicy food.",
+          "en": "Check the complete sentence: My brother does not like spicy food."
+        },
+        "trap": {
+          "ru": "Do не согласуется с brother.",
+          "kk": "Do brother сөзімен қиыспайды.",
+          "en": "Do disagrees with brother."
+        },
+        "alternative": {
+          "ru": "Сравни They do not eat и He does not eat.",
+          "kk": "They do not eat және He does not eat салыстыр.",
+          "en": "Compare They do not eat and He does not eat."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Mira ___ not work on Sundays. (do/does)",
+            "kk": "Бос орынды толтыр: Mira ___ not work on Sundays. (do/does)",
+            "en": "Complete: Mira ___ not work on Sundays. (do/does)"
+          },
+          "answer": "does",
+          "solution": {
+            "ru": "Mira = she; does not + work.",
+            "kk": "Mira = she; does not + work.",
+            "en": "Mira is third-person singular; does not + work."
+          }
+        },
+        "option_rationales": {
+          "do": {
+            "ru": "Do не согласуется с brother.",
+            "kk": "Do brother сөзімен қиыспайды.",
+            "en": "Do disagrees with brother."
+          },
+          "is": {
+            "ru": "Is не используется для отрицания base verb like.",
+            "kk": "Is like негізгі етістігінің болымсыздығын жасамайды.",
+            "en": "Is cannot negate base verb like here."
+          },
+          "does": {
+            "ru": "Does образует нужное отрицание.",
+            "kk": "Does қажетті болымсыздықты жасайды.",
+            "en": "Does forms the required negative."
+          },
+          "has": {
+            "ru": "Has потребовал бы другой конструкции с причастием.",
+            "kk": "Has есімшесі бар басқа құрылымды қажет етеді.",
+            "en": "Has would require a participle construction."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-02-Q5",
@@ -126,7 +518,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Wh-question: wh-word + do/does + subject + V1.",
+          "kk": "Wh-сұрақ: wh-word + do/does + subject + V1.",
+          "en": "Wh-question: wh-word + do/does + subject + base verb."
+        },
+        "hint": {
+          "ru": "Вопрос должен спрашивать о месте работы, поэтому начинается с Where.",
+          "kk": "Сұрақ жұмыс орнын сұрайды, сондықтан Where-ден басталады.",
+          "en": "The question asks about location, so begin with Where."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Вопрос должен спрашивать о месте работы, поэтому начинается с Where.",
+            "kk": "Сұрақ жұмыс орнын сұрайды, сондықтан Where-ден басталады.",
+            "en": "The question asks about location, so begin with Where."
+          },
+          {
+            "ru": "Wh-question: wh-word + do/does + subject + V1.",
+            "kk": "Wh-сұрақ: wh-word + do/does + subject + V1.",
+            "en": "Wh-question: wh-word + do/does + subject + base verb."
+          },
+          {
+            "ru": "Сравни Where do they study? и Where does she study?",
+            "kk": "Where do they study? және Where does she study? салыстыр.",
+            "en": "Compare Where do they study? and Where does she study?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Вопрос должен спрашивать о месте работы, поэтому начинается с Where.",
+            "kk": "Сұрақ жұмыс орнын сұрайды, сондықтан Where-ден басталады.",
+            "en": "The question asks about location, so begin with Where."
+          },
+          {
+            "ru": "Wh-question: wh-word + do/does + subject + V1.",
+            "kk": "Wh-сұрақ: wh-word + do/does + subject + V1.",
+            "en": "Wh-question: wh-word + do/does + subject + base verb."
+          },
+          {
+            "ru": "Laura = she; does ставится перед Laura, work без -s. Где работает Лора?",
+            "kk": "Laura = she; does Laura алдында, work -s жалғауынсыз. Лаура қайда жұмыс істейді?",
+            "en": "Laura is singular; use does before the subject and base work."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: Where does Laura work?",
+          "kk": "Толық сөйлемді тексер: Where does Laura work?",
+          "en": "Check the complete sentence: Where does Laura work?"
+        },
+        "trap": {
+          "ru": "Where Laura works? не имеет нужной инверсии с do-support.",
+          "kk": "Where Laura works? do көмекшісі бар қажетті инверсиясыз.",
+          "en": "Where Laura works? lacks question do-support."
+        },
+        "alternative": {
+          "ru": "Сравни Where do they study? и Where does she study?",
+          "kk": "Where do they study? және Where does she study? салыстыр.",
+          "en": "Compare Where do they study? and Where does she study?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Complete: Where ___ Aida study? (do/does)",
+            "kk": "Бос орынды толтыр: Complete: Where ___ Aida study? (do/does)",
+            "en": "Complete: Complete: Where ___ Aida study? (do/does)"
+          },
+          "answer": "does",
+          "solution": {
+            "ru": "Aida = she; does + study.",
+            "kk": "Aida = she; does + study.",
+            "en": "Aida is singular; does + study."
+          }
+        },
+        "option_rationales": {
+          "Where Laura works?": {
+            "ru": "Where Laura works? не имеет нужной инверсии с do-support.",
+            "kk": "Where Laura works? do көмекшісі бар қажетті инверсиясыз.",
+            "en": "Where Laura works? lacks question do-support."
+          },
+          "Where does Laura work?": {
+            "ru": "Where does Laura work? соответствует правилу.",
+            "kk": "Where does Laura work? ережеге сай.",
+            "en": "Where does Laura work? follows the pattern."
+          },
+          "Where do Laura work?": {
+            "ru": "Do не согласуется с Laura.",
+            "kk": "Do Laura сөзімен қиыспайды.",
+            "en": "Do disagrees with Laura."
+          },
+          "Where is Laura work?": {
+            "ru": "Is Laura work? не образует правильной конструкции.",
+            "kk": "Is Laura work? дұрыс құрылым емес.",
+            "en": "Is Laura work? is not a valid construction."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-03-Q1",
@@ -151,7 +641,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "A/an выбирается по первому звуку; перед гласным звуком используется an.",
+          "kk": "A/an алғашқы дыбысқа қарай таңдалады; дауысты дыбыс алдында an қолданылады.",
+          "en": "Choose a/an by initial sound; use an before a vowel sound."
+        },
+        "hint": {
+          "ru": "Apple обозначает один исчисляемый предмет.",
+          "kk": "Apple бір саналатын затты білдіреді.",
+          "en": "Apple is a singular countable noun."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Apple обозначает один исчисляемый предмет.",
+            "kk": "Apple бір саналатын затты білдіреді.",
+            "en": "Apple is a singular countable noun."
+          },
+          {
+            "ru": "A/an выбирается по первому звуку; перед гласным звуком используется an.",
+            "kk": "A/an алғашқы дыбысқа қарай таңдалады; дауысты дыбыс алдында an қолданылады.",
+            "en": "Choose a/an by initial sound; use an before a vowel sound."
+          },
+          {
+            "ru": "Сравни a pear и an orange.",
+            "kk": "A pear және an orange салыстыр.",
+            "en": "Compare a pear and an orange."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Apple обозначает один исчисляемый предмет.",
+            "kk": "Apple бір саналатын затты білдіреді.",
+            "en": "Apple is a singular countable noun."
+          },
+          {
+            "ru": "A/an выбирается по первому звуку; перед гласным звуком используется an.",
+            "kk": "A/an алғашқы дыбысқа қарай таңдалады; дауысты дыбыс алдында an қолданылады.",
+            "en": "Choose a/an by initial sound; use an before a vowel sound."
+          },
+          {
+            "ru": "Apple начинается с /æ/. I ate an apple — я съел яблоко после обеда.",
+            "kk": "Apple /æ/ дыбысынан басталады. I ate an apple — түскі астан кейін алма жедім.",
+            "en": "Apple begins with /æ/; an apple introduces one nonspecific fruit."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: I ate an apple after lunch.",
+          "kk": "Толық сөйлемді тексер: I ate an apple after lunch.",
+          "en": "Check the complete sentence: I ate an apple after lunch."
+        },
+        "trap": {
+          "ru": "A перед /æ/ неверно.",
+          "kk": "A /æ/ алдында қате.",
+          "en": "A is incorrect before /æ/."
+        },
+        "alternative": {
+          "ru": "Сравни a pear и an orange.",
+          "kk": "A pear және an orange салыстыр.",
+          "en": "Compare a pear and an orange."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: She bought ___ orange. (a/an)",
+            "kk": "Бос орынды толтыр: She bought ___ orange. (a/an)",
+            "en": "Complete: She bought ___ orange. (a/an)"
+          },
+          "answer": "an",
+          "solution": {
+            "ru": "Orange начинается с гласного звука.",
+            "kk": "Orange дауысты дыбыстан басталады.",
+            "en": "Orange begins with a vowel sound."
+          }
+        },
+        "option_rationales": {
+          "a": {
+            "ru": "A перед /æ/ неверно.",
+            "kk": "A /æ/ алдында қате.",
+            "en": "A is incorrect before /æ/."
+          },
+          "an": {
+            "ru": "An соответствует гласному звуку.",
+            "kk": "An дауысты дыбысқа сай.",
+            "en": "An matches the vowel sound."
+          },
+          "the one": {
+            "ru": "The one не вводит один неопределённый предмет в данном контексте.",
+            "kk": "The one бұл мәнмәтінде белгісіз бір затты енгізбейді.",
+            "en": "The one does not fit the intended indefinite reference."
+          },
+          "any": {
+            "ru": "Any не естественно в этом утвердительном предложении об одном съеденном яблоке.",
+            "kk": "Any бір желінген алма туралы хабарлы сөйлемде табиғи емес.",
+            "en": "Any is unnatural in this affirmative statement about one eaten apple."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-03-Q2",
@@ -176,7 +764,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Некоторые существительные образуют множественное число нерегулярно: child → children.",
+          "kk": "Кейбір зат есімдердің көпше түрі бұрыс жасалады: child → children.",
+          "en": "Some nouns have irregular plurals, e.g. child → children."
+        },
+        "hint": {
+          "ru": "Two обозначает множественное число.",
+          "kk": "Two көпше санды білдіреді.",
+          "en": "Two requires plural number."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Two обозначает множественное число.",
+            "kk": "Two көпше санды білдіреді.",
+            "en": "Two requires plural number."
+          },
+          {
+            "ru": "Некоторые существительные образуют множественное число нерегулярно: child → children.",
+            "kk": "Кейбір зат есімдердің көпше түрі бұрыс жасалады: child → children.",
+            "en": "Some nouns have irregular plurals, e.g. child → children."
+          },
+          {
+            "ru": "Сравни one person → two people; вспомни особую форму child.",
+            "kk": "One person → two people салыстыр; child сөзінің ерекше формасын еске түсір.",
+            "en": "Compare one person → two people; recall the irregular pattern of child."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Two обозначает множественное число.",
+            "kk": "Two көпше санды білдіреді.",
+            "en": "Two requires plural number."
+          },
+          {
+            "ru": "Некоторые существительные образуют множественное число нерегулярно: child → children.",
+            "kk": "Кейбір зат есімдердің көпше түрі бұрыс жасалады: child → children.",
+            "en": "Some nouns have irregular plurals, e.g. child → children."
+          },
+          {
+            "ru": "Child → children; две формы различаются не только окончанием -s. Двое детей внутри.",
+            "kk": "Child → children; көпше түрі тек -s жалғауымен жасалмайды. Екі бала іште.",
+            "en": "Child has irregular plural children; two children are inside."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: One child is outside. Two children are inside.",
+          "kk": "Толық сөйлемді тексер: One child is outside. Two children are inside.",
+          "en": "Check the complete sentence: One child is outside. Two children are inside."
+        },
+        "trap": {
+          "ru": "Childs — неверное регулярное окончание.",
+          "kk": "Childs қате қалыпты жалғау.",
+          "en": "Childs incorrectly applies regular plural -s."
+        },
+        "alternative": {
+          "ru": "Сравни one person → two people; вспомни особую форму child.",
+          "kk": "One person → two people салыстыр; child сөзінің ерекше формасын еске түсір.",
+          "en": "Compare one person → two people; recall the irregular pattern of child."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Three ___ are playing. (child, plural)",
+            "kk": "Бос орынды толтыр: Three ___ are playing. (child, plural)",
+            "en": "Complete: Three ___ are playing. (child, plural)"
+          },
+          "answer": "children",
+          "solution": {
+            "ru": "Child имеет нерегулярное множественное число children.",
+            "kk": "Child сөзінің бұрыс көпше түрі children.",
+            "en": "Child has the irregular plural children."
+          }
+        },
+        "option_rationales": {
+          "childs": {
+            "ru": "Childs — неверное регулярное окончание.",
+            "kk": "Childs қате қалыпты жалғау.",
+            "en": "Childs incorrectly applies regular plural -s."
+          },
+          "childes": {
+            "ru": "Childes не является нормативной формой.",
+            "kk": "Childes қалыпты форма емес.",
+            "en": "Childes is not a standard plural."
+          },
+          "children": {
+            "ru": "Children — нормативное множественное число.",
+            "kk": "Children дұрыс көпше түр.",
+            "en": "Children is the standard plural."
+          },
+          "childrens": {
+            "ru": "Childrens добавляет лишнее -s к уже множественной форме.",
+            "kk": "Childrens көпше формаға артық -s қосады.",
+            "en": "Childrens adds redundant -s."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-03-Q3",
@@ -201,7 +887,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "This/these — близко, that/those — далеко; this/that singular, these/those plural.",
+          "kk": "This/these жақын, that/those алыс; this/that жекеше, these/those көпше.",
+          "en": "This/these are near, that/those far; this/that singular, these/those plural."
+        },
+        "hint": {
+          "ru": "Over there означает вон там, books — множественное число.",
+          "kk": "Over there ана жерде дегенді білдіреді, books көпше түрде.",
+          "en": "Over there marks distance and books is plural."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Over there означает вон там, books — множественное число.",
+            "kk": "Over there ана жерде дегенді білдіреді, books көпше түрде.",
+            "en": "Over there marks distance and books is plural."
+          },
+          {
+            "ru": "This/these — близко, that/those — далеко; this/that singular, these/those plural.",
+            "kk": "This/these жақын, that/those алыс; this/that жекеше, these/those көпше.",
+            "en": "This/these are near, that/those far; this/that singular, these/those plural."
+          },
+          {
+            "ru": "Сравни this pen, these pens, that pen, ... pens over there.",
+            "kk": "This pen, these pens, that pen, ... pens over there салыстыр.",
+            "en": "Compare this pen, these pens, that pen, ... pens over there."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Over there означает вон там, books — множественное число.",
+            "kk": "Over there ана жерде дегенді білдіреді, books көпше түрде.",
+            "en": "Over there marks distance and books is plural."
+          },
+          {
+            "ru": "This/these — близко, that/those — далеко; this/that singular, these/those plural.",
+            "kk": "This/these жақын, that/those алыс; this/that жекеше, these/those көпше.",
+            "en": "This/these are near, that/those far; this/that singular, these/those plural."
+          },
+          {
+            "ru": "Those books — те книги вон там, не эти здесь.",
+            "kk": "Those books — ана жердегі кітаптар, мұндағы емес.",
+            "en": "Those identifies distant plural books."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: Those books over there are mine, not these books here.",
+          "kk": "Толық сөйлемді тексер: Those books over there are mine, not these books here.",
+          "en": "Check the complete sentence: Those books over there are mine, not these books here."
+        },
+        "trap": {
+          "ru": "This — близкий предмет в единственном числе.",
+          "kk": "This жақын жекеше зат.",
+          "en": "This is near singular."
+        },
+        "alternative": {
+          "ru": "Сравни this pen, these pens, that pen, ... pens over there.",
+          "kk": "This pen, these pens, that pen, ... pens over there салыстыр.",
+          "en": "Compare this pen, these pens, that pen, ... pens over there."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ trees over there are tall. (this/that/these/those)",
+            "kk": "Бос орынды толтыр: ___ trees over there are tall. (this/that/these/those)",
+            "en": "Complete: ___ trees over there are tall. (this/that/these/those)"
+          },
+          "answer": "those",
+          "solution": {
+            "ru": "Trees — plural, over there — far; those.",
+            "kk": "Trees көпше, over there алыс; those.",
+            "en": "Plural and distant requires those."
+          }
+        },
+        "option_rationales": {
+          "This": {
+            "ru": "This — близкий предмет в единственном числе.",
+            "kk": "This жақын жекеше зат.",
+            "en": "This is near singular."
+          },
+          "That": {
+            "ru": "That — дальний предмет в единственном числе.",
+            "kk": "That алыс жекеше зат.",
+            "en": "That is far singular."
+          },
+          "Those": {
+            "ru": "Those — дальние предметы во множественном числе.",
+            "kk": "Those алыс көпше заттар.",
+            "en": "Those is far plural."
+          },
+          "A": {
+            "ru": "A не употребляется с books во множественном числе.",
+            "kk": "A books көпше түрімен қолданылмайды.",
+            "en": "A cannot modify plural books."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-03-Q4",
@@ -226,7 +1010,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При указании профессии обычно используется a/an; выбор по первому звуку.",
+          "kk": "Мамандықты атағанда әдетте a/an қолданылады; таңдау алғашқы дыбысқа байланысты.",
+          "en": "Professions normally take a/an; choose by initial sound."
+        },
+        "hint": {
+          "ru": "Engineer — профессия одного человека.",
+          "kk": "Engineer бір адамның мамандығы.",
+          "en": "Engineer is a singular profession noun."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Engineer — профессия одного человека.",
+            "kk": "Engineer бір адамның мамандығы.",
+            "en": "Engineer is a singular profession noun."
+          },
+          {
+            "ru": "При указании профессии обычно используется a/an; выбор по первому звуку.",
+            "kk": "Мамандықты атағанда әдетте a/an қолданылады; таңдау алғашқы дыбысқа байланысты.",
+            "en": "Professions normally take a/an; choose by initial sound."
+          },
+          {
+            "ru": "Сравни a doctor и an artist.",
+            "kk": "A doctor және an artist салыстыр.",
+            "en": "Compare a doctor and an artist."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Engineer — профессия одного человека.",
+            "kk": "Engineer бір адамның мамандығы.",
+            "en": "Engineer is a singular profession noun."
+          },
+          {
+            "ru": "При указании профессии обычно используется a/an; выбор по первому звуку.",
+            "kk": "Мамандықты атағанда әдетте a/an қолданылады; таңдау алғашқы дыбысқа байланысты.",
+            "en": "Professions normally take a/an; choose by initial sound."
+          },
+          {
+            "ru": "Engineer начинается с гласного звука /e/ или /ɛ/: she is an engineer. Она инженер.",
+            "kk": "Engineer /e/ не /ɛ/ дауысты дыбысынан басталады: she is an engineer. Ол инженер.",
+            "en": "Engineer starts with a vowel sound, so use an engineer."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: She is an engineer.",
+          "kk": "Толық сөйлемді тексер: She is an engineer.",
+          "en": "Check the complete sentence: She is an engineer."
+        },
+        "trap": {
+          "ru": "A не подходит перед гласным звуком.",
+          "kk": "A дауысты дыбыс алдында жарамайды.",
+          "en": "A does not fit before a vowel sound."
+        },
+        "alternative": {
+          "ru": "Сравни a doctor и an artist.",
+          "kk": "A doctor және an artist салыстыр.",
+          "en": "Compare a doctor and an artist."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: He is ___ architect. (a/an)",
+            "kk": "Бос орынды толтыр: He is ___ architect. (a/an)",
+            "en": "Complete: He is ___ architect. (a/an)"
+          },
+          "answer": "an",
+          "solution": {
+            "ru": "Architect начинается с гласного звука.",
+            "kk": "Architect дауысты дыбыстан басталады.",
+            "en": "Architect begins with a vowel sound."
+          }
+        },
+        "option_rationales": {
+          "a": {
+            "ru": "A не подходит перед гласным звуком.",
+            "kk": "A дауысты дыбыс алдында жарамайды.",
+            "en": "A does not fit before a vowel sound."
+          },
+          "an": {
+            "ru": "An соответствует единственному числу и звуку.",
+            "kk": "An жекеше түр мен дыбысқа сәйкес.",
+            "en": "An matches singular countability and sound."
+          },
+          "the one": {
+            "ru": "The one не подходит для обычного указания профессии.",
+            "kk": "The one мамандықты жай атауға жарамайды.",
+            "en": "The one does not fit a normal profession statement."
+          },
+          "some": {
+            "ru": "Some не является обычным артиклем профессии в данном контексте.",
+            "kk": "Some бұл мәнмәтінде мамандықтың қалыпты артиклі емес.",
+            "en": "Some is not the normal determiner for the profession here."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-03-Q5",
@@ -251,7 +1133,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A1",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "The употребляется для определённого или уникального объекта в данном контексте.",
+          "kk": "The мәнмәтінде белгілі не бірегей нысанмен қолданылады.",
+          "en": "The identifies a definite or contextually unique referent."
+        },
+        "hint": {
+          "ru": "Sun здесь обозначает конкретное небесное тело, известное всем.",
+          "kk": "Sun мұнда бәріне белгілі нақты аспан денесін білдіреді.",
+          "en": "Sun refers to a specific, familiar celestial body."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Sun здесь обозначает конкретное небесное тело, известное всем.",
+            "kk": "Sun мұнда бәріне белгілі нақты аспан денесін білдіреді.",
+            "en": "Sun refers to a specific, familiar celestial body."
+          },
+          {
+            "ru": "The употребляется для определённого или уникального объекта в данном контексте.",
+            "kk": "The мәнмәтінде белгілі не бірегей нысанмен қолданылады.",
+            "en": "The identifies a definite or contextually unique referent."
+          },
+          {
+            "ru": "Сравни a star (любая звезда) и the Moon (Луна Земли).",
+            "kk": "A star (кез келген жұлдыз) және the Moon (Жердің Айы) салыстыр.",
+            "en": "Compare a star (any star) with the Moon (Earth's Moon)."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Sun здесь обозначает конкретное небесное тело, известное всем.",
+            "kk": "Sun мұнда бәріне белгілі нақты аспан денесін білдіреді.",
+            "en": "Sun refers to a specific, familiar celestial body."
+          },
+          {
+            "ru": "The употребляется для определённого или уникального объекта в данном контексте.",
+            "kk": "The мәнмәтінде белгілі не бірегей нысанмен қолданылады.",
+            "en": "The identifies a definite or contextually unique referent."
+          },
+          {
+            "ru": "The sun rises in the east: солнце встаёт на востоке. Речь о нашем Солнце, а не произвольной звезде.",
+            "kk": "The sun rises in the east: күн шығыстан шығады. Сөз кез келген жұлдыз емес, біздің Күн туралы.",
+            "en": "The sun is the known Sun of Earth, not an arbitrary star."
+          }
+        ],
+        "check": {
+          "ru": "Проверь полное предложение: The sun rises in the east.",
+          "kk": "Толық сөйлемді тексер: The sun rises in the east.",
+          "en": "Check the complete sentence: The sun rises in the east."
+        },
+        "trap": {
+          "ru": "A означало бы неопределённое солнце, например в другой системе.",
+          "kk": "A белгісіз бір күнді, мысалы басқа жүйедегіні білдірер еді.",
+          "en": "A would introduce an unspecified sun."
+        },
+        "alternative": {
+          "ru": "Сравни a star (любая звезда) и the Moon (Луна Земли).",
+          "kk": "A star (кез келген жұлдыз) және the Moon (Жердің Айы) салыстыр.",
+          "en": "Compare a star (any star) with the Moon (Earth's Moon)."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ Moon orbits Earth. (a/an/the)",
+            "kk": "Бос орынды толтыр: ___ Moon orbits Earth. (a/an/the)",
+            "en": "Complete: ___ Moon orbits Earth. (a/an/the)"
+          },
+          "answer": "the",
+          "solution": {
+            "ru": "Moon здесь конкретный спутник Земли, поэтому the.",
+            "kk": "Moon мұнда Жердің нақты серігі, сондықтан the.",
+            "en": "The Moon is Earth's specific natural satellite."
+          }
+        },
+        "option_rationales": {
+          "A": {
+            "ru": "A означало бы неопределённое солнце, например в другой системе.",
+            "kk": "A белгісіз бір күнді, мысалы басқа жүйедегіні білдірер еді.",
+            "en": "A would introduce an unspecified sun."
+          },
+          "An": {
+            "ru": "An ещё и не подходит перед /s/.",
+            "kk": "An /s/ алдында да жарамайды.",
+            "en": "An also fails before /s/."
+          },
+          "The": {
+            "ru": "The выражает определённость объекта.",
+            "kk": "The нысанның белгілілігін білдіреді.",
+            "en": "The identifies the definite referent."
+          },
+          "Some": {
+            "ru": "Some не подходит для уникального Солнца здесь.",
+            "kk": "Some мұндағы бірегей Күнге жарамайды.",
+            "en": "Some does not identify Earth's Sun."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A1-04-Q1",
