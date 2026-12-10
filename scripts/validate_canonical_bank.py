@@ -75,6 +75,16 @@ def main():
                     require(len(cols) >= 2 and all(localized(c) for c in cols), f"{tag}: trace columns")
                     require(len(rows) >= 2 and all(len(row) == len(cols) and all(nonempty(c) for c in row) for row in rows), f"{tag}: trace rows")
                     metrics["trace"] += 1
+                graph = p.get("graph")
+                if graph is not None:
+                    require(localized(graph.get("title")), f"{tag}: graph title")
+                    bounds = [graph[k] for k in ("xMin", "xMax", "yMin", "yMax", "initialX")]
+                    require(all(isinstance(v, (int, float)) and -100 <= v <= 100 for v in bounds), f"{tag}: graph bounds")
+                    require(0 < graph["xMax"] - graph["xMin"] <= 100 and 0 < graph["yMax"] - graph["yMin"] <= 100, f"{tag}: graph range")
+                    require(graph["xMin"] <= graph["initialX"] <= graph["xMax"], f"{tag}: graph cursor")
+                    curves = graph["curves"]
+                    require(1 <= len(curves) <= 3 and all(nonempty(c["label"]) and len(c["coefficients"]) == 3 and all(isinstance(v, (int, float)) and -100 <= v <= 100 for v in c["coefficients"]) for c in curves), f"{tag}: graph curves")
+                    metrics["graph"] += 1
                 metrics["extra"] += 1
         if bank_id == "cs":
             grades = Counter(q.get("grade") for q in qs)
@@ -83,10 +93,11 @@ def main():
         if bank_id == "pi":
             require(all(localized(q["explanation"]) for q in qs), "pilot localization regression")
         print(f"{bank_id}: {len(qs)} candidate items")
-    require(len(ids) >= 1097, "inventory regression")
-    require(metrics["trilingual"] >= 353, "trilingual coverage regression")
-    require(metrics["extra"] >= 43, "EXTRA coverage regression")
-    require(metrics["trace"] >= 2, "trace coverage regression")
+    require(len(ids) >= 1101, "inventory regression")
+    require(metrics["trilingual"] >= 417, "trilingual coverage regression")
+    require(metrics["extra"] >= 48, "EXTRA coverage regression")
+    require(metrics["trace"] >= 3, "trace coverage regression")
+    require(metrics["graph"] >= 1, "graph coverage regression")
     print(f"PASS: {len(ids)} unique IDs; language fields and EXTRA: {dict(metrics)}")
     print("NOT COVERED: independent correctness, translation quality, semantic duplicates, mastery or official SAT score.")
 
