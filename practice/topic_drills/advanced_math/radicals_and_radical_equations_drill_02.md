@@ -1,7 +1,7 @@
 # Radicals & Radical Equations — Practice V2 · Drill 02
 
 ## A. Method Selection
-1. **Medium · MC.** Best first move in `√(2x+5)=x-1`? A) isolate radical B) factor denominator C) take log D) find slope
+1. **Medium · MC.** Best first move in `√(2x+5)=x-1`? A) require x ≥ 1 B) factor denominator C) take log D) find slope
 2. **Medium · SPR.** Solve `√(3x+1)=4`.
 
 ## B. Hard Variations
@@ -21,7 +21,7 @@
 10. **750–800 · SPR.** Solve `√(x+1)=5-x`.
 
 <details><summary><strong>Practice V2 answer key</strong></summary>
-1. **A** — isolate, square, solve, check.
+1. **A** — the radical is already isolated; require x ≥ 1, then square, solve, and check.
 2. **5** — `3x+1=16`.
 3. **3** — candidates 3,-2; -2 fails original sign.
 4. **8** — fourth root then cube.

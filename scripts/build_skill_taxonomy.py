@@ -496,6 +496,7 @@ SPLIT_CANDIDATES.update({
 # R2C author micro-skill pilot: explicit task objective + worked key check.
 # Evidence is bound to stem, given and key, and is not independent acceptance.
 MICROSKILL_PILOT = {
+  "PV2-DR-ADV-radicals_and_radical_equations-2-01": ["radical_equation_nonnegative_rhs","Principal square root is nonnegative; x−1≥0 gives x≥1 before squaring.","Best first move in √(2x+5)=x-1?","[\"\",[\"require x ≥ 1\",\"factor denominator\",\"take log\",\"find slope\"]]","require x ≥ 1"],
   "PV2-DR-ADV-absolute_value-1-01": ["absolute_value_magnitude","Distance of −8 from 0 is 8","Find |-8|.","[\"\",[]]","8"],
   "PV2-DR-ADV-absolute_value-1-02": ["absolute_value_distance_center","Expression x−3 measures distance from 3","|x-3| represents distance from:","[\"\",[\"-3\",\"0\",\"3\",\"x\"]]","3"],
   "PV2-DR-ADV-absolute_value-1-03": ["solve_absolute_value_two_branches","x=3±5; positive root 8","Solve |x-3|=5. Enter the positive solution.","[\"\",[]]","8"],
@@ -2109,10 +2110,9 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
-    assert len(MICROSKILL_PILOT) == 731
-    assert sum(qid.startswith('PV2-DR-ADV-') for qid in MICROSKILL_PILOT) == 179
-    # Editorial backlog: radical already isolated; repair the question before author review.
-    assert 'PV2-DR-ADV-radicals_and_radical_equations-2-01' not in MICROSKILL_PILOT
+    assert len(MICROSKILL_PILOT) == 732
+    assert sum(qid.startswith('PV2-DR-ADV-') for qid in MICROSKILL_PILOT) == 180
+    assert MICROSKILL_PILOT['PV2-DR-ADV-radicals_and_radical_equations-2-01'][0] == 'radical_equation_nonnegative_rhs'
     assert MICROSKILL_PILOT['PV2-DR-ADV-absolute_value-1-10'][0] == MICROSKILL_PILOT['PV2-DR-ADV-absolute_value-2-02'][0]
     assert sum(qid.startswith('PV2-DR-ALG-') for qid in MICROSKILL_PILOT) == 100
     assert MICROSKILL_PILOT['PV2-DR-ALG-linear_equations-1-02'][0] == MICROSKILL_PILOT['PV2-DR-ALG-linear_equations-1-09'][0]

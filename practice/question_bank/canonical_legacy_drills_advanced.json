@@ -17878,13 +17878,13 @@
       },
       "stem_en": "Best first move in √(2x+5)=x-1?",
       "options_en": [
-        "isolate radical",
+        "require x ≥ 1",
         "factor denominator",
         "take log",
         "find slope"
       ],
       "key": "A",
-      "answer_en": "isolate radical",
+      "answer_en": "require x ≥ 1",
       "stem": {
         "en": "Best first move in √(2x+5)=x-1?",
         "ru": "Какой первый этап метода для √(2x+5)=x−1?",
@@ -17892,9 +17892,9 @@
       },
       "options_localized": [
         {
-          "en": "isolate radical",
-          "ru": "Изолировать корень",
-          "kk": "Түбірді жеке қалдыру"
+          "en": "require x ≥ 1",
+          "ru": "Установить условие x ≥ 1",
+          "kk": "x ≥ 1 шартын белгілеу"
         },
         {
           "en": "factor denominator",
@@ -17972,11 +17972,6 @@
           }
         },
         "option_rationales": {
-          "isolate radical": {
-            "ru": "Корень уже изолирован; теперь ОДЗ и квадратирование.",
-            "kk": "Түбір жеке тұр; енді ОДЗ және квадраттау.",
-            "en": "The radical is already isolated; check the domain and square."
-          },
           "factor denominator": {
             "ru": "Знаменателя нет.",
             "kk": "Бөлім жоқ.",
@@ -17991,23 +17986,28 @@
             "ru": "Наклон не решает равенство.",
             "kk": "Көлбеулік теңдікті шешпейді.",
             "en": "Slope does not solve the equality."
+          },
+          "require x ≥ 1": {
+            "en": "The square root is already isolated and nonnegative; require x−1≥0 before squaring.",
+            "ru": "Корень уже изолирован и неотрицателен; до квадратирования нужно потребовать x−1≥0.",
+            "kk": "Түбір жеке тұр және теріс емес; квадраттау алдында x−1≥0 шартын қою керек."
           }
         },
         "progressive_hints": [
           {
-            "en": "Look at the single radical on the left",
-            "ru": "Посмотри на единственный корень слева",
-            "kk": "Сол жақтағы жалғыз түбірге қара"
+            "en": "The square root on the left is already isolated.",
+            "ru": "Корень слева уже изолирован.",
+            "kk": "Сол жақтағы түбір жеке тұр."
           },
           {
-            "en": "Before squaring ensure the radical stands alone",
-            "ru": "До возведения в квадрат убедись, что корень изолирован",
-            "kk": "Квадраттау алдында түбірдің жеке тұрғанын тексер"
+            "en": "A principal square root cannot be negative.",
+            "ru": "Арифметический квадратный корень неотрицателен.",
+            "kk": "Арифметикалық квадрат түбір теріс болмайды."
           },
           {
-            "en": "Also record x−1≥0",
-            "ru": "Запиши также x−1≥0",
-            "kk": "x−1≥0 шартын да жаз"
+            "en": "Require x−1≥0, hence x≥1, before squaring.",
+            "ru": "До квадратирования потребуй x−1≥0, то есть x≥1.",
+            "kk": "Квадраттау алдында x−1≥0, яғни x≥1 шартын қой."
           }
         ]
       }
