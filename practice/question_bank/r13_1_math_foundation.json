@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending.",
+  "notes": "Original supplemental learning tasks; separate from diagnostic scoring. Internal difficulty labels. Expressions ask for evaluation or solving as appropriate. Independent language and content review pending. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending. R6.2A: six additional structured EXTRA lessons on fractions and decimals, independent review pending.",
   "questions": [
     {
       "id": "R13-FM-001",
@@ -176,6 +176,65 @@
         "kk": "Алымдар мен бөлімдерді көбейтеміз.",
         "ru": "Перемножаем числители и знаменатели.",
         "en": "Multiply numerators and denominators."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Умножение дробей означает взятие части от части. Числители и знаменатели перемножаются, общие множители можно сократить до умножения.",
+          "kk": "Бөлшектерді көбейту бөліктің бөлігін алуды білдіреді. Алымдар мен бөлімдер көбейтіледі, ортақ көбейткіштерді алдын ала қысқартуға болады.",
+          "en": "Multiplying fractions takes a fraction of a fraction. Multiply numerators and denominators; common factors can be canceled first."
+        },
+        "hint": {
+          "ru": "Сократи 9 и 3, а затем 2 и 10.",
+          "kk": "9 бен 3-ті, кейін 2 мен 10-ды қысқарт.",
+          "en": "Cancel 9 with 3, then 2 with 10."
+        },
+        "steps": [
+          {
+            "ru": "2/3 · 9/10 = (2·9)/(3·10).",
+            "kk": "2/3 · 9/10 = (2·9)/(3·10).",
+            "en": "2/3 · 9/10 = (2·9)/(3·10)."
+          },
+          {
+            "ru": "Получаем 18/30. Общий делитель 6.",
+            "kk": "18/30 шығады. Ортақ бөлгіш 6.",
+            "en": "This gives 18/30, with common divisor 6."
+          },
+          {
+            "ru": "Делим обе части дроби на 6: 3/5.",
+            "kk": "Алым мен бөлімді 6-ға бөлеміз: 3/5.",
+            "en": "Divide numerator and denominator by 6: 3/5."
+          }
+        ],
+        "check": {
+          "ru": "0,666…×0,9=0,6=3/5. Результат меньше каждого исходного множителя.",
+          "kk": "0,666…×0,9=0,6=3/5. Нәтиже бастапқы екі көбейткіштен де кіші.",
+          "en": "0.666…×0.9=0.6=3/5. The result is smaller than either original factor."
+        },
+        "trap": {
+          "ru": "Не приводи дроби к общему знаменателю ради умножения и не складывай числители.",
+          "kk": "Көбейту үшін ортақ бөлімге келтіру міндетті емес, алымдарды қоспа.",
+          "en": "No common denominator is needed for multiplication; do not add numerators."
+        },
+        "alternative": {
+          "ru": "Сокращение до умножения: (2/10)·(9/3)=1/5·3=3/5.",
+          "kk": "Алдын ала қысқарту: (2/10)·(9/3)=1/5·3=3/5.",
+          "en": "Cancel before multiplying: (2/10)·(9/3)=1/5·3=3/5."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 3/4 · 8/9.",
+            "kk": "3/4 · 8/9 мәнін есепте.",
+            "en": "Calculate 3/4 · 8/9."
+          },
+          "answer": "2/3",
+          "solution": {
+            "ru": "24/36=2/3.",
+            "kk": "24/36=2/3.",
+            "en": "24/36=2/3."
+          }
+        }
       }
     },
     {
@@ -195,6 +254,65 @@
         "kk": "Бөлгіштің кері санына көбейтеміз.",
         "ru": "Умножаем на обратную дробь.",
         "en": "Multiply by the reciprocal of the divisor."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Деление на ненулевую дробь равносильно умножению на её обратное число. Это следует из того, что b·(1/b)=1.",
+          "kk": "Нөлден өзге бөлшекке бөлу оның кері санына көбейтуге тең. Себебі b·(1/b)=1.",
+          "en": "Division by a nonzero fraction equals multiplication by its reciprocal because b·(1/b)=1."
+        },
+        "hint": {
+          "ru": "Переверни только делитель 9/10, не первую дробь.",
+          "kk": "Тек 9/10 бөлгішін кері айналдыр, бірінші бөлшекті емес.",
+          "en": "Invert only the divisor 9/10, not the first fraction."
+        },
+        "steps": [
+          {
+            "ru": "Обратная дробь к 9/10 — 10/9.",
+            "kk": "9/10 бөлшегіне кері бөлшек — 10/9.",
+            "en": "The reciprocal of 9/10 is 10/9."
+          },
+          {
+            "ru": "3/5 ÷ 9/10 = 3/5 · 10/9 = 30/45.",
+            "kk": "3/5 ÷ 9/10 = 3/5 · 10/9 = 30/45.",
+            "en": "3/5 ÷ 9/10 = 3/5 · 10/9 = 30/45."
+          },
+          {
+            "ru": "Сокращаем на 15: 2/3.",
+            "kk": "15-ке қысқартамыз: 2/3.",
+            "en": "Reduce by 15: 2/3."
+          }
+        ],
+        "check": {
+          "ru": "2/3 · 9/10=3/5, исходное делимое.",
+          "kk": "2/3 · 9/10=3/5, бастапқы бөлінгіш.",
+          "en": "2/3 · 9/10=3/5, the original dividend."
+        },
+        "trap": {
+          "ru": "Не переворачивай обе дроби. Деление на дробь меньше единицы увеличивает положительное делимое.",
+          "kk": "Екі бөлшекті де кері айналдырма. Бірден кіші бөлшекке бөлу оң бөлінгішті үлкейтеді.",
+          "en": "Do not invert both fractions. Dividing a positive number by a fraction below one increases it."
+        },
+        "alternative": {
+          "ru": "Пусть q·9/10=3/5. Тогда q=(3/5)·10/9=2/3.",
+          "kk": "q·9/10=3/5 болсын. Сонда q=(3/5)·10/9=2/3.",
+          "en": "Let q·9/10=3/5. Then q=(3/5)·10/9=2/3."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 4/7 ÷ 2/3.",
+            "kk": "4/7 ÷ 2/3 мәнін есепте.",
+            "en": "Calculate 4/7 ÷ 2/3."
+          },
+          "answer": "6/7",
+          "solution": {
+            "ru": "4/7 · 3/2=12/14=6/7.",
+            "kk": "4/7 · 3/2=12/14=6/7.",
+            "en": "4/7 · 3/2=12/14=6/7."
+          }
+        }
       }
     },
     {
@@ -214,6 +332,65 @@
         "kk": "Алдымен сегізден бір бөлігін табамыз.",
         "ru": "Сначала находим одну восьмую.",
         "en": "Find one eighth first."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дробь a/b от количества означает разделить целое на b равных частей и взять a из них.",
+          "kk": "Мөлшердің a/b бөлігі дегеніміз бүтінді b тең бөлікке бөліп, оның a бөлігін алу.",
+          "en": "A fraction a/b of a quantity means divide it into b equal parts and take a of them."
+        },
+        "hint": {
+          "ru": "Раздели 24 на восемь одинаковых групп.",
+          "kk": "24-ті сегіз бірдей топқа бөл.",
+          "en": "Split 24 into eight equal groups."
+        },
+        "steps": [
+          {
+            "ru": "Одна восьмая от 24 равна 24÷8=3.",
+            "kk": "24 санының сегізден бірі 24÷8=3.",
+            "en": "One eighth of 24 is 24÷8=3."
+          },
+          {
+            "ru": "Нужно пять таких групп: 5×3.",
+            "kk": "Осындай бес топ керек: 5×3.",
+            "en": "Take five such groups: 5×3."
+          },
+          {
+            "ru": "Получаем 15.",
+            "kk": "15 шығады.",
+            "en": "The result is 15."
+          }
+        ],
+        "check": {
+          "ru": "Остаток 24−15=9 — это три группы по 3.",
+          "kk": "24−15=9 қалдығы үш топтың әрқайсысы 3 екенін көрсетеді.",
+          "en": "The remainder 24−15=9 is three groups of three."
+        },
+        "trap": {
+          "ru": "Не дели на числитель 5: знаменатель 8 определяет число равных частей.",
+          "kk": "5 алымына бөлме: 8 бөлімі тең бөліктер санын анықтайды.",
+          "en": "Do not divide by numerator 5; denominator 8 defines the number of equal parts."
+        },
+        "alternative": {
+          "ru": "Умножение: 24·5/8=120/8=15.",
+          "kk": "Көбейту: 24·5/8=120/8=15.",
+          "en": "Multiply: 24·5/8=120/8=15."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди 3/7 от 42.",
+            "kk": "42 санының 3/7 бөлігін тап.",
+            "en": "Find 3/7 of 42."
+          },
+          "answer": "18",
+          "solution": {
+            "ru": "42÷7=6; 6×3=18.",
+            "kk": "42÷7=6; 6×3=18.",
+            "en": "42÷7=6; 6×3=18."
+          }
+        }
       }
     },
     {
@@ -233,6 +410,65 @@
         "kk": "Ондық разрядтарды сәйкестендіреміз.",
         "ru": "Выравниваем десятичные разряды.",
         "en": "Align decimal places."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При сложении десятичных дробей складывают одинаковые разряды: единицы с единицами, десятые с десятыми.",
+          "kk": "Ондық бөлшектерді қосқанда бірдей разрядтар қосылады: бірліктер бірліктермен, ондық үлестер ондық үлестермен.",
+          "en": "When adding decimals, align like place values: ones with ones, tenths with tenths."
+        },
+        "hint": {
+          "ru": "Запиши 4,8 как 4,80, затем выровняй запятые.",
+          "kk": "4,8 санын 4,80 түрінде жазып, үтірлерді турала.",
+          "en": "Write 4.8 as 4.80 and align decimal points."
+        },
+        "steps": [
+          {
+            "ru": "4,80 = 480 сотых; 0,75 = 75 сотых.",
+            "kk": "4,80 = 480 жүздік үлес; 0,75 = 75 жүздік үлес.",
+            "en": "4.80 = 480 hundredths; 0.75 = 75 hundredths."
+          },
+          {
+            "ru": "480+75=555 сотых.",
+            "kk": "480+75=555 жүздік үлес.",
+            "en": "480+75=555 hundredths."
+          },
+          {
+            "ru": "555/100=5,55.",
+            "kk": "555/100=5,55.",
+            "en": "555/100=5.55."
+          }
+        ],
+        "check": {
+          "ru": "4,8+0,7=5,5, ещё 0,05 даёт 5,55.",
+          "kk": "4,8+0,7=5,5, тағы 0,05 қосқанда 5,55 шығады.",
+          "en": "4.8+0.7=5.5, then another 0.05 gives 5.55."
+        },
+        "trap": {
+          "ru": "Не выравнивай по последней цифре: 8 в 4,8 обозначает десятые, а 5 в 0,75 — сотые.",
+          "kk": "Соңғы цифр бойынша туралама: 4,8-дегі 8 ондық үлесті, 0,75-тегі 5 жүздік үлесті білдіреді.",
+          "en": "Do not align by the final digit: 8 in 4.8 is tenths, while 5 in 0.75 is hundredths."
+        },
+        "alternative": {
+          "ru": "Разложи 0,75 на 0,2+0,55: 4,8+0,2=5; 5+0,55=5,55.",
+          "kk": "0,75-ті 0,2+0,55 түрінде жікте: 4,8+0,2=5; 5+0,55=5,55.",
+          "en": "Split 0.75 into 0.2+0.55: 4.8+0.2=5; 5+0.55=5.55."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 6,7+0,48.",
+            "kk": "6,7+0,48 мәнін есепте.",
+            "en": "Calculate 6.7+0.48."
+          },
+          "answer": "7.18",
+          "solution": {
+            "ru": "670/100+48/100=718/100=7,18.",
+            "kk": "670/100+48/100=718/100=7,18.",
+            "en": "670/100+48/100=718/100=7.18."
+          }
+        }
       }
     },
     {
@@ -252,6 +488,65 @@
         "kk": "Үтірден кейін барлығы үш цифр бар.",
         "ru": "Всего три десятичных знака.",
         "en": "There are three decimal places in total."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Десятичные дроби можно представить целыми числами, делёнными на степени десяти. При умножении знаменатели перемножаются.",
+          "kk": "Ондық бөлшектерді онның дәрежесіне бөлінген бүтін сандар түрінде жазуға болады. Көбейткенде бөлімдер көбейеді.",
+          "en": "Decimals can be written as integers divided by powers of ten. Multiplying multiplies these denominators."
+        },
+        "hint": {
+          "ru": "Вычисли 24×35 и учти три десятичных знака.",
+          "kk": "24×35 мәнін есептеп, үтірден кейінгі үш цифрды ескер.",
+          "en": "Compute 24×35 and account for three decimal places."
+        },
+        "steps": [
+          {
+            "ru": "2,4=24/10, 0,35=35/100.",
+            "kk": "2,4=24/10, 0,35=35/100.",
+            "en": "2.4=24/10, 0.35=35/100."
+          },
+          {
+            "ru": "24×35=840; 10×100=1000.",
+            "kk": "24×35=840; 10×100=1000.",
+            "en": "24×35=840; 10×100=1000."
+          },
+          {
+            "ru": "840/1000=0,84.",
+            "kk": "840/1000=0,84.",
+            "en": "840/1000=0.84."
+          }
+        ],
+        "check": {
+          "ru": "0,35 меньше 0,5, поэтому результат должен быть меньше половины 2,4, то есть 1,2. 0,84 подходит.",
+          "kk": "0,35 саны 0,5-тен кіші, сондықтан нәтиже 2,4-тің жартысы 1,2-ден кіші болуы керек. 0,84 сәйкес келеді.",
+          "en": "0.35 is below 0.5, so the product must be below half of 2.4, or 1.2. 0.84 fits."
+        },
+        "trap": {
+          "ru": "Ошибка 8,4 показывает неверное положение запятой; умножение на положительное число меньше единицы уменьшает исходное число.",
+          "kk": "8,4 қатесі үтірдің орнын қате таңдаудан шығады; бірден кіші оң санға көбейту бастапқы санды азайтады.",
+          "en": "8.4 indicates a misplaced decimal point; multiplying by a positive number below one decreases the original number."
+        },
+        "alternative": {
+          "ru": "Распределительный закон: 2,4·(0,3+0,05)=0,72+0,12=0,84.",
+          "kk": "Үлестірімділік заңы: 2,4·(0,3+0,05)=0,72+0,12=0,84.",
+          "en": "Distribute: 2.4·(0.3+0.05)=0.72+0.12=0.84."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 1,6·0,25.",
+            "kk": "1,6·0,25 мәнін есепте.",
+            "en": "Calculate 1.6·0.25."
+          },
+          "answer": "0.4",
+          "solution": {
+            "ru": "0,25=1/4; 1,6÷4=0,4.",
+            "kk": "0,25=1/4; 1,6÷4=0,4.",
+            "en": "0.25=1/4; 1.6÷4=0.4."
+          }
+        }
       }
     },
     {
@@ -271,6 +566,65 @@
         "kk": "Екі санды да 10-ға көбейтеміз.",
         "ru": "Умножаем оба числа на 10.",
         "en": "Multiply both numbers by 10."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Частное не изменится, если делимое и ненулевой делитель умножить на одинаковое ненулевое число.",
+          "kk": "Бөлінгіш пен нөлден өзге бөлгішті бірдей нөлден өзге санға көбейтсек, бөлінді өзгермейді.",
+          "en": "A quotient is unchanged when numerator and nonzero denominator are multiplied by the same nonzero factor."
+        },
+        "hint": {
+          "ru": "Умножь оба числа на 10, чтобы делитель стал целым.",
+          "kk": "Бөлгіш бүтін болу үшін екі санды да 10-ға көбейт.",
+          "en": "Multiply both numbers by 10 to make the divisor an integer."
+        },
+        "steps": [
+          {
+            "ru": "7,2÷0,6 = (7,2×10)÷(0,6×10).",
+            "kk": "7,2÷0,6 = (7,2×10)÷(0,6×10).",
+            "en": "7.2÷0.6 = (7.2×10)÷(0.6×10)."
+          },
+          {
+            "ru": "Получаем 72÷6.",
+            "kk": "72÷6 шығады.",
+            "en": "This becomes 72÷6."
+          },
+          {
+            "ru": "72÷6=12.",
+            "kk": "72÷6=12.",
+            "en": "72÷6=12."
+          }
+        ],
+        "check": {
+          "ru": "12×0,6=7,2.",
+          "kk": "12×0,6=7,2.",
+          "en": "12×0.6=7.2."
+        },
+        "trap": {
+          "ru": "Не умножай только делитель на 10: 7,2÷6 даёт в десять раз меньший результат.",
+          "kk": "Тек бөлгішті 10-ға көбейтпе: 7,2÷6 он есе кіші нәтиже береді.",
+          "en": "Do not scale only the divisor: 7.2÷6 is ten times too small."
+        },
+        "alternative": {
+          "ru": "Вопрос можно понимать как число порций по 0,6 в 7,2: 12 порций.",
+          "kk": "Сұрақты 7,2 ішіндегі 0,6 мөлшерлі бөліктер саны ретінде түсінуге болады: 12 бөлік.",
+          "en": "Interpret it as the number of 0.6-sized portions in 7.2: 12 portions."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли 8,4÷0,7.",
+            "kk": "8,4÷0,7 мәнін есепте.",
+            "en": "Calculate 8.4÷0.7."
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "84÷7=12.",
+            "kk": "84÷7=12.",
+            "en": "84÷7=12."
+          }
+        }
       }
     },
     {
