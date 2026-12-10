@@ -76,6 +76,19 @@ class MvcIntegrationTest {
         assertTrue(priorHistory.contains("id=\"attemptCount\">1"));
         assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">1"));
     }
+    @Test void galaxyRoutesArePrivateAndFiltered() throws Exception {
+        var a=browser();var b=browser();
+        var initial=get(a,"/galaxy?lang=en&subject=math");
+        assertEquals(200,initial.statusCode());
+        assertEquals("no-store",initial.headers().firstValue("cache-control").orElseThrow());
+        assertTrue(initial.body().contains("data-route=\"math\""));
+        assertFalse(initial.body().contains("data-route=\"cs\""));
+        assertEquals(400,get(a,"/galaxy?subject=unknown").statusCode());
+        String route="/learn/fm/1?lang=en";var before=get(a,route);
+        redirect(post(a,route,form(before.body(),"7/8")));
+        assertTrue(get(a,"/galaxy?lang=en&subject=math").body().contains("Independent correct: 1/1"));
+        assertFalse(get(b,"/galaxy?lang=en&subject=math").body().contains("Independent correct: 1/1"));
+    }
     @Test void allBanksLoadAndRender() throws Exception {
         var c=browser();assertEquals(14,bank.banks().size());assertEquals(1285,bank.total());
         assertEquals(200,get(c,"/").statusCode());
