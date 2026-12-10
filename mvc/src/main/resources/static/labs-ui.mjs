@@ -1,0 +1,58 @@
+import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep} from "./labs-model.mjs";
+const lang=document.documentElement.lang;
+const tr=(ru,kk,en)=>lang==="kk"?kk:lang==="en"?en:ru;
+const root=document.getElementById("labs"),fmt=n=>Number(n.toFixed(3)).toString();
+const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(parent)parent.append(n);return n;};
+const panel=(title,description)=>{const s=el("section",undefined,root);s.className="lab-panel panel";el("h2",title,s);el("p",description,s);return s;};
+function slider(parent,label,min,max,value,step,changed){
+ const l=el("label",undefined,parent),title=el("span",label+" = "+value,l),n=el("input",undefined,l);n.type="range";n.min=min;n.max=max;n.step=step;n.value=value;n.addEventListener("input",()=>{title.textContent=label+" = "+n.value;changed();});return n;
+}
+const output=p=>{const n=el("p",undefined,p);n.className="lab-output";n.setAttribute("aria-live","polite");return n;};
+function svg(p){const n=document.createElementNS("http://www.w3.org/2000/svg","svg");n.setAttribute("viewBox","0 0 320 200");n.setAttribute("role","img");p.append(n);return n;}
+function shape(s,tag,attrs){const n=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));s.append(n);return n;}
+function line(s,x1,y1,x2,y2,stroke="#777"){return shape(s,"line",{x1,y1,x2,y2,stroke,"stroke-width":1.5});}
+const algebra=panel(tr("Линейное уравнение","Сызықтық теңдеу","Linear equation"),tr("Измени коэффициенты ax+b=c.","ax+b=c коэффициенттерін өзгерт.","Change the coefficients of ax+b=c."));
+let av,bv,cv;const ao=output(algebra);
+function drawAlgebra(){const a=+av.value,b=+bv.value,c=+cv.value,r=equation(a,b,c);ao.textContent="("+a+")x + ("+b+") = "+c+" → "+(r.kind==="one"?"x = "+fmt(r.x):r.kind==="all"?tr("любое x","кез келген x","all x"):tr("нет решений","шешімі жоқ","no solution"));}
+av=slider(algebra,"a",-8,8,3,1,drawAlgebra);bv=slider(algebra,"b",-12,12,4,1,drawAlgebra);cv=slider(algebra,"c",-24,24,19,1,drawAlgebra);drawAlgebra();
+const graph=panel(tr("Квадратичная функция","Квадраттық функция","Quadratic function"),"y = ax² + bx + c");
+const gs=svg(graph),go=output(graph);let ga,gb,gc;
+function drawGraph(){const a=+ga.value,b=+gb.value,c=+gc.value,q=quadratic(a,b,c);gs.replaceChildren();
+ gs.setAttribute("aria-label","y = "+a+"x² + "+b+"x + "+c);
+ const defs=shape(gs,"defs",{}),clip=shape(defs,"clipPath",{id:"plotClip"});shape(clip,"rect",{x:10,y:10,width:300,height:180});
+ for(let x=-5;x<=5;x++)line(gs,160+x*30,10,160+x*30,190,x===0?"#777":"#8883");
+ for(let y=-4;y<=4;y++)line(gs,10,100-y*20,310,100-y*20,y===0?"#777":"#8883");
+ let d="";for(let i=0;i<=200;i++){const x=-5+i*.05,y=a*x*x+b*x+c;d+=(i?" L":"M")+(160+x*30)+" "+(100-y*10);}
+ shape(gs,"path",{d,stroke:"#5489bd","stroke-width":2.5,fill:"none","clip-path":"url(#plotClip)"});
+ go.textContent=a===0?tr("Линейная или постоянная функция","Сызықтық не тұрақты функция","Linear or constant function"):"D = "+fmt(q.d)+" · "+tr("вершина","төбе","vertex")+" ("+fmt(q.vertex.x)+", "+fmt(q.vertex.y)+")";
+}
+ga=slider(graph,"a",-3,3,1,.5,drawGraph);gb=slider(graph,"b",-6,6,0,1,drawGraph);gc=slider(graph,"c",-8,8,-4,1,drawGraph);drawGraph();
+const geo=panel(tr("Прямоугольный треугольник","Тікбұрышты үшбұрыш","Right triangle"),tr("Измени гипотенузу и угол.","Гипотенуза мен бұрышты өзгерт.","Change hypotenuse and angle."));const ts=svg(geo),to=output(geo);let th,ta;
+function drawTriangle(){const h=+th.value,angle=+ta.value,t=triangle(h,angle),scale=150/h;ts.replaceChildren();ts.setAttribute("aria-label","h="+h+", angle="+angle+"°");
+ shape(ts,"polygon",{points:"40,175 "+(40+t.adjacent*scale)+",175 "+(40+t.adjacent*scale)+","+(175-t.opposite*scale),fill:"#5489bd25",stroke:"#5489bd","stroke-width":2});
+ to.textContent="θ = "+angle+"° · sin θ = "+fmt(t.opposite/h)+" · cos θ = "+fmt(t.adjacent/h)+" · S = "+fmt(t.area);}
+th=slider(geo,"h",2,20,10,1,drawTriangle);ta=slider(geo,"θ°",5,85,30,1,drawTriangle);drawTriangle();
+const prob=panel(tr("Вероятность: два кубика","Ықтималдық: екі текше","Probability: two dice"),tr("Выбери сумму. Все 36 исходов равновероятны.","Қосындыны таңда. 36 нәтиже тең ықтималды.","Choose a sum. All 36 outcomes are equally likely."));
+const po=output(prob),cells=el("div",undefined,prob);cells.className="dice-grid";let target;
+function drawDice(){const sum=+target.value,r=diceProbability(sum);cells.replaceChildren();for(let a=1;a<=6;a++)for(let b=1;b<=6;b++){const n=el("span",a+"+"+b,cells);if(a+b===sum){n.className="match";n.textContent+=" ✓";}}po.textContent="P = "+r.count+"/36 = "+fmt(r.count/36*100)+"%";}
+target=slider(prob,tr("Сумма","Қосынды","Sum"),2,12,7,1,drawDice);drawDice();
+const stat=panel(tr("Среднее и медиана","Орташа және медиана","Mean and median"),tr("Измени пять значений.","Бес мәнді өзгерт.","Change five values."));const so=output(stat),sl=[];
+function drawStats(){const r=stats(sl.map(n=>+n.value));so.textContent=tr("Среднее","Орташа","Mean")+" = "+fmt(r.mean)+" · "+tr("Медиана","Медиана","Median")+" = "+fmt(r.median)+" · "+tr("Размах","Ауқым","Range")+" = "+r.range;}
+[2,4,5,7,9].forEach((v,i)=>sl.push(slider(stat,"x"+(i+1),0,20,v,1,drawStats)));drawStats();
+function button(p,text,action){const b=el("button",text,p);b.type="button";b.addEventListener("click",action);return b;}
+function valuesView(p,values,active=[]){p.replaceChildren();values.forEach((v,i)=>{const n=el("span",String(v),p);if(active.includes(i)){n.className="active";n.setAttribute("aria-label",String(v)+" "+tr("выбран","таңдалған","selected"));}});}
+function frameControls(p,frames,render){let index=0;const controls=el("div",undefined,p);controls.className="lab-controls";let back,next;function refresh(){render(frames[index],index,frames.length);back.disabled=index===0;next.disabled=index===frames.length-1;}
+ back=button(controls,tr("Назад","Артқа","Back"),()=>{if(index>0)index--;refresh();});next=button(controls,tr("Шаг","Қадам","Step"),()=>{if(index<frames.length-1)index++;refresh();});button(controls,tr("Сначала","Басынан","Restart"),()=>{index=0;refresh();});refresh();return replacement=>{frames=replacement;index=0;refresh();};}
+const sort=panel("Bubble Sort",tr("Сравнивай соседние элементы и наблюдай обмены.","Көрші элементтерді салыстыр және ауыстыр.","Compare adjacent elements and observe swaps."));
+const sv=el("div",undefined,sort);sv.className="array-values";const sout=output(sort);
+const kinds={start:tr("Начало","Басы","Start"),compare:tr("Сравнение","Салыстыру","Compare"),swap:tr("Обмен","Ауыстыру","Swap"),keep:tr("Без обмена","Ауыстыру жоқ","Keep"),done:tr("Отсортировано","Сұрыпталды","Sorted"),found:tr("Найдено","Табылды","Found"),left:tr("Левая половина","Сол бөлік","Left half"),right:tr("Правая половина","Оң бөлік","Right half"),missing:tr("Не найдено","Табылмады","Not found")};
+const changeSort=frameControls(sort,bubbleFrames([7,3,5,1,8]),(f,i,n)=>{valuesView(sv,f.values,f.pair);sout.textContent=(i+1)+"/"+n+" · "+kinds[f.kind];});
+button(sort,tr("Другой массив","Басқа массив","New array"),()=>changeSort(bubbleFrames(Array.from({length:5},()=>Math.floor(Math.random()*20)))));
+const search=panel("Binary Search",tr("Выбери число и исследуй половины массива.","Санды таңда және массив бөліктерін зертте.","Choose a target and explore array halves."));const arr=[1,4,7,10,13,16,19,22,25];const bv2=el("div",undefined,search);bv2.className="array-values";const bo=output(search);
+let changeSearch;const starget=slider(search,tr("Цель","Мақсат","Target"),0,26,13,1,()=>changeSearch(binaryFrames(arr,+starget.value)));
+changeSearch=frameControls(search,binaryFrames(arr,13),(f,i,n)=>{valuesView(bv2,arr,f.mid<0?[]:[f.mid]);bo.textContent=(i+1)+"/"+n+" · ["+f.lo+", "+f.hi+"] · "+kinds[f.kind];});
+for(const kind of ["stack","queue"]){const p=panel(kind==="stack"?"Stack · LIFO":"Queue · FIFO",kind==="stack"?tr("Последний добавленный выходит первым.","Соңғы қосылған бірінші шығады.","Last in, first out."):tr("Первый добавленный выходит первым.","Бірінші қосылған бірінші шығады.","First in, first out."));
+ let values=[];const view=el("div",undefined,p);view.className="array-values";const o=output(p),input=el("input",undefined,p);input.type="number";input.min=0;input.max=99;input.value=7;input.setAttribute("aria-label",tr("Значение","Мән","Value"));
+ function apply(op){const r=structureStep(values,kind,op,Number(input.value));values=r.values;valuesView(view,values);o.textContent=r.kind==="removed"?tr("Извлечено: ","Алынды: ","Removed: ")+r.value:r.kind==="empty"?tr("Пусто","Бос","Empty"):r.kind==="invalid"?tr("Допустимо 0–99, максимум 8 элементов","0–99, ең көбі 8 элемент","Use 0–99, maximum 8 items"):tr("Добавлено","Қосылды","Added");}
+ button(p,kind==="stack"?"push":"enqueue",()=>apply("add"));button(p,kind==="stack"?"pop":"dequeue",()=>apply("remove"));button(p,tr("Очистить","Тазалау","Clear"),()=>{values=[];valuesView(view,values);o.textContent="";});
+}

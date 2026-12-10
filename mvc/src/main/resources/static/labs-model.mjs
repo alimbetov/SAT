@@ -1,0 +1,27 @@
+// Pure bounded models, no eval or execution of learner-supplied code.
+export function equation(a,b,c){return a===0?(b===c?{kind:"all"}:{kind:"none"}):{kind:"one",x:(c-b)/a};}
+export function quadratic(a,b,c){return {d:b*b-4*a*c,vertex:a===0?null:{x:-b/(2*a),y:c-b*b/(4*a)}};}
+export function triangle(h,degrees){const angle=degrees*Math.PI/180;return {opposite:h*Math.sin(angle),adjacent:h*Math.cos(angle),area:h*h*Math.sin(angle)*Math.cos(angle)/2};}
+export function diceProbability(target){let count=0;for(let a=1;a<=6;a++)for(let b=1;b<=6;b++)if(a+b===target)count++;return {count,total:36};}
+export function stats(values){const sorted=[...values].sort((a,b)=>a-b),n=sorted.length;return {mean:sorted.reduce((a,b)=>a+b,0)/n,median:(sorted[Math.floor((n-1)/2)]+sorted[Math.floor(n/2)])/2,range:sorted[n-1]-sorted[0]};}
+export function bubbleFrames(values){
+ const a=[...values],frames=[{values:[...a],pair:[],kind:"start"}];
+ for(let end=a.length-1;end>0;end--)for(let j=0;j<end;j++){
+  const swap=a[j]>a[j+1];
+  frames.push({values:[...a],pair:[j,j+1],kind:"compare"});
+  if(swap)[a[j],a[j+1]]=[a[j+1],a[j]];
+  frames.push({values:[...a],pair:[j,j+1],kind:swap?"swap":"keep"});
+ }
+ frames.push({values:[...a],pair:[],kind:"done"});return frames;
+}
+export function binaryFrames(values,target){
+ let lo=0,hi=values.length-1;const out=[];
+ while(lo<=hi){const mid=Math.floor((lo+hi)/2),v=values[mid];out.push({lo,hi,mid,kind:v===target?"found":v<target?"right":"left"});if(v===target)return out;if(v<target)lo=mid+1;else hi=mid-1;}
+ out.push({lo,hi,mid:-1,kind:"missing"});return out;
+}
+export function structureStep(values,kind,operation,value){
+ if(!["stack","queue"].includes(kind)||!["add","remove"].includes(operation))throw Error("invalid operation");
+ const next=[...values];if(operation==="add"){if(next.length>=8||!Number.isInteger(value)||value<0||value>99)return {values:next,kind:"invalid"};next.push(value);return {values:next,kind:"added"};}
+ if(!next.length)return {values:next,kind:"empty"};
+ return {values:next,kind:"removed",value:kind==="stack"?next.pop():next.shift()};
+}

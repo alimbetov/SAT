@@ -41,4 +41,9 @@ jobs:
           java-version: '21'
           cache: maven
           cache-dependency-path: mvc/pom.xml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check mvc/src/main/resources/static/labs-ui.mjs
+      - run: node --test mvc/tests/labs-model.test.mjs
       - run: mvn -B -f mvc/pom.xml clean verify

@@ -145,6 +145,13 @@ class MvcIntegrationTest {
         assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
         assertEquals(404,get(a,"/reserve/reserve-r1.json").statusCode());
     }
+    @Test void labsPageAndModulesAreAvailable() throws Exception {
+        var c=browser();for(String lang:new String[]{"ru","kk","en"})assertEquals(200,get(c,"/labs?lang="+lang).statusCode());
+        assertEquals(400,get(c,"/labs?lang=xx").statusCode());
+        assertTrue(get(c,"/labs?lang=en").body().contains("id=\"labs\""));
+        assertEquals(200,get(c,"/labs-model.mjs").statusCode());
+        assertEquals(200,get(c,"/labs-ui.mjs").statusCode());
+    }
     @Test void concurrentSubmissionsOnlyOneFirstAttempt() throws Exception {
         var c=browser();String route="/learn/fm/1?lang=en";
         String one=form(get(c,route).body(),"7/8"),two=form(get(c,route).body(),"7/8");
