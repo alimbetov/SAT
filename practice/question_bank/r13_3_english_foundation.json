@@ -1300,6 +1300,104 @@
       "transfer": {
         "stem_en": "Look! The dog ___ across the yard. (run)",
         "answer_en": "is running"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Present Continuous: am/is/are + V-ing; форма be согласуется с подлежащим.",
+          "kk": "Present Continuous: am/is/are + V-ing; be бастауышпен қиысады.",
+          "en": "Present continuous: am/is/are + V-ing, with subject agreement."
+        },
+        "hint": {
+          "ru": "Look! указывает на действие прямо сейчас.",
+          "kk": "Look! дәл қазір болып жатқан әрекетті көрсетеді.",
+          "en": "Look! signals an action in progress."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Look! указывает на действие прямо сейчас.",
+            "kk": "Look! дәл қазір болып жатқан әрекетті көрсетеді.",
+            "en": "Look! signals an action in progress."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing; форма be согласуется с подлежащим.",
+            "kk": "Present Continuous: am/is/are + V-ing; be бастауышпен қиысады.",
+            "en": "Present continuous: am/is/are + V-ing, with subject agreement."
+          },
+          {
+            "ru": "Сравни The bird is flying и The birds are flying.",
+            "kk": "The bird is flying және The birds are flying салыстыр.",
+            "en": "Compare The bird is flying and The birds are flying."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Look! указывает на действие прямо сейчас.",
+            "kk": "Look! дәл қазір болып жатқан әрекетті көрсетеді.",
+            "en": "Look! signals an action in progress."
+          },
+          {
+            "ru": "Present Continuous: am/is/are + V-ing; форма be согласуется с подлежащим.",
+            "kk": "Present Continuous: am/is/are + V-ing; be бастауышпен қиысады.",
+            "en": "Present continuous: am/is/are + V-ing, with subject agreement."
+          },
+          {
+            "ru": "The cat — единственное число; is + climbing описывает действие сейчас. Смотри! Кошка забирается на дерево.",
+            "kk": "The cat жекеше түрде; is + climbing қазіргі әрекетті сипаттайды. Қара! Мысық ағашқа өрмелеп барады.",
+            "en": "The cat is singular; is + climbing describes an action in progress."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: Look! The cat is climbing up the tree.",
+          "kk": "Толық сөйлем: Look! The cat is climbing up the tree.",
+          "en": "Complete sentence: Look! The cat is climbing up the tree."
+        },
+        "trap": {
+          "ru": "climbs yesterday смешивает настоящее и прошлое.",
+          "kk": "climbs yesterday осы шақ пен өткен шақты араластырады.",
+          "en": "climbs yesterday mixes present and past."
+        },
+        "alternative": {
+          "ru": "Сравни The bird is flying и The birds are flying.",
+          "kk": "The bird is flying және The birds are flying салыстыр.",
+          "en": "Compare The bird is flying and The birds are flying."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Look! The dog ___ across the yard. (run)",
+            "kk": "Бос орынды толтыр: Look! The dog ___ across the yard. (run)",
+            "en": "Complete: Look! The dog ___ across the yard. (run)"
+          },
+          "answer": "is running",
+          "solution": {
+            "ru": "Dog — единственное число; run → running (удваиваем n).",
+            "kk": "Dog жекеше; run → running (n қосарланады).",
+            "en": "Dog is singular; run → running doubles n."
+          }
+        },
+        "option_rationales": {
+          "climbs yesterday": {
+            "ru": "climbs yesterday смешивает настоящее и прошлое.",
+            "kk": "climbs yesterday осы шақ пен өткен шақты араластырады.",
+            "en": "climbs yesterday mixes present and past."
+          },
+          "climb": {
+            "ru": "climb не согласуется и не выражает процесс.",
+            "kk": "climb қиыспайды және үдерісті білдірмейді.",
+            "en": "climb lacks agreement and progressive aspect."
+          },
+          "is climbing": {
+            "ru": "is climbing соответствует подлежащему и контексту.",
+            "kk": "is climbing бастауыш пен мәнмәтінге сай.",
+            "en": "is climbing matches subject and context."
+          },
+          "has climb": {
+            "ru": "has climb нарушает форму причастия.",
+            "kk": "has climb есімше формасын бұзады.",
+            "en": "has climb uses an invalid participle."
+          }
+        }
       }
     },
     {
@@ -1329,6 +1427,104 @@
       "transfer": {
         "stem_en": "Yesterday I ___ my room. (clean)",
         "answer_en": "cleaned"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Simple для правильных глаголов: V + -ed.",
+          "kk": "Дұрыс етістіктердің Past Simple формасы: V + -ed.",
+          "en": "Regular past simple: V + -ed."
+        },
+        "hint": {
+          "ru": "Last Saturday — завершённый момент в прошлом.",
+          "kk": "Last Saturday өткен шақтағы аяқталған уақыт.",
+          "en": "Last Saturday is a finished past time."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Last Saturday — завершённый момент в прошлом.",
+            "kk": "Last Saturday өткен шақтағы аяқталған уақыт.",
+            "en": "Last Saturday is a finished past time."
+          },
+          {
+            "ru": "Past Simple для правильных глаголов: V + -ed.",
+            "kk": "Дұрыс етістіктердің Past Simple формасы: V + -ed.",
+            "en": "Regular past simple: V + -ed."
+          },
+          {
+            "ru": "Сравни Today we walk и Yesterday we walked.",
+            "kk": "Today we walk және Yesterday we walked салыстыр.",
+            "en": "Compare Today we walk and Yesterday we walked."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Last Saturday — завершённый момент в прошлом.",
+            "kk": "Last Saturday өткен шақтағы аяқталған уақыт.",
+            "en": "Last Saturday is a finished past time."
+          },
+          {
+            "ru": "Past Simple для правильных глаголов: V + -ed.",
+            "kk": "Дұрыс етістіктердің Past Simple формасы: V + -ed.",
+            "en": "Regular past simple: V + -ed."
+          },
+          {
+            "ru": "Visit → visited. В прошлую субботу мы посетили научную выставку.",
+            "kk": "Visit → visited. Өткен сенбіде біз ғылыми көрмеге бардық.",
+            "en": "Visit becomes visited for a completed past event."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: Last Saturday we visited a science exhibition.",
+          "kk": "Толық сөйлем: Last Saturday we visited a science exhibition.",
+          "en": "Complete sentence: Last Saturday we visited a science exhibition."
+        },
+        "trap": {
+          "ru": "Visit — настоящее или основная форма.",
+          "kk": "Visit осы шақ не негізгі форма.",
+          "en": "Visit is present/base form."
+        },
+        "alternative": {
+          "ru": "Сравни Today we walk и Yesterday we walked.",
+          "kk": "Today we walk және Yesterday we walked салыстыр.",
+          "en": "Compare Today we walk and Yesterday we walked."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Yesterday I ___ my room. (clean)",
+            "kk": "Бос орынды толтыр: Yesterday I ___ my room. (clean)",
+            "en": "Complete: Yesterday I ___ my room. (clean)"
+          },
+          "answer": "cleaned",
+          "solution": {
+            "ru": "Yesterday задаёт прошлое; clean → cleaned.",
+            "kk": "Yesterday өткен шақты көрсетеді; clean → cleaned.",
+            "en": "Yesterday sets past time; clean → cleaned."
+          }
+        },
+        "option_rationales": {
+          "visited": {
+            "ru": "Visited — правильная прошедшая форма.",
+            "kk": "Visited дұрыс өткен шақ формасы.",
+            "en": "Visited is the correct past form."
+          },
+          "visit": {
+            "ru": "Visit — настоящее или основная форма.",
+            "kk": "Visit осы шақ не негізгі форма.",
+            "en": "Visit is present/base form."
+          },
+          "are visiting": {
+            "ru": "Are visiting — процесс сейчас.",
+            "kk": "Are visiting қазіргі үдеріс.",
+            "en": "Are visiting describes a present process."
+          },
+          "have visit": {
+            "ru": "Have visit неверно: нужно причастие; завершённая дата требует past simple.",
+            "kk": "Have visit қате: есімше қажет; аяқталған уақыт Past Simple-ді талап етеді.",
+            "en": "Have visit lacks a participle; the finished date favors past simple."
+          }
+        }
       }
     },
     {
@@ -1358,6 +1554,104 @@
       "transfer": {
         "stem_en": "I ___ a book when the phone rang. (read)",
         "answer_en": "was reading"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Continuous: was/were + V-ing для процесса в определённый момент прошлого.",
+          "kk": "Past Continuous: was/were + V-ing өткен шақтағы белгілі сәттегі үдеріс үшін.",
+          "en": "Past continuous: was/were + V-ing for an ongoing past action."
+        },
+        "hint": {
+          "ru": "When the lights went out — короткое событие внутри более длительного действия.",
+          "kk": "When the lights went out ұзақ әрекет ішіндегі қысқа оқиға.",
+          "en": "When the lights went out interrupts an ongoing event."
+        },
+        "progressive_hints": [
+          {
+            "ru": "When the lights went out — короткое событие внутри более длительного действия.",
+            "kk": "When the lights went out ұзақ әрекет ішіндегі қысқа оқиға.",
+            "en": "When the lights went out interrupts an ongoing event."
+          },
+          {
+            "ru": "Past Continuous: was/were + V-ing для процесса в определённый момент прошлого.",
+            "kk": "Past Continuous: was/were + V-ing өткен шақтағы белгілі сәттегі үдеріс үшін.",
+            "en": "Past continuous: was/were + V-ing for an ongoing past action."
+          },
+          {
+            "ru": "Сравни I was walking when it began to rain.",
+            "kk": "I was walking when it began to rain сөйлемін қара.",
+            "en": "Compare I was walking when it began to rain."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "When the lights went out — короткое событие внутри более длительного действия.",
+            "kk": "When the lights went out ұзақ әрекет ішіндегі қысқа оқиға.",
+            "en": "When the lights went out interrupts an ongoing event."
+          },
+          {
+            "ru": "Past Continuous: was/were + V-ing для процесса в определённый момент прошлого.",
+            "kk": "Past Continuous: was/were + V-ing өткен шақтағы белгілі сәттегі үдеріс үшін.",
+            "en": "Past continuous: was/were + V-ing for an ongoing past action."
+          },
+          {
+            "ru": "I требует was; cooking показывает процесс, прерванный отключением света. Я готовил ужин, когда погас свет.",
+            "kk": "I үшін was қажет; cooking жарық сөнгенде жалғасып жатқан әрекетті көрсетеді. Жарық сөнгенде мен кешкі ас әзірлеп жаттым.",
+            "en": "I takes was; cooking was ongoing when the lights went out."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: At 8 p.m. yesterday, I was cooking dinner when the lights went out.",
+          "kk": "Толық сөйлем: At 8 p.m. yesterday, I was cooking dinner when the lights went out.",
+          "en": "Complete sentence: At 8 p.m. yesterday, I was cooking dinner when the lights went out."
+        },
+        "trap": {
+          "ru": "Cook не выражает прошлое.",
+          "kk": "Cook өткен шақты білдірмейді.",
+          "en": "Cook does not mark past time."
+        },
+        "alternative": {
+          "ru": "Сравни I was walking when it began to rain.",
+          "kk": "I was walking when it began to rain сөйлемін қара.",
+          "en": "Compare I was walking when it began to rain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I ___ a book when the phone rang. (read)",
+            "kk": "Бос орынды толтыр: I ___ a book when the phone rang. (read)",
+            "en": "Complete: I ___ a book when the phone rang. (read)"
+          },
+          "answer": "was reading",
+          "solution": {
+            "ru": "Reading было в процессе при звонке; I + was + reading.",
+            "kk": "Қоңырау соғылғанда оқу жалғасып жатты; I + was + reading.",
+            "en": "Reading was ongoing when the phone rang: I + was + reading."
+          }
+        },
+        "option_rationales": {
+          "cook": {
+            "ru": "Cook не выражает прошлое.",
+            "kk": "Cook өткен шақты білдірмейді.",
+            "en": "Cook does not mark past time."
+          },
+          "have cooked": {
+            "ru": "Have cooked связывает событие с настоящим.",
+            "kk": "Have cooked оқиғаны осы шақпен байланыстырады.",
+            "en": "Have cooked links to the present."
+          },
+          "will cook": {
+            "ru": "Will cook относится к будущему.",
+            "kk": "Will cook келер шаққа қатысты.",
+            "en": "Will cook is future."
+          },
+          "was cooking": {
+            "ru": "Was cooking — процесс в прошлом.",
+            "kk": "Was cooking өткен шақтағы үдеріс.",
+            "en": "Was cooking is ongoing in the past."
+          }
+        }
       }
     },
     {
@@ -1387,6 +1681,104 @@
       "transfer": {
         "stem_en": "Someone is knocking. I ___ open the door.",
         "answer_en": "will"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для решения в момент речи обычно используется will + V1.",
+          "kk": "Сөйлеу сәтінде қабылданған шешімге әдетте will + V1 қолданылады.",
+          "en": "Spontaneous decisions typically use will + base verb."
+        },
+        "hint": {
+          "ru": "I have just decided — решение только что принято.",
+          "kk": "I have just decided — шешім жаңа ғана қабылданды.",
+          "en": "I have just decided marks a spontaneous decision."
+        },
+        "progressive_hints": [
+          {
+            "ru": "I have just decided — решение только что принято.",
+            "kk": "I have just decided — шешім жаңа ғана қабылданды.",
+            "en": "I have just decided marks a spontaneous decision."
+          },
+          {
+            "ru": "Для решения в момент речи обычно используется will + V1.",
+            "kk": "Сөйлеу сәтінде қабылданған шешімге әдетте will + V1 қолданылады.",
+            "en": "Spontaneous decisions typically use will + base verb."
+          },
+          {
+            "ru": "Сравни It's cold. I'll close the window.",
+            "kk": "It's cold. I'll close the window сөйлемін қара.",
+            "en": "Compare It's cold. I'll close the window."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "I have just decided — решение только что принято.",
+            "kk": "I have just decided — шешім жаңа ғана қабылданды.",
+            "en": "I have just decided marks a spontaneous decision."
+          },
+          {
+            "ru": "Для решения в момент речи обычно используется will + V1.",
+            "kk": "Сөйлеу сәтінде қабылданған шешімге әдетте will + V1 қолданылады.",
+            "en": "Spontaneous decisions typically use will + base verb."
+          },
+          {
+            "ru": "Will answer выражает намерение ответить сейчас. Телефон звонит; я отвечу.",
+            "kk": "Will answer қазір жауап беру ниетін білдіреді. Телефон соғылып жатыр; мен жауап беремін.",
+            "en": "Will answer expresses the just-made decision."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The phone is ringing. I have just decided to answer it. I will answer it.",
+          "kk": "Толық сөйлем: The phone is ringing. I have just decided to answer it. I will answer it.",
+          "en": "Complete sentence: The phone is ringing. I have just decided to answer it. I will answer it."
+        },
+        "trap": {
+          "ru": "Answered — прошедшее время.",
+          "kk": "Answered өткен шақ.",
+          "en": "Answered is past."
+        },
+        "alternative": {
+          "ru": "Сравни It's cold. I'll close the window.",
+          "kk": "It's cold. I'll close the window сөйлемін қара.",
+          "en": "Compare It's cold. I'll close the window."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Someone is knocking. I ___ open the door.",
+            "kk": "Бос орынды толтыр: Someone is knocking. I ___ open the door.",
+            "en": "Complete: Someone is knocking. I ___ open the door."
+          },
+          "answer": "will",
+          "solution": {
+            "ru": "После пропуска уже есть open; достаточно вспомогательного will.",
+            "kk": "Бос орыннан кейін open бар; will көмекшісі жеткілікті.",
+            "en": "Open is already supplied; only will is needed."
+          }
+        },
+        "option_rationales": {
+          "answered": {
+            "ru": "Answered — прошедшее время.",
+            "kk": "Answered өткен шақ.",
+            "en": "Answered is past."
+          },
+          "will answer": {
+            "ru": "Will answer выражает спонтанное решение.",
+            "kk": "Will answer жедел шешімді білдіреді.",
+            "en": "Will answer expresses a spontaneous decision."
+          },
+          "am answer": {
+            "ru": "Am answer грамматически неверно.",
+            "kk": "Am answer грамматикалық қате.",
+            "en": "Am answer is ungrammatical."
+          },
+          "answers": {
+            "ru": "Answers не согласуется с I.",
+            "kk": "Answers I-мен қиыспайды.",
+            "en": "Answers does not agree with I."
+          }
+        }
       }
     },
     {
@@ -1416,6 +1808,104 @@
       "transfer": {
         "stem_en": "You ___ enter this room; entry is forbidden.",
         "answer_en": "mustn't"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Must not (mustn't) выражает запрет; don't have to — отсутствие необходимости.",
+          "kk": "Must not (mustn't) тыйымды, don't have to қажеттіліктің жоқтығын білдіреді.",
+          "en": "Must not expresses prohibition; don't have to means no obligation."
+        },
+        "hint": {
+          "ru": "Forbids означает запрещает, а не освобождает от обязанности.",
+          "kk": "Forbids тыйым салуды білдіреді, міндеттен босатуды емес.",
+          "en": "Forbids signals prohibition, not lack of obligation."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Forbids означает запрещает, а не освобождает от обязанности.",
+            "kk": "Forbids тыйым салуды білдіреді, міндеттен босатуды емес.",
+            "en": "Forbids signals prohibition, not lack of obligation."
+          },
+          {
+            "ru": "Must not (mustn't) выражает запрет; don't have to — отсутствие необходимости.",
+            "kk": "Must not (mustn't) тыйымды, don't have to қажеттіліктің жоқтығын білдіреді.",
+            "en": "Must not expresses prohibition; don't have to means no obligation."
+          },
+          {
+            "ru": "Сравни You mustn't smoke here и You don't have to wait.",
+            "kk": "You mustn't smoke here және You don't have to wait салыстыр.",
+            "en": "Compare prohibition with optional action."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Forbids означает запрещает, а не освобождает от обязанности.",
+            "kk": "Forbids тыйым салуды білдіреді, міндеттен босатуды емес.",
+            "en": "Forbids signals prohibition, not lack of obligation."
+          },
+          {
+            "ru": "Must not (mustn't) выражает запрет; don't have to — отсутствие необходимости.",
+            "kk": "Must not (mustn't) тыйымды, don't have to қажеттіліктің жоқтығын білдіреді.",
+            "en": "Must not expresses prohibition; don't have to means no obligation."
+          },
+          {
+            "ru": "Запрещено трогать провод; mustn't touch. Это не выбор, а запрет.",
+            "kk": "Сымды ұстауға тыйым салынған; mustn't touch. Бұл таңдау емес, тыйым.",
+            "en": "Mustn't touch expresses a prohibition."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The safety notice explicitly forbids touching the exposed wire. You mustn't touch it.",
+          "kk": "Толық сөйлем: The safety notice explicitly forbids touching the exposed wire. You mustn't touch it.",
+          "en": "Complete sentence: The safety notice explicitly forbids touching the exposed wire. You mustn't touch it."
+        },
+        "trap": {
+          "ru": "Don't have to разрешает не делать, но не запрещает.",
+          "kk": "Don't have to істемеуге рұқсат береді, бірақ тыймайды.",
+          "en": "Don't have to makes an action optional."
+        },
+        "alternative": {
+          "ru": "Сравни You mustn't smoke here и You don't have to wait.",
+          "kk": "You mustn't smoke here және You don't have to wait салыстыр.",
+          "en": "Compare prohibition with optional action."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: You ___ enter this room; entry is forbidden.",
+            "kk": "Бос орынды толтыр: You ___ enter this room; entry is forbidden.",
+            "en": "Complete: You ___ enter this room; entry is forbidden."
+          },
+          "answer": "mustn't",
+          "solution": {
+            "ru": "Entry is forbidden прямо указывает на запрет.",
+            "kk": "Entry is forbidden тікелей тыйымды көрсетеді.",
+            "en": "Entry is forbidden explicitly signals prohibition."
+          }
+        },
+        "option_rationales": {
+          "mustn't": {
+            "ru": "Mustn't выражает запрет.",
+            "kk": "Mustn't тыйымды білдіреді.",
+            "en": "Mustn't expresses prohibition."
+          },
+          "don't have to": {
+            "ru": "Don't have to разрешает не делать, но не запрещает.",
+            "kk": "Don't have to істемеуге рұқсат береді, бірақ тыймайды.",
+            "en": "Don't have to makes an action optional."
+          },
+          "must": {
+            "ru": "Must требует действия, противоположного запрету.",
+            "kk": "Must тыйымға қарсы міндетті білдіреді.",
+            "en": "Must imposes the opposite obligation."
+          },
+          "need to": {
+            "ru": "Need to выражает необходимость.",
+            "kk": "Need to қажеттілікті білдіреді.",
+            "en": "Need to expresses necessity."
+          }
+        }
       }
     },
     {
@@ -1445,6 +1935,104 @@
       "transfer": {
         "stem_en": "Attendance is optional, so you ___ attend.",
         "answer_en": "don't have to"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Don't have to выражает отсутствие обязанности; must и need to — необходимость.",
+          "kk": "Don't have to міндеттің жоқтығын, must және need to қажеттілікті білдіреді.",
+          "en": "Don't have to means no obligation; must and need to express necessity."
+        },
+        "hint": {
+          "ru": "Free означает, что оплата не требуется.",
+          "kk": "Free төлем қажет емес екенін білдіреді.",
+          "en": "Free means payment is not required."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Free означает, что оплата не требуется.",
+            "kk": "Free төлем қажет емес екенін білдіреді.",
+            "en": "Free means payment is not required."
+          },
+          {
+            "ru": "Don't have to выражает отсутствие обязанности; must и need to — необходимость.",
+            "kk": "Don't have to міндеттің жоқтығын, must және need to қажеттілікті білдіреді.",
+            "en": "Don't have to means no obligation; must and need to express necessity."
+          },
+          {
+            "ru": "Сравни optional и compulsory: какое значение подходит бесплатному билету?",
+            "kk": "Optional және compulsory салыстыр: тегін билетке қай мағына сәйкес?",
+            "en": "Compare optional and compulsory: which fits a free ticket?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Free означает, что оплата не требуется.",
+            "kk": "Free төлем қажет емес екенін білдіреді.",
+            "en": "Free means payment is not required."
+          },
+          {
+            "ru": "Don't have to выражает отсутствие обязанности; must и need to — необходимость.",
+            "kk": "Don't have to міндеттің жоқтығын, must және need to қажеттілікті білдіреді.",
+            "en": "Don't have to means no obligation; must and need to express necessity."
+          },
+          {
+            "ru": "Don't have to pay: платить необязательно. Это не означает запрет платить.",
+            "kk": "Don't have to pay: төлеу міндетті емес. Бұл төлеуге тыйым емес.",
+            "en": "Don't have to pay means payment is unnecessary, not prohibited."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The ticket is free, so you don't have to pay.",
+          "kk": "Толық сөйлем: The ticket is free, so you don't have to pay.",
+          "en": "Complete sentence: The ticket is free, so you don't have to pay."
+        },
+        "trap": {
+          "ru": "Must требует оплаты.",
+          "kk": "Must төлеуді міндеттейді.",
+          "en": "Must imposes payment."
+        },
+        "alternative": {
+          "ru": "Сравни optional и compulsory: какое значение подходит бесплатному билету?",
+          "kk": "Optional және compulsory салыстыр: тегін билетке қай мағына сәйкес?",
+          "en": "Compare optional and compulsory: which fits a free ticket?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Attendance is optional, so you ___ attend.",
+            "kk": "Бос орынды толтыр: Attendance is optional, so you ___ attend.",
+            "en": "Complete: Attendance is optional, so you ___ attend."
+          },
+          "answer": "don't have to",
+          "solution": {
+            "ru": "Optional означает, что посещение необязательно.",
+            "kk": "Optional қатысу міндетті емес дегенді білдіреді.",
+            "en": "Optional attendance means no obligation."
+          }
+        },
+        "option_rationales": {
+          "must": {
+            "ru": "Must требует оплаты.",
+            "kk": "Must төлеуді міндеттейді.",
+            "en": "Must imposes payment."
+          },
+          "have to": {
+            "ru": "Have to означает обязанность.",
+            "kk": "Have to міндетті білдіреді.",
+            "en": "Have to expresses obligation."
+          },
+          "don't have to": {
+            "ru": "Don't have to снимает обязанность.",
+            "kk": "Don't have to міндеттің жоқтығын білдіреді.",
+            "en": "Don't have to removes obligation."
+          },
+          "need to": {
+            "ru": "Need to означает необходимость.",
+            "kk": "Need to қажеттілікті білдіреді.",
+            "en": "Need to expresses necessity."
+          }
+        }
       }
     },
     {
@@ -1474,6 +2062,104 @@
       "transfer": {
         "stem_en": "This box is ___ than that one. (light)",
         "answer_en": "lighter"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Короткие односложные прилагательные обычно получают -er в сравнительной степени.",
+          "kk": "Қысқа бір буынды сын есімдер салыстырмалы шырайда әдетте -er алады.",
+          "en": "One-syllable adjectives normally take -er in the comparative."
+        },
+        "hint": {
+          "ru": "Than показывает сравнение двух маршрутов.",
+          "kk": "Than екі бағыттың салыстырылуын көрсетеді.",
+          "en": "Than signals comparison of two routes."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Than показывает сравнение двух маршрутов.",
+            "kk": "Than екі бағыттың салыстырылуын көрсетеді.",
+            "en": "Than signals comparison of two routes."
+          },
+          {
+            "ru": "Короткие односложные прилагательные обычно получают -er в сравнительной степени.",
+            "kk": "Қысқа бір буынды сын есімдер салыстырмалы шырайда әдетте -er алады.",
+            "en": "One-syllable adjectives normally take -er in the comparative."
+          },
+          {
+            "ru": "Сравни tall → taller than; не используй одновременно more и -er.",
+            "kk": "Tall → taller than салыстыр; more мен -er-ді бірге қолданба.",
+            "en": "Compare tall → taller than; do not combine more and -er."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Than показывает сравнение двух маршрутов.",
+            "kk": "Than екі бағыттың салыстырылуын көрсетеді.",
+            "en": "Than signals comparison of two routes."
+          },
+          {
+            "ru": "Короткие односложные прилагательные обычно получают -er в сравнительной степени.",
+            "kk": "Қысқа бір буынды сын есімдер салыстырмалы шырайда әдетте -er алады.",
+            "en": "One-syllable adjectives normally take -er in the comparative."
+          },
+          {
+            "ru": "Short → shorter; этот маршрут короче старого.",
+            "kk": "Short → shorter; бұл бағыт бұрынғысынан қысқа.",
+            "en": "Short becomes shorter for comparison."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: This route is shorter than the old one.",
+          "kk": "Толық сөйлем: This route is shorter than the old one.",
+          "en": "Complete sentence: This route is shorter than the old one."
+        },
+        "trap": {
+          "ru": "Shortest — превосходная степень.",
+          "kk": "Shortest күшейтпелі шырай.",
+          "en": "Shortest is superlative."
+        },
+        "alternative": {
+          "ru": "Сравни tall → taller than; не используй одновременно more и -er.",
+          "kk": "Tall → taller than салыстыр; more мен -er-ді бірге қолданба.",
+          "en": "Compare tall → taller than; do not combine more and -er."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: This box is ___ than that one. (light)",
+            "kk": "Бос орынды толтыр: This box is ___ than that one. (light)",
+            "en": "Complete: This box is ___ than that one. (light)"
+          },
+          "answer": "lighter",
+          "solution": {
+            "ru": "Light — односложное прилагательное: light → lighter.",
+            "kk": "Light бір буынды сын есім: light → lighter.",
+            "en": "Light is monosyllabic: light → lighter."
+          }
+        },
+        "option_rationales": {
+          "shortest": {
+            "ru": "Shortest — превосходная степень.",
+            "kk": "Shortest күшейтпелі шырай.",
+            "en": "Shortest is superlative."
+          },
+          "more short": {
+            "ru": "More short не является обычной сравнительной формой short.",
+            "kk": "More short short сөзінің қалыпты салыстырмалы формасы емес.",
+            "en": "More short is not the normal comparative of short."
+          },
+          "as short": {
+            "ru": "As short требует as, а не than.",
+            "kk": "As short құрылымы than емес, as талап етеді.",
+            "en": "As short requires as, not than."
+          },
+          "shorter": {
+            "ru": "Shorter сочетается с than.",
+            "kk": "Shorter than-мен қолданылады.",
+            "en": "Shorter combines with than."
+          }
+        }
       }
     },
     {
@@ -1503,6 +2189,104 @@
       "transfer": {
         "stem_en": "Of all the rooms, this is ___ . (small)",
         "answer_en": "the smallest"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Превосходная степень короткого прилагательного: the + adjective-est.",
+          "kk": "Қысқа сын есімнің ең жоғарғы дәрежесі: the + adjective-est.",
+          "en": "Short-adjective superlative: the + adjective-est."
+        },
+        "hint": {
+          "ru": "Of all five runners выделяет одного из группы.",
+          "kk": "Of all five runners топтан бір адамды бөліп көрсетеді.",
+          "en": "Of all five runners selects one from a group."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Of all five runners выделяет одного из группы.",
+            "kk": "Of all five runners топтан бір адамды бөліп көрсетеді.",
+            "en": "Of all five runners selects one from a group."
+          },
+          {
+            "ru": "Превосходная степень короткого прилагательного: the + adjective-est.",
+            "kk": "Қысқа сын есімнің ең жоғарғы дәрежесі: the + adjective-est.",
+            "en": "Short-adjective superlative: the + adjective-est."
+          },
+          {
+            "ru": "Сравни faster than one runner и the fastest of all.",
+            "kk": "Faster than one runner және the fastest of all салыстыр.",
+            "en": "Contrast a comparative with a group superlative."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Of all five runners выделяет одного из группы.",
+            "kk": "Of all five runners топтан бір адамды бөліп көрсетеді.",
+            "en": "Of all five runners selects one from a group."
+          },
+          {
+            "ru": "Превосходная степень короткого прилагательного: the + adjective-est.",
+            "kk": "Қысқа сын есімнің ең жоғарғы дәрежесі: the + adjective-est.",
+            "en": "Short-adjective superlative: the + adjective-est."
+          },
+          {
+            "ru": "Dana — самая быстрая из пяти: the fastest.",
+            "kk": "Dana бесеуінің ішіндегі ең жылдамы: the fastest.",
+            "en": "Dana is the fastest in the group of five."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: Of all five runners, Dana is the fastest.",
+          "kk": "Толық сөйлем: Of all five runners, Dana is the fastest.",
+          "en": "Complete sentence: Of all five runners, Dana is the fastest."
+        },
+        "trap": {
+          "ru": "Fastest than смешивает две степени сравнения.",
+          "kk": "Fastest than екі шырайды араластырады.",
+          "en": "Fastest than mixes comparative and superlative."
+        },
+        "alternative": {
+          "ru": "Сравни faster than one runner и the fastest of all.",
+          "kk": "Faster than one runner және the fastest of all салыстыр.",
+          "en": "Contrast a comparative with a group superlative."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Of all the rooms, this is ___ . (small)",
+            "kk": "Бос орынды толтыр: Of all the rooms, this is ___ . (small)",
+            "en": "Complete: Of all the rooms, this is ___ . (small)"
+          },
+          "answer": "the smallest",
+          "solution": {
+            "ru": "Of all rooms требует превосходной степени small → the smallest.",
+            "kk": "Of all rooms ең жоғарғы дәрежені қажет етеді: small → the smallest.",
+            "en": "Of all rooms requires the superlative."
+          }
+        },
+        "option_rationales": {
+          "fastest than": {
+            "ru": "Fastest than смешивает две степени сравнения.",
+            "kk": "Fastest than екі шырайды араластырады.",
+            "en": "Fastest than mixes comparative and superlative."
+          },
+          "the fastest": {
+            "ru": "The fastest выделяет максимум в группе.",
+            "kk": "The fastest топтағы ең жоғарғы мәнді білдіреді.",
+            "en": "The fastest identifies the group maximum."
+          },
+          "faster than": {
+            "ru": "Faster than требует объект сравнения после than.",
+            "kk": "Faster than than-нен кейін салыстыру нысанын қажет етеді.",
+            "en": "Faster than needs a comparison object."
+          },
+          "more fast": {
+            "ru": "More fast не стандартная форма superlative.",
+            "kk": "More fast ең жоғарғы дәреженің қалыпты формасы емес.",
+            "en": "More fast is not a standard superlative."
+          }
+        }
       }
     },
     {
@@ -1532,6 +2316,104 @@
       "transfer": {
         "stem_en": "The bus arrives ___ noon.",
         "answer_en": "at"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "At употребляется с точным временем, on — с днями, in — с месяцами и годами.",
+          "kk": "At нақты уақытпен, on күндермен, in айлармен және жылдармен қолданылады.",
+          "en": "At for clock times, on for days, in for months/years."
+        },
+        "hint": {
+          "ru": "10:30 — точное время, не день или месяц.",
+          "kk": "10:30 нақты уақыт, күн не ай емес.",
+          "en": "10:30 is a clock time, not a day or month."
+        },
+        "progressive_hints": [
+          {
+            "ru": "10:30 — точное время, не день или месяц.",
+            "kk": "10:30 нақты уақыт, күн не ай емес.",
+            "en": "10:30 is a clock time, not a day or month."
+          },
+          {
+            "ru": "At употребляется с точным временем, on — с днями, in — с месяцами и годами.",
+            "kk": "At нақты уақытпен, on күндермен, in айлармен және жылдармен қолданылады.",
+            "en": "At for clock times, on for days, in for months/years."
+          },
+          {
+            "ru": "Сравни at six, on Monday, in July.",
+            "kk": "At six, on Monday, in July салыстыр.",
+            "en": "Compare at six, on Monday, in July."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "10:30 — точное время, не день или месяц.",
+            "kk": "10:30 нақты уақыт, күн не ай емес.",
+            "en": "10:30 is a clock time, not a day or month."
+          },
+          {
+            "ru": "At употребляется с точным временем, on — с днями, in — с месяцами и годами.",
+            "kk": "At нақты уақытпен, on күндермен, in айлармен және жылдармен қолданылады.",
+            "en": "At for clock times, on for days, in for months/years."
+          },
+          {
+            "ru": "At 10:30: семинар начинается в 10:30.",
+            "kk": "At 10:30: семинар 10:30-да басталады.",
+            "en": "At 10:30 marks the exact starting time."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The workshop starts at 10:30.",
+          "kk": "Толық сөйлем: The workshop starts at 10:30.",
+          "en": "Complete sentence: The workshop starts at 10:30."
+        },
+        "trap": {
+          "ru": "On используется с днями и датами.",
+          "kk": "On күндер мен даталарға қолданылады.",
+          "en": "On is used for days and dates."
+        },
+        "alternative": {
+          "ru": "Сравни at six, on Monday, in July.",
+          "kk": "At six, on Monday, in July салыстыр.",
+          "en": "Compare at six, on Monday, in July."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The bus arrives ___ noon.",
+            "kk": "Бос орынды толтыр: The bus arrives ___ noon.",
+            "en": "Complete: The bus arrives ___ noon."
+          },
+          "answer": "at",
+          "solution": {
+            "ru": "Noon — конкретный момент суток; at noon.",
+            "kk": "Noon тәуліктің нақты сәті; at noon.",
+            "en": "Noon is a specific time; at noon."
+          }
+        },
+        "option_rationales": {
+          "at": {
+            "ru": "At подходит точному времени.",
+            "kk": "At нақты уақытқа сай.",
+            "en": "At fits clock time."
+          },
+          "on": {
+            "ru": "On используется с днями и датами.",
+            "kk": "On күндер мен даталарға қолданылады.",
+            "en": "On is used for days and dates."
+          },
+          "in": {
+            "ru": "In используется с более широким периодом.",
+            "kk": "In кеңірек уақыт аралығына қолданылады.",
+            "en": "In marks broader periods."
+          },
+          "from of": {
+            "ru": "From of не является подходящим предлогом.",
+            "kk": "From of сәйкес предлог емес.",
+            "en": "From of is not a valid choice."
+          }
+        }
       }
     },
     {
@@ -1561,6 +2443,104 @@
       "transfer": {
         "stem_en": "She waited ___ two hours.",
         "answer_en": "for"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "For + продолжительность; since + начальная точка.",
+          "kk": "For + ұзақтық; since + басталу сәті.",
+          "en": "For + duration; since + starting point."
+        },
+        "hint": {
+          "ru": "Three days отвечает на вопрос «как долго?».",
+          "kk": "Three days «қанша уақыт?» сұрағына жауап береді.",
+          "en": "Three days answers how long."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Three days отвечает на вопрос «как долго?».",
+            "kk": "Three days «қанша уақыт?» сұрағына жауап береді.",
+            "en": "Three days answers how long."
+          },
+          {
+            "ru": "For + продолжительность; since + начальная точка.",
+            "kk": "For + ұзақтық; since + басталу сәті.",
+            "en": "For + duration; since + starting point."
+          },
+          {
+            "ru": "Сравни for a week и since Monday.",
+            "kk": "For a week және since Monday салыстыр.",
+            "en": "Compare for a week and since Monday."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Three days отвечает на вопрос «как долго?».",
+            "kk": "Three days «қанша уақыт?» сұрағына жауап береді.",
+            "en": "Three days answers how long."
+          },
+          {
+            "ru": "For + продолжительность; since + начальная точка.",
+            "kk": "For + ұзақтық; since + басталу сәті.",
+            "en": "For + duration; since + starting point."
+          },
+          {
+            "ru": "For three days: мы пробыли в деревне три дня.",
+            "kk": "For three days: біз ауылда үш күн болдық.",
+            "en": "For three days expresses the duration of the stay."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: We stayed in the village for three days.",
+          "kk": "Толық сөйлем: We stayed in the village for three days.",
+          "en": "Complete sentence: We stayed in the village for three days."
+        },
+        "trap": {
+          "ru": "Since требует начальной точки, не длительности.",
+          "kk": "Since ұзақтықты емес, басталу сәтін қажет етеді.",
+          "en": "Since requires a starting point."
+        },
+        "alternative": {
+          "ru": "Сравни for a week и since Monday.",
+          "kk": "For a week және since Monday салыстыр.",
+          "en": "Compare for a week and since Monday."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: She waited ___ two hours.",
+            "kk": "Бос орынды толтыр: She waited ___ two hours.",
+            "en": "Complete: She waited ___ two hours."
+          },
+          "answer": "for",
+          "solution": {
+            "ru": "Two hours — длительность ожидания, поэтому for.",
+            "kk": "Two hours күту ұзақтығы, сондықтан for.",
+            "en": "Two hours is duration, hence for."
+          }
+        },
+        "option_rationales": {
+          "since": {
+            "ru": "Since требует начальной точки, не длительности.",
+            "kk": "Since ұзақтықты емес, басталу сәтін қажет етеді.",
+            "en": "Since requires a starting point."
+          },
+          "at": {
+            "ru": "At обозначает точный момент.",
+            "kk": "At нақты сәтті білдіреді.",
+            "en": "At marks a point in time."
+          },
+          "for": {
+            "ru": "For обозначает продолжительность.",
+            "kk": "For ұзақтықты білдіреді.",
+            "en": "For expresses duration."
+          },
+          "on": {
+            "ru": "On употребляется с днями/датами, не длительностью.",
+            "kk": "On күндермен/даталармен қолданылады, ұзақтықпен емес.",
+            "en": "On marks days/dates, not duration."
+          }
+        }
       }
     },
     {
