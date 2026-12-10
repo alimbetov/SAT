@@ -234,6 +234,106 @@ MIXED_TIMED_TOPICS = {
         "Trigonometry": "math.geo.right_triangles_trigonometry"
     }
 }
+# CS topic candidates: all source groups inspected; no cross-topic mastery merges.
+CS_TOPICS = {
+    "information_units": "cs.data.units",
+    "byte_bit_reverse": "cs.data.units",
+    "decimal_storage_units": "cs.data.units",
+    "binary": "cs.data.number_representation",
+    "binary_addition": "cs.data.number_representation",
+    "hexadecimal": "cs.data.number_representation",
+    "binary_carry_trace": "cs.data.number_representation",
+    "binary_place_value_zero": "cs.data.number_representation",
+    "hexadecimal_bit_width": "cs.data.number_representation",
+    "image_storage": "cs.data.media_encoding",
+    "pixel_coordinates": "cs.data.media_encoding",
+    "color_depth": "cs.data.media_encoding",
+    "packed_bitmap_rows": "cs.data.media_encoding",
+    "audio_pcm_storage": "cs.data.media_encoding",
+    "text_encoding": "cs.data.text_encoding",
+    "compression_ratio": "cs.data.compression",
+    "files": "cs.data.files",
+    "variables": "cs.programming.variables",
+    "python_reassignment": "cs.programming.variables",
+    "integer_arithmetic": "cs.programming.arithmetic",
+    "integer_division": "cs.programming.arithmetic",
+    "python_precedence": "cs.programming.arithmetic",
+    "integer_division_capacity": "cs.programming.arithmetic",
+    "bitmask_and": "cs.programming.arithmetic",
+    "loops": "cs.programming.control_flow",
+    "conditionals": "cs.programming.control_flow",
+    "nested_loops": "cs.programming.control_flow",
+    "loop_accumulator": "cs.programming.control_flow",
+    "while_trace": "cs.programming.control_flow",
+    "python_repeat_constant": "cs.programming.control_flow",
+    "python_break": "cs.programming.control_flow",
+    "python_continue": "cs.programming.control_flow",
+    "lists": "cs.programming.collections",
+    "list_mutation": "cs.programming.collections",
+    "python_dictionary_count": "cs.programming.collections",
+    "python_slice_step": "cs.programming.collections",
+    "python_list_alias": "cs.programming.collections",
+    "string_slicing": "cs.programming.strings",
+    "python_string_length": "cs.programming.strings",
+    "functions": "cs.programming.functions",
+    "function_scope": "cs.programming.functions",
+    "python_function_composition": "cs.programming.functions",
+    "debugging": "cs.programming.debugging",
+    "logic": "cs.logic.boolean",
+    "boolean_truth_table": "cs.logic.boolean",
+    "boolean_not": "cs.logic.boolean",
+    "logic_or_count": "cs.logic.boolean",
+    "logic_xor_count": "cs.logic.boolean",
+    "logic_boundary_interval": "cs.logic.boolean",
+    "logic_demorgan_count": "cs.logic.boolean",
+    "algorithm_complexity": "cs.algorithms.search",
+    "algorithms": "cs.algorithms.search",
+    "binary_search_steps": "cs.algorithms.search",
+    "bubble_sort_pass": "cs.algorithms.sort",
+    "algorithm_insertion_shift": "cs.algorithms.sort",
+    "euclid_algorithm_trace": "cs.algorithms.numeric",
+    "prefix_sum_trace": "cs.algorithms.numeric",
+    "stack_lifo": "cs.algorithms.data_structures",
+    "queue_fifo": "cs.algorithms.data_structures",
+    "spreadsheet_relative_reference": "cs.spreadsheets.references",
+    "spreadsheet_absolute_reference": "cs.spreadsheets.references",
+    "spreadsheet_relative_column": "cs.spreadsheets.references",
+    "spreadsheet_mixed_reference": "cs.spreadsheets.references",
+    "spreadsheets": "cs.spreadsheets.aggregation",
+    "spreadsheet_sum": "cs.spreadsheets.aggregation",
+    "spreadsheet_count": "cs.spreadsheets.aggregation",
+    "spreadsheet_average": "cs.spreadsheets.aggregation",
+    "spreadsheet_min_max": "cs.spreadsheets.aggregation",
+    "spreadsheet_product": "cs.spreadsheets.aggregation",
+    "spreadsheet_countif": "cs.spreadsheets.aggregation",
+    "spreadsheet_sumif": "cs.spreadsheets.aggregation",
+    "spreadsheet_weighted_average": "cs.spreadsheets.aggregation",
+    "spreadsheet_if": "cs.spreadsheets.conditionals",
+    "databases": "cs.databases.relational",
+    "sql": "cs.databases.filtering",
+    "sql_where_and": "cs.databases.filtering",
+    "sql_aggregation": "cs.databases.aggregation",
+    "sql_null_count": "cs.databases.aggregation",
+    "sql_grouping": "cs.databases.aggregation",
+    "sql_distinct_count": "cs.databases.aggregation",
+    "sql_having_count": "cs.databases.aggregation",
+    "sql_join_cardinality": "cs.databases.joins",
+    "sql_left_join_unmatched": "cs.databases.joins",
+    "hardware": "cs.systems.hardware",
+    "networking": "cs.networking.protocols",
+    "https_scope": "cs.networking.protocols",
+    "network_transfer": "cs.networking.transfer",
+    "cybersecurity": "cs.security.account",
+    "account_mfa": "cs.security.account",
+    "least_privilege": "cs.security.account",
+    "backup_recovery": "cs.security.recovery",
+    "data_privacy": "cs.security.privacy",
+    "ai_privacy_prompt": "cs.security.privacy",
+    "ai_literacy": "cs.ai.literacy",
+    "ai_learning_scaffold": "cs.ai.literacy",
+    "ai_train_test_leakage": "cs.ai.evaluation",
+    "ai_accuracy_imbalance": "cs.ai.evaluation"
+}
 METRICS = ("extra", "hints", "mnemonic", "recall", "transfer")
 
 
@@ -244,6 +344,8 @@ def raw_id(bank, skill):
 
 
 def topic_candidate(bank, skill):
+    if bank == "cs":
+        return CS_TOPICS.get(skill)
     if bank in MIXED_TIMED_TOPICS:
         return MIXED_TIMED_TOPICS[bank].get(skill)
     if bank == "fm" and skill in FOUNDATION_TOPICS:
@@ -367,6 +469,10 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
+    assert len(CS_TOPICS) == 97
+    assert topic_candidate("cs", "sql_left_join_unmatched") == "cs.databases.joins"
+    assert topic_candidate("cs", "logic_demorgan_count") == "cs.logic.boolean"
+    assert topic_candidate("cs", "ai_train_test_leakage") == "cs.ai.evaluation"
     assert len(MIXED_TIMED_TOPICS["mm"]) == 78
     assert len(MIXED_TIMED_TOPICS["tm"]) == 43
     assert topic_candidate("mm", "Linear model") == "math.psd.two_variable_data_scatterplots"
