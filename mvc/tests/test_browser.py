@@ -40,7 +40,8 @@ class BrowserAcceptance(unittest.TestCase):
 
     def labs(self, lang="en"):
         self.visit("/labs?lang=" + lang)
-        expect(self.page.locator(".lab-panel")).to_have_count(11)
+        expect(self.page.locator(".lab-panel")).to_have_count(12)
+        expect(self.page.locator("#regressionLab")).to_have_count(1)
 
     def panel(self, title):
         return self.page.locator(".lab-panel").filter(has=self.page.get_by_role("heading", name=title, exact=True))
@@ -230,6 +231,23 @@ class BrowserAcceptance(unittest.TestCase):
         self.slider(p, 0, 10)
         expect(p.locator(".lab-output")).to_contain_text("Mean = 7")
         expect(p.locator(".lab-output")).to_contain_text("Median = 7")
+
+    def test_regression_lab_fit_and_manual_mode(self):
+        self.labs()
+        p = self.page.locator("#regressionLab")
+        expect(p).to_be_visible()
+        self.slider(p, 0, 0)
+        self.slider(p, 1, 0)
+        output = p.locator(".lab-output")
+        def sse():
+            return float(re.search(r"SSE = ([0-9.]+)", output.inner_text()).group(1))
+        bad = sse()
+        p.get_by_role("button", name="Least-squares line").click()
+        best = sse()
+        self.assertLess(best, bad)
+        self.slider(p, 0, 4)
+        self.assertGreater(sse(), best)
+        expect(p.locator("svg circle")).to_have_count(7)
 
     def test_four_cs_labs(self):
         self.labs()
