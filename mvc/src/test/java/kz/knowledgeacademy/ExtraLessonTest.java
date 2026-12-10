@@ -24,7 +24,19 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(271,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(271,transfers);
+            assertEquals(291,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(291,transfers);
+        }
+    }
+    @Test void algebraLinearEquationsExtraAndTransferKeys(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var expected=java.util.List.of("5","0","7","-5","10","22","6","9","0","6","7","5","5","18","9","infinite","0","9","1","8/3");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=1;n<=20;n++){
+            var lesson=bank.extra("da",n,lang).orElseThrow();
+            assertEquals(3,lesson.steps().size());
+            assertTrue(bank.checkTransfer("da",n,lang,expected.get(n-1)).orElseThrow().correct());
+            assertFalse(bank.checkTransfer("da",n,lang,"wrong answer").orElseThrow().correct());
+            var q=bank.question("da",n,lang);
+            assertEquals(q.options().size(),lesson.options().size());
         }
     }
     @Test void transferUsesSeparateAnswer(){

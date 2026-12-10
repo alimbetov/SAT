@@ -53,7 +53,88 @@
           "kk": "3(x-2)=21"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейное уравнение может содержать переменную в одной или обеих частях. Сначала распознай структуру.",
+          "kk": "Сызықтық теңдеуде айнымалы бір немесе екі жақта болуы мүмкін. Алдымен құрылымын анықта.",
+          "en": "A linear equation may contain the variable on one or both sides. Identify the structure first."
+        },
+        "hint": {
+          "ru": "Найди члены с x по обе стороны знака равенства.",
+          "kk": "Теңдік белгісінің екі жағындағы x бар мүшелерді тап.",
+          "en": "Look for terms containing x on both sides of the equals sign."
+        },
+        "steps": [
+          {
+            "ru": "4x+3=19; 7−2x=15; 3(x−2)=21",
+            "kk": "4x+3=19; 7−2x=15; 3(x−2)=21",
+            "en": "4x+3=19; 7−2x=15; 3(x−2)=21"
+          },
+          {
+            "ru": "В этих трёх уравнениях справа только число.",
+            "kk": "Осы үш теңдеудің оң жағында тек сан бар.",
+            "en": "These three equations have only a number on the right."
+          },
+          {
+            "ru": "5x+8=2x+29: 5x | 2x",
+            "kk": "5x+8=2x+29: 5x | 2x",
+            "en": "5x+8=2x+29: 5x | 2x"
+          }
+        ],
+        "check": {
+          "ru": "Слева и справа есть ненулевой член с x только в третьем варианте.",
+          "kk": "Тек үшінші нұсқаның екі жағында x бар мүше кездеседі.",
+          "en": "Only the third option has a nonzero x term on both sides."
+        },
+        "trap": {
+          "ru": "Скобки не означают, что x есть справа.",
+          "kk": "Жақша x оң жақта бар дегенді білдірмейді.",
+          "en": "Parentheses do not imply x occurs on the right."
+        },
+        "alternative": {
+          "ru": "Подчеркни все вхождения x и раздели уравнение по знаку =.",
+          "kk": "Барлық x-ті белгіле және теңдеуді = белгісімен бөл.",
+          "en": "Underline each x and split the equation at =."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 7x+2=3x+22.",
+            "kk": "7x+2=3x+22 теңдеуін шеш.",
+            "en": "Solve: 7x+2=3x+22."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "4x=20 ⇒ x=5",
+            "kk": "4x=20 ⇒ x=5",
+            "en": "4x=20 ⇒ x=5"
+          }
+        },
+        "option_rationales": {
+          "4x+3=19": {
+            "ru": "4x+3 | 19",
+            "kk": "4x+3 | 19",
+            "en": "4x+3 | 19"
+          },
+          "7-2x=15": {
+            "ru": "7−2x | 15",
+            "kk": "7−2x | 15",
+            "en": "7−2x | 15"
+          },
+          "5x+8=2x+29": {
+            "ru": "5x+8 | 2x+29",
+            "kk": "5x+8 | 2x+29",
+            "en": "5x+8 | 2x+29"
+          },
+          "3(x-2)=21": {
+            "ru": "3x−6 | 21",
+            "kk": "3x−6 | 21",
+            "en": "3x−6 | 21"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-02",
@@ -105,7 +186,88 @@
           "kk": "x=1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После приведения к виду Ax=B при A=0 число решений зависит от B: 0=0 — тождество, 0≠B — противоречие.",
+          "kk": "Ax=B түріне келтіргенде A=0 болса, шешім саны B-ға тәуелді: 0=0 — тепе-теңдік, 0≠B — қайшылық.",
+          "en": "After reduction to Ax=B, A=0 means all real numbers if B=0 and no solution otherwise."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни коэффициенты при x.",
+          "kk": "Жақшаны ашып, x коэффициенттерін салыстыр.",
+          "en": "Expand and compare the coefficients of x."
+        },
+        "steps": [
+          {
+            "ru": "4(x+2)=4x+9",
+            "kk": "4(x+2)=4x+9",
+            "en": "4(x+2)=4x+9"
+          },
+          {
+            "ru": "4x+8=4x+9",
+            "kk": "4x+8=4x+9",
+            "en": "4x+8=4x+9"
+          },
+          {
+            "ru": "8=9",
+            "kk": "8=9",
+            "en": "8=9"
+          }
+        ],
+        "check": {
+          "ru": "Левая часть всегда на 1 меньше правой.",
+          "kk": "Сол жақ әрқашан оң жақтан 1-ге кем.",
+          "en": "The left side is always 1 less than the right."
+        },
+        "trap": {
+          "ru": "Исчезновение x не означает x=0. Сравни оставшиеся постоянные.",
+          "kk": "x жойылса, x=0 деген сөз емес. Қалған тұрақтыларды салыстыр.",
+          "en": "Cancellation of x does not imply x=0. Compare the remaining constants."
+        },
+        "alternative": {
+          "ru": "Одинаковые коэффициенты и постоянные дают совпадающие прямые; разные постоянные — параллельные.",
+          "kk": "Коэффициенттері мен тұрақтылары бірдей түзулер беттеседі; тұрақтылары әртүрлі болса, параллель болады.",
+          "en": "Equal coefficients and constants give coincident lines; different constants give parallel lines."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько действительных решений? Введи 0, 1 или слово infinite: 5(x+1)=5x+8.",
+            "kk": "Неше нақты шешім бар? 0, 1 немесе infinite сөзін енгіз: 5(x+1)=5x+8.",
+            "en": "How many real solutions? Enter 0, 1 or infinite: 5(x+1)=5x+8."
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "5=8 ⇒ 0 solutions",
+            "kk": "5=8 ⇒ 0 solutions",
+            "en": "5=8 ⇒ 0 solutions"
+          }
+        },
+        "option_rationales": {
+          "one solution": {
+            "ru": "Коэффициенты x сокращаются.",
+            "kk": "x коэффициенттері қысқарады.",
+            "en": "The x terms cancel."
+          },
+          "no solution": {
+            "ru": "8≠9",
+            "kk": "8≠9",
+            "en": "8≠9"
+          },
+          "infinitely many solutions": {
+            "ru": "Для тождества нужно 8=9, что неверно.",
+            "kk": "Тепе-теңдік үшін 8=9 керек, ол жалған.",
+            "en": "An identity would require 8=9, which is false."
+          },
+          "x=1": {
+            "ru": "x=1: 12≠13",
+            "kk": "x=1: 12≠13",
+            "en": "x=1: 12≠13"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-03",
@@ -128,7 +290,66 @@
         "ru": "Решите 4x+3=19.",
         "kk": "4x+3=19 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Как отменить постоянное слагаемое, затем коэффициент при x?",
+          "kk": "Тұрақты қосылғышты, кейін x коэффициентін қалай жоюға болады?",
+          "en": "How can you undo the constant term, then the coefficient of x?"
+        },
+        "steps": [
+          {
+            "ru": "4x+3=19",
+            "kk": "4x+3=19",
+            "en": "4x+3=19"
+          },
+          {
+            "ru": "4x=19−3=16",
+            "kk": "4x=19−3=16",
+            "en": "4x=19−3=16"
+          },
+          {
+            "ru": "x=16/4=4",
+            "kk": "x=16/4=4",
+            "en": "x=16/4=4"
+          }
+        ],
+        "check": {
+          "ru": "4·4+3=19",
+          "kk": "4·4+3=19",
+          "en": "4·4+3=19"
+        },
+        "trap": {
+          "ru": "Изменение только одной части нарушает равенство.",
+          "kk": "Тек бір жақты өзгерту теңдікті бұзады.",
+          "en": "Changing only one side breaks equality."
+        },
+        "alternative": {
+          "ru": "Представь весы: убирай одинаковый груз с обеих чаш, затем дели одинаково.",
+          "kk": "Таразыны елестет: екі табақтан бірдей жүкті алып, кейін бірдей бөл.",
+          "en": "Imagine a balance: remove equal weights from both pans, then divide equally."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 6x+5=47.",
+            "kk": "6x+5=47 теңдеуін шеш.",
+            "en": "Solve: 6x+5=47."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "6x=42 ⇒ x=7",
+            "kk": "6x=42 ⇒ x=7",
+            "en": "6x=42 ⇒ x=7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-04",
@@ -151,7 +372,66 @@
         "ru": "Решите 7−2x=15.",
         "kk": "7−2x=15 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Как отменить постоянное слагаемое, затем коэффициент при x?",
+          "kk": "Тұрақты қосылғышты, кейін x коэффициентін қалай жоюға болады?",
+          "en": "How can you undo the constant term, then the coefficient of x?"
+        },
+        "steps": [
+          {
+            "ru": "7−2x=15",
+            "kk": "7−2x=15",
+            "en": "7−2x=15"
+          },
+          {
+            "ru": "−2x=15−7=8",
+            "kk": "−2x=15−7=8",
+            "en": "−2x=15−7=8"
+          },
+          {
+            "ru": "x=8/(−2)=−4",
+            "kk": "x=8/(−2)=−4",
+            "en": "x=8/(−2)=−4"
+          }
+        ],
+        "check": {
+          "ru": "7−2·(−4)=15",
+          "kk": "7−2·(−4)=15",
+          "en": "7−2·(−4)=15"
+        },
+        "trap": {
+          "ru": "Не теряй знак при делении на отрицательный коэффициент.",
+          "kk": "Теріс коэффициентке бөлгенде таңбаны жоғалтпа.",
+          "en": "Do not lose the sign when dividing by a negative coefficient."
+        },
+        "alternative": {
+          "ru": "Построй графики левой и правой частей как функции x; их пересечение даёт решение.",
+          "kk": "Сол және оң жақтың x-ке тәуелді графиктерін сал; қиылысу шешімді береді.",
+          "en": "Graph the left and right sides as functions of x; their intersection gives the solution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 9−3x=24.",
+            "kk": "9−3x=24 теңдеуін шеш.",
+            "en": "Solve: 9−3x=24."
+          },
+          "answer": "-5",
+          "solution": {
+            "ru": "−3x=15 ⇒ x=−5",
+            "kk": "−3x=15 ⇒ x=−5",
+            "en": "−3x=15 ⇒ x=−5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-05",
@@ -174,7 +454,66 @@
         "ru": "Решите 3(x−2)=21.",
         "kk": "3(x−2)=21 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Можно ли сначала разделить обе части на множитель перед скобками?",
+          "kk": "Алдымен екі жақты жақша алдындағы көбейткішке бөлуге бола ма?",
+          "en": "Can you first divide both sides by the factor outside parentheses?"
+        },
+        "steps": [
+          {
+            "ru": "3(x−2)=21",
+            "kk": "3(x−2)=21",
+            "en": "3(x−2)=21"
+          },
+          {
+            "ru": "x−2=21/3=7",
+            "kk": "x−2=21/3=7",
+            "en": "x−2=21/3=7"
+          },
+          {
+            "ru": "x=7+2=9",
+            "kk": "x=7+2=9",
+            "en": "x=7+2=9"
+          }
+        ],
+        "check": {
+          "ru": "3(9−2)=21",
+          "kk": "3(9−2)=21",
+          "en": "3(9−2)=21"
+        },
+        "trap": {
+          "ru": "Множитель перед скобками относится ко всем слагаемым.",
+          "kk": "Жақша алдындағы көбейткіш барлық қосылғышқа қатысты.",
+          "en": "The factor outside parentheses applies to every term."
+        },
+        "alternative": {
+          "ru": "Раскрой скобки: 3x−6=21 ⇒ 3x=27.",
+          "kk": "Жақшаны аш: 3x−6=21 ⇒ 3x=27.",
+          "en": "Expand: 3x−6=21 ⇒ 3x=27."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 4(x−3)=28.",
+            "kk": "4(x−3)=28 теңдеуін шеш.",
+            "en": "Solve: 4(x−3)=28."
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "x−3=7 ⇒ x=10",
+            "kk": "x−3=7 ⇒ x=10",
+            "en": "x−3=7 ⇒ x=10"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-06",
@@ -197,7 +536,66 @@
         "ru": "Решите (x+3)/4=5.",
         "kk": "(x+3)/4=5 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Какая операция отменяет деление на 4?",
+          "kk": "4-ке бөлуді қай амал жояды?",
+          "en": "What operation undoes division by 4?"
+        },
+        "steps": [
+          {
+            "ru": "(x+3)/4=5",
+            "kk": "(x+3)/4=5",
+            "en": "(x+3)/4=5"
+          },
+          {
+            "ru": "x+3=20",
+            "kk": "x+3=20",
+            "en": "x+3=20"
+          },
+          {
+            "ru": "x=20−3=17",
+            "kk": "x=20−3=17",
+            "en": "x=20−3=17"
+          }
+        ],
+        "check": {
+          "ru": "(17+3)/4=5",
+          "kk": "(17+3)/4=5",
+          "en": "(17+3)/4=5"
+        },
+        "trap": {
+          "ru": "Изменение только одной части нарушает равенство.",
+          "kk": "Тек бір жақты өзгерту теңдікті бұзады.",
+          "en": "Changing only one side breaks equality."
+        },
+        "alternative": {
+          "ru": "Представь четыре равные группы по 5: всего 20, затем убери 3.",
+          "kk": "Әрқайсысы 5 болатын төрт топты елестет: барлығы 20, кейін 3-ті азайт.",
+          "en": "Picture four equal groups of 5: total 20, then remove 3."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: (x−2)/5=4.",
+            "kk": "(x−2)/5=4 теңдеуін шеш.",
+            "en": "Solve: (x−2)/5=4."
+          },
+          "answer": "22",
+          "solution": {
+            "ru": "x−2=20 ⇒ x=22",
+            "kk": "x−2=20 ⇒ x=22",
+            "en": "x−2=20 ⇒ x=22"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-07",
@@ -220,7 +618,66 @@
         "ru": "Решите 2(3x−1)=4x+10.",
         "kk": "2(3x−1)=4x+10 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни коэффициенты при x.",
+          "kk": "Жақшаны ашып, x коэффициенттерін салыстыр.",
+          "en": "Expand and compare the coefficients of x."
+        },
+        "steps": [
+          {
+            "ru": "6x−2=4x+10",
+            "kk": "6x−2=4x+10",
+            "en": "6x−2=4x+10"
+          },
+          {
+            "ru": "2x=12",
+            "kk": "2x=12",
+            "en": "2x=12"
+          },
+          {
+            "ru": "x=6",
+            "kk": "x=6",
+            "en": "x=6"
+          }
+        ],
+        "check": {
+          "ru": "2(3·6−1)=34=4·6+10",
+          "kk": "2(3·6−1)=34=4·6+10",
+          "en": "2(3·6−1)=34=4·6+10"
+        },
+        "trap": {
+          "ru": "Множитель перед скобками относится ко всем слагаемым.",
+          "kk": "Жақша алдындағы көбейткіш барлық қосылғышқа қатысты.",
+          "en": "The factor outside parentheses applies to every term."
+        },
+        "alternative": {
+          "ru": "Построй графики левой и правой частей как функции x; их пересечение даёт решение.",
+          "kk": "Сол және оң жақтың x-ке тәуелді графиктерін сал; қиылысу шешімді береді.",
+          "en": "Graph the left and right sides as functions of x; their intersection gives the solution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 3(2x+1)=4x+15.",
+            "kk": "3(2x+1)=4x+15 теңдеуін шеш.",
+            "en": "Solve: 3(2x+1)=4x+15."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "6x+3=4x+15 ⇒ 2x=12 ⇒ x=6",
+            "kk": "6x+3=4x+15 ⇒ 2x=12 ⇒ x=6",
+            "en": "6x+3=4x+15 ⇒ 2x=12 ⇒ x=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-08",
@@ -243,7 +700,66 @@
         "ru": "Услуга стоит $22 первоначально и $6 ежемесячно. Общий счёт $88. За сколько месяцев начислена плата?",
         "kk": "Қызметтің бастапқы ақысы $22, ай сайынғы ақысы $6. Жалпы шот $88. Неше айға ақы есептелген?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Общая стоимость равна фиксированной плате плюс тариф, умноженный на количество.",
+          "kk": "Жалпы құн тұрақты төлем мен тарифтің санға көбейтіндісінің қосындысына тең.",
+          "en": "Total cost equals the fixed fee plus rate times quantity."
+        },
+        "hint": {
+          "ru": "Какая часть суммы не зависит от количества?",
+          "kk": "Соманың қай бөлігі санға тәуелсіз?",
+          "en": "Which part of the total does not depend on quantity?"
+        },
+        "steps": [
+          {
+            "ru": "22+6m=88",
+            "kk": "22+6m=88",
+            "en": "22+6m=88"
+          },
+          {
+            "ru": "6m=88−22=66",
+            "kk": "6m=88−22=66",
+            "en": "6m=88−22=66"
+          },
+          {
+            "ru": "m=66/6=11",
+            "kk": "m=66/6=11",
+            "en": "m=66/6=11"
+          }
+        ],
+        "check": {
+          "ru": "22+6·11=88",
+          "kk": "22+6·11=88",
+          "en": "22+6·11=88"
+        },
+        "trap": {
+          "ru": "Не дели общую сумму на тариф до вычитания фиксированной платы.",
+          "kk": "Тұрақты төлемді алып тастамай, жалпы соманы тарифке бөлме.",
+          "en": "Do not divide the total by the rate before subtracting the fixed fee."
+        },
+        "alternative": {
+          "ru": "Сначала вычти 22 из бюджета, затем посчитай, сколько групп по 6 помещается в остатке.",
+          "kk": "Бюджеттен 22-ні алып таста, қалған сомада 6-дан неше топ барын есепте.",
+          "en": "Remove 22 from the budget and count groups of 6 in the remainder."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Абонентская плата: 14 плюс 8 в месяц. Всего 86. Сколько месяцев?",
+            "kk": "Бастапқы төлем 14, айына 8. Барлығы 86. Неше ай?",
+            "en": "A fee of 14 plus 8 per month totals 86. How many months?"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "(86−14)/8=9",
+            "kk": "(86−14)/8=9",
+            "en": "(86−14)/8=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-09",
@@ -295,7 +811,88 @@
           "kk": "Шешімдер шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После приведения к виду Ax=B при A=0 число решений зависит от B: 0=0 — тождество, 0≠B — противоречие.",
+          "kk": "Ax=B түріне келтіргенде A=0 болса, шешім саны B-ға тәуелді: 0=0 — тепе-теңдік, 0≠B — қайшылық.",
+          "en": "After reduction to Ax=B, A=0 means all real numbers if B=0 and no solution otherwise."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни коэффициенты при x.",
+          "kk": "Жақшаны ашып, x коэффициенттерін салыстыр.",
+          "en": "Expand and compare the coefficients of x."
+        },
+        "steps": [
+          {
+            "ru": "4x+8=4x+9",
+            "kk": "4x+8=4x+9",
+            "en": "4x+8=4x+9"
+          },
+          {
+            "ru": "4x−4x=9−8",
+            "kk": "4x−4x=9−8",
+            "en": "4x−4x=9−8"
+          },
+          {
+            "ru": "0=1",
+            "kk": "0=1",
+            "en": "0=1"
+          }
+        ],
+        "check": {
+          "ru": "4(x+2)−(4x+9)=−1",
+          "kk": "4(x+2)−(4x+9)=−1",
+          "en": "4(x+2)−(4x+9)=−1"
+        },
+        "trap": {
+          "ru": "Исчезновение x не означает x=0. Сравни оставшиеся постоянные.",
+          "kk": "x жойылса, x=0 деген сөз емес. Қалған тұрақтыларды салыстыр.",
+          "en": "Cancellation of x does not imply x=0. Compare the remaining constants."
+        },
+        "alternative": {
+          "ru": "Одинаковые коэффициенты и постоянные дают совпадающие прямые; разные постоянные — параллельные.",
+          "kk": "Коэффициенттері мен тұрақтылары бірдей түзулер беттеседі; тұрақтылары әртүрлі болса, параллель болады.",
+          "en": "Equal coefficients and constants give coincident lines; different constants give parallel lines."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько действительных решений? Введи 0, 1 или слово infinite: 3(x−2)=3x−4.",
+            "kk": "Неше нақты шешім бар? 0, 1 немесе infinite сөзін енгіз: 3(x−2)=3x−4.",
+            "en": "How many real solutions? Enter 0, 1 or infinite: 3(x−2)=3x−4."
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "−6=−4 ⇒ 0 solutions",
+            "kk": "−6=−4 ⇒ 0 solutions",
+            "en": "−6=−4 ⇒ 0 solutions"
+          }
+        },
+        "option_rationales": {
+          "x=1/4": {
+            "ru": "x=1/4: 9≠10",
+            "kk": "x=1/4: 9≠10",
+            "en": "x=1/4: 9≠10"
+          },
+          "x=1": {
+            "ru": "x=1: 12≠13",
+            "kk": "x=1: 12≠13",
+            "en": "x=1: 12≠13"
+          },
+          "no solution": {
+            "ru": "0≠1",
+            "kk": "0≠1",
+            "en": "0≠1"
+          },
+          "infinitely many solutions": {
+            "ru": "Тождество потребовало бы 0=1.",
+            "kk": "Тепе-теңдік үшін 0=1 қажет болар еді.",
+            "en": "An identity would require 0=1."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-1-10",
@@ -318,7 +915,66 @@
         "ru": "Уравнение (k+1)x−5=13 имеет решение x=3. Найдите k.",
         "kk": "(k+1)x−5=13 теңдеуінің шешімі x=3. k мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если корень известен, подставь его вместо x. Если равенство должно быть тождеством, сравни коэффициенты и постоянные.",
+          "kk": "Түбір белгілі болса, оны x орнына қой. Тепе-теңдік үшін коэффициенттер мен тұрақты мүшелерді салыстыр.",
+          "en": "Substitute a known root for x. For an identity, match coefficients and constants."
+        },
+        "hint": {
+          "ru": "Подставь заданный корень, прежде чем искать параметр.",
+          "kk": "Параметрді іздемес бұрын берілген түбірді қой.",
+          "en": "Substitute the given root before finding the parameter."
+        },
+        "steps": [
+          {
+            "ru": "3(k+1)−5=13",
+            "kk": "3(k+1)−5=13",
+            "en": "3(k+1)−5=13"
+          },
+          {
+            "ru": "3(k+1)=18",
+            "kk": "3(k+1)=18",
+            "en": "3(k+1)=18"
+          },
+          {
+            "ru": "k+1=6 ⇒ k=5",
+            "kk": "k+1=6 ⇒ k=5",
+            "en": "k+1=6 ⇒ k=5"
+          }
+        ],
+        "check": {
+          "ru": "(5+1)·3−5=13",
+          "kk": "(5+1)·3−5=13",
+          "en": "(5+1)·3−5=13"
+        },
+        "trap": {
+          "ru": "Не путай параметр с уже заданным корнем x.",
+          "kk": "Параметрді берілген x түбірімен шатастырма.",
+          "en": "Do not confuse the parameter with the given root x."
+        },
+        "alternative": {
+          "ru": "Перенеси −5 вправо, раздели на известный x=3, затем вычти 1.",
+          "kk": "−5-ті оң жаққа өткізіп, белгілі x=3-ке бөл, кейін 1-ді азайт.",
+          "en": "Move −5 to the right, divide by known x=3, then subtract 1."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Если (k−2)x+4=24 имеет корень x=5, найди k.",
+            "kk": "(k−2)x+4=24 теңдеуінің түбірі x=5 болса, k-ны тап.",
+            "en": "If (k−2)x+4=24 has root x=5, find k."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "5(k−2)=20 ⇒ k=6",
+            "kk": "5(k−2)=20 ⇒ k=6",
+            "en": "5(k−2)=20 ⇒ k=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-01",
@@ -370,7 +1026,88 @@
           "kk": "Desmos-та график салу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Можно ли сначала разделить обе части на множитель перед скобками?",
+          "kk": "Алдымен екі жақты жақша алдындағы көбейткішке бөлуге бола ма?",
+          "en": "Can you first divide both sides by the factor outside parentheses?"
+        },
+        "steps": [
+          {
+            "ru": "3(x+4)=27",
+            "kk": "3(x+4)=27",
+            "en": "3(x+4)=27"
+          },
+          {
+            "ru": "x+4=9",
+            "kk": "x+4=9",
+            "en": "x+4=9"
+          },
+          {
+            "ru": "x=5",
+            "kk": "x=5",
+            "en": "x=5"
+          }
+        ],
+        "check": {
+          "ru": "3(5+4)=27",
+          "kk": "3(5+4)=27",
+          "en": "3(5+4)=27"
+        },
+        "trap": {
+          "ru": "Раскрытие скобок допустимо, но здесь деление экономит шаг.",
+          "kk": "Жақшаны ашуға болады, бірақ мұнда бөлу бір қадамды үнемдейді.",
+          "en": "Expansion is valid, but division saves a step here."
+        },
+        "alternative": {
+          "ru": "3x+12=27 ⇒ 3x=15 ⇒ x=5",
+          "kk": "3x+12=27 ⇒ 3x=15 ⇒ x=5",
+          "en": "3x+12=27 ⇒ 3x=15 ⇒ x=5"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 7(x+2)=63.",
+            "kk": "7(x+2)=63 теңдеуін шеш.",
+            "en": "Solve: 7(x+2)=63."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "x+2=9 ⇒ x=7",
+            "kk": "x+2=9 ⇒ x=7",
+            "en": "x+2=9 ⇒ x=7"
+          }
+        },
+        "option_rationales": {
+          "expand": {
+            "ru": "Допустимо, но добавляет шаг.",
+            "kk": "Дұрыс амал, бірақ қосымша қадам керек.",
+            "en": "Valid, but adds a step."
+          },
+          "divide both sides by 3": {
+            "ru": "3(x+4)/3=27/3",
+            "kk": "3(x+4)/3=27/3",
+            "en": "3(x+4)/3=27/3"
+          },
+          "subtract 27": {
+            "ru": "Не изолирует скобки.",
+            "kk": "Жақшаны оқшауламайды.",
+            "en": "Does not isolate the parentheses."
+          },
+          "graph in Desmos": {
+            "ru": "График возможен, но здесь дольше.",
+            "kk": "График салуға болады, бірақ ұзағырақ.",
+            "en": "Graphing is possible but slower here."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-02",
@@ -422,7 +1159,88 @@
           "kk": "Тек бұрыштық коэффициент"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После приведения к виду Ax=B при A=0 число решений зависит от B: 0=0 — тождество, 0≠B — противоречие.",
+          "kk": "Ax=B түріне келтіргенде A=0 болса, шешім саны B-ға тәуелді: 0=0 — тепе-теңдік, 0≠B — қайшылық.",
+          "en": "After reduction to Ax=B, A=0 means all real numbers if B=0 and no solution otherwise."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни коэффициенты при x.",
+          "kk": "Жақшаны ашып, x коэффициенттерін салыстыр.",
+          "en": "Expand and compare the coefficients of x."
+        },
+        "steps": [
+          {
+            "ru": "a(x+2)=ax+2a",
+            "kk": "a(x+2)=ax+2a",
+            "en": "a(x+2)=ax+2a"
+          },
+          {
+            "ru": "a=4; 2a=8",
+            "kk": "a=4; 2a=8",
+            "en": "a=4; 2a=8"
+          },
+          {
+            "ru": "a=4",
+            "kk": "a=4",
+            "en": "a=4"
+          }
+        ],
+        "check": {
+          "ru": "4(x+2)=4x+8",
+          "kk": "4(x+2)=4x+8",
+          "en": "4(x+2)=4x+8"
+        },
+        "trap": {
+          "ru": "Совпадение лишь наклона не гарантирует совпадения прямых.",
+          "kk": "Тек көлбеуліктің теңдігі түзулердің беттесуін қамтамасыз етпейді.",
+          "en": "Matching slope alone does not guarantee coincident lines."
+        },
+        "alternative": {
+          "ru": "Одинаковые коэффициенты и постоянные дают совпадающие прямые; разные постоянные — параллельные.",
+          "kk": "Коэффициенттері мен тұрақтылары бірдей түзулер беттеседі; тұрақтылары әртүрлі болса, параллель болады.",
+          "en": "Equal coefficients and constants give coincident lines; different constants give parallel lines."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a, чтобы a(x−3)=5x−15 было тождеством.",
+            "kk": "a(x−3)=5x−15 тепе-теңдік болу үшін a-ны тап.",
+            "en": "Find a so a(x−3)=5x−15 is an identity."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "a=5; −3a=−15",
+            "kk": "a=5; −3a=−15",
+            "en": "a=5; −3a=−15"
+          }
+        },
+        "option_rationales": {
+          "only constants": {
+            "ru": "Нужны также коэффициенты при x.",
+            "kk": "x коэффициенттері де қажет.",
+            "en": "The x coefficients must also match."
+          },
+          "coefficients and constants": {
+            "ru": "a=4; 2a=8",
+            "kk": "a=4; 2a=8",
+            "en": "a=4; 2a=8"
+          },
+          "x-intercepts": {
+            "ru": "Одно пересечение с осью не задаёт всю прямую.",
+            "kk": "Осьпен бір қиылысу бүкіл түзуді анықтамайды.",
+            "en": "One intercept does not determine a whole line."
+          },
+          "slope only": {
+            "ru": "Нужна также постоянная часть.",
+            "kk": "Тұрақты мүше де қажет.",
+            "en": "The constant term must also match."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-03",
@@ -445,7 +1263,66 @@
         "ru": "Решите 5(2x−3)+4=3x+31.",
         "kk": "5(2x−3)+4=3x+31 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни коэффициенты при x.",
+          "kk": "Жақшаны ашып, x коэффициенттерін салыстыр.",
+          "en": "Expand and compare the coefficients of x."
+        },
+        "steps": [
+          {
+            "ru": "10x−15+4=3x+31",
+            "kk": "10x−15+4=3x+31",
+            "en": "10x−15+4=3x+31"
+          },
+          {
+            "ru": "7x=42",
+            "kk": "7x=42",
+            "en": "7x=42"
+          },
+          {
+            "ru": "x=6",
+            "kk": "x=6",
+            "en": "x=6"
+          }
+        ],
+        "check": {
+          "ru": "5(2·6−3)+4=49=3·6+31",
+          "kk": "5(2·6−3)+4=49=3·6+31",
+          "en": "5(2·6−3)+4=49=3·6+31"
+        },
+        "trap": {
+          "ru": "Множитель перед скобками относится ко всем слагаемым.",
+          "kk": "Жақша алдындағы көбейткіш барлық қосылғышқа қатысты.",
+          "en": "The factor outside parentheses applies to every term."
+        },
+        "alternative": {
+          "ru": "Построй графики левой и правой частей как функции x; их пересечение даёт решение.",
+          "kk": "Сол және оң жақтың x-ке тәуелді графиктерін сал; қиылысу шешімді береді.",
+          "en": "Graph the left and right sides as functions of x; their intersection gives the solution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 4(3x−2)+1=5x+28.",
+            "kk": "4(3x−2)+1=5x+28 теңдеуін шеш.",
+            "en": "Solve: 4(3x−2)+1=5x+28."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "12x−7=5x+28 ⇒ 7x=35 ⇒ x=5",
+            "kk": "12x−7=5x+28 ⇒ 7x=35 ⇒ x=5",
+            "en": "12x−7=5x+28 ⇒ 7x=35 ⇒ x=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-04",
@@ -468,7 +1345,66 @@
         "ru": "Решите (2/3)(x−3)=10.",
         "kk": "(2/3)(x−3)=10 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Какая дробь обратна 2/3?",
+          "kk": "2/3 бөлшегіне кері бөлшек қандай?",
+          "en": "What is the reciprocal of 2/3?"
+        },
+        "steps": [
+          {
+            "ru": "(2/3)(x−3)=10",
+            "kk": "(2/3)(x−3)=10",
+            "en": "(2/3)(x−3)=10"
+          },
+          {
+            "ru": "x−3=10·3/2=15",
+            "kk": "x−3=10·3/2=15",
+            "en": "x−3=10·3/2=15"
+          },
+          {
+            "ru": "x=18",
+            "kk": "x=18",
+            "en": "x=18"
+          }
+        ],
+        "check": {
+          "ru": "(2/3)(18−3)=10",
+          "kk": "(2/3)(18−3)=10",
+          "en": "(2/3)(18−3)=10"
+        },
+        "trap": {
+          "ru": "Не умножай снова на 2/3 вместо 3/2.",
+          "kk": "3/2 орнына қайта 2/3-ке көбейтпе.",
+          "en": "Do not multiply by 2/3 again instead of 3/2."
+        },
+        "alternative": {
+          "ru": "2(x−3)=30 ⇒ 2x=36 ⇒ x=18",
+          "kk": "2(x−3)=30 ⇒ 2x=36 ⇒ x=18",
+          "en": "2(x−3)=30 ⇒ 2x=36 ⇒ x=18"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: (3/5)(x+2)=12.",
+            "kk": "(3/5)(x+2)=12 теңдеуін шеш.",
+            "en": "Solve: (3/5)(x+2)=12."
+          },
+          "answer": "18",
+          "solution": {
+            "ru": "x+2=20 ⇒ x=18",
+            "kk": "x+2=20 ⇒ x=18",
+            "en": "x+2=20 ⇒ x=18"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-05",
@@ -491,7 +1427,66 @@
         "ru": "Решите 0,4x+1,2=3,6.",
         "kk": "0,4x+1,2=3,6 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Равенство сохраняется, если выполнить одинаковое обратимое действие с обеими частями.",
+          "kk": "Екі жаққа бірдей қайтымды амал қолданғанда теңдік сақталады.",
+          "en": "Equality is preserved by applying the same reversible operation to both sides."
+        },
+        "hint": {
+          "ru": "Как отменить постоянное слагаемое, затем коэффициент при x?",
+          "kk": "Тұрақты қосылғышты, кейін x коэффициентін қалай жоюға болады?",
+          "en": "How can you undo the constant term, then the coefficient of x?"
+        },
+        "steps": [
+          {
+            "ru": "0.4x+1.2=3.6",
+            "kk": "0.4x+1.2=3.6",
+            "en": "0.4x+1.2=3.6"
+          },
+          {
+            "ru": "0.4x=2.4",
+            "kk": "0.4x=2.4",
+            "en": "0.4x=2.4"
+          },
+          {
+            "ru": "x=2.4/0.4=6",
+            "kk": "x=2.4/0.4=6",
+            "en": "x=2.4/0.4=6"
+          }
+        ],
+        "check": {
+          "ru": "0.4·6+1.2=3.6",
+          "kk": "0.4·6+1.2=3.6",
+          "en": "0.4·6+1.2=3.6"
+        },
+        "trap": {
+          "ru": "При переносе десятичной запятой умножай все члены уравнения.",
+          "kk": "Ондық үтірді жылжытқанда теңдеудің барлық мүшесін көбейт.",
+          "en": "When shifting decimal places, scale every term of the equation."
+        },
+        "alternative": {
+          "ru": "4x+12=36 ⇒ 4x=24 ⇒ x=6",
+          "kk": "4x+12=36 ⇒ 4x=24 ⇒ x=6",
+          "en": "4x+12=36 ⇒ 4x=24 ⇒ x=6"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Реши: 0.3x+1.5=4.2.",
+            "kk": "0.3x+1.5=4.2 теңдеуін шеш.",
+            "en": "Solve: 0.3x+1.5=4.2."
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "0.3x=2.7 ⇒ x=9",
+            "kk": "0.3x=2.7 ⇒ x=9",
+            "en": "0.3x=2.7 ⇒ x=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-06",
@@ -543,7 +1538,88 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После приведения к виду Ax=B при A=0 число решений зависит от B: 0=0 — тождество, 0≠B — противоречие.",
+          "kk": "Ax=B түріне келтіргенде A=0 болса, шешім саны B-ға тәуелді: 0=0 — тепе-теңдік, 0≠B — қайшылық.",
+          "en": "After reduction to Ax=B, A=0 means all real numbers if B=0 and no solution otherwise."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни коэффициенты при x.",
+          "kk": "Жақшаны ашып, x коэффициенттерін салыстыр.",
+          "en": "Expand and compare the coefficients of x."
+        },
+        "steps": [
+          {
+            "ru": "6(x−2)=6x−12",
+            "kk": "6(x−2)=6x−12",
+            "en": "6(x−2)=6x−12"
+          },
+          {
+            "ru": "6x−12=6x−12",
+            "kk": "6x−12=6x−12",
+            "en": "6x−12=6x−12"
+          },
+          {
+            "ru": "0=0",
+            "kk": "0=0",
+            "en": "0=0"
+          }
+        ],
+        "check": {
+          "ru": "Равенство верно при любом действительном x, а не только в отдельных точках.",
+          "kk": "Теңдік кез келген нақты x үшін орындалады, тек кейбір нүктелерде емес.",
+          "en": "The equality holds for every real x, not merely selected values."
+        },
+        "trap": {
+          "ru": "Исчезновение x не означает x=0. Сравни оставшиеся постоянные.",
+          "kk": "x жойылса, x=0 деген сөз емес. Қалған тұрақтыларды салыстыр.",
+          "en": "Cancellation of x does not imply x=0. Compare the remaining constants."
+        },
+        "alternative": {
+          "ru": "Одинаковые коэффициенты и постоянные дают совпадающие прямые; разные постоянные — параллельные.",
+          "kk": "Коэффициенттері мен тұрақтылары бірдей түзулер беттеседі; тұрақтылары әртүрлі болса, параллель болады.",
+          "en": "Equal coefficients and constants give coincident lines; different constants give parallel lines."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько действительных решений? Введи 0, 1 или слово infinite: 8(x+2)=8x+16.",
+            "kk": "Неше нақты шешім бар? 0, 1 немесе infinite сөзін енгіз: 8(x+2)=8x+16.",
+            "en": "How many real solutions? Enter 0, 1 or infinite: 8(x+2)=8x+16."
+          },
+          "answer": "infinite",
+          "solution": {
+            "ru": "8x+16=8x+16 ⇒ 0=0",
+            "kk": "8x+16=8x+16 ⇒ 0=0",
+            "en": "8x+16=8x+16 ⇒ 0=0"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "Противоречия нет.",
+            "kk": "Қайшылық жоқ.",
+            "en": "There is no contradiction."
+          },
+          "1": {
+            "ru": "Нет ограничения на одно значение x.",
+            "kk": "x-тің бір мәніне шектеу жоқ.",
+            "en": "There is no restriction to one value."
+          },
+          "2": {
+            "ru": "Подходят не только два значения.",
+            "kk": "Тек екі мән емес, барлық мән жарайды.",
+            "en": "More than two values satisfy it."
+          },
+          "infinitely many": {
+            "ru": "0=0",
+            "kk": "0=0",
+            "en": "0=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-07",
@@ -595,7 +1671,88 @@
           "kk": "Шексіз көп"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После приведения к виду Ax=B при A=0 число решений зависит от B: 0=0 — тождество, 0≠B — противоречие.",
+          "kk": "Ax=B түріне келтіргенде A=0 болса, шешім саны B-ға тәуелді: 0=0 — тепе-теңдік, 0≠B — қайшылық.",
+          "en": "After reduction to Ax=B, A=0 means all real numbers if B=0 and no solution otherwise."
+        },
+        "hint": {
+          "ru": "Умножь обе части на 2 и сравни постоянные.",
+          "kk": "Екі жақты 2-ге көбейтіп, тұрақтыларды салыстыр.",
+          "en": "Multiply both sides by 2 and compare constants."
+        },
+        "steps": [
+          {
+            "ru": "x−5=x+1",
+            "kk": "x−5=x+1",
+            "en": "x−5=x+1"
+          },
+          {
+            "ru": "−5=1",
+            "kk": "−5=1",
+            "en": "−5=1"
+          },
+          {
+            "ru": "0=6",
+            "kk": "0=6",
+            "en": "0=6"
+          }
+        ],
+        "check": {
+          "ru": "(x−5)/2−(x+1)/2=−3",
+          "kk": "(x−5)/2−(x+1)/2=−3",
+          "en": "(x−5)/2−(x+1)/2=−3"
+        },
+        "trap": {
+          "ru": "Исчезновение x не означает x=0. Сравни оставшиеся постоянные.",
+          "kk": "x жойылса, x=0 деген сөз емес. Қалған тұрақтыларды салыстыр.",
+          "en": "Cancellation of x does not imply x=0. Compare the remaining constants."
+        },
+        "alternative": {
+          "ru": "Одинаковые коэффициенты и постоянные дают совпадающие прямые; разные постоянные — параллельные.",
+          "kk": "Коэффициенттері мен тұрақтылары бірдей түзулер беттеседі; тұрақтылары әртүрлі болса, параллель болады.",
+          "en": "Equal coefficients and constants give coincident lines; different constants give parallel lines."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько действительных решений? Введи 0, 1 или слово infinite: (x−7)/3=(x+2)/3.",
+            "kk": "Неше нақты шешім бар? 0, 1 немесе infinite сөзін енгіз: (x−7)/3=(x+2)/3.",
+            "en": "How many real solutions? Enter 0, 1 or infinite: (x−7)/3=(x+2)/3."
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "−7=2 ⇒ 0",
+            "kk": "−7=2 ⇒ 0",
+            "en": "−7=2 ⇒ 0"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "−5≠1",
+            "kk": "−5≠1",
+            "en": "−5≠1"
+          },
+          "1": {
+            "ru": "x сокращается, но остаётся ложное равенство.",
+            "kk": "x қысқарады, бірақ жалған теңдік қалады.",
+            "en": "x cancels, leaving a false equality."
+          },
+          "2": {
+            "ru": "Ни одно значение не устраняет противоречие.",
+            "kk": "Ешбір мән қайшылықты жоймайды.",
+            "en": "No value removes the contradiction."
+          },
+          "infinitely many": {
+            "ru": "Для тождества константы должны совпасть.",
+            "kk": "Тепе-теңдік үшін тұрақтылар тең болуы керек.",
+            "en": "Constants must match for an identity."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-08",
@@ -618,7 +1775,66 @@
         "ru": "Клуб берёт $15 за регистрацию и $4,50 за посещение. Участник заплатил $55,50. Сколько было посещений?",
         "kk": "Клуб тіркелуге $15, әр келуге $4,50 алады. Қатысушы $55,50 төледі. Неше рет келген?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Общая стоимость равна фиксированной плате плюс тариф, умноженный на количество.",
+          "kk": "Жалпы құн тұрақты төлем мен тарифтің санға көбейтіндісінің қосындысына тең.",
+          "en": "Total cost equals the fixed fee plus rate times quantity."
+        },
+        "hint": {
+          "ru": "Какая часть суммы не зависит от количества?",
+          "kk": "Соманың қай бөлігі санға тәуелсіз?",
+          "en": "Which part of the total does not depend on quantity?"
+        },
+        "steps": [
+          {
+            "ru": "15+4.5v=55.5",
+            "kk": "15+4.5v=55.5",
+            "en": "15+4.5v=55.5"
+          },
+          {
+            "ru": "4.5v=40.5",
+            "kk": "4.5v=40.5",
+            "en": "4.5v=40.5"
+          },
+          {
+            "ru": "v=40.5/4.5=9",
+            "kk": "v=40.5/4.5=9",
+            "en": "v=40.5/4.5=9"
+          }
+        ],
+        "check": {
+          "ru": "15+4.5·9=55.5",
+          "kk": "15+4.5·9=55.5",
+          "en": "15+4.5·9=55.5"
+        },
+        "trap": {
+          "ru": "Не дели общую сумму на тариф до вычитания фиксированной платы.",
+          "kk": "Тұрақты төлемді алып тастамай, жалпы соманы тарифке бөлме.",
+          "en": "Do not divide the total by the rate before subtracting the fixed fee."
+        },
+        "alternative": {
+          "ru": "150+45v=555 ⇒ 45v=405 ⇒ v=9",
+          "kk": "150+45v=555 ⇒ 45v=405 ⇒ v=9",
+          "en": "150+45v=555 ⇒ 45v=405 ⇒ v=9"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Входной взнос 12, каждое посещение 3.5. Всего 43.5. Сколько посещений?",
+            "kk": "Кіру ақысы 12, әр келу 3.5. Барлығы 43.5. Неше рет келді?",
+            "en": "Registration costs 12 and each visit 3.5. Total 43.5. How many visits?"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "(43.5−12)/3.5=9",
+            "kk": "(43.5−12)/3.5=9",
+            "en": "(43.5−12)/3.5=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-09",
@@ -641,7 +1857,66 @@
         "ru": "Уравнение (a−2)x+7=5x+b имеет бесконечно много решений. Найдите a+b.",
         "kk": "(a−2)x+7=5x+b теңдеуінің шешімдері шексіз көп. a+b мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если корень известен, подставь его вместо x. Если равенство должно быть тождеством, сравни коэффициенты и постоянные.",
+          "kk": "Түбір белгілі болса, оны x орнына қой. Тепе-теңдік үшін коэффициенттер мен тұрақты мүшелерді салыстыр.",
+          "en": "Substitute a known root for x. For an identity, match coefficients and constants."
+        },
+        "hint": {
+          "ru": "Раскрой скобки и сравни коэффициенты при x.",
+          "kk": "Жақшаны ашып, x коэффициенттерін салыстыр.",
+          "en": "Expand and compare the coefficients of x."
+        },
+        "steps": [
+          {
+            "ru": "a−2=5",
+            "kk": "a−2=5",
+            "en": "a−2=5"
+          },
+          {
+            "ru": "a=7; b=7",
+            "kk": "a=7; b=7",
+            "en": "a=7; b=7"
+          },
+          {
+            "ru": "a+b=14",
+            "kk": "a+b=14",
+            "en": "a+b=14"
+          }
+        ],
+        "check": {
+          "ru": "(7−2)x+7=5x+7",
+          "kk": "(7−2)x+7=5x+7",
+          "en": "(7−2)x+7=5x+7"
+        },
+        "trap": {
+          "ru": "Для тождества нельзя сопоставить только постоянные или только коэффициенты.",
+          "kk": "Тепе-теңдік үшін тек тұрақтыларды немесе тек коэффициенттерді салыстыру жеткіліксіз.",
+          "en": "For an identity, matching only constants or only coefficients is insufficient."
+        },
+        "alternative": {
+          "ru": "Подставь x=0 для b, затем x=1 для a. Проверь коэффициенты.",
+          "kk": "b үшін x=0, кейін a үшін x=1 қой. Коэффициенттерді тексер.",
+          "en": "Use x=0 for b, then x=1 for a. Verify coefficients."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "При каких a,b равенство (a+3)x−4=8x+b тождественно? Введи a+b.",
+            "kk": "(a+3)x−4=8x+b тепе-теңдік болатын a,b үшін a+b енгіз.",
+            "en": "If (a+3)x−4=8x+b is an identity, enter a+b."
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "a=5; b=−4; a+b=1",
+            "kk": "a=5; b=−4; a+b=1",
+            "en": "a=5; b=−4; a+b=1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations-2-10",
@@ -664,7 +1939,66 @@
         "ru": "Уравнение 2(kx−3)=5x+12 имеет решение x=6. Найдите k.",
         "kk": "2(kx−3)=5x+12 теңдеуінің шешімі x=6. k мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если корень известен, подставь его вместо x. Если равенство должно быть тождеством, сравни коэффициенты и постоянные.",
+          "kk": "Түбір белгілі болса, оны x орнына қой. Тепе-теңдік үшін коэффициенттер мен тұрақты мүшелерді салыстыр.",
+          "en": "Substitute a known root for x. For an identity, match coefficients and constants."
+        },
+        "hint": {
+          "ru": "Подставь заданный корень, прежде чем искать параметр.",
+          "kk": "Параметрді іздемес бұрын берілген түбірді қой.",
+          "en": "Substitute the given root before finding the parameter."
+        },
+        "steps": [
+          {
+            "ru": "2(6k−3)=5·6+12",
+            "kk": "2(6k−3)=5·6+12",
+            "en": "2(6k−3)=5·6+12"
+          },
+          {
+            "ru": "12k−6=42",
+            "kk": "12k−6=42",
+            "en": "12k−6=42"
+          },
+          {
+            "ru": "12k=48 ⇒ k=4",
+            "kk": "12k=48 ⇒ k=4",
+            "en": "12k=48 ⇒ k=4"
+          }
+        ],
+        "check": {
+          "ru": "2(4·6−3)=42=5·6+12",
+          "kk": "2(4·6−3)=42=5·6+12",
+          "en": "2(4·6−3)=42=5·6+12"
+        },
+        "trap": {
+          "ru": "Не путай параметр с уже заданным корнем x.",
+          "kk": "Параметрді берілген x түбірімен шатастырма.",
+          "en": "Do not confuse the parameter with the given root x."
+        },
+        "alternative": {
+          "ru": "6k−3=21 ⇒ 6k=24 ⇒ k=4",
+          "kk": "6k−3=21 ⇒ 6k=24 ⇒ k=4",
+          "en": "6k−3=21 ⇒ 6k=24 ⇒ k=4"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Уравнение 3(kx−2)=4x+10 имеет корень x=4. Найди k.",
+            "kk": "3(kx−2)=4x+10 теңдеуінің түбірі x=4. k-ны тап.",
+            "en": "Equation 3(kx−2)=4x+10 has root x=4. Find k."
+          },
+          "answer": "8/3",
+          "solution": {
+            "ru": "12k−6=26 ⇒ 12k=32 ⇒ k=8/3",
+            "kk": "12k−6=26 ⇒ 12k=32 ⇒ k=8/3",
+            "en": "12k−6=26 ⇒ 12k=32 ⇒ k=8/3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ALG-linear_equations_two_variables-1-01",
