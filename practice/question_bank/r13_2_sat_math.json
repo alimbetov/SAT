@@ -1016,6 +1016,82 @@
         "ru": "Наклон перпендикуляра — отрицательное обратное число к исходному наклону.",
         "kk": "Перпендикуляр түзудің көлбеулік коэффициенті бастапқы коэффициентке кері санның теріс таңбалы мәні.",
         "en": "The perpendicular slope is the negative reciprocal."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Nonvertical perpendicular slopes multiply to −1.",
+          "ru": "Произведение наклонов невертикальных перпендикулярных прямых равно −1.",
+          "kk": "Вертикаль емес перпендикуляр түзулердің бұрыштық коэффициенттерінің көбейтіндісі −1."
+        },
+        "hint": {
+          "en": "Read the coefficient of x, not the intercept.",
+          "ru": "Определи коэффициент при x, а не свободный член.",
+          "kk": "Бос мүшені емес, x коэффициентін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the coefficient of x, not the intercept.",
+            "ru": "Определи коэффициент при x, а не свободный член.",
+            "kk": "Бос мүшені емес, x коэффициентін анықта."
+          },
+          {
+            "en": "Set the product of the slopes equal to −1.",
+            "ru": "Приравняй произведение наклонов к −1.",
+            "kk": "Коэффициенттер көбейтіндісін −1-ге теңестір."
+          },
+          {
+            "en": "Divide −1 by the given negative slope.",
+            "ru": "Раздели −1 на данный отрицательный наклон.",
+            "kk": "−1-ді берілген теріс коэффициентке бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "m₁=−4",
+            "ru": "m₁=−4",
+            "kk": "m₁=−4"
+          },
+          {
+            "en": "−4m₂=−1",
+            "ru": "−4m₂=−1",
+            "kk": "−4m₂=−1"
+          },
+          {
+            "en": "m₂=1/4",
+            "ru": "m₂=1/4",
+            "kk": "m₂=1/4"
+          }
+        ],
+        "check": {
+          "en": "(−4)·(1/4)=−1",
+          "ru": "(−4)·(1/4)=−1",
+          "kk": "(−4)·(1/4)=−1"
+        },
+        "trap": {
+          "en": "Taking the reciprocal alone is not enough: change the sign too.",
+          "ru": "Недостаточно взять обратное число: поменяй также знак.",
+          "kk": "Тек кері санды алу жеткіліксіз: таңбаны да өзгерт."
+        },
+        "alternative": {
+          "en": "Rotate direction vector (1,−4) by 90° to get (4,1).",
+          "ru": "Поверни вектор (1,−4) на 90°: получишь (4,1).",
+          "kk": "(1,−4) векторын 90°-қа бұрып, (4,1) ал."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the slope perpendicular to y=(7/9)x−2.",
+            "ru": "Найди наклон перпендикуляра к y=(7/9)x−2.",
+            "kk": "y=(7/9)x−2 түзуіне перпендикуляр түзудің бұрыштық коэффициентін тап."
+          },
+          "answer": "-9/7",
+          "solution": {
+            "en": "(7/9)m=−1; m=−9/7",
+            "ru": "(7/9)m=−1; m=−9/7",
+            "kk": "(7/9)m=−1; m=−9/7"
+          }
+        }
       }
     },
     {
@@ -1036,6 +1112,82 @@
         "ru": "Сложите уравнения, чтобы исключить y.",
         "kk": "y айнымалысын жою үшін теңдеулерді қосыңыз.",
         "en": "Add the equations to eliminate y."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Adding equations eliminates a variable with opposite coefficients.",
+          "ru": "Сложение уравнений исключает переменную с противоположными коэффициентами.",
+          "kk": "Қарама-қарсы коэффициенттері бар айнымалы теңдеулерді қосқанда жойылады."
+        },
+        "hint": {
+          "en": "Compare the signs of the y terms.",
+          "ru": "Сравни знаки членов с y.",
+          "kk": "y мүшелерінің таңбаларын салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the signs of the y terms.",
+            "ru": "Сравни знаки членов с y.",
+            "kk": "y мүшелерінің таңбаларын салыстыр."
+          },
+          {
+            "en": "Add the left sides and right sides separately.",
+            "ru": "Сложи левые и правые части отдельно.",
+            "kk": "Сол және оң жақтарды бөлек қос."
+          },
+          {
+            "en": "Divide the remaining equation by the coefficient of x.",
+            "ru": "Раздели полученное уравнение на коэффициент при x.",
+            "kk": "Алынған теңдеуді x коэффициентіне бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(2x+y)+(x−y)=13+2",
+            "ru": "(2x+y)+(x−y)=13+2",
+            "kk": "(2x+y)+(x−y)=13+2"
+          },
+          {
+            "en": "3x=15",
+            "ru": "3x=15",
+            "kk": "3x=15"
+          },
+          {
+            "en": "x=5",
+            "ru": "x=5",
+            "kk": "x=5"
+          }
+        ],
+        "check": {
+          "en": "y=3; 2·5+3=13; 5−3=2",
+          "ru": "y=3; 2·5+3=13; 5−3=2",
+          "kk": "y=3; 2·5+3=13; 5−3=2"
+        },
+        "trap": {
+          "en": "Add the constants on the right too.",
+          "ru": "Складывай также числа справа.",
+          "kk": "Оң жақтағы сандарды да қос."
+        },
+        "alternative": {
+          "en": "Express y=x−2 and substitute into the first equation.",
+          "ru": "Вырази y=x−2 и подставь в первое уравнение.",
+          "kk": "y=x−2 өрнектеп, бірінші теңдеуге қой."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find u: 3u+v=23; 2u−v=7.",
+            "ru": "Найди u: 3u+v=23; 2u−v=7.",
+            "kk": "u-ды тап: 3u+v=23; 2u−v=7."
+          },
+          "answer": "6",
+          "solution": {
+            "en": "5u=30; u=6",
+            "ru": "5u=30; u=6",
+            "kk": "5u=30; u=6"
+          }
+        }
       }
     },
     {
@@ -1056,6 +1208,82 @@
         "ru": "Вычтите второе уравнение из первого и подставьте найденное x.",
         "kk": "Екінші теңдеуді біріншіден азайтып, табылған x мәнін қойыңыз.",
         "en": "Subtract the second equation from the first and substitute x."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Subtract equations with equal coefficients, then substitute back to obtain the other variable.",
+          "ru": "Вычитание уравнений с одинаковыми коэффициентами исключает переменную; затем выполняется обратная подстановка.",
+          "kk": "Коэффициенттері тең теңдеулерді азайтып айнымалыны жой, кейін кері алмастыру жаса."
+        },
+        "hint": {
+          "en": "Notice the identical y coefficients.",
+          "ru": "Заметь одинаковые коэффициенты при y.",
+          "kk": "y коэффициенттерінің тең екенін байқа."
+        },
+        "progressive_hints": [
+          {
+            "en": "Notice the identical y coefficients.",
+            "ru": "Заметь одинаковые коэффициенты при y.",
+            "kk": "y коэффициенттерінің тең екенін байқа."
+          },
+          {
+            "en": "Subtract the second equation from the first.",
+            "ru": "Вычти второе уравнение из первого.",
+            "kk": "Бірінші теңдеуден екіншісін азайт."
+          },
+          {
+            "en": "Substitute the obtained x into the shorter equation to solve for y.",
+            "ru": "Подставь найденный x в короткое уравнение и найди y.",
+            "kk": "Табылған x-ті қысқа теңдеуге қойып, y-ті тап."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(3x+2y)−(x+2y)=16−8",
+            "ru": "(3x+2y)−(x+2y)=16−8",
+            "kk": "(3x+2y)−(x+2y)=16−8"
+          },
+          {
+            "en": "2x=8; x=4",
+            "ru": "2x=8; x=4",
+            "kk": "2x=8; x=4"
+          },
+          {
+            "en": "4+2y=8; y=2",
+            "ru": "4+2y=8; y=2",
+            "kk": "4+2y=8; y=2"
+          }
+        ],
+        "check": {
+          "en": "3·4+2·2=16; 4+2·2=8",
+          "ru": "3·4+2·2=16; 4+2·2=8",
+          "kk": "3·4+2·2=16; 4+2·2=8"
+        },
+        "trap": {
+          "en": "The requested unknown is y, not x.",
+          "ru": "Требуется найти y, а не x.",
+          "kk": "x емес, y табу қажет."
+        },
+        "alternative": {
+          "en": "Express x=8−2y and substitute into the first equation.",
+          "ru": "Вырази x=8−2y и подставь в первое уравнение.",
+          "kk": "x=8−2y өрнектеп, бірінші теңдеуге қой."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find v: 4u+3v=29; u+3v=14.",
+            "ru": "Найди v: 4u+3v=29; u+3v=14.",
+            "kk": "v-ны тап: 4u+3v=29; u+3v=14."
+          },
+          "answer": "3",
+          "solution": {
+            "en": "3u=15; u=5; 5+3v=14; v=3",
+            "ru": "3u=15; u=5; 5+3v=14; v=3",
+            "kk": "3u=15; u=5; 5+3v=14; v=3"
+          }
+        }
       }
     },
     {

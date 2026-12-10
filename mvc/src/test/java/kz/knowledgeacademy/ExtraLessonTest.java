@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1121,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1121,transfers);
+            assertEquals(1124,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1124,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -277,6 +277,20 @@ class ExtraLessonTest {
             assertTrue(bank.checkTransfer("tm",n,lang,transfers.get(n-23)).orElseThrow().correct(),"tm/"+n);
             assertFalse(bank.checkTransfer("tm",n,lang,"wrong answer").orElseThrow().correct());
         }
+    }
+    @Test void satMathExtraR72C1(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var answers=java.util.List.of("1/4","5","2");
+        var transfers=java.util.List.of("-9/7","6","3");
+        for(String lang:new String[]{"ru","kk","en"})for(int i=0;i<3;i++){
+            int n=11+i;
+            assertTrue(bank.check("sm",n,lang,answers.get(i)).correct(),"sm/"+n);
+            assertTrue(bank.extra("sm",n,lang).isPresent(),"sm/"+n);
+            for(int depth=1;depth<=3;depth++)assertFalse(bank.progressiveHint("sm",n,lang,depth).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("sm",n,lang,transfers.get(i)).orElseThrow().correct(),"sm/"+n);
+            assertFalse(bank.checkTransfer("sm",n,lang,"wrong answer").orElseThrow().correct());
+        }
+        assertTrue(bank.progressiveHint("sm",15,"en",1).isEmpty());
     }
     @Test void diagnosticA1ProgressiveHintsAndTransfers(){
         var bank=new QuestionBank(new ObjectMapper());

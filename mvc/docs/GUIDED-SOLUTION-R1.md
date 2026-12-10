@@ -84,3 +84,6 @@ Concurrent commit 174f8792 completed module 1 (22/22). Six additional task-speci
 
 ## R7.2B closure reconciliation
 Concurrent commit 1c80546d4e9a6f0d09cf1d663d51c2fafdbc8369 completed Timed Math 44/44. Actual read of all 14 banks at that SHA: 1169 unique IDs, 1121 EXTRA/transfers, 619 trilingual H1–H3 sequences. Mathematics EXTRA 801/849; 48 missing in SAT Math. English 220/700. Browser fallback moved from covered timed item to uncovered SAT Math item 11. See RELEASE-1.0-GATES.md. Independent review and exact-SHA CI pending.
+
+## Knowledge Academy R7.2C.1 — SAT Math algebra expansion
+Timed closure at 1c80546d reached 44/44. Three original task-specific EXTRA and H1–H3 for R13-SM-011–013. Original question fields and keys unchanged. SAT EXTRA 15/60; global EXTRA 1124. Browser fallback moved to uncovered SAT item 15; JVM assertions updated. Exact-SHA CI and independent review pending.
