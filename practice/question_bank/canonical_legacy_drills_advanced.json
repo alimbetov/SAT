@@ -3754,9 +3754,9 @@
             "en": "x=2 ⇒ (2+4)/2=3"
           },
           "no, numerator is a sum": {
-            "ru": "x+4: sum; 1+4/x",
-            "kk": "x+4: sum; 1+4/x",
-            "en": "x+4: sum; 1+4/x"
+            "ru": "Числитель x+4 — сумма; результат деления 1+4/x.",
+            "kk": "x+4 алымы — қосынды; бөлу нәтижесі 1+4/x.",
+            "en": "The numerator x+4 is a sum; division gives 1+4/x."
           },
           "yes if x>0": {
             "ru": "x=2>0 ⇒ 3≠4",
@@ -3882,19 +3882,19 @@
         },
         "option_rationales": {
           "x≠-5": {
-            "ru": "x=−5 ⇒ denominator −10",
-            "kk": "x=−5 ⇒ denominator −10",
-            "en": "x=−5 ⇒ denominator −10"
+            "ru": "При x=−5 знаменатель равен −10, поэтому это значение допустимо.",
+            "kk": "x=−5 кезінде бөлім −10-ға тең, сондықтан бұл мән жарамды.",
+            "en": "At x=−5 the denominator is −10, so this value is allowed."
           },
           "x≠0": {
-            "ru": "x=0 ⇒ denominator −5",
-            "kk": "x=0 ⇒ denominator −5",
-            "en": "x=0 ⇒ denominator −5"
+            "ru": "При x=0 знаменатель равен −5, поэтому это значение допустимо.",
+            "kk": "x=0 кезінде бөлім −5-ке тең, сондықтан бұл мән жарамды.",
+            "en": "At x=0 the denominator is −5, so this value is allowed."
           },
           "x≠5": {
-            "ru": "x=5 ⇒ denominator 0",
-            "kk": "x=5 ⇒ denominator 0",
-            "en": "x=5 ⇒ denominator 0"
+            "ru": "При x=5 знаменатель равен нулю, поэтому значение исключено.",
+            "kk": "x=5 кезінде бөлім нөлге тең, сондықтан мән алынып тасталады.",
+            "en": "At x=5 the denominator is zero, so the value is excluded."
           },
           "none": {
             "ru": "x=5 ⇒ 0/0",
@@ -6637,24 +6637,24 @@
         },
         "option_rationales": {
           "D<0": {
-            "ru": "D<0 ⇒ 0 roots",
-            "kk": "D<0 ⇒ 0 roots",
-            "en": "D<0 ⇒ 0 roots"
+            "ru": "D<0: действительных корней нет.",
+            "kk": "D<0: нақты түбір жоқ.",
+            "en": "D<0: no real roots."
           },
           "D=0": {
-            "ru": "D=0 ⇒ 1 root",
-            "kk": "D=0 ⇒ 1 root",
-            "en": "D=0 ⇒ 1 root"
+            "ru": "D=0: один различный действительный корень.",
+            "kk": "D=0: бір түрлі нақты түбір.",
+            "en": "D=0: one distinct real root."
           },
           "D>0": {
-            "ru": "D>0 ⇒ 2 roots",
-            "kk": "D>0 ⇒ 2 roots",
-            "en": "D>0 ⇒ 2 roots"
+            "ru": "D>0: два различных действительных корня.",
+            "kk": "D>0: екі түрлі нақты түбір.",
+            "en": "D>0: two distinct real roots."
           },
           "a=0": {
-            "ru": "a=0 ⇒ not quadratic",
-            "kk": "a=0 ⇒ not quadratic",
-            "en": "a=0 ⇒ not quadratic"
+            "ru": "При a=0 уравнение не является квадратным.",
+            "kk": "a=0 кезінде теңдеу квадраттық емес.",
+            "en": "If a=0, the equation is not quadratic."
           }
         }
       }
@@ -8367,9 +8367,9 @@
             "en": "m=−5"
           },
           "y=x²+1": {
-            "ru": "x²: degree 2",
-            "kk": "x²: degree 2",
-            "en": "x²: degree 2"
+            "ru": "Член x² имеет степень 2, поэтому функция нелинейна.",
+            "kk": "x² мүшесінің дәрежесі 2, сондықтан функция сызықтық емес.",
+            "en": "The x² term has degree 2, so the function is nonlinear."
           },
           "y=7": {
             "ru": "m=0",
@@ -8623,9 +8623,9 @@
         },
         "option_rationales": {
           "rational": {
-            "ru": "1/x: quotient",
-            "kk": "1/x: quotient",
-            "en": "1/x: quotient"
+            "ru": "1/x — отношение двух многочленов при x≠0.",
+            "kk": "1/x — x≠0 кезінде екі көпмүшенің қатынасы.",
+            "en": "1/x is a quotient of polynomials for x≠0."
           },
           "quadratic": {
             "ru": "x^−1≠x²",
@@ -8848,14 +8848,14 @@
             "en": "(4,1)"
           },
           "right1 up4": {
-            "ru": "(1,4) not vertex",
-            "kk": "(1,4) not vertex",
-            "en": "(1,4) not vertex"
+            "ru": "Этот сдвиг дал бы вершину (1,4), а не (4,1).",
+            "kk": "Бұл ығысу (4,1) емес, (1,4) төбесін берер еді.",
+            "en": "This shift would give vertex (1,4), not (4,1)."
           },
           "left1 down4": {
-            "ru": "(−1,−4) not vertex",
-            "kk": "(−1,−4) not vertex",
-            "en": "(−1,−4) not vertex"
+            "ru": "Этот сдвиг дал бы вершину (−1,−4).",
+            "kk": "Бұл ығысу (−1,−4) төбесін берер еді.",
+            "en": "This shift would give vertex (−1,−4)."
           }
         }
       }
@@ -9831,9 +9831,9 @@
         },
         "option_rationales": {
           "right3 up2": {
-            "ru": "(3,2) not start",
-            "kk": "(3,2) not start",
-            "en": "(3,2) not start"
+            "ru": "Начальная точка при таком сдвиге была бы (3,2).",
+            "kk": "Мұндай ығысуда бастапқы нүкте (3,2) болар еді.",
+            "en": "That shift would give starting point (3,2)."
           },
           "left3 down2": {
             "ru": "(−3,−2)",
@@ -9841,14 +9841,14 @@
             "en": "(−3,−2)"
           },
           "left2 down3": {
-            "ru": "(−2,−3) not start",
-            "kk": "(−2,−3) not start",
-            "en": "(−2,−3) not start"
+            "ru": "Такой сдвиг дал бы начальную точку (−2,−3).",
+            "kk": "Мұндай ығысу (−2,−3) бастапқы нүктесін берер еді.",
+            "en": "That shift would give starting point (−2,−3)."
           },
           "right3 down2": {
-            "ru": "(3,−2) not start",
-            "kk": "(3,−2) not start",
-            "en": "(3,−2) not start"
+            "ru": "Такой сдвиг дал бы (3,−2), но x+3 сдвигает влево.",
+            "kk": "Мұндай ығысу (3,−2) береді, бірақ x+3 солға ығыстырады.",
+            "en": "That shift would give (3,−2), but x+3 shifts left."
           }
         }
       }
@@ -13267,14 +13267,14 @@
             "en": "25²=625"
           },
           "5 only": {
-            "ru": "(−5)²=25",
-            "kk": "(−5)²=25",
-            "en": "(−5)²=25"
+            "ru": "5 подходит, но пропущен отрицательный корень −5.",
+            "kk": "5 жарамды, бірақ −5 теріс түбірі қалып қойған.",
+            "en": "5 works, but the negative root −5 is missing."
           },
           "-5 only": {
-            "ru": "5²=25",
-            "kk": "5²=25",
-            "en": "5²=25"
+            "ru": "−5 подходит, но пропущен положительный корень 5.",
+            "kk": "−5 жарамды, бірақ 5 оң түбірі қалып қойған.",
+            "en": "−5 works, but the positive root 5 is missing."
           },
           "±5": {
             "ru": "(±5)²=25",
@@ -17757,14 +17757,14 @@
         },
         "option_rationales": {
           "0": {
-            "ru": "0/0≠0",
-            "kk": "0/0≠0",
-            "en": "0/0≠0"
+            "ru": "Деление 0 на 0 не определено, поэтому результат не равен нулю.",
+            "kk": "0-ді 0-ге бөлу анықталмаған, сондықтан нөл жауап бола алмайды.",
+            "en": "Division 0/0 is undefined, so zero is not a valid answer."
           },
           "2": {
-            "ru": "0/0≠2",
-            "kk": "0/0≠2",
-            "en": "0/0≠2"
+            "ru": "Подстановка x=2 даёт нулевой знаменатель, а не значение 2.",
+            "kk": "x=2 қойғанда 2 мәні емес, нөл бөлім шығады.",
+            "en": "Substituting x=2 gives a zero denominator, not the value 2."
           },
           "4": {
             "ru": "4 — значение продолженной функции x+2, но не исходной дроби.",
