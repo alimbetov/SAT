@@ -1,0 +1,2527 @@
+{
+  "schema_version": "canonical-import/1",
+  "status": "candidate",
+  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded.",
+  "questions": [
+    {
+      "id": "D1-ADV-01-Q1",
+      "source_id": "ADV-01-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-01",
+      "type": "multiple_choice",
+      "stem_en": "Which expression is equivalent to 3(x + 4)?",
+      "options_en": [
+        "3x + 4",
+        "3x + 12",
+        "x + 12",
+        "12x"
+      ],
+      "key": "B",
+      "answer_en": "3x + 12",
+      "explanation": {
+        "en": "Distribute 3 to both terms: 3x + 3·4 = 3x+12."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-01-Q2",
+      "source_id": "ADV-01-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-01",
+      "type": "multiple_choice",
+      "stem_en": "Expand (x + 2)(x + 3).",
+      "options_en": [
+        "x² + 6",
+        "x² + 5x + 6",
+        "x² + 6x + 5",
+        "2x + 5"
+      ],
+      "key": "B",
+      "answer_en": "x² + 5x + 6",
+      "explanation": {
+        "en": "Multiply all terms: x²+3x+2x+6 = x²+5x+6."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-01-Q3",
+      "source_id": "ADV-01-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-01",
+      "type": "multiple_choice",
+      "stem_en": "Simplify 2x + 4x − 5.",
+      "options_en": [
+        "6x − 5",
+        "6x + 5",
+        "8x − 5",
+        "6x"
+      ],
+      "key": "A",
+      "answer_en": "6x − 5",
+      "explanation": {
+        "en": "Combine only like x terms: 2x+4x=6x; constant remains −5."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-01-Q4",
+      "source_id": "ADV-01-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-01",
+      "type": "multiple_choice",
+      "stem_en": "Simplify −(2x − 3) + x.",
+      "options_en": [
+        "3x − 3",
+        "−3x + 3",
+        "−x + 3",
+        "−x − 3"
+      ],
+      "key": "C",
+      "answer_en": "−x + 3",
+      "explanation": {
+        "en": "Negative sign distributes to both terms: −2x+3+x=−x+3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-01-Q5",
+      "source_id": "ADV-01-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-01",
+      "type": "multiple_choice",
+      "stem_en": "A rectangle has length 7 and width x. Which expression represents its perimeter?",
+      "options_en": [
+        "7x",
+        "14 + 2x",
+        "7 + x",
+        "14x"
+      ],
+      "key": "B",
+      "answer_en": "14 + 2x",
+      "explanation": {
+        "en": "Perimeter = 2(length+width)=2(7+x)=14+2x."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-02-Q1",
+      "source_id": "ADV-02-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-02",
+      "type": "multiple_choice",
+      "stem_en": "What are all real solutions of x² = 9?",
+      "options_en": [
+        "3 only",
+        "−3 only",
+        "−3 and 3",
+        "9 only"
+      ],
+      "key": "C",
+      "answer_en": "−3 and 3",
+      "explanation": {
+        "en": "Both 3² and (−3)² equal 9. The square-root equation has two solutions."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-02-Q2",
+      "source_id": "ADV-02-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-02",
+      "type": "multiple_choice",
+      "stem_en": "Solve x² − 5x + 6 = 0.",
+      "options_en": [
+        "−2, −3",
+        "1, 6",
+        "2, 3",
+        "−1, −6"
+      ],
+      "key": "C",
+      "answer_en": "2, 3",
+      "explanation": {
+        "en": "Factor (x−2)(x−3)=0; roots are 2 and 3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-02-Q3",
+      "source_id": "ADV-02-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-02",
+      "type": "multiple_choice",
+      "stem_en": "What is the vertex of y = (x − 4)² + 1?",
+      "options_en": [
+        "(−4,1)",
+        "(4,1)",
+        "(1,4)",
+        "(4,−1)"
+      ],
+      "key": "B",
+      "answer_en": "(4,1)",
+      "explanation": {
+        "en": "Vertex form y=(x−h)²+k has vertex (h,k)=(4,1)."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-02-Q4",
+      "source_id": "ADV-02-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-02",
+      "type": "multiple_choice",
+      "stem_en": "How many real roots does x² + 2x + 5 = 0 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "0",
+      "explanation": {
+        "en": "Discriminant b²−4ac=4−20=−16<0: no real roots."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-02-Q5",
+      "source_id": "ADV-02-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-02",
+      "type": "multiple_choice",
+      "stem_en": "A toy's height is h(t) = −5t² + 20t + 1, for t≥0. At what time does it reach maximum height?",
+      "options_en": [
+        "1 second",
+        "2 seconds",
+        "4 seconds",
+        "5 seconds"
+      ],
+      "key": "B",
+      "answer_en": "2 seconds",
+      "explanation": {
+        "en": "For a downward quadratic, peak is at t=−b/(2a)=−20/(−10)=2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-03-Q1",
+      "source_id": "ADV-03-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-03",
+      "type": "multiple_choice",
+      "stem_en": "What is the degree of p(x) = 3x⁴ − 2x + 1?",
+      "options_en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "key": "D",
+      "answer_en": "4",
+      "explanation": {
+        "en": "The highest exponent with nonzero coefficient is 4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-03-Q2",
+      "source_id": "ADV-03-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-03",
+      "type": "multiple_choice",
+      "stem_en": "If (x − 2) is a factor of p(x), what must be true?",
+      "options_en": [
+        "p(0)=2",
+        "p(2)=0",
+        "p(−2)=0",
+        "p(2)=2"
+      ],
+      "key": "B",
+      "answer_en": "p(2)=0",
+      "explanation": {
+        "en": "Factor theorem: x−2 divides p(x) exactly if p(2)=0."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-03-Q3",
+      "source_id": "ADV-03-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-03",
+      "type": "multiple_choice",
+      "stem_en": "Evaluate p(2) for p(x)=x³−4x.",
+      "options_en": [
+        "−8",
+        "0",
+        "4",
+        "8"
+      ],
+      "key": "B",
+      "answer_en": "0",
+      "explanation": {
+        "en": "p(2)=2³−4·2=8−8=0. Evaluate the cubic term and the multiplication before subtracting."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-03-Q4",
+      "source_id": "ADV-03-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-03",
+      "type": "multiple_choice",
+      "stem_en": "For p(x)=−2x³+x, what happens to p(x) as x approaches positive infinity?",
+      "options_en": [
+        "It approaches positive infinity",
+        "It approaches negative infinity",
+        "It approaches 0",
+        "It stays equal to −2"
+      ],
+      "key": "B",
+      "answer_en": "It approaches negative infinity",
+      "explanation": {
+        "en": "Leading term −2x³ dominates for large positive x, so p(x) becomes very negative."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-03-Q5",
+      "source_id": "ADV-03-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-03",
+      "type": "multiple_choice",
+      "stem_en": "Revenue from x items is R(x)=x(20−x). What is R(4)?",
+      "options_en": [
+        "16",
+        "40",
+        "64",
+        "80"
+      ],
+      "key": "C",
+      "answer_en": "64",
+      "explanation": {
+        "en": "Substitute x=4: R(4)=4(20−4)=4·16=64."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-04-Q1",
+      "source_id": "ADV-04-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-04",
+      "type": "multiple_choice",
+      "stem_en": "For f(x)=3·2ˣ, what is f(2)?",
+      "options_en": [
+        "6",
+        "9",
+        "12",
+        "24"
+      ],
+      "key": "C",
+      "answer_en": "12",
+      "explanation": {
+        "en": "f(2)=3·2²=12. The exponent applies to base 2, while the coefficient 3 multiplies the result."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-04-Q2",
+      "source_id": "ADV-04-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-04",
+      "type": "multiple_choice",
+      "stem_en": "A $100 investment grows by 5% each year. Which model gives its value after t years?",
+      "options_en": [
+        "100 + 5t",
+        "100(0.95)ᵗ",
+        "100(1.05)ᵗ",
+        "5(100)ᵗ"
+      ],
+      "key": "C",
+      "answer_en": "100(1.05)ᵗ",
+      "explanation": {
+        "en": "Each year multiplies the current amount by 1.05, hence repeated compound growth."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-04-Q3",
+      "source_id": "ADV-04-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-04",
+      "type": "multiple_choice",
+      "stem_en": "Solve 2ˣ = 16.",
+      "options_en": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "key": "C",
+      "answer_en": "4",
+      "explanation": {
+        "en": "16=2⁴, so x=4. With the same positive base, equal powers require equal exponents."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-04-Q4",
+      "source_id": "ADV-04-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-04",
+      "type": "multiple_choice",
+      "stem_en": "A quantity starts at 80 and halves every hour. How much remains after 3 hours?",
+      "options_en": [
+        "5",
+        "10",
+        "20",
+        "40"
+      ],
+      "key": "B",
+      "answer_en": "10",
+      "explanation": {
+        "en": "After three halvings: 80·(1/2)³=80/8=10."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-04-Q5",
+      "source_id": "ADV-04-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-04",
+      "type": "multiple_choice",
+      "stem_en": "A bacteria culture starts with 7 cells and doubles each day. How many cells are there after 3 days?",
+      "options_en": [
+        "21",
+        "28",
+        "42",
+        "56"
+      ],
+      "key": "D",
+      "answer_en": "56",
+      "explanation": {
+        "en": "Three doublings give 7·2³=56."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-05-Q1",
+      "source_id": "ADV-05-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-05",
+      "type": "multiple_choice",
+      "stem_en": "For which real x is x/(x−2) undefined?",
+      "options_en": [
+        "−2",
+        "0",
+        "1",
+        "2"
+      ],
+      "key": "D",
+      "answer_en": "2",
+      "explanation": {
+        "en": "The denominator is zero at x=2, so that value is excluded."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-05-Q2",
+      "source_id": "ADV-05-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-05",
+      "type": "multiple_choice",
+      "stem_en": "For x≠3, simplify (x²−9)/(x−3).",
+      "options_en": [
+        "x−3",
+        "x+3",
+        "x²+3",
+        "1"
+      ],
+      "key": "B",
+      "answer_en": "x+3",
+      "explanation": {
+        "en": "Factor x²−9=(x−3)(x+3), cancel x−3 only where x≠3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-05-Q3",
+      "source_id": "ADV-05-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-05",
+      "type": "multiple_choice",
+      "stem_en": "Solve 1/x = 1/4.",
+      "options_en": [
+        "−4",
+        "1/4",
+        "4",
+        "0"
+      ],
+      "key": "C",
+      "answer_en": "4",
+      "explanation": {
+        "en": "Cross-multiply or take reciprocals (with x≠0): x=4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-05-Q4",
+      "source_id": "ADV-05-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-05",
+      "type": "multiple_choice",
+      "stem_en": "Solve (x+1)/(x−1)=2.",
+      "options_en": [
+        "1",
+        "2",
+        "3",
+        "−3"
+      ],
+      "key": "C",
+      "answer_en": "3",
+      "explanation": {
+        "en": "Multiply by x−1 (x≠1): x+1=2x−2 ⇒ x=3; x=3 is allowed."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-05-Q5",
+      "source_id": "ADV-05-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-05",
+      "type": "multiple_choice",
+      "stem_en": "One machine completes a task in t hours. If two identical machines work at the same constant rate simultaneously, how long do they take together?",
+      "options_en": [
+        "2t hours",
+        "t hours",
+        "t/2 hours",
+        "t² hours"
+      ],
+      "key": "C",
+      "answer_en": "t/2 hours",
+      "explanation": {
+        "en": "Each machine's rate is 1/t tasks per hour. Combined rate is 2/t, so time is t/2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-06-Q1",
+      "source_id": "ADV-06-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-06",
+      "type": "multiple_choice",
+      "stem_en": "What is the principal square root of 49?",
+      "options_en": [
+        "−7",
+        "7",
+        "±7",
+        "14"
+      ],
+      "key": "B",
+      "answer_en": "7",
+      "explanation": {
+        "en": "The symbol √49 denotes the nonnegative (principal) square root: 7."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-06-Q2",
+      "source_id": "ADV-06-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-06",
+      "type": "multiple_choice",
+      "stem_en": "Solve √(x+1) = 4.",
+      "options_en": [
+        "3",
+        "8",
+        "15",
+        "17"
+      ],
+      "key": "C",
+      "answer_en": "15",
+      "explanation": {
+        "en": "Square both sides: x+1=16, so x=15; substitution gives √16=4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-06-Q3",
+      "source_id": "ADV-06-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-06",
+      "type": "multiple_choice",
+      "stem_en": "Solve √(3x+1)=5.",
+      "options_en": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "key": "B",
+      "answer_en": "8",
+      "explanation": {
+        "en": "Square: 3x+1=25 ⇒ 3x=24 ⇒ x=8; the radicand is 25."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-06-Q4",
+      "source_id": "ADV-06-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-06",
+      "type": "multiple_choice",
+      "stem_en": "Which expression equals √(x²) for every real x?",
+      "options_en": [
+        "x",
+        "−x",
+        "|x|",
+        "x²"
+      ],
+      "key": "C",
+      "answer_en": "|x|",
+      "explanation": {
+        "en": "Principal square root is nonnegative; √(x²)=|x|, not always x when x<0."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-06-Q5",
+      "source_id": "ADV-06-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-06",
+      "type": "multiple_choice",
+      "stem_en": "A square has area 72 square units. What is its exact positive side length?",
+      "options_en": [
+        "6√2",
+        "12√2",
+        "36",
+        "72"
+      ],
+      "key": "A",
+      "answer_en": "6√2",
+      "explanation": {
+        "en": "Side length s satisfies s²=72; s=√72=√(36·2)=6√2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-07-Q1",
+      "source_id": "ADV-07-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-07",
+      "type": "multiple_choice",
+      "stem_en": "What is |−7|?",
+      "options_en": [
+        "−7",
+        "0",
+        "7",
+        "14"
+      ],
+      "key": "C",
+      "answer_en": "7",
+      "explanation": {
+        "en": "Absolute value is distance from zero, so |−7|=7."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-07-Q2",
+      "source_id": "ADV-07-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-07",
+      "type": "multiple_choice",
+      "stem_en": "What are all real solutions of |x|=5?",
+      "options_en": [
+        "5 only",
+        "−5 only",
+        "−5 and 5",
+        "0 and 5"
+      ],
+      "key": "C",
+      "answer_en": "−5 and 5",
+      "explanation": {
+        "en": "Distance 5 from zero corresponds to x=−5 and x=5."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-07-Q3",
+      "source_id": "ADV-07-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-07",
+      "type": "multiple_choice",
+      "stem_en": "Solve |x−2|=3.",
+      "options_en": [
+        "−1 and 5",
+        "1 and 5",
+        "−3 and 3",
+        "2 and 3"
+      ],
+      "key": "A",
+      "answer_en": "−1 and 5",
+      "explanation": {
+        "en": "Either x−2=3 giving x=5 or x−2=−3 giving x=−1."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-07-Q4",
+      "source_id": "ADV-07-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-07",
+      "type": "multiple_choice",
+      "stem_en": "How many real solutions does |x+1|=−2 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "0",
+      "explanation": {
+        "en": "An absolute value is always ≥0, so cannot equal −2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-07-Q5",
+      "source_id": "ADV-07-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-07",
+      "type": "multiple_choice",
+      "stem_en": "On a number line, which points are 7 units away from 4?",
+      "options_en": [
+        "−7 and 7",
+        "−3 and 11",
+        "3 and 11",
+        "−11 and 3"
+      ],
+      "key": "B",
+      "answer_en": "−3 and 11",
+      "explanation": {
+        "en": "Distance equation |x−4|=7 gives x=4±7, hence −3 and 11."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-08-Q1",
+      "source_id": "ADV-08-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-08",
+      "type": "multiple_choice",
+      "stem_en": "What kind of graph does y=x² have?",
+      "options_en": [
+        "Straight line",
+        "Parabola",
+        "Circle",
+        "Horizontal line"
+      ],
+      "key": "B",
+      "answer_en": "Parabola",
+      "explanation": {
+        "en": "A quadratic function has a parabolic graph; it is not linear."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-08-Q2",
+      "source_id": "ADV-08-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-08",
+      "type": "multiple_choice",
+      "stem_en": "For f(x)=x²+3, find f(−2).",
+      "options_en": [
+        "−1",
+        "1",
+        "5",
+        "7"
+      ],
+      "key": "D",
+      "answer_en": "7",
+      "explanation": {
+        "en": "Square −2 first: (−2)²=4; add 3 to get 7."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-08-Q3",
+      "source_id": "ADV-08-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-08",
+      "type": "multiple_choice",
+      "stem_en": "Which function is nonlinear?",
+      "options_en": [
+        "y=4x−2",
+        "y=5",
+        "y=x³",
+        "y=−x"
+      ],
+      "key": "C",
+      "answer_en": "y=x³",
+      "explanation": {
+        "en": "The cubic x³ does not have constant slope; the others are linear (including the constant function)."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-08-Q4",
+      "source_id": "ADV-08-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-08",
+      "type": "multiple_choice",
+      "stem_en": "What are the x-intercepts of y=x²−4?",
+      "options_en": [
+        "−4 and 4",
+        "−2 and 2",
+        "0 and 4",
+        "2 only"
+      ],
+      "key": "B",
+      "answer_en": "−2 and 2",
+      "explanation": {
+        "en": "Set y=0: x²=4, so x=±2. The corresponding intercepts are (−2,0) and (2,0)."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-08-Q5",
+      "source_id": "ADV-08-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-08",
+      "type": "multiple_choice",
+      "stem_en": "A square's side is (x+1) cm. When x=3, what is its area?",
+      "options_en": [
+        "4 cm²",
+        "8 cm²",
+        "12 cm²",
+        "16 cm²"
+      ],
+      "key": "D",
+      "answer_en": "16 cm²",
+      "explanation": {
+        "en": "Side is 3+1=4 cm; area is (x+1)²=16 cm²."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-09-Q1",
+      "source_id": "ADV-09-Q1",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-09",
+      "type": "multiple_choice",
+      "stem_en": "For y=x² and y=4, what x-values occur at intersections?",
+      "options_en": [
+        "0 only",
+        "2 only",
+        "−2 and 2",
+        "−4 and 4"
+      ],
+      "key": "C",
+      "answer_en": "−2 and 2",
+      "explanation": {
+        "en": "Set x²=4: x=−2 or 2; both have y=4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-09-Q2",
+      "source_id": "ADV-09-Q2",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-09",
+      "type": "multiple_choice",
+      "stem_en": "Which intersection points solve y=x² and y=x+2?",
+      "options_en": [
+        "(−1,1) and (2,4)",
+        "(1,1) and (2,4)",
+        "(−2,4) and (1,1)",
+        "(0,0) and (2,4)"
+      ],
+      "key": "A",
+      "answer_en": "(−1,1) and (2,4)",
+      "explanation": {
+        "en": "Equate: x²=x+2 ⇒ (x−2)(x+1)=0; x=−1 gives y=1, x=2 gives y=4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-09-Q3",
+      "source_id": "ADV-09-Q3",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-09",
+      "type": "multiple_choice",
+      "stem_en": "How many real intersections do y=x² and y=−1 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "0",
+      "explanation": {
+        "en": "Squares of real numbers are nonnegative, so cannot equal −1."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-09-Q4",
+      "source_id": "ADV-09-Q4",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-09",
+      "type": "multiple_choice",
+      "stem_en": "How many intersections do y=x² and y=2x−1 have?",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "key": "B",
+      "answer_en": "1",
+      "explanation": {
+        "en": "Equation x²=2x−1 ⇒ (x−1)²=0, a repeated root; the line is tangent."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ADV-09-Q5",
+      "source_id": "ADV-09-Q5",
+      "source_path": "diagnostic/bank/math_advanced.md",
+      "source_blob": "45dd7e6979be173c6d69540ecdfa697244e0ddd1",
+      "skill": "ADV-09",
+      "type": "multiple_choice",
+      "stem_en": "The system y=2x+3 and y=x² has which x-coordinates of intersections?",
+      "options_en": [
+        "−3 and 1",
+        "−1 and 3",
+        "1 and 3",
+        "−3 and −1"
+      ],
+      "key": "B",
+      "answer_en": "−1 and 3",
+      "explanation": {
+        "en": "Set x²=2x+3 ⇒ x²−2x−3=(x−3)(x+1)=0; x=3 or x=−1."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-02-Q1",
+      "source_id": "ALG-02-Q1",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-02",
+      "type": "multiple_choice",
+      "stem_en": "Which point satisfies the equation 2x + y = 9?",
+      "options_en": [
+        "(2, 4)",
+        "(2, 5)",
+        "(3, 4)",
+        "(1, 6)"
+      ],
+      "key": "B",
+      "answer_en": "(2, 5)",
+      "explanation": {
+        "en": "Substitute x=2,y=5: 2·2+5=9. For the other points the left side is 8, 10, or 8."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-02-Q2",
+      "source_id": "ALG-02-Q2",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-02",
+      "type": "multiple_choice",
+      "stem_en": "If y = 3x − 2, what is y when x = 4?",
+      "options_en": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "key": "B",
+      "answer_en": "10",
+      "explanation": {
+        "en": "Substitute x=4: y=3·4−2=10."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-02-Q3",
+      "source_id": "ALG-02-Q3",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-02",
+      "type": "multiple_choice",
+      "stem_en": "A line passes through (1, 3) and (3, 7). Which equation describes it?",
+      "options_en": [
+        "y = x + 2",
+        "y = 3x",
+        "y = 2x + 1",
+        "y = 2x − 1"
+      ],
+      "key": "C",
+      "answer_en": "y = 2x + 1",
+      "explanation": {
+        "en": "Slope (7−3)/(3−1)=2. Using (1,3), intercept b=1, so y=2x+1."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-02-Q4",
+      "source_id": "ALG-02-Q4",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-02",
+      "type": "multiple_choice",
+      "stem_en": "Which is an equivalent form of 2x − 3y = 12?",
+      "options_en": [
+        "y = (2/3)x + 4",
+        "y = −(2/3)x − 4",
+        "y = (2/3)x − 4",
+        "y = 2x − 4"
+      ],
+      "key": "C",
+      "answer_en": "y = (2/3)x − 4",
+      "explanation": {
+        "en": "−3y=12−2x, hence y=(2/3)x−4. Dividing by a negative reverses both signs."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-02-Q5",
+      "source_id": "ALG-02-Q5",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-02",
+      "type": "multiple_choice",
+      "stem_en": "A club charges a $12 registration fee and $5 per visit. Its total cost is y = 12 + 5x. What is y for 9 visits?",
+      "options_en": [
+        "45",
+        "52",
+        "57",
+        "108"
+      ],
+      "key": "C",
+      "answer_en": "57",
+      "explanation": {
+        "en": "Fixed fee plus variable cost: 12+5·9=57, not just 5·9."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-03-Q1",
+      "source_id": "ALG-03-Q1",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-03",
+      "type": "multiple_choice",
+      "stem_en": "What is the slope of the line through (2, 5) and (6, 13)?",
+      "options_en": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "key": "B",
+      "answer_en": "2",
+      "explanation": {
+        "en": "Slope is change in y divided by change in x: (13−5)/(6−2)=8/4=2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-03-Q2",
+      "source_id": "ALG-03-Q2",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-03",
+      "type": "multiple_choice",
+      "stem_en": "What is the y-intercept of y = −3x + 7?",
+      "options_en": [
+        "−3",
+        "0",
+        "3",
+        "7"
+      ],
+      "key": "D",
+      "answer_en": "7",
+      "explanation": {
+        "en": "At x=0, y=7, so the y-intercept is 7."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-03-Q3",
+      "source_id": "ALG-03-Q3",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-03",
+      "type": "multiple_choice",
+      "stem_en": "For f(x) = 4x + 1, what is f(−2)?",
+      "options_en": [
+        "−9",
+        "−7",
+        "7",
+        "9"
+      ],
+      "key": "B",
+      "answer_en": "−7",
+      "explanation": {
+        "en": "f(−2)=4·(−2)+1=−8+1=−7. Multiply the negative input first; then add the constant term 1."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-03-Q4",
+      "source_id": "ALG-03-Q4",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-03",
+      "type": "multiple_choice",
+      "stem_en": "How are the graphs of y = 2x + 1 and y = 2x − 4 related?",
+      "options_en": [
+        "They intersect at one point",
+        "They are the same line",
+        "They are parallel distinct lines",
+        "They are perpendicular"
+      ],
+      "key": "C",
+      "answer_en": "They are parallel distinct lines",
+      "explanation": {
+        "en": "Equal slopes (2) but different y-intercepts give parallel, nonidentical lines."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-03-Q5",
+      "source_id": "ALG-03-Q5",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-03",
+      "type": "multiple_choice",
+      "stem_en": "A gym charges $10 once plus $4 per class. Which function gives the cost C(n) after n classes?",
+      "options_en": [
+        "C(n)=14n",
+        "C(n)=10n+4",
+        "C(n)=10+4n",
+        "C(n)=4+10/n"
+      ],
+      "key": "C",
+      "answer_en": "C(n)=10+4n",
+      "explanation": {
+        "en": "Separate fixed fee 10 from cost per class 4n: C(n)=10+4n."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-04-Q1",
+      "source_id": "ALG-04-Q1",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-04",
+      "type": "multiple_choice",
+      "stem_en": "Solve x + y = 8 and x − y = 2.",
+      "options_en": [
+        "(3,5)",
+        "(4,4)",
+        "(5,3)",
+        "(6,2)"
+      ],
+      "key": "C",
+      "answer_en": "(5,3)",
+      "explanation": {
+        "en": "Add both equations: 2x=10 so x=5, then y=3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-04-Q2",
+      "source_id": "ALG-04-Q2",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-04",
+      "type": "multiple_choice",
+      "stem_en": "Solve y = 2x and x + y = 12.",
+      "options_en": [
+        "(3,6)",
+        "(4,8)",
+        "(6,12)",
+        "(8,4)"
+      ],
+      "key": "B",
+      "answer_en": "(4,8)",
+      "explanation": {
+        "en": "Substitute y=2x into x+y=12: 3x=12, x=4 and y=8."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-04-Q3",
+      "source_id": "ALG-04-Q3",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-04",
+      "type": "multiple_choice",
+      "stem_en": "The system is 3x + y = 11 and x − y = 1. What is x?",
+      "options_en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "key": "B",
+      "answer_en": "3",
+      "explanation": {
+        "en": "Add equations: 4x=12, so x=3. Then y=2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-04-Q4",
+      "source_id": "ALG-04-Q4",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-04",
+      "type": "multiple_choice",
+      "stem_en": "How many solutions does the system y = 2x + 1 and y = 2x − 4 have?",
+      "options_en": [
+        "No solutions",
+        "Exactly one",
+        "Exactly two",
+        "Infinitely many"
+      ],
+      "key": "A",
+      "answer_en": "No solutions",
+      "explanation": {
+        "en": "Both lines have slope 2 but different intercepts; they never meet."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-04-Q5",
+      "source_id": "ALG-04-Q5",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-04",
+      "type": "multiple_choice",
+      "stem_en": "A theater sold 13 tickets: adult tickets cost $8, child tickets $5, and total receipts were $83. How many adult tickets were sold?",
+      "options_en": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "key": "C",
+      "answer_en": "6",
+      "explanation": {
+        "en": "Let a be adult and c child: a+c=13 and 8a+5c=83. Subtract 5(a+c)=65: 3a=18, so a=6."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-05-Q1",
+      "source_id": "ALG-05-Q1",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-05",
+      "type": "multiple_choice",
+      "stem_en": "Solve 3x + 2 < 11.",
+      "options_en": [
+        "x < 3",
+        "x > 3",
+        "x < 9",
+        "x > 9"
+      ],
+      "key": "A",
+      "answer_en": "x < 3",
+      "explanation": {
+        "en": "Subtract 2 and divide by positive 3: x<3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-05-Q2",
+      "source_id": "ALG-05-Q2",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-05",
+      "type": "multiple_choice",
+      "stem_en": "Solve −2x ≥ 8.",
+      "options_en": [
+        "x ≥ −4",
+        "x ≤ −4",
+        "x ≥ 4",
+        "x ≤ 4"
+      ],
+      "key": "B",
+      "answer_en": "x ≤ −4",
+      "explanation": {
+        "en": "Dividing by −2 flips the inequality: x≤−4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-05-Q3",
+      "source_id": "ALG-05-Q3",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-05",
+      "type": "multiple_choice",
+      "stem_en": "Which interval represents x > 2?",
+      "options_en": [
+        "[2, ∞)",
+        "(−∞, 2)",
+        "(2, ∞)",
+        "(−∞, 2]"
+      ],
+      "key": "C",
+      "answer_en": "(2, ∞)",
+      "explanation": {
+        "en": "The strict inequality excludes 2, so use an open bracket at 2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-05-Q4",
+      "source_id": "ALG-05-Q4",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-05",
+      "type": "multiple_choice",
+      "stem_en": "Solve 5 − 3x < −1.",
+      "options_en": [
+        "x < 2",
+        "x > 2",
+        "x < −2",
+        "x > −2"
+      ],
+      "key": "B",
+      "answer_en": "x > 2",
+      "explanation": {
+        "en": "Subtract 5: −3x<−6. Divide by −3 and reverse sign: x>2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-ALG-05-Q5",
+      "source_id": "ALG-05-Q5",
+      "source_path": "diagnostic/bank/math_algebra.md",
+      "source_blob": "7fa81e4093aabb634337292ace22df614de9b80f",
+      "skill": "ALG-05",
+      "type": "multiple_choice",
+      "stem_en": "A ticket service adds a $15 fixed fee to $6 per ticket. If the budget is at most $57, what is the maximum number of tickets?",
+      "options_en": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "key": "B",
+      "answer_en": "7",
+      "explanation": {
+        "en": "15+6n≤57 ⇒ 6n≤42 ⇒ n≤7. Tickets are whole numbers, so maximum is 7."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-01-Q1",
+      "source_id": "PSD-01-Q1",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-01",
+      "type": "multiple_choice",
+      "stem_en": "A basket contains 3 red apples and 5 green apples. What is the ratio of red to green apples?",
+      "options_en": [
+        "3:5",
+        "5:3",
+        "3:8",
+        "8:5"
+      ],
+      "key": "A",
+      "answer_en": "3:5",
+      "explanation": {
+        "en": "Red-to-green is 3:5; 3:8 compares red with all apples instead."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-01-Q2",
+      "source_id": "PSD-01-Q2",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-01",
+      "type": "multiple_choice",
+      "stem_en": "A car travels 240 kilometers in 4 hours at a constant speed. What is its speed?",
+      "options_en": [
+        "40 km/h",
+        "50 km/h",
+        "60 km/h",
+        "960 km/h"
+      ],
+      "key": "C",
+      "answer_en": "60 km/h",
+      "explanation": {
+        "en": "Speed = distance/time =240/4=60 kilometers per hour."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-01-Q3",
+      "source_id": "PSD-01-Q3",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-01",
+      "type": "multiple_choice",
+      "stem_en": "Paint is mixed with blue and white in the ratio 2:3. If blue paint is 8 liters, how much white paint is needed?",
+      "options_en": [
+        "3 liters",
+        "8 liters",
+        "12 liters",
+        "24 liters"
+      ],
+      "key": "C",
+      "answer_en": "12 liters",
+      "explanation": {
+        "en": "Blue 2 parts correspond to 8 L, so each part is 4 L; white 3 parts needs 12 L."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-01-Q4",
+      "source_id": "PSD-01-Q4",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-01",
+      "type": "multiple_choice",
+      "stem_en": "How many meters are in 2.5 kilometers?",
+      "options_en": [
+        "25",
+        "250",
+        "2500",
+        "25000"
+      ],
+      "key": "C",
+      "answer_en": "2500",
+      "explanation": {
+        "en": "One kilometer equals 1000 meters; 2.5·1000=2500."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-01-Q5",
+      "source_id": "PSD-01-Q5",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-01",
+      "type": "multiple_choice",
+      "stem_en": "A recipe uses 2 cups of rice for 3 servings. How many cups are needed for 9 servings at the same ratio?",
+      "options_en": [
+        "3",
+        "4",
+        "6",
+        "9"
+      ],
+      "key": "C",
+      "answer_en": "6",
+      "explanation": {
+        "en": "Nine servings are triple three servings, so rice is 2·3=6 cups."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-02-Q1",
+      "source_id": "PSD-02-Q1",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-02",
+      "type": "multiple_choice",
+      "stem_en": "What is 25% of 80?",
+      "options_en": [
+        "10",
+        "20",
+        "25",
+        "40"
+      ],
+      "key": "B",
+      "answer_en": "20",
+      "explanation": {
+        "en": "25%=1/4; one quarter of 80 is 20."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-02-Q2",
+      "source_id": "PSD-02-Q2",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-02",
+      "type": "multiple_choice",
+      "stem_en": "Increase 50 by 10%. What is the new value?",
+      "options_en": [
+        "51",
+        "55",
+        "60",
+        "65"
+      ],
+      "key": "B",
+      "answer_en": "55",
+      "explanation": {
+        "en": "10% of 50 is 5, so 50+5=55."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-02-Q3",
+      "source_id": "PSD-02-Q3",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-02",
+      "type": "multiple_choice",
+      "stem_en": "A $120 jacket is discounted by 25%. What is the sale price?",
+      "options_en": [
+        "$30",
+        "$75",
+        "$90",
+        "$95"
+      ],
+      "key": "C",
+      "answer_en": "$90",
+      "explanation": {
+        "en": "Discount is 120·0.25=30; remaining price 120−30=90."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-02-Q4",
+      "source_id": "PSD-02-Q4",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-02",
+      "type": "multiple_choice",
+      "stem_en": "A price rises 20% and then falls 20%. Starting from $100, what is the final price?",
+      "options_en": [
+        "$80",
+        "$96",
+        "$100",
+        "$104"
+      ],
+      "key": "B",
+      "answer_en": "$96",
+      "explanation": {
+        "en": "After growth: 100·1.2=120. Decrease applies to 120: 120·0.8=96, not 100."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-02-Q5",
+      "source_id": "PSD-02-Q5",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-02",
+      "type": "multiple_choice",
+      "stem_en": "An item costs $45 after a 10% discount. What was the original price?",
+      "options_en": [
+        "$40.50",
+        "$49.50",
+        "$50",
+        "$55"
+      ],
+      "key": "C",
+      "answer_en": "$50",
+      "explanation": {
+        "en": "$45 represents 90% of original P, so 0.9P=45 and P=50."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-03-Q1",
+      "source_id": "PSD-03-Q1",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-03",
+      "type": "multiple_choice",
+      "stem_en": "What is the median of the values 1, 3, 5?",
+      "options_en": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ],
+      "key": "B",
+      "answer_en": "3",
+      "explanation": {
+        "en": "With three ordered values, median is the middle value, 3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-03-Q2",
+      "source_id": "PSD-03-Q2",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-03",
+      "type": "multiple_choice",
+      "stem_en": "Find the mean of 2, 4, 8, 10.",
+      "options_en": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "key": "C",
+      "answer_en": "6",
+      "explanation": {
+        "en": "Mean=(2+4+8+10)/4=24/4=6."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-03-Q3",
+      "source_id": "PSD-03-Q3",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-03",
+      "type": "multiple_choice",
+      "stem_en": "Find the range of 4, 7, 10, 14.",
+      "options_en": [
+        "7",
+        "10",
+        "11",
+        "14"
+      ],
+      "key": "B",
+      "answer_en": "10",
+      "explanation": {
+        "en": "Range=max−min=14−4=10. This summary measures the distance between the smallest and largest observed values."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-03-Q4",
+      "source_id": "PSD-03-Q4",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-03",
+      "type": "multiple_choice",
+      "stem_en": "Which summary is generally more resistant to a single extremely large outlier?",
+      "options_en": [
+        "Mean",
+        "Median",
+        "Maximum",
+        "Range"
+      ],
+      "key": "B",
+      "answer_en": "Median",
+      "explanation": {
+        "en": "The median depends on order and is usually less sensitive to extreme values than the mean."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-03-Q5",
+      "source_id": "PSD-03-Q5",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-03",
+      "type": "multiple_choice",
+      "stem_en": "Three students scored 10 points each and two students scored 20 points each. What is their mean score?",
+      "options_en": [
+        "12",
+        "14",
+        "15",
+        "16"
+      ],
+      "key": "B",
+      "answer_en": "14",
+      "explanation": {
+        "en": "Total is 3·10+2·20=70 points across 5 students, giving mean 14."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-04-Q1",
+      "source_id": "PSD-04-Q1",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-04",
+      "type": "multiple_choice",
+      "stem_en": "In a scatterplot, points tend to rise from left to right. What association does this suggest?",
+      "options_en": [
+        "Positive",
+        "Negative",
+        "No association",
+        "A constant value for all points"
+      ],
+      "key": "A",
+      "answer_en": "Positive",
+      "explanation": {
+        "en": "As x grows, y generally grows: positive association."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-04-Q2",
+      "source_id": "PSD-04-Q2",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-04",
+      "type": "multiple_choice",
+      "stem_en": "A model for y is y=2x+3. What is predicted at x=4?",
+      "options_en": [
+        "8",
+        "9",
+        "11",
+        "14"
+      ],
+      "key": "C",
+      "answer_en": "11",
+      "explanation": {
+        "en": "Substitute 4: 2·4+3=11. The line predicts this value; a real observation may differ from the fitted model."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-04-Q3",
+      "source_id": "PSD-04-Q3",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-04",
+      "type": "multiple_choice",
+      "stem_en": "A line of best fit passes through (1,2) and (3,6). What is its slope?",
+      "options_en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "key": "B",
+      "answer_en": "2",
+      "explanation": {
+        "en": "Rise/run=(6−2)/(3−1)=4/2=2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-04-Q4",
+      "source_id": "PSD-04-Q4",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-04",
+      "type": "multiple_choice",
+      "stem_en": "A city observes that ice cream sales and swimming accidents both increase in summer. What conclusion is justified by this association alone?",
+      "options_en": [
+        "Ice cream causes accidents",
+        "Accidents cause ice cream sales",
+        "Both variables may respond to warmer weather",
+        "The two variables must be independent"
+      ],
+      "key": "C",
+      "answer_en": "Both variables may respond to warmer weather",
+      "explanation": {
+        "en": "An association does not prove causation; season/temperature could influence both."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-04-Q5",
+      "source_id": "PSD-04-Q5",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-04",
+      "type": "multiple_choice",
+      "stem_en": "A fitted line is y=5+1.5x, where x is hours practiced and y is expected points. What is predicted for 10 hours?",
+      "options_en": [
+        "15",
+        "17.5",
+        "20",
+        "25"
+      ],
+      "key": "C",
+      "answer_en": "20",
+      "explanation": {
+        "en": "Model prediction is 5+1.5·10=20 points. This is a prediction, not guaranteed outcome."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-05-Q1",
+      "source_id": "PSD-05-Q1",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-05",
+      "type": "multiple_choice",
+      "stem_en": "A fair spinner has 4 equal sectors, one colored red. What is P(red)?",
+      "options_en": [
+        "1/8",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "key": "B",
+      "answer_en": "1/4",
+      "explanation": {
+        "en": "One favorable sector among four equally likely outcomes: 1/4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-05-Q2",
+      "source_id": "PSD-05-Q2",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-05",
+      "type": "multiple_choice",
+      "stem_en": "What is the probability of rolling an even number on a fair six-sided die?",
+      "options_en": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "key": "C",
+      "answer_en": "1/2",
+      "explanation": {
+        "en": "Even outcomes 2,4,6: 3 of 6, or 1/2."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-05-Q3",
+      "source_id": "PSD-05-Q3",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-05",
+      "type": "multiple_choice",
+      "stem_en": "A bag has 3 blue and 2 red marbles. One is chosen at random. P(blue)=?",
+      "options_en": [
+        "2/5",
+        "3/5",
+        "3/2",
+        "2/3"
+      ],
+      "key": "B",
+      "answer_en": "3/5",
+      "explanation": {
+        "en": "There are 3 favorable blue marbles among 5 total, P=3/5."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-05-Q4",
+      "source_id": "PSD-05-Q4",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-05",
+      "type": "multiple_choice",
+      "stem_en": "Of 5 students who play sports, 3 wear glasses. If a sports player is selected at random, P(glasses | sports)=?",
+      "options_en": [
+        "3/8",
+        "3/5",
+        "5/8",
+        "5/3"
+      ],
+      "key": "B",
+      "answer_en": "3/5",
+      "explanation": {
+        "en": "Conditioning restricts the denominator to the 5 sports players; 3 have glasses, so 3/5."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-05-Q5",
+      "source_id": "PSD-05-Q5",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-05",
+      "type": "multiple_choice",
+      "stem_en": "A fair coin is tossed twice independently. What is the probability of two heads?",
+      "options_en": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "3/4"
+      ],
+      "key": "C",
+      "answer_en": "1/4",
+      "explanation": {
+        "en": "Each head is 1/2 and independent: (1/2)(1/2)=1/4."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-06-Q1",
+      "source_id": "PSD-06-Q1",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-06",
+      "type": "multiple_choice",
+      "stem_en": "Which sampling method gives each individual in a population an equal chance of selection?",
+      "options_en": [
+        "Convenience sample",
+        "Simple random sample",
+        "Voluntary-response sample",
+        "Choosing only top students"
+      ],
+      "key": "B",
+      "answer_en": "Simple random sample",
+      "explanation": {
+        "en": "A simple random sample gives each individual equal selection probability; convenience selection does not."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-06-Q2",
+      "source_id": "PSD-06-Q2",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-06",
+      "type": "multiple_choice",
+      "stem_en": "All else equal, how does a larger well-designed random sample usually affect sampling margin of error?",
+      "options_en": [
+        "It increases",
+        "It tends to decrease",
+        "It always becomes zero",
+        "It becomes the sample mean"
+      ],
+      "key": "B",
+      "answer_en": "It tends to decrease",
+      "explanation": {
+        "en": "For the same confidence level and design, increased sample size generally reduces sampling variation and margin of error."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-06-Q3",
+      "source_id": "PSD-06-Q3",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-06",
+      "type": "multiple_choice",
+      "stem_en": "A poll estimates 60% support with a margin of error ±4 percentage points. Which interval matches the estimate?",
+      "options_en": [
+        "4%–60%",
+        "56%–64%",
+        "60%–64%",
+        "64%–68%"
+      ],
+      "key": "B",
+      "answer_en": "56%–64%",
+      "explanation": {
+        "en": "Subtract/add 4 percentage points from 60%, yielding 56%–64%."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-06-Q4",
+      "source_id": "PSD-06-Q4",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-06",
+      "type": "multiple_choice",
+      "stem_en": "A school surveys only members of its chess club about all students' after-school interests. What is the main concern?",
+      "options_en": [
+        "The sample may not represent all students",
+        "It is always a perfect random sample",
+        "The sample is too large",
+        "No question can be asked about interests"
+      ],
+      "key": "A",
+      "answer_en": "The sample may not represent all students",
+      "explanation": {
+        "en": "Club members may differ systematically from the whole school, creating selection bias."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-06-Q5",
+      "source_id": "PSD-06-Q5",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-06",
+      "type": "multiple_choice",
+      "stem_en": "A poll estimates support at 52% with margin of error ±5 percentage points. Does this alone establish that true support is above 50%?",
+      "options_en": [
+        "Yes, because 52% > 50%",
+        "Yes, because sample sizes never matter",
+        "No, because the interval includes values below 50%",
+        "No, because support must equal 47%"
+      ],
+      "key": "C",
+      "answer_en": "No, because the interval includes values below 50%",
+      "explanation": {
+        "en": "The interval 47%–57% crosses 50%, so majority support is not established by this interval alone."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-07-Q1",
+      "source_id": "PSD-07-Q1",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-07",
+      "type": "multiple_choice",
+      "stem_en": "Which study design most directly supports a causal claim about an intervention when well executed?",
+      "options_en": [
+        "An observational survey",
+        "A randomized controlled experiment",
+        "A voluntary online poll",
+        "A simple correlation graph"
+      ],
+      "key": "B",
+      "answer_en": "A randomized controlled experiment",
+      "explanation": {
+        "en": "Random assignment balances many confounders on average and strengthens causal inference."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-07-Q2",
+      "source_id": "PSD-07-Q2",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-07",
+      "type": "multiple_choice",
+      "stem_en": "Which feature most directly helps a sample generalize to the population it represents?",
+      "options_en": [
+        "Random sampling from the target population",
+        "Assigning all participants the same treatment",
+        "A colorful graph",
+        "Removing all low results"
+      ],
+      "key": "A",
+      "answer_en": "Random sampling from the target population",
+      "explanation": {
+        "en": "Random sampling helps represent a defined population; assignment concerns treatment effects."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-07-Q3",
+      "source_id": "PSD-07-Q3",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-07",
+      "type": "multiple_choice",
+      "stem_en": "A study finds an association between extra tutoring and higher grades. Without controlling for other factors, what can be concluded?",
+      "options_en": [
+        "Tutoring always causes higher grades",
+        "Higher grades cause tutoring",
+        "There is an association; causation is not established",
+        "The variables are unrelated"
+      ],
+      "key": "C",
+      "answer_en": "There is an association; causation is not established",
+      "explanation": {
+        "en": "Students may differ in motivation, resources, or prior grades; observational association alone is insufficient."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-07-Q4",
+      "source_id": "PSD-07-Q4",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-07",
+      "type": "multiple_choice",
+      "stem_en": "Why might both sunscreen sales and ice cream sales rise on hot days?",
+      "options_en": [
+        "Buying sunscreen causes ice cream sales",
+        "Temperature is a possible confounding factor",
+        "The data must be incorrect",
+        "No variable influences either outcome"
+      ],
+      "key": "B",
+      "answer_en": "Temperature is a possible confounding factor",
+      "explanation": {
+        "en": "Hot weather can influence both behaviors, making temperature a lurking/confounding variable."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-PSD-07-Q5",
+      "source_id": "PSD-07-Q5",
+      "source_path": "diagnostic/bank/math_data_analysis.md",
+      "source_blob": "291b2f81320b8718d440356587c748e773c4c6d8",
+      "skill": "PSD-07",
+      "type": "multiple_choice",
+      "stem_en": "A school randomly assigns 60 students to either a new math course or a standard course, then compares later test scores. What is the main purpose of random assignment?",
+      "options_en": [
+        "Make the groups comparable on average before treatment",
+        "Ensure everyone scores 100%",
+        "Guarantee a nationally representative sample",
+        "Remove the need to measure scores"
+      ],
+      "key": "A",
+      "answer_en": "Make the groups comparable on average before treatment",
+      "explanation": {
+        "en": "Random assignment supports causal comparison by reducing systematic baseline differences, but does not guarantee perfect balance or external representativeness."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-01-Q1",
+      "source_id": "GEO-01-Q1",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-01",
+      "type": "multiple_choice",
+      "stem_en": "Two angles form a straight line. If one angle is 110°, what is the other?",
+      "options_en": [
+        "60°",
+        "70°",
+        "90°",
+        "110°"
+      ],
+      "key": "B",
+      "answer_en": "70°",
+      "explanation": {
+        "en": "Supplementary angles sum to 180°, so 180°−110°=70°."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-01-Q2",
+      "source_id": "GEO-01-Q2",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-01",
+      "type": "multiple_choice",
+      "stem_en": "Two lines intersect, making vertical opposite angles. One angle is 42°. What is its vertical opposite angle?",
+      "options_en": [
+        "42°",
+        "48°",
+        "138°",
+        "180°"
+      ],
+      "key": "A",
+      "answer_en": "42°",
+      "explanation": {
+        "en": "Vertical opposite angles are equal: both are 42°."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-01-Q3",
+      "source_id": "GEO-01-Q3",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-01",
+      "type": "multiple_choice",
+      "stem_en": "A triangle has angles of 50° and 60°. What is its third angle?",
+      "options_en": [
+        "60°",
+        "70°",
+        "80°",
+        "110°"
+      ],
+      "key": "B",
+      "answer_en": "70°",
+      "explanation": {
+        "en": "The angles of any triangle sum to 180°: 180°−50°−60°=70°."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-01-Q4",
+      "source_id": "GEO-01-Q4",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-01",
+      "type": "multiple_choice",
+      "stem_en": "An exterior angle of a triangle is 120°. One remote interior angle is 50°. Find the other remote interior angle.",
+      "options_en": [
+        "50°",
+        "60°",
+        "70°",
+        "120°"
+      ],
+      "key": "C",
+      "answer_en": "70°",
+      "explanation": {
+        "en": "An exterior angle equals the sum of remote interior angles: 120°=50°+70°."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-01-Q5",
+      "source_id": "GEO-01-Q5",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-01",
+      "type": "multiple_choice",
+      "stem_en": "Two parallel lines are cut by a transversal. One corresponding angle is 75°. What is the matching corresponding angle?",
+      "options_en": [
+        "15°",
+        "75°",
+        "105°",
+        "180°"
+      ],
+      "key": "B",
+      "answer_en": "75°",
+      "explanation": {
+        "en": "Corresponding angles are equal for parallel lines cut by a transversal."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-02-Q1",
+      "source_id": "GEO-02-Q1",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-02",
+      "type": "multiple_choice",
+      "stem_en": "Find the area of a rectangle 8 units long and 5 units wide.",
+      "options_en": [
+        "13",
+        "26",
+        "40",
+        "80"
+      ],
+      "key": "C",
+      "answer_en": "40",
+      "explanation": {
+        "en": "Area is length×width=8·5=40 square units."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-02-Q2",
+      "source_id": "GEO-02-Q2",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-02",
+      "type": "multiple_choice",
+      "stem_en": "Find the area of a triangle with base 10 cm and perpendicular height 7 cm.",
+      "options_en": [
+        "17 cm²",
+        "35 cm²",
+        "70 cm²",
+        "140 cm²"
+      ],
+      "key": "B",
+      "answer_en": "35 cm²",
+      "explanation": {
+        "en": "Triangle area=(base×height)/2=10·7/2=35 cm²."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-02-Q3",
+      "source_id": "GEO-02-Q3",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-02",
+      "type": "multiple_choice",
+      "stem_en": "What is the area of a circle with radius 3 units?",
+      "options_en": [
+        "3π",
+        "6π",
+        "9π",
+        "18π"
+      ],
+      "key": "C",
+      "answer_en": "9π",
+      "explanation": {
+        "en": "Area A=πr²=π·3²=9π square units."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-02-Q4",
+      "source_id": "GEO-02-Q4",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-02",
+      "type": "multiple_choice",
+      "stem_en": "What is the volume of a rectangular prism of side lengths 2, 3 and 4?",
+      "options_en": [
+        "9",
+        "18",
+        "24",
+        "36"
+      ],
+      "key": "C",
+      "answer_en": "24",
+      "explanation": {
+        "en": "Volume=2·3·4=24 cubic units; do not add side lengths."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-02-Q5",
+      "source_id": "GEO-02-Q5",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-02",
+      "type": "multiple_choice",
+      "stem_en": "A square has side length 2 cm and is enlarged by a linear scale factor of 3. What is the new area?",
+      "options_en": [
+        "12 cm²",
+        "18 cm²",
+        "24 cm²",
+        "36 cm²"
+      ],
+      "key": "D",
+      "answer_en": "36 cm²",
+      "explanation": {
+        "en": "New side length=6 cm; area=6²=36 cm². Area scales by 3²=9, not by 3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-03-Q1",
+      "source_id": "GEO-03-Q1",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-03",
+      "type": "multiple_choice",
+      "stem_en": "A right triangle has legs of length 3 and 4. Find its hypotenuse.",
+      "options_en": [
+        "5",
+        "6",
+        "7",
+        "12"
+      ],
+      "key": "A",
+      "answer_en": "5",
+      "explanation": {
+        "en": "Pythagorean theorem: c²=3²+4²=25, so c=5."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-03-Q2",
+      "source_id": "GEO-03-Q2",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-03",
+      "type": "multiple_choice",
+      "stem_en": "For acute angle θ in a right triangle, the opposite side is 6 and hypotenuse 10. What is sin θ?",
+      "options_en": [
+        "3/5",
+        "3/4",
+        "5/3",
+        "4/5"
+      ],
+      "key": "A",
+      "answer_en": "3/5",
+      "explanation": {
+        "en": "sin θ=opposite/hypotenuse=6/10=3/5."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-03-Q3",
+      "source_id": "GEO-03-Q3",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-03",
+      "type": "multiple_choice",
+      "stem_en": "For an acute angle θ, the opposite leg is 4 and the adjacent leg is 3. What is tan θ?",
+      "options_en": [
+        "3/5",
+        "3/4",
+        "4/3",
+        "5/4"
+      ],
+      "key": "C",
+      "answer_en": "4/3",
+      "explanation": {
+        "en": "tan θ=opposite/adjacent=4/3."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-03-Q4",
+      "source_id": "GEO-03-Q4",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-03",
+      "type": "multiple_choice",
+      "stem_en": "What is sin 30°?",
+      "options_en": [
+        "0",
+        "1/2",
+        "√2/2",
+        "1"
+      ],
+      "key": "B",
+      "answer_en": "1/2",
+      "explanation": {
+        "en": "In a 30°–60°–90° triangle, the side opposite 30° is half of the hypotenuse."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-03-Q5",
+      "source_id": "GEO-03-Q5",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-03",
+      "type": "multiple_choice",
+      "stem_en": "A 10-meter ladder rests against a vertical wall. Its foot is 6 meters from the wall. How high does it reach?",
+      "options_en": [
+        "4 m",
+        "6 m",
+        "8 m",
+        "12 m"
+      ],
+      "key": "C",
+      "answer_en": "8 m",
+      "explanation": {
+        "en": "Right triangle: h²+6²=10² ⇒ h²=64 ⇒ h=8 m."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-04-Q1",
+      "source_id": "GEO-04-Q1",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-04",
+      "type": "multiple_choice",
+      "stem_en": "A circle has radius 5 cm. What is its circumference?",
+      "options_en": [
+        "5π cm",
+        "10π cm",
+        "25π cm",
+        "50π cm"
+      ],
+      "key": "B",
+      "answer_en": "10π cm",
+      "explanation": {
+        "en": "Circumference C=2πr=2π·5=10π cm."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-04-Q2",
+      "source_id": "GEO-04-Q2",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-04",
+      "type": "multiple_choice",
+      "stem_en": "A circle has diameter 10 cm. What is its area?",
+      "options_en": [
+        "10π cm²",
+        "20π cm²",
+        "25π cm²",
+        "100π cm²"
+      ],
+      "key": "C",
+      "answer_en": "25π cm²",
+      "explanation": {
+        "en": "Radius is half diameter=5 cm; A=π·5²=25π cm²."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-04-Q3",
+      "source_id": "GEO-04-Q3",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-04",
+      "type": "multiple_choice",
+      "stem_en": "A sector has central angle 90° and circle radius 4 cm. What is its area?",
+      "options_en": [
+        "2π cm²",
+        "4π cm²",
+        "8π cm²",
+        "16π cm²"
+      ],
+      "key": "B",
+      "answer_en": "4π cm²",
+      "explanation": {
+        "en": "A 90° sector is a quarter of the circle: (1/4)π·4²=4π cm²."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-04-Q4",
+      "source_id": "GEO-04-Q4",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-04",
+      "type": "multiple_choice",
+      "stem_en": "If a circle's radius doubles, what happens to its circumference?",
+      "options_en": [
+        "It halves",
+        "It doubles",
+        "It triples",
+        "It quadruples"
+      ],
+      "key": "B",
+      "answer_en": "It doubles",
+      "explanation": {
+        "en": "Circumference is 2πr, proportional to radius (area, not circumference, quadruples)."
+      },
+      "quality": "legacy_import_candidate"
+    },
+    {
+      "id": "D1-GEO-04-Q5",
+      "source_id": "GEO-04-Q5",
+      "source_path": "diagnostic/bank/math_geometry.md",
+      "source_blob": "0e9bd3eded18901d4582d1b3daac21b7dc29fc20",
+      "skill": "GEO-04",
+      "type": "multiple_choice",
+      "stem_en": "Find the length of a 60° arc in a circle of radius 6 cm.",
+      "options_en": [
+        "π cm",
+        "2π cm",
+        "6π cm",
+        "12π cm"
+      ],
+      "key": "B",
+      "answer_en": "2π cm",
+      "explanation": {
+        "en": "Arc length=(60/360)·2π·6=2π cm."
+      },
+      "quality": "legacy_import_candidate"
+    }
+  ]
+}
