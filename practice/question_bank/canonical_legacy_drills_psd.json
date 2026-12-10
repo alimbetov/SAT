@@ -549,7 +549,110 @@
           "kk": "Санақ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Эксперимент отличается назначением воздействия исследователями.",
+          "kk": "Экспериментте зерттеушілер әсерді тағайындайды.",
+          "en": "An experiment involves researcher-assigned treatment."
+        },
+        "hint": {
+          "ru": "Кто определяет, какое воздействие получают участники?",
+          "kk": "Қатысушыларға әсерді кім тағайындайды?",
+          "en": "Who decides which treatment participants receive?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Кто определяет, какое воздействие получают участники?",
+            "kk": "Қатысушыларға әсерді кім тағайындайды?",
+            "en": "Who decides which treatment participants receive?"
+          },
+          {
+            "ru": "Наблюдение измеряет существующее поведение, эксперимент назначает воздействие.",
+            "kk": "Бақылау бар әрекетті өлшейді, эксперимент әсерді тағайындайды.",
+            "en": "Observation measures existing behavior; experiments assign treatment."
+          },
+          {
+            "ru": "Нарисуй две ветви: назначение воздействия и только измерение.",
+            "kk": "Екі тармақ сыз: әсер тағайындау және тек өлшеу.",
+            "en": "Draw two branches: assign treatment or only measure."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Кто определяет, какое воздействие получают участники?",
+            "kk": "Қатысушыларға әсерді кім тағайындайды?",
+            "en": "Who decides which treatment participants receive?"
+          },
+          {
+            "ru": "Наблюдение измеряет существующее поведение, эксперимент назначает воздействие.",
+            "kk": "Бақылау бар әрекетті өлшейді, эксперимент әсерді тағайындайды.",
+            "en": "Observation measures existing behavior; experiments assign treatment."
+          },
+          {
+            "ru": "В условии исследователи сами назначили воздействие.",
+            "kk": "Шартта әсерді зерттеушілер өздері тағайындаған.",
+            "en": "The stem says researchers assign treatment."
+          },
+          {
+            "ru": "Это эксперимент; случайность распределения отдельно не указана.",
+            "kk": "Бұл эксперимент; кездейсоқ бөлу бөлек көрсетілмеген.",
+            "en": "This is an experiment; random assignment is not specified."
+          }
+        ],
+        "check": {
+          "ru": "Это эксперимент; случайность распределения отдельно не указана.",
+          "kk": "Бұл эксперимент; кездейсоқ бөлу бөлек көрсетілмеген.",
+          "en": "This is an experiment; random assignment is not specified."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Нарисуй две ветви: назначение воздействия и только измерение.",
+          "kk": "Екі тармақ сыз: әсер тағайындау және тек өлшеу.",
+          "en": "Draw two branches: assign treatment or only measure."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Исследователь назначает одной группе новый учебный метод. Введи experiment или observational.",
+            "kk": "Зерттеуші бір топқа жаңа оқу әдісін тағайындайды. Experiment не observational енгіз.",
+            "en": "A researcher assigns a new study method to one group. Enter experiment or observational."
+          },
+          "answer": "experiment",
+          "solution": {
+            "ru": "Метод назначен, значит это эксперимент.",
+            "kk": "Әдіс тағайындалған, сондықтан бұл эксперимент.",
+            "en": "Treatment is assigned, so this is an experiment."
+          }
+        },
+        "option_rationales": {
+          "observational": {
+            "ru": "При наблюдении воздействие не назначают.",
+            "kk": "Бақылауда әсер тағайындалмайды.",
+            "en": "Observation does not assign treatment."
+          },
+          "experiment": {
+            "ru": "Назначение воздействия определяет эксперимент.",
+            "kk": "Әсерді тағайындау экспериментті анықтайды.",
+            "en": "Assignment defines an experiment."
+          },
+          "survey only": {
+            "ru": "Опрос не объясняет назначение воздействия.",
+            "kk": "Сауалнама әсер тағайындауды түсіндірмейді.",
+            "en": "A survey does not explain assigned treatment."
+          },
+          "census": {
+            "ru": "Перепись охватывает население, а не назначает воздействия.",
+            "kk": "Санақ халықты қамтиды, әсер тағайындамайды.",
+            "en": "A census concerns coverage, not assignment."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-02",
@@ -601,7 +704,110 @@
           "kk": "Тек арифметика"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайная выборка поддерживает обобщение, случайное распределение — причинный вывод.",
+          "kk": "Кездейсоқ іріктеу жалпылауды, кездейсоқ бөлу себептік қорытындыны қолдайды.",
+          "en": "Random sampling supports generalization; random assignment supports causation."
+        },
+        "hint": {
+          "ru": "Различи способ выбора участников и способ назначения воздействия.",
+          "kk": "Қатысушыларды іріктеу мен әсерді тағайындауды ажырат.",
+          "en": "Separate participant recruitment from treatment assignment."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Различи способ выбора участников и способ назначения воздействия.",
+            "kk": "Қатысушыларды іріктеу мен әсерді тағайындауды ажырат.",
+            "en": "Separate participant recruitment from treatment assignment."
+          },
+          {
+            "ru": "Случайно выбрали людей, но не распределили воздействия.",
+            "kk": "Адамдар кездейсоқ іріктелген, бірақ әсерлер кездейсоқ бөлінбеген.",
+            "en": "People were randomly sampled, but treatments were not randomly assigned."
+          },
+          {
+            "ru": "Используй матрицу sampling → population, assignment → causation.",
+            "kk": "Sampling → population, assignment → causation сызбасын қолдан.",
+            "en": "Use sampling → population, assignment → causation."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Различи способ выбора участников и способ назначения воздействия.",
+            "kk": "Қатысушыларды іріктеу мен әсерді тағайындауды ажырат.",
+            "en": "Separate participant recruitment from treatment assignment."
+          },
+          {
+            "ru": "Случайно выбрали людей, но не распределили воздействия.",
+            "kk": "Адамдар кездейсоқ іріктелген, бірақ әсерлер кездейсоқ бөлінбеген.",
+            "en": "People were randomly sampled, but treatments were not randomly assigned."
+          },
+          {
+            "ru": "Можно оценивать связь в популяции; смешивающие факторы не исключены.",
+            "kk": "Популяциядағы байланысты бағалауға болады; аралас факторлар жоққа шығарылмаған.",
+            "en": "Population association may be estimated; confounding remains possible."
+          },
+          {
+            "ru": "Вывод о связи обоснован лучше, чем причинное утверждение.",
+            "kk": "Байланыс туралы қорытынды себептік тұжырымнан негіздірек.",
+            "en": "Association is better supported than causation."
+          }
+        ],
+        "check": {
+          "ru": "Вывод о связи обоснован лучше, чем причинное утверждение.",
+          "kk": "Байланыс туралы қорытынды себептік тұжырымнан негіздірек.",
+          "en": "Association is better supported than causation."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Используй матрицу sampling → population, assignment → causation.",
+          "kk": "Sampling → population, assignment → causation сызбасын қолдан.",
+          "en": "Use sampling → population, assignment → causation."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайная выборка города без вмешательства. Что лучше обосновано: association или causation?",
+            "kk": "Қала тұрғындарының кездейсоқ іріктемесі, араласу жоқ. Association не causation?",
+            "en": "A city random sample with no intervention: association or causation?"
+          },
+          "answer": "association",
+          "solution": {
+            "ru": "Выборка поддерживает обобщение связи, не доказательство причины.",
+            "kk": "Іріктеу байланысты жалпылауды қолдайды, себепті дәлелдемейді.",
+            "en": "Sampling supports association in the population, not causal proof."
+          }
+        },
+        "option_rationales": {
+          "causal claim": {
+            "ru": "Причинность не следует из одной выборки.",
+            "kk": "Себептілік тек іріктеуден шықпайды.",
+            "en": "Sampling alone does not establish causation."
+          },
+          "population association more than causation": {
+            "ru": "Это верно при репрезентативной выборке и качественном измерении.",
+            "kk": "Бұл өкілді іріктеу және сапалы өлшеу кезінде дұрыс.",
+            "en": "This is supported with a sound sample and measurement."
+          },
+          "nothing": {
+            "ru": "Связь всё же можно оценивать.",
+            "kk": "Байланысты бағалауға болады.",
+            "en": "Association can still be estimated."
+          },
+          "only arithmetic": {
+            "ru": "Задача о статистическом выводе, не только арифметике.",
+            "kk": "Тапсырма статистикалық қорытынды туралы.",
+            "en": "This concerns statistical inference, not just arithmetic."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-03",
@@ -653,7 +859,110 @@
           "kk": "Бөлу іріктеуге тең"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайное распределение добровольцев помогает сравнить воздействия, но не делает их репрезентативной выборкой.",
+          "kk": "Еріктілерді кездейсоқ бөлу әсерлерді салыстыруға көмектеседі, бірақ оларды өкілді іріктемеге айналдырмайды.",
+          "en": "Random assignment of volunteers helps compare treatments but does not make them representative."
+        },
+        "hint": {
+          "ru": "Добровольцы и случайное распределение относятся к разным этапам.",
+          "kk": "Еріктілер мен кездейсоқ бөлу әртүрлі кезеңдерге қатысты.",
+          "en": "Volunteer recruitment and random assignment are different stages."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Добровольцы и случайное распределение относятся к разным этапам.",
+            "kk": "Еріктілер мен кездейсоқ бөлу әртүрлі кезеңдерге қатысты.",
+            "en": "Volunteer recruitment and random assignment are different stages."
+          },
+          {
+            "ru": "Распределение уравновешивает исходные факторы в среднем.",
+            "kk": "Бөлу бастапқы факторларды орта есеппен теңестіреді.",
+            "en": "Assignment balances baseline factors on average."
+          },
+          {
+            "ru": "Нарисуй набор добровольцев, затем две случайно сформированные группы.",
+            "kk": "Еріктілер тобын, кейін кездейсоқ құрылған екі топты сыз.",
+            "en": "Draw a volunteer pool followed by two randomized groups."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Добровольцы и случайное распределение относятся к разным этапам.",
+            "kk": "Еріктілер мен кездейсоқ бөлу әртүрлі кезеңдерге қатысты.",
+            "en": "Volunteer recruitment and random assignment are different stages."
+          },
+          {
+            "ru": "Распределение уравновешивает исходные факторы в среднем.",
+            "kk": "Бөлу бастапқы факторларды орта есеппен теңестіреді.",
+            "en": "Assignment balances baseline factors on average."
+          },
+          {
+            "ru": "Причинный вывод может быть обоснован для участников; перенос на всех ограничен.",
+            "kk": "Себептік қорытынды қатысушылар үшін негізді болуы мүмкін; барлығына тарату шектеулі.",
+            "en": "Causation may be supported for participants; broad generalization is limited."
+          },
+          {
+            "ru": "Проверь два вывода отдельно: причинность и обобщение.",
+            "kk": "Екі қорытындыны бөлек тексер: себептілік және жалпылау.",
+            "en": "Check causal inference and generalization separately."
+          }
+        ],
+        "check": {
+          "ru": "Проверь два вывода отдельно: причинность и обобщение.",
+          "kk": "Екі қорытындыны бөлек тексер: себептілік және жалпылау.",
+          "en": "Check causal inference and generalization separately."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Нарисуй набор добровольцев, затем две случайно сформированные группы.",
+          "kk": "Еріктілер тобын, кейін кездейсоқ құрылған екі топты сыз.",
+          "en": "Draw a volunteer pool followed by two randomized groups."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Добровольцев случайно распределили по двум методам. Может ли хороший эксперимент поддержать причинный вывод для участников? Введи yes или no.",
+            "kk": "Еріктілерді екі әдіске кездейсоқ бөлді. Жақсы эксперимент қатысушылар үшін себептік қорытындыны қолдай ала ма? Yes не no.",
+            "en": "Volunteers are randomly assigned to two methods. Can a sound experiment support a causal conclusion for participants? Enter yes or no."
+          },
+          "answer": "yes",
+          "solution": {
+            "ru": "Да, но обобщение на население требует отдельного обоснования.",
+            "kk": "Иә, бірақ популяцияға жалпылау бөлек негізді қажет етеді.",
+            "en": "Yes; population generalization needs separate justification."
+          }
+        },
+        "option_rationales": {
+          "causation may be supported for participants, broad generalization limited": {
+            "ru": "Верно: два вида вывода имеют разные основания.",
+            "kk": "Дұрыс: екі қорытындының негіздері бөлек.",
+            "en": "Correct: the two inferences have distinct bases."
+          },
+          "generalizes to everyone": {
+            "ru": "Добровольцы не гарантируют представительность.",
+            "kk": "Еріктілер өкілділікті кепілдемейді.",
+            "en": "Volunteers do not guarantee representativeness."
+          },
+          "no causation": {
+            "ru": "Случайное распределение может поддержать причинный вывод.",
+            "kk": "Кездейсоқ бөлу себептік қорытындыны қолдай алады.",
+            "en": "Random assignment can support causation."
+          },
+          "assignment=sample": {
+            "ru": "Распределение не равно выборке.",
+            "kk": "Бөлу іріктеуге тең емес.",
+            "en": "Assignment is not sampling."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-04",
@@ -705,7 +1014,110 @@
           "kk": "Тек график пішіні"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Качественная случайная выборка и случайное распределение поддерживают разные, взаимодополняющие выводы.",
+          "kk": "Сапалы кездейсоқ іріктеу мен кездейсоқ бөлу әртүрлі, бірін-бірі толықтыратын қорытындыларды қолдайды.",
+          "en": "Sound random sampling and random assignment support complementary inferences."
+        },
+        "hint": {
+          "ru": "Отметь, какие два механизма присутствуют.",
+          "kk": "Қандай екі механизм бар екенін белгіле.",
+          "en": "Identify the two design mechanisms."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Отметь, какие два механизма присутствуют.",
+            "kk": "Қандай екі механизм бар екенін белгіле.",
+            "en": "Identify the two design mechanisms."
+          },
+          {
+            "ru": "Выборка связывает участников с популяцией; распределение связывает различия с воздействием.",
+            "kk": "Іріктеу қатысушыларды популяциямен, бөлу айырманы әсермен байланыстырады.",
+            "en": "Sampling connects participants to the population; assignment links differences to treatment."
+          },
+          {
+            "ru": "Составь таблицу: выборка да/нет, распределение да/нет.",
+            "kk": "Іріктеу иә/жоқ, бөлу иә/жоқ кестесін жаса.",
+            "en": "Make a sampling yes/no by assignment yes/no table."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Отметь, какие два механизма присутствуют.",
+            "kk": "Қандай екі механизм бар екенін белгіле.",
+            "en": "Identify the two design mechanisms."
+          },
+          {
+            "ru": "Выборка связывает участников с популяцией; распределение связывает различия с воздействием.",
+            "kk": "Іріктеу қатысушыларды популяциямен, бөлу айырманы әсермен байланыстырады.",
+            "en": "Sampling connects participants to the population; assignment links differences to treatment."
+          },
+          {
+            "ru": "При хорошем дизайне возможны обобщение и причинная интерпретация с учётом неопределённости.",
+            "kk": "Жақсы дизайнда белгісіздікті ескеріп, жалпылау және себептік түсіндіру мүмкін.",
+            "en": "A sound design can support both inferences, subject to uncertainty."
+          },
+          {
+            "ru": "Оба механизма есть; не утверждай, что любой результат автоматически доказан.",
+            "kk": "Екі механизм бар; кез келген нәтиже автоматты дәлелденді деме.",
+            "en": "Both are present; no result is automatically proven."
+          }
+        ],
+        "check": {
+          "ru": "Оба механизма есть; не утверждай, что любой результат автоматически доказан.",
+          "kk": "Екі механизм бар; кез келген нәтиже автоматты дәлелденді деме.",
+          "en": "Both are present; no result is automatically proven."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Составь таблицу: выборка да/нет, распределение да/нет.",
+          "kk": "Іріктеу иә/жоқ, бөлу иә/жоқ кестесін жаса.",
+          "en": "Make a sampling yes/no by assignment yes/no table."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайная выборка школьного округа и случайное назначение методов. Сколько из двух типов вывода (обобщение, причинность) может поддержать качественный дизайн?",
+            "kk": "Мектеп округінің кездейсоқ іріктемесі және әдістерді кездейсоқ тағайындау. Сапалы дизайн екі қорытындының (жалпылау, себептілік) нешеуін қолдай алады?",
+            "en": "District random sample plus random treatment assignment: how many of the two inferences (generalization, causation) can sound design support?"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "Оба: выборка и распределение поддерживают разные выводы.",
+            "kk": "Екеуі де: іріктеу мен бөлу әртүрлі қорытындыны қолдайды.",
+            "en": "Both: sampling and assignment support distinct inferences."
+          }
+        },
+        "option_rationales": {
+          "neither inference": {
+            "ru": "Оба механизма дают основания для вывода.",
+            "kk": "Екі механизм де қорытындыға негіз береді.",
+            "en": "Both mechanisms support inference."
+          },
+          "generalization and causation": {
+            "ru": "Верно при хорошем дизайне.",
+            "kk": "Жақсы дизайнда дұрыс.",
+            "en": "Correct under sound design."
+          },
+          "causation only": {
+            "ru": "Выборка также поддерживает обобщение.",
+            "kk": "Іріктеу жалпылауды да қолдайды.",
+            "en": "Sampling also supports generalization."
+          },
+          "graph shape only": {
+            "ru": "Форма графика не описывает эти основания.",
+            "kk": "График пішіні бұл негіздерді сипаттамайды.",
+            "en": "Graph shape does not capture these design properties."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-05",
@@ -757,7 +1169,110 @@
           "kk": "Жанама"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Потенциальный смешивающий фактор связан с объясняющей переменной и влияет на отклик.",
+          "kk": "Ықтимал аралас фактор түсіндіруші айнымалымен байланысты және жауапқа әсер етеді.",
+          "en": "A potential confounder is associated with the explanatory variable and influences the response."
+        },
+        "hint": {
+          "ru": "Ищи третью переменную, способную объяснить наблюдаемую связь.",
+          "kk": "Байқалған байланысты түсіндіре алатын үшінші айнымалыны ізде.",
+          "en": "Look for a third variable that could explain the observed relationship."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Ищи третью переменную, способную объяснить наблюдаемую связь.",
+            "kk": "Байқалған байланысты түсіндіре алатын үшінші айнымалыны ізде.",
+            "en": "Look for a third variable that could explain the observed relationship."
+          },
+          {
+            "ru": "Она связана с обоими измерениями, а не просто является ошибкой модели.",
+            "kk": "Ол екі өлшеммен байланысты, тек модель қатесі емес.",
+            "en": "It is linked to both measurements, not merely model error."
+          },
+          {
+            "ru": "Нарисуй Z → X и Z → Y: например, жара влияет на продажи мороженого и посещение бассейна.",
+            "kk": "Z → X және Z → Y сыз: мысалы, ыстық балмұздақ сатылымына және бассейнге баруға әсер етеді.",
+            "en": "Draw Z → X and Z → Y: heat can affect ice cream sales and pool visits."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ищи третью переменную, способную объяснить наблюдаемую связь.",
+            "kk": "Байқалған байланысты түсіндіре алатын үшінші айнымалыны ізде.",
+            "en": "Look for a third variable that could explain the observed relationship."
+          },
+          {
+            "ru": "Она связана с обоими измерениями, а не просто является ошибкой модели.",
+            "kk": "Ол екі өлшеммен байланысты, тек модель қатесі емес.",
+            "en": "It is linked to both measurements, not merely model error."
+          },
+          {
+            "ru": "Такая переменная может исказить наблюдаемую связь; сама ассоциация ещё не доказывает смешивание.",
+            "kk": "Мұндай айнымалы байқалған байланысты бұрмалауы мүмкін; байланыс өздігінен араласуды дәлелдемейді.",
+            "en": "It can distort an association; association alone does not prove confounding."
+          },
+          {
+            "ru": "Из предложенных терминов подходит confounder.",
+            "kk": "Берілген терминдердің ішінен confounder сәйкес келеді.",
+            "en": "Of the given terms, confounder fits."
+          }
+        ],
+        "check": {
+          "ru": "Из предложенных терминов подходит confounder.",
+          "kk": "Берілген терминдердің ішінен confounder сәйкес келеді.",
+          "en": "Of the given terms, confounder fits."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Нарисуй Z → X и Z → Y: например, жара влияет на продажи мороженого и посещение бассейна.",
+          "kk": "Z → X және Z → Y сыз: мысалы, ыстық балмұздақ сатылымына және бассейнге баруға әсер етеді.",
+          "en": "Draw Z → X and Z → Y: heat can affect ice cream sales and pool visits."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Жара повышает продажи мороженого и посещаемость бассейна. Назови роль жары: confounder или residual.",
+            "kk": "Ыстық балмұздақ сатылымын және бассейнге баруды арттырады. Ыстықтың рөлі: confounder не residual.",
+            "en": "Heat increases ice cream sales and pool visits. Name heat's role: confounder or residual."
+          },
+          "answer": "confounder",
+          "solution": {
+            "ru": "Жара — возможная общая причина обеих переменных.",
+            "kk": "Ыстық — екі айнымалының ықтимал ортақ себебі.",
+            "en": "Heat is a potential common cause of both variables."
+          }
+        },
+        "option_rationales": {
+          "confounder": {
+            "ru": "Confounder может искажать связь двух переменных.",
+            "kk": "Confounder екі айнымалының байланысын бұрмалауы мүмкін.",
+            "en": "A confounder can distort an association."
+          },
+          "residual": {
+            "ru": "Residual — разница наблюдаемого и предсказанного значения.",
+            "kk": "Residual — байқалған және болжанған мән айырмасы.",
+            "en": "A residual is observed minus predicted."
+          },
+          "quartile": {
+            "ru": "Quartile — характеристика положения в распределении.",
+            "kk": "Quartile — үлестірімдегі орналасу сипаттамасы.",
+            "en": "A quartile describes distribution position."
+          },
+          "tangent": {
+            "ru": "Tangent — касательная, геометрический термин.",
+            "kk": "Tangent — жанама, геометриялық термин.",
+            "en": "A tangent is a geometric term."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-06",

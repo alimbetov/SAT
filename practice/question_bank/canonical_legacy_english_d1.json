@@ -3716,7 +3716,110 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Many употребляется с исчисляемыми существительными во множественном числе.",
+          "kk": "Many саналатын зат есімнің көпше түрімен қолданылады.",
+          "en": "Many modifies plural count nouns."
+        },
+        "hint": {
+          "ru": "Можно ли пересчитать яблоки по одному?",
+          "kk": "Алмаларды жеке-жеке санауға бола ма?",
+          "en": "Can apples be counted one by one?"
+        },
+        "progressive_hints": [
+          {
+            "ru": "Можно ли пересчитать яблоки по одному?",
+            "kk": "Алмаларды жеке-жеке санауға бола ма?",
+            "en": "Can apples be counted one by one?"
+          },
+          {
+            "ru": "How much — для неисчисляемого количества; how many — для числа предметов.",
+            "kk": "How much — саналмайтын мөлшерге; how many — заттардың санына.",
+            "en": "How much asks about mass; how many asks about number."
+          },
+          {
+            "ru": "Сравни how much water и how many bottles.",
+            "kk": "How much water және how many bottles тіркестерін салыстыр.",
+            "en": "Contrast how much water with how many bottles."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Можно ли пересчитать яблоки по одному?",
+            "kk": "Алмаларды жеке-жеке санауға бола ма?",
+            "en": "Can apples be counted one by one?"
+          },
+          {
+            "ru": "How much — для неисчисляемого количества; how many — для числа предметов.",
+            "kk": "How much — саналмайтын мөлшерге; how many — заттардың санына.",
+            "en": "How much asks about mass; how many asks about number."
+          },
+          {
+            "ru": "Apples — множественное число; нужен вопрос о количестве отдельных предметов.",
+            "kk": "Apples — көпше түр; жеке заттардың саны сұралады.",
+            "en": "Apples is plural; the question asks for a count."
+          },
+          {
+            "ru": "How many apples do you need?",
+            "kk": "How many apples do you need?",
+            "en": "How many apples do you need?"
+          }
+        ],
+        "check": {
+          "ru": "How many apples do you need?",
+          "kk": "How many apples do you need?",
+          "en": "How many apples do you need?"
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Сравни how much water и how many bottles.",
+          "kk": "How much water және how many bottles тіркестерін салыстыр.",
+          "en": "Contrast how much water with how many bottles."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: How ___ books did you borrow?",
+            "kk": "Толтыр: How ___ books did you borrow?",
+            "en": "Complete: How ___ books did you borrow?"
+          },
+          "answer": "many",
+          "solution": {
+            "ru": "Books можно посчитать; how many books.",
+            "kk": "Books санауға болады; how many books.",
+            "en": "Books are countable; how many books."
+          }
+        },
+        "option_rationales": {
+          "much": {
+            "ru": "Much относится к неисчисляемому количеству.",
+            "kk": "Much саналмайтын мөлшерге қатысты.",
+            "en": "Much modifies mass nouns."
+          },
+          "many": {
+            "ru": "Many соответствует множественному apples.",
+            "kk": "Many көпше apples сөзіне сай.",
+            "en": "Many fits plural apples."
+          },
+          "little": {
+            "ru": "Little означает малое неисчисляемое количество.",
+            "kk": "Little саналмайтын аз мөлшерді білдіреді.",
+            "en": "Little describes a small mass amount."
+          },
+          "any of": {
+            "ru": "Any of не образует вопрос how any of apples.",
+            "kk": "Any of бұл how сұрағын құрмайды.",
+            "en": "Any of does not form this quantity question."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-04-Q2",
@@ -3741,7 +3844,110 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Little обозначает недостаточное количество неисчисляемого вещества.",
+          "kk": "Little саналмайтын заттың жеткіліксіз мөлшерін білдіреді.",
+          "en": "Little describes a small or insufficient amount of a mass noun."
+        },
+        "hint": {
+          "ru": "Молоко здесь измеряют, а не считают отдельными предметами.",
+          "kk": "Мұнда сүтті жеке санамай, мөлшерін өлшейді.",
+          "en": "Milk is measured rather than counted here."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Молоко здесь измеряют, а не считают отдельными предметами.",
+            "kk": "Мұнда сүтті жеке санамай, мөлшерін өлшейді.",
+            "en": "Milk is measured rather than counted here."
+          },
+          {
+            "ru": "Few относится к числу предметов; little — к количеству вещества.",
+            "kk": "Few заттардың санына, little зат мөлшеріне қатысты.",
+            "en": "Few modifies counts; little modifies mass."
+          },
+          {
+            "ru": "Сравни few bottles и little milk.",
+            "kk": "Few bottles және little milk тіркестерін салыстыр.",
+            "en": "Contrast few bottles with little milk."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Молоко здесь измеряют, а не считают отдельными предметами.",
+            "kk": "Мұнда сүтті жеке санамай, мөлшерін өлшейді.",
+            "en": "Milk is measured rather than counted here."
+          },
+          {
+            "ru": "Few относится к числу предметов; little — к количеству вещества.",
+            "kk": "Few заттардың санына, little зат мөлшеріне қатысты.",
+            "en": "Few modifies counts; little modifies mass."
+          },
+          {
+            "ru": "Необходимость купить ещё указывает на недостаток.",
+            "kk": "Тағы сатып алу қажеттігі мөлшердің жетпейтінін көрсетеді.",
+            "en": "Needing to buy more signals shortage."
+          },
+          {
+            "ru": "There is very little milk left; we need to buy more.",
+            "kk": "There is very little milk left; we need to buy more.",
+            "en": "There is very little milk left; we need to buy more."
+          }
+        ],
+        "check": {
+          "ru": "There is very little milk left; we need to buy more.",
+          "kk": "There is very little milk left; we need to buy more.",
+          "en": "There is very little milk left; we need to buy more."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Сравни few bottles и little milk.",
+          "kk": "Few bottles және little milk тіркестерін салыстыр.",
+          "en": "Contrast few bottles with little milk."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: There is very ___ sugar left; buy some more.",
+            "kk": "Толтыр: There is very ___ sugar left; buy some more.",
+            "en": "Complete: There is very ___ sugar left; buy some more."
+          },
+          "answer": "little",
+          "solution": {
+            "ru": "Sugar неисчисляемое; very little передаёт недостаток.",
+            "kk": "Sugar саналмайды; very little жетіспеуді білдіреді.",
+            "en": "Sugar is uncountable; very little signals shortage."
+          }
+        },
+        "option_rationales": {
+          "few": {
+            "ru": "Few требует исчисляемого множественного существительного.",
+            "kk": "Few саналатын көпше зат есімді қажет етеді.",
+            "en": "Few requires plural count nouns."
+          },
+          "many": {
+            "ru": "Many не сочетается с milk в этом значении.",
+            "kk": "Many бұл мағынада milk сөзімен тіркеспейді.",
+            "en": "Many does not modify mass milk."
+          },
+          "little": {
+            "ru": "Little подходит и по типу существительного, и по смыслу.",
+            "kk": "Little зат есім түрі мен мағынасына сай.",
+            "en": "Little matches both noun type and meaning."
+          },
+          "a few": {
+            "ru": "A few требует множественного исчисляемого существительного.",
+            "kk": "A few саналатын көпше зат есімді қажет етеді.",
+            "en": "A few requires plural count nouns."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-04-Q3",
@@ -3766,7 +3972,110 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сравнительная степень короткого прилагательного обычно заканчивается на -er.",
+          "kk": "Қысқа сын есімнің салыстырмалы шырайы әдетте -er арқылы жасалады.",
+          "en": "Short adjectives usually form comparatives with -er."
+        },
+        "hint": {
+          "ru": "Найди слово than и два сравниваемых объекта.",
+          "kk": "Than сөзін және салыстырылатын екі нысанды тап.",
+          "en": "Find than and the two compared objects."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди слово than и два сравниваемых объекта.",
+            "kk": "Than сөзін және салыстырылатын екі нысанды тап.",
+            "en": "Find than and the two compared objects."
+          },
+          {
+            "ru": "Для big удваивается конечная g перед -er.",
+            "kk": "Big сөзінде -er алдында соңғы g екі еселенеді.",
+            "en": "Big doubles the final g before -er."
+          },
+          {
+            "ru": "Потренируй цепочку big → bigger → biggest.",
+            "kk": "Big → bigger → biggest тізбегін жаттықтыр.",
+            "en": "Practice big → bigger → biggest."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Найди слово than и два сравниваемых объекта.",
+            "kk": "Than сөзін және салыстырылатын екі нысанды тап.",
+            "en": "Find than and the two compared objects."
+          },
+          {
+            "ru": "Для big удваивается конечная g перед -er.",
+            "kk": "Big сөзінде -er алдында соңғы g екі еселенеді.",
+            "en": "Big doubles the final g before -er."
+          },
+          {
+            "ru": "Сравни две комнаты, а не выбирай одну из всей группы.",
+            "kk": "Барлық топтан біреуін таңдамай, екі бөлмені салыстыр.",
+            "en": "Compare two rooms rather than selecting the top of a group."
+          },
+          {
+            "ru": "This room is bigger than that one.",
+            "kk": "This room is bigger than that one.",
+            "en": "This room is bigger than that one."
+          }
+        ],
+        "check": {
+          "ru": "This room is bigger than that one.",
+          "kk": "This room is bigger than that one.",
+          "en": "This room is bigger than that one."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Потренируй цепочку big → bigger → biggest.",
+          "kk": "Big → bigger → biggest тізбегін жаттықтыр.",
+          "en": "Practice big → bigger → biggest."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: This bag is ___ than that one. (heavy)",
+            "kk": "Толтыр: This bag is ___ than that one. (heavy)",
+            "en": "Complete: This bag is ___ than that one. (heavy)"
+          },
+          "answer": "heavier",
+          "solution": {
+            "ru": "Heavy: y меняется на i перед -er.",
+            "kk": "Heavy: -er алдында y әрпі i-ге ауысады.",
+            "en": "Heavy changes y to i before -er."
+          }
+        },
+        "option_rationales": {
+          "biggest": {
+            "ru": "Biggest — превосходная степень.",
+            "kk": "Biggest — күшейтпелі шырай.",
+            "en": "Biggest is superlative."
+          },
+          "bigger": {
+            "ru": "Bigger — сравнительная степень big.",
+            "kk": "Bigger — big сөзінің салыстырмалы шырайы.",
+            "en": "Bigger is the comparative of big."
+          },
+          "most big": {
+            "ru": "Most big — не стандартная сравнительная форма.",
+            "kk": "Most big стандартты салыстырмалы түр емес.",
+            "en": "Most big is not the standard comparative."
+          },
+          "as biger": {
+            "ru": "As biger неверно: равенство требует as big as.",
+            "kk": "As biger қате: теңдік үшін as big as керек.",
+            "en": "As biger is invalid; equality uses as big as."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-04-Q4",
@@ -3791,7 +4100,110 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Превосходная степень выделяет один объект среди всей группы.",
+          "kk": "Күшейтпелі шырай топтағы бір нысанды ерекшелейді.",
+          "en": "A superlative identifies an extreme within a group."
+        },
+        "hint": {
+          "ru": "Of all the runners задаёт всю группу.",
+          "kk": "Of all the runners бүкіл топты білдіреді.",
+          "en": "Of all the runners sets the whole group."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Of all the runners задаёт всю группу.",
+            "kk": "Of all the runners бүкіл топты білдіреді.",
+            "en": "Of all the runners sets the whole group."
+          },
+          {
+            "ru": "Для fast добавляется -est; перед формой обычно стоит the.",
+            "kk": "Fast сөзіне -est жалғанады; алдында әдетте the тұрады.",
+            "en": "Fast takes -est, typically after the."
+          },
+          {
+            "ru": "Сравни fast, faster than, the fastest.",
+            "kk": "Fast, faster than, the fastest түрлерін салыстыр.",
+            "en": "Contrast fast, faster than, the fastest."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Of all the runners задаёт всю группу.",
+            "kk": "Of all the runners бүкіл топты білдіреді.",
+            "en": "Of all the runners sets the whole group."
+          },
+          {
+            "ru": "Для fast добавляется -est; перед формой обычно стоит the.",
+            "kk": "Fast сөзіне -est жалғанады; алдында әдетте the тұрады.",
+            "en": "Fast takes -est, typically after the."
+          },
+          {
+            "ru": "Выбери лидера всей группы, а не сравнение двух бегунов.",
+            "kk": "Екі жүгірушіні салыстырмай, топтың көшбасшысын таңда.",
+            "en": "Select the extreme of the group, not a two-runner comparison."
+          },
+          {
+            "ru": "Of all the runners, Mina was the fastest.",
+            "kk": "Of all the runners, Mina was the fastest.",
+            "en": "Of all the runners, Mina was the fastest."
+          }
+        ],
+        "check": {
+          "ru": "Of all the runners, Mina was the fastest.",
+          "kk": "Of all the runners, Mina was the fastest.",
+          "en": "Of all the runners, Mina was the fastest."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Сравни fast, faster than, the fastest.",
+          "kk": "Fast, faster than, the fastest түрлерін салыстыр.",
+          "en": "Contrast fast, faster than, the fastest."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: Of all the boxes, this is the ___. (small)",
+            "kk": "Толтыр: Of all the boxes, this is the ___. (small)",
+            "en": "Complete: Of all the boxes, this is the ___. (small)"
+          },
+          "answer": "smallest",
+          "solution": {
+            "ru": "Of all задаёт группу; small + est.",
+            "kk": "Of all топты білдіреді; small + est.",
+            "en": "Of all identifies the group; small + est."
+          }
+        },
+        "option_rationales": {
+          "faster": {
+            "ru": "Faster сравнивает, но не выделяет максимум группы.",
+            "kk": "Faster салыстырады, топтағы ең жоғарғыны көрсетпейді.",
+            "en": "Faster is comparative, not superlative."
+          },
+          "fast": {
+            "ru": "Fast — положительная степень.",
+            "kk": "Fast — жай шырай.",
+            "en": "Fast is the base adjective."
+          },
+          "fastest": {
+            "ru": "Fastest выделяет наиболее быстрого бегуна.",
+            "kk": "Fastest ең жылдам жүгірушіні көрсетеді.",
+            "en": "Fastest identifies the extreme."
+          },
+          "most fast": {
+            "ru": "Most fast не стандартная форма для fast.",
+            "kk": "Most fast — fast сөзінің стандартты түрі емес.",
+            "en": "Most fast is not the standard form."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-04-Q5",
@@ -3816,7 +4228,110 @@
       },
       "quality": "legacy_import_candidate",
       "level": "A2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Fewer сравнивает число отдельных предметов, less — количество вещества.",
+          "kk": "Fewer жеке заттардың санын, less заттың мөлшерін салыстырады.",
+          "en": "Fewer compares counts; less generally compares mass amounts."
+        },
+        "hint": {
+          "ru": "Students — отдельные люди, которых можно пересчитать.",
+          "kk": "Students — жеке санауға болатын адамдар.",
+          "en": "Students are individually countable."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Students — отдельные люди, которых можно пересчитать.",
+            "kk": "Students — жеке санауға болатын адамдар.",
+            "en": "Students are individually countable."
+          },
+          {
+            "ru": "Than сигнализирует сравнение; для числа учеников нужна сравнительная форма.",
+            "kk": "Than салыстыруды білдіреді; оқушы санына салыстырмалы түр қажет.",
+            "en": "Than signals comparison; a count needs a comparative."
+          },
+          {
+            "ru": "Сравни fewer chairs и less furniture.",
+            "kk": "Fewer chairs және less furniture тіркестерін салыстыр.",
+            "en": "Contrast fewer chairs with less furniture."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Students — отдельные люди, которых можно пересчитать.",
+            "kk": "Students — жеке санауға болатын адамдар.",
+            "en": "Students are individually countable."
+          },
+          {
+            "ru": "Than сигнализирует сравнение; для числа учеников нужна сравнительная форма.",
+            "kk": "Than салыстыруды білдіреді; оқушы санына салыстырмалы түр қажет.",
+            "en": "Than signals comparison; a count needs a comparative."
+          },
+          {
+            "ru": "В учебной норме для исчисляемого множественного числа выбирай форму от few.",
+            "kk": "Оқу нормасында саналатын көпше түр үшін few сөзінің салыстырмалы түрін таңда.",
+            "en": "In standard edited English, use the comparative of few for a plural count."
+          },
+          {
+            "ru": "This year there are fewer students in the class than last year.",
+            "kk": "This year there are fewer students in the class than last year.",
+            "en": "This year there are fewer students in the class than last year."
+          }
+        ],
+        "check": {
+          "ru": "This year there are fewer students in the class than last year.",
+          "kk": "This year there are fewer students in the class than last year.",
+          "en": "This year there are fewer students in the class than last year."
+        },
+        "trap": {
+          "ru": "Проверь, почему остальные варианты не подходят к условию.",
+          "kk": "Басқа нұсқалардың шартқа неге сәйкес келмейтінін тексер.",
+          "en": "Check why the other choices do not fit the stem."
+        },
+        "alternative": {
+          "ru": "Сравни fewer chairs и less furniture.",
+          "kk": "Fewer chairs және less furniture тіркестерін салыстыр.",
+          "en": "Contrast fewer chairs with less furniture."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни: We have ___ chairs than yesterday. (few)",
+            "kk": "Толтыр: We have ___ chairs than yesterday. (few)",
+            "en": "Complete: We have ___ chairs than yesterday. (few)"
+          },
+          "answer": "fewer",
+          "solution": {
+            "ru": "Chairs — исчисляемое множественное число; few → fewer.",
+            "kk": "Chairs саналатын көпше түр; few → fewer.",
+            "en": "Chairs are plural count nouns; few → fewer."
+          }
+        },
+        "option_rationales": {
+          "less": {
+            "ru": "Less встречается в разговорной речи с числами, но для students в этом задании ожидается fewer.",
+            "kk": "Less ауызекі тілде кездеседі, бірақ бұл тапсырмада students үшін fewer күтіледі.",
+            "en": "Less occurs informally with counts, but fewer is expected here."
+          },
+          "fewer": {
+            "ru": "Fewer — стандартное сравнение числа учеников.",
+            "kk": "Fewer оқушылар санын салыстырудың стандартты түрі.",
+            "en": "Fewer is the standard count comparative."
+          },
+          "little": {
+            "ru": "Little не сравнительная форма и относится к количеству вещества.",
+            "kk": "Little салыстырмалы түр емес және зат мөлшеріне қатысты.",
+            "en": "Little is not comparative and modifies mass."
+          },
+          "much": {
+            "ru": "Much относится к количеству вещества и не образует это сравнение.",
+            "kk": "Much зат мөлшеріне қатысты, бұл салыстыруды құрмайды.",
+            "en": "Much modifies mass and does not form this comparison."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-A2-05-Q1",
