@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1105")
+        expect(self.page.locator("#summary")).to_contain_text("/1107")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -296,6 +296,23 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator(".triangle-values")).to_contain_text("sin θ = 0.6")
         self.page.locator(".triangle-angle").evaluate("(e) => { e.value = '30'; e.dispatchEvent(new Event('input')); }")
         expect(self.page.locator(".triangle-values")).to_contain_text("sin θ = 0.5")
+
+    def test_advanced_localization_and_foundation_graph(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dv", "PV2-DR-ADV-absolute_value-1-01")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#stem")).to_contain_text("мәнін табыңыз")
+        self.answer_math("8")
+        expect(self.page.locator("#explanation")).to_contain_text("нөлге дейінгі қашықтық")
+        self.change_bank("fm", "R13-FM-001")
+        for _ in range(24):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("R13-FM-025")
+        self.answer_math("6")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 7x + 2: 44")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 4x + 20: 44")
+        self.page.locator(".graph-x").evaluate("(e) => { e.value = '5'; e.dispatchEvent(new Event('input')); }")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 7x + 2: 37")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
