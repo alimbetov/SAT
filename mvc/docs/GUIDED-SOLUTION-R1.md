@@ -57,3 +57,6 @@ Eight staged items mapped to EF-053–060 (2 per provisional A1/A2/B1/B2). Exist
 
 ## Knowledge Academy R7.2A.1 — Mixed Algebra pilot
 Six existing items PV2-MIX-ALG-01–06 receive original task-specific EXTRA, H1–H3, verification, transfer and option rationales where applicable. No original question/key changes. Mixed 6/80; mathematics EXTRA 683/849; global EXTRA 1003/1169; individual hints 501/1169 (baseline 495). Updated JVM assertions and simulator fallback fixture to still-uncovered item 07. Author reference checks only; exact SHA CI and independent editorial/leakage review pending.
+
+## Knowledge Academy R7.2A.2 — Mixed Algebra closure
+14 task-specific EXTRA and H1–H3 for PV2-MIX-ALG-07–20. All original fields and keys retained; 20/20 Mixed Algebra, 20/80 Mixed Math, Mathematics EXTRA 697/849, Global EXTRA 1017/1169, hints 515/1169 based on previous inventory. New author-reference transfer checks; fallback fixture moved to uncovered Mixed Advanced item 21. Exact-SHA CI and independent review pending. Structural coverage does not imply mastery or independent correctness.

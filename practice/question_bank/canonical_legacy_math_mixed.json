@@ -851,7 +851,105 @@
           "kk": "y=5x-2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Slope-intercept form y=mx+b combines a known slope with an unknown intercept.",
+          "ru": "В форме y=mx+b известен наклон, а свободный член нужно найти.",
+          "kk": "y=mx+b түрінде бұрыштық коэффициент белгілі, бос мүшені табу керек."
+        },
+        "hint": {
+          "en": "Which coefficient is already given?",
+          "ru": "Какой коэффициент уже дан?",
+          "kk": "Қай коэффициент берілген?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which coefficient is already given?",
+            "ru": "Какой коэффициент уже дан?",
+            "kk": "Қай коэффициент берілген?"
+          },
+          {
+            "en": "Substitute the coordinates (2,5) into y=4x+b.",
+            "ru": "Подставь координаты (2,5) в y=4x+b.",
+            "kk": "(2,5) координаталарын y=4x+b теңдеуіне қой."
+          },
+          {
+            "en": "Isolate b by subtracting the product 4·2.",
+            "ru": "Вычти произведение 4·2, чтобы найти b.",
+            "kk": "b-ны табу үшін 4·2 көбейтіндісін азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "5=4·2+b",
+            "ru": "5=4·2+b",
+            "kk": "5=4·2+b"
+          },
+          {
+            "en": "b=5−8=−3",
+            "ru": "b=5−8=−3",
+            "kk": "b=5−8=−3"
+          },
+          {
+            "en": "y=4x−3",
+            "ru": "y=4x−3",
+            "kk": "y=4x−3"
+          }
+        ],
+        "check": {
+          "en": "4·2−3=5",
+          "ru": "4·2−3=5",
+          "kk": "4·2−3=5"
+        },
+        "trap": {
+          "en": "Passing through the point alone is insufficient; the slope must also match.",
+          "ru": "Недостаточно прохождения через точку: наклон тоже должен совпасть.",
+          "kk": "Тек нүкте арқылы өту жеткіліксіз: бұрыштық коэффициент те сәйкес болуы керек."
+        },
+        "alternative": {
+          "en": "Use point-slope form y−5=4(x−2), then expand.",
+          "ru": "Используй y−5=4(x−2), затем раскрой скобки.",
+          "kk": "y−5=4(x−2) түрін қолдан, кейін жақшаны аш."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A line of slope 3 passes through (4,−2). Find its y-intercept.",
+            "ru": "Прямая с наклоном 3 проходит через (4,−2). Найди ординату пересечения с осью y.",
+            "kk": "Бұрыштық коэффициенті 3 түзу (4,−2) арқылы өтеді. y осімен қиылысу ординатасын тап."
+          },
+          "answer": "-14",
+          "solution": {
+            "en": "−2=3·4+b; b=−14",
+            "ru": "−2=3·4+b; b=−14",
+            "kk": "−2=3·4+b; b=−14"
+          }
+        },
+        "option_rationales": {
+          "y=4x+3": {
+            "en": "4·2+3=11≠5",
+            "ru": "4·2+3=11≠5",
+            "kk": "4·2+3=11≠5"
+          },
+          "y=4x-3": {
+            "en": "4·2−3=5; m=4",
+            "ru": "4·2−3=5; m=4",
+            "kk": "4·2−3=5; m=4"
+          },
+          "y=2x+1": {
+            "en": "2·2+1=5; m=2≠4",
+            "ru": "2·2+1=5; m=2≠4",
+            "kk": "2·2+1=5; m=2≠4"
+          },
+          "y=5x-2": {
+            "en": "5·2−2=8≠5",
+            "ru": "5·2−2=8≠5",
+            "kk": "5·2−2=8≠5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-08",
@@ -874,7 +972,83 @@
         "ru": "Найдите абсциссу пересечения 2x+3y=12 с осью x.",
         "kk": "2x+3y=12 түзуінің x осімен қиылысу абсциссасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "At the x-intercept, y=0.",
+          "ru": "В точке пересечения с осью x ордината равна нулю.",
+          "kk": "x осімен қиылысу нүктесінде y=0."
+        },
+        "hint": {
+          "en": "Which axis is named in the question?",
+          "ru": "Какая ось указана в вопросе?",
+          "kk": "Сұрақта қай ось аталған?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which axis is named in the question?",
+            "ru": "Какая ось указана в вопросе?",
+            "kk": "Сұрақта қай ось аталған?"
+          },
+          {
+            "en": "Set the other coordinate to zero in 2x+3y=12.",
+            "ru": "Приравняй другую координату к нулю в 2x+3y=12.",
+            "kk": "2x+3y=12 теңдеуінде басқа координатаны нөлге теңестір."
+          },
+          {
+            "en": "Solve the resulting one-variable equation by division.",
+            "ru": "Реши полученное уравнение делением.",
+            "kk": "Алынған бір айнымалысы бар теңдеуді бөлу арқылы шеш."
+          }
+        ],
+        "steps": [
+          {
+            "en": "y=0",
+            "ru": "y=0",
+            "kk": "y=0"
+          },
+          {
+            "en": "2x+3·0=12",
+            "ru": "2x+3·0=12",
+            "kk": "2x+3·0=12"
+          },
+          {
+            "en": "x=12/2=6",
+            "ru": "x=12/2=6",
+            "kk": "x=12/2=6"
+          }
+        ],
+        "check": {
+          "en": "2·6+3·0=12",
+          "ru": "2·6+3·0=12",
+          "kk": "2·6+3·0=12"
+        },
+        "trap": {
+          "en": "Setting x=0 would find the y-intercept instead.",
+          "ru": "При x=0 получишь пересечение с осью y.",
+          "kk": "x=0 болса, y осімен қиылысуды табасың."
+        },
+        "alternative": {
+          "en": "Rewrite y=4−(2/3)x and find where its value becomes zero.",
+          "ru": "Вырази y=4−(2/3)x и найди ноль функции.",
+          "kk": "y=4−(2/3)x түріне келтіріп, функцияның нөлін тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the x-intercept of 4x−5y=28.",
+            "ru": "Найди абсциссу пересечения 4x−5y=28 с осью x.",
+            "kk": "4x−5y=28 түзуінің x осімен қиылысу абсциссасын тап."
+          },
+          "answer": "7",
+          "solution": {
+            "en": "y=0; 4x=28; x=7",
+            "ru": "y=0; 4x=28; x=7",
+            "kk": "y=0; 4x=28; x=7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-09",
@@ -926,7 +1100,105 @@
           "kk": "5/2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Distinct nonvertical parallel lines have equal slopes.",
+          "ru": "Различные невертикальные параллельные прямые имеют равные наклоны.",
+          "kk": "Әртүрлі вертикаль емес параллель түзулердің бұрыштық коэффициенттері тең."
+        },
+        "hint": {
+          "en": "Identify the coefficient multiplying x.",
+          "ru": "Найди коэффициент при x.",
+          "kk": "x-ті көбейтетін коэффициентті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the coefficient multiplying x.",
+            "ru": "Найди коэффициент при x.",
+            "kk": "x-ті көбейтетін коэффициентті тап."
+          },
+          {
+            "en": "Parallel lines have the same direction, even if their intercepts differ.",
+            "ru": "У параллельных прямых одинаковое направление, даже если свободные члены разные.",
+            "kk": "Бос мүшелері әртүрлі болса да, параллель түзулердің бағыты бірдей."
+          },
+          {
+            "en": "Compare coefficients without changing sign or taking a reciprocal.",
+            "ru": "Сравни коэффициенты без смены знака и обращения дроби.",
+            "kk": "Таңбаны өзгертпей және бөлшекті кері аудармай коэффициенттерді салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "y=(5/2)x−7",
+            "ru": "y=(5/2)x−7",
+            "kk": "y=(5/2)x−7"
+          },
+          {
+            "en": "m₁=5/2",
+            "ru": "m₁=5/2",
+            "kk": "m₁=5/2"
+          },
+          {
+            "en": "m₂=m₁=5/2",
+            "ru": "m₂=m₁=5/2",
+            "kk": "m₂=m₁=5/2"
+          }
+        ],
+        "check": {
+          "en": "y=(5/2)x+1 ⇒ Δy=(5/2)Δx",
+          "ru": "y=(5/2)x+1 ⇒ Δy=(5/2)Δx",
+          "kk": "y=(5/2)x+1 ⇒ Δy=(5/2)Δx"
+        },
+        "trap": {
+          "en": "Negative reciprocal is the perpendicular rule, not the parallel rule.",
+          "ru": "Отрицательное обратное число относится к перпендикулярным, а не параллельным прямым.",
+          "kk": "Теріс кері сан параллель емес, перпендикуляр түзулерге қатысты."
+        },
+        "alternative": {
+          "en": "For a horizontal change of 2, both parallel lines must rise by 5.",
+          "ru": "При горизонтальном изменении на 2 обе прямые поднимаются на 5.",
+          "kk": "Көлденең бағытта 2-ге өзгергенде екі түзу де 5-ке көтеріледі."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the slope of a line parallel to y=−7x/3+8.",
+            "ru": "Найди наклон прямой, параллельной y=−7x/3+8.",
+            "kk": "y=−7x/3+8 түзуіне параллель түзудің бұрыштық коэффициентін тап."
+          },
+          "answer": "-7/3",
+          "solution": {
+            "en": "m₂=m₁=−7/3",
+            "ru": "m₂=m₁=−7/3",
+            "kk": "m₂=m₁=−7/3"
+          }
+        },
+        "option_rationales": {
+          "-5/2": {
+            "en": "−5/2≠5/2",
+            "ru": "−5/2≠5/2",
+            "kk": "−5/2≠5/2"
+          },
+          "-2/5": {
+            "en": "−2/5≠5/2",
+            "ru": "−2/5≠5/2",
+            "kk": "−2/5≠5/2"
+          },
+          "2/5": {
+            "en": "2/5≠5/2",
+            "ru": "2/5≠5/2",
+            "kk": "2/5≠5/2"
+          },
+          "5/2": {
+            "en": "5/2=5/2",
+            "ru": "5/2=5/2",
+            "kk": "5/2=5/2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-10",
@@ -978,7 +1250,105 @@
           "kk": "-2/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For nonvertical perpendicular lines, the product of their slopes is −1.",
+          "ru": "Для невертикальных перпендикулярных прямых произведение наклонов равно −1.",
+          "kk": "Вертикаль емес перпендикуляр түзулердің бұрыштық коэффициенттерінің көбейтіндісі −1."
+        },
+        "hint": {
+          "en": "The given slope is negative. What sign must its perpendicular slope have?",
+          "ru": "Данный наклон отрицательный. Какой знак нужен у перпендикулярного наклона?",
+          "kk": "Берілген коэффициент теріс. Перпендикуляр түзудің коэффициенті қандай таңбалы болуы керек?"
+        },
+        "progressive_hints": [
+          {
+            "en": "The given slope is negative. What sign must its perpendicular slope have?",
+            "ru": "Данный наклон отрицательный. Какой знак нужен у перпендикулярного наклона?",
+            "kk": "Берілген коэффициент теріс. Перпендикуляр түзудің коэффициенті қандай таңбалы болуы керек?"
+          },
+          {
+            "en": "Write the slope-product equation using −2/3 and an unknown m.",
+            "ru": "Запиши равенство для произведения −2/3 и неизвестного m.",
+            "kk": "−2/3 пен белгісіз m көбейтіндісінің теңдеуін жаз."
+          },
+          {
+            "en": "Solve by dividing −1 by the given slope.",
+            "ru": "Раздели −1 на данный наклон.",
+            "kk": "−1-ді берілген коэффициентке бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(−2/3)m=−1",
+            "ru": "(−2/3)m=−1",
+            "kk": "(−2/3)m=−1"
+          },
+          {
+            "en": "m=(−1)/(−2/3)",
+            "ru": "m=(−1)/(−2/3)",
+            "kk": "m=(−1)/(−2/3)"
+          },
+          {
+            "en": "m=3/2",
+            "ru": "m=3/2",
+            "kk": "m=3/2"
+          }
+        ],
+        "check": {
+          "en": "(−2/3)(3/2)=−1",
+          "ru": "(−2/3)(3/2)=−1",
+          "kk": "(−2/3)(3/2)=−1"
+        },
+        "trap": {
+          "en": "Changing only the sign is not enough; take the reciprocal too.",
+          "ru": "Недостаточно сменить знак: нужно также обратить дробь.",
+          "kk": "Тек таңбаны өзгерту жеткіліксіз: бөлшекті де кері аудару қажет."
+        },
+        "alternative": {
+          "en": "Rotate the direction vector (3,−2) by 90° to get (2,3).",
+          "ru": "Поверни вектор направления (3,−2) на 90°: получится (2,3).",
+          "kk": "(3,−2) бағыт векторын 90°-қа бұр: (2,3) шығады."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the perpendicular slope to a line with slope 4/7.",
+            "ru": "Найди наклон прямой, перпендикулярной прямой с наклоном 4/7.",
+            "kk": "Бұрыштық коэффициенті 4/7 түзуге перпендикуляр түзудің коэффициентін тап."
+          },
+          "answer": "-7/4",
+          "solution": {
+            "en": "(4/7)m=−1; m=−7/4",
+            "ru": "(4/7)m=−1; m=−7/4",
+            "kk": "(4/7)m=−1; m=−7/4"
+          }
+        },
+        "option_rationales": {
+          "-3/2": {
+            "en": "(−2/3)(−3/2)=1",
+            "ru": "(−2/3)(−3/2)=1",
+            "kk": "(−2/3)(−3/2)=1"
+          },
+          "2/3": {
+            "en": "(−2/3)(2/3)=−4/9",
+            "ru": "(−2/3)(2/3)=−4/9",
+            "kk": "(−2/3)(2/3)=−4/9"
+          },
+          "3/2": {
+            "en": "(−2/3)(3/2)=−1",
+            "ru": "(−2/3)(3/2)=−1",
+            "kk": "(−2/3)(3/2)=−1"
+          },
+          "-2/3": {
+            "en": "(−2/3)(−2/3)=4/9",
+            "ru": "(−2/3)(−2/3)=4/9",
+            "kk": "(−2/3)(−2/3)=4/9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-11",
@@ -1001,7 +1371,83 @@
         "ru": "Найдите x в системе: x+y=9; x−y=1.",
         "kk": "x+y=9; x−y=1 жүйесіндегі x-ті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Elimination adds equations to cancel opposite variable coefficients.",
+          "ru": "Метод сложения исключает переменную с противоположными коэффициентами.",
+          "kk": "Қосу әдісі коэффициенттері қарама-қарсы айнымалыны жояды."
+        },
+        "hint": {
+          "en": "Compare the y terms in the two equations.",
+          "ru": "Сравни члены с y в двух уравнениях.",
+          "kk": "Екі теңдеудегі y мүшелерін салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the y terms in the two equations.",
+            "ru": "Сравни члены с y в двух уравнениях.",
+            "kk": "Екі теңдеудегі y мүшелерін салыстыр."
+          },
+          {
+            "en": "Add the left sides and the right sides separately.",
+            "ru": "Сложи левые и правые части отдельно.",
+            "kk": "Сол жақтарды және оң жақтарды бөлек қос."
+          },
+          {
+            "en": "After cancellation, divide by the remaining coefficient of x.",
+            "ru": "После сокращения раздели на оставшийся коэффициент при x.",
+            "kk": "Қысқартудан кейін x-тің қалған коэффициентіне бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(x+y)+(x−y)=9+1",
+            "ru": "(x+y)+(x−y)=9+1",
+            "kk": "(x+y)+(x−y)=9+1"
+          },
+          {
+            "en": "2x=10",
+            "ru": "2x=10",
+            "kk": "2x=10"
+          },
+          {
+            "en": "x=5",
+            "ru": "x=5",
+            "kk": "x=5"
+          }
+        ],
+        "check": {
+          "en": "y=4; 5+4=9; 5−4=1",
+          "ru": "y=4; 5+4=9; 5−4=1",
+          "kk": "y=4; 5+4=9; 5−4=1"
+        },
+        "trap": {
+          "en": "Add equations, not just their left sides.",
+          "ru": "Складывай уравнения целиком, а не только левые части.",
+          "kk": "Тек сол жақтарды емес, теңдеулерді толық қос."
+        },
+        "alternative": {
+          "en": "Substitute y=9−x into x−y=1.",
+          "ru": "Подставь y=9−x в x−y=1.",
+          "kk": "y=9−x мәнін x−y=1 теңдеуіне қой."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find u: u+v=14; u−v=4.",
+            "ru": "Найди u: u+v=14; u−v=4.",
+            "kk": "u-ды тап: u+v=14; u−v=4."
+          },
+          "answer": "9",
+          "solution": {
+            "en": "2u=18; u=9",
+            "ru": "2u=18; u=9",
+            "kk": "2u=18; u=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-12",
@@ -1024,7 +1470,83 @@
         "ru": "Найдите y в системе: 2x+3y=13; x+y=5.",
         "kk": "2x+3y=13; x+y=5 жүйесіндегі y-ті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Scale an equation before subtraction to make one variable coefficient match.",
+          "ru": "Перед вычитанием умножь уравнение, чтобы коэффициенты одной переменной совпали.",
+          "kk": "Азайту алдында бір айнымалының коэффициенттері тең болатындай теңдеуді көбейт."
+        },
+        "hint": {
+          "en": "The x coefficients are 2 and 1. How can they be made equal?",
+          "ru": "Коэффициенты x равны 2 и 1. Как их уравнять?",
+          "kk": "x коэффициенттері 2 және 1. Оларды қалай теңестіруге болады?"
+        },
+        "progressive_hints": [
+          {
+            "en": "The x coefficients are 2 and 1. How can they be made equal?",
+            "ru": "Коэффициенты x равны 2 и 1. Как их уравнять?",
+            "kk": "x коэффициенттері 2 және 1. Оларды қалай теңестіруге болады?"
+          },
+          {
+            "en": "Multiply every term of the second equation by 2.",
+            "ru": "Умножь каждый член второго уравнения на 2.",
+            "kk": "Екінші теңдеудің әр мүшесін 2-ге көбейт."
+          },
+          {
+            "en": "Subtract the scaled equation from the first to eliminate x.",
+            "ru": "Вычти умноженное уравнение из первого, чтобы исключить x.",
+            "kk": "x-ті жою үшін көбейтілген теңдеуді біріншіден азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2x+2y=10",
+            "ru": "2x+2y=10",
+            "kk": "2x+2y=10"
+          },
+          {
+            "en": "(2x+3y)−(2x+2y)=13−10",
+            "ru": "(2x+3y)−(2x+2y)=13−10",
+            "kk": "(2x+3y)−(2x+2y)=13−10"
+          },
+          {
+            "en": "y=3",
+            "ru": "y=3",
+            "kk": "y=3"
+          }
+        ],
+        "check": {
+          "en": "x=2; 2·2+3·3=13; 2+3=5",
+          "ru": "x=2; 2·2+3·3=13; 2+3=5",
+          "kk": "x=2; 2·2+3·3=13; 2+3=5"
+        },
+        "trap": {
+          "en": "Multiply the right-hand side by 2 as well.",
+          "ru": "Правую часть тоже нужно умножить на 2.",
+          "kk": "Оң жақты да 2-ге көбейту керек."
+        },
+        "alternative": {
+          "en": "Use substitution x=5−y in the first equation.",
+          "ru": "Подставь x=5−y в первое уравнение.",
+          "kk": "x=5−y мәнін бірінші теңдеуге қой."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find v: 3u+4v=22; u+v=6.",
+            "ru": "Найди v: 3u+4v=22; u+v=6.",
+            "kk": "v-ны тап: 3u+4v=22; u+v=6."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "3u+3v=18; v=22−18=4",
+            "ru": "3u+3v=18; v=22−18=4",
+            "kk": "3u+3v=18; v=22−18=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-13",
@@ -1076,7 +1598,105 @@
           "kk": "x+y=8,\n\\quad x-y=2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A system of two distinct parallel lines has no solution; identical lines have infinitely many.",
+          "ru": "Система двух различных параллельных прямых не имеет решений; совпадающие прямые дают бесконечно много.",
+          "kk": "Екі әртүрлі параллель түзудің жүйесінде шешім жоқ; беттесетін түзулердің шешімі шексіз көп."
+        },
+        "hint": {
+          "en": "Put each pair into a comparable slope-intercept form.",
+          "ru": "Приведи каждую пару к сопоставимому виду y=mx+b.",
+          "kk": "Әр жұпты салыстыруға болатын y=mx+b түріне келтір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Put each pair into a comparable slope-intercept form.",
+            "ru": "Приведи каждую пару к сопоставимому виду y=mx+b.",
+            "kk": "Әр жұпты салыстыруға болатын y=mx+b түріне келтір."
+          },
+          {
+            "en": "Look for equal slopes within a pair.",
+            "ru": "Найди пару с одинаковыми наклонами.",
+            "kk": "Бұрыштық коэффициенттері тең жұпты тап."
+          },
+          {
+            "en": "Among equal slopes, distinguish unequal intercepts from identical equations.",
+            "ru": "При равных наклонах отличи разные свободные члены от одинаковых уравнений.",
+            "kk": "Коэффициенттер тең болса, әртүрлі бос мүшелерді бірдей теңдеулерден ажырат."
+          }
+        ],
+        "steps": [
+          {
+            "en": "y=2x+1; y=2x−4",
+            "ru": "y=2x+1; y=2x−4",
+            "kk": "y=2x+1; y=2x−4"
+          },
+          {
+            "en": "2x+1=2x−4",
+            "ru": "2x+1=2x−4",
+            "kk": "2x+1=2x−4"
+          },
+          {
+            "en": "1=−4",
+            "ru": "1=−4",
+            "kk": "1=−4"
+          }
+        ],
+        "check": {
+          "en": "The last equality is impossible, so no point belongs to both lines.",
+          "ru": "Последнее равенство невозможно: общей точки нет.",
+          "kk": "Соңғы теңдік мүмкін емес: ортақ нүкте жоқ."
+        },
+        "trap": {
+          "en": "Equal slopes alone do not imply no solution; identical lines coincide.",
+          "ru": "Равенство наклонов само по себе недостаточно: одинаковые прямые совпадают.",
+          "kk": "Тек коэффициенттердің теңдігі жеткіліксіз: бірдей түзулер беттеседі."
+        },
+        "alternative": {
+          "en": "Subtract the equations and check whether the constants contradict each other.",
+          "ru": "Вычти уравнения и проверь, противоречат ли свободные члены друг другу.",
+          "kk": "Теңдеулерді азайтып, бос мүшелердің қайшылығын тексер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How many solutions: y=−3x+2 and y=−3x+9? Enter a number.",
+            "ru": "Сколько решений у y=−3x+2 и y=−3x+9? Введи число.",
+            "kk": "y=−3x+2 және y=−3x+9 жүйесінің неше шешімі бар? Сан енгіз."
+          },
+          "answer": "0",
+          "solution": {
+            "en": "2=9 ⇒ 0",
+            "ru": "2=9 ⇒ 0",
+            "kk": "2=9 ⇒ 0"
+          }
+        },
+        "option_rationales": {
+          "y=2x+1,\n\\quad y=2x-4": {
+            "en": "1=−4",
+            "ru": "1=−4",
+            "kk": "1=−4"
+          },
+          "y=x+2,\n\\quad y=-x+6": {
+            "en": "x=2; y=4",
+            "ru": "x=2; y=4",
+            "kk": "x=2; y=4"
+          },
+          "y=3x-1,\n\\quad 2y=6x-2": {
+            "en": "2y=6x−2 ⇒ y=3x−1",
+            "ru": "2y=6x−2 ⇒ y=3x−1",
+            "kk": "2y=6x−2 ⇒ y=3x−1"
+          },
+          "x+y=8,\n\\quad x-y=2": {
+            "en": "x=5; y=3",
+            "ru": "x=5; y=3",
+            "kk": "x=5; y=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-14",
@@ -1128,7 +1748,105 @@
           "kk": "x<3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Dividing an inequality by a negative number reverses its direction.",
+          "ru": "При делении неравенства на отрицательное число знак меняется.",
+          "kk": "Теңсіздікті теріс санға бөлгенде белгі бағыты өзгереді."
+        },
+        "hint": {
+          "en": "Remove the constant on the left first.",
+          "ru": "Сначала убери свободный член слева.",
+          "kk": "Алдымен сол жақтағы бос мүшені жой."
+        },
+        "progressive_hints": [
+          {
+            "en": "Remove the constant on the left first.",
+            "ru": "Сначала убери свободный член слева.",
+            "kk": "Алдымен сол жақтағы бос мүшені жой."
+          },
+          {
+            "en": "Identify whether the coefficient of x is positive or negative.",
+            "ru": "Определи знак коэффициента при x.",
+            "kk": "x коэффициентінің таңбасын анықта."
+          },
+          {
+            "en": "Remember the direction rule before dividing by that coefficient.",
+            "ru": "На делении на этот коэффициент не забудь правило смены знака.",
+            "kk": "Осы коэффициентке бөлер алдында таңбаның өзгеру ережесін еске түсір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "−3x+6>15",
+            "ru": "−3x+6>15",
+            "kk": "−3x+6>15"
+          },
+          {
+            "en": "−3x>9",
+            "ru": "−3x>9",
+            "kk": "−3x>9"
+          },
+          {
+            "en": "x<−3",
+            "ru": "x<−3",
+            "kk": "x<−3"
+          }
+        ],
+        "check": {
+          "en": "x=−4: 18>15; x=−3: 15≯15",
+          "ru": "x=−4: 18>15; x=−3: 15≯15",
+          "kk": "x=−4: 18>15; x=−3: 15≯15"
+        },
+        "trap": {
+          "en": "The boundary is excluded because the original inequality is strict.",
+          "ru": "Граница исключена, поскольку исходное неравенство строгое.",
+          "kk": "Бастапқы теңсіздік қатаң болғандықтан шекара кірмейді."
+        },
+        "alternative": {
+          "en": "Rearrange instead to 6−15>3x, then divide by positive 3.",
+          "ru": "Перенеси так: 6−15>3x, затем раздели на положительное 3.",
+          "kk": "6−15>3x түріне келтіріп, оң 3-ке бөл."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve −5z+4>24. Enter the inequality using z.",
+            "ru": "Реши −5z+4>24. Введи неравенство с z.",
+            "kk": "−5z+4>24 теңсіздігін шеш. z бар теңсіздікті енгіз."
+          },
+          "answer": "z<-4",
+          "solution": {
+            "en": "−5z>20; z<−4",
+            "ru": "−5z>20; z<−4",
+            "kk": "−5z>20; z<−4"
+          }
+        },
+        "option_rationales": {
+          "x>3": {
+            "en": "x=4: −6≯15",
+            "ru": "x=4: −6≯15",
+            "kk": "x=4: −6≯15"
+          },
+          "x<-3": {
+            "en": "x=−4: 18>15",
+            "ru": "x=−4: 18>15",
+            "kk": "x=−4: 18>15"
+          },
+          "x>-3": {
+            "en": "x=0: 6≯15",
+            "ru": "x=0: 6≯15",
+            "kk": "x=0: 6≯15"
+          },
+          "x<3": {
+            "en": "x=0: 6≯15",
+            "ru": "x=0: 6≯15",
+            "kk": "x=0: 6≯15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-15",
@@ -1151,7 +1869,83 @@
         "ru": "У ученика $119. Калькулятор стоит $35, тетрадь $12. Сколько тетрадей максимум можно купить?",
         "kk": "Оқушыда $119 бар. Калькулятор $35, дәптер $12 тұрады. Ең көп неше дәптер алуға болады?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A budget constraint is fixed cost plus unit cost times a nonnegative integer quantity.",
+          "ru": "Ограничение бюджета: фиксированная цена плюс цена единицы, умноженная на целое неотрицательное количество.",
+          "kk": "Бюджет шектеуі: тұрақты бағаға бірлік бағасын теріс емес бүтін санға көбейтіп қосу."
+        },
+        "hint": {
+          "en": "Separate the calculator price from the notebook price.",
+          "ru": "Отдели цену калькулятора от цены тетради.",
+          "kk": "Калькулятор бағасын дәптер бағасынан ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Separate the calculator price from the notebook price.",
+            "ru": "Отдели цену калькулятора от цены тетради.",
+            "kk": "Калькулятор бағасын дәптер бағасынан ажырат."
+          },
+          {
+            "en": "Subtract the fixed purchase from the available budget.",
+            "ru": "Вычти стоимость калькулятора из бюджета.",
+            "kk": "Бюджеттен калькулятор құнын азайт."
+          },
+          {
+            "en": "Divide the remaining money by the unit price and respect the whole-number restriction.",
+            "ru": "Раздели остаток на цену тетради с учётом целого количества.",
+            "kk": "Қалған ақшаны дәптер бағасына бөліп, бүтін сан шартын сақта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "35+12n≤119",
+            "ru": "35+12n≤119",
+            "kk": "35+12n≤119"
+          },
+          {
+            "en": "12n≤84",
+            "ru": "12n≤84",
+            "kk": "12n≤84"
+          },
+          {
+            "en": "n≤7",
+            "ru": "n≤7",
+            "kk": "n≤7"
+          }
+        ],
+        "check": {
+          "en": "35+12·7=119; 35+12·8=131>119",
+          "ru": "35+12·7=119; 35+12·8=131>119",
+          "kk": "35+12·7=119; 35+12·8=131>119"
+        },
+        "trap": {
+          "en": "If the quotient is not an integer, round down rather than to the nearest integer.",
+          "ru": "Если частное нецелое, округляй вниз, а не до ближайшего целого.",
+          "kk": "Бөлінді бүтін болмаса, ең жақын бүтінге емес, төмен қарай дөңгелекте."
+        },
+        "alternative": {
+          "en": "Count notebook purchases in increments of 12 starting from 35 until the next purchase exceeds 119.",
+          "ru": "Прибавляй по 12 к 35, пока следующая покупка не превысит 119.",
+          "kk": "Келесі сатып алу 119-дан асқанша 35-ке 12-ден қос."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Budget 103; fixed cost 26; each item costs 9. Find the maximum whole number of items.",
+            "ru": "Бюджет 103, фиксированная цена 26, товар стоит 9. Найди максимальное целое количество.",
+            "kk": "Бюджет 103, тұрақты баға 26, әр зат 9 тұрады. Ең көп бүтін санын тап."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "26+9n≤103; n≤77/9; nmax=8",
+            "ru": "26+9n≤103; n≤77/9; nmax=8",
+            "kk": "26+9n≤103; n≤77/9; nmax=8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-16",
@@ -1203,7 +1997,105 @@
           "kk": "(3,4)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A point satisfies an inequality exactly when substituting its coordinates makes the comparison true.",
+          "ru": "Точка удовлетворяет неравенству, если подстановка координат делает сравнение истинным.",
+          "kk": "Координаталарды қойғанда салыстыру дұрыс болса, нүкте теңсіздікті қанағаттандырады."
+        },
+        "hint": {
+          "en": "Read each ordered pair as (x,y).",
+          "ru": "Читай каждую пару как (x,y).",
+          "kk": "Әр реттелген жұпты (x,y) деп оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read each ordered pair as (x,y).",
+            "ru": "Читай каждую пару как (x,y).",
+            "kk": "Әр реттелген жұпты (x,y) деп оқы."
+          },
+          {
+            "en": "Compute 2x−1 for the x-coordinate of each option.",
+            "ru": "Вычисли 2x−1 для абсциссы каждого варианта.",
+            "kk": "Әр нұсқаның x координатасы үшін 2x−1 есепте."
+          },
+          {
+            "en": "Compare y strictly with that value; equality does not qualify.",
+            "ru": "Строго сравни y с этим значением: равенство не подходит.",
+            "kk": "y мәнін осы мәнмен қатаң салыстыр: теңдік жарамайды."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x=2 ⇒ 2x−1=3",
+            "ru": "x=2 ⇒ 2x−1=3",
+            "kk": "x=2 ⇒ 2x−1=3"
+          },
+          {
+            "en": "2≯3; 3≯3; 4>3",
+            "ru": "2≯3; 3≯3; 4>3",
+            "kk": "2≯3; 3≯3; 4>3"
+          },
+          {
+            "en": "x=3 ⇒ 2x−1=5; 4≯5",
+            "ru": "x=3 ⇒ 2x−1=5; 4≯5",
+            "kk": "x=3 ⇒ 2x−1=5; 4≯5"
+          }
+        ],
+        "check": {
+          "en": "(2,4): 4>2·2−1=3",
+          "ru": "(2,4): 4>2·2−1=3",
+          "kk": "(2,4): 4>2·2−1=3"
+        },
+        "trap": {
+          "en": "A point on the boundary line is excluded from a strict inequality.",
+          "ru": "Точка на граничной прямой не входит в строгое неравенство.",
+          "kk": "Шекаралық түзудегі нүкте қатаң теңсіздікке кірмейді."
+        },
+        "alternative": {
+          "en": "Sketch the dashed boundary y=2x−1 and select a point above it.",
+          "ru": "Построй пунктирную границу y=2x−1 и выбери точку выше неё.",
+          "kk": "y=2x−1 үзік шекарасын сызып, оның үстіндегі нүктені таңда."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "At x=3, what is the smallest integer y satisfying y>3x+2?",
+            "ru": "При x=3 найди наименьшее целое y, удовлетворяющее y>3x+2.",
+            "kk": "x=3 кезінде y>3x+2 теңсіздігін қанағаттандыратын ең кіші бүтін y-ті тап."
+          },
+          "answer": "12",
+          "solution": {
+            "en": "y>11; ymin=12",
+            "ru": "y>11; ymin=12",
+            "kk": "y>11; ymin=12"
+          }
+        },
+        "option_rationales": {
+          "(2,2)": {
+            "en": "2≯3",
+            "ru": "2≯3",
+            "kk": "2≯3"
+          },
+          "(2,3)": {
+            "en": "3≯3",
+            "ru": "3≯3",
+            "kk": "3≯3"
+          },
+          "(2,4)": {
+            "en": "4>3",
+            "ru": "4>3",
+            "kk": "4>3"
+          },
+          "(3,4)": {
+            "en": "4≯5",
+            "ru": "4≯5",
+            "kk": "4≯5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-17",
@@ -1226,7 +2118,83 @@
         "ru": "Если f(x)=4x−7, найдите f(6).",
         "kk": "f(x)=4x−7 болса, f(6) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Function notation f(t) means evaluate the rule at input t.",
+          "ru": "Запись f(t) означает вычислить значение функции при аргументе t.",
+          "kk": "f(t) жазбасы функцияны t аргументінде есептеуді білдіреді."
+        },
+        "hint": {
+          "en": "Which value replaces the input x?",
+          "ru": "Какое число заменяет аргумент x?",
+          "kk": "x аргументінің орнына қай сан қойылады?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which value replaces the input x?",
+            "ru": "Какое число заменяет аргумент x?",
+            "kk": "x аргументінің орнына қай сан қойылады?"
+          },
+          {
+            "en": "Substitute the input into the product 4x.",
+            "ru": "Подставь аргумент в произведение 4x.",
+            "kk": "Аргументті 4x көбейтіндісіне қой."
+          },
+          {
+            "en": "Perform multiplication before subtraction.",
+            "ru": "Сначала умножь, затем вычти.",
+            "kk": "Алдымен көбейт, кейін азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "f(6)=4·6−7",
+            "ru": "f(6)=4·6−7",
+            "kk": "f(6)=4·6−7"
+          },
+          {
+            "en": "4·6=24",
+            "ru": "4·6=24",
+            "kk": "4·6=24"
+          },
+          {
+            "en": "24−7=17",
+            "ru": "24−7=17",
+            "kk": "24−7=17"
+          }
+        ],
+        "check": {
+          "en": "f(6)+7=24=4·6",
+          "ru": "f(6)+7=24=4·6",
+          "kk": "f(6)+7=24=4·6"
+        },
+        "trap": {
+          "en": "f(6) is a function value, not f multiplied by 6.",
+          "ru": "f(6) — значение функции, а не произведение f на 6.",
+          "kk": "f(6) — f пен 6 көбейтіндісі емес, функция мәні."
+        },
+        "alternative": {
+          "en": "Start at f(0)=−7 and add 4 for each of six unit increases in x.",
+          "ru": "Начни с f(0)=−7 и прибавь 4 при каждом из шести единичных шагов x.",
+          "kk": "f(0)=−7-ден бастап, x-тің алты бірлік қадамының әрқайсысында 4 қос."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "If g(t)=5t−8, find g(−3).",
+            "ru": "Если g(t)=5t−8, найди g(−3).",
+            "kk": "g(t)=5t−8 болса, g(−3)-ті тап."
+          },
+          "answer": "-23",
+          "solution": {
+            "en": "g(−3)=5·(−3)−8=−23",
+            "ru": "g(−3)=5·(−3)−8=−23",
+            "kk": "g(−3)=5·(−3)−8=−23"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-18",
@@ -1278,7 +2246,105 @@
           "kk": "A(t)=128t"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A constant-rate model is initial value plus rate multiplied by elapsed time.",
+          "ru": "Модель постоянной скорости изменения: начальное значение плюс скорость, умноженная на время.",
+          "kk": "Тұрақты өзгеріс моделінде бастапқы мәнге жылдамдық пен уақыттың көбейтіндісі қосылады."
+        },
+        "hint": {
+          "en": "What amount is present before any time has elapsed?",
+          "ru": "Сколько воды было до начала отсчёта времени?",
+          "kk": "Уақыт санағы басталмай тұрып қанша су болды?"
+        },
+        "progressive_hints": [
+          {
+            "en": "What amount is present before any time has elapsed?",
+            "ru": "Сколько воды было до начала отсчёта времени?",
+            "kk": "Уақыт санағы басталмай тұрып қанша су болды?"
+          },
+          {
+            "en": "Does the amount increase or decrease each minute?",
+            "ru": "Количество увеличивается или уменьшается каждую минуту?",
+            "kk": "Мөлшер әр минут сайын арта ма, әлде кеми ме?"
+          },
+          {
+            "en": "Multiply the per-minute change by t, then combine with the initial value.",
+            "ru": "Умножь изменение за минуту на t и учти начальное значение.",
+            "kk": "Минуттық өзгерісті t-ға көбейтіп, бастапқы мәнді ескер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "A(0)=120",
+            "ru": "A(0)=120",
+            "kk": "A(0)=120"
+          },
+          {
+            "en": "ΔA=8t",
+            "ru": "ΔA=8t",
+            "kk": "ΔA=8t"
+          },
+          {
+            "en": "A(t)=120+8t",
+            "ru": "A(t)=120+8t",
+            "kk": "A(t)=120+8t"
+          }
+        ],
+        "check": {
+          "en": "A(1)=128; A(1)−A(0)=8",
+          "ru": "A(1)=128; A(1)−A(0)=8",
+          "kk": "A(1)=128; A(1)−A(0)=8"
+        },
+        "trap": {
+          "en": "Do not interchange the initial amount and the rate.",
+          "ru": "Не меняй местами начальное количество и скорость изменения.",
+          "kk": "Бастапқы мөлшер мен өзгеру жылдамдығын алмастырма."
+        },
+        "alternative": {
+          "en": "Build a table for t=0,1,2: 120,128,136 and recognize the constant difference.",
+          "ru": "Построй таблицу t=0,1,2: 120,128,136; найди постоянную разность.",
+          "kk": "t=0,1,2 үшін 120,128,136 кестесін құрып, тұрақты айырманы байқа."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A tank starts with 75 liters and gains 6 liters per minute. Find the amount after 9 minutes.",
+            "ru": "В баке 75 литров, поступает 6 литров в минуту. Сколько будет через 9 минут?",
+            "kk": "Бакта 75 литр бар, минутына 6 литр қосылады. 9 минуттан кейін қанша болады?"
+          },
+          "answer": "129",
+          "solution": {
+            "en": "75+6·9=129",
+            "ru": "75+6·9=129",
+            "kk": "75+6·9=129"
+          }
+        },
+        "option_rationales": {
+          "A(t)=120-8t": {
+            "en": "A(1)=112<120",
+            "ru": "A(1)=112<120",
+            "kk": "A(1)=112<120"
+          },
+          "A(t)=8+120t": {
+            "en": "A(0)=8≠120",
+            "ru": "A(0)=8≠120",
+            "kk": "A(0)=8≠120"
+          },
+          "A(t)=120+8t": {
+            "en": "A(0)=120; ΔA=8Δt",
+            "ru": "A(0)=120; ΔA=8Δt",
+            "kk": "A(0)=120; ΔA=8Δt"
+          },
+          "A(t)=128t": {
+            "en": "A(0)=0≠120",
+            "ru": "A(0)=0≠120",
+            "kk": "A(0)=0≠120"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-19",
@@ -1301,7 +2367,83 @@
         "ru": "При каком k у (k−1)x+4=3x+4 бесконечно много решений?",
         "kk": "Қандай k кезінде (k−1)x+4=3x+4 теңдеуінің шешімдері шексіз көп?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An identity in x requires matching coefficients and constants on both sides.",
+          "ru": "Тождество по x требует совпадения коэффициентов и свободных членов.",
+          "kk": "x бойынша тепе-теңдік үшін екі жақтағы коэффициенттер мен бос мүшелер тең болуы керек."
+        },
+        "hint": {
+          "en": "Compare the constant terms first.",
+          "ru": "Сначала сравни свободные члены.",
+          "kk": "Алдымен бос мүшелерді салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare the constant terms first.",
+            "ru": "Сначала сравни свободные члены.",
+            "kk": "Алдымен бос мүшелерді салыстыр."
+          },
+          {
+            "en": "The constants already agree; compare the coefficients multiplying x.",
+            "ru": "Свободные члены равны; сравни коэффициенты при x.",
+            "kk": "Бос мүшелер тең; x коэффициенттерін салыстыр."
+          },
+          {
+            "en": "Solve the resulting equation in k by undoing subtraction.",
+            "ru": "Реши полученное уравнение относительно k обратным действием к вычитанию.",
+            "kk": "Алынған k теңдеуін азайтуға кері амал арқылы шеш."
+          }
+        ],
+        "steps": [
+          {
+            "en": "(k−1)x+4=3x+4",
+            "ru": "(k−1)x+4=3x+4",
+            "kk": "(k−1)x+4=3x+4"
+          },
+          {
+            "en": "k−1=3",
+            "ru": "k−1=3",
+            "kk": "k−1=3"
+          },
+          {
+            "en": "k=4",
+            "ru": "k=4",
+            "kk": "k=4"
+          }
+        ],
+        "check": {
+          "en": "(4−1)x+4=3x+4",
+          "ru": "(4−1)x+4=3x+4",
+          "kk": "(4−1)x+4=3x+4"
+        },
+        "trap": {
+          "en": "One convenient value such as x=0 is not enough to prove an identity.",
+          "ru": "Одной удобной подстановки, например x=0, недостаточно для доказательства тождества.",
+          "kk": "x=0 сияқты бір мәнді қою тепе-теңдікті дәлелдеуге жеткіліксіз."
+        },
+        "alternative": {
+          "en": "Subtract both sides to get (k−4)x=0; require this for every real x.",
+          "ru": "Вычти обе части: (k−4)x=0 должно выполняться для любого действительного x.",
+          "kk": "Екі жақты азайт: (k−4)x=0 кез келген нақты x үшін орындалуы тиіс."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find p such that (2p+1)z−6=9z−6 is an identity.",
+            "ru": "Найди p, при котором (2p+1)z−6=9z−6 является тождеством.",
+            "kk": "(2p+1)z−6=9z−6 тепе-теңдік болатын p-ны тап."
+          },
+          "answer": "4",
+          "solution": {
+            "en": "2p+1=9; p=4",
+            "ru": "2p+1=9; p=4",
+            "kk": "2p+1=9; p=4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ALG-20",
@@ -1324,7 +2466,83 @@
         "ru": "Подписка стоит $18 единовременно и $5 в месяц. Всего заплатили $63. Сколько месяцев действовала подписка?",
         "kk": "Жазылымға бір рет $18 және айына $5 төленеді. Барлығы $63. Жазылым неше ай қолданылды?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Total subscription cost is the one-time fee plus the monthly fee times the number of months.",
+          "ru": "Общая стоимость подписки — разовый платёж плюс ежемесячный платёж, умноженный на число месяцев.",
+          "kk": "Жазылым құны — бір реттік төлемге айлық төлем мен айлар санының көбейтіндісін қосу."
+        },
+        "hint": {
+          "en": "Which payment is made only once?",
+          "ru": "Какой платёж вносится только один раз?",
+          "kk": "Қай төлем бір рет қана жасалады?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which payment is made only once?",
+            "ru": "Какой платёж вносится только один раз?",
+            "kk": "Қай төлем бір рет қана жасалады?"
+          },
+          {
+            "en": "Remove the fixed fee from the total cost.",
+            "ru": "Из общей стоимости вычти разовый платёж.",
+            "kk": "Жалпы құннан бір реттік төлемді азайт."
+          },
+          {
+            "en": "Divide the amount spent on monthly payments by the monthly rate.",
+            "ru": "Раздели сумму ежемесячных платежей на цену одного месяца.",
+            "kk": "Айлық төлемдер сомасын бір айдың құнына бөл."
+          }
+        ],
+        "steps": [
+          {
+            "en": "18+5m=63",
+            "ru": "18+5m=63",
+            "kk": "18+5m=63"
+          },
+          {
+            "en": "5m=45",
+            "ru": "5m=45",
+            "kk": "5m=45"
+          },
+          {
+            "en": "m=9",
+            "ru": "m=9",
+            "kk": "m=9"
+          }
+        ],
+        "check": {
+          "en": "18+5·9=63",
+          "ru": "18+5·9=63",
+          "kk": "18+5·9=63"
+        },
+        "trap": {
+          "en": "Do not multiply the one-time fee by the number of months.",
+          "ru": "Не умножай разовый платёж на количество месяцев.",
+          "kk": "Бір реттік төлемді айлар санына көбейтпе."
+        },
+        "alternative": {
+          "en": "Use the linear graph C(m)=18+5m; find its intersection with C=63.",
+          "ru": "Используй график C(m)=18+5m и найди пересечение с C=63.",
+          "kk": "C(m)=18+5m графигін қолданып, C=63 сызығымен қиылысуын тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "An account costs 24 to open and 7 per month. Total cost 101. Find the number of months.",
+            "ru": "Открытие стоит 24, месяц — 7. Общая стоимость 101. Найди число месяцев.",
+            "kk": "Ашу құны 24, айына 7. Жалпы құны 101. Айлар санын тап."
+          },
+          "answer": "11",
+          "solution": {
+            "en": "24+7m=101; 7m=77; m=11",
+            "ru": "24+7m=101; 7m=77; m=11",
+            "kk": "24+7m=101; 7m=77; m=11"
+          }
+        }
+      }
     },
     {
       "id": "PV2-MIX-ADV-01",
