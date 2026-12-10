@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1160,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1160,transfers);
+            assertEquals(1169,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1169,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -627,6 +627,20 @@ class ExtraLessonTest {
             }
             for(int n:new int[]{14,37})for(int h=1;h<=3;h++)
                 assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void satMathFinalClosureR72C5(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var keys=java.util.Map.ofEntries(java.util.Map.entry(52,"75"),java.util.Map.entry(53,"14"),java.util.Map.entry(54,"24"),java.util.Map.entry(55,"7/25"),java.util.Map.entry(56,"16"),java.util.Map.entry(57,"18"),java.util.Map.entry(58,"175"),java.util.Map.entry(59,"8/27"),java.util.Map.entry(60,"3"));
+        for(String lang:new String[]{"ru","kk","en"}){
+            for(int n=1;n<=60;n++){
+                assertTrue(bank.extra("sm",n,lang).isPresent(),"sm/"+n);
+                for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("sm",n,lang,h).orElseThrow().isBlank(),"sm/"+n);
+            }
+            for(var entry:keys.entrySet()){
+                assertTrue(bank.checkTransfer("sm",entry.getKey(),lang,entry.getValue()).orElseThrow().correct());
+                assertFalse(bank.checkTransfer("sm",entry.getKey(),lang,"wrong answer").orElseThrow().correct());
+            }
         }
     }
     @Test void transferUsesSeparateAnswer(){

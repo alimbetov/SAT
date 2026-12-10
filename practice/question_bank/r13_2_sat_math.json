@@ -4957,6 +4957,82 @@
         "ru": "Сумма углов равна 180°; наибольший угол составляет 4 из 9 долей.",
         "kk": "Бұрыштар қосындысы 180°; ең үлкен бұрыш 9 үлестің 4-іне тең.",
         "en": "Triangle angles sum to 180°; the largest takes four of nine shares."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Triangle angles sum to 180°; ratio parts divide that sum.",
+          "ru": "Сумма углов треугольника 180°; части отношения делят эту сумму.",
+          "kk": "Үшбұрыш бұрыштарының қосындысы 180°; қатынас бөліктері осы қосындыны бөледі."
+        },
+        "hint": {
+          "en": "Add the three ratio parts.",
+          "ru": "Сложи три части отношения.",
+          "kk": "Қатынастың үш бөлігін қос."
+        },
+        "progressive_hints": [
+          {
+            "en": "Add the three ratio parts.",
+            "ru": "Сложи три части отношения.",
+            "kk": "Қатынастың үш бөлігін қос."
+          },
+          {
+            "en": "Divide 180° by their sum.",
+            "ru": "Раздели 180° на их сумму.",
+            "kk": "180°-ты олардың қосындысына бөл."
+          },
+          {
+            "en": "Multiply the unit angle by the largest ratio part.",
+            "ru": "Умножь единичную долю на наибольшую часть отношения.",
+            "kk": "Бірлік бұрышты қатынастың ең үлкен бөлігіне көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "2+3+4=9",
+            "ru": "2+3+4=9",
+            "kk": "2+3+4=9"
+          },
+          {
+            "en": "180°/9=20°",
+            "ru": "180°/9=20°",
+            "kk": "180°/9=20°"
+          },
+          {
+            "en": "4×20°=80°",
+            "ru": "4×20°=80°",
+            "kk": "4×20°=80°"
+          }
+        ],
+        "check": {
+          "en": "40°+60°+80°=180°",
+          "ru": "40°+60°+80°=180°",
+          "kk": "40°+60°+80°=180°"
+        },
+        "trap": {
+          "en": "Do not interpret 2, 3 and 4 as angle measures.",
+          "ru": "Не принимай 2, 3 и 4 за градусные меры.",
+          "kk": "2, 3 және 4-ті бұрыштардың градус өлшемі деп алма."
+        },
+        "alternative": {
+          "en": "Write the angles as 2k, 3k, 4k and solve 9k=180°.",
+          "ru": "Запиши углы как 2k, 3k, 4k и реши 9k=180°.",
+          "kk": "Бұрыштарды 2k, 3k, 4k деп жазып, 9k=180° шеш."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Triangle angles are in ratio 3:4:5. Enter the largest angle in degrees.",
+            "ru": "Углы треугольника относятся как 3:4:5. Введи наибольший угол в градусах.",
+            "kk": "Үшбұрыш бұрыштарының қатынасы 3:4:5. Ең үлкен бұрышты градуспен енгіз."
+          },
+          "answer": "75",
+          "solution": {
+            "en": "180/12×5=75",
+            "ru": "180/12×5=75",
+            "kk": "180/12×5=75"
+          }
+        }
       }
     },
     {
@@ -4977,6 +5053,82 @@
         "ru": "Площади подобных фигур относятся как квадраты соответствующих длин.",
         "kk": "Ұқсас фигуралардың аудандары сәйкес ұзындықтардың квадраттары сияқты қатынасады.",
         "en": "Similar figures have area ratio equal to the square of the length ratio."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Area scales with the square of the linear scale factor.",
+          "ru": "Площади подобных фигур относятся как квадраты соответственных сторон.",
+          "kk": "Ұқсас фигуралар аудандары сәйкес қабырғаларының квадраттарындай қатынасады."
+        },
+        "hint": {
+          "en": "Distinguish area ratio from side ratio.",
+          "ru": "Отличи отношение площадей от отношения сторон.",
+          "kk": "Аудандар қатынасын қабырғалар қатынасынан ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Distinguish area ratio from side ratio.",
+            "ru": "Отличи отношение площадей от отношения сторон.",
+            "kk": "Аудандар қатынасын қабырғалар қатынасынан ажырат."
+          },
+          {
+            "en": "Take positive square roots of both ratio terms.",
+            "ru": "Извлеки положительные квадратные корни из обеих частей отношения.",
+            "kk": "Қатынастың екі бөлігінің оң квадрат түбірін ал."
+          },
+          {
+            "en": "Preserve the order of the figures.",
+            "ru": "Сохрани порядок фигур.",
+            "kk": "Фигуралардың ретін сақта."
+          }
+        ],
+        "steps": [
+          {
+            "en": "A₁/A₂=(s₁/s₂)²",
+            "ru": "A₁/A₂=(s₁/s₂)²",
+            "kk": "A₁/A₂=(s₁/s₂)²"
+          },
+          {
+            "en": "s₁/s₂=√(16/81)",
+            "ru": "s₁/s₂=√(16/81)",
+            "kk": "s₁/s₂=√(16/81)"
+          },
+          {
+            "en": "s₁:s₂=4:9",
+            "ru": "s₁:s₂=4:9",
+            "kk": "s₁:s₂=4:9"
+          }
+        ],
+        "check": {
+          "en": "(4/9)²=16/81",
+          "ru": "(4/9)²=16/81",
+          "kk": "(4/9)²=16/81"
+        },
+        "trap": {
+          "en": "Using 16:81 as the side ratio confuses lengths with areas.",
+          "ru": "Отношение сторон 16:81 путает длины с площадями.",
+          "kk": "16:81-ді қабырғалар қатынасы деу ұзындық пен ауданды шатастырады."
+        },
+        "alternative": {
+          "en": "Imagine two squares of sides 4 and 9.",
+          "ru": "Представь два квадрата со сторонами 4 и 9.",
+          "kk": "Қабырғалары 4 және 9 болатын екі шаршыны елестет."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Similar figures have area ratio 25:49. Enter the larger corresponding side if the smaller side is 10.",
+            "ru": "Площади подобных фигур относятся как 25:49. Меньшая сторона 10; найди большую.",
+            "kk": "Ұқсас фигуралар аудандарының қатынасы 25:49. Кіші қабырғасы 10; үлкенін тап."
+          },
+          "answer": "14",
+          "solution": {
+            "en": "side ratio=5:7; 10×7/5=14",
+            "ru": "side ratio=5:7; 10×7/5=14",
+            "kk": "side ratio=5:7; 10×7/5=14"
+          }
+        }
       }
     },
     {
@@ -4997,6 +5149,82 @@
         "ru": "По теореме Пифагора вычтите квадрат известного катета из квадрата гипотенузы.",
         "kk": "Пифагор теоремасы бойынша гипотенуза квадратынан белгілі катет квадратын азайтыңыз.",
         "en": "Subtract the known leg's square from the hypotenuse's square."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Find a missing leg by subtracting the known leg's square from the hypotenuse's square.",
+          "ru": "Неизвестный катет находится вычитанием квадрата известного катета из квадрата гипотенузы.",
+          "kk": "Белгісіз катетті табу үшін гипотенуза квадратынан белгілі катет квадратын азайт."
+        },
+        "hint": {
+          "en": "Identify the hypotenuse as the longest side.",
+          "ru": "Определи гипотенузу как самую длинную сторону.",
+          "kk": "Гипотенузаны ең ұзын қабырға ретінде анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the hypotenuse as the longest side.",
+            "ru": "Определи гипотенузу как самую длинную сторону.",
+            "kk": "Гипотенузаны ең ұзын қабырға ретінде анықта."
+          },
+          {
+            "en": "Rearrange c²=a²+b² to isolate b².",
+            "ru": "Преобразуй c²=a²+b², выразив b².",
+            "kk": "c²=a²+b² теңдеуінен b²-ты шығар."
+          },
+          {
+            "en": "Take the positive square root.",
+            "ru": "Извлеки положительный квадратный корень.",
+            "kk": "Оң квадрат түбірді ал."
+          }
+        ],
+        "steps": [
+          {
+            "en": "b²=17²−8²",
+            "ru": "b²=17²−8²",
+            "kk": "b²=17²−8²"
+          },
+          {
+            "en": "b²=289−64=225",
+            "ru": "b²=289−64=225",
+            "kk": "b²=289−64=225"
+          },
+          {
+            "en": "b=15",
+            "ru": "b=15",
+            "kk": "b=15"
+          }
+        ],
+        "check": {
+          "en": "8²+15²=17²",
+          "ru": "8²+15²=17²",
+          "kk": "8²+15²=17²"
+        },
+        "trap": {
+          "en": "Do not subtract the side lengths directly.",
+          "ru": "Не вычитай длины сторон напрямую.",
+          "kk": "Қабырғалардың ұзындықтарын тікелей азайтпа."
+        },
+        "alternative": {
+          "en": "Recognize the 8–15–17 Pythagorean triple.",
+          "ru": "Распознай пифагорову тройку 8–15–17.",
+          "kk": "8–15–17 Пифагор үштігін таны."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A right triangle has hypotenuse 25 and one leg 7. Find the other leg.",
+            "ru": "Гипотенуза 25, катет 7. Найди другой катет.",
+            "kk": "Гипотенуза 25, катет 7. Екінші катетті тап."
+          },
+          "answer": "24",
+          "solution": {
+            "en": "√(625−49)=24",
+            "ru": "√(625−49)=24",
+            "kk": "√(625−49)=24"
+          }
+        }
       }
     },
     {
@@ -5017,6 +5245,82 @@
         "ru": "Синус острого угла равен отношению противолежащего катета к гипотенузе.",
         "kk": "Сүйір бұрыштың синусы қарсы катеттің гипотенузаға қатынасына тең.",
         "en": "Sine equals opposite leg divided by hypotenuse."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Sine of an acute angle equals opposite leg divided by hypotenuse.",
+          "ru": "Синус острого угла равен отношению противолежащего катета к гипотенузе.",
+          "kk": "Сүйір бұрыштың синусы қарсы катеттің гипотенузаға қатынасына тең."
+        },
+        "hint": {
+          "en": "Locate the leg opposite the named angle.",
+          "ru": "Найди катет напротив заданного угла.",
+          "kk": "Берілген бұрышқа қарсы катетті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the leg opposite the named angle.",
+            "ru": "Найди катет напротив заданного угла.",
+            "kk": "Берілген бұрышқа қарсы катетті тап."
+          },
+          {
+            "en": "Select the hypotenuse as the denominator.",
+            "ru": "Выбери гипотенузу знаменателем.",
+            "kk": "Бөлімге гипотенузаны таңда."
+          },
+          {
+            "en": "Form and simplify the ratio.",
+            "ru": "Составь и сократи отношение.",
+            "kk": "Қатынасты құрып, қысқарт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "opposite=5; hypotenuse=13",
+            "ru": "opposite=5; hypotenuse=13",
+            "kk": "opposite=5; hypotenuse=13"
+          },
+          {
+            "en": "sin θ=5/13",
+            "ru": "sin θ=5/13",
+            "kk": "sin θ=5/13"
+          },
+          {
+            "en": "0<5/13<1",
+            "ru": "0<5/13<1",
+            "kk": "0<5/13<1"
+          }
+        ],
+        "check": {
+          "en": "5²+12²=13²; sin²θ+cos²θ=25/169+144/169=1",
+          "ru": "5²+12²=13²; sin²θ+cos²θ=25/169+144/169=1",
+          "kk": "5²+12²=13²; sin²θ+cos²θ=25/169+144/169=1"
+        },
+        "trap": {
+          "en": "Using the adjacent leg instead gives cosine.",
+          "ru": "Использование прилежащего катета даёт косинус.",
+          "kk": "Іргелес катетті қолдансаң, косинус шығады."
+        },
+        "alternative": {
+          "en": "Draw a right triangle and label the angle before choosing the ratio.",
+          "ru": "Нарисуй прямоугольный треугольник и отметь угол до выбора отношения.",
+          "kk": "Қатынасты таңдаудан бұрын тікбұрышты үшбұрыш салып, бұрышты белгіле."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The opposite leg is 7 and hypotenuse 25. Find sine of the angle.",
+            "ru": "Противолежащий катет 7, гипотенуза 25. Найди синус угла.",
+            "kk": "Қарсы катет 7, гипотенуза 25. Бұрыш синусын тап."
+          },
+          "answer": "7/25",
+          "solution": {
+            "en": "sin θ=7/25",
+            "ru": "sin θ=7/25",
+            "kk": "sin θ=7/25"
+          }
+        }
       }
     },
     {
@@ -5037,6 +5341,82 @@
         "ru": "Умножьте площадь круга на долю центрального угла от 360°.",
         "kk": "Дөңгелек ауданын орталық бұрыштың 360°-қа қатынасына көбейтіңіз.",
         "en": "Multiply circle area by the central angle's fraction of 360°."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Sector area is the fraction θ/360° of the full circle area.",
+          "ru": "Площадь сектора равна доле θ/360° площади всего круга.",
+          "kk": "Сектор ауданы толық дөңгелек ауданының θ/360° үлесіне тең."
+        },
+        "hint": {
+          "en": "Find the fraction of a complete turn.",
+          "ru": "Найди долю полного оборота.",
+          "kk": "Толық айналымның үлесін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the fraction of a complete turn.",
+            "ru": "Найди долю полного оборота.",
+            "kk": "Толық айналымның үлесін тап."
+          },
+          {
+            "en": "Calculate the area of the whole circle.",
+            "ru": "Вычисли площадь всего круга.",
+            "kk": "Толық дөңгелектің ауданын есепте."
+          },
+          {
+            "en": "Multiply by the sector fraction.",
+            "ru": "Умножь на долю сектора.",
+            "kk": "Сектор үлесіне көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "120/360=1/3",
+            "ru": "120/360=1/3",
+            "kk": "120/360=1/3"
+          },
+          {
+            "en": "A_circle=π×6²=36π",
+            "ru": "A_circle=π×6²=36π",
+            "kk": "A_circle=π×6²=36π"
+          },
+          {
+            "en": "A_sector=36π/3=12π",
+            "ru": "A_sector=36π/3=12π",
+            "kk": "A_sector=36π/3=12π"
+          }
+        ],
+        "check": {
+          "en": "3×12π=36π",
+          "ru": "3×12π=36π",
+          "kk": "3×12π=36π"
+        },
+        "trap": {
+          "en": "Do not use circumference or arc length in place of area.",
+          "ru": "Не подменяй площадь длиной окружности или дуги.",
+          "kk": "Ауданды шеңбер не доға ұзындығымен алмастырма."
+        },
+        "alternative": {
+          "en": "Convert 120° to 2π/3 and use A=r²θ/2 with radians.",
+          "ru": "Переведи 120° в 2π/3 и примени A=r²θ/2 для радиан.",
+          "kk": "120°-ты 2π/3-ке айналдырып, радиан үшін A=r²θ/2 қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A sector has radius 8 and central angle 90°. Its area is kπ. Find k.",
+            "ru": "Радиус сектора 8, угол 90°. Площадь kπ. Найди k.",
+            "kk": "Сектор радиусы 8, бұрышы 90°. Ауданы kπ. k тап."
+          },
+          "answer": "16",
+          "solution": {
+            "en": "8²×90/360=16",
+            "ru": "8²×90/360=16",
+            "kk": "8²×90/360=16"
+          }
+        }
       }
     },
     {
@@ -5057,6 +5437,82 @@
         "ru": "Правая часть канонического уравнения окружности равна квадрату радиуса.",
         "kk": "Шеңбердің канондық теңдеуінің оң жағы радиус квадратына тең.",
         "en": "The right-hand side of the circle equation is radius squared."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A standard circle equation has right side r².",
+          "ru": "Правая часть стандартного уравнения окружности равна r².",
+          "kk": "Шеңбердің стандарт теңдеуінің оң жағы r²-қа тең."
+        },
+        "hint": {
+          "en": "Compare with (x−h)²+(y−k)²=r².",
+          "ru": "Сравни с (x−h)²+(y−k)²=r².",
+          "kk": "(x−h)²+(y−k)²=r² түрімен салыстыр."
+        },
+        "progressive_hints": [
+          {
+            "en": "Compare with (x−h)²+(y−k)²=r².",
+            "ru": "Сравни с (x−h)²+(y−k)²=r².",
+            "kk": "(x−h)²+(y−k)²=r² түрімен салыстыр."
+          },
+          {
+            "en": "Read the constant on the right.",
+            "ru": "Считай константу справа.",
+            "kk": "Оң жақтағы тұрақтыны анықта."
+          },
+          {
+            "en": "Take its positive square root.",
+            "ru": "Извлеки её положительный квадратный корень.",
+            "kk": "Оның оң квадрат түбірін ал."
+          }
+        ],
+        "steps": [
+          {
+            "en": "center=(3,−2)",
+            "ru": "center=(3,−2)",
+            "kk": "center=(3,−2)"
+          },
+          {
+            "en": "r²=49",
+            "ru": "r²=49",
+            "kk": "r²=49"
+          },
+          {
+            "en": "r=7",
+            "ru": "r=7",
+            "kk": "r=7"
+          }
+        ],
+        "check": {
+          "en": "(10−3)²+(−2+2)²=49",
+          "ru": "(10−3)²+(−2+2)²=49",
+          "kk": "(10−3)²+(−2+2)²=49"
+        },
+        "trap": {
+          "en": "The number 49 is not the radius.",
+          "ru": "Число 49 не является радиусом.",
+          "kk": "49 саны радиус емес."
+        },
+        "alternative": {
+          "en": "Find the horizontal distance from the center to (10,−2).",
+          "ru": "Найди горизонтальное расстояние от центра до (10,−2).",
+          "kk": "Центрден (10,−2) нүктесіне көлденең қашықтықты тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the diameter of (x+1)²+(y−5)²=81.",
+            "ru": "Найди диаметр окружности (x+1)²+(y−5)²=81.",
+            "kk": "(x+1)²+(y−5)²=81 шеңберінің диаметрін тап."
+          },
+          "answer": "18",
+          "solution": {
+            "en": "r=9; d=2r=18",
+            "ru": "r=9; d=2r=18",
+            "kk": "r=9; d=2r=18"
+          }
+        }
       }
     },
     {
@@ -5077,6 +5533,82 @@
         "ru": "Объём цилиндра равен площади круглого основания, умноженной на высоту.",
         "kk": "Цилиндр көлемі дөңгелек табан ауданы мен биіктіктің көбейтіндісіне тең.",
         "en": "Cylinder volume is circular base area times height."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Cylinder volume equals circular base area times height.",
+          "ru": "Объём цилиндра равен площади круглого основания, умноженной на высоту.",
+          "kk": "Цилиндр көлемі дөңгелек табан ауданы мен биіктіктің көбейтіндісіне тең."
+        },
+        "hint": {
+          "en": "Calculate the area of one circular base.",
+          "ru": "Вычисли площадь одного круглого основания.",
+          "kk": "Бір дөңгелек табанның ауданын есепте."
+        },
+        "progressive_hints": [
+          {
+            "en": "Calculate the area of one circular base.",
+            "ru": "Вычисли площадь одного круглого основания.",
+            "kk": "Бір дөңгелек табанның ауданын есепте."
+          },
+          {
+            "en": "Use radius squared, not diameter squared.",
+            "ru": "Используй квадрат радиуса, а не диаметра.",
+            "kk": "Диаметр емес, радиус квадратын қолдан."
+          },
+          {
+            "en": "Multiply by the cylinder height.",
+            "ru": "Умножь на высоту цилиндра.",
+            "kk": "Цилиндр биіктігіне көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "A_base=π×3²=9π",
+            "ru": "A_base=π×3²=9π",
+            "kk": "A_base=π×3²=9π"
+          },
+          {
+            "en": "V=A_base×10",
+            "ru": "V=A_base×10",
+            "kk": "V=A_base×10"
+          },
+          {
+            "en": "V=90π",
+            "ru": "V=90π",
+            "kk": "V=90π"
+          }
+        ],
+        "check": {
+          "en": "90π/10=9π",
+          "ru": "90π/10=9π",
+          "kk": "90π/10=9π"
+        },
+        "trap": {
+          "en": "Surface area and volume use different formulas and units.",
+          "ru": "Площадь поверхности и объём имеют разные формулы и единицы.",
+          "kk": "Бет ауданы мен көлемнің формулалары және өлшемдері әртүрлі."
+        },
+        "alternative": {
+          "en": "Visualize ten layers of unit height, each of area 9π.",
+          "ru": "Представь десять слоёв единичной высоты, каждый площадью 9π.",
+          "kk": "Әрқайсының ауданы 9π болатын бірлік биіктікті он қабатты елестет."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A cylinder has diameter 10 and height 7. Its volume is kπ. Find k.",
+            "ru": "Диаметр цилиндра 10, высота 7. Объём kπ. Найди k.",
+            "kk": "Цилиндр диаметрі 10, биіктігі 7. Көлемі kπ. k тап."
+          },
+          "answer": "175",
+          "solution": {
+            "en": "r=5; k=5²×7=175",
+            "ru": "r=5; k=5²×7=175",
+            "kk": "r=5; k=5²×7=175"
+          }
+        }
       }
     },
     {
@@ -5097,6 +5629,82 @@
         "ru": "Объём масштабируется как куб линейного коэффициента.",
         "kk": "Көлем сызықтық масштаб коэффициентінің кубына сәйкес өзгереді.",
         "en": "Volume scales as the cube of the linear scale factor."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Scaling all three spatial dimensions multiplies volume by the cube of the linear factor.",
+          "ru": "При изменении всех трёх измерений объём умножается на куб линейного коэффициента.",
+          "kk": "Үш кеңістік өлшемінің барлығы өзгергенде көлем сызықтық коэффициенттің кубына көбейеді."
+        },
+        "hint": {
+          "en": "Express 1.5 as a fraction.",
+          "ru": "Запиши 1,5 в виде дроби.",
+          "kk": "1,5-ті бөлшек түрінде жаз."
+        },
+        "progressive_hints": [
+          {
+            "en": "Express 1.5 as a fraction.",
+            "ru": "Запиши 1,5 в виде дроби.",
+            "kk": "1,5-ті бөлшек түрінде жаз."
+          },
+          {
+            "en": "Cube the scale factor because volume has three dimensions.",
+            "ru": "Возведи коэффициент в куб, поскольку объём трёхмерен.",
+            "kk": "Көлем үш өлшемді болғандықтан коэффициентті кубта."
+          },
+          {
+            "en": "Report the ratio new volume divided by old volume.",
+            "ru": "Запиши отношение нового объёма к исходному.",
+            "kk": "Жаңа көлемнің бастапқы көлемге қатынасын жаз."
+          }
+        ],
+        "steps": [
+          {
+            "en": "V_old=a³",
+            "ru": "V_old=a³",
+            "kk": "V_old=a³"
+          },
+          {
+            "en": "V_new=(1.5a)³",
+            "ru": "V_new=(1.5a)³",
+            "kk": "V_new=(1.5a)³"
+          },
+          {
+            "en": "V_new/V_old=(3/2)³=27/8",
+            "ru": "V_new/V_old=(3/2)³=27/8",
+            "kk": "V_new/V_old=(3/2)³=27/8"
+          }
+        ],
+        "check": {
+          "en": "a=2 ⇒ V_old=8; new edge=3 ⇒ V_new=27",
+          "ru": "a=2 ⇒ V_old=8; new edge=3 ⇒ V_new=27",
+          "kk": "a=2 ⇒ V_old=8; new edge=3 ⇒ V_new=27"
+        },
+        "trap": {
+          "en": "Squaring the factor would describe area, not volume.",
+          "ru": "Квадрат коэффициента описывает площадь, а не объём.",
+          "kk": "Коэффициент квадраты көлемді емес, ауданды сипаттайды."
+        },
+        "alternative": {
+          "en": "Choose a convenient original edge of 2 to compare actual volumes.",
+          "ru": "Выбери удобное исходное ребро 2 и сравни реальные объёмы.",
+          "kk": "Бастапқы қырды 2 деп алып, нақты көлемдерді салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A cube's edge is multiplied by 2/3. Find the ratio of new volume to old volume.",
+            "ru": "Ребро куба умножили на 2/3. Найди отношение нового объёма к прежнему.",
+            "kk": "Куб қыры 2/3-ке көбейтілді. Жаңа көлемнің бұрынғыға қатынасын тап."
+          },
+          "answer": "8/27",
+          "solution": {
+            "en": "(2/3)³=8/27",
+            "ru": "(2/3)³=8/27",
+            "kk": "(2/3)³=8/27"
+          }
+        }
       }
     },
     {
@@ -5117,6 +5725,82 @@
         "ru": "Умножьте число градусов на π/180.",
         "kk": "Градус санын π/180-ге көбейтіңіз.",
         "en": "Multiply degrees by π/180."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A half-turn is both 180° and π radians.",
+          "ru": "Половина оборота равна 180° и π радианам.",
+          "kk": "Жарты айналым 180° және π радианға тең."
+        },
+        "hint": {
+          "en": "Recall the degree-to-radian conversion factor.",
+          "ru": "Вспомни коэффициент перевода градусов в радианы.",
+          "kk": "Градусты радианға аудару коэффициентін еске түсір."
+        },
+        "progressive_hints": [
+          {
+            "en": "Recall the degree-to-radian conversion factor.",
+            "ru": "Вспомни коэффициент перевода градусов в радианы.",
+            "kk": "Градусты радианға аудару коэффициентін еске түсір."
+          },
+          {
+            "en": "Multiply the given degree measure by π/180.",
+            "ru": "Умножь градусную меру на π/180.",
+            "kk": "Градус өлшемін π/180-ге көбейт."
+          },
+          {
+            "en": "Reduce the fraction multiplying π.",
+            "ru": "Сократи дробь перед π.",
+            "kk": "π алдындағы бөлшекті қысқарт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "θ_rad=150×π/180",
+            "ru": "θ_rad=150×π/180",
+            "kk": "θ_rad=150×π/180"
+          },
+          {
+            "en": "150/180=5/6",
+            "ru": "150/180=5/6",
+            "kk": "150/180=5/6"
+          },
+          {
+            "en": "θ_rad=5π/6",
+            "ru": "θ_rad=5π/6",
+            "kk": "θ_rad=5π/6"
+          }
+        ],
+        "check": {
+          "en": "5π/6×180/π=150°",
+          "ru": "5π/6×180/π=150°",
+          "kk": "5π/6×180/π=150°"
+        },
+        "trap": {
+          "en": "Multiplying by 180/π converts the other way.",
+          "ru": "Умножение на 180/π переводит в обратном направлении.",
+          "kk": "180/π-ге көбейту кері бағытта аударады."
+        },
+        "alternative": {
+          "en": "Compare 150° to a half-turn: it is five sixths.",
+          "ru": "Сравни 150° с половиной оборота: это пять шестых.",
+          "kk": "150°-ты жарты айналыммен салыстыр: алтыдан бесі."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Convert 135° to kπ/4 radians. Find k.",
+            "ru": "Переведи 135° в kπ/4 радиан. Найди k.",
+            "kk": "135°-ты kπ/4 радианға айналдыр. k тап."
+          },
+          "answer": "3",
+          "solution": {
+            "en": "135π/180=3π/4",
+            "ru": "135π/180=3π/4",
+            "kk": "135π/180=3π/4"
+          }
+        }
       }
     }
   ]

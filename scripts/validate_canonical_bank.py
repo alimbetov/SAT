@@ -1001,6 +1001,9 @@ def main():
         if bank_id == "tm":
             require(all(q.get("pedagogy", {}).get("version") == "extra/1" for q in qs), "Timed Math EXTRA closure regression")
             require(all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in qs), "Timed Math progressive hints regression")
+        if bank_id == "sm":
+            require(all(q.get("pedagogy", {}).get("version") == "extra/1" for q in qs), "SAT Math EXTRA closure regression")
+            require(all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in qs), "SAT Math progressive hints regression")
         if bank_id == "de":
             require(all(localized(q["explanation"]) for q in qs), "English diagnostic localization regression")
         if bank_id == "pi":
