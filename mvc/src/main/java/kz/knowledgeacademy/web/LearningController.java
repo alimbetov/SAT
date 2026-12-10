@@ -35,7 +35,40 @@ public class LearningController {
         model.addAttribute("lang",language(lang));privatePage(res);
         UUID learner=browser.getOrCreate(req,res);
         model.addAttribute("banks",banks.banks());model.addAttribute("total",banks.total());
+        var due=progress.queue(learner);
+        model.addAttribute("dueCount",due.size());
+        String mode=tutor.mode(learner);
+        model.addAttribute("tutorMode",mode);
+        model.addAttribute("mathStart","senior".equals(mode)?"dm":"fm");
+        model.addAttribute("nextActivity",nextActivity(learner,lang,due,mode));
         model.addAttribute("summary",history.summary(learner));model.addAttribute("rewards",progress.rewards(learner));model.addAttribute("missionGoals",List.of(5,10,15));model.addAttribute("csrf",browser.csrf(req));return "home";
+    }
+    public record NextActivity(String bank,int number,UUID attempt,String kind) {}
+    private NextActivity nextActivity(UUID learner,String lang,List<LearningProgress.Review> due,String mode){
+        if(!due.isEmpty()){
+            var r=due.getFirst();
+            return new NextActivity(r.bank(),r.number(),null,"review");
+        }
+        for(var a:history.recent(learner)){
+            var b=banks.bank(a.getBankId()).orElse(null);
+            if(b==null||a.getQuestionNumber()<1||a.getQuestionNumber()>b.count())continue;
+            var q=banks.question(b.id(),a.getQuestionNumber(),lang);
+            if(!q.id().equals(a.getQuestionId()))continue;
+            var extra=banks.extra(b.id(),a.getQuestionNumber(),lang);
+            if(extra.filter(e->!e.transferPrompt().isBlank()).isPresent()
+                && transfers.result(learner,a.getId(),b.id(),a.getQuestionNumber(),lang).isEmpty())
+                return new NextActivity(b.id(),a.getQuestionNumber(),a.getId(),"finish");
+            var next=tutor.recommend(learner,b.id(),a.getQuestionNumber());
+            if(next.isPresent())return new NextActivity(b.id(),next.get().number(),null,"continue");
+            return new NextActivity(b.id(),a.getQuestionNumber(),a.getId(),"recap");
+        }
+        return new NextActivity("senior".equals(mode)?"dm":"fm",1,null,"start");
+    }
+    @PostMapping("/learning-style")
+    public RedirectView learningStyle(@RequestParam(defaultValue="ru") String lang,@RequestParam String mode,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);
+        try{tutor.changeMode(browser.require(req,csrf),mode);}catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid mode");}
+        var redirect=new RedirectView("/?lang="+lang,true);redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
     }
     @GetMapping("/review")
     public String review(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){

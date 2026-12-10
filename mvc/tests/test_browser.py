@@ -61,6 +61,39 @@ class BrowserAcceptance(unittest.TestCase):
         form.locator('button[type=submit]').click()
         expect(self.page.locator("#extraLesson")).to_be_visible()
 
+    def test_ux_dashboard_start_and_resume(self):
+        self.page.set_viewport_size({"width": 390, "height": 844})
+        for lang in ("ru", "kk", "en"):
+            self.visit("/?lang=" + lang)
+            action = self.page.locator("#continueLearning")
+            expect(action).to_have_attribute("data-kind", "start")
+            expect(action).to_be_visible()
+            expect(self.page.locator("#allTopics .tile").first).not_to_be_visible()
+            expect(self.page.locator("#subjectMath")).to_be_visible()
+            self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        self.page.locator("#learningSettings summary").click()
+        self.page.locator("#learningSettings select").select_option("senior")
+        self.page.locator("#learningSettings button").click()
+        expect(self.page.locator("#subjectMath")).to_have_attribute("href", re.compile("/learn/dm/1"))
+        self.page.locator("#learningSettings summary").click()
+        self.page.locator("#learningSettings select").select_option("junior")
+        self.page.locator("#learningSettings button").click()
+        expect(self.page.locator("#subjectMath")).to_have_attribute("href", re.compile("/learn/fm/1"))
+        self.page.locator("#continueLearning").click()
+        form = self.page.locator("#mainAnswerForm")
+        options = form.locator("input[type=radio]")
+        if options.count():
+            options.first.check()
+        else:
+            form.locator("input[name=answer]").fill("0")
+        form.locator("button[type=submit]").click()
+        expect(self.page.locator("#result")).to_be_visible()
+        self.visit("/?lang=en")
+        expect(self.page.locator("#continueLearning")).to_have_attribute("data-kind", "finish")
+        self.page.locator("#continueLearning").click()
+        expect(self.page.locator("#transferForm")).to_be_visible()
+        self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+
     def test_ux_answer_first_and_optional_help(self):
         for lang in ("ru", "kk", "en"):
             for width in (390, 1280):
