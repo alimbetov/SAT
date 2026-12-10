@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded.",
+  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.2A: 40 Advanced Math diagnostic items localized (stems, options, explanations); original EN keys retained. Independent language review pending.",
   "questions": [
     {
       "id": "D1-ADV-01-Q1",
@@ -20,9 +20,39 @@
       "key": "B",
       "answer_en": "3x + 12",
       "explanation": {
-        "en": "Distribute 3 to both terms: 3x + 3·4 = 3x+12."
+        "en": "Distribute 3 to both terms: 3x + 3·4 = 3x+12.",
+        "ru": "Распределяем множитель 3 на оба слагаемых: 3x+3·4=3x+12.",
+        "kk": "3 көбейткішін екі қосылғышқа да таратамыз: 3x+3·4=3x+12."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Which expression is equivalent to 3(x + 4)?",
+        "ru": "Какое выражение равно 3(x + 4)?",
+        "kk": "Қай өрнек 3(x + 4) өрнегіне тең?"
+      },
+      "options_localized": [
+        {
+          "en": "3x + 4",
+          "ru": "3x + 4",
+          "kk": "3x + 4"
+        },
+        {
+          "en": "3x + 12",
+          "ru": "3x + 12",
+          "kk": "3x + 12"
+        },
+        {
+          "en": "x + 12",
+          "ru": "x + 12",
+          "kk": "x + 12"
+        },
+        {
+          "en": "12x",
+          "ru": "12x",
+          "kk": "12x"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-01-Q2",
@@ -41,9 +71,39 @@
       "key": "B",
       "answer_en": "x² + 5x + 6",
       "explanation": {
-        "en": "Multiply all terms: x²+3x+2x+6 = x²+5x+6."
+        "en": "Multiply all terms: x²+3x+2x+6 = x²+5x+6.",
+        "ru": "Умножаем каждое слагаемое первой скобки на каждое слагаемое второй: x²+3x+2x+6=x²+5x+6.",
+        "kk": "Бірінші жақшадағы әр мүшені екінші жақшадағы әр мүшеге көбейтеміз: x²+3x+2x+6=x²+5x+6."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Expand (x + 2)(x + 3).",
+        "ru": "Раскройте скобки (x + 2)(x + 3).",
+        "kk": "(x + 2)(x + 3) жақшаларын ашыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "x² + 6",
+          "ru": "x² + 6",
+          "kk": "x² + 6"
+        },
+        {
+          "en": "x² + 5x + 6",
+          "ru": "x² + 5x + 6",
+          "kk": "x² + 5x + 6"
+        },
+        {
+          "en": "x² + 6x + 5",
+          "ru": "x² + 6x + 5",
+          "kk": "x² + 6x + 5"
+        },
+        {
+          "en": "2x + 5",
+          "ru": "2x + 5",
+          "kk": "2x + 5"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-01-Q3",
@@ -62,9 +122,39 @@
       "key": "A",
       "answer_en": "6x − 5",
       "explanation": {
-        "en": "Combine only like x terms: 2x+4x=6x; constant remains −5."
+        "en": "Combine only like x terms: 2x+4x=6x; constant remains −5.",
+        "ru": "Складываем коэффициенты подобных членов: (2+4)x=6x. Постоянный член −5 не объединяется с x.",
+        "kk": "Ұқсас мүшелердің коэффициенттерін қосамыз: (2+4)x=6x. −5 тұрақты мүшесі x-пен біріктірілмейді."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Simplify 2x + 4x − 5.",
+        "ru": "Упростите 2x + 4x − 5.",
+        "kk": "2x + 4x − 5 өрнегін ықшамдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "6x − 5",
+          "ru": "6x − 5",
+          "kk": "6x − 5"
+        },
+        {
+          "en": "6x + 5",
+          "ru": "6x + 5",
+          "kk": "6x + 5"
+        },
+        {
+          "en": "8x − 5",
+          "ru": "8x − 5",
+          "kk": "8x − 5"
+        },
+        {
+          "en": "6x",
+          "ru": "6x",
+          "kk": "6x"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-01-Q4",
@@ -83,9 +173,39 @@
       "key": "C",
       "answer_en": "−x + 3",
       "explanation": {
-        "en": "Negative sign distributes to both terms: −2x+3+x=−x+3."
+        "en": "Negative sign distributes to both terms: −2x+3+x=−x+3.",
+        "ru": "Минус перед скобками меняет знак каждого члена: −2x+3+x=−x+3.",
+        "kk": "Жақша алдындағы минус әр мүшенің таңбасын өзгертеді: −2x+3+x=−x+3."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Simplify −(2x − 3) + x.",
+        "ru": "Упростите −(2x − 3) + x.",
+        "kk": "−(2x − 3) + x өрнегін ықшамдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "3x − 3",
+          "ru": "3x − 3",
+          "kk": "3x − 3"
+        },
+        {
+          "en": "−3x + 3",
+          "ru": "−3x + 3",
+          "kk": "−3x + 3"
+        },
+        {
+          "en": "−x + 3",
+          "ru": "−x + 3",
+          "kk": "−x + 3"
+        },
+        {
+          "en": "−x − 3",
+          "ru": "−x − 3",
+          "kk": "−x − 3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-01-Q5",
@@ -104,9 +224,39 @@
       "key": "B",
       "answer_en": "14 + 2x",
       "explanation": {
-        "en": "Perimeter = 2(length+width)=2(7+x)=14+2x."
+        "en": "Perimeter = 2(length+width)=2(7+x)=14+2x.",
+        "ru": "Периметр — сумма всех четырёх сторон: 7+x+7+x=14+2x. Произведение 7x обозначает площадь.",
+        "kk": "Периметр — төрт қабырғаның қосындысы: 7+x+7+x=14+2x. 7x көбейтіндісі ауданды білдіреді."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A rectangle has length 7 and width x. Which expression represents its perimeter?",
+        "ru": "Длина прямоугольника равна 7, ширина — x. Каково выражение для периметра?",
+        "kk": "Тіктөртбұрыштың ұзындығы 7, ені x. Периметрінің өрнегі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "7x",
+          "ru": "7x",
+          "kk": "7x"
+        },
+        {
+          "en": "14 + 2x",
+          "ru": "14 + 2x",
+          "kk": "14 + 2x"
+        },
+        {
+          "en": "7 + x",
+          "ru": "7 + x",
+          "kk": "7 + x"
+        },
+        {
+          "en": "14x",
+          "ru": "14x",
+          "kk": "14x"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-02-Q1",
@@ -125,9 +275,39 @@
       "key": "C",
       "answer_en": "−3 and 3",
       "explanation": {
-        "en": "Both 3² and (−3)² equal 9. The square-root equation has two solutions."
+        "en": "Both 3² and (−3)² equal 9. The square-root equation has two solutions.",
+        "ru": "И 3², и (−3)² равны 9. Уравнение имеет два решения x=±3, в отличие от выражения √9=3.",
+        "kk": "3² те, (−3)² те 9-ға тең. √9=3 өрнегінен айырмашылығы, теңдеудің екі шешімі бар: x=±3."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What are all real solutions of x² = 9?",
+        "ru": "Найдите все действительные решения x² = 9.",
+        "kk": "x² = 9 теңдеуінің барлық нақты шешімдерін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "3 only",
+          "ru": "Только 3",
+          "kk": "Тек 3"
+        },
+        {
+          "en": "−3 only",
+          "ru": "Только −3",
+          "kk": "Тек −3"
+        },
+        {
+          "en": "−3 and 3",
+          "ru": "−3 и 3",
+          "kk": "−3 және 3"
+        },
+        {
+          "en": "9 only",
+          "ru": "Только 9",
+          "kk": "Тек 9"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-02-Q2",
@@ -146,9 +326,39 @@
       "key": "C",
       "answer_en": "2, 3",
       "explanation": {
-        "en": "Factor (x−2)(x−3)=0; roots are 2 and 3."
+        "en": "Factor (x−2)(x−3)=0; roots are 2 and 3.",
+        "ru": "Ищем числа с суммой 5 и произведением 6: 2 и 3. Тогда (x−2)(x−3)=0, откуда x=2 или x=3.",
+        "kk": "Қосындысы 5, көбейтіндісі 6 болатын 2 және 3 сандарын табамыз. (x−2)(x−3)=0, сондықтан x=2 немесе x=3."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve x² − 5x + 6 = 0.",
+        "ru": "Решите x² − 5x + 6 = 0.",
+        "kk": "x² − 5x + 6 = 0 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "−2, −3",
+          "ru": "−2, −3",
+          "kk": "−2, −3"
+        },
+        {
+          "en": "1, 6",
+          "ru": "1, 6",
+          "kk": "1, 6"
+        },
+        {
+          "en": "2, 3",
+          "ru": "2, 3",
+          "kk": "2, 3"
+        },
+        {
+          "en": "−1, −6",
+          "ru": "−1, −6",
+          "kk": "−1, −6"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-02-Q3",
@@ -167,9 +377,39 @@
       "key": "B",
       "answer_en": "(4,1)",
       "explanation": {
-        "en": "Vertex form y=(x−h)²+k has vertex (h,k)=(4,1)."
+        "en": "Vertex form y=(x−h)²+k has vertex (h,k)=(4,1).",
+        "ru": "В форме y=(x−h)²+k вершина (h,k). Квадрат минимален при x=4; тогда y=1.",
+        "kk": "y=(x−h)²+k түрінде төбесі (h,k). Квадрат x=4 кезінде ең кіші, сонда y=1."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What is the vertex of y = (x − 4)² + 1?",
+        "ru": "Найдите вершину параболы y = (x − 4)² + 1.",
+        "kk": "y = (x − 4)² + 1 параболасының төбесін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(−4,1)",
+          "ru": "(−4,1)",
+          "kk": "(−4,1)"
+        },
+        {
+          "en": "(4,1)",
+          "ru": "(4,1)",
+          "kk": "(4,1)"
+        },
+        {
+          "en": "(1,4)",
+          "ru": "(1,4)",
+          "kk": "(1,4)"
+        },
+        {
+          "en": "(4,−1)",
+          "ru": "(4,−1)",
+          "kk": "(4,−1)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-02-Q4",
@@ -188,9 +428,39 @@
       "key": "A",
       "answer_en": "0",
       "explanation": {
-        "en": "Discriminant b²−4ac=4−20=−16<0: no real roots."
+        "en": "Discriminant b²−4ac=4−20=−16<0: no real roots.",
+        "ru": "D=b²−4ac=4−20=−16. Отрицательный дискриминант означает отсутствие действительных корней.",
+        "kk": "D=b²−4ac=4−20=−16. Теріс дискриминант нақты түбірлердің жоқ екенін білдіреді."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "How many real roots does x² + 2x + 5 = 0 have?",
+        "ru": "Сколько действительных корней у x² + 2x + 5 = 0?",
+        "kk": "x² + 2x + 5 = 0 теңдеуінің неше нақты түбірі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "Infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-02-Q5",
@@ -209,9 +479,39 @@
       "key": "B",
       "answer_en": "2 seconds",
       "explanation": {
-        "en": "For a downward quadratic, peak is at t=−b/(2a)=−20/(−10)=2."
+        "en": "For a downward quadratic, peak is at t=−b/(2a)=−20/(−10)=2.",
+        "ru": "Ветви параболы направлены вниз. Время вершины t=−b/(2a)=−20/(−10)=2 секунды.",
+        "kk": "Параболаның тармақтары төмен бағытталған. Төбеге сәйкес уақыт t=−b/(2a)=−20/(−10)=2 секунд."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A toy's height is h(t) = −5t² + 20t + 1, for t≥0. At what time does it reach maximum height?",
+        "ru": "Высота игрушки h(t)=−5t²+20t+1, t≥0. Когда высота максимальна?",
+        "kk": "Ойыншықтың биіктігі h(t)=−5t²+20t+1, t≥0. Биіктік қай уақытта ең үлкен?"
+      },
+      "options_localized": [
+        {
+          "en": "1 second",
+          "ru": "1 секунда",
+          "kk": "1 секунд"
+        },
+        {
+          "en": "2 seconds",
+          "ru": "2 секунды",
+          "kk": "2 секунд"
+        },
+        {
+          "en": "4 seconds",
+          "ru": "4 секунды",
+          "kk": "4 секунд"
+        },
+        {
+          "en": "5 seconds",
+          "ru": "5 секунд",
+          "kk": "5 секунд"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-03-Q1",
@@ -230,9 +530,39 @@
       "key": "D",
       "answer_en": "4",
       "explanation": {
-        "en": "The highest exponent with nonzero coefficient is 4."
+        "en": "The highest exponent with nonzero coefficient is 4.",
+        "ru": "Степень — наибольший показатель переменной при ненулевом коэффициенте. Здесь 4.",
+        "kk": "Дәреже — коэффициенті нөлден өзге мүшедегі айнымалының ең үлкен көрсеткіші. Мұнда 4."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What is the degree of p(x) = 3x⁴ − 2x + 1?",
+        "ru": "Какова степень многочлена p(x)=3x⁴−2x+1?",
+        "kk": "p(x)=3x⁴−2x+1 көпмүшесінің дәрежесі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-03-Q2",
@@ -251,9 +581,39 @@
       "key": "B",
       "answer_en": "p(2)=0",
       "explanation": {
-        "en": "Factor theorem: x−2 divides p(x) exactly if p(2)=0."
+        "en": "Factor theorem: x−2 divides p(x) exactly if p(2)=0.",
+        "ru": "По теореме о множителе p(x)=(x−2)q(x). При x=2 получаем p(2)=0.",
+        "kk": "Көбейткіш туралы теорема бойынша p(x)=(x−2)q(x). x=2 кезінде p(2)=0."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "If (x − 2) is a factor of p(x), what must be true?",
+        "ru": "Если (x−2) — множитель p(x), что обязательно верно?",
+        "kk": "(x−2) өрнегі p(x) көпмүшесінің көбейткіші болса, қай тұжырым міндетті түрде дұрыс?"
+      },
+      "options_localized": [
+        {
+          "en": "p(0)=2",
+          "ru": "p(0)=2",
+          "kk": "p(0)=2"
+        },
+        {
+          "en": "p(2)=0",
+          "ru": "p(2)=0",
+          "kk": "p(2)=0"
+        },
+        {
+          "en": "p(−2)=0",
+          "ru": "p(−2)=0",
+          "kk": "p(−2)=0"
+        },
+        {
+          "en": "p(2)=2",
+          "ru": "p(2)=2",
+          "kk": "p(2)=2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-03-Q3",
@@ -272,9 +632,39 @@
       "key": "B",
       "answer_en": "0",
       "explanation": {
-        "en": "p(2)=2³−4·2=8−8=0. Evaluate the cubic term and the multiplication before subtracting."
+        "en": "p(2)=2³−4·2=8−8=0. Evaluate the cubic term and the multiplication before subtracting.",
+        "ru": "Подставляем 2 вместо каждого x: 2³−4·2=8−8=0.",
+        "kk": "Әр x орнына 2 қоямыз: 2³−4·2=8−8=0."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Evaluate p(2) for p(x)=x³−4x.",
+        "ru": "Вычислите p(2), если p(x)=x³−4x.",
+        "kk": "p(x)=x³−4x болса, p(2) мәнін есептеңіз."
+      },
+      "options_localized": [
+        {
+          "en": "−8",
+          "ru": "−8",
+          "kk": "−8"
+        },
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-03-Q4",
@@ -293,9 +683,39 @@
       "key": "B",
       "answer_en": "It approaches negative infinity",
       "explanation": {
-        "en": "Leading term −2x³ dominates for large positive x, so p(x) becomes very negative."
+        "en": "Leading term −2x³ dominates for large positive x, so p(x) becomes very negative.",
+        "ru": "При больших положительных x старший член −2x³ преобладает над x. Поэтому p(x) стремится к −∞.",
+        "kk": "Үлкен оң x мәндерінде −2x³ бас мүшесі x-тен басым. Сондықтан p(x) −∞-ке ұмтылады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "For p(x)=−2x³+x, what happens to p(x) as x approaches positive infinity?",
+        "ru": "Как ведёт себя p(x)=−2x³+x при x, стремящемся к +∞?",
+        "kk": "x +∞-ке ұмтылғанда p(x)=−2x³+x қалай өзгереді?"
+      },
+      "options_localized": [
+        {
+          "en": "It approaches positive infinity",
+          "ru": "Стремится к +∞",
+          "kk": "+∞-ке ұмтылады"
+        },
+        {
+          "en": "It approaches negative infinity",
+          "ru": "Стремится к −∞",
+          "kk": "−∞-ке ұмтылады"
+        },
+        {
+          "en": "It approaches 0",
+          "ru": "Стремится к 0",
+          "kk": "0-ге ұмтылады"
+        },
+        {
+          "en": "It stays equal to −2",
+          "ru": "Остаётся равным −2",
+          "kk": "−2-ге тең болып қалады"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-03-Q5",
@@ -314,9 +734,39 @@
       "key": "C",
       "answer_en": "64",
       "explanation": {
-        "en": "Substitute x=4: R(4)=4(20−4)=4·16=64."
+        "en": "Substitute x=4: R(4)=4(20−4)=4·16=64.",
+        "ru": "Подставляем x=4: 4(20−4)=4·16=64.",
+        "kk": "x=4 қоямыз: 4(20−4)=4·16=64."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Revenue from x items is R(x)=x(20−x). What is R(4)?",
+        "ru": "Выручка от x товаров R(x)=x(20−x). Найдите R(4).",
+        "kk": "x тауардан түсетін түсім R(x)=x(20−x). R(4) мәнін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "16",
+          "ru": "16",
+          "kk": "16"
+        },
+        {
+          "en": "40",
+          "ru": "40",
+          "kk": "40"
+        },
+        {
+          "en": "64",
+          "ru": "64",
+          "kk": "64"
+        },
+        {
+          "en": "80",
+          "ru": "80",
+          "kk": "80"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-04-Q1",
@@ -335,9 +785,39 @@
       "key": "C",
       "answer_en": "12",
       "explanation": {
-        "en": "f(2)=3·2²=12. The exponent applies to base 2, while the coefficient 3 multiplies the result."
+        "en": "f(2)=3·2²=12. The exponent applies to base 2, while the coefficient 3 multiplies the result.",
+        "ru": "Сначала степень 2²=4, затем умножение на 3: f(2)=12. Коэффициент 3 не входит в основание степени.",
+        "kk": "Алдымен 2²=4 дәрежесін есептейміз, кейін 3-ке көбейтеміз: f(2)=12. 3 коэффициенті дәреже негізіне кірмейді."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "For f(x)=3·2ˣ, what is f(2)?",
+        "ru": "Для f(x)=3·2ˣ найдите f(2).",
+        "kk": "f(x)=3·2ˣ үшін f(2) мәнін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "6",
+          "ru": "6",
+          "kk": "6"
+        },
+        {
+          "en": "9",
+          "ru": "9",
+          "kk": "9"
+        },
+        {
+          "en": "12",
+          "ru": "12",
+          "kk": "12"
+        },
+        {
+          "en": "24",
+          "ru": "24",
+          "kk": "24"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-04-Q2",
@@ -356,9 +836,39 @@
       "key": "C",
       "answer_en": "100(1.05)ᵗ",
       "explanation": {
-        "en": "Each year multiplies the current amount by 1.05, hence repeated compound growth."
+        "en": "Each year multiplies the current amount by 1.05, hence repeated compound growth.",
+        "ru": "Каждый год текущая сумма умножается на 1+0,05=1,05. Через t лет получаем 100(1,05)ᵗ.",
+        "kk": "Жыл сайын ағымдағы сома 1+0,05=1,05 санына көбейтіледі. t жылдан кейін 100(1,05)ᵗ болады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A $100 investment grows by 5% each year. Which model gives its value after t years?",
+        "ru": "Вклад 100 долларов растёт на 5% ежегодно. Какая модель задаёт стоимость через t лет?",
+        "kk": "100 доллар салым жыл сайын 5%-ға өседі. t жылдан кейінгі құнын қай модель береді?"
+      },
+      "options_localized": [
+        {
+          "en": "100 + 5t",
+          "ru": "100 + 5t",
+          "kk": "100 + 5t"
+        },
+        {
+          "en": "100(0.95)ᵗ",
+          "ru": "100(0.95)ᵗ",
+          "kk": "100(0.95)ᵗ"
+        },
+        {
+          "en": "100(1.05)ᵗ",
+          "ru": "100(1.05)ᵗ",
+          "kk": "100(1.05)ᵗ"
+        },
+        {
+          "en": "5(100)ᵗ",
+          "ru": "5(100)ᵗ",
+          "kk": "5(100)ᵗ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-04-Q3",
@@ -377,9 +887,39 @@
       "key": "C",
       "answer_en": "4",
       "explanation": {
-        "en": "16=2⁴, so x=4. With the same positive base, equal powers require equal exponents."
+        "en": "16=2⁴, so x=4. With the same positive base, equal powers require equal exponents.",
+        "ru": "16=2⁴. При одинаковом основании 2 равенство степеней означает x=4.",
+        "kk": "16=2⁴. Негіздері 2 болатын дәрежелер тең болса, x=4."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve 2ˣ = 16.",
+        "ru": "Решите 2ˣ=16.",
+        "kk": "2ˣ=16 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-04-Q4",
@@ -398,9 +938,39 @@
       "key": "B",
       "answer_en": "10",
       "explanation": {
-        "en": "After three halvings: 80·(1/2)³=80/8=10."
+        "en": "After three halvings: 80·(1/2)³=80/8=10.",
+        "ru": "Последовательность 80→40→20→10. Три деления на 2 дают 80/2³=10.",
+        "kk": "80→40→20→10 тізбегі. 2-ге үш рет бөлу нәтижесі 80/2³=10."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A quantity starts at 80 and halves every hour. How much remains after 3 hours?",
+        "ru": "Количество сначала равно 80 и уменьшается вдвое каждый час. Сколько останется через 3 часа?",
+        "kk": "Бастапқы мөлшер 80, әр сағат сайын екі есе азаяды. 3 сағаттан кейін қанша қалады?"
+      },
+      "options_localized": [
+        {
+          "en": "5",
+          "ru": "5",
+          "kk": "5"
+        },
+        {
+          "en": "10",
+          "ru": "10",
+          "kk": "10"
+        },
+        {
+          "en": "20",
+          "ru": "20",
+          "kk": "20"
+        },
+        {
+          "en": "40",
+          "ru": "40",
+          "kk": "40"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-04-Q5",
@@ -419,9 +989,39 @@
       "key": "D",
       "answer_en": "56",
       "explanation": {
-        "en": "Three doublings give 7·2³=56."
+        "en": "Three doublings give 7·2³=56.",
+        "ru": "7→14→28→56. Три удвоения означают 7·2³=56.",
+        "kk": "7→14→28→56. Үш рет екі еселеу 7·2³=56 береді."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A bacteria culture starts with 7 cells and doubles each day. How many cells are there after 3 days?",
+        "ru": "Культура содержит 7 клеток и удваивается ежедневно. Сколько клеток через 3 дня?",
+        "kk": "Дақылда бастапқыда 7 жасуша бар, саны күн сайын екі еселенеді. 3 күннен кейін қанша жасуша болады?"
+      },
+      "options_localized": [
+        {
+          "en": "21",
+          "ru": "21",
+          "kk": "21"
+        },
+        {
+          "en": "28",
+          "ru": "28",
+          "kk": "28"
+        },
+        {
+          "en": "42",
+          "ru": "42",
+          "kk": "42"
+        },
+        {
+          "en": "56",
+          "ru": "56",
+          "kk": "56"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-05-Q1",
@@ -440,9 +1040,39 @@
       "key": "D",
       "answer_en": "2",
       "explanation": {
-        "en": "The denominator is zero at x=2, so that value is excluded."
+        "en": "The denominator is zero at x=2, so that value is excluded.",
+        "ru": "Знаменатель не может равняться нулю. x−2=0 при x=2, это значение исключается.",
+        "kk": "Бөлім нөлге тең болмауы керек. x−2=0 теңдігі x=2 кезінде орындалады, бұл мән алынып тасталады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "For which real x is x/(x−2) undefined?",
+        "ru": "При каком действительном x выражение x/(x−2) не определено?",
+        "kk": "Қандай нақты x кезінде x/(x−2) өрнегі анықталмаған?"
+      },
+      "options_localized": [
+        {
+          "en": "−2",
+          "ru": "−2",
+          "kk": "−2"
+        },
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-05-Q2",
@@ -461,9 +1091,39 @@
       "key": "B",
       "answer_en": "x+3",
       "explanation": {
-        "en": "Factor x²−9=(x−3)(x+3), cancel x−3 only where x≠3."
+        "en": "Factor x²−9=(x−3)(x+3), cancel x−3 only where x≠3.",
+        "ru": "Разность квадратов: x²−9=(x−3)(x+3). Сокращаем ненулевой множитель x−3, получаем x+3; ограничение x≠3 сохраняется.",
+        "kk": "Квадраттар айырмасы: x²−9=(x−3)(x+3). Нөлден өзге x−3 көбейткішін қысқартамыз: x+3; x≠3 шарты сақталады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "For x≠3, simplify (x²−9)/(x−3).",
+        "ru": "При x≠3 упростите (x²−9)/(x−3).",
+        "kk": "x≠3 кезінде (x²−9)/(x−3) өрнегін ықшамдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "x−3",
+          "ru": "x−3",
+          "kk": "x−3"
+        },
+        {
+          "en": "x+3",
+          "ru": "x+3",
+          "kk": "x+3"
+        },
+        {
+          "en": "x²+3",
+          "ru": "x²+3",
+          "kk": "x²+3"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-05-Q3",
@@ -482,9 +1142,39 @@
       "key": "C",
       "answer_en": "4",
       "explanation": {
-        "en": "Cross-multiply or take reciprocals (with x≠0): x=4."
+        "en": "Cross-multiply or take reciprocals (with x≠0): x=4.",
+        "ru": "При x≠0 умножаем обе части на 4x: 4=x. Значение 4 допустимо.",
+        "kk": "x≠0 кезінде екі жақты 4x-ке көбейтеміз: 4=x. 4 мәні жарамды."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve 1/x = 1/4.",
+        "ru": "Решите 1/x=1/4.",
+        "kk": "1/x=1/4 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "−4",
+          "ru": "−4",
+          "kk": "−4"
+        },
+        {
+          "en": "1/4",
+          "ru": "1/4",
+          "kk": "1/4"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-05-Q4",
@@ -503,9 +1193,39 @@
       "key": "C",
       "answer_en": "3",
       "explanation": {
-        "en": "Multiply by x−1 (x≠1): x+1=2x−2 ⇒ x=3; x=3 is allowed."
+        "en": "Multiply by x−1 (x≠1): x+1=2x−2 ⇒ x=3; x=3 is allowed.",
+        "ru": "При x≠1 умножаем на x−1: x+1=2x−2, откуда x=3. Проверка: 4/2=2.",
+        "kk": "x≠1 кезінде x−1-ге көбейтеміз: x+1=2x−2, сондықтан x=3. Тексеру: 4/2=2."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve (x+1)/(x−1)=2.",
+        "ru": "Решите (x+1)/(x−1)=2.",
+        "kk": "(x+1)/(x−1)=2 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "−3",
+          "ru": "−3",
+          "kk": "−3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-05-Q5",
@@ -524,9 +1244,39 @@
       "key": "C",
       "answer_en": "t/2 hours",
       "explanation": {
-        "en": "Each machine's rate is 1/t tasks per hour. Combined rate is 2/t, so time is t/2."
+        "en": "Each machine's rate is 1/t tasks per hour. Combined rate is 2/t, so time is t/2.",
+        "ru": "Производительность одной машины 1/t работы в час, двух — 2/t. Время выполнения одной работы равно 1/(2/t)=t/2.",
+        "kk": "Бір машинаның өнімділігі сағатына 1/t жұмыс, екеуінікі 2/t. Бір жұмысты орындау уақыты 1/(2/t)=t/2."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "One machine completes a task in t hours. If two identical machines work at the same constant rate simultaneously, how long do they take together?",
+        "ru": "Одна машина выполняет работу за t часов. За сколько часов две одинаковые машины выполнят её одновременно с постоянной скоростью?",
+        "kk": "Бір машина жұмысты t сағатта орындайды. Бірдей екі машина тұрақты жылдамдықпен қатар жұмыс істесе, неше сағат қажет?"
+      },
+      "options_localized": [
+        {
+          "en": "2t hours",
+          "ru": "2t часов",
+          "kk": "2t сағат"
+        },
+        {
+          "en": "t hours",
+          "ru": "t часов",
+          "kk": "t сағат"
+        },
+        {
+          "en": "t/2 hours",
+          "ru": "t/2 часов",
+          "kk": "t/2 сағат"
+        },
+        {
+          "en": "t² hours",
+          "ru": "t² часов",
+          "kk": "t² сағат"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-06-Q1",
@@ -545,9 +1295,39 @@
       "key": "B",
       "answer_en": "7",
       "explanation": {
-        "en": "The symbol √49 denotes the nonnegative (principal) square root: 7."
+        "en": "The symbol √49 denotes the nonnegative (principal) square root: 7.",
+        "ru": "Символ √ обозначает неотрицательный корень. √49=7, хотя уравнение x²=49 имеет два решения.",
+        "kk": "√ таңбасы теріс емес түбірді білдіреді. √49=7, ал x²=49 теңдеуінің екі шешімі бар."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What is the principal square root of 49?",
+        "ru": "Найдите арифметический квадратный корень из 49.",
+        "kk": "49 санының арифметикалық квадрат түбірін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "−7",
+          "ru": "−7",
+          "kk": "−7"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        },
+        {
+          "en": "±7",
+          "ru": "±7",
+          "kk": "±7"
+        },
+        {
+          "en": "14",
+          "ru": "14",
+          "kk": "14"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-06-Q2",
@@ -566,9 +1346,39 @@
       "key": "C",
       "answer_en": "15",
       "explanation": {
-        "en": "Square both sides: x+1=16, so x=15; substitution gives √16=4."
+        "en": "Square both sides: x+1=16, so x=15; substitution gives √16=4.",
+        "ru": "Возводим обе части в квадрат: x+1=16, x=15. Проверка: √16=4.",
+        "kk": "Екі жақты квадраттаймыз: x+1=16, x=15. Тексеру: √16=4."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve √(x+1) = 4.",
+        "ru": "Решите √(x+1)=4.",
+        "kk": "√(x+1)=4 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        },
+        {
+          "en": "15",
+          "ru": "15",
+          "kk": "15"
+        },
+        {
+          "en": "17",
+          "ru": "17",
+          "kk": "17"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-06-Q3",
@@ -587,9 +1397,39 @@
       "key": "B",
       "answer_en": "8",
       "explanation": {
-        "en": "Square: 3x+1=25 ⇒ 3x=24 ⇒ x=8; the radicand is 25."
+        "en": "Square: 3x+1=25 ⇒ 3x=24 ⇒ x=8; the radicand is 25.",
+        "ru": "3x+1=25, 3x=24, x=8. Подстановка: √(3·8+1)=5.",
+        "kk": "3x+1=25, 3x=24, x=8. Орнына қою: √(3·8+1)=5."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve √(3x+1)=5.",
+        "ru": "Решите √(3x+1)=5.",
+        "kk": "√(3x+1)=5 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "6",
+          "ru": "6",
+          "kk": "6"
+        },
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        },
+        {
+          "en": "9",
+          "ru": "9",
+          "kk": "9"
+        },
+        {
+          "en": "12",
+          "ru": "12",
+          "kk": "12"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-06-Q4",
@@ -608,9 +1448,39 @@
       "key": "C",
       "answer_en": "|x|",
       "explanation": {
-        "en": "Principal square root is nonnegative; √(x²)=|x|, not always x when x<0."
+        "en": "Principal square root is nonnegative; √(x²)=|x|, not always x when x<0.",
+        "ru": "Квадратный корень неотрицателен. При x≥0 он равен x, при x<0 равен −x, то есть √(x²)=|x|.",
+        "kk": "Квадрат түбір теріс емес. x≥0 кезінде x-ке, x<0 кезінде −x-ке тең, яғни √(x²)=|x|."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Which expression equals √(x²) for every real x?",
+        "ru": "Какое выражение равно √(x²) при любом действительном x?",
+        "kk": "Кез келген нақты x үшін √(x²) қай өрнекке тең?"
+      },
+      "options_localized": [
+        {
+          "en": "x",
+          "ru": "x",
+          "kk": "x"
+        },
+        {
+          "en": "−x",
+          "ru": "−x",
+          "kk": "−x"
+        },
+        {
+          "en": "|x|",
+          "ru": "|x|",
+          "kk": "|x|"
+        },
+        {
+          "en": "x²",
+          "ru": "x²",
+          "kk": "x²"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-06-Q5",
@@ -629,9 +1499,39 @@
       "key": "A",
       "answer_en": "6√2",
       "explanation": {
-        "en": "Side length s satisfies s²=72; s=√72=√(36·2)=6√2."
+        "en": "Side length s satisfies s²=72; s=√72=√(36·2)=6√2.",
+        "ru": "s²=72, поэтому s=√72=√(36·2)=6√2. Длина положительна.",
+        "kk": "s²=72, сондықтан s=√72=√(36·2)=6√2. Ұзындық оң болады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A square has area 72 square units. What is its exact positive side length?",
+        "ru": "Площадь квадрата 72 квадратные единицы. Найдите точную положительную длину стороны.",
+        "kk": "Шаршының ауданы 72 шаршы бірлік. Қабырғасының дәл оң ұзындығын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "6√2",
+          "ru": "6√2",
+          "kk": "6√2"
+        },
+        {
+          "en": "12√2",
+          "ru": "12√2",
+          "kk": "12√2"
+        },
+        {
+          "en": "36",
+          "ru": "36",
+          "kk": "36"
+        },
+        {
+          "en": "72",
+          "ru": "72",
+          "kk": "72"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-07-Q1",
@@ -650,9 +1550,39 @@
       "key": "C",
       "answer_en": "7",
       "explanation": {
-        "en": "Absolute value is distance from zero, so |−7|=7."
+        "en": "Absolute value is distance from zero, so |−7|=7.",
+        "ru": "Модуль — расстояние до нуля, оно неотрицательно. |−7|=7.",
+        "kk": "Модуль — нөлге дейінгі қашықтық, ол теріс емес. |−7|=7."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What is |−7|?",
+        "ru": "Найдите |−7|.",
+        "kk": "|−7| мәнін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "−7",
+          "ru": "−7",
+          "kk": "−7"
+        },
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        },
+        {
+          "en": "14",
+          "ru": "14",
+          "kk": "14"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-07-Q2",
@@ -671,9 +1601,39 @@
       "key": "C",
       "answer_en": "−5 and 5",
       "explanation": {
-        "en": "Distance 5 from zero corresponds to x=−5 and x=5."
+        "en": "Distance 5 from zero corresponds to x=−5 and x=5.",
+        "ru": "На расстоянии 5 от нуля лежат две точки: −5 и 5.",
+        "kk": "Нөлден 5 бірлік қашықтықта екі нүкте бар: −5 және 5."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What are all real solutions of |x|=5?",
+        "ru": "Найдите все действительные решения |x|=5.",
+        "kk": "|x|=5 теңдеуінің барлық нақты шешімдерін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "5 only",
+          "ru": "Только 5",
+          "kk": "Тек 5"
+        },
+        {
+          "en": "−5 only",
+          "ru": "Только −5",
+          "kk": "Тек −5"
+        },
+        {
+          "en": "−5 and 5",
+          "ru": "−5 и 5",
+          "kk": "−5 және 5"
+        },
+        {
+          "en": "0 and 5",
+          "ru": "0 и 5",
+          "kk": "0 және 5"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-07-Q3",
@@ -692,9 +1652,39 @@
       "key": "A",
       "answer_en": "−1 and 5",
       "explanation": {
-        "en": "Either x−2=3 giving x=5 or x−2=−3 giving x=−1."
+        "en": "Either x−2=3 giving x=5 or x−2=−3 giving x=−1.",
+        "ru": "Два случая: x−2=3 или x−2=−3. Получаем x=5 и x=−1.",
+        "kk": "Екі жағдай: x−2=3 немесе x−2=−3. x=5 және x=−1 шығады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve |x−2|=3.",
+        "ru": "Решите |x−2|=3.",
+        "kk": "|x−2|=3 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "−1 and 5",
+          "ru": "−1 и 5",
+          "kk": "−1 және 5"
+        },
+        {
+          "en": "1 and 5",
+          "ru": "1 и 5",
+          "kk": "1 және 5"
+        },
+        {
+          "en": "−3 and 3",
+          "ru": "−3 и 3",
+          "kk": "−3 және 3"
+        },
+        {
+          "en": "2 and 3",
+          "ru": "2 и 3",
+          "kk": "2 және 3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-07-Q4",
@@ -713,9 +1703,39 @@
       "key": "A",
       "answer_en": "0",
       "explanation": {
-        "en": "An absolute value is always ≥0, so cannot equal −2."
+        "en": "An absolute value is always ≥0, so cannot equal −2.",
+        "ru": "Модуль всегда неотрицателен, поэтому не может равняться −2. Решений нет.",
+        "kk": "Модуль әрқашан теріс емес, сондықтан −2-ге тең бола алмайды. Шешімі жоқ."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "How many real solutions does |x+1|=−2 have?",
+        "ru": "Сколько действительных решений у |x+1|=−2?",
+        "kk": "|x+1|=−2 теңдеуінің неше нақты шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "Infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-07-Q5",
@@ -734,9 +1754,39 @@
       "key": "B",
       "answer_en": "−3 and 11",
       "explanation": {
-        "en": "Distance equation |x−4|=7 gives x=4±7, hence −3 and 11."
+        "en": "Distance equation |x−4|=7 gives x=4±7, hence −3 and 11.",
+        "ru": "|x−4|=7 означает x=4±7. Получаем −3 и 11.",
+        "kk": "|x−4|=7 теңдігі x=4±7 дегенді білдіреді. −3 және 11 шығады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "On a number line, which points are 7 units away from 4?",
+        "ru": "Какие точки числовой прямой удалены от 4 на 7 единиц?",
+        "kk": "Сан түзуінде 4-тен 7 бірлік қашықтықта қандай нүктелер орналасқан?"
+      },
+      "options_localized": [
+        {
+          "en": "−7 and 7",
+          "ru": "−7 и 7",
+          "kk": "−7 және 7"
+        },
+        {
+          "en": "−3 and 11",
+          "ru": "−3 и 11",
+          "kk": "−3 және 11"
+        },
+        {
+          "en": "3 and 11",
+          "ru": "3 и 11",
+          "kk": "3 және 11"
+        },
+        {
+          "en": "−11 and 3",
+          "ru": "−11 и 3",
+          "kk": "−11 және 3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-08-Q1",
@@ -755,9 +1805,39 @@
       "key": "B",
       "answer_en": "Parabola",
       "explanation": {
-        "en": "A quadratic function has a parabolic graph; it is not linear."
+        "en": "A quadratic function has a parabolic graph; it is not linear.",
+        "ru": "График квадратичной функции — парабола. В отличие от прямой, её наклон меняется.",
+        "kk": "Квадраттық функцияның графигі — парабола. Түзуден айырмашылығы, оның көлбеулігі өзгереді."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What kind of graph does y=x² have?",
+        "ru": "Как называется график y=x²?",
+        "kk": "y=x² функциясының графигі қалай аталады?"
+      },
+      "options_localized": [
+        {
+          "en": "Straight line",
+          "ru": "Прямая",
+          "kk": "Түзу"
+        },
+        {
+          "en": "Parabola",
+          "ru": "Парабола",
+          "kk": "Парабола"
+        },
+        {
+          "en": "Circle",
+          "ru": "Окружность",
+          "kk": "Шеңбер"
+        },
+        {
+          "en": "Horizontal line",
+          "ru": "Горизонтальная прямая",
+          "kk": "Көлденең түзу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-08-Q2",
@@ -776,9 +1856,39 @@
       "key": "D",
       "answer_en": "7",
       "explanation": {
-        "en": "Square −2 first: (−2)²=4; add 3 to get 7."
+        "en": "Square −2 first: (−2)²=4; add 3 to get 7.",
+        "ru": "Подставляем отрицательное число в скобках: (−2)²+3=4+3=7.",
+        "kk": "Теріс санды жақшамен қоямыз: (−2)²+3=4+3=7."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "For f(x)=x²+3, find f(−2).",
+        "ru": "Для f(x)=x²+3 найдите f(−2).",
+        "kk": "f(x)=x²+3 үшін f(−2) мәнін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "−1",
+          "ru": "−1",
+          "kk": "−1"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "5",
+          "ru": "5",
+          "kk": "5"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-08-Q3",
@@ -797,9 +1907,39 @@
       "key": "C",
       "answer_en": "y=x³",
       "explanation": {
-        "en": "The cubic x³ does not have constant slope; the others are linear (including the constant function)."
+        "en": "The cubic x³ does not have constant slope; the others are linear (including the constant function).",
+        "ru": "У y=x³ наклон не постоянен. Остальные имеют вид y=mx+b, включая постоянную функцию при m=0.",
+        "kk": "y=x³ функциясының көлбеулігі тұрақты емес. Қалғандары y=mx+b түрінде, оның ішінде m=0 тұрақты функциясы бар."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Which function is nonlinear?",
+        "ru": "Какая функция нелинейна?",
+        "kk": "Қай функция сызықтық емес?"
+      },
+      "options_localized": [
+        {
+          "en": "y=4x−2",
+          "ru": "y=4x−2",
+          "kk": "y=4x−2"
+        },
+        {
+          "en": "y=5",
+          "ru": "y=5",
+          "kk": "y=5"
+        },
+        {
+          "en": "y=x³",
+          "ru": "y=x³",
+          "kk": "y=x³"
+        },
+        {
+          "en": "y=−x",
+          "ru": "y=−x",
+          "kk": "y=−x"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-08-Q4",
@@ -818,9 +1958,39 @@
       "key": "B",
       "answer_en": "−2 and 2",
       "explanation": {
-        "en": "Set y=0: x²=4, so x=±2. The corresponding intercepts are (−2,0) and (2,0)."
+        "en": "Set y=0: x²=4, so x=±2. The corresponding intercepts are (−2,0) and (2,0).",
+        "ru": "На оси x значение y=0. x²=4, x=±2. Точки пересечения (−2,0) и (2,0).",
+        "kk": "x осінде y=0. x²=4, x=±2. Қиылысу нүктелері (−2,0) және (2,0)."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What are the x-intercepts of y=x²−4?",
+        "ru": "Найдите абсциссы пересечений графика y=x²−4 с осью x.",
+        "kk": "y=x²−4 графигінің x осімен қиылысу нүктелерінің абсциссаларын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "−4 and 4",
+          "ru": "−4 и 4",
+          "kk": "−4 және 4"
+        },
+        {
+          "en": "−2 and 2",
+          "ru": "−2 и 2",
+          "kk": "−2 және 2"
+        },
+        {
+          "en": "0 and 4",
+          "ru": "0 и 4",
+          "kk": "0 және 4"
+        },
+        {
+          "en": "2 only",
+          "ru": "Только 2",
+          "kk": "Тек 2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-08-Q5",
@@ -839,9 +2009,39 @@
       "key": "D",
       "answer_en": "16 cm²",
       "explanation": {
-        "en": "Side is 3+1=4 cm; area is (x+1)²=16 cm²."
+        "en": "Side is 3+1=4 cm; area is (x+1)²=16 cm².",
+        "ru": "Сторона 3+1=4 см. Площадь равна квадрату стороны: 4²=16 см².",
+        "kk": "Қабырға 3+1=4 см. Аудан қабырғаның квадратына тең: 4²=16 см²."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A square's side is (x+1) cm. When x=3, what is its area?",
+        "ru": "Сторона квадрата (x+1) см. Чему равна площадь при x=3?",
+        "kk": "Шаршының қабырғасы (x+1) см. x=3 кезінде ауданы қанша?"
+      },
+      "options_localized": [
+        {
+          "en": "4 cm²",
+          "ru": "4 см²",
+          "kk": "4 см²"
+        },
+        {
+          "en": "8 cm²",
+          "ru": "8 см²",
+          "kk": "8 см²"
+        },
+        {
+          "en": "12 cm²",
+          "ru": "12 см²",
+          "kk": "12 см²"
+        },
+        {
+          "en": "16 cm²",
+          "ru": "16 см²",
+          "kk": "16 см²"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-09-Q1",
