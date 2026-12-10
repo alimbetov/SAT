@@ -20,6 +20,10 @@ The earlier R1–R8 sections below are historical snapshots, not current invento
 
 Rollback reference: b404a6fe4905afd3de0cfe560fd395a992794ca9 (51/51 browser tests on that commit). Updated hero selection cards show actual local XP/level and attempted-question progress; no external images, new profile IDs or storage keys. The student dashboard adds direct continue, review and statistics navigation, plus five non-overlapping bank groups: mathematics 784, SAT Math/R&W 180, English foundation/diagnostic 212, CS 100, mixed diagnostic 25. These are navigation groups, not new subject inventory or grade-level qualification. The existing bank selector, learning routes, lesson player, scoring, H1–H3, review logic and local progress remain available. New dashboard controls localized KK/RU/EN; login remains Russian as before. Responsive CSS supports the existing light/dark system theme. New browser cases cover group conservation, navigation, actual profile XP, storage continuity and narrow mobile width. Candidate pending exact-SHA CI and real learner usability review.
 
+## FAMILY-UX-R2 — knowledge map candidate
+
+The optional Knowledge map loads and validates the current 14 canonical banks only when opened, checks count and global ID uniqueness, and retains metadata (bank, question ID, raw skill, position) in page memory. The bank selector and skill search show per-bank skill groups, first-attempt coverage and independent first-answer evidence separately from assisted and unknown history. Practice opens an unseen question first, then a known error, otherwise the first item of the group. Map actions do not award points or create attempts. No canonical skill merging or semantic mastery qualification is claimed. A failed bank fetch blocks the complete map, not ordinary practice, and can be retried. Existing bank files, profile IDs, storage key and scoring are unchanged. New controls are localized KK/RU/EN; original raw skill names remain as source metadata. Two new browser scenarios cover conservation, navigation, isolation, mobile layout and failed-load recovery. Pending exact-SHA CI.
+
 ## Historical R1 documentation
 
 ## Local launch
