@@ -3,12 +3,20 @@ on:
   push:
     paths:
       - 'simulator/**'
+      - 'mvc/tests/validate_design_parity.py'
+      - 'mvc/src/main/resources/static/academy.css'
+      - 'mvc/src/main/resources/static/memory-studio.js'
+      - 'mvc/src/main/resources/static/lesson-player.js'
       - 'scripts/validate_canonical_bank.py'
       - 'practice/question_bank/*.json'
       - '.github/workflows/sat-simulator.yml'
   pull_request:
     paths:
       - 'simulator/**'
+      - 'mvc/tests/validate_design_parity.py'
+      - 'mvc/src/main/resources/static/academy.css'
+      - 'mvc/src/main/resources/static/memory-studio.js'
+      - 'mvc/src/main/resources/static/lesson-player.js'
       - 'scripts/validate_canonical_bank.py'
       - 'practice/question_bank/*.json'
       - '.github/workflows/sat-simulator.yml'
