@@ -32,7 +32,7 @@ class MvcIntegrationTest {
     private String redirect(HttpResponse<String> r){assertEquals(303,r.statusCode());return r.headers().firstValue("location").orElseThrow();}
     private String path(String location){URI u=URI.create(location);return u.getRawPath()+(u.getRawQuery()==null?"":"?"+u.getRawQuery());}
     @Test void allBanksLoadAndRender() throws Exception {
-        var c=browser();assertEquals(14,bank.banks().size());assertEquals(1149,bank.total());
+        var c=browser();assertEquals(14,bank.banks().size());assertEquals(1161,bank.total());
         assertEquals(200,get(c,"/").statusCode());
         for(var b:bank.banks())assertEquals(200,get(c,"/learn/"+b.id()+"/1?lang=ru").statusCode(),b.id());
     }
