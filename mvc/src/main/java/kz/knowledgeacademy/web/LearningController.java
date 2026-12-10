@@ -7,6 +7,7 @@ import kz.knowledgeacademy.learning.TransferService;
 import kz.knowledgeacademy.learning.TutorService;
 import kz.knowledgeacademy.learning.MasteryService;
 import kz.knowledgeacademy.learning.LearningProgress;
+import kz.knowledgeacademy.learning.RecallDraftStore;
 import java.util.*;
 import org.springframework.http.*;
 import org.springframework.stereotype.Controller;
@@ -24,7 +25,8 @@ public class LearningController {
     private final TutorService tutor;
     private final MasteryService mastery;
     private final LearningProgress progress;
-    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers,TutorService tutor,MasteryService mastery,LearningProgress progress){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;this.tutor=tutor;this.mastery=mastery;this.progress=progress;}
+    private final RecallDraftStore recall;
+    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers,TutorService tutor,MasteryService mastery,LearningProgress progress,RecallDraftStore recall){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;this.tutor=tutor;this.mastery=mastery;this.progress=progress;this.recall=recall;}
     private static String language(String lang){
         if(!Set.of("ru","kk","en").contains(lang))throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Unknown language");
         return lang;
@@ -146,6 +148,7 @@ public class LearningController {
             model.addAttribute("contextLab",lab);
             model.addAttribute("extra",banks.extra(bank,number,lang,learner.toString()).orElse(null));
             model.addAttribute("parentAttempt",a.getId());
+            if(banks.extra(bank,number,lang).filter(e->!e.recallPrompt().isBlank()).isPresent())model.addAttribute("recallDraft",recall.find(learner,q.id(),lang).orElse(null));
             model.addAttribute("transferResult",transfers.result(learner,a.getId(),bank,number,lang).orElse(null));
             model.addAttribute("tutorError",tutor.error(bank,number,lang,a.getAnswer(),a.isCorrect()));
             model.addAttribute("recommendation",tutor.recommend(learner,bank,number).orElse(null));
@@ -198,6 +201,33 @@ public class LearningController {
         }catch(NoSuchElementException e){throw new ResponseStatusException(HttpStatus.NOT_FOUND);}
         catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid answer");}
         catch(LearningHistory.SubmissionConflict e){throw new ResponseStatusException(HttpStatus.CONFLICT,"Transfer already answered");}
+    }
+    @GetMapping("/memory")
+    public String memory(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
+        model.addAttribute("lang",language(lang));privatePage(res);
+        UUID learner=browser.getOrCreate(req,res);
+        model.addAttribute("drafts",recall.list(learner));
+        model.addAttribute("dueCount",progress.queue(learner).size());
+        return "memory";
+    }
+    @PostMapping("/learn/{bank}/{number}/recall")
+    public RedirectView recallDraft(@PathVariable String bank,@PathVariable int number,
+            @RequestParam(defaultValue="ru") String lang,@RequestParam UUID parent,
+            @RequestParam String action,@RequestParam(defaultValue="") String draft,
+            @RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);
+        UUID learner=browser.require(req,csrf);
+        var q=question(bank,number,lang);
+        history.result(learner,parent).filter(a->a.getBankId().equals(bank)&&a.getQuestionId().equals(q.id())&&a.getQuestionNumber()==number)
+            .orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
+        if(banks.extra(bank,number,lang).filter(e->!e.recallPrompt().isBlank()).isEmpty())
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND);
+        if(!Set.of("save","delete").contains(action)||draft.length()>2000||draft.indexOf(0)>=0)
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid recall draft");
+        if(action.equals("delete")||draft.isBlank())recall.delete(learner,q.id(),lang);
+        else recall.save(learner,q.id(),lang,parent,draft);
+        var redirect=new RedirectView("/learn/"+bank+"/"+number+"?lang="+lang+"&attempt="+parent,true);
+        redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
     }
     private QuestionBank.Question question(String bank,int number,String lang){
         try{return banks.question(bank,number,lang);}

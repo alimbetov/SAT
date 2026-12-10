@@ -47,6 +47,35 @@ class MvcIntegrationTest {
             assertTrue(after.body().contains("memory-studio.js"));
         }
     }
+    @Test void serverRecallDraftOwnershipAndNoScoringSideEffects() throws Exception {
+        var a=browser();var b=browser();String route="/learn/ef/96?lang=en";
+        var before=get(a,route);assertFalse(before.body().contains("id=\"recallForm\""));
+        String result=path(redirect(post(a,route,form(before.body(),"few"))));
+        var page=get(a,result);
+        String parent=field(page.body(),"parent");
+        String csrf=field(page.body(),"csrf");
+        String api="/learn/ef/96/recall?lang=en";
+        String payload="action=save&draft=private%20recall&parent="+parent+"&csrf="+csrf;
+        String priorHistory=get(a,"/history?lang=en").body();
+        assertEquals(403,post(a,api,payload.replace("csrf="+csrf,"csrf=invalid")).statusCode());
+        var other=get(b,route);
+        assertEquals(404,post(b,api,payload.replace("csrf="+csrf,"csrf="+field(other.body(),"csrf"))).statusCode());
+        assertEquals(404,post(a,"/learn/ef/99/recall?lang=en",payload).statusCode());
+        assertEquals(400,post(a,api,payload.replace("private%20recall","x".repeat(2001))).statusCode());
+        assertEquals(303,post(a,api,payload).statusCode());
+        assertEquals(303,post(a,api,payload).statusCode());
+        assertTrue(get(a,result).body().contains("private recall"));
+        assertFalse(get(a,result.replace("lang=en","lang=kk")).body().contains("private recall"));
+        assertFalse(get(b,"/memory?lang=en").body().contains(parent));
+        assertTrue(get(a,"/memory?lang=en").body().contains(parent));
+        assertFalse(get(a,route).body().contains("private recall"));
+        assertEquals(303,post(a,api,payload.replace("action=save","action=delete")).statusCode());
+        assertEquals(303,post(a,api,payload.replace("action=save","action=delete")).statusCode());
+        assertFalse(get(a,result).body().contains("private recall"));
+        assertFalse(get(a,"/memory?lang=en").body().contains(parent));
+        assertTrue(priorHistory.contains("id=\"attemptCount\">1"));
+        assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">1"));
+    }
     @Test void allBanksLoadAndRender() throws Exception {
         var c=browser();assertEquals(14,bank.banks().size());assertEquals(1277,bank.total());
         assertEquals(200,get(c,"/").statusCode());

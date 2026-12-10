@@ -85,4 +85,4 @@ function academyRecallDraft(recall,scope,id,lang,storage){
  clear.addEventListener("click",()=>{try{storage.remove(key);draft.value="";status.textContent=labels[3];}catch(e){status.textContent=labels[4];}});
  draft.addEventListener("input",()=>{status.textContent="";});
 }
-(() => {const memory=document.getElementById("memoryAnchor"),recall=document.getElementById("activeRecall"),result=document.getElementById("result");if(memory)academyMemoryDiagram(document.getElementById("memoryDiagram"),memory.dataset.question,document.documentElement.lang);academyRecallFocus(memory,recall);if(result&&recall)academyRecallDraft(recall,"mvc/"+result.dataset.scope,result.dataset.question,document.documentElement.lang,{get:k=>localStorage.getItem(k),set:(k,v)=>localStorage.setItem(k,v),remove:k=>localStorage.removeItem(k)});})();
+(() => {const memory=document.getElementById("memoryAnchor"),recall=document.getElementById("activeRecall");if(memory)academyMemoryDiagram(document.getElementById("memoryDiagram"),memory.dataset.question,document.documentElement.lang);academyRecallFocus(memory,recall);})();
