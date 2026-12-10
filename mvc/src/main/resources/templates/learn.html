@@ -21,7 +21,15 @@
 <h3 th:text="${lang == 'kk' ? 'Жиі кездесетін қателер' : lang == 'en' ? 'Common mistakes' : 'Типичные ошибки'}"></h3><p th:text="${extra.trap()}"></p>
 <h3 th:text="${lang == 'kk' ? 'Басқа әдіс' : lang == 'en' ? 'Another method' : 'Другой способ'}"></h3><p th:text="${extra.alternative()}"></p>
 <div th:unless="${extra.options().isEmpty()}"><h3 th:text="${lang == 'kk' ? 'Нұсқаларды талдау' : lang == 'en' ? 'Answer choices explained' : 'Разбор вариантов'}"></h3><ul><li th:each="o : ${extra.options()}"><strong th:text="${o.choice()}"></strong> — <span th:text="${o.explanation()}"></span></li></ul></div>
-<section id="transferPrompt" th:unless="${extra.transferPrompt().isBlank()}"><h3 th:text="${lang == 'kk' ? 'Бақылау тапсырмасы' : lang == 'en' ? 'Transfer exercise' : 'Контрольное упражнение'}"></h3><p th:text="${extra.transferPrompt()}"></p></section>
+<section id="transferPrompt" th:unless="${extra.transferPrompt().isBlank()}"><h3 th:text="${lang == 'kk' ? 'Бақылау тапсырмасы' : lang == 'en' ? 'Transfer exercise' : 'Контрольное упражнение'}"></h3><p th:text="${extra.transferPrompt()}"></p>
+<form id="transferForm" th:if="${transferResult == null}" method="post" th:action="@{/learn/{b}/{n}/transfer(b=${bank.id()},n=${question.number()},lang=${lang})}">
+<input type="hidden" name="csrf" th:value="${csrf}"><input type="hidden" name="parent" th:value="${parentAttempt}">
+<label><span th:text="${lang == 'kk' ? 'Жауап' : lang == 'en' ? 'Your answer' : 'Ваш ответ'}"></span><input name="answer" required maxlength="2000" autocomplete="off"></label>
+<button type="submit" th:text="${lang == 'kk' ? 'Тексеру' : lang == 'en' ? 'Check transfer answer' : 'Проверить контрольное упражнение'}"></button></form>
+<div id="transferResult" th:if="${transferResult != null}">
+<strong th:text="${transferResult.correct() ? (lang == 'kk' ? 'Дұрыс' : lang == 'en' ? 'Correct' : 'Правильно') : (lang == 'kk' ? 'Жауапты салыстыр' : lang == 'en' ? 'Compare your answer' : 'Сравни ответ с ключом')}"></strong>
+<p th:text="${transferResult.answer()}"></p><p th:text="${transferResult.expected()}"></p><p th:text="${transferResult.solution()}"></p>
+</div></section>
 </section>
 <nav class="actions"><a th:if="${question.number() > 1}" th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()-1},lang=${lang})}" th:text="${lang == 'kk' ? 'Артқа' : lang == 'en' ? 'Previous' : 'Назад'}"></a><a th:if="${question.number() < question.total()}" th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()+1},lang=${lang})}" th:text="${lang == 'kk' ? 'Келесі' : lang == 'en' ? 'Next' : 'Следующее'}"></a></nav>
 </section></main><script defer th:src="@{/extra-visuals.js}"></script></body></html>

@@ -30,3 +30,7 @@ POST validates on server, locks the learner row, records immutable application-l
 ## MVC-R3.1–R3.4 — EXTRA migration
 
 Post-attempt Java presentation model projects all 271 EXTRA lessons with localized concept, steps, verification, trap, alternative, choice rationale and transfer prompt. Only the owner-scoped existing attempt view receives this model. Visualization JS reuses the static simulator's 23 graph, 5 triangle and 21 trace renderers. Transfer solution is not embedded in the EXTRA model; checkTransfer is a separate server method (interactive route pending R3.5). No content duplication. Added exhaustive mapping test over all three languages. Candidate pending exact-SHA CI and interactive browser parity qualification.
+
+## MVC-R3.5 — interactive transfer
+
+Owner-scoped POST /learn/{bank}/{number}/transfer validates CSRF and parent attempt, checks the transfer answer separately, persists one immutable transfer per parent attempt (V2 migration), then redirects to the parent result. Identical replay is accepted; changed replay is rejected. Transfer result and solution are displayed only after its submission. Main first-score and attempt history are unchanged. Transfer correctness is conservative text/numeric matching, not proof of mastery; repeated main attempts may create new transfer attempts and are not independent assessment evidence. Added actual HTTP test for isolation/replay and score separation. Pending CI.

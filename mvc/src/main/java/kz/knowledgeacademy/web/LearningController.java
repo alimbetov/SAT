@@ -3,6 +3,7 @@ package kz.knowledgeacademy.web;
 import jakarta.servlet.http.*;
 import kz.knowledgeacademy.bank.QuestionBank;
 import kz.knowledgeacademy.learning.LearningHistory;
+import kz.knowledgeacademy.learning.TransferService;
 import java.util.*;
 import org.springframework.http.*;
 import org.springframework.stereotype.Controller;
@@ -16,7 +17,8 @@ public class LearningController {
     private final QuestionBank banks;
     private final LearningHistory history;
     private final BrowserLearner browser;
-    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser){this.banks=banks;this.history=history;this.browser=browser;}
+    private final TransferService transfers;
+    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;}
     private static String language(String lang){
         if(!Set.of("ru","kk","en").contains(lang))throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Unknown language");
         return lang;
@@ -48,6 +50,7 @@ public class LearningController {
             model.addAttribute("result",new QuestionBank.Result(a.isCorrect(),checked.expected(),checked.explanation()));
             model.addAttribute("extra",banks.extra(bank,number,lang).orElse(null));
             model.addAttribute("parentAttempt",a.getId());
+            model.addAttribute("transferResult",transfers.result(learner,a.getId(),bank,number,lang).orElse(null));
         }else{learner=browser.getOrCreate(req,res);}
         model.addAttribute("question",q);model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
         model.addAttribute("summary",history.summary(learner));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("submission",UUID.randomUUID());
@@ -63,6 +66,18 @@ public class LearningController {
             redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
         }catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid answer");}
         catch(LearningHistory.SubmissionConflict e){throw new ResponseStatusException(HttpStatus.CONFLICT,"Submission already used");}
+    }
+    @PostMapping("/learn/{bank}/{number}/transfer")
+    public RedirectView transfer(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam UUID parent,@RequestParam String answer,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);question(bank,number,lang);
+        UUID learner=browser.require(req,csrf);
+        try{
+            transfers.submit(learner,parent,bank,number,lang,answer);
+            var redirect=new RedirectView("/learn/"+bank+"/"+number+"?lang="+lang+"&attempt="+parent+"#transferPrompt",true);
+            redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
+        }catch(NoSuchElementException e){throw new ResponseStatusException(HttpStatus.NOT_FOUND);}
+        catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid answer");}
+        catch(LearningHistory.SubmissionConflict e){throw new ResponseStatusException(HttpStatus.CONFLICT,"Transfer already answered");}
     }
     private QuestionBank.Question question(String bank,int number,String lang){
         try{return banks.question(bank,number,lang);}

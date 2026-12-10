@@ -65,6 +65,30 @@ class MvcIntegrationTest {
         assertTrue(get(b,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
         assertTrue(get(a,result).body().contains("Compare your answer"));
     }
+    @Test void extraTransferOwnerScopeAndSeparateScore() throws Exception {
+        var a=browser();var b=browser();String route="/learn/fm/1?lang=en";
+        var before=get(a,route);
+        assertFalse(before.body().contains("id=\"extraLesson\""));
+        String parent=path(redirect(post(a,route,form(before.body(),"7/8"))));
+        var lesson=get(a,parent);
+        assertEquals(200,lesson.statusCode());
+        assertTrue(lesson.body().contains("id=\"extraLesson\""));
+        assertTrue(lesson.body().contains("id=\"transferForm\""));
+        assertFalse(lesson.body().contains("id=\"transferResult\""));
+        String transfer="/learn/fm/1/transfer?lang=en";
+        String body="answer=5%2F6&csrf="+field(lesson.body(),"csrf")+"&parent="+field(lesson.body(),"parent");
+        String otherPage=get(b,route).body();
+        assertEquals(404,post(b,transfer,body.replaceFirst("csrf=[^&]+","csrf="+field(otherPage,"csrf"))).statusCode());
+        var posted=post(a,transfer,body);
+        assertEquals(303,posted.statusCode());
+        assertEquals(303,post(a,transfer,body).statusCode());
+        assertEquals(409,post(a,transfer,body.replace("5%2F6","0")).statusCode());
+        var result=get(a,parent);
+        assertTrue(result.body().contains("id=\"transferResult\""));
+        assertTrue(result.body().contains("5/6"));
+        assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">1"));
+        assertTrue(get(a,"/history?lang=en").body().contains("id=\"firstScore\">1/1"));
+    }
     @Test void concurrentSubmissionsOnlyOneFirstAttempt() throws Exception {
         var c=browser();String route="/learn/fm/1?lang=en";
         String one=form(get(c,route).body(),"7/8"),two=form(get(c,route).body(),"7/8");
