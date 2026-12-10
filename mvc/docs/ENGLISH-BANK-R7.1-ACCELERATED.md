@@ -50,3 +50,6 @@ EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 35
 
 ## RELEASE-R3B.3–4 — Geometry structural closure
 40 lines/angles/triangles and right-triangle/trigonometry records gain individual EN/RU/KK H1–H3. Geometry 80/80; global guided 1181/1301. Prior records and keys preserved. Math Diagnostic remaining 120. Independent semantic, linguistic and leakage review plus exact-SHA CI pending.
+
+## RELEASE-R3C.1 — Math Diagnostic expressions, quadratics, polynomials and exponentials
+20 existing diagnostic records gain individual EN/RU/KK H1–H3. Prior keys, stems, transfers and existing hints preserved. Math Diagnostic guided 20/120; global guided 1201/1301. Author structural checks only; exact-SHA CI, semantic, linguistic and leakage review pending.

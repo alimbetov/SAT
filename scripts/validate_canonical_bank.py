@@ -959,6 +959,8 @@ def main():
         if bank_id in ("dm", "da", "dv"):
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "math diagnostic/algebra localization regression")
         if bank_id == "dm":
+            r3c1 = {f"D1-ADV-{topic:02d}-Q{n}" for topic in (1, 2, 3, 4) for n in range(1, 6)}
+            require(len(r3c1) == 20 and r3c1 <= {q["id"] for q in qs if len(q.get("pedagogy", {}).get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"])}, "R3C.1 Math Diagnostic individual H1-H3 regression")
             r83a = {f"D1-ADV-{topic:02d}-Q{n}" for topic in (1, 2) for n in range(1, 6)}
             require(r83a <= {q["id"] for q in qs if q.get("pedagogy")}, "R8.3A advanced-expression and quadratic EXTRA regression")
             require(sum(q.get("pedagogy") is not None for q in qs) == 120, "R8.3E full D1 diagnostic EXTRA closure")

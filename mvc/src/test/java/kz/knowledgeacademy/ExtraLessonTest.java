@@ -30,7 +30,7 @@ class ExtraLessonTest {
                 for(int d=1;d<=3;d++)complete &= bank.progressiveHint(b.id(),n,lang,d).isPresent();
                 if(complete)guided++;
             }
-            assertEquals(1181,guided);
+            assertEquals(1201,guided);
         }
     }
     @Test void advancedQuadraticPolynomialExponentialHints(){
@@ -97,6 +97,17 @@ class ExtraLessonTest {
                 var hint=bank.progressiveHint("dg",n,lang,depth).orElseThrow();
                 assertFalse(hint.isBlank(),"dg/"+n);
                 assertTrue(distinct.add(hint),"dg/"+n);
+            }
+        }
+    }
+    @Test void mathDiagnosticAdvancedR3C1Hints(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"en","ru","kk"})for(int n=1;n<=20;n++){
+            var distinct=new java.util.HashSet<String>();
+            for(int depth=1;depth<=3;depth++){
+                var hint=bank.progressiveHint("dm",n,lang,depth).orElseThrow();
+                assertFalse(hint.isBlank(),"dm/"+n);
+                assertTrue(distinct.add(hint),"dm/"+n);
             }
         }
     }
