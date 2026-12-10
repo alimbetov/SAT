@@ -30,7 +30,7 @@ class ExtraLessonTest {
                 for(int d=1;d<=3;d++)complete &= bank.progressiveHint(b.id(),n,lang,d).isPresent();
                 if(complete)guided++;
             }
-            assertEquals(1061,guided);
+            assertEquals(1101,guided);
         }
     }
     @Test void advancedQuadraticPolynomialExponentialHints(){
@@ -59,6 +59,17 @@ class ExtraLessonTest {
     @Test void advancedRationalAndRadicalHints(){
         var bank=new QuestionBank(new ObjectMapper());
         for(String lang:new String[]{"en","ru","kk"})for(int n:new int[]{141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180}){
+            var distinct=new java.util.HashSet<String>();
+            for(int depth=1;depth<=3;depth++){
+                var hint=bank.progressiveHint("dv",n,lang,depth).orElseThrow();
+                assertFalse(hint.isBlank(),"dv/"+n);
+                assertTrue(distinct.add(hint),"dv/"+n);
+            }
+        }
+    }
+    @Test void allAdvancedMathHasIndividualLocalizedHints(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"en","ru","kk"})for(int n=1;n<=180;n++){
             var distinct=new java.util.HashSet<String>();
             for(int depth=1;depth<=3;depth++){
                 var hint=bank.progressiveHint("dv",n,lang,depth).orElseThrow();

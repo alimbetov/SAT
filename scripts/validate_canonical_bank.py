@@ -982,7 +982,7 @@ def main():
         if bank_id == "dv":
             equivalent = [q for q in qs if "equivalent_expressions" in q["id"]]
             require(len(equivalent) == 20 and all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in equivalent), "Equivalent Expressions H1-H3 regression")
-            for topic in ("quadratics", "polynomial_functions", "exponential_functions", "rational_expressions_equations", "radicals_and_radical_equations"):
+            for topic in ("absolute_value", "quadratics", "polynomial_functions", "exponential_functions", "rational_expressions_equations", "radicals_and_radical_equations", "nonlinear_functions", "nonlinear_equations_systems"):
                 group = [q for q in qs if f"-{topic}-" in q["id"]]
                 require(len(group) == 20 and all(len(q["pedagogy"].get("progressive_hints", [])) == 3 and all(localized(h) for h in q["pedagogy"]["progressive_hints"]) for q in group), f"{topic} H1-H3 regression")
             translated = [q for q in qs if localized(q["explanation"])]
