@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending.",
   "questions": [
     {
       "id": "CS-001",
@@ -1835,6 +1835,474 @@
             "ru": "20×8÷40=4 с.",
             "kk": "20×8÷40=4 с.",
             "en": "20×8÷40=4 s."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-037",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "hexadecimal",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Переведи шестнадцатеричное число 2A₁₆ в десятичную систему.",
+        "kk": "2A₁₆ оналтылық санын ондық санау жүйесіне ауыстыр.",
+        "en": "Convert hexadecimal 2A₁₆ to decimal."
+      },
+      "answer": "42",
+      "explanation": {
+        "ru": "Основание шестнадцатеричной системы — 16. Символы A–F обозначают значения 10–15.",
+        "kk": "Оналтылық санау жүйесінің негізі — 16. A–F таңбалары 10–15 мәндерін білдіреді.",
+        "en": "Hexadecimal has base 16. A–F represent the values 10–15."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Основание шестнадцатеричной системы — 16. Символы A–F обозначают значения 10–15.",
+          "kk": "Оналтылық санау жүйесінің негізі — 16. A–F таңбалары 10–15 мәндерін білдіреді.",
+          "en": "Hexadecimal has base 16. A–F represent the values 10–15."
+        },
+        "hint": {
+          "ru": "Чему равен A и какой вес имеет разряд слева от него?",
+          "kk": "A мәні нешеге тең және оның сол жағындағы разрядтың салмағы қандай?",
+          "en": "What is the value of A, and what is the weight of the position to its left?"
+        },
+        "steps": [
+          {
+            "ru": "A=10.",
+            "kk": "A=10.",
+            "en": "A=10."
+          },
+          {
+            "ru": "Левый разряд имеет вес 16, правый — 1.",
+            "kk": "Сол жақ разрядтың салмағы 16, оң жақтікі 1.",
+            "en": "The left place has weight 16, the right place 1."
+          },
+          {
+            "ru": "2×16+10×1=42.",
+            "kk": "2×16+10×1=42.",
+            "en": "2×16+10×1=42."
+          }
+        ],
+        "check": {
+          "ru": "42÷16=2 с остатком 10 (A).",
+          "kk": "42÷16=2, қалдығы 10 (A).",
+          "en": "42 divided by 16 gives quotient 2 and remainder 10 (A)."
+        },
+        "trap": {
+          "ru": "Не читай 2A как десятичное число и не принимай A за 1.",
+          "kk": "2A-ны ондық сан ретінде оқыма және A-ны 1 деп қабылдама.",
+          "en": "Do not read 2A as decimal or treat A as 1."
+        },
+        "alternative": {
+          "ru": "2A₁₆=0010 1010₂=32+8+2=42.",
+          "kk": "2A₁₆=0010 1010₂=32+8+2=42.",
+          "en": "2A₁₆=0010 1010₂=32+8+2=42."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Переведи 3F₁₆ в десятичную систему.",
+            "kk": "3F₁₆ санын ондық жүйеге ауыстыр.",
+            "en": "Convert 3F₁₆ to decimal."
+          },
+          "answer": "63",
+          "solution": {
+            "ru": "3×16+15=63.",
+            "kk": "3×16+15=63.",
+            "en": "3×16+15=63."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-038",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "text_encoding",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В кодировке UTF-8 каждая латинская буква слова CAT занимает один байт. Сколько бит занимает слово без дополнительных данных?",
+        "kk": "UTF-8 кодтауында CAT сөзінің әр латын әрпі бір байт алады. Қосымша деректерсіз сөз неше бит алады?",
+        "en": "In UTF-8 each Latin letter in CAT occupies one byte. How many bits does the word occupy without extra data?"
+      },
+      "answer": "24",
+      "explanation": {
+        "ru": "Кодировка преобразует символы в последовательности байтов. В UTF-8 ASCII-символы занимают по одному байту, но другие символы могут занимать больше.",
+        "kk": "Кодтау таңбаларды байттар тізбегіне түрлендіреді. UTF-8-де ASCII таңбалары бір байт, ал басқа таңбалар көбірек байт алуы мүмкін.",
+        "en": "Encoding maps characters to byte sequences. In UTF-8, ASCII characters use one byte each, while other characters may use more."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Кодировка преобразует символы в последовательности байтов. В UTF-8 ASCII-символы занимают по одному байту, но другие символы могут занимать больше.",
+          "kk": "Кодтау таңбаларды байттар тізбегіне түрлендіреді. UTF-8-де ASCII таңбалары бір байт, ал басқа таңбалар көбірек байт алуы мүмкін.",
+          "en": "Encoding maps characters to byte sequences. In UTF-8, ASCII characters use one byte each, while other characters may use more."
+        },
+        "hint": {
+          "ru": "Посчитай буквы и вспомни количество бит в байте.",
+          "kk": "Әріптерді санап, бір байттағы бит санын еске түсір.",
+          "en": "Count the letters and recall the number of bits in a byte."
+        },
+        "steps": [
+          {
+            "ru": "CAT содержит 3 ASCII-символа.",
+            "kk": "CAT сөзінде 3 ASCII таңбасы бар.",
+            "en": "CAT contains three ASCII characters."
+          },
+          {
+            "ru": "3×1=3 байта.",
+            "kk": "3×1=3 байт.",
+            "en": "3×1=3 bytes."
+          },
+          {
+            "ru": "3×8=24 бита.",
+            "kk": "3×8=24 бит.",
+            "en": "3×8=24 bits."
+          }
+        ],
+        "check": {
+          "ru": "24÷8=3 байта, как и ожидалось.",
+          "kk": "24÷8=3 байт, күтілген нәтижеге сәйкес.",
+          "en": "24÷8=3 bytes, as expected."
+        },
+        "trap": {
+          "ru": "Не обобщай правило одного байта на казахские буквы и эмодзи.",
+          "kk": "Бір байт ережесін қазақ әріптері мен эмодзиге жалпылама.",
+          "en": "Do not generalize the one-byte rule to Kazakh letters or emoji."
+        },
+        "alternative": {
+          "ru": "C, A, T имеют ASCII-коды 67, 65, 84; каждый помещается в один байт.",
+          "kk": "C, A, T таңбаларының ASCII кодтары 67, 65, 84; әрқайсысы бір байтқа сыяды.",
+          "en": "C, A and T have ASCII codes 67, 65 and 84; each fits in one byte."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько бит занимает ASCII-слово BOOK в UTF-8 без дополнительных данных?",
+            "kk": "UTF-8-де ASCII BOOK сөзі қосымша деректерсіз неше бит алады?",
+            "en": "How many bits does ASCII word BOOK occupy in UTF-8 without extra data?"
+          },
+          "answer": "32",
+          "solution": {
+            "ru": "4×8=32.",
+            "kk": "4×8=32.",
+            "en": "4×8=32."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-039",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_absolute_reference",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В B2 записано =$A$1+C2. Формулу копируют в B5. Какой номер строки будет в ссылке на столбец A?",
+        "kk": "B2 ұяшығында =$A$1+C2 формуласы жазылған. Оны B5-ке көшіреді. A бағанына сілтемедегі жол нөмірі қандай?",
+        "en": "B2 contains =$A$1+C2. Copy it to B5. What row number will the reference to column A contain?"
+      },
+      "answer": "1",
+      "explanation": {
+        "ru": "Знак $ фиксирует часть ссылки. $A$1 фиксирует и столбец, и строку; C2 остаётся относительной ссылкой.",
+        "kk": "$ таңбасы сілтеменің бөлігін бекітеді. $A$1 бағанды да, жолды да бекітеді; C2 салыстырмалы сілтеме болып қалады.",
+        "en": "The $ sign locks part of a reference. $A$1 locks both column and row; C2 remains relative."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Знак $ фиксирует часть ссылки. $A$1 фиксирует и столбец, и строку; C2 остаётся относительной ссылкой.",
+          "kk": "$ таңбасы сілтеменің бөлігін бекітеді. $A$1 бағанды да, жолды да бекітеді; C2 салыстырмалы сілтеме болып қалады.",
+          "en": "The $ sign locks part of a reference. $A$1 locks both column and row; C2 remains relative."
+        },
+        "hint": {
+          "ru": "Посмотри, есть ли $ перед номером 1.",
+          "kk": "1 нөмірінің алдында $ бар-жоғын қара.",
+          "en": "Look for a $ before row number 1."
+        },
+        "steps": [
+          {
+            "ru": "B2→B5 означает смещение на 3 строки вниз.",
+            "kk": "B2→B5 үш жол төмен ығысуды білдіреді.",
+            "en": "B2→B5 moves three rows down."
+          },
+          {
+            "ru": "C2 изменяется на C5.",
+            "kk": "C2 сілтемесі C5-ке өзгереді.",
+            "en": "C2 becomes C5."
+          },
+          {
+            "ru": "$A$1 не меняется. Новая формула =$A$1+C5; строка ссылки A — 1.",
+            "kk": "$A$1 өзгермейді. Жаңа формула =$A$1+C5; A сілтемесінің жолы — 1.",
+            "en": "$A$1 stays fixed. The new formula is =$A$1+C5; the A reference has row 1."
+          }
+        ],
+        "check": {
+          "ru": "Фиксированный адрес остаётся A1 при любом обычном копировании формулы.",
+          "kk": "Формуланы әдеттегі көшіру кезінде бекітілген A1 мекенжайы сақталады.",
+          "en": "The locked address remains A1 during ordinary formula copying."
+        },
+        "trap": {
+          "ru": "Не путай $A1 (закреплён только столбец) и A$1 (закреплена только строка).",
+          "kk": "$A1 (тек баған бекітілген) мен A$1 (тек жол бекітілген) сілтемелерін шатастырма.",
+          "en": "Distinguish $A1 (column only) from A$1 (row only)."
+        },
+        "alternative": {
+          "ru": "Проверяй столбец и строку отдельно: $ перед каждой частью запрещает её смещение при копировании.",
+          "kk": "Баған мен жолды жеке тексер: әр бөліктің алдындағы $ көшіргенде оның ығысуына жол бермейді.",
+          "en": "Check column and row separately: a $ before each part prevents its shift when copied."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Формулу =A$4 копируют на три строки вниз. Какой номер строки остаётся в ссылке?",
+            "kk": "=A$4 формуласын үш жол төмен көшіреді. Сілтемеде қай жол нөмірі қалады?",
+            "en": "Copy =A$4 three rows down. What row number remains?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "Строка закреплена знаком $.",
+            "kk": "Жол $ таңбасымен бекітілген.",
+            "en": "The row is locked by $."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-040",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "string_slicing",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\ns = 'ALMATY'\nprint(s[1:4])",
+        "kk": "Python не шығарады?\ns = 'ALMATY'\nprint(s[1:4])",
+        "en": "What does Python print?\ns = 'ALMATY'\nprint(s[1:4])"
+      },
+      "answer": "LMA",
+      "explanation": {
+        "ru": "Срез s[start:stop] в Python включает start, но исключает stop. Индексация начинается с нуля.",
+        "kk": "Python тіліндегі s[start:stop] тілімі start индексін қамтиды, бірақ stop индексін қамтымайды. Индекстеу нөлден басталады.",
+        "en": "Python slice s[start:stop] includes start and excludes stop. Indices start at zero."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Срез s[start:stop] в Python включает start, но исключает stop. Индексация начинается с нуля.",
+          "kk": "Python тіліндегі s[start:stop] тілімі start индексін қамтиды, бірақ stop индексін қамтымайды. Индекстеу нөлден басталады.",
+          "en": "Python slice s[start:stop] includes start and excludes stop. Indices start at zero."
+        },
+        "hint": {
+          "ru": "Подпиши индексы 0,1,2,3,4,5 под буквами ALMATY.",
+          "kk": "ALMATY әріптерінің астына 0,1,2,3,4,5 индекстерін жаз.",
+          "en": "Label the letters of ALMATY with indices 0 through 5."
+        },
+        "steps": [
+          {
+            "ru": "s[0]=A, s[1]=L, s[2]=M, s[3]=A.",
+            "kk": "s[0]=A, s[1]=L, s[2]=M, s[3]=A.",
+            "en": "s[0]=A, s[1]=L, s[2]=M, s[3]=A."
+          },
+          {
+            "ru": "Срез [1:4] выбирает индексы 1,2,3.",
+            "kk": "[1:4] тілімі 1,2,3 индекстерін таңдайды.",
+            "en": "Slice [1:4] selects indices 1,2,3."
+          },
+          {
+            "ru": "Объединяем символы: LMA.",
+            "kk": "Таңбаларды біріктіреміз: LMA.",
+            "en": "Join the characters: LMA."
+          }
+        ],
+        "check": {
+          "ru": "Длина среза 4−1=3, результат содержит три буквы.",
+          "kk": "Тілім ұзындығы 4−1=3, нәтиже үш әріптен тұрады.",
+          "en": "Slice length is 4−1=3; the result has three letters."
+        },
+        "trap": {
+          "ru": "Не включай T с индексом 4: верхняя граница исключена.",
+          "kk": "4 индексіндегі T әрпін қоспа: жоғарғы шекара кірмейді.",
+          "en": "Do not include T at index 4: the stop is excluded."
+        },
+        "alternative": {
+          "ru": "Эквивалентно s[1]+s[2]+s[3].",
+          "kk": "s[1]+s[2]+s[3] өрнегіне теңмәнді.",
+          "en": "Equivalent to s[1]+s[2]+s[3]."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что вернёт 'PYTHON'[2:5]?",
+            "kk": "'PYTHON'[2:5] не қайтарады?",
+            "en": "What does 'PYTHON'[2:5] return?"
+          },
+          "answer": "THO",
+          "solution": {
+            "ru": "Индексы 2,3,4 — T,H,O.",
+            "kk": "2,3,4 индекстері — T,H,O.",
+            "en": "Indices 2,3,4 are T,H,O."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-041",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_null_count",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В таблице четыре строки: score = 5, NULL, 8, NULL. Что вернёт SELECT COUNT(score) FROM results?",
+        "kk": "Кестеде төрт жол бар: score = 5, NULL, 8, NULL. SELECT COUNT(score) FROM results не қайтарады?",
+        "en": "A table has four rows: score = 5, NULL, 8, NULL. What does SELECT COUNT(score) FROM results return?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "COUNT(column) считает только значения, отличные от NULL. COUNT(*) считает строки, включая строки с NULL в отдельных столбцах.",
+        "kk": "COUNT(column) тек NULL емес мәндерді санайды. COUNT(*) жеке бағандарында NULL бар жолдарды қоса барлық жолды санайды.",
+        "en": "COUNT(column) counts non-NULL values. COUNT(*) counts rows, including rows with NULL in individual columns."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "COUNT(column) считает только значения, отличные от NULL. COUNT(*) считает строки, включая строки с NULL в отдельных столбцах.",
+          "kk": "COUNT(column) тек NULL емес мәндерді санайды. COUNT(*) жеке бағандарында NULL бар жолдарды қоса барлық жолды санайды.",
+          "en": "COUNT(column) counts non-NULL values. COUNT(*) counts rows, including rows with NULL in individual columns."
+        },
+        "hint": {
+          "ru": "Отметь только заполненные значения score.",
+          "kk": "Тек NULL емес score мәндерін белгіле.",
+          "en": "Mark only non-NULL scores."
+        },
+        "steps": [
+          {
+            "ru": "Первая строка содержит 5 — учитываем.",
+            "kk": "Бірінші жолда 5 бар — санаймыз.",
+            "en": "The first row contains 5: count it."
+          },
+          {
+            "ru": "Вторая и четвёртая строки имеют NULL — пропускаем.",
+            "kk": "Екінші және төртінші жолдарда NULL бар — өткіземіз.",
+            "en": "The second and fourth rows contain NULL: skip them."
+          },
+          {
+            "ru": "Третья содержит 8 — учитываем. Итого 2.",
+            "kk": "Үшінші жолда 8 бар — санаймыз. Барлығы 2.",
+            "en": "The third contains 8: count it. Total: 2."
+          }
+        ],
+        "check": {
+          "ru": "COUNT(*) дал бы 4, а COUNT(score)=2.",
+          "kk": "COUNT(*) 4 қайтарар еді, ал COUNT(score)=2.",
+          "en": "COUNT(*) would return 4, while COUNT(score)=2."
+        },
+        "trap": {
+          "ru": "NULL не равен нулю. Нулевое значение 0 считается COUNT(score).",
+          "kk": "NULL нөлге тең емес. 0 мәні COUNT(score) арқылы саналады.",
+          "en": "NULL is not zero. A zero value is counted by COUNT(score)."
+        },
+        "alternative": {
+          "ru": "Эквивалентный подсчёт: SELECT COUNT(*) FROM results WHERE score IS NOT NULL.",
+          "kk": "Теңмәнді санау: SELECT COUNT(*) FROM results WHERE score IS NOT NULL.",
+          "en": "Equivalent count: SELECT COUNT(*) FROM results WHERE score IS NOT NULL."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для значений 0, NULL, 0, 7 чему равен COUNT(score)?",
+            "kk": "0, NULL, 0, 7 мәндері үшін COUNT(score) неге тең?",
+            "en": "For values 0, NULL, 0, 7, what is COUNT(score)?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "Два нуля и 7 учитываются; NULL — нет.",
+            "kk": "Екі нөл мен 7 саналады; NULL саналмайды.",
+            "en": "Both zeros and 7 count; NULL does not."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-042",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "bubble_sort_pass",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Выполняется один проход пузырьковой сортировки слева направо по [4,1,3,2]. Соседние элементы меняются местами, если левый больше правого. Какое число окажется последним?",
+        "kk": "[4,1,3,2] тізімі бойынша көпіршік сұрыптауы солдан оңға бір рет өтеді. Сол жақ элемент үлкен болса, көршілер орын алмастырады. Соңында қай сан тұрады?",
+        "en": "One left-to-right bubble-sort pass runs on [4,1,3,2], swapping adjacent elements when the left is larger. Which number ends up last?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "При проходе пузырьковой сортировки больший из соседних элементов перемещается вправо; максимум достигает конца массива.",
+        "kk": "Көпіршік сұрыптауының бір өтуінде көрші элементтердің үлкені оңға жылжиды; максимум массивтің соңына жетеді.",
+        "en": "In a bubble-sort pass, the larger adjacent element moves right; the maximum reaches the end."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При проходе пузырьковой сортировки больший из соседних элементов перемещается вправо; максимум достигает конца массива.",
+          "kk": "Көпіршік сұрыптауының бір өтуінде көрші элементтердің үлкені оңға жылжиды; максимум массивтің соңына жетеді.",
+          "en": "In a bubble-sort pass, the larger adjacent element moves right; the maximum reaches the end."
+        },
+        "hint": {
+          "ru": "После каждой пары записывай массив заново.",
+          "kk": "Әр жұптан кейін массивті қайта жаз.",
+          "en": "Write the updated array after every pair."
+        },
+        "steps": [
+          {
+            "ru": "Сравниваем 4 и 1, меняем: [1,4,3,2].",
+            "kk": "4 пен 1-ді салыстырып, ауыстырамыз: [1,4,3,2].",
+            "en": "Compare 4 and 1, swap: [1,4,3,2]."
+          },
+          {
+            "ru": "Сравниваем 4 и 3, меняем: [1,3,4,2].",
+            "kk": "4 пен 3-ті салыстырып, ауыстырамыз: [1,3,4,2].",
+            "en": "Compare 4 and 3, swap: [1,3,4,2]."
+          },
+          {
+            "ru": "Сравниваем 4 и 2, меняем: [1,3,2,4]. Последний элемент — 4.",
+            "kk": "4 пен 2-ні салыстырып, ауыстырамыз: [1,3,2,4]. Соңғы элемент — 4.",
+            "en": "Compare 4 and 2, swap: [1,3,2,4]. Last element: 4."
+          }
+        ],
+        "check": {
+          "ru": "Максимум исходного массива 4 действительно находится справа.",
+          "kk": "Бастапқы массивтің максимумы 4 шынымен оң жақта тұр.",
+          "en": "The original maximum 4 is indeed at the right end."
+        },
+        "trap": {
+          "ru": "Один проход не обязательно полностью сортирует массив: 3 и 2 ещё стоят не по порядку.",
+          "kk": "Бір өту массивті міндетті түрде толық сұрыптамайды: 3 пен 2 әлі реттелмеген.",
+          "en": "One pass need not fully sort the array: 3 and 2 are still out of order."
+        },
+        "alternative": {
+          "ru": "Можно рассуждать об инварианте: после сравнения в правой позиции находится максимум просмотренного префикса.",
+          "kk": "Инвариант арқылы ойлауға болады: салыстырудан кейін оң жақ орында қаралған префикстің максимумы тұрады.",
+          "en": "Use the invariant: after each comparison the right position holds the maximum of the scanned prefix."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После одного такого прохода по [7,2,9,1] какой элемент будет последним?",
+            "kk": "[7,2,9,1] тізімі бойынша осындай бір өтуден кейін соңғы элемент қандай?",
+            "en": "After one such pass over [7,2,9,1], which element is last?"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "[2,7,9,1]→[2,7,9,1]→[2,7,1,9].",
+            "kk": "[2,7,9,1]→[2,7,9,1]→[2,7,1,9].",
+            "en": "[2,7,9,1]→[2,7,9,1]→[2,7,1,9]."
           }
         }
       }
