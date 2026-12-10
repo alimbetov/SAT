@@ -30,7 +30,18 @@ class ExtraLessonTest {
                 for(int d=1;d<=3;d++)complete &= bank.progressiveHint(b.id(),n,lang,d).isPresent();
                 if(complete)guided++;
             }
-            assertEquals(945,guided);
+            assertEquals(1005,guided);
+        }
+    }
+    @Test void advancedQuadraticPolynomialExponentialHints(){
+        var bank=new QuestionBank(new ObjectMapper());
+        for(String lang:new String[]{"en","ru","kk"})for(int n:new int[]{41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140}){
+            var distinct=new java.util.HashSet<String>();
+            for(int depth=1;depth<=3;depth++){
+                var hint=bank.progressiveHint("dv",n,lang,depth).orElseThrow();
+                assertFalse(hint.isBlank(),"dv/"+n);
+                assertTrue(distinct.add(hint),"dv/"+n);
+            }
         }
     }
     @Test void entireCanonicalExtraBankMapsInEveryLanguage(){

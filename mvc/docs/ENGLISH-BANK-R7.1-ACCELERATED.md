@@ -32,3 +32,6 @@ Sixteen original author candidates, four per domain, with localized H1–H3, EXT
 
 ## RELEASE-R2A / R3A.1 — canonical integration and Equivalent Expressions
 Eight EF candidates 109–116 integrated from draft 7a71590166ec3e65d3525340d9b2c05a48d60ee3; clarified EF-111 stem to explicitly express loss of interest. EF 116 (29 per provisional level), RW 120, English 336, global EXTRA 1285. Added individual EN/RU/KK H1–H3 to 20 existing Equivalent Expressions tasks, preserving prior records and keys. Advanced Math guided 40/180, global guided 945/1285. Remaining English milestone 16; existing Math guided debt 340. Author and structural checks only; exact-SHA CI, independent semantic/linguistic review and answer-leakage review pending.
+
+## RELEASE-R3A.2–4 — quadratic, polynomial and exponential individual coaching
+60 existing Advanced Math records receive item-specific EN/RU/KK H1–H3. No question, answer, transfer or prior hint replaced. Advanced Math guided 100/180; global guided 1005/1285. Structural author checks only; independent semantic and answer-leakage review and exact-SHA CI pending. Remaining Advanced Math 80, Geometry 80, Math Diagnostic 120; English milestone 16 new items.
