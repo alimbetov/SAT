@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.2A: 40 Advanced Math diagnostic items localized (stems, options, explanations); original EN keys retained. Independent language review pending.",
+  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.2A: 40 Advanced Math diagnostic items localized (stems, options, explanations); original EN keys retained. Independent language review pending. R5.2B: 20 more localized diagnostic math items; 60/120 total, independent review pending.",
   "questions": [
     {
       "id": "D1-ADV-01-Q1",
@@ -2060,9 +2060,39 @@
       "key": "C",
       "answer_en": "−2 and 2",
       "explanation": {
-        "en": "Set x²=4: x=−2 or 2; both have y=4."
+        "en": "Set x²=4: x=−2 or 2; both have y=4.",
+        "ru": "Приравниваем y: x²=4. Оба числа −2 и 2 дают квадрат 4.",
+        "kk": "y мәндерін теңестіреміз: x²=4. −2 және 2 сандарының квадраты 4-ке тең."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "For y=x² and y=4, what x-values occur at intersections?",
+        "ru": "При каких x пересекаются графики y=x² и y=4?",
+        "kk": "y=x² және y=4 графиктері қандай x мәндерінде қиылысады?"
+      },
+      "options_localized": [
+        {
+          "en": "0 only",
+          "ru": "Только 0",
+          "kk": "Тек 0"
+        },
+        {
+          "en": "2 only",
+          "ru": "Только 2",
+          "kk": "Тек 2"
+        },
+        {
+          "en": "−2 and 2",
+          "ru": "−2 и 2",
+          "kk": "−2 және 2"
+        },
+        {
+          "en": "−4 and 4",
+          "ru": "−4 и 4",
+          "kk": "−4 және 4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-09-Q2",
@@ -2081,9 +2111,39 @@
       "key": "A",
       "answer_en": "(−1,1) and (2,4)",
       "explanation": {
-        "en": "Equate: x²=x+2 ⇒ (x−2)(x+1)=0; x=−1 gives y=1, x=2 gives y=4."
+        "en": "Equate: x²=x+2 ⇒ (x−2)(x+1)=0; x=−1 gives y=1, x=2 gives y=4.",
+        "ru": "x²=x+2, значит (x−2)(x+1)=0. Для x=−1 получаем y=1, для x=2 — y=4.",
+        "kk": "x²=x+2, демек (x−2)(x+1)=0. x=−1 үшін y=1, x=2 үшін y=4."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Which intersection points solve y=x² and y=x+2?",
+        "ru": "Какие точки пересечения являются решениями системы y=x² и y=x+2?",
+        "kk": "y=x² және y=x+2 жүйесінің шешімдері болатын қиылысу нүктелері қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "(−1,1) and (2,4)",
+          "ru": "(−1,1) и (2,4)",
+          "kk": "(−1,1) және (2,4)"
+        },
+        {
+          "en": "(1,1) and (2,4)",
+          "ru": "(1,1) и (2,4)",
+          "kk": "(1,1) және (2,4)"
+        },
+        {
+          "en": "(−2,4) and (1,1)",
+          "ru": "(−2,4) и (1,1)",
+          "kk": "(−2,4) және (1,1)"
+        },
+        {
+          "en": "(0,0) and (2,4)",
+          "ru": "(0,0) и (2,4)",
+          "kk": "(0,0) және (2,4)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-09-Q3",
@@ -2102,9 +2162,39 @@
       "key": "A",
       "answer_en": "0",
       "explanation": {
-        "en": "Squares of real numbers are nonnegative, so cannot equal −1."
+        "en": "Squares of real numbers are nonnegative, so cannot equal −1.",
+        "ru": "Квадрат действительного числа неотрицателен. Поэтому x²=−1 не имеет действительных решений.",
+        "kk": "Нақты санның квадраты теріс емес. Сондықтан x²=−1 теңдеуінің нақты шешімі жоқ."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "How many real intersections do y=x² and y=−1 have?",
+        "ru": "Сколько действительных точек пересечения у y=x² и y=−1?",
+        "kk": "y=x² және y=−1 графиктерінің неше нақты қиылысу нүктесі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "Infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-09-Q4",
@@ -2123,9 +2213,39 @@
       "key": "B",
       "answer_en": "1",
       "explanation": {
-        "en": "Equation x²=2x−1 ⇒ (x−1)²=0, a repeated root; the line is tangent."
+        "en": "Equation x²=2x−1 ⇒ (x−1)²=0, a repeated root; the line is tangent.",
+        "ru": "x²−2x+1=(x−1)²=0. Единственное значение x=1; прямая касается параболы в (1,1).",
+        "kk": "x²−2x+1=(x−1)²=0. Жалғыз x=1 мәні бар; түзу параболаға (1,1) нүктесінде жанасады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "How many intersections do y=x² and y=2x−1 have?",
+        "ru": "Сколько точек пересечения у y=x² и y=2x−1?",
+        "kk": "y=x² және y=2x−1 графиктері неше нүктеде қиылысады?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ADV-09-Q5",
@@ -2144,9 +2264,39 @@
       "key": "B",
       "answer_en": "−1 and 3",
       "explanation": {
-        "en": "Set x²=2x+3 ⇒ x²−2x−3=(x−3)(x+1)=0; x=3 or x=−1."
+        "en": "Set x²=2x+3 ⇒ x²−2x−3=(x−3)(x+1)=0; x=3 or x=−1.",
+        "ru": "x²−2x−3=(x−3)(x+1)=0. Получаем x=3 и x=−1.",
+        "kk": "x²−2x−3=(x−3)(x+1)=0. x=3 және x=−1 шығады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "The system y=2x+3 and y=x² has which x-coordinates of intersections?",
+        "ru": "Найдите абсциссы точек пересечения y=2x+3 и y=x².",
+        "kk": "y=2x+3 және y=x² графиктерінің қиылысу нүктелерінің абсциссаларын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "−3 and 1",
+          "ru": "−3 и 1",
+          "kk": "−3 және 1"
+        },
+        {
+          "en": "−1 and 3",
+          "ru": "−1 и 3",
+          "kk": "−1 және 3"
+        },
+        {
+          "en": "1 and 3",
+          "ru": "1 и 3",
+          "kk": "1 және 3"
+        },
+        {
+          "en": "−3 and −1",
+          "ru": "−3 и −1",
+          "kk": "−3 және −1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-02-Q1",
@@ -2165,9 +2315,39 @@
       "key": "B",
       "answer_en": "(2, 5)",
       "explanation": {
-        "en": "Substitute x=2,y=5: 2·2+5=9. For the other points the left side is 8, 10, or 8."
+        "en": "Substitute x=2,y=5: 2·2+5=9. For the other points the left side is 8, 10, or 8.",
+        "ru": "Подставляем координаты (2,5): 2·2+5=9. Для остальных вариантов получаем 8, 10 и 8.",
+        "kk": "(2,5) координаталарын қоямыз: 2·2+5=9. Қалған нұсқалар үшін 8, 10 және 8 шығады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Which point satisfies the equation 2x + y = 9?",
+        "ru": "Какая точка удовлетворяет уравнению 2x+y=9?",
+        "kk": "Қай нүкте 2x+y=9 теңдеуін қанағаттандырады?"
+      },
+      "options_localized": [
+        {
+          "en": "(2, 4)",
+          "ru": "(2, 4)",
+          "kk": "(2, 4)"
+        },
+        {
+          "en": "(2, 5)",
+          "ru": "(2, 5)",
+          "kk": "(2, 5)"
+        },
+        {
+          "en": "(3, 4)",
+          "ru": "(3, 4)",
+          "kk": "(3, 4)"
+        },
+        {
+          "en": "(1, 6)",
+          "ru": "(1, 6)",
+          "kk": "(1, 6)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-02-Q2",
@@ -2186,9 +2366,39 @@
       "key": "B",
       "answer_en": "10",
       "explanation": {
-        "en": "Substitute x=4: y=3·4−2=10."
+        "en": "Substitute x=4: y=3·4−2=10.",
+        "ru": "Подставляем 4: y=3·4−2=12−2=10.",
+        "kk": "4-ті қоямыз: y=3·4−2=12−2=10."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "If y = 3x − 2, what is y when x = 4?",
+        "ru": "Если y=3x−2, чему равно y при x=4?",
+        "kk": "y=3x−2 болса, x=4 кезінде y неге тең?"
+      },
+      "options_localized": [
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        },
+        {
+          "en": "10",
+          "ru": "10",
+          "kk": "10"
+        },
+        {
+          "en": "12",
+          "ru": "12",
+          "kk": "12"
+        },
+        {
+          "en": "14",
+          "ru": "14",
+          "kk": "14"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-02-Q3",
@@ -2207,9 +2417,39 @@
       "key": "C",
       "answer_en": "y = 2x + 1",
       "explanation": {
-        "en": "Slope (7−3)/(3−1)=2. Using (1,3), intercept b=1, so y=2x+1."
+        "en": "Slope (7−3)/(3−1)=2. Using (1,3), intercept b=1, so y=2x+1.",
+        "ru": "m=(7−3)/(3−1)=2. Из 3=2·1+b следует b=1. Уравнение y=2x+1.",
+        "kk": "m=(7−3)/(3−1)=2. 3=2·1+b теңдігінен b=1. Теңдеу y=2x+1."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A line passes through (1, 3) and (3, 7). Which equation describes it?",
+        "ru": "Прямая проходит через (1,3) и (3,7). Какое уравнение её описывает?",
+        "kk": "Түзу (1,3) және (3,7) нүктелері арқылы өтеді. Оны қай теңдеу сипаттайды?"
+      },
+      "options_localized": [
+        {
+          "en": "y = x + 2",
+          "ru": "y = x + 2",
+          "kk": "y = x + 2"
+        },
+        {
+          "en": "y = 3x",
+          "ru": "y = 3x",
+          "kk": "y = 3x"
+        },
+        {
+          "en": "y = 2x + 1",
+          "ru": "y = 2x + 1",
+          "kk": "y = 2x + 1"
+        },
+        {
+          "en": "y = 2x − 1",
+          "ru": "y = 2x − 1",
+          "kk": "y = 2x − 1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-02-Q4",
@@ -2228,9 +2468,39 @@
       "key": "C",
       "answer_en": "y = (2/3)x − 4",
       "explanation": {
-        "en": "−3y=12−2x, hence y=(2/3)x−4. Dividing by a negative reverses both signs."
+        "en": "−3y=12−2x, hence y=(2/3)x−4. Dividing by a negative reverses both signs.",
+        "ru": "−3y=12−2x. Делим каждый член на −3: y=(2/3)x−4.",
+        "kk": "−3y=12−2x. Әр мүшені −3-ке бөлеміз: y=(2/3)x−4."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Which is an equivalent form of 2x − 3y = 12?",
+        "ru": "Какое уравнение равносильно 2x−3y=12?",
+        "kk": "Қай теңдеу 2x−3y=12 теңдеуіне мәндес?"
+      },
+      "options_localized": [
+        {
+          "en": "y = (2/3)x + 4",
+          "ru": "y = (2/3)x + 4",
+          "kk": "y = (2/3)x + 4"
+        },
+        {
+          "en": "y = −(2/3)x − 4",
+          "ru": "y = −(2/3)x − 4",
+          "kk": "y = −(2/3)x − 4"
+        },
+        {
+          "en": "y = (2/3)x − 4",
+          "ru": "y = (2/3)x − 4",
+          "kk": "y = (2/3)x − 4"
+        },
+        {
+          "en": "y = 2x − 4",
+          "ru": "y = 2x − 4",
+          "kk": "y = 2x − 4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-02-Q5",
@@ -2249,9 +2519,39 @@
       "key": "C",
       "answer_en": "57",
       "explanation": {
-        "en": "Fixed fee plus variable cost: 12+5·9=57, not just 5·9."
+        "en": "Fixed fee plus variable cost: 12+5·9=57, not just 5·9.",
+        "ru": "Фиксированная плата плюс переменная: 12+5·9=57 долларов.",
+        "kk": "Тұрақты ақыға айнымалы ақыны қосамыз: 12+5·9=57 доллар."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A club charges a $12 registration fee and $5 per visit. Its total cost is y = 12 + 5x. What is y for 9 visits?",
+        "ru": "Клуб взимает $12 за регистрацию и $5 за посещение. y=12+5x. Найдите y при 9 посещениях.",
+        "kk": "Клуб тіркелуге $12 және әр келуге $5 алады. y=12+5x. 9 рет келгендегі y мәнін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "45",
+          "ru": "45",
+          "kk": "45"
+        },
+        {
+          "en": "52",
+          "ru": "52",
+          "kk": "52"
+        },
+        {
+          "en": "57",
+          "ru": "57",
+          "kk": "57"
+        },
+        {
+          "en": "108",
+          "ru": "108",
+          "kk": "108"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-03-Q1",
@@ -2270,9 +2570,39 @@
       "key": "B",
       "answer_en": "2",
       "explanation": {
-        "en": "Slope is change in y divided by change in x: (13−5)/(6−2)=8/4=2."
+        "en": "Slope is change in y divided by change in x: (13−5)/(6−2)=8/4=2.",
+        "ru": "m=Δy/Δx=(13−5)/(6−2)=8/4=2. Не меняем порядок точек в одной из разностей.",
+        "kk": "m=Δy/Δx=(13−5)/(6−2)=8/4=2. Айырмалардың бірінде нүктелердің ретін өзгертпейміз."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What is the slope of the line through (2, 5) and (6, 13)?",
+        "ru": "Найдите угловой коэффициент прямой через (2,5) и (6,13).",
+        "kk": "(2,5) және (6,13) нүктелері арқылы өтетін түзудің бұрыштық коэффициентін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-03-Q2",
@@ -2291,9 +2621,39 @@
       "key": "D",
       "answer_en": "7",
       "explanation": {
-        "en": "At x=0, y=7, so the y-intercept is 7."
+        "en": "At x=0, y=7, so the y-intercept is 7.",
+        "ru": "На оси y значение x=0. Тогда y=−3·0+7=7.",
+        "kk": "y осінде x=0. Сонда y=−3·0+7=7."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "What is the y-intercept of y = −3x + 7?",
+        "ru": "Найдите ординату пересечения y=−3x+7 с осью y.",
+        "kk": "y=−3x+7 түзуінің y осімен қиылысу нүктесінің ординатасын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "−3",
+          "ru": "−3",
+          "kk": "−3"
+        },
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-03-Q3",
@@ -2312,9 +2672,39 @@
       "key": "B",
       "answer_en": "−7",
       "explanation": {
-        "en": "f(−2)=4·(−2)+1=−8+1=−7. Multiply the negative input first; then add the constant term 1."
+        "en": "f(−2)=4·(−2)+1=−8+1=−7. Multiply the negative input first; then add the constant term 1.",
+        "ru": "f(−2)=4·(−2)+1=−8+1=−7. Сначала умножение.",
+        "kk": "f(−2)=4·(−2)+1=−8+1=−7. Алдымен көбейту орындалады."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "For f(x) = 4x + 1, what is f(−2)?",
+        "ru": "Для f(x)=4x+1 найдите f(−2).",
+        "kk": "f(x)=4x+1 үшін f(−2) мәнін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "−9",
+          "ru": "−9",
+          "kk": "−9"
+        },
+        {
+          "en": "−7",
+          "ru": "−7",
+          "kk": "−7"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        },
+        {
+          "en": "9",
+          "ru": "9",
+          "kk": "9"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-03-Q4",
@@ -2333,9 +2723,39 @@
       "key": "C",
       "answer_en": "They are parallel distinct lines",
       "explanation": {
-        "en": "Equal slopes (2) but different y-intercepts give parallel, nonidentical lines."
+        "en": "Equal slopes (2) but different y-intercepts give parallel, nonidentical lines.",
+        "ru": "Оба угловых коэффициента равны 2, но свободные члены 1 и −4 различны. Прямые параллельны и не совпадают.",
+        "kk": "Екі бұрыштық коэффициент те 2-ге тең, бірақ бос мүшелері 1 және −4 әртүрлі. Түзулер параллель, беттеспейді."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "How are the graphs of y = 2x + 1 and y = 2x − 4 related?",
+        "ru": "Как расположены графики y=2x+1 и y=2x−4?",
+        "kk": "y=2x+1 және y=2x−4 графиктері қалай орналасқан?"
+      },
+      "options_localized": [
+        {
+          "en": "They intersect at one point",
+          "ru": "Пересекаются в одной точке",
+          "kk": "Бір нүктеде қиылысады"
+        },
+        {
+          "en": "They are the same line",
+          "ru": "Совпадают",
+          "kk": "Беттеседі"
+        },
+        {
+          "en": "They are parallel distinct lines",
+          "ru": "Параллельны и не совпадают",
+          "kk": "Параллель, беттеспейді"
+        },
+        {
+          "en": "They are perpendicular",
+          "ru": "Перпендикулярны",
+          "kk": "Перпендикуляр"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-03-Q5",
@@ -2354,9 +2774,39 @@
       "key": "C",
       "answer_en": "C(n)=10+4n",
       "explanation": {
-        "en": "Separate fixed fee 10 from cost per class 4n: C(n)=10+4n."
+        "en": "Separate fixed fee 10 from cost per class 4n: C(n)=10+4n.",
+        "ru": "Постоянная часть 10, переменная 4n. Поэтому C(n)=10+4n.",
+        "kk": "Тұрақты бөлік 10, айнымалы бөлік 4n. Сондықтан C(n)=10+4n."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A gym charges $10 once plus $4 per class. Which function gives the cost C(n) after n classes?",
+        "ru": "Спортзал взимает $10 один раз и $4 за занятие. Какая функция задаёт стоимость C(n) для n занятий?",
+        "kk": "Спортзал бір рет $10 және әр сабаққа $4 алады. n сабақтың C(n) құнын қай функция береді?"
+      },
+      "options_localized": [
+        {
+          "en": "C(n)=14n",
+          "ru": "C(n)=14n",
+          "kk": "C(n)=14n"
+        },
+        {
+          "en": "C(n)=10n+4",
+          "ru": "C(n)=10n+4",
+          "kk": "C(n)=10n+4"
+        },
+        {
+          "en": "C(n)=10+4n",
+          "ru": "C(n)=10+4n",
+          "kk": "C(n)=10+4n"
+        },
+        {
+          "en": "C(n)=4+10/n",
+          "ru": "C(n)=4+10/n",
+          "kk": "C(n)=4+10/n"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-04-Q1",
@@ -2375,9 +2825,39 @@
       "key": "C",
       "answer_en": "(5,3)",
       "explanation": {
-        "en": "Add both equations: 2x=10 so x=5, then y=3."
+        "en": "Add both equations: 2x=10 so x=5, then y=3.",
+        "ru": "Складываем уравнения: 2x=10, x=5. Подставляем в первое: y=8−5=3.",
+        "kk": "Теңдеулерді қосамыз: 2x=10, x=5. Бірінші теңдеуге қойсақ, y=8−5=3."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve x + y = 8 and x − y = 2.",
+        "ru": "Решите систему x+y=8 и x−y=2.",
+        "kk": "x+y=8 және x−y=2 жүйесін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "(3,5)",
+          "ru": "(3,5)",
+          "kk": "(3,5)"
+        },
+        {
+          "en": "(4,4)",
+          "ru": "(4,4)",
+          "kk": "(4,4)"
+        },
+        {
+          "en": "(5,3)",
+          "ru": "(5,3)",
+          "kk": "(5,3)"
+        },
+        {
+          "en": "(6,2)",
+          "ru": "(6,2)",
+          "kk": "(6,2)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-04-Q2",
@@ -2396,9 +2876,39 @@
       "key": "B",
       "answer_en": "(4,8)",
       "explanation": {
-        "en": "Substitute y=2x into x+y=12: 3x=12, x=4 and y=8."
+        "en": "Substitute y=2x into x+y=12: 3x=12, x=4 and y=8.",
+        "ru": "Подставляем y=2x: x+2x=12, x=4, y=8. Проверка: 4+8=12.",
+        "kk": "y=2x мәнін қоямыз: x+2x=12, x=4, y=8. Тексеру: 4+8=12."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "Solve y = 2x and x + y = 12.",
+        "ru": "Решите систему y=2x и x+y=12.",
+        "kk": "y=2x және x+y=12 жүйесін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "(3,6)",
+          "ru": "(3,6)",
+          "kk": "(3,6)"
+        },
+        {
+          "en": "(4,8)",
+          "ru": "(4,8)",
+          "kk": "(4,8)"
+        },
+        {
+          "en": "(6,12)",
+          "ru": "(6,12)",
+          "kk": "(6,12)"
+        },
+        {
+          "en": "(8,4)",
+          "ru": "(8,4)",
+          "kk": "(8,4)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-04-Q3",
@@ -2417,9 +2927,39 @@
       "key": "B",
       "answer_en": "3",
       "explanation": {
-        "en": "Add equations: 4x=12, so x=3. Then y=2."
+        "en": "Add equations: 4x=12, so x=3. Then y=2.",
+        "ru": "Сложение устраняет y: 4x=12, x=3. Затем y=2.",
+        "kk": "Қосу арқылы y жойылады: 4x=12, x=3. Кейін y=2."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "The system is 3x + y = 11 and x − y = 1. What is x?",
+        "ru": "В системе 3x+y=11 и x−y=1 найдите x.",
+        "kk": "3x+y=11 және x−y=1 жүйесінен x мәнін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "5",
+          "ru": "5",
+          "kk": "5"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-04-Q4",
@@ -2438,9 +2978,39 @@
       "key": "A",
       "answer_en": "No solutions",
       "explanation": {
-        "en": "Both lines have slope 2 but different intercepts; they never meet."
+        "en": "Both lines have slope 2 but different intercepts; they never meet.",
+        "ru": "Приравниваем: 2x+1=2x−4, получаем 1=−4. Противоречие: решений нет.",
+        "kk": "Теңестіреміз: 2x+1=2x−4, 1=−4 шығады. Қайшылық: шешімі жоқ."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "How many solutions does the system y = 2x + 1 and y = 2x − 4 have?",
+        "ru": "Сколько решений у системы y=2x+1 и y=2x−4?",
+        "kk": "y=2x+1 және y=2x−4 жүйесінің неше шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "No solutions",
+          "ru": "Нет решений",
+          "kk": "Шешімі жоқ"
+        },
+        {
+          "en": "Exactly one",
+          "ru": "Ровно одно",
+          "kk": "Дәл біреу"
+        },
+        {
+          "en": "Exactly two",
+          "ru": "Ровно два",
+          "kk": "Дәл екеу"
+        },
+        {
+          "en": "Infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-04-Q5",
@@ -2459,9 +3029,39 @@
       "key": "C",
       "answer_en": "6",
       "explanation": {
-        "en": "Let a be adult and c child: a+c=13 and 8a+5c=83. Subtract 5(a+c)=65: 3a=18, so a=6."
+        "en": "Let a be adult and c child: a+c=13 and 8a+5c=83. Subtract 5(a+c)=65: 3a=18, so a=6.",
+        "ru": "a+c=13, 8a+5c=83. Вычитаем 5(a+c)=65: 3a=18, a=6. Проверка: 6·8+7·5=83.",
+        "kk": "a+c=13, 8a+5c=83. 5(a+c)=65 теңдігін азайтамыз: 3a=18, a=6. Тексеру: 6·8+7·5=83."
       },
-      "quality": "legacy_import_candidate"
+      "quality": "legacy_import_candidate",
+      "stem": {
+        "en": "A theater sold 13 tickets: adult tickets cost $8, child tickets $5, and total receipts were $83. How many adult tickets were sold?",
+        "ru": "Театр продал 13 билетов. Взрослый билет стоит $8, детский $5, выручка $83. Сколько взрослых билетов продано?",
+        "kk": "Театр 13 билет сатты. Ересек билеті $8, бала билеті $5, түсім $83. Неше ересек билеті сатылды?"
+      },
+      "options_localized": [
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "5",
+          "ru": "5",
+          "kk": "5"
+        },
+        {
+          "en": "6",
+          "ru": "6",
+          "kk": "6"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "D1-ALG-05-Q1",
