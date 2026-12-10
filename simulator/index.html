@@ -125,7 +125,12 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 [data-learning-mode=junior] .ka-diagram-cell{flex-basis:100%;padding:14px;font-size:1.05rem;line-height:1.6}
 [data-learning-mode=junior] .ka-memory-card,[data-learning-mode=junior] .ka-recall-card{font-size:1.05rem;line-height:1.7}
 [data-learning-mode=senior] .ka-diagram-cell{flex-basis:145px}
+/* R8-RQ: keep localized action labels inside narrow cards without clipping. */
+.ka-recall-actions,.ka-step-controls{min-width:0;max-width:100%}
+.ka-recall-actions button,.ka-step-controls button{min-width:0;overflow-wrap:anywhere;box-sizing:border-box}
+.ka-recall-card textarea{min-width:0;max-width:100%}
 @media(max-width:520px){.ka-recall-actions button{flex:1 1 100%}[data-learning-mode] .ka-diagram-cell{flex-basis:100%}}
+@media(max-width:360px){#questionPanel{padding:12px}#feedback{padding:12px}.ka-recall-card,.ka-memory-card{padding:9px}.ka-recall-actions button{width:100%;padding-inline:8px}.ka-step-controls button{flex-basis:100%}}
 /* END DESIGN R5.1A CSS */
 </style>
 </head>
