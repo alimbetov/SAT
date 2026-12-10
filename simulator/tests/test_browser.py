@@ -1110,6 +1110,8 @@ class SimulatorTests(unittest.TestCase):
         self.select_hero("Iron Man")
         self.page.locator("#heroMemoryOpen").click()
         expect(self.page.locator("#librarySummary")).to_have_text("452 материалов",timeout=15000)
+        self.page.locator("#libraryBank").select_option("fm")
+        expect(self.page.locator("#librarySummary")).to_have_text("40 материалов")
         card=self.page.locator('.library-card[data-question="R13-FM-001"]')
         expect(card.locator("button")).to_have_text("Решить задание")
         card.locator("button").click()
