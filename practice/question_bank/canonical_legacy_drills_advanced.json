@@ -6146,7 +6146,88 @@
           "kk": "3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Уравнение x²=c при c>0 имеет два корня ±√c, при c=0 один, при c<0 нет действительных корней.",
+          "kk": "c>0 болса x²=c теңдеуінің ±√c екі түбірі бар, c=0 болса біреу, c<0 болса нақты түбір жоқ.",
+          "en": "For x²=c there are two real roots ±√c if c>0, one if c=0, none if c<0."
+        },
+        "hint": {
+          "ru": "Сравни правую часть с нулём и учти оба знака корня.",
+          "kk": "Оң жақты нөлмен салыстыр және түбірдің екі таңбасын ескер.",
+          "en": "Compare the right side to zero and consider both root signs."
+        },
+        "steps": [
+          {
+            "ru": "x²=9",
+            "kk": "x²=9",
+            "en": "x²=9"
+          },
+          {
+            "ru": "x=±√9",
+            "kk": "x=±√9",
+            "en": "x=±√9"
+          },
+          {
+            "ru": "x=−3,3",
+            "kk": "x=−3,3",
+            "en": "x=−3,3"
+          }
+        ],
+        "check": {
+          "ru": "(−3)²=3²=9",
+          "kk": "(−3)²=3²=9",
+          "en": "(−3)²=3²=9"
+        },
+        "trap": {
+          "ru": "Арифметический квадратный корень неотрицателен, но уравнение может иметь отрицательный корень.",
+          "kk": "Арифметикалық квадрат түбір теріс емес, бірақ теңдеудің теріс түбірі болуы мүмкін.",
+          "en": "The principal square root is nonnegative, but an equation can have a negative root."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько различных действительных решений? x²=36",
+            "kk": "Неше түрлі нақты шешім бар? x²=36",
+            "en": "How many distinct real solutions? x²=36"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "x=±6",
+            "kk": "x=±6",
+            "en": "x=±6"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "9>0",
+            "kk": "9>0",
+            "en": "9>0"
+          },
+          "1": {
+            "ru": "−3≠3",
+            "kk": "−3≠3",
+            "en": "−3≠3"
+          },
+          "2": {
+            "ru": "x=−3,3",
+            "kk": "x=−3,3",
+            "en": "x=−3,3"
+          },
+          "3": {
+            "ru": "x²=9 ⇒ x=±3",
+            "kk": "x²=9 ⇒ x=±3",
+            "en": "x²=9 ⇒ x=±3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-02",
@@ -6169,7 +6250,66 @@
         "ru": "Решите 3^x=27.",
         "kk": "3^x=27 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При b>0, b≠1 из b^u=b^v следует u=v.",
+          "kk": "b>0, b≠1 кезінде b^u=b^v теңдігінен u=v шығады.",
+          "en": "For b>0, b≠1, equality b^u=b^v implies u=v."
+        },
+        "hint": {
+          "ru": "Запиши обе части как степени одного основания.",
+          "kk": "Екі жақты бір негіздің дәрежелері түрінде жаз.",
+          "en": "Write both sides as powers of the same base."
+        },
+        "steps": [
+          {
+            "ru": "27=3·3·3",
+            "kk": "27=3·3·3",
+            "en": "27=3·3·3"
+          },
+          {
+            "ru": "27=3³",
+            "kk": "27=3³",
+            "en": "27=3³"
+          },
+          {
+            "ru": "3^x=3³ ⇒ x=3",
+            "kk": "3^x=3³ ⇒ x=3",
+            "en": "3^x=3³ ⇒ x=3"
+          }
+        ],
+        "check": {
+          "ru": "3³=27",
+          "kk": "3³=27",
+          "en": "3³=27"
+        },
+        "trap": {
+          "ru": "Не путай основание и показатель степени.",
+          "kk": "Негіз бен дәреже көрсеткішін шатастырма.",
+          "en": "Do not confuse the base with the exponent."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: 5^x=125",
+            "kk": "x-ті тап: 5^x=125",
+            "en": "Find x: 5^x=125"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "125=5³",
+            "kk": "125=5³",
+            "en": "125=5³"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-03",
@@ -6221,7 +6361,88 @@
           "kk": "±4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Уравнение x²=c при c>0 имеет два корня ±√c, при c=0 один, при c<0 нет действительных корней.",
+          "kk": "c>0 болса x²=c теңдеуінің ±√c екі түбірі бар, c=0 болса біреу, c<0 болса нақты түбір жоқ.",
+          "en": "For x²=c there are two real roots ±√c if c>0, one if c=0, none if c<0."
+        },
+        "hint": {
+          "ru": "Сравни правую часть с нулём и учти оба знака корня.",
+          "kk": "Оң жақты нөлмен салыстыр және түбірдің екі таңбасын ескер.",
+          "en": "Compare the right side to zero and consider both root signs."
+        },
+        "steps": [
+          {
+            "ru": "x²=4",
+            "kk": "x²=4",
+            "en": "x²=4"
+          },
+          {
+            "ru": "x=±√4",
+            "kk": "x=±√4",
+            "en": "x=±√4"
+          },
+          {
+            "ru": "x=−2,2",
+            "kk": "x=−2,2",
+            "en": "x=−2,2"
+          }
+        ],
+        "check": {
+          "ru": "y(−2)=y(2)=4",
+          "kk": "y(−2)=y(2)=4",
+          "en": "y(−2)=y(2)=4"
+        },
+        "trap": {
+          "ru": "Арифметический квадратный корень неотрицателен, но уравнение может иметь отрицательный корень.",
+          "kk": "Арифметикалық квадрат түбір теріс емес, бірақ теңдеудің теріс түбірі болуы мүмкін.",
+          "en": "The principal square root is nonnegative, but an equation can have a negative root."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²=49",
+            "kk": "Үлкен нақты түбірді тап: x²=49",
+            "en": "Find the larger real root: x²=49"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "x=±7",
+            "kk": "x=±7",
+            "en": "x=±7"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "0²=0",
+            "kk": "0²=0",
+            "en": "0²=0"
+          },
+          "2 only": {
+            "ru": "(−2)²=4",
+            "kk": "(−2)²=4",
+            "en": "(−2)²=4"
+          },
+          "±2": {
+            "ru": "(±2)²=4",
+            "kk": "(±2)²=4",
+            "en": "(±2)²=4"
+          },
+          "±4": {
+            "ru": "(±4)²=16",
+            "kk": "(±4)²=16",
+            "en": "(±4)²=16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-04",
@@ -6244,7 +6465,66 @@
         "ru": "Для y=x+1 и y=x²−1 найдите положительную абсциссу пересечения.",
         "kk": "y=x+1 және y=x²−1 үшін қиылысудың оң абсциссасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Точка пересечения графиков y=f(x), y=g(x) удовлетворяет f(x)=g(x). Найденные x определяют y.",
+          "kk": "y=f(x), y=g(x) графиктерінің қиылысу нүктесі f(x)=g(x) шартын қанағаттандырады. Табылған x арқылы y анықталады.",
+          "en": "An intersection of y=f(x) and y=g(x) satisfies f(x)=g(x); each x gives its y."
+        },
+        "hint": {
+          "ru": "Приравняй правые части и приведи к уравнению относительно x.",
+          "kk": "Оң жақтарды теңестіріп, x-ке қатысты теңдеуге келтір.",
+          "en": "Set the right sides equal and reduce to an equation in x."
+        },
+        "steps": [
+          {
+            "ru": "x+1=x²−1",
+            "kk": "x+1=x²−1",
+            "en": "x+1=x²−1"
+          },
+          {
+            "ru": "x²−x−2=0",
+            "kk": "x²−x−2=0",
+            "en": "x²−x−2=0"
+          },
+          {
+            "ru": "(x−2)(x+1)=0 ⇒ x=2,−1",
+            "kk": "(x−2)(x+1)=0 ⇒ x=2,−1",
+            "en": "(x−2)(x+1)=0 ⇒ x=2,−1"
+          }
+        ],
+        "check": {
+          "ru": "x=2 ⇒ 3=3",
+          "kk": "x=2 ⇒ 3=3",
+          "en": "x=2 ⇒ 3=3"
+        },
+        "trap": {
+          "ru": "Если просят координату y, подставь найденный x в функцию; проверь обе исходные формулы.",
+          "kk": "y координатасы сұралса, табылған x-ті функцияға қой; екі бастапқы формуланы тексер.",
+          "en": "If asked for y, substitute x into a function and check both originals."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди положительный корень: y=x²; y=2x+8",
+            "kk": "Оң түбірді тап: y=x²; y=2x+8",
+            "en": "Find the positive root: y=x²; y=2x+8"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "x²−2x−8=(x−4)(x+2)=0",
+            "kk": "x²−2x−8=(x−4)(x+2)=0",
+            "en": "x²−2x−8=(x−4)(x+2)=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-05",
@@ -6296,7 +6576,88 @@
           "kk": "a=0"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если парабола и невертикальная прямая имеют ровно одну общую точку, после приравнивания получается квадратное уравнение с D=0.",
+          "kk": "Парабола мен вертикаль емес түзудің бір ғана ортақ нүктесі болса, теңестіргеннен кейін D=0 квадрат теңдеу шығады.",
+          "en": "A parabola and a nonvertical line with exactly one intersection yield a quadratic with discriminant D=0."
+        },
+        "hint": {
+          "ru": "Приравняй функции, затем используй D=b²−4ac.",
+          "kk": "Функцияларды теңестіріп, D=b²−4ac қолдан.",
+          "en": "Set the functions equal and use D=b²−4ac."
+        },
+        "steps": [
+          {
+            "ru": "ax²+bx+c=0; a≠0",
+            "kk": "ax²+bx+c=0; a≠0",
+            "en": "ax²+bx+c=0; a≠0"
+          },
+          {
+            "ru": "D=b²−4ac",
+            "kk": "D=b²−4ac",
+            "en": "D=b²−4ac"
+          },
+          {
+            "ru": "D=0 ⇒ x=−b/(2a)",
+            "kk": "D=0 ⇒ x=−b/(2a)",
+            "en": "D=0 ⇒ x=−b/(2a)"
+          }
+        ],
+        "check": {
+          "ru": "Двойной корень задаёт одну точку пересечения.",
+          "kk": "Қос түбір бір қиылысу нүктесін береді.",
+          "en": "A repeated root gives one intersection."
+        },
+        "trap": {
+          "ru": "Не приравнивай D к числу корней: D=0 означает один различный корень.",
+          "kk": "D-ны түбір санына теңестірме: D=0 бір түрлі түбірді білдіреді.",
+          "en": "Do not set D equal to the root count; D=0 means one distinct root."
+        },
+        "alternative": {
+          "ru": "Выдели полный квадрат и сравни минимальное значение с уровнем прямой.",
+          "kk": "Толық квадратты бөліп, ең кіші мәнді түзу деңгейімен салыстыр.",
+          "en": "Complete the square and compare the minimum with the line's level."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: y=x²; y=6x+k; D=0",
+            "kk": "k-ны тап: y=x²; y=6x+k; D=0",
+            "en": "Find k: y=x²; y=6x+k; D=0"
+          },
+          "answer": "-9",
+          "solution": {
+            "ru": "36+4k=0 ⇒ k=−9",
+            "kk": "36+4k=0 ⇒ k=−9",
+            "en": "36+4k=0 ⇒ k=−9"
+          }
+        },
+        "option_rationales": {
+          "D<0": {
+            "ru": "D<0 ⇒ 0 roots",
+            "kk": "D<0 ⇒ 0 roots",
+            "en": "D<0 ⇒ 0 roots"
+          },
+          "D=0": {
+            "ru": "D=0 ⇒ 1 root",
+            "kk": "D=0 ⇒ 1 root",
+            "en": "D=0 ⇒ 1 root"
+          },
+          "D>0": {
+            "ru": "D>0 ⇒ 2 roots",
+            "kk": "D>0 ⇒ 2 roots",
+            "en": "D>0 ⇒ 2 roots"
+          },
+          "a=0": {
+            "ru": "a=0 ⇒ not quadratic",
+            "kk": "a=0 ⇒ not quadratic",
+            "en": "a=0 ⇒ not quadratic"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-06",
@@ -6348,7 +6709,88 @@
           "kk": "Анықталу облысын елемеу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v в действительных числах нужны u≥0 и v≥0. При этих условиях квадратирование равносильно u=v².",
+          "kk": "Нақты сандарда √u=v үшін u≥0 және v≥0 керек. Осы шарттарда квадраттау u=v² теңдеуіне мәндес.",
+          "en": "For real √u=v, require u≥0 and v≥0. Under these conditions squaring is equivalent to u=v²."
+        },
+        "hint": {
+          "ru": "До квадратирования проверь область определения и знак правой части.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Before squaring, check the domain and the sign of the right side."
+        },
+        "steps": [
+          {
+            "ru": "√u=v ⇒ u≥0,v≥0",
+            "kk": "√u=v ⇒ u≥0,v≥0",
+            "en": "√u=v ⇒ u≥0,v≥0"
+          },
+          {
+            "ru": "u=v²",
+            "kk": "u=v²",
+            "en": "u=v²"
+          },
+          {
+            "ru": "√u=v",
+            "kk": "√u=v",
+            "en": "√u=v"
+          }
+        ],
+        "check": {
+          "ru": "Подстановка в исходное уравнение проверяет знак и значение.",
+          "kk": "Бастапқы теңдеуге қою таңба мен мәнді тексереді.",
+          "en": "Substitution in the original equation checks sign and value."
+        },
+        "trap": {
+          "ru": "Квадратирование без проверки знака может добавить посторонние корни.",
+          "kk": "Таңбаны тексермей квадраттау бөгде түбірлер қосуы мүмкін.",
+          "en": "Squaring without checking signs can introduce extraneous roots."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: √(x+12)=x",
+            "kk": "x-ті тап: √(x+12)=x",
+            "en": "Find x: √(x+12)=x"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "x≥0; x²−x−12=(x−4)(x+3)=0; x=4; √16=4",
+            "kk": "x≥0; x²−x−12=(x−4)(x+3)=0; x=4; √16=4",
+            "en": "x≥0; x²−x−12=(x−4)(x+3)=0; x=4; √16=4"
+          }
+        },
+        "option_rationales": {
+          "isolate→square→check": {
+            "ru": "Изолируй корень, учти знаки, квадратируй и проверь.",
+            "kk": "Түбірді жеке қалдыр, таңбаларды ескер, квадратта және тексер.",
+            "en": "Isolate, check signs, square and verify."
+          },
+          "divide by x always": {
+            "ru": "Деление на x может потерять x=0.",
+            "kk": "x-ке бөлу x=0-ді жоғалтуы мүмкін.",
+            "en": "Dividing by x may lose x=0."
+          },
+          "factor first always": {
+            "ru": "Разложение не всегда возможно до квадратирования.",
+            "kk": "Квадраттаудан бұрын жіктеу әрқашан мүмкін емес.",
+            "en": "Factoring may not be possible before squaring."
+          },
+          "ignore domain": {
+            "ru": "Игнорирование ОДЗ допускает недействительные выражения.",
+            "kk": "ОДЗ-ны елемеу жарамсыз өрнектерге әкеледі.",
+            "en": "Ignoring the domain admits undefined expressions."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-07",
@@ -6400,7 +6842,88 @@
           "kk": "Өлшем бірліктерін түрлендіру"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дробь определена только при ненулевом знаменателе; умножение на общий знаменатель равносильно на этой области.",
+          "kk": "Бөлшек бөлім нөл емес кезде ғана анықталған; ортақ бөлімге көбейту осы облыста мәндес.",
+          "en": "A fraction requires a nonzero denominator; multiplication by a common denominator is equivalent on that domain."
+        },
+        "hint": {
+          "ru": "Выпиши все запрещённые x, затем избавься от знаменателей.",
+          "kk": "Барлық тыйым салынған x мәндерін жаз, кейін бөлімдерден арыл.",
+          "en": "List all excluded x values before clearing denominators."
+        },
+        "steps": [
+          {
+            "ru": "D₁(x)≠0; D₂(x)≠0",
+            "kk": "D₁(x)≠0; D₂(x)≠0",
+            "en": "D₁(x)≠0; D₂(x)≠0"
+          },
+          {
+            "ru": "LCD≠0",
+            "kk": "LCD≠0",
+            "en": "LCD≠0"
+          },
+          {
+            "ru": "LCD·(LHS−RHS)=0",
+            "kk": "LCD·(LHS−RHS)=0",
+            "en": "LCD·(LHS−RHS)=0"
+          }
+        ],
+        "check": {
+          "ru": "Подстановка должна быть допустима во всех исходных дробях.",
+          "kk": "Қойылған мән барлық бастапқы бөлшектерде жарамды болуы тиіс.",
+          "en": "Substitution must be valid in every original fraction."
+        },
+        "trap": {
+          "ru": "Не возвращай исключённые значения после сокращения.",
+          "kk": "Қысқартқаннан кейін алынып тасталған мәндерді қайтарма.",
+          "en": "Do not restore excluded values after cancellation."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какое x исключено из области определения? 1/(x−8)=2/(x−8)",
+            "kk": "Қандай x анықталу облысынан алынады? 1/(x−8)=2/(x−8)",
+            "en": "Which x is excluded from the domain? 1/(x−8)=2/(x−8)"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "x−8≠0 ⇒ x≠8",
+            "kk": "x−8≠0 ⇒ x≠8",
+            "en": "x−8≠0 ⇒ x≠8"
+          }
+        },
+        "option_rationales": {
+          "restrictions": {
+            "ru": "Запреты определяются исходными знаменателями.",
+            "kk": "Шектеулер бастапқы бөлімдермен анықталады.",
+            "en": "Restrictions come from original denominators."
+          },
+          "square root": {
+            "ru": "Квадратный корень не требуется.",
+            "kk": "Квадрат түбір қажет емес.",
+            "en": "A square root is not required."
+          },
+          "vertex": {
+            "ru": "Вершина не определяет область дроби.",
+            "kk": "Төбе бөлшек облысын анықтамайды.",
+            "en": "A vertex does not determine a fraction's domain."
+          },
+          "unit conversion": {
+            "ru": "Единицы измерения не устраняют нулевой знаменатель.",
+            "kk": "Өлшем бірліктері нөл бөлімді жоймайды.",
+            "en": "Unit conversion cannot remove a zero denominator."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-08",
@@ -6452,7 +6975,88 @@
           "kk": "Бұрыштық коэффициент"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При b>0, b≠1 из b^u=b^v следует u=v.",
+          "kk": "b>0, b≠1 кезінде b^u=b^v теңдігінен u=v шығады.",
+          "en": "For b>0, b≠1, equality b^u=b^v implies u=v."
+        },
+        "hint": {
+          "ru": "Запиши обе части как степени одного основания.",
+          "kk": "Екі жақты бір негіздің дәрежелері түрінде жаз.",
+          "en": "Write both sides as powers of the same base."
+        },
+        "steps": [
+          {
+            "ru": "32=2⁵",
+            "kk": "32=2⁵",
+            "en": "32=2⁵"
+          },
+          {
+            "ru": "2^x=2⁵",
+            "kk": "2^x=2⁵",
+            "en": "2^x=2⁵"
+          },
+          {
+            "ru": "x=5",
+            "kk": "x=5",
+            "en": "x=5"
+          }
+        ],
+        "check": {
+          "ru": "2⁵=32",
+          "kk": "2⁵=32",
+          "en": "2⁵=32"
+        },
+        "trap": {
+          "ru": "Не путай основание и показатель степени.",
+          "kk": "Негіз бен дәреже көрсеткішін шатастырма.",
+          "en": "Do not confuse the base with the exponent."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: 3^x=81",
+            "kk": "x-ті тап: 3^x=81",
+            "en": "Find x: 3^x=81"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "81=3⁴",
+            "kk": "81=3⁴",
+            "en": "81=3⁴"
+          }
+        },
+        "option_rationales": {
+          "common base": {
+            "ru": "Общее основание сразу даёт показатель.",
+            "kk": "Ортақ негіз көрсеткішті бірден береді.",
+            "en": "A common base gives the exponent directly."
+          },
+          "quadratic formula": {
+            "ru": "Уравнение не квадратное.",
+            "kk": "Теңдеу квадраттық емес.",
+            "en": "This is not a quadratic equation."
+          },
+          "elimination": {
+            "ru": "Нет второй переменной для исключения.",
+            "kk": "Жоюға екінші айнымалы жоқ.",
+            "en": "There is no second variable to eliminate."
+          },
+          "slope": {
+            "ru": "Наклон не решает показательное уравнение.",
+            "kk": "Көлбеулік көрсеткіштік теңдеуді шешпейді.",
+            "en": "Slope does not solve an exponential equation."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-09",
@@ -6504,7 +7108,88 @@
           "kk": "x осінде жату"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Точка пересечения графиков y=f(x), y=g(x) удовлетворяет f(x)=g(x). Найденные x определяют y.",
+          "kk": "y=f(x), y=g(x) графиктерінің қиылысу нүктесі f(x)=g(x) шартын қанағаттандырады. Табылған x арқылы y анықталады.",
+          "en": "An intersection of y=f(x) and y=g(x) satisfies f(x)=g(x); each x gives its y."
+        },
+        "hint": {
+          "ru": "Приравняй правые части и приведи к уравнению относительно x.",
+          "kk": "Оң жақтарды теңестіріп, x-ке қатысты теңдеуге келтір.",
+          "en": "Set the right sides equal and reduce to an equation in x."
+        },
+        "steps": [
+          {
+            "ru": "(x₀,y₀)",
+            "kk": "(x₀,y₀)",
+            "en": "(x₀,y₀)"
+          },
+          {
+            "ru": "y₀=f(x₀)",
+            "kk": "y₀=f(x₀)",
+            "en": "y₀=f(x₀)"
+          },
+          {
+            "ru": "y₀=g(x₀)",
+            "kk": "y₀=g(x₀)",
+            "en": "y₀=g(x₀)"
+          }
+        ],
+        "check": {
+          "ru": "(2,4): y=x²; y=2x ⇒ 4=4",
+          "kk": "(2,4): y=x²; y=2x ⇒ 4=4",
+          "en": "(2,4): y=x²; y=2x ⇒ 4=4"
+        },
+        "trap": {
+          "ru": "Если просят координату y, подставь найденный x в функцию; проверь обе исходные формулы.",
+          "kk": "y координатасы сұралса, табылған x-ті функцияға қой; екі бастапқы формуланы тексер.",
+          "en": "If asked for y, substitute x into a function and check both originals."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Выполняются ли оба условия? Введи 1 (да) или 0 (нет): (2,5); y=x²+1; y=2x+1",
+            "kk": "Екі шарт та орындала ма? 1 (иә) не 0 (жоқ) енгіз: (2,5); y=x²+1; y=2x+1",
+            "en": "Do both conditions hold? Enter 1 (yes) or 0 (no): (2,5); y=x²+1; y=2x+1"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "2²+1=5; 2·2+1=5",
+            "kk": "2²+1=5; 2·2+1=5",
+            "en": "2²+1=5; 2·2+1=5"
+          }
+        },
+        "option_rationales": {
+          "satisfy one equation": {
+            "ru": "Одного равенства недостаточно.",
+            "kk": "Бір теңдік жеткіліксіз.",
+            "en": "One equality is insufficient."
+          },
+          "satisfy both equations": {
+            "ru": "Нужны оба равенства.",
+            "kk": "Екі теңдік те керек.",
+            "en": "Both equalities are required."
+          },
+          "have positive x": {
+            "ru": "Отрицательный x тоже возможен.",
+            "kk": "Теріс x те мүмкін.",
+            "en": "Negative x may also work."
+          },
+          "lie on x-axis": {
+            "ru": "y не обязан быть нулём.",
+            "kk": "y нөл болуы міндетті емес.",
+            "en": "y need not be zero."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-10",
@@ -6527,7 +7212,66 @@
         "ru": "Для y=x² и y=2x+3 найдите сумму абсцисс пересечений.",
         "kk": "y=x² және y=2x+3 үшін қиылысу абсциссаларының қосындысын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Точка пересечения графиков y=f(x), y=g(x) удовлетворяет f(x)=g(x). Найденные x определяют y.",
+          "kk": "y=f(x), y=g(x) графиктерінің қиылысу нүктесі f(x)=g(x) шартын қанағаттандырады. Табылған x арқылы y анықталады.",
+          "en": "An intersection of y=f(x) and y=g(x) satisfies f(x)=g(x); each x gives its y."
+        },
+        "hint": {
+          "ru": "Приравняй правые части и приведи к уравнению относительно x.",
+          "kk": "Оң жақтарды теңестіріп, x-ке қатысты теңдеуге келтір.",
+          "en": "Set the right sides equal and reduce to an equation in x."
+        },
+        "steps": [
+          {
+            "ru": "x²=2x+3",
+            "kk": "x²=2x+3",
+            "en": "x²=2x+3"
+          },
+          {
+            "ru": "(x−3)(x+1)=0",
+            "kk": "(x−3)(x+1)=0",
+            "en": "(x−3)(x+1)=0"
+          },
+          {
+            "ru": "3+(−1)=2",
+            "kk": "3+(−1)=2",
+            "en": "3+(−1)=2"
+          }
+        ],
+        "check": {
+          "ru": "x=3 ⇒ y=9; x=−1 ⇒ y=1",
+          "kk": "x=3 ⇒ y=9; x=−1 ⇒ y=1",
+          "en": "x=3 ⇒ y=9; x=−1 ⇒ y=1"
+        },
+        "trap": {
+          "ru": "Если просят координату y, подставь найденный x в функцию; проверь обе исходные формулы.",
+          "kk": "y координатасы сұралса, табылған x-ті функцияға қой; екі бастапқы формуланы тексер.",
+          "en": "If asked for y, substitute x into a function and check both originals."
+        },
+        "alternative": {
+          "ru": "x₁+x₂=−b/a=2",
+          "kk": "x₁+x₂=−b/a=2",
+          "en": "x₁+x₂=−b/a=2"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди сумму корней: x²=5x+6",
+            "kk": "Түбірлер қосындысын тап: x²=5x+6",
+            "en": "Find the sum of the roots: x²=5x+6"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "(x−6)(x+1)=0 ⇒ 6−1=5",
+            "kk": "(x−6)(x+1)=0 ⇒ 6−1=5",
+            "en": "(x−6)(x+1)=0 ⇒ 6−1=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-01",
@@ -6579,7 +7323,88 @@
           "kk": "Орташа мән"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Точка пересечения графиков y=f(x), y=g(x) удовлетворяет f(x)=g(x). Найденные x определяют y.",
+          "kk": "y=f(x), y=g(x) графиктерінің қиылысу нүктесі f(x)=g(x) шартын қанағаттандырады. Табылған x арқылы y анықталады.",
+          "en": "An intersection of y=f(x) and y=g(x) satisfies f(x)=g(x); each x gives its y."
+        },
+        "hint": {
+          "ru": "Приравняй правые части и приведи к уравнению относительно x.",
+          "kk": "Оң жақтарды теңестіріп, x-ке қатысты теңдеуге келтір.",
+          "en": "Set the right sides equal and reduce to an equation in x."
+        },
+        "steps": [
+          {
+            "ru": "Построй обе функции на одних осях.",
+            "kk": "Екі функцияны бір осьтерде сал.",
+            "en": "Plot both functions on the same axes."
+          },
+          {
+            "ru": "Найди все подходящие точки пересечения.",
+            "kk": "Барлық сәйкес қиылысу нүктелерін тап.",
+            "en": "Locate all relevant intersections."
+          },
+          {
+            "ru": "Уточни точность и проверь подстановкой.",
+            "kk": "Дәлдікті нақтылап, орнына қоюмен тексер.",
+            "en": "Refine precision and verify by substitution."
+          }
+        ],
+        "check": {
+          "ru": "(2,4): y=x²; y=2x",
+          "kk": "(2,4): y=x²; y=2x",
+          "en": "(2,4): y=x²; y=2x"
+        },
+        "trap": {
+          "ru": "Если просят координату y, подставь найденный x в функцию; проверь обе исходные формулы.",
+          "kk": "y координатасы сұралса, табылған x-ті функцияға қой; екі бастапқы формуланы тексер.",
+          "en": "If asked for y, substitute x into a function and check both originals."
+        },
+        "alternative": {
+          "ru": "Если многочлен раскладывается, приравняй множители к нулю; иначе используй квадратную формулу.",
+          "kk": "Көпмүше жіктелсе, көбейткіштерді нөлге теңестір; болмаса квадрат формуланы қолдан.",
+          "en": "If the polynomial factors, set factors to zero; otherwise use the quadratic formula."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²=3x+10",
+            "kk": "Үлкен нақты түбірді тап: x²=3x+10",
+            "en": "Find the larger real root: x²=3x+10"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "(x−5)(x+2)=0",
+            "kk": "(x−5)(x+2)=0",
+            "en": "(x−5)(x+2)=0"
+          }
+        },
+        "option_rationales": {
+          "Desmos intersections": {
+            "ru": "Графики позволяют увидеть общие точки.",
+            "kk": "Графиктер ортақ нүктелерді көруге мүмкіндік береді.",
+            "en": "Graphs expose common points."
+          },
+          "long division": {
+            "ru": "Деление многочленов не даёт общие точки напрямую.",
+            "kk": "Көпмүшелерді бөлу ортақ нүктелерді тікелей бермейді.",
+            "en": "Polynomial division does not directly give intersections."
+          },
+          "unit conversion": {
+            "ru": "Единицы не определяют корни.",
+            "kk": "Бірліктер түбірлерді анықтамайды.",
+            "en": "Units do not determine roots."
+          },
+          "mean": {
+            "ru": "Среднее не заменяет решение системы.",
+            "kk": "Орташа мән жүйе шешімін алмастырмайды.",
+            "en": "A mean is not a system solution."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-02",
@@ -6602,7 +7427,66 @@
         "ru": "Решите x²=2x+8. Введите большее решение.",
         "kk": "x²=2x+8 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Точка пересечения графиков y=f(x), y=g(x) удовлетворяет f(x)=g(x). Найденные x определяют y.",
+          "kk": "y=f(x), y=g(x) графиктерінің қиылысу нүктесі f(x)=g(x) шартын қанағаттандырады. Табылған x арқылы y анықталады.",
+          "en": "An intersection of y=f(x) and y=g(x) satisfies f(x)=g(x); each x gives its y."
+        },
+        "hint": {
+          "ru": "Приравняй правые части и приведи к уравнению относительно x.",
+          "kk": "Оң жақтарды теңестіріп, x-ке қатысты теңдеуге келтір.",
+          "en": "Set the right sides equal and reduce to an equation in x."
+        },
+        "steps": [
+          {
+            "ru": "x²−2x−8=0",
+            "kk": "x²−2x−8=0",
+            "en": "x²−2x−8=0"
+          },
+          {
+            "ru": "(x−4)(x+2)=0",
+            "kk": "(x−4)(x+2)=0",
+            "en": "(x−4)(x+2)=0"
+          },
+          {
+            "ru": "x=4,−2",
+            "kk": "x=4,−2",
+            "en": "x=4,−2"
+          }
+        ],
+        "check": {
+          "ru": "4²=2·4+8; (−2)²=2·(−2)+8",
+          "kk": "4²=2·4+8; (−2)²=2·(−2)+8",
+          "en": "4²=2·4+8; (−2)²=2·(−2)+8"
+        },
+        "trap": {
+          "ru": "Если просят координату y, подставь найденный x в функцию; проверь обе исходные формулы.",
+          "kk": "y координатасы сұралса, табылған x-ті функцияға қой; екі бастапқы формуланы тексер.",
+          "en": "If asked for y, substitute x into a function and check both originals."
+        },
+        "alternative": {
+          "ru": "Выдели полный квадрат и сравни минимальное значение с уровнем прямой.",
+          "kk": "Толық квадратты бөліп, ең кіші мәнді түзу деңгейімен салыстыр.",
+          "en": "Complete the square and compare the minimum with the line's level."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²=4x+12",
+            "kk": "Үлкен нақты түбірді тап: x²=4x+12",
+            "en": "Find the larger real root: x²=4x+12"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "(x−6)(x+2)=0",
+            "kk": "(x−6)(x+2)=0",
+            "en": "(x−6)(x+2)=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-03",
@@ -6625,7 +7509,66 @@
         "ru": "Прямая y=2x+k касается y=x². Найдите k.",
         "kk": "y=2x+k түзуі y=x² параболасына жанасады. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если парабола и невертикальная прямая имеют ровно одну общую точку, после приравнивания получается квадратное уравнение с D=0.",
+          "kk": "Парабола мен вертикаль емес түзудің бір ғана ортақ нүктесі болса, теңестіргеннен кейін D=0 квадрат теңдеу шығады.",
+          "en": "A parabola and a nonvertical line with exactly one intersection yield a quadratic with discriminant D=0."
+        },
+        "hint": {
+          "ru": "Приравняй функции, затем используй D=b²−4ac.",
+          "kk": "Функцияларды теңестіріп, D=b²−4ac қолдан.",
+          "en": "Set the functions equal and use D=b²−4ac."
+        },
+        "steps": [
+          {
+            "ru": "x²−2x−k=0",
+            "kk": "x²−2x−k=0",
+            "en": "x²−2x−k=0"
+          },
+          {
+            "ru": "D=4+4k",
+            "kk": "D=4+4k",
+            "en": "D=4+4k"
+          },
+          {
+            "ru": "D=0 ⇒ k=−1",
+            "kk": "D=0 ⇒ k=−1",
+            "en": "D=0 ⇒ k=−1"
+          }
+        ],
+        "check": {
+          "ru": "x=1 ⇒ 1=2−1",
+          "kk": "x=1 ⇒ 1=2−1",
+          "en": "x=1 ⇒ 1=2−1"
+        },
+        "trap": {
+          "ru": "Не приравнивай D к числу корней: D=0 означает один различный корень.",
+          "kk": "D-ны түбір санына теңестірме: D=0 бір түрлі түбірді білдіреді.",
+          "en": "Do not set D equal to the root count; D=0 means one distinct root."
+        },
+        "alternative": {
+          "ru": "Выдели полный квадрат и сравни минимальное значение с уровнем прямой.",
+          "kk": "Толық квадратты бөліп, ең кіші мәнді түзу деңгейімен салыстыр.",
+          "en": "Complete the square and compare the minimum with the line's level."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: y=x²; y=8x+k; D=0",
+            "kk": "k-ны тап: y=x²; y=8x+k; D=0",
+            "en": "Find k: y=x²; y=8x+k; D=0"
+          },
+          "answer": "-16",
+          "solution": {
+            "ru": "64+4k=0 ⇒ k=−16",
+            "kk": "64+4k=0 ⇒ k=−16",
+            "en": "64+4k=0 ⇒ k=−16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-04",
@@ -6648,7 +7591,66 @@
         "ru": "Решите √(x+6)=x.",
         "kk": "√(x+6)=x теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v в действительных числах нужны u≥0 и v≥0. При этих условиях квадратирование равносильно u=v².",
+          "kk": "Нақты сандарда √u=v үшін u≥0 және v≥0 керек. Осы шарттарда квадраттау u=v² теңдеуіне мәндес.",
+          "en": "For real √u=v, require u≥0 and v≥0. Under these conditions squaring is equivalent to u=v²."
+        },
+        "hint": {
+          "ru": "До квадратирования проверь область определения и знак правой части.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Before squaring, check the domain and the sign of the right side."
+        },
+        "steps": [
+          {
+            "ru": "x+6≥0; x≥0",
+            "kk": "x+6≥0; x≥0",
+            "en": "x+6≥0; x≥0"
+          },
+          {
+            "ru": "x²−x−6=(x−3)(x+2)=0",
+            "kk": "x²−x−6=(x−3)(x+2)=0",
+            "en": "x²−x−6=(x−3)(x+2)=0"
+          },
+          {
+            "ru": "x=3; −2<0",
+            "kk": "x=3; −2<0",
+            "en": "x=3; −2<0"
+          }
+        ],
+        "check": {
+          "ru": "√(3+6)=3; √(−2+6)=2≠−2",
+          "kk": "√(3+6)=3; √(−2+6)=2≠−2",
+          "en": "√(3+6)=3; √(−2+6)=2≠−2"
+        },
+        "trap": {
+          "ru": "Квадратирование без проверки знака может добавить посторонние корни.",
+          "kk": "Таңбаны тексермей квадраттау бөгде түбірлер қосуы мүмкін.",
+          "en": "Squaring without checking signs can introduce extraneous roots."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: √(x+20)=x",
+            "kk": "x-ті тап: √(x+20)=x",
+            "en": "Find x: √(x+20)=x"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "x≥0; (x−5)(x+4)=0; √25=5",
+            "kk": "x≥0; (x−5)(x+4)=0; √25=5",
+            "en": "x≥0; (x−5)(x+4)=0; √25=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-05",
@@ -6671,7 +7673,66 @@
         "ru": "Решите 1/x=2/(x+3).",
         "kk": "1/x=2/(x+3) теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дробь определена только при ненулевом знаменателе; умножение на общий знаменатель равносильно на этой области.",
+          "kk": "Бөлшек бөлім нөл емес кезде ғана анықталған; ортақ бөлімге көбейту осы облыста мәндес.",
+          "en": "A fraction requires a nonzero denominator; multiplication by a common denominator is equivalent on that domain."
+        },
+        "hint": {
+          "ru": "Выпиши все запрещённые x, затем избавься от знаменателей.",
+          "kk": "Барлық тыйым салынған x мәндерін жаз, кейін бөлімдерден арыл.",
+          "en": "List all excluded x values before clearing denominators."
+        },
+        "steps": [
+          {
+            "ru": "x≠0,−3",
+            "kk": "x≠0,−3",
+            "en": "x≠0,−3"
+          },
+          {
+            "ru": "x+3=2x",
+            "kk": "x+3=2x",
+            "en": "x+3=2x"
+          },
+          {
+            "ru": "x=3",
+            "kk": "x=3",
+            "en": "x=3"
+          }
+        ],
+        "check": {
+          "ru": "1/3=2/6",
+          "kk": "1/3=2/6",
+          "en": "1/3=2/6"
+        },
+        "trap": {
+          "ru": "Не возвращай исключённые значения после сокращения.",
+          "kk": "Қысқартқаннан кейін алынып тасталған мәндерді қайтарма.",
+          "en": "Do not restore excluded values after cancellation."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: 1/x=3/(x+8)",
+            "kk": "x-ті тап: 1/x=3/(x+8)",
+            "en": "Find x: 1/x=3/(x+8)"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "x≠0,−8; x+8=3x ⇒ x=4; 1/4=3/12",
+            "kk": "x≠0,−8; x+8=3x ⇒ x=4; 1/4=3/12",
+            "en": "x≠0,−8; x+8=3x ⇒ x=4; 1/4=3/12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-06",
@@ -6723,7 +7784,88 @@
           "kk": "Түбірлерді қосу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v в действительных числах нужны u≥0 и v≥0. При этих условиях квадратирование равносильно u=v².",
+          "kk": "Нақты сандарда √u=v үшін u≥0 және v≥0 керек. Осы шарттарда квадраттау u=v² теңдеуіне мәндес.",
+          "en": "For real √u=v, require u≥0 and v≥0. Under these conditions squaring is equivalent to u=v²."
+        },
+        "hint": {
+          "ru": "До квадратирования проверь область определения и знак правой части.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Before squaring, check the domain and the sign of the right side."
+        },
+        "steps": [
+          {
+            "ru": "√(x+6)=x",
+            "kk": "√(x+6)=x",
+            "en": "√(x+6)=x"
+          },
+          {
+            "ru": "x²−x−6=0 ⇒ x=3,−2",
+            "kk": "x²−x−6=0 ⇒ x=3,−2",
+            "en": "x²−x−6=0 ⇒ x=3,−2"
+          },
+          {
+            "ru": "√9=3; √4≠−2",
+            "kk": "√9=3; √4≠−2",
+            "en": "√9=3; √4≠−2"
+          }
+        ],
+        "check": {
+          "ru": "Проверка исключает −2, хотя квадратное уравнение выполнено.",
+          "kk": "Квадрат теңдеу орындалса да тексеру −2-ні алып тастайды.",
+          "en": "Checking excludes −2 even though it satisfies the squared equation."
+        },
+        "trap": {
+          "ru": "Квадратирование без проверки знака может добавить посторонние корни.",
+          "kk": "Таңбаны тексермей квадраттау бөгде түбірлер қосуы мүмкін.",
+          "en": "Squaring without checking signs can introduce extraneous roots."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: √(x+2)=x",
+            "kk": "x-ті тап: √(x+2)=x",
+            "en": "Find x: √(x+2)=x"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "x≥0; (x−2)(x+1)=0; √4=2",
+            "kk": "x≥0; (x−2)(x+1)=0; √4=2",
+            "en": "x≥0; (x−2)(x+1)=0; √4=2"
+          }
+        },
+        "option_rationales": {
+          "graph only": {
+            "ru": "График может помочь, но не заменяет точную проверку кандидатов.",
+            "kk": "График көмектеседі, бірақ үміткерлерді дәл тексеруді алмастырмайды.",
+            "en": "A graph helps but does not replace exact candidate checks."
+          },
+          "check candidates in original": {
+            "ru": "Проверка исходного равенства отбрасывает посторонние корни.",
+            "kk": "Бастапқы теңдікті тексеру бөгде түбірлерді алып тастайды.",
+            "en": "Checking the original removes extraneous roots."
+          },
+          "round all answers": {
+            "ru": "Округление может исказить точный корень.",
+            "kk": "Дөңгелектеу дәл түбірді бұрмалауы мүмкін.",
+            "en": "Rounding can distort an exact root."
+          },
+          "add roots": {
+            "ru": "Сумма корней не проверяет каждый корень.",
+            "kk": "Түбірлер қосындысы әр түбірді тексермейді.",
+            "en": "A sum does not verify each root."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-07",
@@ -6775,7 +7917,88 @@
           "kk": "∞"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Уравнение x²=c при c>0 имеет два корня ±√c, при c=0 один, при c<0 нет действительных корней.",
+          "kk": "c>0 болса x²=c теңдеуінің ±√c екі түбірі бар, c=0 болса біреу, c<0 болса нақты түбір жоқ.",
+          "en": "For x²=c there are two real roots ±√c if c>0, one if c=0, none if c<0."
+        },
+        "hint": {
+          "ru": "Сравни правую часть с нулём и учти оба знака корня.",
+          "kk": "Оң жақты нөлмен салыстыр және түбірдің екі таңбасын ескер.",
+          "en": "Compare the right side to zero and consider both root signs."
+        },
+        "steps": [
+          {
+            "ru": "x²=−1",
+            "kk": "x²=−1",
+            "en": "x²=−1"
+          },
+          {
+            "ru": "x²≥0",
+            "kk": "x²≥0",
+            "en": "x²≥0"
+          },
+          {
+            "ru": "−1<0 ⇒ ∅",
+            "kk": "−1<0 ⇒ ∅",
+            "en": "−1<0 ⇒ ∅"
+          }
+        ],
+        "check": {
+          "ru": "min(x²)=0>−1",
+          "kk": "min(x²)=0>−1",
+          "en": "min(x²)=0>−1"
+        },
+        "trap": {
+          "ru": "Арифметический квадратный корень неотрицателен, но уравнение может иметь отрицательный корень.",
+          "kk": "Арифметикалық квадрат түбір теріс емес, бірақ теңдеудің теріс түбірі болуы мүмкін.",
+          "en": "The principal square root is nonnegative, but an equation can have a negative root."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько различных действительных решений? x²=−9",
+            "kk": "Неше түрлі нақты шешім бар? x²=−9",
+            "en": "How many distinct real solutions? x²=−9"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "x²≥0",
+            "kk": "x²≥0",
+            "en": "x²≥0"
+          }
+        },
+        "option_rationales": {
+          "0": {
+            "ru": "x²≥0>−1",
+            "kk": "x²≥0>−1",
+            "en": "x²≥0>−1"
+          },
+          "1": {
+            "ru": "0²=0≠−1",
+            "kk": "0²=0≠−1",
+            "en": "0²=0≠−1"
+          },
+          "2": {
+            "ru": "(±1)²=1",
+            "kk": "(±1)²=1",
+            "en": "(±1)²=1"
+          },
+          "∞": {
+            "ru": "x²≠−1",
+            "kk": "x²≠−1",
+            "en": "x²≠−1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-08",
@@ -6798,7 +8021,66 @@
         "ru": "Система y=x+2 и y=x²−4 имеет два пересечения. Найдите сумму их ординат.",
         "kk": "y=x+2 және y=x²−4 жүйесінің екі қиылысуы бар. Ординаталарының қосындысын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Точка пересечения графиков y=f(x), y=g(x) удовлетворяет f(x)=g(x). Найденные x определяют y.",
+          "kk": "y=f(x), y=g(x) графиктерінің қиылысу нүктесі f(x)=g(x) шартын қанағаттандырады. Табылған x арқылы y анықталады.",
+          "en": "An intersection of y=f(x) and y=g(x) satisfies f(x)=g(x); each x gives its y."
+        },
+        "hint": {
+          "ru": "Приравняй правые части и приведи к уравнению относительно x.",
+          "kk": "Оң жақтарды теңестіріп, x-ке қатысты теңдеуге келтір.",
+          "en": "Set the right sides equal and reduce to an equation in x."
+        },
+        "steps": [
+          {
+            "ru": "x+2=x²−4",
+            "kk": "x+2=x²−4",
+            "en": "x+2=x²−4"
+          },
+          {
+            "ru": "(x−3)(x+2)=0",
+            "kk": "(x−3)(x+2)=0",
+            "en": "(x−3)(x+2)=0"
+          },
+          {
+            "ru": "y(3)=5; y(−2)=0 ⇒ 5",
+            "kk": "y(3)=5; y(−2)=0 ⇒ 5",
+            "en": "y(3)=5; y(−2)=0 ⇒ 5"
+          }
+        ],
+        "check": {
+          "ru": "3²−4=5; (−2)²−4=0",
+          "kk": "3²−4=5; (−2)²−4=0",
+          "en": "3²−4=5; (−2)²−4=0"
+        },
+        "trap": {
+          "ru": "Если просят координату y, подставь найденный x в функцию; проверь обе исходные формулы.",
+          "kk": "y координатасы сұралса, табылған x-ті функцияға қой; екі бастапқы формуланы тексер.",
+          "en": "If asked for y, substitute x into a function and check both originals."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди сумму ординат точек пересечения y=x+1 и y=x²−5.",
+            "kk": "y=x+1 және y=x²−5 қиылысу нүктелерінің ординаталары қосындысын тап.",
+            "en": "Find the sum of y-coordinates of intersections of y=x+1 and y=x²−5."
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "x²−x−6=0 ⇒ x=3,−2; y=4,−1 ⇒ 3",
+            "kk": "x²−x−6=0 ⇒ x=3,−2; y=4,−1 ⇒ 3",
+            "en": "x²−x−6=0 ⇒ x=3,−2; y=4,−1 ⇒ 3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-09",
@@ -6821,7 +8103,66 @@
         "ru": "y=x² и y=4x+k пересекаются ровно один раз. Найдите k.",
         "kk": "y=x² және y=4x+k дәл бір нүктеде қиылысады. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если парабола и невертикальная прямая имеют ровно одну общую точку, после приравнивания получается квадратное уравнение с D=0.",
+          "kk": "Парабола мен вертикаль емес түзудің бір ғана ортақ нүктесі болса, теңестіргеннен кейін D=0 квадрат теңдеу шығады.",
+          "en": "A parabola and a nonvertical line with exactly one intersection yield a quadratic with discriminant D=0."
+        },
+        "hint": {
+          "ru": "Приравняй функции, затем используй D=b²−4ac.",
+          "kk": "Функцияларды теңестіріп, D=b²−4ac қолдан.",
+          "en": "Set the functions equal and use D=b²−4ac."
+        },
+        "steps": [
+          {
+            "ru": "x²−4x−k=0",
+            "kk": "x²−4x−k=0",
+            "en": "x²−4x−k=0"
+          },
+          {
+            "ru": "D=16+4k",
+            "kk": "D=16+4k",
+            "en": "D=16+4k"
+          },
+          {
+            "ru": "k=−4",
+            "kk": "k=−4",
+            "en": "k=−4"
+          }
+        ],
+        "check": {
+          "ru": "x=2 ⇒ 4=8−4",
+          "kk": "x=2 ⇒ 4=8−4",
+          "en": "x=2 ⇒ 4=8−4"
+        },
+        "trap": {
+          "ru": "Не приравнивай D к числу корней: D=0 означает один различный корень.",
+          "kk": "D-ны түбір санына теңестірме: D=0 бір түрлі түбірді білдіреді.",
+          "en": "Do not set D equal to the root count; D=0 means one distinct root."
+        },
+        "alternative": {
+          "ru": "Выдели полный квадрат и сравни минимальное значение с уровнем прямой.",
+          "kk": "Толық квадратты бөліп, ең кіші мәнді түзу деңгейімен салыстыр.",
+          "en": "Complete the square and compare the minimum with the line's level."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: y=x²; y=10x+k; D=0",
+            "kk": "k-ны тап: y=x²; y=10x+k; D=0",
+            "en": "Find k: y=x²; y=10x+k; D=0"
+          },
+          "answer": "-25",
+          "solution": {
+            "ru": "100+4k=0 ⇒ k=−25",
+            "kk": "100+4k=0 ⇒ k=−25",
+            "en": "100+4k=0 ⇒ k=−25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-10",
@@ -6844,7 +8185,66 @@
         "ru": "y=x²−6x+13 и y=k пересекаются ровно один раз. Найдите k.",
         "kk": "y=x²−6x+13 және y=k дәл бір нүктеде қиылысады. k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В форме y=a(x−h)²+k вершина (h,k). При a>0 это минимум, при a<0 максимум.",
+          "kk": "y=a(x−h)²+k түрінде төбе (h,k). a>0 болса минимум, a<0 болса максимум.",
+          "en": "In y=a(x−h)²+k the vertex is (h,k); a>0 gives a minimum and a<0 a maximum."
+        },
+        "hint": {
+          "ru": "Используй (x−h)²≥0 и найди, когда квадрат равен нулю.",
+          "kk": "(x−h)²≥0 шартын қолдан және квадрат нөл болатын мәнді тап.",
+          "en": "Use (x−h)²≥0 and find when the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "x²−6x+13=(x−3)²+4",
+            "kk": "x²−6x+13=(x−3)²+4",
+            "en": "x²−6x+13=(x−3)²+4"
+          },
+          {
+            "ru": "(x−3)²≥0",
+            "kk": "(x−3)²≥0",
+            "en": "(x−3)²≥0"
+          },
+          {
+            "ru": "k=4",
+            "kk": "k=4",
+            "en": "k=4"
+          }
+        ],
+        "check": {
+          "ru": "x=3 ⇒ y=4",
+          "kk": "x=3 ⇒ y=4",
+          "en": "x=3 ⇒ y=4"
+        },
+        "trap": {
+          "ru": "Не путай координату x вершины с экстремальным значением y.",
+          "kk": "Төбенің x координатасын y экстремум мәнімен шатастырма.",
+          "en": "Do not confuse the vertex x-coordinate with the extreme y-value."
+        },
+        "alternative": {
+          "ru": "Построй графики обеих частей и проверь координаты пересечения подстановкой.",
+          "kk": "Екі жақтың графиктерін салып, қиылысу координаталарын орнына қою арқылы тексер.",
+          "en": "Plot both sides and verify intersection coordinates by substitution."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: y=x²−8x+19; y=k; D=0",
+            "kk": "k-ны тап: y=x²−8x+19; y=k; D=0",
+            "en": "Find k: y=x²−8x+19; y=k; D=0"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "y=(x−4)²+3 ⇒ k=3",
+            "kk": "y=(x−4)²+3 ⇒ k=3",
+            "en": "y=(x−4)²+3 ⇒ k=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-01",
@@ -6896,7 +8296,88 @@
           "kk": "y=7"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейная функция имеет вид mx+b; квадратная — ax²+bx+c при a≠0; показательная — A·r^x при A≠0, r>0, r≠1.",
+          "kk": "Сызықтық функция mx+b; квадраттық ax²+bx+c (a≠0); көрсеткіштік A·r^x (A≠0, r>0, r≠1) түрінде болады.",
+          "en": "Linear functions are mx+b; quadratics ax²+bx+c (a≠0); exponentials A·r^x (A≠0, r>0, r≠1)."
+        },
+        "hint": {
+          "ru": "Посмотри, где находится x: в первой степени, в квадрате или в показателе.",
+          "kk": "x қайда тұрғанын қара: бірінші дәрежеде, квадратта немесе көрсеткіште.",
+          "en": "Look where x appears: first power, squared, or in the exponent."
+        },
+        "steps": [
+          {
+            "ru": "y=3x+2; y=−5x; y=7",
+            "kk": "y=3x+2; y=−5x; y=7",
+            "en": "y=3x+2; y=−5x; y=7"
+          },
+          {
+            "ru": "y=x²+1",
+            "kk": "y=x²+1",
+            "en": "y=x²+1"
+          },
+          {
+            "ru": "f(0)=1; f(1)=2; f(2)=5",
+            "kk": "f(0)=1; f(1)=2; f(2)=5",
+            "en": "f(0)=1; f(1)=2; f(2)=5"
+          }
+        ],
+        "check": {
+          "ru": "Δy=1,3",
+          "kk": "Δy=1,3",
+          "en": "Δy=1,3"
+        },
+        "trap": {
+          "ru": "Не определяй семейство только по одному значению функции.",
+          "kk": "Функцияның бір ғана мәнінен оның түрін анықтама.",
+          "en": "Do not classify a function from a single value."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: f(4), f(x)=2x²+1",
+            "kk": "Есепте: f(4), f(x)=2x²+1",
+            "en": "Calculate: f(4), f(x)=2x²+1"
+          },
+          "answer": "33",
+          "solution": {
+            "ru": "2·16+1=33",
+            "kk": "2·16+1=33",
+            "en": "2·16+1=33"
+          }
+        },
+        "option_rationales": {
+          "y=3x+2": {
+            "ru": "m=3",
+            "kk": "m=3",
+            "en": "m=3"
+          },
+          "y=-5x": {
+            "ru": "m=−5",
+            "kk": "m=−5",
+            "en": "m=−5"
+          },
+          "y=x²+1": {
+            "ru": "x²: degree 2",
+            "kk": "x²: degree 2",
+            "en": "x²: degree 2"
+          },
+          "y=7": {
+            "ru": "m=0",
+            "kk": "m=0",
+            "en": "m=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-02",
@@ -6948,7 +8429,88 @@
           "kk": "Модульді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Линейная функция имеет вид mx+b; квадратная — ax²+bx+c при a≠0; показательная — A·r^x при A≠0, r>0, r≠1.",
+          "kk": "Сызықтық функция mx+b; квадраттық ax²+bx+c (a≠0); көрсеткіштік A·r^x (A≠0, r>0, r≠1) түрінде болады.",
+          "en": "Linear functions are mx+b; quadratics ax²+bx+c (a≠0); exponentials A·r^x (A≠0, r>0, r≠1)."
+        },
+        "hint": {
+          "ru": "Посмотри, где находится x: в первой степени, в квадрате или в показателе.",
+          "kk": "x қайда тұрғанын қара: бірінші дәрежеде, квадратта немесе көрсеткіште.",
+          "en": "Look where x appears: first power, squared, or in the exponent."
+        },
+        "steps": [
+          {
+            "ru": "y=3·1.2^x",
+            "kk": "y=3·1.2^x",
+            "en": "y=3·1.2^x"
+          },
+          {
+            "ru": "y(0)=3",
+            "kk": "y(0)=3",
+            "en": "y(0)=3"
+          },
+          {
+            "ru": "y(x+1)/y(x)=1.2",
+            "kk": "y(x+1)/y(x)=1.2",
+            "en": "y(x+1)/y(x)=1.2"
+          }
+        ],
+        "check": {
+          "ru": "y(1)=3.6; y(2)=4.32",
+          "kk": "y(1)=3.6; y(2)=4.32",
+          "en": "y(1)=3.6; y(2)=4.32"
+        },
+        "trap": {
+          "ru": "Не определяй семейство только по одному значению функции.",
+          "kk": "Функцияның бір ғана мәнінен оның түрін анықтама.",
+          "en": "Do not classify a function from a single value."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди постоянное отношение соседних значений: f(0),f(1),f(2); f(x)=4·1.5^x",
+            "kk": "Көршілес мәндердің тұрақты қатынасын тап: f(0),f(1),f(2); f(x)=4·1.5^x",
+            "en": "Find the constant ratio of adjacent values: f(0),f(1),f(2); f(x)=4·1.5^x"
+          },
+          "answer": "1.5",
+          "solution": {
+            "ru": "6/4=9/6=1.5",
+            "kk": "6/4=9/6=1.5",
+            "en": "6/4=9/6=1.5"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "x не в первой степени.",
+            "kk": "x бірінші дәрежеде емес.",
+            "en": "x is not a first-degree term."
+          },
+          "exponential": {
+            "ru": "Переменная в показателе степени.",
+            "kk": "Айнымалы дәреже көрсеткішінде.",
+            "en": "The variable is in the exponent."
+          },
+          "rational": {
+            "ru": "Это не отношение многочленов.",
+            "kk": "Бұл көпмүшелер қатынасы емес.",
+            "en": "Not a quotient of polynomials."
+          },
+          "absolute": {
+            "ru": "Знаков модуля нет.",
+            "kk": "Модуль белгісі жоқ.",
+            "en": "No absolute-value operation."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-03",
@@ -7000,7 +8562,88 @@
           "kk": "Сызықтық"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дробь определена только при ненулевом знаменателе; умножение на общий знаменатель равносильно на этой области.",
+          "kk": "Бөлшек бөлім нөл емес кезде ғана анықталған; ортақ бөлімге көбейту осы облыста мәндес.",
+          "en": "A fraction requires a nonzero denominator; multiplication by a common denominator is equivalent on that domain."
+        },
+        "hint": {
+          "ru": "Выпиши все запрещённые x, затем избавься от знаменателей.",
+          "kk": "Барлық тыйым салынған x мәндерін жаз, кейін бөлімдерден арыл.",
+          "en": "List all excluded x values before clearing denominators."
+        },
+        "steps": [
+          {
+            "ru": "y=1/x",
+            "kk": "y=1/x",
+            "en": "y=1/x"
+          },
+          {
+            "ru": "x≠0",
+            "kk": "x≠0",
+            "en": "x≠0"
+          },
+          {
+            "ru": "f(2)=1/2; f(−2)=−1/2",
+            "kk": "f(2)=1/2; f(−2)=−1/2",
+            "en": "f(2)=1/2; f(−2)=−1/2"
+          }
+        ],
+        "check": {
+          "ru": "x·f(x)=1",
+          "kk": "x·f(x)=1",
+          "en": "x·f(x)=1"
+        },
+        "trap": {
+          "ru": "Не возвращай исключённые значения после сокращения.",
+          "kk": "Қысқартқаннан кейін алынып тасталған мәндерді қайтарма.",
+          "en": "Do not restore excluded values after cancellation."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какое x исключено из области определения? y=4/(x+9)",
+            "kk": "Қандай x анықталу облысынан алынады? y=4/(x+9)",
+            "en": "Which x is excluded from the domain? y=4/(x+9)"
+          },
+          "answer": "-9",
+          "solution": {
+            "ru": "x+9=0",
+            "kk": "x+9=0",
+            "en": "x+9=0"
+          }
+        },
+        "option_rationales": {
+          "rational": {
+            "ru": "1/x: quotient",
+            "kk": "1/x: quotient",
+            "en": "1/x: quotient"
+          },
+          "quadratic": {
+            "ru": "x^−1≠x²",
+            "kk": "x^−1≠x²",
+            "en": "x^−1≠x²"
+          },
+          "radical": {
+            "ru": "1/x≠√x",
+            "kk": "1/x≠√x",
+            "en": "1/x≠√x"
+          },
+          "linear": {
+            "ru": "f(1)=1; f(2)=1/2; f(3)=1/3",
+            "kk": "f(1)=1; f(2)=1/2; f(3)=1/3",
+            "en": "f(1)=1; f(2)=1/2; f(3)=1/3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-04",
@@ -7023,7 +8666,66 @@
         "ru": "Если f(x)=x²+4, найдите f(3).",
         "kk": "f(x)=x²+4 болса, f(3) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Значение f(a) получается заменой каждого x на a с сохранением порядка действий.",
+          "kk": "f(a) мәні әр x орнына a қойып, амалдар ретін сақтағанда шығады.",
+          "en": "Evaluate f(a) by substituting a for each x and respecting order of operations."
+        },
+        "hint": {
+          "ru": "Подставь аргумент в скобках, затем вычисли степени.",
+          "kk": "Аргументті жақшаға қой, кейін дәрежелерді есепте.",
+          "en": "Substitute the input in parentheses, then evaluate powers."
+        },
+        "steps": [
+          {
+            "ru": "f(x)=x²+4",
+            "kk": "f(x)=x²+4",
+            "en": "f(x)=x²+4"
+          },
+          {
+            "ru": "f(3)=3²+4",
+            "kk": "f(3)=3²+4",
+            "en": "f(3)=3²+4"
+          },
+          {
+            "ru": "9+4=13",
+            "kk": "9+4=13",
+            "en": "9+4=13"
+          }
+        ],
+        "check": {
+          "ru": "13−4=9",
+          "kk": "13−4=9",
+          "en": "13−4=9"
+        },
+        "trap": {
+          "ru": "При отрицательном аргументе сохраняй скобки: (−3)²=9.",
+          "kk": "Теріс аргументте жақшаны сақта: (−3)²=9.",
+          "en": "Keep parentheses for negative inputs: (−3)²=9."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: f(−4), f(x)=x²−3",
+            "kk": "Есепте: f(−4), f(x)=x²−3",
+            "en": "Calculate: f(−4), f(x)=x²−3"
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "16−3=13",
+            "kk": "16−3=13",
+            "en": "16−3=13"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-05",
@@ -7075,7 +8777,88 @@
           "kk": "Солға 1, төмен 4"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График g(x)=f(x−h)+k получается сдвигом (x,y)→(x+h,y+k).",
+          "kk": "g(x)=f(x−h)+k графигі (x,y)→(x+h,y+k) ығысуынан шығады.",
+          "en": "The graph g(x)=f(x−h)+k shifts each point by (x,y)→(x+h,y+k)."
+        },
+        "hint": {
+          "ru": "Найди новый x, при котором внутренний аргумент равен старому.",
+          "kk": "Ішкі аргумент ескі мәнге тең болатын жаңа x-ті тап.",
+          "en": "Find the new x where the inner input equals the old one."
+        },
+        "steps": [
+          {
+            "ru": "g(x)=(x−4)²+1",
+            "kk": "g(x)=(x−4)²+1",
+            "en": "g(x)=(x−4)²+1"
+          },
+          {
+            "ru": "x−4=0 ⇒ x=4",
+            "kk": "x−4=0 ⇒ x=4",
+            "en": "x−4=0 ⇒ x=4"
+          },
+          {
+            "ru": "(0,0)→(4,1)",
+            "kk": "(0,0)→(4,1)",
+            "en": "(0,0)→(4,1)"
+          }
+        ],
+        "check": {
+          "ru": "g(4)=1",
+          "kk": "g(4)=1",
+          "en": "g(4)=1"
+        },
+        "trap": {
+          "ru": "Внутренний сдвиг имеет противоположный знак, внешний — тот же.",
+          "kk": "Ішкі ығысу қарама-қарсы, сыртқы ығысу сол таңбалы.",
+          "en": "The inner shift uses the opposite sign; the outer shift keeps its sign."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x-координату вершины: y=(x+7)²−2",
+            "kk": "Төбенің x координатасын тап: y=(x+7)²−2",
+            "en": "Find the vertex x-coordinate: y=(x+7)²−2"
+          },
+          "answer": "-7",
+          "solution": {
+            "ru": "x+7=0",
+            "kk": "x+7=0",
+            "en": "x+7=0"
+          }
+        },
+        "option_rationales": {
+          "left4 up1": {
+            "ru": "x=−4 ⇒ 65≠1",
+            "kk": "x=−4 ⇒ 65≠1",
+            "en": "x=−4 ⇒ 65≠1"
+          },
+          "right4 up1": {
+            "ru": "(4,1)",
+            "kk": "(4,1)",
+            "en": "(4,1)"
+          },
+          "right1 up4": {
+            "ru": "(1,4) not vertex",
+            "kk": "(1,4) not vertex",
+            "en": "(1,4) not vertex"
+          },
+          "left1 down4": {
+            "ru": "(−1,−4) not vertex",
+            "kk": "(−1,−4) not vertex",
+            "en": "(−1,−4) not vertex"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-06",
@@ -7098,7 +8881,66 @@
         "ru": "Найдите начальное значение 10(1,2)^x.",
         "kk": "10(1,2)^x функциясының бастапқы мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Значение f(a) получается заменой каждого x на a с сохранением порядка действий.",
+          "kk": "f(a) мәні әр x орнына a қойып, амалдар ретін сақтағанда шығады.",
+          "en": "Evaluate f(a) by substituting a for each x and respecting order of operations."
+        },
+        "hint": {
+          "ru": "Подставь аргумент в скобках, затем вычисли степени.",
+          "kk": "Аргументті жақшаға қой, кейін дәрежелерді есепте.",
+          "en": "Substitute the input in parentheses, then evaluate powers."
+        },
+        "steps": [
+          {
+            "ru": "f(0)=10·1.2⁰",
+            "kk": "f(0)=10·1.2⁰",
+            "en": "f(0)=10·1.2⁰"
+          },
+          {
+            "ru": "1.2⁰=1",
+            "kk": "1.2⁰=1",
+            "en": "1.2⁰=1"
+          },
+          {
+            "ru": "f(0)=10",
+            "kk": "f(0)=10",
+            "en": "f(0)=10"
+          }
+        ],
+        "check": {
+          "ru": "f(1)=12; 12/1.2=10",
+          "kk": "f(1)=12; 12/1.2=10",
+          "en": "f(1)=12; 12/1.2=10"
+        },
+        "trap": {
+          "ru": "При отрицательном аргументе сохраняй скобки: (−3)²=9.",
+          "kk": "Теріс аргументте жақшаны сақта: (−3)²=9.",
+          "en": "Keep parentheses for negative inputs: (−3)²=9."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: g(0), g(x)=75·0.9^x",
+            "kk": "Есепте: g(0), g(x)=75·0.9^x",
+            "en": "Calculate: g(0), g(x)=75·0.9^x"
+          },
+          "answer": "75",
+          "solution": {
+            "ru": "75·1=75",
+            "kk": "75·1=75",
+            "en": "75·1=75"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-07",
@@ -7150,7 +8992,88 @@
           "kk": "Рационал"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция y=|x| состоит из лучей y=x при x≥0 и y=−x при x<0; сдвиг и масштаб меняют вершину и наклон.",
+          "kk": "y=|x| функциясы x≥0 кезінде y=x және x<0 кезінде y=−x сәулелерінен тұрады; ығысу мен масштаб төбе мен көлбеулікті өзгертеді.",
+          "en": "The graph y=|x| consists of y=x for x≥0 and y=−x for x<0; shifts and scaling change vertex and slopes."
+        },
+        "hint": {
+          "ru": "Найди место, где выражение внутри модуля равно нулю.",
+          "kk": "Модуль ішіндегі өрнек нөл болатын орынды тап.",
+          "en": "Locate where the expression inside absolute value is zero."
+        },
+        "steps": [
+          {
+            "ru": "y=|x|",
+            "kk": "y=|x|",
+            "en": "y=|x|"
+          },
+          {
+            "ru": "x≥0 ⇒ y=x",
+            "kk": "x≥0 ⇒ y=x",
+            "en": "x≥0 ⇒ y=x"
+          },
+          {
+            "ru": "x<0 ⇒ y=−x",
+            "kk": "x<0 ⇒ y=−x",
+            "en": "x<0 ⇒ y=−x"
+          }
+        ],
+        "check": {
+          "ru": "|−2|=|2|=2",
+          "kk": "|−2|=|2|=2",
+          "en": "|−2|=|2|=2"
+        },
+        "trap": {
+          "ru": "Модуль не является квадратом: его ветви прямолинейны.",
+          "kk": "Модуль квадрат емес: оның тармақтары түзу.",
+          "en": "Absolute value is not a square; its branches are straight."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: f(−5), f(x)=|x−2|+1",
+            "kk": "Есепте: f(−5), f(x)=|x−2|+1",
+            "en": "Calculate: f(−5), f(x)=|x−2|+1"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "|−7|+1=8",
+            "kk": "|−7|+1=8",
+            "en": "|−7|+1=8"
+          }
+        },
+        "option_rationales": {
+          "absolute value": {
+            "ru": "|x|: V",
+            "kk": "|x|: V",
+            "en": "|x|: V"
+          },
+          "radical": {
+            "ru": "√x: x≥0",
+            "kk": "√x: x≥0",
+            "en": "√x: x≥0"
+          },
+          "exponential": {
+            "ru": "r^x>0",
+            "kk": "r^x>0",
+            "en": "r^x>0"
+          },
+          "rational": {
+            "ru": "1/x: x≠0",
+            "kk": "1/x: x≠0",
+            "en": "1/x: x≠0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-08",
@@ -7173,7 +9096,66 @@
         "ru": "Найдите наименьшее x в области определения √(x−2).",
         "kk": "√(x−2) өрнегінің анықталу облысындағы ең кіші x-ті табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для √u=v в действительных числах нужны u≥0 и v≥0. При этих условиях квадратирование равносильно u=v².",
+          "kk": "Нақты сандарда √u=v үшін u≥0 және v≥0 керек. Осы шарттарда квадраттау u=v² теңдеуіне мәндес.",
+          "en": "For real √u=v, require u≥0 and v≥0. Under these conditions squaring is equivalent to u=v²."
+        },
+        "hint": {
+          "ru": "До квадратирования проверь область определения и знак правой части.",
+          "kk": "Квадраттамас бұрын анықталу облысын және оң жақтың таңбасын тексер.",
+          "en": "Before squaring, check the domain and the sign of the right side."
+        },
+        "steps": [
+          {
+            "ru": "x−2≥0",
+            "kk": "x−2≥0",
+            "en": "x−2≥0"
+          },
+          {
+            "ru": "x≥2",
+            "kk": "x≥2",
+            "en": "x≥2"
+          },
+          {
+            "ru": "min x=2",
+            "kk": "min x=2",
+            "en": "min x=2"
+          }
+        ],
+        "check": {
+          "ru": "√(2−2)=0; x=1 ⇒ x−2<0",
+          "kk": "√(2−2)=0; x=1 ⇒ x−2<0",
+          "en": "√(2−2)=0; x=1 ⇒ x−2<0"
+        },
+        "trap": {
+          "ru": "Квадратирование без проверки знака может добавить посторонние корни.",
+          "kk": "Таңбаны тексермей квадраттау бөгде түбірлер қосуы мүмкін.",
+          "en": "Squaring without checking signs can introduce extraneous roots."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди наименьшее x в области определения: √(x+5)",
+            "kk": "Анықталу облысындағы ең кіші x-ті тап: √(x+5)",
+            "en": "Find the least x in the domain: √(x+5)"
+          },
+          "answer": "-5",
+          "solution": {
+            "ru": "x+5≥0 ⇒ x≥−5",
+            "kk": "x+5≥0 ⇒ x≥−5",
+            "en": "x+5≥0 ⇒ x≥−5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-09",
@@ -7225,7 +9207,88 @@
           "kk": "Төмен 3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График g(x)=f(x−h)+k получается сдвигом (x,y)→(x+h,y+k).",
+          "kk": "g(x)=f(x−h)+k графигі (x,y)→(x+h,y+k) ығысуынан шығады.",
+          "en": "The graph g(x)=f(x−h)+k shifts each point by (x,y)→(x+h,y+k)."
+        },
+        "hint": {
+          "ru": "Найди новый x, при котором внутренний аргумент равен старому.",
+          "kk": "Ішкі аргумент ескі мәнге тең болатын жаңа x-ті тап.",
+          "en": "Find the new x where the inner input equals the old one."
+        },
+        "steps": [
+          {
+            "ru": "g(x)=f(x−3)",
+            "kk": "g(x)=f(x−3)",
+            "en": "g(x)=f(x−3)"
+          },
+          {
+            "ru": "x−3=a ⇒ x=a+3",
+            "kk": "x−3=a ⇒ x=a+3",
+            "en": "x−3=a ⇒ x=a+3"
+          },
+          {
+            "ru": "(a,f(a))→(a+3,f(a))",
+            "kk": "(a,f(a))→(a+3,f(a))",
+            "en": "(a,f(a))→(a+3,f(a))"
+          }
+        ],
+        "check": {
+          "ru": "g(3)=f(0)",
+          "kk": "g(3)=f(0)",
+          "en": "g(3)=f(0)"
+        },
+        "trap": {
+          "ru": "Внутренний сдвиг имеет противоположный знак, внешний — тот же.",
+          "kk": "Ішкі ығысу қарама-қарсы, сыртқы ығысу сол таңбалы.",
+          "en": "The inner shift uses the opposite sign; the outer shift keeps its sign."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: g(6), g(x)=f(x−4); f(2)=11",
+            "kk": "Есепте: g(6), g(x)=f(x−4); f(2)=11",
+            "en": "Calculate: g(6), g(x)=f(x−4); f(2)=11"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "g(6)=f(2)=11",
+            "kk": "g(6)=f(2)=11",
+            "en": "g(6)=f(2)=11"
+          }
+        },
+        "option_rationales": {
+          "left3": {
+            "ru": "Сдвиг влево дал бы f(x+3).",
+            "kk": "Солға ығысу f(x+3) болар еді.",
+            "en": "A left shift would use f(x+3)."
+          },
+          "right3": {
+            "ru": "Старый аргумент достигается на 3 правее.",
+            "kk": "Ескі аргументке 3 оңға жылжып жетеді.",
+            "en": "The old input is reached 3 units to the right."
+          },
+          "up3": {
+            "ru": "Сдвиг вверх добавляется вне f.",
+            "kk": "Жоғары ығысу f сыртына қосылады.",
+            "en": "An upward shift adds outside f."
+          },
+          "down3": {
+            "ru": "Сдвиг вниз вычитается вне f.",
+            "kk": "Төмен ығысу f сыртында азайтылады.",
+            "en": "A downward shift subtracts outside f."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-10",
@@ -7248,7 +9311,66 @@
         "ru": "f(x)=a(x−2)²+7 проходит через (4,15). Найдите a.",
         "kk": "f(x)=a(x−2)²+7 графигі (4,15) арқылы өтеді. a табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В форме y=a(x−h)²+k вершина (h,k). При a>0 это минимум, при a<0 максимум.",
+          "kk": "y=a(x−h)²+k түрінде төбе (h,k). a>0 болса минимум, a<0 болса максимум.",
+          "en": "In y=a(x−h)²+k the vertex is (h,k); a>0 gives a minimum and a<0 a maximum."
+        },
+        "hint": {
+          "ru": "Используй (x−h)²≥0 и найди, когда квадрат равен нулю.",
+          "kk": "(x−h)²≥0 шартын қолдан және квадрат нөл болатын мәнді тап.",
+          "en": "Use (x−h)²≥0 and find when the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "15=a(4−2)²+7",
+            "kk": "15=a(4−2)²+7",
+            "en": "15=a(4−2)²+7"
+          },
+          {
+            "ru": "15=4a+7",
+            "kk": "15=4a+7",
+            "en": "15=4a+7"
+          },
+          {
+            "ru": "a=2",
+            "kk": "a=2",
+            "en": "a=2"
+          }
+        ],
+        "check": {
+          "ru": "2·4+7=15",
+          "kk": "2·4+7=15",
+          "en": "2·4+7=15"
+        },
+        "trap": {
+          "ru": "Не путай координату x вершины с экстремальным значением y.",
+          "kk": "Төбенің x координатасын y экстремум мәнімен шатастырма.",
+          "en": "Do not confuse the vertex x-coordinate with the extreme y-value."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: y=a(x+1)²+3; (2,30)",
+            "kk": "a-ны тап: y=a(x+1)²+3; (2,30)",
+            "en": "Find a: y=a(x+1)²+3; (2,30)"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "30=9a+3 ⇒ a=3",
+            "kk": "30=9a+3 ⇒ a=3",
+            "en": "30=9a+3 ⇒ a=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-01",
@@ -7300,7 +9422,88 @@
           "kk": "Модульді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Постоянный процент при равных шагах соответствует постоянному положительному множителю; это показательная модель при ненулевой начальной величине.",
+          "kk": "Тең қадамдағы тұрақты пайыз тұрақты оң көбейткішке сәйкес; бастапқы шама нөл емес болса, бұл көрсеткіштік модель.",
+          "en": "A fixed percent at equal steps gives a constant positive multiplier; for nonzero initial values it fits an exponential model."
+        },
+        "hint": {
+          "ru": "Сравни отношения соседних выходов, а не только разности.",
+          "kk": "Көршілес шығыс қатынастарын салыстыр, тек айырмаларды емес.",
+          "en": "Compare neighboring output ratios, not just differences."
+        },
+        "steps": [
+          {
+            "ru": "x:0,1,2",
+            "kk": "x:0,1,2",
+            "en": "x:0,1,2"
+          },
+          {
+            "ru": "y:4,8,16",
+            "kk": "y:4,8,16",
+            "en": "y:4,8,16"
+          },
+          {
+            "ru": "8/4=16/8=2; Δy=4,8",
+            "kk": "8/4=16/8=2; Δy=4,8",
+            "en": "8/4=16/8=2; Δy=4,8"
+          }
+        ],
+        "check": {
+          "ru": "y=4·2^x",
+          "kk": "y=4·2^x",
+          "en": "y=4·2^x"
+        },
+        "trap": {
+          "ru": "Равные отношения требуют равных шагов входа для такого вывода.",
+          "kk": "Мұндай қорытынды үшін тең қатынастармен бірге кіріс қадамдары тең болуы керек.",
+          "en": "Equal ratios require equal input spacing for this inference."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди постоянное отношение соседних значений: 6,18,54,162",
+            "kk": "Көршілес мәндердің тұрақты қатынасын тап: 6,18,54,162",
+            "en": "Find the constant ratio of adjacent values: 6,18,54,162"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "18/6=54/18=162/54=3",
+            "kk": "18/6=54/18=162/54=3",
+            "en": "18/6=54/18=162/54=3"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Разность не постоянна.",
+            "kk": "Айырма тұрақты емес.",
+            "en": "Differences are not constant."
+          },
+          "exponential": {
+            "ru": "Постоянное отношение согласуется с показательной моделью.",
+            "kk": "Тұрақты қатынас көрсеткіштік модельге сәйкес.",
+            "en": "Constant ratio fits an exponential model."
+          },
+          "quadratic": {
+            "ru": "Для квадратичной модели проверяют вторые разности.",
+            "kk": "Квадраттық модель үшін екінші айырмалар тексеріледі.",
+            "en": "Check second differences for a quadratic."
+          },
+          "absolute": {
+            "ru": "Модуль кусочно-линеен.",
+            "kk": "Модуль бөліктеп сызықтық.",
+            "en": "Absolute value is piecewise linear."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-02",
@@ -7352,7 +9555,88 @@
           "kk": "Тек рационал"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В форме y=a(x−h)²+k вершина (h,k). При a>0 это минимум, при a<0 максимум.",
+          "kk": "y=a(x−h)²+k түрінде төбе (h,k). a>0 болса минимум, a<0 болса максимум.",
+          "en": "In y=a(x−h)²+k the vertex is (h,k); a>0 gives a minimum and a<0 a maximum."
+        },
+        "hint": {
+          "ru": "Используй (x−h)²≥0 и найди, когда квадрат равен нулю.",
+          "kk": "(x−h)²≥0 шартын қолдан және квадрат нөл болатын мәнді тап.",
+          "en": "Use (x−h)²≥0 and find when the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "y=ax²+bx+c; a>0",
+            "kk": "y=ax²+bx+c; a>0",
+            "en": "y=ax²+bx+c; a>0"
+          },
+          {
+            "ru": "x=−b/(2a)",
+            "kk": "x=−b/(2a)",
+            "en": "x=−b/(2a)"
+          },
+          {
+            "ru": "y=a(x−h)²+k",
+            "kk": "y=a(x−h)²+k",
+            "en": "y=a(x−h)²+k"
+          }
+        ],
+        "check": {
+          "ru": "Симметричные относительно h аргументы дают равные y.",
+          "kk": "h-қа қатысты симметриялы аргументтер бірдей y береді.",
+          "en": "Inputs symmetric about h give equal y."
+        },
+        "trap": {
+          "ru": "Не путай координату x вершины с экстремальным значением y.",
+          "kk": "Төбенің x координатасын y экстремум мәнімен шатастырма.",
+          "en": "Do not confuse the vertex x-coordinate with the extreme y-value."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди минимальное значение: y=2(x−3)²+8",
+            "kk": "Ең кіші мәнді тап: y=2(x−3)²+8",
+            "en": "Find the minimum value: y=2(x−3)²+8"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "x=3 ⇒ y=8",
+            "kk": "x=3 ⇒ y=8",
+            "en": "x=3 ⇒ y=8"
+          }
+        },
+        "option_rationales": {
+          "quadratic": {
+            "ru": "Парабола с a>0 имеет U-образную форму.",
+            "kk": "a>0 парабола U тәрізді.",
+            "en": "A quadratic with a>0 is U-shaped."
+          },
+          "linear": {
+            "ru": "Линейная функция — прямая.",
+            "kk": "Сызықтық функция түзу.",
+            "en": "A linear function is a line."
+          },
+          "exponential": {
+            "ru": "Обычная показательная функция монотонна.",
+            "kk": "Кәдімгі көрсеткіштік функция монотонды.",
+            "en": "A basic exponential is monotone."
+          },
+          "rational only": {
+            "ru": "Одна форма не доказывает рациональность.",
+            "kk": "Бір пішін рационалдықты дәлелдемейді.",
+            "en": "Shape alone does not prove rationality."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-03",
@@ -7375,7 +9659,66 @@
         "ru": "Для y=1/(x−5) какое x исключено?",
         "kk": "y=1/(x−5) үшін қай x жарамсыз?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дробь определена только при ненулевом знаменателе; умножение на общий знаменатель равносильно на этой области.",
+          "kk": "Бөлшек бөлім нөл емес кезде ғана анықталған; ортақ бөлімге көбейту осы облыста мәндес.",
+          "en": "A fraction requires a nonzero denominator; multiplication by a common denominator is equivalent on that domain."
+        },
+        "hint": {
+          "ru": "Выпиши все запрещённые x, затем избавься от знаменателей.",
+          "kk": "Барлық тыйым салынған x мәндерін жаз, кейін бөлімдерден арыл.",
+          "en": "List all excluded x values before clearing denominators."
+        },
+        "steps": [
+          {
+            "ru": "x−5≠0",
+            "kk": "x−5≠0",
+            "en": "x−5≠0"
+          },
+          {
+            "ru": "x≠5",
+            "kk": "x≠5",
+            "en": "x≠5"
+          },
+          {
+            "ru": "D=ℝ∖{5}",
+            "kk": "D=ℝ∖{5}",
+            "en": "D=ℝ∖{5}"
+          }
+        ],
+        "check": {
+          "ru": "x=5 ⇒ 1/0",
+          "kk": "x=5 ⇒ 1/0",
+          "en": "x=5 ⇒ 1/0"
+        },
+        "trap": {
+          "ru": "Не возвращай исключённые значения после сокращения.",
+          "kk": "Қысқартқаннан кейін алынып тасталған мәндерді қайтарма.",
+          "en": "Do not restore excluded values after cancellation."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какое x исключено из области определения? y=7/(x−11)",
+            "kk": "Қандай x анықталу облысынан алынады? y=7/(x−11)",
+            "en": "Which x is excluded from the domain? y=7/(x−11)"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "x−11=0",
+            "kk": "x−11=0",
+            "en": "x−11=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-04",
@@ -7427,7 +9770,88 @@
           "kk": "Оңға 3, төмен 2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График g(x)=f(x−h)+k получается сдвигом (x,y)→(x+h,y+k).",
+          "kk": "g(x)=f(x−h)+k графигі (x,y)→(x+h,y+k) ығысуынан шығады.",
+          "en": "The graph g(x)=f(x−h)+k shifts each point by (x,y)→(x+h,y+k)."
+        },
+        "hint": {
+          "ru": "Найди новый x, при котором внутренний аргумент равен старому.",
+          "kk": "Ішкі аргумент ескі мәнге тең болатын жаңа x-ті тап.",
+          "en": "Find the new x where the inner input equals the old one."
+        },
+        "steps": [
+          {
+            "ru": "x+3=0 ⇒ x=−3",
+            "kk": "x+3=0 ⇒ x=−3",
+            "en": "x+3=0 ⇒ x=−3"
+          },
+          {
+            "ru": "√(−3+3)=0",
+            "kk": "√(−3+3)=0",
+            "en": "√(−3+3)=0"
+          },
+          {
+            "ru": "(0,0)→(−3,−2)",
+            "kk": "(0,0)→(−3,−2)",
+            "en": "(0,0)→(−3,−2)"
+          }
+        ],
+        "check": {
+          "ru": "x≥−3; g(−3)=−2",
+          "kk": "x≥−3; g(−3)=−2",
+          "en": "x≥−3; g(−3)=−2"
+        },
+        "trap": {
+          "ru": "Внутренний сдвиг имеет противоположный знак, внешний — тот же.",
+          "kk": "Ішкі ығысу қарама-қарсы, сыртқы ығысу сол таңбалы.",
+          "en": "The inner shift uses the opposite sign; the outer shift keeps its sign."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди наименьшее x в области определения: √(x−6)+4",
+            "kk": "Анықталу облысындағы ең кіші x-ті тап: √(x−6)+4",
+            "en": "Find the least x in the domain: √(x−6)+4"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "x−6≥0",
+            "kk": "x−6≥0",
+            "en": "x−6≥0"
+          }
+        },
+        "option_rationales": {
+          "right3 up2": {
+            "ru": "(3,2) not start",
+            "kk": "(3,2) not start",
+            "en": "(3,2) not start"
+          },
+          "left3 down2": {
+            "ru": "(−3,−2)",
+            "kk": "(−3,−2)",
+            "en": "(−3,−2)"
+          },
+          "left2 down3": {
+            "ru": "(−2,−3) not start",
+            "kk": "(−2,−3) not start",
+            "en": "(−2,−3) not start"
+          },
+          "right3 down2": {
+            "ru": "(3,−2) not start",
+            "kk": "(3,−2) not start",
+            "en": "(3,−2) not start"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-05",
@@ -7450,7 +9874,66 @@
         "ru": "Найдите минимум y=(x−1)²+4.",
         "kk": "y=(x−1)²+4 функциясының минимумын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В форме y=a(x−h)²+k вершина (h,k). При a>0 это минимум, при a<0 максимум.",
+          "kk": "y=a(x−h)²+k түрінде төбе (h,k). a>0 болса минимум, a<0 болса максимум.",
+          "en": "In y=a(x−h)²+k the vertex is (h,k); a>0 gives a minimum and a<0 a maximum."
+        },
+        "hint": {
+          "ru": "Используй (x−h)²≥0 и найди, когда квадрат равен нулю.",
+          "kk": "(x−h)²≥0 шартын қолдан және квадрат нөл болатын мәнді тап.",
+          "en": "Use (x−h)²≥0 and find when the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "(x−1)²≥0",
+            "kk": "(x−1)²≥0",
+            "en": "(x−1)²≥0"
+          },
+          {
+            "ru": "y≥4",
+            "kk": "y≥4",
+            "en": "y≥4"
+          },
+          {
+            "ru": "x=1 ⇒ y=4",
+            "kk": "x=1 ⇒ y=4",
+            "en": "x=1 ⇒ y=4"
+          }
+        ],
+        "check": {
+          "ru": "y(0)=5; y(2)=5",
+          "kk": "y(0)=5; y(2)=5",
+          "en": "y(0)=5; y(2)=5"
+        },
+        "trap": {
+          "ru": "Не путай координату x вершины с экстремальным значением y.",
+          "kk": "Төбенің x координатасын y экстремум мәнімен шатастырма.",
+          "en": "Do not confuse the vertex x-coordinate with the extreme y-value."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди минимальное значение: y=3(x+2)²−9",
+            "kk": "Ең кіші мәнді тап: y=3(x+2)²−9",
+            "en": "Find the minimum value: y=3(x+2)²−9"
+          },
+          "answer": "-9",
+          "solution": {
+            "ru": "x=−2 ⇒ y=−9",
+            "kk": "x=−2 ⇒ y=−9",
+            "en": "x=−2 ⇒ y=−9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-06",
@@ -7502,7 +9985,88 @@
           "kk": "Анықталмаған"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В форме y=a(x−h)²+k вершина (h,k). При a>0 это минимум, при a<0 максимум.",
+          "kk": "y=a(x−h)²+k түрінде төбе (h,k). a>0 болса минимум, a<0 болса максимум.",
+          "en": "In y=a(x−h)²+k the vertex is (h,k); a>0 gives a minimum and a<0 a maximum."
+        },
+        "hint": {
+          "ru": "Используй (x−h)²≥0 и найди, когда квадрат равен нулю.",
+          "kk": "(x−h)²≥0 шартын қолдан және квадрат нөл болатын мәнді тап.",
+          "en": "Use (x−h)²≥0 and find when the square is zero."
+        },
+        "steps": [
+          {
+            "ru": "(x−h)²≥0",
+            "kk": "(x−h)²≥0",
+            "en": "(x−h)²≥0"
+          },
+          {
+            "ru": "a<0 ⇒ a(x−h)²≤0",
+            "kk": "a<0 ⇒ a(x−h)²≤0",
+            "en": "a<0 ⇒ a(x−h)²≤0"
+          },
+          {
+            "ru": "y≤k; x=h ⇒ y=k",
+            "kk": "y≤k; x=h ⇒ y=k",
+            "en": "y≤k; x=h ⇒ y=k"
+          }
+        ],
+        "check": {
+          "ru": "y(h±1)=k+a<k",
+          "kk": "y(h±1)=k+a<k",
+          "en": "y(h±1)=k+a<k"
+        },
+        "trap": {
+          "ru": "Не путай координату x вершины с экстремальным значением y.",
+          "kk": "Төбенің x координатасын y экстремум мәнімен шатастырма.",
+          "en": "Do not confuse the vertex x-coordinate with the extreme y-value."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди максимальное значение: y=−4(x−2)²+11",
+            "kk": "Ең үлкен мәнді тап: y=−4(x−2)²+11",
+            "en": "Find the maximum value: y=−4(x−2)²+11"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "x=2 ⇒ y=11",
+            "kk": "x=2 ⇒ y=11",
+            "en": "x=2 ⇒ y=11"
+          }
+        },
+        "option_rationales": {
+          "minimum": {
+            "ru": "Ветви направлены вниз.",
+            "kk": "Тармақтар төмен бағытталған.",
+            "en": "The parabola opens downward."
+          },
+          "maximum": {
+            "ru": "Значение k — верхняя граница.",
+            "kk": "k мәні жоғарғы шекара.",
+            "en": "k is an upper bound."
+          },
+          "x-intercept": {
+            "ru": "Вершина не обязана лежать на оси x.",
+            "kk": "Төбе x осінде жатуы міндетті емес.",
+            "en": "The vertex need not be on the x-axis."
+          },
+          "undefined": {
+            "ru": "Вершина определена при любом a≠0.",
+            "kk": "Төбе кез келген a≠0 үшін анықталған.",
+            "en": "A vertex exists for all a≠0."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-07",
@@ -7525,7 +10089,66 @@
         "ru": "Для f(x)=a(1,3)^x выразите f(0) через a. Введите коэффициент при a.",
         "kk": "f(x)=a(1,3)^x үшін f(0)-ді a арқылы өрнектеңіз. a коэффициентін енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Значение f(a) получается заменой каждого x на a с сохранением порядка действий.",
+          "kk": "f(a) мәні әр x орнына a қойып, амалдар ретін сақтағанда шығады.",
+          "en": "Evaluate f(a) by substituting a for each x and respecting order of operations."
+        },
+        "hint": {
+          "ru": "Подставь аргумент в скобках, затем вычисли степени.",
+          "kk": "Аргументті жақшаға қой, кейін дәрежелерді есепте.",
+          "en": "Substitute the input in parentheses, then evaluate powers."
+        },
+        "steps": [
+          {
+            "ru": "f(0)=a·1.3⁰",
+            "kk": "f(0)=a·1.3⁰",
+            "en": "f(0)=a·1.3⁰"
+          },
+          {
+            "ru": "1.3⁰=1",
+            "kk": "1.3⁰=1",
+            "en": "1.3⁰=1"
+          },
+          {
+            "ru": "f(0)=1·a",
+            "kk": "f(0)=1·a",
+            "en": "f(0)=1·a"
+          }
+        ],
+        "check": {
+          "ru": "a=7 ⇒ f(0)=7",
+          "kk": "a=7 ⇒ f(0)=7",
+          "en": "a=7 ⇒ f(0)=7"
+        },
+        "trap": {
+          "ru": "При отрицательном аргументе сохраняй скобки: (−3)²=9.",
+          "kk": "Теріс аргументте жақшаны сақта: (−3)²=9.",
+          "en": "Keep parentheses for negative inputs: (−3)²=9."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: f(0), f(x)=12·1.4^x",
+            "kk": "Есепте: f(0), f(x)=12·1.4^x",
+            "en": "Calculate: f(0), f(x)=12·1.4^x"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "12·1=12",
+            "kk": "12·1=12",
+            "en": "12·1=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-08",
@@ -7577,7 +10200,88 @@
           "kk": "Түбірлі"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Постоянный процент при равных шагах соответствует постоянному положительному множителю; это показательная модель при ненулевой начальной величине.",
+          "kk": "Тең қадамдағы тұрақты пайыз тұрақты оң көбейткішке сәйкес; бастапқы шама нөл емес болса, бұл көрсеткіштік модель.",
+          "en": "A fixed percent at equal steps gives a constant positive multiplier; for nonzero initial values it fits an exponential model."
+        },
+        "hint": {
+          "ru": "Сравни отношения соседних выходов, а не только разности.",
+          "kk": "Көршілес шығыс қатынастарын салыстыр, тек айырмаларды емес.",
+          "en": "Compare neighboring output ratios, not just differences."
+        },
+        "steps": [
+          {
+            "ru": "p=10% ⇒ r=1.1",
+            "kk": "p=10% ⇒ r=1.1",
+            "en": "p=10% ⇒ r=1.1"
+          },
+          {
+            "ru": "P(t+1)=1.1P(t)",
+            "kk": "P(t+1)=1.1P(t)",
+            "en": "P(t+1)=1.1P(t)"
+          },
+          {
+            "ru": "P(t)=P₀·1.1^t",
+            "kk": "P(t)=P₀·1.1^t",
+            "en": "P(t)=P₀·1.1^t"
+          }
+        ],
+        "check": {
+          "ru": "100,110,121",
+          "kk": "100,110,121",
+          "en": "100,110,121"
+        },
+        "trap": {
+          "ru": "Равные отношения требуют равных шагов входа для такого вывода.",
+          "kk": "Мұндай қорытынды үшін тең қатынастармен бірге кіріс қадамдары тең болуы керек.",
+          "en": "Equal ratios require equal input spacing for this inference."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди постоянное отношение соседних значений: 100,80,64,51.2",
+            "kk": "Көршілес мәндердің тұрақты қатынасын тап: 100,80,64,51.2",
+            "en": "Find the constant ratio of adjacent values: 100,80,64,51.2"
+          },
+          "answer": "0.8",
+          "solution": {
+            "ru": "80/100=64/80=51.2/64=0.8",
+            "kk": "80/100=64/80=51.2/64=0.8",
+            "en": "80/100=64/80=51.2/64=0.8"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Линейная модель прибавляет постоянное число.",
+            "kk": "Сызықтық модель тұрақты сан қосады.",
+            "en": "Linear models add a fixed number."
+          },
+          "exponential": {
+            "ru": "Процент даёт постоянный множитель.",
+            "kk": "Пайыз тұрақты көбейткіш береді.",
+            "en": "Percent change gives a constant multiplier."
+          },
+          "absolute": {
+            "ru": "Модуль задаёт кусочно-линейные ветви.",
+            "kk": "Модуль бөліктеп сызықтық тармақтар береді.",
+            "en": "Absolute value gives piecewise-linear branches."
+          },
+          "radical": {
+            "ru": "Корень не означает постоянный процент.",
+            "kk": "Түбір тұрақты пайыз деген емес.",
+            "en": "A radical does not imply constant percentage change."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-09",
@@ -7600,7 +10304,66 @@
         "ru": "Точка (1,3) лежит на y=f(x). Найдите ординату соответствующей точки g(x)=f(x−2)+5.",
         "kk": "(1,3) нүктесі y=f(x) графигінде жатыр. g(x)=f(x−2)+5 сәйкес нүктесінің ординатасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "График g(x)=f(x−h)+k получается сдвигом (x,y)→(x+h,y+k).",
+          "kk": "g(x)=f(x−h)+k графигі (x,y)→(x+h,y+k) ығысуынан шығады.",
+          "en": "The graph g(x)=f(x−h)+k shifts each point by (x,y)→(x+h,y+k)."
+        },
+        "hint": {
+          "ru": "Найди новый x, при котором внутренний аргумент равен старому.",
+          "kk": "Ішкі аргумент ескі мәнге тең болатын жаңа x-ті тап.",
+          "en": "Find the new x where the inner input equals the old one."
+        },
+        "steps": [
+          {
+            "ru": "f(1)=3",
+            "kk": "f(1)=3",
+            "en": "f(1)=3"
+          },
+          {
+            "ru": "g(3)=f(3−2)+5",
+            "kk": "g(3)=f(3−2)+5",
+            "en": "g(3)=f(3−2)+5"
+          },
+          {
+            "ru": "g(3)=8",
+            "kk": "g(3)=8",
+            "en": "g(3)=8"
+          }
+        ],
+        "check": {
+          "ru": "(1,3)→(3,8)",
+          "kk": "(1,3)→(3,8)",
+          "en": "(1,3)→(3,8)"
+        },
+        "trap": {
+          "ru": "Внутренний сдвиг имеет противоположный знак, внешний — тот же.",
+          "kk": "Ішкі ығысу қарама-қарсы, сыртқы ығысу сол таңбалы.",
+          "en": "The inner shift uses the opposite sign; the outer shift keeps its sign."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: g(6), g(x)=f(x−4)−3; f(2)=9",
+            "kk": "Есепте: g(6), g(x)=f(x−4)−3; f(2)=9",
+            "en": "Calculate: g(6), g(x)=f(x−4)−3; f(2)=9"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "g(6)=f(2)−3=6",
+            "kk": "g(6)=f(2)−3=6",
+            "en": "g(6)=f(2)−3=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-2-10",
@@ -7623,7 +10386,66 @@
         "ru": "y=a|x−3|+2 проходит через (5,10). Найдите a.",
         "kk": "y=a|x−3|+2 графигі (5,10) арқылы өтеді. a табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Функция y=|x| состоит из лучей y=x при x≥0 и y=−x при x<0; сдвиг и масштаб меняют вершину и наклон.",
+          "kk": "y=|x| функциясы x≥0 кезінде y=x және x<0 кезінде y=−x сәулелерінен тұрады; ығысу мен масштаб төбе мен көлбеулікті өзгертеді.",
+          "en": "The graph y=|x| consists of y=x for x≥0 and y=−x for x<0; shifts and scaling change vertex and slopes."
+        },
+        "hint": {
+          "ru": "Найди место, где выражение внутри модуля равно нулю.",
+          "kk": "Модуль ішіндегі өрнек нөл болатын орынды тап.",
+          "en": "Locate where the expression inside absolute value is zero."
+        },
+        "steps": [
+          {
+            "ru": "10=a|5−3|+2",
+            "kk": "10=a|5−3|+2",
+            "en": "10=a|5−3|+2"
+          },
+          {
+            "ru": "10=2a+2",
+            "kk": "10=2a+2",
+            "en": "10=2a+2"
+          },
+          {
+            "ru": "a=4",
+            "kk": "a=4",
+            "en": "a=4"
+          }
+        ],
+        "check": {
+          "ru": "4·2+2=10",
+          "kk": "4·2+2=10",
+          "en": "4·2+2=10"
+        },
+        "trap": {
+          "ru": "Модуль не является квадратом: его ветви прямолинейны.",
+          "kk": "Модуль квадрат емес: оның тармақтары түзу.",
+          "en": "Absolute value is not a square; its branches are straight."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений около характерной точки; проверь форму и допустимость.",
+          "kk": "Ерекше нүкте маңында мәндер кестесін құр; пішін мен жарамдылықты тексер.",
+          "en": "Build a table around a key point; check shape and domain."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: y=a|x+2|−1; (3,14)",
+            "kk": "a-ны тап: y=a|x+2|−1; (3,14)",
+            "en": "Find a: y=a|x+2|−1; (3,14)"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "14=5a−1 ⇒ a=3",
+            "kk": "14=5a−1 ⇒ a=3",
+            "en": "14=5a−1 ⇒ a=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-polynomial_functions-1-01",
