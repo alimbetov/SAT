@@ -495,6 +495,46 @@ SPLIT_CANDIDATES.update({
 # R2C author micro-skill pilot: explicit task objective + worked key check.
 # Evidence is bound to stem, given and key, and is not independent acceptance.
 MICROSKILL_PILOT = {
+  "R13-EF-001": ["indefinite_article_vowel_sound","Elephant begins with a vowel sound; an marks one unspecified countable animal.","We saw ___ elephant at the zoo.","","an"],
+  "R13-EF-002": ["definite_article_anaphoric_reference","The second mention identifies the notebook already introduced.","Mira bought a notebook. ___ notebook has a blue cover.","","The"],
+  "R13-EF-003": ["subject_pronoun_masculine_singular","The blank is the subject of lives and refers to uncle, so he.","This is my uncle. ___ lives in Astana.","","He"],
+  "R13-EF-004": ["possessive_determiner_first_person_plural","Our modifies classroom; ours replaces a noun phrase.","We have a new classroom. ___ classroom is large.","","Our"],
+  "R13-EF-005": ["be_present_plural_agreement","Two windows is plural, requiring are.","The two windows ___ open.","","are"],
+  "R13-EF-006": ["be_question_singular_inversion","Singular your bag requires is before the subject.","___ your bag under the desk?","","Is"],
+  "R13-EF-007": ["present_simple_third_person_singular","Museum is singular; every day marks a routine; open takes -s.","The museum ___ at nine every day.","","opens"],
+  "R13-EF-008": ["present_simple_plural_do_negation","Plural cousins takes do not plus bare eat.","My cousins ___ eat meat.","","don't"],
+  "R13-EF-009": ["present_simple_singular_do_question","Singular train requires does before the subject and bare leave.","What time ___ the train leave on Mondays?","","does"],
+  "R13-EF-010": ["object_pronoun_third_person_plural","Help takes an object; those students is replaced by them.","I know those students. I often help ___.","","them"],
+  "R13-EF-011": ["present_progressive_current_action","Look signals an ongoing action; singular cat takes is climbing.","Look! The cat ___ up the tree.","","is climbing"],
+  "R13-EF-012": ["past_simple_finished_time","Last Saturday establishes finished past time; visit takes -ed.","Last Saturday we ___ a science exhibition.","","visited"],
+  "R13-EF-013": ["past_progressive_interrupted_action","Cooking was underway when the lights went out.","At 8 p.m. yesterday, I ___ dinner when the lights went out.","","was cooking"],
+  "R13-EF-014": ["will_spontaneous_decision","A decision at the moment of speaking takes will plus answer.","The phone is ringing. I have just decided to answer it. I ___ it.","","will answer"],
+  "R13-EF-015": ["modal_prohibition","Explicit prohibition requires must not, not absence of obligation.","The safety notice explicitly forbids touching the exposed wire. You ___ touch it.","","mustn't"],
+  "R13-EF-016": ["modal_absence_of_obligation","A free ticket removes the need to pay; do not have to.","The ticket is free, so you ___ pay.","","don't have to"],
+  "R13-EF-017": ["comparative_short_adjective","Short takes -er before than.","This route is ___ than the old one.","","shorter"],
+  "R13-EF-018": ["superlative_group_comparison","Of all five establishes a group comparison; use the fastest.","Of all five runners, Dana is ___.","","the fastest"],
+  "R13-EF-019": ["time_preposition_clock_point","10:30 is a clock time, taking at.","The workshop starts ___ 10:30.","","at"],
+  "R13-EF-020": ["duration_preposition_for","Three days denotes duration rather than starting point; use for.","We stayed in the village ___ three days.","","for"],
+  "R13-EF-021": ["present_perfect_current_result","Lost keys have a present consequence; have lost is the valid option.","I ___ my keys, so I cannot unlock the door now.","","have lost"],
+  "R13-EF-022": ["since_continuing_start_point","2021 is the starting point of an ongoing situation, requiring since.","She has lived here ___ 2021.","","since"],
+  "R13-EF-023": ["past_perfect_prior_event","The film started before the past arrival; had already started.","By the time we arrived, the film ___ already started.","","had"],
+  "R13-EF-024": ["first_conditional_future_result","Present improves sets a realistic future condition; will go is the result.","If the weather improves tomorrow, we ___ hiking.","","will go"],
+  "R13-EF-025": ["second_conditional_hypothetical_result","Had more time is hypothetical now; would learn is its result.","If I had more free time, I ___ another language.","","would learn"],
+  "R13-EF-026": ["present_passive_plural_agreement","Plural certificates receive the action routinely; are plus issued.","These certificates ___ by the office every month.","","are issued"],
+  "R13-EF-027": ["past_passive_singular_agreement","Singular bridge receives the action at a past date; was plus built.","The bridge ___ in 1998.","","was built"],
+  "R13-EF-028": ["reported_be_standard_backshift","Under explicitly requested backshift, am changes to was for he.","Yesterday Leo said, 'I am tired.' Report his words using standard backshift: Leo said he ___ tired.","","was"],
+  "R13-EF-029": ["gerund_after_avoid","Avoid selects an -ing complement, so driving.","She avoids ___ late at night.","","driving"],
+  "R13-EF-030": ["to_infinitive_after_decide","Decide selects a to-infinitive, so to start.","They decided ___ the project next week.","","to start"],
+  "R13-EF-031": ["relative_possessive_determiner","The article belongs to the researcher; whose modifies article.","The researcher ___ article won the prize thanked her team.","","whose"],
+  "R13-EF-032": ["nonrestrictive_relative_thing_subject","Commas mark a nonrestrictive clause; which refers to laboratory as subject.","The laboratory, ___ opened in 2015, now employs 40 people.","","which"],
+  "R13-EF-033": ["concessive_subordinator_finite_clause","The forecast was unfavorable is finite; although introduces concession.","___ the forecast was unfavorable, the expedition continued.","","Although"],
+  "R13-EF-034": ["contrast_transition_counterexpectation","Flaws contradict promising results; nevertheless marks contrast.","The initial results were promising. ___, further tests revealed several flaws.","","Nevertheless"],
+  "R13-EF-035": ["third_conditional_counterfactual_past_result","Had checked is counterfactual past; would have found is its unreal consequence.","If we had checked the figures, we ___ the error before publication.","","would have found"],
+  "R13-EF-036": ["modal_perfect_past_deduction","Context supplies strong evidence of a past action; must have spilled.","The floor is wet, although it was dry when I left. Someone ___ spilled water while I was away; I cannot think of any other explanation.","","must have"],
+  "R13-EF-037": ["restrictive_only_after_inversion","Fronted only after triggers did + subject + bare discover.","Only after the final test ___ the cause of the failure.","","did the engineers discover"],
+  "R13-EF-038": ["perfect_participle_prior_same_subject","Nina read before assembling; having read marks the earlier action by the same subject.","___ the instructions carefully, Nina assembled the device without difficulty.","","Having read"],
+  "R13-EF-039": ["parallel_coordinated_infinitives","Analyze and formulate share to; draw matches their base form.","The course teaches students to analyze data, formulate hypotheses, and ___ conclusions.","","draw"],
+  "R13-EF-040": ["mandative_subjunctive_passive","Formal American English recommend that takes base be plus revised.","In formal American English, the committee recommended that the proposal ___ revised before the vote.","","be"],
   "R13-FM-001": [
     "add_unlike_denominators",
     "3/4=6/8; 6/8+1/8=7/8",
@@ -1428,7 +1468,9 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
-    assert len(MICROSKILL_PILOT) == 100
+    assert len(MICROSKILL_PILOT) == 140
+    assert MICROSKILL_PILOT['R13-EF-015'][0] != MICROSKILL_PILOT['R13-EF-016'][0]
+    assert MICROSKILL_PILOT['R13-EF-020'][0] != MICROSKILL_PILOT['R13-EF-022'][0]
     assert MICROSKILL_PILOT['R13-FM-001'][0] != MICROSKILL_PILOT['R13-FM-002'][0]
     assert MICROSKILL_PILOT['R13-SM-016'][0] != MICROSKILL_PILOT['R13-SM-039'][0]
     assert len(CS_TOPICS) == 97
