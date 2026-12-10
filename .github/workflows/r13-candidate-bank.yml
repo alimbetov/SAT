@@ -1,0 +1,24 @@
+name: R13 Candidate Bank Qualification
+on:
+  push:
+    paths:
+      - 'practice/question_bank/r13_*.json'
+      - 'scripts/validate_r13_candidate_bank.py'
+      - '.github/workflows/r13-candidate-bank.yml'
+  pull_request:
+    paths:
+      - 'practice/question_bank/r13_*.json'
+      - 'scripts/validate_r13_candidate_bank.py'
+      - '.github/workflows/r13-candidate-bank.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/validate_r13_candidate_bank.py
