@@ -89,3 +89,5 @@ R8.3C: 20 Algebra Diagnostic items (ALG-02–05) migrated with individual EXTRA,
 R8.3D1: 15 D1 PSD lessons (ratio/rate/unit conversion, percentages, one-variable statistics) migrated to individualized trilingual EXTRA; Math Diagnostic 86/125 including pilot; global EXTRA 232/1,149. Candidate, successor CI and independent review pending.
 
 R8.3D2: 10 additional diagnostic EXTRA (two-variable models and probability), 3 interactive linear graphs. PSD 25/35; Math Diagnostic 96/125 including pilot; global EXTRA 242/1,149. Candidate pending CI and independent review.
+
+R8.3D3: 10 additional EXTRA diagnostic lessons on sampling/inference and causal study design. PSD Diagnostic 35/35; Math Diagnostic 106/125 including pilot; global EXTRA 252/1,149. Original questions and keys retained. Candidate pending successor CI and independent content review.

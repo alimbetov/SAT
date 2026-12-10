@@ -12470,7 +12470,88 @@
           "kk": "Тек үздік оқушыларды таңдау"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В простой случайной выборке фиксированного размера все подмножества этого размера равновероятны, поэтому каждый человек имеет равный шанс включения.",
+          "kk": "Белгіленген көлемдегі қарапайым кездейсоқ таңдауда сол көлемдегі ішкі жиындардың ықтималдығы тең, сондықтан әр адамның ену мүмкіндігі тең.",
+          "en": "In a fixed-size simple random sample all subsets of that size are equally likely, so every individual has equal inclusion probability."
+        },
+        "hint": {
+          "ru": "Ищи случайный отбор из всей совокупности.",
+          "kk": "Бүкіл жиынтықтан кездейсоқ таңдауды ізде.",
+          "en": "Look for random selection from the entire population."
+        },
+        "steps": [
+          {
+            "ru": "Определи список совокупности.",
+            "kk": "Жиынтық тізімін анықта.",
+            "en": "Define the population list."
+          },
+          {
+            "ru": "Пронумеруй элементы.",
+            "kk": "Элементтерді нөмірле.",
+            "en": "Number its members."
+          },
+          {
+            "ru": "Выбери заданное число различных номеров равномерно.",
+            "kk": "Берілген мөлшерде әртүрлі нөмірді біркелкі таңда.",
+            "en": "Uniformly select the required number of distinct numbers."
+          }
+        ],
+        "check": {
+          "ru": "При N=100, n=10 вероятность включения каждого 10/100.",
+          "kk": "N=100, n=10 кезінде әр адамның ену ықтималдығы 10/100.",
+          "en": "For N=100, n=10 each inclusion probability is 10/100."
+        },
+        "trap": {
+          "ru": "Равные индивидуальные шансы сами по себе не гарантируют простой случайный дизайн.",
+          "kk": "Жеке тең мүмкіндіктер өздігінен қарапайым кездейсоқ дизайнға кепіл емес.",
+          "en": "Equal individual chances alone do not guarantee a simple random design."
+        },
+        "alternative": {
+          "ru": "Используй генератор случайных номеров без повторений.",
+          "kk": "Қайталанбайтын кездейсоқ нөмір генераторын қолдан.",
+          "en": "Use random numbers without replacement."
+        },
+        "option_rationales": {
+          "Convenience sample": {
+            "ru": "Удобная выборка зависит от доступности.",
+            "kk": "Ыңғайлы таңдау қолжетімділікке тәуелді.",
+            "en": "Convenience sampling depends on accessibility."
+          },
+          "Simple random sample": {
+            "ru": "Простая случайная выборка даёт равные шансы.",
+            "kk": "Қарапайым кездейсоқ таңдау тең мүмкіндік береді.",
+            "en": "Simple random sampling gives equal inclusion chances."
+          },
+          "Voluntary-response sample": {
+            "ru": "Добровольцы выбирают себя сами.",
+            "kk": "Еріктілер өздері таңдалады.",
+            "en": "Volunteers self-select."
+          },
+          "Choosing only top students": {
+            "ru": "Остальные ученики исключены.",
+            "kk": "Қалған оқушылар алынбайды.",
+            "en": "Other students are excluded."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из 200 учеников случайно без возвращения выбирают 20. Вероятность включения заданного ученика?",
+            "kk": "200 оқушыдан 20-сын қайтарусыз кездейсоқ таңдайды. Белгілі оқушының ену ықтималдығы?",
+            "en": "Uniformly select 20 of 200 students without replacement. Inclusion probability for a specified student?"
+          },
+          "answer": "1/10",
+          "solution": {
+            "ru": "20/200=1/10",
+            "kk": "20/200=1/10",
+            "en": "20/200=1/10"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-06-Q2",
@@ -12521,7 +12602,88 @@
           "kk": "Іріктеменің орташа мәніне айналады"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При одинаковом дизайне и уровне доверия увеличение случайной выборки обычно уменьшает стандартную ошибку и погрешность оценки.",
+          "kk": "Дизайн мен сенімділік деңгейі бірдей болса, кездейсоқ таңдаудың ұлғаюы әдетте стандарт қатені және бағалау қателігін азайтады.",
+          "en": "With design and confidence level held fixed, larger random samples usually reduce standard error and margin of error."
+        },
+        "hint": {
+          "ru": "Сравни знаменатель √n при двух размерах выборки.",
+          "kk": "Екі таңдау көлеміндегі √n бөлімін салыстыр.",
+          "en": "Compare denominator √n for two sample sizes."
+        },
+        "steps": [
+          {
+            "ru": "Для независимых наблюдений SE среднего = σ/√n.",
+            "kk": "Тәуелсіз бақылауда орта мәннің SE = σ/√n.",
+            "en": "For independent observations, mean SE = σ/√n."
+          },
+          {
+            "ru": "n↑ ⇒ √n↑",
+            "kk": "n↑ ⇒ √n↑",
+            "en": "n↑ ⇒ √n↑"
+          },
+          {
+            "ru": "σ/√n↓",
+            "kk": "σ/√n↓",
+            "en": "σ/√n↓"
+          }
+        ],
+        "check": {
+          "ru": "n=100→400 ⇒ 1/√n: 1/10→1/20",
+          "kk": "n=100→400 ⇒ 1/√n: 1/10→1/20",
+          "en": "n=100→400 ⇒ 1/√n: 1/10→1/20"
+        },
+        "trap": {
+          "ru": "Большая выборка не исправляет смещение отбора и не гарантирует нулевую погрешность.",
+          "kk": "Үлкен таңдау іріктеу ығысуын түзетпейді және нөл қатеге кепіл емес.",
+          "en": "A larger sample does not repair selection bias or guarantee zero error."
+        },
+        "alternative": {
+          "ru": "При прочих равных погрешность примерно пропорциональна 1/√n.",
+          "kk": "Өзге шарттар бірдей болса қателік шамамен 1/√n-ге пропорционал.",
+          "en": "All else equal, margin of error is approximately proportional to 1/√n."
+        },
+        "option_rationales": {
+          "It increases": {
+            "ru": "При росте n ошибка обычно падает.",
+            "kk": "n артқанда қателік әдетте кемиді.",
+            "en": "Error generally falls as n grows."
+          },
+          "It tends to decrease": {
+            "ru": "Погрешность обычно уменьшается.",
+            "kk": "Қателік әдетте азаяды.",
+            "en": "Margin of error tends to decrease."
+          },
+          "It always becomes zero": {
+            "ru": "Конечная выборка обычно сохраняет вариацию.",
+            "kk": "Ақырлы таңдауда әдетте ауытқу қалады.",
+            "en": "Finite samples usually retain variation."
+          },
+          "It becomes the sample mean": {
+            "ru": "Среднее и погрешность различны.",
+            "kk": "Орта мен қателік әртүрлі.",
+            "en": "Mean and margin are distinct."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "При прочих равных n увеличилось в 4 раза. Во сколько раз изменится приблизительная погрешность для независимых наблюдений?",
+            "kk": "Өзге шарттар бірдей, n 4 есе артты. Тәуелсіз бақылауда жуық қателік қалай өзгереді?",
+            "en": "All else equal, n quadruples. By what factor does approximate margin of error change for independent observations?"
+          },
+          "answer": "1/2",
+          "solution": {
+            "ru": "1/√4=1/2",
+            "kk": "1/√4=1/2",
+            "en": "1/√4=1/2"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-06-Q3",
@@ -12572,7 +12734,88 @@
           "kk": "64%–68%"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Интервал с заданной погрешностью — оценка плюс и минус указанная величина в тех же единицах.",
+          "kk": "Берілген қателік аралығы — бағаға сол өлшемдегі шаманы қосу және азайту.",
+          "en": "A stated error interval is estimate plus and minus the margin in the same units."
+        },
+        "hint": {
+          "ru": "Вычти и прибавь 4 процентных пункта, а не 4% от 60.",
+          "kk": "60-тың 4%-ын емес, 4 пайыздық тармақты азайт және қос.",
+          "en": "Subtract and add 4 percentage points, not 4% of 60."
+        },
+        "steps": [
+          {
+            "ru": "60−4=56",
+            "kk": "60−4=56",
+            "en": "60−4=56"
+          },
+          {
+            "ru": "60+4=64",
+            "kk": "60+4=64",
+            "en": "60+4=64"
+          },
+          {
+            "ru": "[56%,64%]",
+            "kk": "[56%,64%]",
+            "en": "[56%,64%]"
+          }
+        ],
+        "check": {
+          "ru": "(56+64)/2=60; (64−56)/2=4",
+          "kk": "(56+64)/2=60; (64−56)/2=4",
+          "en": "(56+64)/2=60; (64−56)/2=4"
+        },
+        "trap": {
+          "ru": "Процентные пункты отличаются от относительного процента.",
+          "kk": "Пайыздық тармақ салыстырмалы пайыздан өзгеше.",
+          "en": "Percentage points differ from relative percent."
+        },
+        "alternative": {
+          "ru": "Поставь 60 в центр прямой, отложи по 4 в обе стороны.",
+          "kk": "60-ты түзудің ортасына қой, екі жаққа 4-тен белгіле.",
+          "en": "Center 60 on a number line and move four points each way."
+        },
+        "option_rationales": {
+          "4%–60%": {
+            "ru": "[4,60] не симметричен вокруг 60.",
+            "kk": "[4,60] 60 маңында симметриялы емес.",
+            "en": "[4,60] is not centered at 60."
+          },
+          "56%–64%": {
+            "ru": "[56,64]",
+            "kk": "[56,64]",
+            "en": "[56,64]"
+          },
+          "60%–64%": {
+            "ru": "[60,64] пропускает нижнюю половину.",
+            "kk": "[60,64] төменгі жартыны қамтымайды.",
+            "en": "[60,64] omits the lower half."
+          },
+          "64%–68%": {
+            "ru": "[64,68] выше оценки.",
+            "kk": "[64,68] бағадан жоғары.",
+            "en": "[64,68] lies above the estimate."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 48%, погрешность ±3 процентных пункта. Найди интервал.",
+            "kk": "Баға 48%, қателік ±3 пайыздық тармақ. Аралықты тап.",
+            "en": "Estimate 48%, margin ±3 percentage points. Find interval."
+          },
+          "answer": "45%–51%",
+          "solution": {
+            "ru": "48−3=45; 48+3=51",
+            "kk": "48−3=45; 48+3=51",
+            "en": "48−3=45; 48+3=51"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-06-Q4",
@@ -12623,7 +12866,88 @@
           "kk": "Қызығушылық туралы сұрауға болмайды"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отбор одной подгруппы может смещать оценку, если её интересы отличаются от интересов всей совокупности.",
+          "kk": "Бір ішкі топты таңдау оның қызығушылығы бүкіл жиынтықтан өзгеше болса, бағалауды ығыстыруы мүмкін.",
+          "en": "Selecting one subgroup may bias an estimate if its interests differ from the population."
+        },
+        "hint": {
+          "ru": "Сравни всех учеников с членами шахматного клуба.",
+          "kk": "Барлық оқушыны шахмат клубының мүшелерімен салыстыр.",
+          "en": "Compare all students with chess-club members."
+        },
+        "steps": [
+          {
+            "ru": "Цель — интересы всей школы.",
+            "kk": "Мақсат — бүкіл мектеп қызығушылығы.",
+            "en": "Target: interests of all students."
+          },
+          {
+            "ru": "Опрошен только клуб.",
+            "kk": "Тек клубтан сұралды.",
+            "en": "Only club members were surveyed."
+          },
+          {
+            "ru": "Интерес к шахматам может быть сверхпредставлен.",
+            "kk": "Шахматқа қызығушылық артық көрсетілуі мүмкін.",
+            "en": "Chess interest may be overrepresented."
+          }
+        ],
+        "check": {
+          "ru": "Даже опрос всех членов клуба не охватывает остальные группы.",
+          "kk": "Клубтың барлық мүшесін сұрау да басқа топтарды қамтымайды.",
+          "en": "Even a census of the club misses other groups."
+        },
+        "trap": {
+          "ru": "Не путай размер выборки и представительность.",
+          "kk": "Таңдау көлемі мен өкілділікті шатастырма.",
+          "en": "Do not confuse sample size and representativeness."
+        },
+        "alternative": {
+          "ru": "Случайно отбирай из полного школьного списка.",
+          "kk": "Толық мектеп тізімінен кездейсоқ таңда.",
+          "en": "Sample randomly from the full school list."
+        },
+        "option_rationales": {
+          "The sample may not represent all students": {
+            "ru": "Выборка может быть смещённой.",
+            "kk": "Таңдау ығысқан болуы мүмкін.",
+            "en": "The sample may be biased."
+          },
+          "It is always a perfect random sample": {
+            "ru": "Клуб не является случайным отбором всей школы.",
+            "kk": "Клуб бүкіл мектептің кездейсоқ таңдауы емес.",
+            "en": "Club membership is not random schoolwide selection."
+          },
+          "The sample is too large": {
+            "ru": "Размер не назван и не является главным недостатком.",
+            "kk": "Көлем аталмаған және басты кемшілік емес.",
+            "en": "Size is unspecified and not the main issue."
+          },
+          "No question can be asked about interests": {
+            "ru": "Вопрос допустим. Проблема в отборе.",
+            "kk": "Сұрақ жарамды. Мәселе таңдауда.",
+            "en": "The question is valid. Selection is the problem."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для оценки интересов школы опросили только футбольную команду. Назови главный риск.",
+            "kk": "Мектеп қызығушылығын бағалау үшін тек футбол командасын сұрады. Басты тәуекелді ата.",
+            "en": "To assess school interests, only the football team is surveyed. Name the main risk."
+          },
+          "answer": "Selection bias",
+          "solution": {
+            "ru": "Команда может не представлять всех учеников.",
+            "kk": "Команда барлық оқушыны көрсетпеуі мүмкін.",
+            "en": "The team may not represent all students."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-06-Q5",
@@ -12674,7 +12998,88 @@
           "kk": "Жоқ, қолдау міндетті түрде 47%-ға тең"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если указанный интервал включает 50% или меньшие значения, он сам по себе не устанавливает поддержку выше 50%.",
+          "kk": "Берілген аралық 50% не төмен мәндерді қамтыса, ол қолдаудың 50%-дан жоғары екенін өздігінен анықтамайды.",
+          "en": "If the stated interval includes 50% or lower values, it alone does not establish support above 50%."
+        },
+        "hint": {
+          "ru": "Вычисли обе границы и сравни нижнюю с 50%.",
+          "kk": "Екі шекараны есептеп, төменгісін 50%-бен салыстыр.",
+          "en": "Compute both endpoints and compare the lower one to 50%."
+        },
+        "steps": [
+          {
+            "ru": "52−5=47",
+            "kk": "52−5=47",
+            "en": "52−5=47"
+          },
+          {
+            "ru": "52+5=57",
+            "kk": "52+5=57",
+            "en": "52+5=57"
+          },
+          {
+            "ru": "47<50<57",
+            "kk": "47<50<57",
+            "en": "47<50<57"
+          }
+        ],
+        "check": {
+          "ru": "50∈[47,57]",
+          "kk": "50∈[47,57]",
+          "en": "50∈[47,57]"
+        },
+        "trap": {
+          "ru": "Оценка выше 50% не исключает меньшие значения в интервале.",
+          "kk": "Баға 50%-дан жоғары болса да аралықтағы төмен мәндерді жоққа шығармайды.",
+          "en": "An estimate above 50% does not exclude lower interval values."
+        },
+        "alternative": {
+          "ru": "Отобрази 47,50,52,57 на числовой прямой.",
+          "kk": "47,50,52,57 сандарын сан түзуінде көрсет.",
+          "en": "Plot 47,50,52,57 on a number line."
+        },
+        "option_rationales": {
+          "Yes, because 52% > 50%": {
+            "ru": "Игнорирует неопределённость.",
+            "kk": "Белгісіздікті елемейді.",
+            "en": "Ignores uncertainty."
+          },
+          "Yes, because sample sizes never matter": {
+            "ru": "Размер выборки влияет на точность.",
+            "kk": "Таңдау көлемі дәлдікке әсер етеді.",
+            "en": "Sample size affects precision."
+          },
+          "No, because the interval includes values below 50%": {
+            "ru": "Интервал пересекает 50%.",
+            "kk": "Аралық 50%-ды кесіп өтеді.",
+            "en": "The interval crosses 50%."
+          },
+          "No, because support must equal 47%": {
+            "ru": "47 — нижняя граница, не установленное истинное значение.",
+            "kk": "47 — төменгі шекара, анықталған шын мән емес.",
+            "en": "47 is a lower endpoint, not an established truth."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 54% ±2 процентных пункта. Весь указанный интервал выше 50%?",
+            "kk": "Баға 54% ±2 пайыздық тармақ. Бүкіл көрсетілген аралық 50%-дан жоғары ма?",
+            "en": "Estimate 54% ±2 percentage points. Is the entire stated interval above 50%?"
+          },
+          "answer": "Yes",
+          "solution": {
+            "ru": "[52%,56%]; 52%>50%",
+            "kk": "[52%,56%]; 52%>50%",
+            "en": "[52%,56%]; 52%>50%"
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-07-Q1",
@@ -12725,7 +13130,88 @@
           "kk": "Қарапайым корреляция графигі"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Корректно проведённый рандомизированный эксперимент сравнивает вмешательство с контролем и уменьшает систематические исходные различия.",
+          "kk": "Дұрыс жүргізілген рандомизацияланған эксперимент араласуды бақылаумен салыстырып, бастапқы жүйелі айырмашылықтарды азайтады.",
+          "en": "A well-run randomized experiment compares intervention with control and reduces systematic baseline differences."
+        },
+        "hint": {
+          "ru": "Ищи случайное распределение по условиям, а не только наблюдение.",
+          "kk": "Тек бақылауды емес, шарттар бойынша кездейсоқ бөлуді ізде.",
+          "en": "Look for random assignment to conditions, not merely observation."
+        },
+        "steps": [
+          {
+            "ru": "Определи вмешательство и контроль.",
+            "kk": "Араласу мен бақылауды анықта.",
+            "en": "Define intervention and control."
+          },
+          {
+            "ru": "Распредели участников случайно.",
+            "kk": "Қатысушыларды кездейсоқ бөл.",
+            "en": "Randomly assign participants."
+          },
+          {
+            "ru": "Сравни одинаково измеренный результат.",
+            "kk": "Бірдей өлшенген нәтижені салыстыр.",
+            "en": "Compare the same measured outcome."
+          }
+        ],
+        "check": {
+          "ru": "Баланс смешивающих факторов ожидается в среднем, но не гарантируется в каждой группе.",
+          "kk": "Аралас факторлардың теңгерімі орта есеппен күтіледі, әр топта кепіл емес.",
+          "en": "Confounder balance is expected on average, not guaranteed in every group."
+        },
+        "trap": {
+          "ru": "Не путай случайную выборку со случайным назначением вмешательства.",
+          "kk": "Кездейсоқ таңдауды араласуды кездейсоқ тағайындаумен шатастырма.",
+          "en": "Do not confuse random sampling with random treatment assignment."
+        },
+        "alternative": {
+          "ru": "Сравни случайно назначенные группы при одинаковой процедуре измерения.",
+          "kk": "Кездейсоқ бөлінген топтарды бірдей өлшеу рәсімімен салыстыр.",
+          "en": "Compare randomized groups using the same measurement procedure."
+        },
+        "option_rationales": {
+          "An observational survey": {
+            "ru": "Наблюдение не рандомизирует вмешательство.",
+            "kk": "Бақылау араласуды рандомизацияламайды.",
+            "en": "Observation does not randomize treatment."
+          },
+          "A randomized controlled experiment": {
+            "ru": "Рандомизация укрепляет причинный вывод.",
+            "kk": "Рандомизация себептік қорытындыны күшейтеді.",
+            "en": "Randomization strengthens causal inference."
+          },
+          "A voluntary online poll": {
+            "ru": "Добровольный опрос подвержен самоотбору.",
+            "kk": "Ерікті сауалнама өзіндік таңдауға ұшырайды.",
+            "en": "Voluntary polling has self-selection."
+          },
+          "A simple correlation graph": {
+            "ru": "График корреляции не доказывает причину.",
+            "kk": "Корреляция графигі себепті дәлелдемейді.",
+            "en": "A correlation plot does not establish cause."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для проверки нового метода обучения что предпочтительнее: случайное назначение или сравнение добровольно выбравших метод?",
+            "kk": "Жаңа оқыту әдісін тексеру үшін кездейсоқ тағайындау ма, әлде әдісті ерікті таңдағандарды салыстыру ма?",
+            "en": "To test a new teaching method, prefer random assignment or comparison of self-selecting students?"
+          },
+          "answer": "Random assignment",
+          "solution": {
+            "ru": "Случайное назначение уменьшает систематические различия.",
+            "kk": "Кездейсоқ тағайындау жүйелі айырмашылықтарды азайтады.",
+            "en": "Random assignment reduces systematic differences."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-07-Q2",
@@ -12776,7 +13262,88 @@
           "kk": "Барлық төмен нәтижені алып тастау"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайный отбор из целевой совокупности помогает обобщать результаты на неё при достаточном охвате и ограниченном смещении ответов.",
+          "kk": "Мақсатты жиынтықтан кездейсоқ таңдау жеткілікті қамту және аз жауап ығысуында нәтижені жалпылауға көмектеседі.",
+          "en": "Random sampling supports generalization to the target population given adequate coverage and limited response bias."
+        },
+        "hint": {
+          "ru": "Различай «на кого обобщаем?» и «что вызвало эффект?».",
+          "kk": "«Кімге жалпылаймыз?» және «әсерді не тудырды?» сұрақтарын ажырат.",
+          "en": "Separate who we generalize to from what caused an effect."
+        },
+        "steps": [
+          {
+            "ru": "Определи целевую совокупность.",
+            "kk": "Мақсатты жиынтықты анықта.",
+            "en": "Define the target population."
+          },
+          {
+            "ru": "Отбирай из неё случайно.",
+            "kk": "Одан кездейсоқ таңда.",
+            "en": "Sample randomly from it."
+          },
+          {
+            "ru": "Учитывай неответы и охват.",
+            "kk": "Жауап бермеу мен қамтуды ескер.",
+            "en": "Account for nonresponse and coverage."
+          }
+        ],
+        "check": {
+          "ru": "Выборка одной школы не обязательно представляет страну.",
+          "kk": "Бір мектеп таңдауы бүкіл елді міндетті түрде көрсетпейді.",
+          "en": "One school sample need not represent a country."
+        },
+        "trap": {
+          "ru": "Случайное назначение не заменяет репрезентативный отбор.",
+          "kk": "Кездейсоқ тағайындау өкілді таңдауды алмастырмайды.",
+          "en": "Random assignment does not replace representative sampling."
+        },
+        "alternative": {
+          "ru": "Для школьного опроса отбирай из полного списка учеников.",
+          "kk": "Мектеп сауалнамасы үшін толық оқушы тізімінен таңда.",
+          "en": "For a school survey, sample from the full student list."
+        },
+        "option_rationales": {
+          "Random sampling from the target population": {
+            "ru": "Случайный отбор помогает обобщению.",
+            "kk": "Кездейсоқ таңдау жалпылауға көмектеседі.",
+            "en": "Random sampling supports generalization."
+          },
+          "Assigning all participants the same treatment": {
+            "ru": "Одинаковое вмешательство не улучшает отбор.",
+            "kk": "Бірдей араласу таңдауды жақсартпайды.",
+            "en": "Same treatment does not improve sampling."
+          },
+          "A colorful graph": {
+            "ru": "Цвет графика не влияет на представительность.",
+            "kk": "График түсі өкілділікке әсер етпейді.",
+            "en": "Graph color does not affect representativeness."
+          },
+          "Removing all low results": {
+            "ru": "Удаление низких результатов искажает данные.",
+            "kk": "Төмен нәтижелерді жою деректерді бұрмалайды.",
+            "en": "Removing low outcomes biases data."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Чтобы обобщить на всех учеников города, из какой совокупности нужно отбирать случайно?",
+            "kk": "Қаладағы барлық оқушыға жалпылау үшін қай жиынтықтан кездейсоқ таңдау керек?",
+            "en": "To generalize to all city students, from which population should you sample randomly?"
+          },
+          "answer": "All city students",
+          "solution": {
+            "ru": "Целевая совокупность — все ученики города, не один класс.",
+            "kk": "Мақсатты жиынтық — бір сынып емес, қаланың барлық оқушысы.",
+            "en": "Use all city students, not one class."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-07-Q3",
@@ -12827,7 +13394,88 @@
           "kk": "Айнымалылар байланыспаған"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Наблюдаемая связь между репетиторством и оценками не устанавливает причинный эффект: группы могут отличаться по исходным характеристикам.",
+          "kk": "Репетиторлық пен баға арасындағы байланыс себептік әсерді анықтамайды: топтардың бастапқы сипаттары өзгеше болуы мүмкін.",
+          "en": "Observed tutoring-grade association does not establish causation: groups may differ at baseline."
+        },
+        "hint": {
+          "ru": "Назови фактор, связанный и с выбором занятий, и с оценками.",
+          "kk": "Сабақ таңдаумен де, бағамен де байланысты факторды ата.",
+          "en": "Name a factor linked to tutoring choice and grades."
+        },
+        "steps": [
+          {
+            "ru": "Связь наблюдается.",
+            "kk": "Байланыс байқалады.",
+            "en": "Association is observed."
+          },
+          {
+            "ru": "Мотивация и исходные знания могут различаться.",
+            "kk": "Ынта мен бастапқы білім өзгеше болуы мүмкін.",
+            "en": "Motivation and prior knowledge may differ."
+          },
+          {
+            "ru": "Причинный вывод требует более сильных доказательств.",
+            "kk": "Себептік қорытындыға күштірек дәлел керек.",
+            "en": "Causal inference requires stronger evidence."
+          }
+        ],
+        "check": {
+          "ru": "Один тренд совместим с разными причинными механизмами.",
+          "kk": "Бір үрдіс әртүрлі себептік механизмге сәйкес болуы мүмкін.",
+          "en": "One trend is compatible with different causal mechanisms."
+        },
+        "trap": {
+          "ru": "Не утверждай «всегда» по наблюдательной связи.",
+          "kk": "Бақылау байланысынан «әрдайым» деп тұжырымдама.",
+          "en": "Do not infer always from observational association."
+        },
+        "alternative": {
+          "ru": "Предложи случайное распределение по занятиям при этически допустимом дизайне.",
+          "kk": "Этикалық рұқсатты дизайнда сабаққа кездейсоқ бөлуді ұсын.",
+          "en": "Consider random assignment to tutoring under an ethical design."
+        },
+        "option_rationales": {
+          "Tutoring always causes higher grades": {
+            "ru": "Слово «всегда» не подтверждено.",
+            "kk": "«Әрдайым» расталмаған.",
+            "en": "Always is unsupported."
+          },
+          "Higher grades cause tutoring": {
+            "ru": "Обратная причинность не установлена.",
+            "kk": "Кері себептілік анықталмаған.",
+            "en": "Reverse causation is not established."
+          },
+          "There is an association; causation is not established": {
+            "ru": "Ассоциация установлена, причинность нет.",
+            "kk": "Байланыс анықталған, себептілік емес.",
+            "en": "Association is established, causation is not."
+          },
+          "The variables are unrelated": {
+            "ru": "Связь обнаружена, нельзя объявить её отсутствующей.",
+            "kk": "Байланыс табылған, оны жоқ деуге болмайды.",
+            "en": "An association was found, so it cannot be declared absent."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "У учеников, которые больше читают, выше баллы. Доказывает ли это, что чтение вызвало разницу?",
+            "kk": "Көбірек оқитын оқушылардың балы жоғары. Бұл оқу айырманы тудырғанын дәлелдей ме?",
+            "en": "Students who read more have higher scores. Does this alone prove reading caused the difference?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "Другие факторы, например исходный уровень, могут объяснять часть связи.",
+            "kk": "Басқа факторлар, мысалы бастапқы деңгей, байланыстың бір бөлігін түсіндіруі мүмкін.",
+            "en": "Other factors, such as prior skill, may explain part of the association."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-07-Q4",
@@ -12878,7 +13526,88 @@
           "kk": "Ешбір айнымалы екі нәтижеге әсер етпейді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Общая внешняя переменная может влиять на две наблюдаемые величины и объяснять их связь без прямого эффекта одной на другую.",
+          "kk": "Ортақ сыртқы айнымалы екі бақыланатын шамаға әсер етіп, тікелей әсерсіз байланысты түсіндіруі мүмкін.",
+          "en": "A shared external variable can explain an association without a direct effect between the two measures."
+        },
+        "hint": {
+          "ru": "Что одновременно увеличивает спрос на оба товара?",
+          "kk": "Екі тауарға да сұранысты бір уақытта не арттыруы мүмкін?",
+          "en": "What might increase demand for both products?"
+        },
+        "steps": [
+          {
+            "ru": "Жара может повышать спрос на защиту от солнца.",
+            "kk": "Ыстық күннен қорғаныс сұранысын арттыруы мүмкін.",
+            "en": "Heat can raise demand for sun protection."
+          },
+          {
+            "ru": "Жара может повышать спрос на мороженое.",
+            "kk": "Ыстық балмұздақ сұранысын арттыруы мүмкін.",
+            "en": "Heat can raise ice cream demand."
+          },
+          {
+            "ru": "Температура — возможный общий фактор.",
+            "kk": "Температура — ықтимал ортақ фактор.",
+            "en": "Temperature is a plausible common factor."
+          }
+        ],
+        "check": {
+          "ru": "Гипотезу можно проверить по данным о температуре.",
+          "kk": "Гипотезаны температура деректерімен тексеруге болады.",
+          "en": "The hypothesis can be tested with temperature data."
+        },
+        "trap": {
+          "ru": "Корреляция не доказывает ошибку данных или прямую причину.",
+          "kk": "Корреляция дерек қатесін не тікелей себепті дәлелдемейді.",
+          "en": "Correlation does not prove data error or direct causation."
+        },
+        "alternative": {
+          "ru": "Сравни продажи в дни с похожей температурой.",
+          "kk": "Ұқсас температуралы күндердегі сатылымды салыстыр.",
+          "en": "Compare sales on days with similar temperatures."
+        },
+        "option_rationales": {
+          "Buying sunscreen causes ice cream sales": {
+            "ru": "Прямой эффект покупки не доказан.",
+            "kk": "Сатып алудың тікелей әсері дәлелденбеген.",
+            "en": "A direct buying effect is unproven."
+          },
+          "Temperature is a possible confounding factor": {
+            "ru": "Температура может влиять на оба спроса.",
+            "kk": "Температура екі сұранысқа да әсер етуі мүмкін.",
+            "en": "Temperature may affect both demands."
+          },
+          "The data must be incorrect": {
+            "ru": "Корреляция может быть настоящей.",
+            "kk": "Корреляция шынайы болуы мүмкін.",
+            "en": "Correlation may be genuine."
+          },
+          "No variable influences either outcome": {
+            "ru": "Общий фактор возможен.",
+            "kk": "Ортақ фактор мүмкін.",
+            "en": "A common factor is possible."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Продажи горячего чая и перчаток растут вместе. Назови возможный общий фактор.",
+            "kk": "Ыстық шай мен қолғап сатылымы бірге өседі. Ықтимал ортақ факторды ата.",
+            "en": "Hot tea and glove sales rise together. Name a possible common factor."
+          },
+          "answer": "Cold weather",
+          "solution": {
+            "ru": "Холод может увеличить оба спроса.",
+            "kk": "Суық екі сұранысты да арттыруы мүмкін.",
+            "en": "Cold weather may increase both demands."
+          }
+        }
+      }
     },
     {
       "id": "D1-PSD-07-Q5",
@@ -12929,7 +13658,88 @@
           "kk": "Балл өлшеу қажеттілігін жою"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайное распределение по вмешательствам делает группы сопоставимыми в среднем по исходным характеристикам, включая многие ненаблюдаемые факторы.",
+          "kk": "Араласуларға кездейсоқ бөлу топтарды бастапқы сипаттар, соның ішінде көптеген бақыланбаған факторлар бойынша орта есеппен салыстырмалы етеді.",
+          "en": "Random assignment makes groups comparable on average at baseline, including many unmeasured factors."
+        },
+        "hint": {
+          "ru": "Что выбирается случайно: курс участника или набор учеников страны?",
+          "kk": "Не кездейсоқ таңдалады: қатысушы курсы ма, әлде ел оқушылары ма?",
+          "en": "What is randomized: the participant's course or recruitment from the country?"
+        },
+        "steps": [
+          {
+            "ru": "60 учеников участвуют.",
+            "kk": "60 оқушы қатысады.",
+            "en": "60 students participate."
+          },
+          {
+            "ru": "Курс назначается случайно.",
+            "kk": "Курс кездейсоқ тағайындалады.",
+            "en": "Course is assigned randomly."
+          },
+          {
+            "ru": "После обучения сравнивают баллы.",
+            "kk": "Оқудан кейін балдарды салыстырады.",
+            "en": "Compare scores after instruction."
+          }
+        ],
+        "check": {
+          "ru": "Рандомизация не гарантирует точного равенства исходных средних в конкретном распределении.",
+          "kk": "Рандомизация нақты бөлуде бастапқы орта мәндердің дәл теңдігіне кепіл емес.",
+          "en": "Randomization does not guarantee identical baseline means in a realized split."
+        },
+        "trap": {
+          "ru": "Не путай внутреннюю причинную достоверность с национальной представительностью.",
+          "kk": "Ішкі себептік жарамдылықты ұлттық өкілділікпен шатастырма.",
+          "en": "Do not confuse internal causal validity with national representativeness."
+        },
+        "alternative": {
+          "ru": "Проверь исходные характеристики и одинаковость измерения результата.",
+          "kk": "Бастапқы сипаттар мен нәтиже өлшеу бірдейлігін тексер.",
+          "en": "Check baseline characteristics and consistent outcome measurement."
+        },
+        "option_rationales": {
+          "Make the groups comparable on average before treatment": {
+            "ru": "Это основная цель рандомизации.",
+            "kk": "Бұл рандомизацияның негізгі мақсаты.",
+            "en": "This is the primary purpose of assignment."
+          },
+          "Ensure everyone scores 100%": {
+            "ru": "Рандомизация не гарантирует 100% баллов.",
+            "kk": "Рандомизация 100% балға кепіл емес.",
+            "en": "Randomization does not guarantee perfect scores."
+          },
+          "Guarantee a nationally representative sample": {
+            "ru": "Назначение курса не делает набор национальным.",
+            "kk": "Курсты тағайындау таңдауды ұлттық етпейді.",
+            "en": "Course assignment does not make the sample national."
+          },
+          "Remove the need to measure scores": {
+            "ru": "Измерение результата необходимо.",
+            "kk": "Нәтижені өлшеу қажет.",
+            "en": "Outcome measurement is necessary."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Гарантирует ли случайное распределение точное равенство исходных средних баллов?",
+            "kk": "Кездейсоқ бөлу бастапқы орта балдардың дәл теңдігіне кепіл ме?",
+            "en": "Does random assignment guarantee exactly equal baseline mean scores?"
+          },
+          "answer": "No",
+          "solution": {
+            "ru": "Баланс ожидается в среднем, отдельное распределение может различаться случайно.",
+            "kk": "Теңгерім орта есеппен күтіледі, жеке бөлуде кездейсоқ айырма болуы мүмкін.",
+            "en": "Balance holds in expectation, but realized groups may differ by chance."
+          }
+        }
+      }
     },
     {
       "id": "D1-GEO-01-Q1",
