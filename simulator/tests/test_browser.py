@@ -164,7 +164,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_coach_fallback_localization_and_profile_isolation(self):
         self.select_hero("Iron Man")
-        self.change_bank("dv", "PV2-DR-ADV-equivalent_expressions-1-01")
+        self.change_bank("dp", "PV2-DR-PSD-observational_studies_experiments-1-01")
         self.page.locator("#lang").select_option("kk")
         self.page.locator("#coachHint").click()
         self.page.locator("#coachMore").click()

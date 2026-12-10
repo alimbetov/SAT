@@ -2101,7 +2101,88 @@
           "kk": "Рационал өрнек"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Разность квадратов A²−B²=(A−B)(A+B). Средние члены при раскрытии сокращаются.",
+          "kk": "Квадраттар айырмасы A²−B²=(A−B)(A+B). Жақшаны ашқанда ортаңғы мүшелер қысқарады.",
+          "en": "Difference of squares A²−B²=(A−B)(A+B); cross terms cancel."
+        },
+        "hint": {
+          "ru": "Представь оба члена как квадраты.",
+          "kk": "Екі мүшені де квадрат түрінде жаз.",
+          "en": "Write both terms as squares."
+        },
+        "steps": [
+          {
+            "ru": "x²−16=x²−4²",
+            "kk": "x²−16=x²−4²",
+            "en": "x²−16=x²−4²"
+          },
+          {
+            "ru": "(x−4)(x+4)",
+            "kk": "(x−4)(x+4)",
+            "en": "(x−4)(x+4)"
+          },
+          {
+            "ru": "x²+4x−4x−16=x²−16",
+            "kk": "x²+4x−4x−16=x²−16",
+            "en": "x²+4x−4x−16=x²−16"
+          }
+        ],
+        "check": {
+          "ru": "x=5 ⇒ 25−16=9=1·9",
+          "kk": "x=5 ⇒ 25−16=9=1·9",
+          "en": "x=5 ⇒ 25−16=9=1·9"
+        },
+        "trap": {
+          "ru": "Не путай разность квадратов с квадратом разности.",
+          "kk": "Квадраттар айырмасын айырманың квадратымен шатастырма.",
+          "en": "Do not confuse difference of squares with square of a difference."
+        },
+        "alternative": {
+          "ru": "Раскрой найденное выражение и сравни коэффициенты всех степеней.",
+          "kk": "Табылған өрнекті ашып, барлық дәрежелердің коэффициенттерін салыстыр.",
+          "en": "Expand the result and compare coefficients of every power."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²−49=0",
+            "kk": "Үлкен нақты түбірді тап: x²−49=0",
+            "en": "Find the larger real root: x²−49=0"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "(x−7)(x+7)=0 ⇒ x=±7",
+            "kk": "(x−7)(x+7)=0 ⇒ x=±7",
+            "en": "(x−7)(x+7)=0 ⇒ x=±7"
+          }
+        },
+        "option_rationales": {
+          "perfect square": {
+            "ru": "(x−4)²=x²−8x+16",
+            "kk": "(x−4)²=x²−8x+16",
+            "en": "(x−4)²=x²−8x+16"
+          },
+          "difference of squares": {
+            "ru": "x²−4²",
+            "kk": "x²−4²",
+            "en": "x²−4²"
+          },
+          "linear": {
+            "ru": "Степень 2, не линейное выражение.",
+            "kk": "Дәрежесі 2, сызықтық өрнек емес.",
+            "en": "Degree 2, not linear."
+          },
+          "rational": {
+            "ru": "Это многочлен без переменного знаменателя.",
+            "kk": "Бұл айнымалы бөлімі жоқ көпмүше.",
+            "en": "It is a polynomial with no variable denominator."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-02",
@@ -2153,7 +2234,88 @@
           "kk": "Тек кесте"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В произведении действительных чисел нулевой результат означает, что хотя бы один множитель нулевой.",
+          "kk": "Нақты сандар көбейтіндісі нөл болса, кемінде бір көбейткіш нөлге тең.",
+          "en": "A real product is zero exactly when at least one factor is zero."
+        },
+        "hint": {
+          "ru": "Какие множители могут стать нулём?",
+          "kk": "Қай көбейткіштер нөл бола алады?",
+          "en": "Which factors can become zero?"
+        },
+        "steps": [
+          {
+            "ru": "(x−r)(x−s)=0",
+            "kk": "(x−r)(x−s)=0",
+            "en": "(x−r)(x−s)=0"
+          },
+          {
+            "ru": "x−r=0 ∨ x−s=0",
+            "kk": "x−r=0 ∨ x−s=0",
+            "en": "x−r=0 ∨ x−s=0"
+          },
+          {
+            "ru": "x=r ∨ x=s",
+            "kk": "x=r ∨ x=s",
+            "en": "x=r ∨ x=s"
+          }
+        ],
+        "check": {
+          "ru": "(x−2)(x+5)=0 ⇒ x=2,−5",
+          "kk": "(x−2)(x+5)=0 ⇒ x=2,−5",
+          "en": "(x−2)(x+5)=0 ⇒ x=2,−5"
+        },
+        "trap": {
+          "ru": "Не приравнивай к нулю отдельные слагаемые суммы.",
+          "kk": "Қосындының жеке қосылғыштарын нөлге теңестірме.",
+          "en": "Do not set individual terms of a sum to zero."
+        },
+        "alternative": {
+          "ru": "Построй график выражения; проверь нули или значения в характерных точках. Числовая проверка не заменяет тождество.",
+          "kk": "Өрнек графигін сал; нөлдерін не ерекше нүктелердегі мәндерін тексер. Сандық тексеру тепе-теңдікті алмастырмайды.",
+          "en": "Plot the expression and check zeros or key points. Numerical checks do not prove an identity."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: (x+3)(x−8)=0",
+            "kk": "Үлкен нақты түбірді тап: (x+3)(x−8)=0",
+            "en": "Find the larger real root: (x+3)(x−8)=0"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "x=−3,8",
+            "kk": "x=−3,8",
+            "en": "x=−3,8"
+          }
+        },
+        "option_rationales": {
+          "expanded": {
+            "ru": "Раскрытая форма обычно требует дальнейшего решения.",
+            "kk": "Ашылған түр әдетте қосымша шешуді талап етеді.",
+            "en": "Expanded form usually needs further solving."
+          },
+          "factored": {
+            "ru": "Нули видны прямо из множителей.",
+            "kk": "Нөлдер көбейткіштерден тікелей көрінеді.",
+            "en": "Zeros are read directly from factors."
+          },
+          "decimal": {
+            "ru": "Десятичная запись сама по себе не показывает корни.",
+            "kk": "Ондық жазу түбірлерді өздігінен көрсетпейді.",
+            "en": "Decimal notation alone does not expose roots."
+          },
+          "table only": {
+            "ru": "Таблица может пропустить корни между строками.",
+            "kk": "Кесте жолдар арасындағы түбірлерді өткізіп алуы мүмкін.",
+            "en": "A table may miss roots between rows."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-03",
@@ -2176,7 +2338,66 @@
         "ru": "Упростите 4(x+3)−2x. Введите постоянный член.",
         "kk": "4(x+3)−2x өрнегін ықшамдаңыз. Тұрақты мүшені енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Распределительный закон a(b+c)=ab+ac и приведение подобных членов сохраняют значение выражения.",
+          "kk": "Үлестірімділік заңы a(b+c)=ab+ac және ұқсас мүшелерді біріктіру өрнек мәнін сақтайды.",
+          "en": "The distributive law and collecting like terms preserve expression values."
+        },
+        "hint": {
+          "ru": "Умножь на внешний множитель каждое слагаемое.",
+          "kk": "Әр қосылғышты сыртқы көбейткішке көбейт.",
+          "en": "Multiply each term by the outside factor."
+        },
+        "steps": [
+          {
+            "ru": "4(x+3)−2x",
+            "kk": "4(x+3)−2x",
+            "en": "4(x+3)−2x"
+          },
+          {
+            "ru": "4x+12−2x",
+            "kk": "4x+12−2x",
+            "en": "4x+12−2x"
+          },
+          {
+            "ru": "2x+12",
+            "kk": "2x+12",
+            "en": "2x+12"
+          }
+        ],
+        "check": {
+          "ru": "x=0 ⇒ 12",
+          "kk": "x=0 ⇒ 12",
+          "en": "x=0 ⇒ 12"
+        },
+        "trap": {
+          "ru": "Не оставляй постоянное слагаемое без умножения.",
+          "kk": "Тұрақты қосылғышты көбейтусіз қалдырма.",
+          "en": "Do not leave the constant term unscaled."
+        },
+        "alternative": {
+          "ru": "Раскрой найденное выражение и сравни коэффициенты всех степеней.",
+          "kk": "Табылған өрнекті ашып, барлық дәрежелердің коэффициенттерін салыстыр.",
+          "en": "Expand the result and compare coefficients of every power."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди постоянный член после упрощения: 7(x−2)+3x",
+            "kk": "Ықшамдағаннан кейін тұрақты мүшені тап: 7(x−2)+3x",
+            "en": "Find the constant term after simplifying: 7(x−2)+3x"
+          },
+          "answer": "-14",
+          "solution": {
+            "ru": "10x−14",
+            "kk": "10x−14",
+            "en": "10x−14"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-04",
@@ -2199,7 +2420,66 @@
         "ru": "В 6x+12=6(x+k) найдите k.",
         "kk": "6x+12=6(x+k) теңдігінде k мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вынесение общего множителя — обратное действие к раскрытию скобок.",
+          "kk": "Ортақ көбейткішті шығару — жақшаны ашуға кері амал.",
+          "en": "Factoring out a common factor reverses distribution."
+        },
+        "hint": {
+          "ru": "Раздели каждый член на общий множитель.",
+          "kk": "Әр мүшені ортақ көбейткішке бөл.",
+          "en": "Divide each term by the common factor."
+        },
+        "steps": [
+          {
+            "ru": "6x+12",
+            "kk": "6x+12",
+            "en": "6x+12"
+          },
+          {
+            "ru": "6·x+6·2",
+            "kk": "6·x+6·2",
+            "en": "6·x+6·2"
+          },
+          {
+            "ru": "6(x+2) ⇒ k=2",
+            "kk": "6(x+2) ⇒ k=2",
+            "en": "6(x+2) ⇒ k=2"
+          }
+        ],
+        "check": {
+          "ru": "6(x+2)=6x+12",
+          "kk": "6(x+2)=6x+12",
+          "en": "6(x+2)=6x+12"
+        },
+        "trap": {
+          "ru": "Проверь равенство раскрытием скобок, не дели уравнение на неизвестное без проверки нуля.",
+          "kk": "Жақшаны ашып тексер, нөлді тексермей белгісізге бөлме.",
+          "en": "Verify by expansion; never divide an equation by an unknown without checking zero."
+        },
+        "alternative": {
+          "ru": "Раскрой найденное выражение и сравни коэффициенты всех степеней.",
+          "kk": "Табылған өрнекті ашып, барлық дәрежелердің коэффициенттерін салыстыр.",
+          "en": "Expand the result and compare coefficients of every power."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: 9x−27=9(x+k)",
+            "kk": "k-ны тап: 9x−27=9(x+k)",
+            "en": "Find k: 9x−27=9(x+k)"
+          },
+          "answer": "-3",
+          "solution": {
+            "ru": "−27/9=−3",
+            "kk": "−27/9=−3",
+            "en": "−27/9=−3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-05",
@@ -2251,7 +2531,88 @@
           "kk": "Жіктелмейді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Разность квадратов A²−B²=(A−B)(A+B). Средние члены при раскрытии сокращаются.",
+          "kk": "Квадраттар айырмасы A²−B²=(A−B)(A+B). Жақшаны ашқанда ортаңғы мүшелер қысқарады.",
+          "en": "Difference of squares A²−B²=(A−B)(A+B); cross terms cancel."
+        },
+        "hint": {
+          "ru": "Представь оба члена как квадраты.",
+          "kk": "Екі мүшені де квадрат түрінде жаз.",
+          "en": "Write both terms as squares."
+        },
+        "steps": [
+          {
+            "ru": "x²−9=x²−3²",
+            "kk": "x²−9=x²−3²",
+            "en": "x²−9=x²−3²"
+          },
+          {
+            "ru": "(x−3)(x+3)",
+            "kk": "(x−3)(x+3)",
+            "en": "(x−3)(x+3)"
+          },
+          {
+            "ru": "x²+3x−3x−9",
+            "kk": "x²+3x−3x−9",
+            "en": "x²+3x−3x−9"
+          }
+        ],
+        "check": {
+          "ru": "x=4 ⇒ 7=1·7",
+          "kk": "x=4 ⇒ 7=1·7",
+          "en": "x=4 ⇒ 7=1·7"
+        },
+        "trap": {
+          "ru": "Не путай разность квадратов с квадратом разности.",
+          "kk": "Квадраттар айырмасын айырманың квадратымен шатастырма.",
+          "en": "Do not confuse difference of squares with square of a difference."
+        },
+        "alternative": {
+          "ru": "Раскрой найденное выражение и сравни коэффициенты всех степеней.",
+          "kk": "Табылған өрнекті ашып, барлық дәрежелердің коэффициенттерін салыстыр.",
+          "en": "Expand the result and compare coefficients of every power."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди больший действительный корень: x²−64=0",
+            "kk": "Үлкен нақты түбірді тап: x²−64=0",
+            "en": "Find the larger real root: x²−64=0"
+          },
+          "answer": "8",
+          "solution": {
+            "ru": "x=±8",
+            "kk": "x=±8",
+            "en": "x=±8"
+          }
+        },
+        "option_rationales": {
+          "(x-3)²": {
+            "ru": "(x−3)²=x²−6x+9",
+            "kk": "(x−3)²=x²−6x+9",
+            "en": "(x−3)²=x²−6x+9"
+          },
+          "(x-3)(x+3)": {
+            "ru": "(x−3)(x+3)=x²−9",
+            "kk": "(x−3)(x+3)=x²−9",
+            "en": "(x−3)(x+3)=x²−9"
+          },
+          "(x-9)(x+1)": {
+            "ru": "(x−9)(x+1)=x²−8x−9",
+            "kk": "(x−9)(x+1)=x²−8x−9",
+            "en": "(x−9)(x+1)=x²−8x−9"
+          },
+          "prime": {
+            "ru": "Есть два нетривиальных множителя.",
+            "kk": "Екі тривиалды емес көбейткіш бар.",
+            "en": "There are two nontrivial factors."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-06",
@@ -2274,7 +2635,66 @@
         "ru": "Если x²+10x+25=(x+a)², найдите a.",
         "kk": "x²+10x+25=(x+a)² болса, a мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадрат суммы или разности: (A±B)²=A²±2AB+B².",
+          "kk": "Қосындының не айырманың квадраты: (A±B)²=A²±2AB+B².",
+          "en": "Square of a sum or difference: (A±B)²=A²±2AB+B²."
+        },
+        "hint": {
+          "ru": "Отдельно запиши квадрат первого члена, удвоенное произведение и квадрат второго.",
+          "kk": "Бірінші мүшенің квадратын, екі еселенген көбейтіндіні және екінші мүшенің квадратын бөлек жаз.",
+          "en": "Write the first square, doubled product and second square."
+        },
+        "steps": [
+          {
+            "ru": "(x+a)²=x²+2ax+a²",
+            "kk": "(x+a)²=x²+2ax+a²",
+            "en": "(x+a)²=x²+2ax+a²"
+          },
+          {
+            "ru": "2a=10",
+            "kk": "2a=10",
+            "en": "2a=10"
+          },
+          {
+            "ru": "a=5",
+            "kk": "a=5",
+            "en": "a=5"
+          }
+        ],
+        "check": {
+          "ru": "a²=25",
+          "kk": "a²=25",
+          "en": "a²=25"
+        },
+        "trap": {
+          "ru": "Средний член не исчезает; при квадрате разности он отрицателен для положительных A,B.",
+          "kk": "Ортаңғы мүше жоғалмайды; оң A,B үшін айырманың квадратында ол теріс.",
+          "en": "The middle term does not disappear; for positive A,B it is negative in the square of a difference."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: x²+12x+36=(x+a)²",
+            "kk": "a-ны тап: x²+12x+36=(x+a)²",
+            "en": "Find a: x²+12x+36=(x+a)²"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "2a=12 ⇒ a=6",
+            "kk": "2a=12 ⇒ a=6",
+            "en": "2a=12 ⇒ a=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-07",
@@ -2297,7 +2717,66 @@
         "ru": "Представьте x²·x³ в виде x^n. Найдите n.",
         "kk": "x²·x³ өрнегін x^n түрінде жазыңыз. n мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При умножении степеней с одинаковым основанием показатели складываются: x^m·x^n=x^(m+n) для положительных целых m,n.",
+          "kk": "Негіздері бірдей дәрежелерді көбейткенде оң бүтін m,n көрсеткіштері қосылады: x^m·x^n=x^(m+n).",
+          "en": "When multiplying powers with the same base, positive integer exponents add: x^m·x^n=x^(m+n)."
+        },
+        "hint": {
+          "ru": "Посчитай, сколько всего одинаковых множителей x.",
+          "kk": "Барлығы неше бірдей x көбейткіші барын сана.",
+          "en": "Count all repeated factors of x."
+        },
+        "steps": [
+          {
+            "ru": "x²=x·x",
+            "kk": "x²=x·x",
+            "en": "x²=x·x"
+          },
+          {
+            "ru": "x³=x·x·x",
+            "kk": "x³=x·x·x",
+            "en": "x³=x·x·x"
+          },
+          {
+            "ru": "x²·x³=x⁵",
+            "kk": "x²·x³=x⁵",
+            "en": "x²·x³=x⁵"
+          }
+        ],
+        "check": {
+          "ru": "x=2 ⇒ 4·8=32=2⁵",
+          "kk": "x=2 ⇒ 4·8=32=2⁵",
+          "en": "x=2 ⇒ 4·8=32=2⁵"
+        },
+        "trap": {
+          "ru": "Не умножай показатели: это правило степени степени.",
+          "kk": "Көрсеткіштерді көбейтпе: ол дәреженің дәрежесі ережесі.",
+          "en": "Do not multiply exponents; that is the power-of-a-power rule."
+        },
+        "alternative": {
+          "ru": "Раскрой найденное выражение и сравни коэффициенты всех степеней.",
+          "kk": "Табылған өрнекті ашып, барлық дәрежелердің коэффициенттерін салыстыр.",
+          "en": "Expand the result and compare coefficients of every power."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди n: x⁴·x⁷=x^n",
+            "kk": "n-ді тап: x⁴·x⁷=x^n",
+            "en": "Find n: x⁴·x⁷=x^n"
+          },
+          "answer": "11",
+          "solution": {
+            "ru": "n=4+7=11",
+            "kk": "n=4+7=11",
+            "en": "n=4+7=11"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-08",
@@ -2349,7 +2828,88 @@
           "kk": "x²+3x+10"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При умножении двучленов каждое слагаемое первого умножается на каждое слагаемое второго.",
+          "kk": "Екі мүшелі өрнектерді көбейткенде біріншінің әр қосылғышы екіншінің әр қосылғышына көбейтіледі.",
+          "en": "Multiply every term in the first binomial by every term in the second."
+        },
+        "hint": {
+          "ru": "Запиши четыре произведения и объедини подобные.",
+          "kk": "Төрт көбейтіндіні жазып, ұқсас мүшелерді біріктір.",
+          "en": "Write four products and combine like terms."
+        },
+        "steps": [
+          {
+            "ru": "A=(x+2)(x+5)",
+            "kk": "A=(x+2)(x+5)",
+            "en": "A=(x+2)(x+5)"
+          },
+          {
+            "ru": "x²+5x+2x+10",
+            "kk": "x²+5x+2x+10",
+            "en": "x²+5x+2x+10"
+          },
+          {
+            "ru": "x²+7x+10",
+            "kk": "x²+7x+10",
+            "en": "x²+7x+10"
+          }
+        ],
+        "check": {
+          "ru": "x=1 ⇒ 3·6=18=1+7+10",
+          "kk": "x=1 ⇒ 3·6=18=1+7+10",
+          "en": "x=1 ⇒ 3·6=18=1+7+10"
+        },
+        "trap": {
+          "ru": "Не теряй перекрёстные произведения.",
+          "kk": "Айқас көбейтінділерді жоғалтпа.",
+          "en": "Do not omit cross products."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди коэффициент при x: (x+4)(x+6)",
+            "kk": "x коэффициентін тап: (x+4)(x+6)",
+            "en": "Find the coefficient of x: (x+4)(x+6)"
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "x²+10x+24",
+            "kk": "x²+10x+24",
+            "en": "x²+10x+24"
+          }
+        },
+        "option_rationales": {
+          "x²+7x+10": {
+            "ru": "x²+7x+10",
+            "kk": "x²+7x+10",
+            "en": "x²+7x+10"
+          },
+          "2x+7": {
+            "ru": "2x+7 — сумма сторон, не площадь.",
+            "kk": "2x+7 — қабырғалар қосындысы, аудан емес.",
+            "en": "2x+7 is the sum of sides, not area."
+          },
+          "x²+10": {
+            "ru": "Пропущены 5x и 2x.",
+            "kk": "5x пен 2x түсіп қалған.",
+            "en": "Missing 5x and 2x."
+          },
+          "x²+3x+10": {
+            "ru": "3≠2+5",
+            "kk": "3≠2+5",
+            "en": "3≠2+5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-09",
@@ -2401,7 +2961,88 @@
           "kk": "(a+b)²=a²+ab+b²"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадрат суммы или разности: (A±B)²=A²±2AB+B².",
+          "kk": "Қосындының не айырманың квадраты: (A±B)²=A²±2AB+B².",
+          "en": "Square of a sum or difference: (A±B)²=A²±2AB+B²."
+        },
+        "hint": {
+          "ru": "Отдельно запиши квадрат первого члена, удвоенное произведение и квадрат второго.",
+          "kk": "Бірінші мүшенің квадратын, екі еселенген көбейтіндіні және екінші мүшенің квадратын бөлек жаз.",
+          "en": "Write the first square, doubled product and second square."
+        },
+        "steps": [
+          {
+            "ru": "(a+b)(a+b)",
+            "kk": "(a+b)(a+b)",
+            "en": "(a+b)(a+b)"
+          },
+          {
+            "ru": "a²+ab+ab+b²",
+            "kk": "a²+ab+ab+b²",
+            "en": "a²+ab+ab+b²"
+          },
+          {
+            "ru": "a²+2ab+b²",
+            "kk": "a²+2ab+b²",
+            "en": "a²+2ab+b²"
+          }
+        ],
+        "check": {
+          "ru": "a=b=1 ⇒ 4=1+2+1",
+          "kk": "a=b=1 ⇒ 4=1+2+1",
+          "en": "a=b=1 ⇒ 4=1+2+1"
+        },
+        "trap": {
+          "ru": "Средний член не исчезает; при квадрате разности он отрицателен для положительных A,B.",
+          "kk": "Ортаңғы мүше жоғалмайды; оң A,B үшін айырманың квадратында ол теріс.",
+          "en": "The middle term does not disappear; for positive A,B it is negative in the square of a difference."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди коэффициент при x: (x+7)²",
+            "kk": "x коэффициентін тап: (x+7)²",
+            "en": "Find the coefficient of x: (x+7)²"
+          },
+          "answer": "14",
+          "solution": {
+            "ru": "x²+14x+49",
+            "kk": "x²+14x+49",
+            "en": "x²+14x+49"
+          }
+        },
+        "option_rationales": {
+          "(a+b)²=a²+b²": {
+            "ru": "a=b=1 ⇒ 4≠2",
+            "kk": "a=b=1 ⇒ 4≠2",
+            "en": "a=b=1 ⇒ 4≠2"
+          },
+          "(a+b)²=a²+2ab+b²": {
+            "ru": "1+2+1=4",
+            "kk": "1+2+1=4",
+            "en": "1+2+1=4"
+          },
+          "(a+b)²=2a²+2b²": {
+            "ru": "a=1,b=0 ⇒ 1≠2",
+            "kk": "a=1,b=0 ⇒ 1≠2",
+            "en": "a=1,b=0 ⇒ 1≠2"
+          },
+          "(a+b)²=a²+ab+b²": {
+            "ru": "a=b=1 ⇒ 4≠3",
+            "kk": "a=b=1 ⇒ 4≠3",
+            "en": "a=b=1 ⇒ 4≠3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-1-10",
@@ -2424,7 +3065,66 @@
         "ru": "(x+a)²=x²+14x+49. Найдите положительное a.",
         "kk": "(x+a)²=x²+14x+49. Оң a мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадрат суммы или разности: (A±B)²=A²±2AB+B².",
+          "kk": "Қосындының не айырманың квадраты: (A±B)²=A²±2AB+B².",
+          "en": "Square of a sum or difference: (A±B)²=A²±2AB+B²."
+        },
+        "hint": {
+          "ru": "Отдельно запиши квадрат первого члена, удвоенное произведение и квадрат второго.",
+          "kk": "Бірінші мүшенің квадратын, екі еселенген көбейтіндіні және екінші мүшенің квадратын бөлек жаз.",
+          "en": "Write the first square, doubled product and second square."
+        },
+        "steps": [
+          {
+            "ru": "(x+a)²=x²+2ax+a²",
+            "kk": "(x+a)²=x²+2ax+a²",
+            "en": "(x+a)²=x²+2ax+a²"
+          },
+          {
+            "ru": "2a=14",
+            "kk": "2a=14",
+            "en": "2a=14"
+          },
+          {
+            "ru": "a=7",
+            "kk": "a=7",
+            "en": "a=7"
+          }
+        ],
+        "check": {
+          "ru": "7²=49",
+          "kk": "7²=49",
+          "en": "7²=49"
+        },
+        "trap": {
+          "ru": "Средний член не исчезает; при квадрате разности он отрицателен для положительных A,B.",
+          "kk": "Ортаңғы мүше жоғалмайды; оң A,B үшін айырманың квадратында ол теріс.",
+          "en": "The middle term does not disappear; for positive A,B it is negative in the square of a difference."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: (x+a)²=x²+18x+81",
+            "kk": "a-ны тап: (x+a)²=x²+18x+81",
+            "en": "Find a: (x+a)²=x²+18x+81"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "2a=18 ⇒ a=9",
+            "kk": "2a=18 ⇒ a=9",
+            "en": "2a=18 ⇒ a=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-01",
@@ -2476,7 +3176,88 @@
           "kk": "Бөлімді квадраттау"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращаются только общие ненулевые множители. Нули исходного знаменателя остаются исключёнными.",
+          "kk": "Тек ортақ нөл емес көбейткіштер қысқарады. Бастапқы бөлімнің нөлдері алынып тасталады.",
+          "en": "Only common nonzero factors cancel. Zeros of the original denominator remain excluded."
+        },
+        "hint": {
+          "ru": "Запиши ограничение знаменателя, затем разложи числитель.",
+          "kk": "Бөлім шектеуін жаз, кейін алымды жікте.",
+          "en": "Write the denominator restriction, then factor the numerator."
+        },
+        "steps": [
+          {
+            "ru": "x−5≠0 ⇒ x≠5",
+            "kk": "x−5≠0 ⇒ x≠5",
+            "en": "x−5≠0 ⇒ x≠5"
+          },
+          {
+            "ru": "x²−25=(x−5)(x+5)",
+            "kk": "x²−25=(x−5)(x+5)",
+            "en": "x²−25=(x−5)(x+5)"
+          },
+          {
+            "ru": "(x−5)(x+5)/(x−5)=x+5",
+            "kk": "(x−5)(x+5)/(x−5)=x+5",
+            "en": "(x−5)(x+5)/(x−5)=x+5"
+          }
+        ],
+        "check": {
+          "ru": "x=6 ⇒ 11=11",
+          "kk": "x=6 ⇒ 11=11",
+          "en": "x=6 ⇒ 11=11"
+        },
+        "trap": {
+          "ru": "Сокращение не восстанавливает исключённую точку; слагаемые сокращать нельзя.",
+          "kk": "Қысқарту алынып тасталған нүктені қайтармайды; қосылғыштар қысқармайды.",
+          "en": "Cancellation does not restore an excluded point; terms in sums do not cancel."
+        },
+        "alternative": {
+          "ru": "Раздели многочлены: частное x+5, остаток 0; ограничение x≠5 сохраняется.",
+          "kk": "Көпмүшелерді бөл: бөлінді x+5, қалдық 0; x≠5 шектеуі сақталады.",
+          "en": "Use polynomial division: quotient x+5, remainder 0; retain x≠5."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди постоянный член после упрощения: (x²−49)/(x−7), x≠7",
+            "kk": "Ықшамдағаннан кейін тұрақты мүшені тап: (x²−49)/(x−7), x≠7",
+            "en": "Find the constant term after simplifying: (x²−49)/(x−7), x≠7"
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "x+7",
+            "kk": "x+7",
+            "en": "x+7"
+          }
+        },
+        "option_rationales": {
+          "add 25": {
+            "ru": "x²−25+25=x²",
+            "kk": "x²−25+25=x²",
+            "en": "x²−25+25=x²"
+          },
+          "factor numerator": {
+            "ru": "(x−5)(x+5)",
+            "kk": "(x−5)(x+5)",
+            "en": "(x−5)(x+5)"
+          },
+          "cancel x": {
+            "ru": "x не является множителем всего числителя.",
+            "kk": "x бүкіл алымның көбейткіші емес.",
+            "en": "x is not a factor of the whole numerator."
+          },
+          "square denominator": {
+            "ru": "(x−5)²≠x−5",
+            "kk": "(x−5)²≠x−5",
+            "en": "(x−5)²≠x−5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-02",
@@ -2528,7 +3309,88 @@
           "kk": "1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При умножении двучленов каждое слагаемое первого умножается на каждое слагаемое второго.",
+          "kk": "Екі мүшелі өрнектерді көбейткенде біріншінің әр қосылғышы екіншінің әр қосылғышына көбейтіледі.",
+          "en": "Multiply every term in the first binomial by every term in the second."
+        },
+        "hint": {
+          "ru": "Запиши четыре произведения и объедини подобные.",
+          "kk": "Төрт көбейтіндіні жазып, ұқсас мүшелерді біріктір.",
+          "en": "Write four products and combine like terms."
+        },
+        "steps": [
+          {
+            "ru": "(x+p)(x+q)",
+            "kk": "(x+p)(x+q)",
+            "en": "(x+p)(x+q)"
+          },
+          {
+            "ru": "x²+(p+q)x+pq",
+            "kk": "x²+(p+q)x+pq",
+            "en": "x²+(p+q)x+pq"
+          },
+          {
+            "ru": "p+q=11; pq=24",
+            "kk": "p+q=11; pq=24",
+            "en": "p+q=11; pq=24"
+          }
+        ],
+        "check": {
+          "ru": "p=3,q=8 ⇒ 3+8=11; 3·8=24",
+          "kk": "p=3,q=8 ⇒ 3+8=11; 3·8=24",
+          "en": "p=3,q=8 ⇒ 3+8=11; 3·8=24"
+        },
+        "trap": {
+          "ru": "Не теряй перекрёстные произведения.",
+          "kk": "Айқас көбейтінділерді жоғалтпа.",
+          "en": "Do not omit cross products."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: (x+p)(x+q)=x²+13x+36; p+q",
+            "kk": "Есепте: (x+p)(x+q)=x²+13x+36; p+q",
+            "en": "Calculate: (x+p)(x+q)=x²+13x+36; p+q"
+          },
+          "answer": "13",
+          "solution": {
+            "ru": "p+q=13",
+            "kk": "p+q=13",
+            "en": "p+q=13"
+          }
+        },
+        "option_rationales": {
+          "1": {
+            "ru": "p=3,q=8 ⇒ p+q≠1",
+            "kk": "p=3,q=8 ⇒ p+q≠1",
+            "en": "p=3,q=8 ⇒ p+q≠1"
+          },
+          "11": {
+            "ru": "p+q=11",
+            "kk": "p+q=11",
+            "en": "p+q=11"
+          },
+          "24": {
+            "ru": "pq=24",
+            "kk": "pq=24",
+            "en": "pq=24"
+          },
+          "35": {
+            "ru": "24+11=35 ≠ p+q",
+            "kk": "24+11=35 ≠ p+q",
+            "en": "24+11=35 ≠ p+q"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-03",
@@ -2551,7 +3413,66 @@
         "ru": "2x²+10x=2x(x+k). Найдите k.",
         "kk": "2x²+10x=2x(x+k). k мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вынесение общего множителя — обратное действие к раскрытию скобок.",
+          "kk": "Ортақ көбейткішті шығару — жақшаны ашуға кері амал.",
+          "en": "Factoring out a common factor reverses distribution."
+        },
+        "hint": {
+          "ru": "Раздели каждый член на общий множитель.",
+          "kk": "Әр мүшені ортақ көбейткішке бөл.",
+          "en": "Divide each term by the common factor."
+        },
+        "steps": [
+          {
+            "ru": "2x²+10x",
+            "kk": "2x²+10x",
+            "en": "2x²+10x"
+          },
+          {
+            "ru": "2x·x+2x·5",
+            "kk": "2x·x+2x·5",
+            "en": "2x·x+2x·5"
+          },
+          {
+            "ru": "2x(x+5) ⇒ k=5",
+            "kk": "2x(x+5) ⇒ k=5",
+            "en": "2x(x+5) ⇒ k=5"
+          }
+        ],
+        "check": {
+          "ru": "2x(x+5)=2x²+10x",
+          "kk": "2x(x+5)=2x²+10x",
+          "en": "2x(x+5)=2x²+10x"
+        },
+        "trap": {
+          "ru": "Проверь равенство раскрытием скобок, не дели уравнение на неизвестное без проверки нуля.",
+          "kk": "Жақшаны ашып тексер, нөлді тексермей белгісізге бөлме.",
+          "en": "Verify by expansion; never divide an equation by an unknown without checking zero."
+        },
+        "alternative": {
+          "ru": "Раскрой найденное выражение и сравни коэффициенты всех степеней.",
+          "kk": "Табылған өрнекті ашып, барлық дәрежелердің коэффициенттерін салыстыр.",
+          "en": "Expand the result and compare coefficients of every power."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: 3x²−21x=3x(x+k)",
+            "kk": "k-ны тап: 3x²−21x=3x(x+k)",
+            "en": "Find k: 3x²−21x=3x(x+k)"
+          },
+          "answer": "-7",
+          "solution": {
+            "ru": "k=−21/3=−7",
+            "kk": "k=−21/3=−7",
+            "en": "k=−21/3=−7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-04",
@@ -2574,7 +3495,66 @@
         "ru": "Упростите (x²−25)/(x−5) при x≠5. Введите постоянное слагаемое при x.",
         "kk": "x≠5 кезінде (x²−25)/(x−5) өрнегін ықшамдаңыз. x-ке қосылатын тұрақты санды енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращаются только общие ненулевые множители. Нули исходного знаменателя остаются исключёнными.",
+          "kk": "Тек ортақ нөл емес көбейткіштер қысқарады. Бастапқы бөлімнің нөлдері алынып тасталады.",
+          "en": "Only common nonzero factors cancel. Zeros of the original denominator remain excluded."
+        },
+        "hint": {
+          "ru": "Запиши ограничение знаменателя, затем разложи числитель.",
+          "kk": "Бөлім шектеуін жаз, кейін алымды жікте.",
+          "en": "Write the denominator restriction, then factor the numerator."
+        },
+        "steps": [
+          {
+            "ru": "x≠5",
+            "kk": "x≠5",
+            "en": "x≠5"
+          },
+          {
+            "ru": "(x²−25)/(x−5)=(x−5)(x+5)/(x−5)",
+            "kk": "(x²−25)/(x−5)=(x−5)(x+5)/(x−5)",
+            "en": "(x²−25)/(x−5)=(x−5)(x+5)/(x−5)"
+          },
+          {
+            "ru": "x+5",
+            "kk": "x+5",
+            "en": "x+5"
+          }
+        ],
+        "check": {
+          "ru": "x=0 ⇒ (−25)/(−5)=5",
+          "kk": "x=0 ⇒ (−25)/(−5)=5",
+          "en": "x=0 ⇒ (−25)/(−5)=5"
+        },
+        "trap": {
+          "ru": "Сокращение не восстанавливает исключённую точку; слагаемые сокращать нельзя.",
+          "kk": "Қысқарту алынып тасталған нүктені қайтармайды; қосылғыштар қысқармайды.",
+          "en": "Cancellation does not restore an excluded point; terms in sums do not cancel."
+        },
+        "alternative": {
+          "ru": "x²−25=(x−5)x+5(x−5)",
+          "kk": "x²−25=(x−5)x+5(x−5)",
+          "en": "x²−25=(x−5)x+5(x−5)"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди постоянный член после упрощения: (x²−36)/(x−6), x≠6",
+            "kk": "Ықшамдағаннан кейін тұрақты мүшені тап: (x²−36)/(x−6), x≠6",
+            "en": "Find the constant term after simplifying: (x²−36)/(x−6), x≠6"
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "x+6",
+            "kk": "x+6",
+            "en": "x+6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-05",
@@ -2597,7 +3577,66 @@
         "ru": "Раскройте (2x−3)². Найдите коэффициент при x.",
         "kk": "(2x−3)² жақшасын ашыңыз. x коэффициентін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадрат суммы или разности: (A±B)²=A²±2AB+B².",
+          "kk": "Қосындының не айырманың квадраты: (A±B)²=A²±2AB+B².",
+          "en": "Square of a sum or difference: (A±B)²=A²±2AB+B²."
+        },
+        "hint": {
+          "ru": "Отдельно запиши квадрат первого члена, удвоенное произведение и квадрат второго.",
+          "kk": "Бірінші мүшенің квадратын, екі еселенген көбейтіндіні және екінші мүшенің квадратын бөлек жаз.",
+          "en": "Write the first square, doubled product and second square."
+        },
+        "steps": [
+          {
+            "ru": "(2x−3)²",
+            "kk": "(2x−3)²",
+            "en": "(2x−3)²"
+          },
+          {
+            "ru": "(2x)²−2·2x·3+3²",
+            "kk": "(2x)²−2·2x·3+3²",
+            "en": "(2x)²−2·2x·3+3²"
+          },
+          {
+            "ru": "4x²−12x+9",
+            "kk": "4x²−12x+9",
+            "en": "4x²−12x+9"
+          }
+        ],
+        "check": {
+          "ru": "x=1 ⇒ 1=4−12+9",
+          "kk": "x=1 ⇒ 1=4−12+9",
+          "en": "x=1 ⇒ 1=4−12+9"
+        },
+        "trap": {
+          "ru": "Средний член не исчезает; при квадрате разности он отрицателен для положительных A,B.",
+          "kk": "Ортаңғы мүше жоғалмайды; оң A,B үшін айырманың квадратында ол теріс.",
+          "en": "The middle term does not disappear; for positive A,B it is negative in the square of a difference."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди коэффициент при x: (3x−4)²",
+            "kk": "x коэффициентін тап: (3x−4)²",
+            "en": "Find the coefficient of x: (3x−4)²"
+          },
+          "answer": "-24",
+          "solution": {
+            "ru": "9x²−24x+16",
+            "kk": "9x²−24x+16",
+            "en": "9x²−24x+16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-06",
@@ -2649,7 +3688,88 @@
           "kk": "Тек Desmos-та"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращаются только общие ненулевые множители. Нули исходного знаменателя остаются исключёнными.",
+          "kk": "Тек ортақ нөл емес көбейткіштер қысқарады. Бастапқы бөлімнің нөлдері алынып тасталады.",
+          "en": "Only common nonzero factors cancel. Zeros of the original denominator remain excluded."
+        },
+        "hint": {
+          "ru": "Запиши ограничение знаменателя, затем разложи числитель.",
+          "kk": "Бөлім шектеуін жаз, кейін алымды жікте.",
+          "en": "Write the denominator restriction, then factor the numerator."
+        },
+        "steps": [
+          {
+            "ru": "x≠0",
+            "kk": "x≠0",
+            "en": "x≠0"
+          },
+          {
+            "ru": "(x+4)/x=x/x+4/x",
+            "kk": "(x+4)/x=x/x+4/x",
+            "en": "(x+4)/x=x/x+4/x"
+          },
+          {
+            "ru": "1+4/x",
+            "kk": "1+4/x",
+            "en": "1+4/x"
+          }
+        ],
+        "check": {
+          "ru": "x=2 ⇒ 3=1+2",
+          "kk": "x=2 ⇒ 3=1+2",
+          "en": "x=2 ⇒ 3=1+2"
+        },
+        "trap": {
+          "ru": "Сокращение не восстанавливает исключённую точку; слагаемые сокращать нельзя.",
+          "kk": "Қысқарту алынып тасталған нүктені қайтармайды; қосылғыштар қысқармайды.",
+          "en": "Cancellation does not restore an excluded point; terms in sums do not cancel."
+        },
+        "alternative": {
+          "ru": "При делении суммы на число раздели каждое слагаемое.",
+          "kk": "Қосындыны санға бөлгенде әр қосылғышты бөл.",
+          "en": "When dividing a sum, divide each term separately."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Верно ли равенство для всех допустимых x? Введи 1 (да) или 0 (нет): (x+7)/x=7, x≠0",
+            "kk": "Теңдік барлық жарамды x үшін дұрыс па? 1 (иә) не 0 (жоқ) енгіз: (x+7)/x=7, x≠0",
+            "en": "Is the equality true for every allowed x? Enter 1 (yes) or 0 (no): (x+7)/x=7, x≠0"
+          },
+          "answer": "0",
+          "solution": {
+            "ru": "x=1 ⇒ 8≠7",
+            "kk": "x=1 ⇒ 8≠7",
+            "en": "x=1 ⇒ 8≠7"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "x=2 ⇒ (2+4)/2=3",
+            "kk": "x=2 ⇒ (2+4)/2=3",
+            "en": "x=2 ⇒ (2+4)/2=3"
+          },
+          "no, numerator is a sum": {
+            "ru": "x+4: sum; 1+4/x",
+            "kk": "x+4: sum; 1+4/x",
+            "en": "x+4: sum; 1+4/x"
+          },
+          "yes if x>0": {
+            "ru": "x=2>0 ⇒ 3≠4",
+            "kk": "x=2>0 ⇒ 3≠4",
+            "en": "x=2>0 ⇒ 3≠4"
+          },
+          "only in Desmos": {
+            "ru": "Калькулятор не меняет правила алгебры.",
+            "kk": "Калькулятор алгебра ережесін өзгертпейді.",
+            "en": "A calculator cannot change algebraic rules."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-07",
@@ -2701,7 +3821,88 @@
           "kk": "Шектеу жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сокращаются только общие ненулевые множители. Нули исходного знаменателя остаются исключёнными.",
+          "kk": "Тек ортақ нөл емес көбейткіштер қысқарады. Бастапқы бөлімнің нөлдері алынып тасталады.",
+          "en": "Only common nonzero factors cancel. Zeros of the original denominator remain excluded."
+        },
+        "hint": {
+          "ru": "Запиши ограничение знаменателя, затем разложи числитель.",
+          "kk": "Бөлім шектеуін жаз, кейін алымды жікте.",
+          "en": "Write the denominator restriction, then factor the numerator."
+        },
+        "steps": [
+          {
+            "ru": "x−5=0 ⇒ x=5",
+            "kk": "x−5=0 ⇒ x=5",
+            "en": "x−5=0 ⇒ x=5"
+          },
+          {
+            "ru": "x≠5",
+            "kk": "x≠5",
+            "en": "x≠5"
+          },
+          {
+            "ru": "(x−5)(x+5)/(x−5)=x+5",
+            "kk": "(x−5)(x+5)/(x−5)=x+5",
+            "en": "(x−5)(x+5)/(x−5)=x+5"
+          }
+        ],
+        "check": {
+          "ru": "x=5 ⇒ 0/0; x=−5 ⇒ 0/(−10)=0",
+          "kk": "x=5 ⇒ 0/0; x=−5 ⇒ 0/(−10)=0",
+          "en": "x=5 ⇒ 0/0; x=−5 ⇒ 0/(−10)=0"
+        },
+        "trap": {
+          "ru": "Сокращение не восстанавливает исключённую точку; слагаемые сокращать нельзя.",
+          "kk": "Қысқарту алынып тасталған нүктені қайтармайды; қосылғыштар қысқармайды.",
+          "en": "Cancellation does not restore an excluded point; terms in sums do not cancel."
+        },
+        "alternative": {
+          "ru": "Построй график выражения; проверь нули или значения в характерных точках. Числовая проверка не заменяет тождество.",
+          "kk": "Өрнек графигін сал; нөлдерін не ерекше нүктелердегі мәндерін тексер. Сандық тексеру тепе-теңдікті алмастырмайды.",
+          "en": "Plot the expression and check zeros or key points. Numerical checks do not prove an identity."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Какое значение x исключено из области определения? (x²−81)/(x−9)",
+            "kk": "Анықталу облысынан қандай x мәні алынады? (x²−81)/(x−9)",
+            "en": "Which x value is excluded from the domain? (x²−81)/(x−9)"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "x−9=0 ⇒ x=9",
+            "kk": "x−9=0 ⇒ x=9",
+            "en": "x−9=0 ⇒ x=9"
+          }
+        },
+        "option_rationales": {
+          "x≠-5": {
+            "ru": "x=−5 ⇒ denominator −10",
+            "kk": "x=−5 ⇒ denominator −10",
+            "en": "x=−5 ⇒ denominator −10"
+          },
+          "x≠0": {
+            "ru": "x=0 ⇒ denominator −5",
+            "kk": "x=0 ⇒ denominator −5",
+            "en": "x=0 ⇒ denominator −5"
+          },
+          "x≠5": {
+            "ru": "x=5 ⇒ denominator 0",
+            "kk": "x=5 ⇒ denominator 0",
+            "en": "x=5 ⇒ denominator 0"
+          },
+          "none": {
+            "ru": "x=5 ⇒ 0/0",
+            "kk": "x=5 ⇒ 0/0",
+            "en": "x=5 ⇒ 0/0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-08",
@@ -2724,7 +3925,66 @@
         "ru": "x²+kx+16=(x+4)². Найдите k.",
         "kk": "x²+kx+16=(x+4)². k мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадрат суммы или разности: (A±B)²=A²±2AB+B².",
+          "kk": "Қосындының не айырманың квадраты: (A±B)²=A²±2AB+B².",
+          "en": "Square of a sum or difference: (A±B)²=A²±2AB+B²."
+        },
+        "hint": {
+          "ru": "Отдельно запиши квадрат первого члена, удвоенное произведение и квадрат второго.",
+          "kk": "Бірінші мүшенің квадратын, екі еселенген көбейтіндіні және екінші мүшенің квадратын бөлек жаз.",
+          "en": "Write the first square, doubled product and second square."
+        },
+        "steps": [
+          {
+            "ru": "(x+4)²=x²+2·4x+4²",
+            "kk": "(x+4)²=x²+2·4x+4²",
+            "en": "(x+4)²=x²+2·4x+4²"
+          },
+          {
+            "ru": "x²+8x+16",
+            "kk": "x²+8x+16",
+            "en": "x²+8x+16"
+          },
+          {
+            "ru": "k=8",
+            "kk": "k=8",
+            "en": "k=8"
+          }
+        ],
+        "check": {
+          "ru": "x=1 ⇒ 25=1+8+16",
+          "kk": "x=1 ⇒ 25=1+8+16",
+          "en": "x=1 ⇒ 25=1+8+16"
+        },
+        "trap": {
+          "ru": "Средний член не исчезает; при квадрате разности он отрицателен для положительных A,B.",
+          "kk": "Ортаңғы мүше жоғалмайды; оң A,B үшін айырманың квадратында ол теріс.",
+          "en": "The middle term does not disappear; for positive A,B it is negative in the square of a difference."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди k: x²+kx+36=(x+6)²",
+            "kk": "k-ны тап: x²+kx+36=(x+6)²",
+            "en": "Find k: x²+kx+36=(x+6)²"
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "2·6=12",
+            "kk": "2·6=12",
+            "en": "2·6=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-09",
@@ -2747,7 +4007,66 @@
         "ru": "4x²−12x+9=(2x−a)². Найдите положительное a.",
         "kk": "4x²−12x+9=(2x−a)². Оң a мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Квадрат суммы или разности: (A±B)²=A²±2AB+B².",
+          "kk": "Қосындының не айырманың квадраты: (A±B)²=A²±2AB+B².",
+          "en": "Square of a sum or difference: (A±B)²=A²±2AB+B²."
+        },
+        "hint": {
+          "ru": "Отдельно запиши квадрат первого члена, удвоенное произведение и квадрат второго.",
+          "kk": "Бірінші мүшенің квадратын, екі еселенген көбейтіндіні және екінші мүшенің квадратын бөлек жаз.",
+          "en": "Write the first square, doubled product and second square."
+        },
+        "steps": [
+          {
+            "ru": "(2x−a)²=4x²−4ax+a²",
+            "kk": "(2x−a)²=4x²−4ax+a²",
+            "en": "(2x−a)²=4x²−4ax+a²"
+          },
+          {
+            "ru": "−4a=−12",
+            "kk": "−4a=−12",
+            "en": "−4a=−12"
+          },
+          {
+            "ru": "a=3",
+            "kk": "a=3",
+            "en": "a=3"
+          }
+        ],
+        "check": {
+          "ru": "a²=9",
+          "kk": "a²=9",
+          "en": "a²=9"
+        },
+        "trap": {
+          "ru": "Средний член не исчезает; при квадрате разности он отрицателен для положительных A,B.",
+          "kk": "Ортаңғы мүше жоғалмайды; оң A,B үшін айырманың квадратында ол теріс.",
+          "en": "The middle term does not disappear; for positive A,B it is negative in the square of a difference."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди a: 9x²−30x+25=(3x−a)²; a>0",
+            "kk": "a-ны тап: 9x²−30x+25=(3x−a)²; a>0",
+            "en": "Find a: 9x²−30x+25=(3x−a)²; a>0"
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "−6a=−30 ⇒ a=5",
+            "kk": "−6a=−30 ⇒ a=5",
+            "en": "−6a=−30 ⇒ a=5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-equivalent_expressions-2-10",
@@ -2770,7 +4089,66 @@
         "ru": "ax²+bx+12=3(x+2)(x+2). Найдите a+b.",
         "kk": "ax²+bx+12=3(x+2)(x+2). a+b мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При умножении двучленов каждое слагаемое первого умножается на каждое слагаемое второго.",
+          "kk": "Екі мүшелі өрнектерді көбейткенде біріншінің әр қосылғышы екіншінің әр қосылғышына көбейтіледі.",
+          "en": "Multiply every term in the first binomial by every term in the second."
+        },
+        "hint": {
+          "ru": "Запиши четыре произведения и объедини подобные.",
+          "kk": "Төрт көбейтіндіні жазып, ұқсас мүшелерді біріктір.",
+          "en": "Write four products and combine like terms."
+        },
+        "steps": [
+          {
+            "ru": "3(x+2)(x+2)",
+            "kk": "3(x+2)(x+2)",
+            "en": "3(x+2)(x+2)"
+          },
+          {
+            "ru": "3(x²+4x+4)",
+            "kk": "3(x²+4x+4)",
+            "en": "3(x²+4x+4)"
+          },
+          {
+            "ru": "3x²+12x+12 ⇒ a+b=15",
+            "kk": "3x²+12x+12 ⇒ a+b=15",
+            "en": "3x²+12x+12 ⇒ a+b=15"
+          }
+        ],
+        "check": {
+          "ru": "x=1 ⇒ 27=3+12+12",
+          "kk": "x=1 ⇒ 27=3+12+12",
+          "en": "x=1 ⇒ 27=3+12+12"
+        },
+        "trap": {
+          "ru": "Не теряй перекрёстные произведения.",
+          "kk": "Айқас көбейтінділерді жоғалтпа.",
+          "en": "Do not omit cross products."
+        },
+        "alternative": {
+          "ru": "Представь произведение как таблицу: строки — члены первого множителя, столбцы — второго.",
+          "kk": "Көбейтіндіні кесте ретінде елестет: жолдар бірінші көбейткіш мүшелері, бағандар екіншісі.",
+          "en": "Use a multiplication grid: rows are first-factor terms and columns are second-factor terms."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: ax²+bx+45=5(x+3)²; a+b",
+            "kk": "Есепте: ax²+bx+45=5(x+3)²; a+b",
+            "en": "Calculate: ax²+bx+45=5(x+3)²; a+b"
+          },
+          "answer": "35",
+          "solution": {
+            "ru": "a=5; b=30 ⇒ a+b=35",
+            "kk": "a=5; b=30 ⇒ a+b=35",
+            "en": "a=5; b=30 ⇒ a+b=35"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-01",
@@ -2822,7 +4200,88 @@
           "kk": "1.6"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном процентном изменении p за период множитель равен 1+p/100, где p — процент со знаком.",
+          "kk": "Периодтағы тұрақты пайыздық өзгеріс p болса, көбейткіш 1+p/100, мұндағы p таңбалы пайыз.",
+          "en": "For signed percentage change p per period, the multiplier is 1+p/100."
+        },
+        "hint": {
+          "ru": "Сначала переведи процент в долю, затем учти исходные 100%.",
+          "kk": "Алдымен пайызды үлеске айналдыр, кейін бастапқы 100%-ды ескер.",
+          "en": "Convert percent to a fraction, then account for the original 100%."
+        },
+        "steps": [
+          {
+            "ru": "6%=6/100",
+            "kk": "6%=6/100",
+            "en": "6%=6/100"
+          },
+          {
+            "ru": "1+0.06",
+            "kk": "1+0.06",
+            "en": "1+0.06"
+          },
+          {
+            "ru": "r=1.06",
+            "kk": "r=1.06",
+            "en": "r=1.06"
+          }
+        ],
+        "check": {
+          "ru": "100·1.06=106",
+          "kk": "100·1.06=106",
+          "en": "100·1.06=106"
+        },
+        "trap": {
+          "ru": "Процент изменения не равен доле оставшейся величины.",
+          "kk": "Өзгеріс пайызы қалған шаманың үлесіне тең емес.",
+          "en": "The percent change is not the fraction of the amount remaining."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди множитель изменения: p=+9%",
+            "kk": "Өзгеріс көбейткішін тап: p=+9%",
+            "en": "Find the change factor: p=+9%"
+          },
+          "answer": "1.09",
+          "solution": {
+            "ru": "1+0.09=1.09",
+            "kk": "1+0.09=1.09",
+            "en": "1+0.09=1.09"
+          }
+        },
+        "option_rationales": {
+          ".06": {
+            "ru": "0.06 — доля прироста.",
+            "kk": "0.06 — өсім үлесі.",
+            "en": "0.06 is the change fraction."
+          },
+          ".94": {
+            "ru": "0.94=1−0.06",
+            "kk": "0.94=1−0.06",
+            "en": "0.94=1−0.06"
+          },
+          "1.06": {
+            "ru": "1.06=1+0.06",
+            "kk": "1.06=1+0.06",
+            "en": "1.06=1+0.06"
+          },
+          "1.6": {
+            "ru": "1.6=1+0.60",
+            "kk": "1.6=1+0.60",
+            "en": "1.6=1+0.60"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-02",
@@ -2874,7 +4333,88 @@
           "kk": "20"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном процентном изменении p за период множитель равен 1+p/100, где p — процент со знаком.",
+          "kk": "Периодтағы тұрақты пайыздық өзгеріс p болса, көбейткіш 1+p/100, мұндағы p таңбалы пайыз.",
+          "en": "For signed percentage change p per period, the multiplier is 1+p/100."
+        },
+        "hint": {
+          "ru": "Сначала переведи процент в долю, затем учти исходные 100%.",
+          "kk": "Алдымен пайызды үлеске айналдыр, кейін бастапқы 100%-ды ескер.",
+          "en": "Convert percent to a fraction, then account for the original 100%."
+        },
+        "steps": [
+          {
+            "ru": "20%=0.2",
+            "kk": "20%=0.2",
+            "en": "20%=0.2"
+          },
+          {
+            "ru": "1−0.2",
+            "kk": "1−0.2",
+            "en": "1−0.2"
+          },
+          {
+            "ru": "r=0.8",
+            "kk": "r=0.8",
+            "en": "r=0.8"
+          }
+        ],
+        "check": {
+          "ru": "100·0.8=80",
+          "kk": "100·0.8=80",
+          "en": "100·0.8=80"
+        },
+        "trap": {
+          "ru": "Процент изменения не равен доле оставшейся величины.",
+          "kk": "Өзгеріс пайызы қалған шаманың үлесіне тең емес.",
+          "en": "The percent change is not the fraction of the amount remaining."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди множитель изменения: p=−35%",
+            "kk": "Өзгеріс көбейткішін тап: p=−35%",
+            "en": "Find the change factor: p=−35%"
+          },
+          "answer": "0.65",
+          "solution": {
+            "ru": "1−0.35=0.65",
+            "kk": "1−0.35=0.65",
+            "en": "1−0.35=0.65"
+          }
+        },
+        "option_rationales": {
+          "20": {
+            "ru": "20≠0.8",
+            "kk": "20≠0.8",
+            "en": "20≠0.8"
+          },
+          ".2": {
+            "ru": "0.2=1−0.8",
+            "kk": "0.2=1−0.8",
+            "en": "0.2=1−0.8"
+          },
+          ".8": {
+            "ru": "0.8=1−0.2",
+            "kk": "0.8=1−0.2",
+            "en": "0.8=1−0.2"
+          },
+          "1.2": {
+            "ru": "1.2=1+0.2",
+            "kk": "1.2=1+0.2",
+            "en": "1.2=1+0.2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-03",
@@ -2897,7 +4437,66 @@
         "ru": "Для P(t)=300(1,08)^t найдите P(0).",
         "kk": "P(t)=300(1,08)^t үшін P(0) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Экспоненциальная модель P(t)=P₀·r^t умножает текущее значение на r за каждый единичный шаг.",
+          "kk": "P(t)=P₀·r^t көрсеткіштік моделі әр бірлік қадамда ағымдағы мәнді r-ге көбейтеді.",
+          "en": "An exponential model P(t)=P₀·r^t multiplies the current value by r each unit step."
+        },
+        "hint": {
+          "ru": "Найди начальное значение, множитель и число периодов.",
+          "kk": "Бастапқы мәнді, көбейткішті және период санын тап.",
+          "en": "Identify the initial value, multiplier and number of periods."
+        },
+        "steps": [
+          {
+            "ru": "P(0)=300(1.08)^0",
+            "kk": "P(0)=300(1.08)^0",
+            "en": "P(0)=300(1.08)^0"
+          },
+          {
+            "ru": "(1.08)^0=1",
+            "kk": "(1.08)^0=1",
+            "en": "(1.08)^0=1"
+          },
+          {
+            "ru": "P(0)=300",
+            "kk": "P(0)=300",
+            "en": "P(0)=300"
+          }
+        ],
+        "check": {
+          "ru": "P(1)=324; 324/1.08=300",
+          "kk": "P(1)=324; 324/1.08=300",
+          "en": "P(1)=324; 324/1.08=300"
+        },
+        "trap": {
+          "ru": "Не складывай проценты разных периодов: база изменения меняется.",
+          "kk": "Әртүрлі период пайыздарын қоспа: өзгеріс негізі ауысады.",
+          "en": "Do not add percentages across periods; the base changes."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: P(0), P(t)=420(1.05)^t",
+            "kk": "Есепте: P(0), P(t)=420(1.05)^t",
+            "en": "Calculate: P(0), P(t)=420(1.05)^t"
+          },
+          "answer": "420",
+          "solution": {
+            "ru": "420·1=420",
+            "kk": "420·1=420",
+            "en": "420·1=420"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-04",
@@ -2920,7 +4519,66 @@
         "ru": "Какому проценту роста соответствует множитель 1,08?",
         "kk": "1,08 көбейткіші неше пайыз өсімге сәйкес?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном процентном изменении p за период множитель равен 1+p/100, где p — процент со знаком.",
+          "kk": "Периодтағы тұрақты пайыздық өзгеріс p болса, көбейткіш 1+p/100, мұндағы p таңбалы пайыз.",
+          "en": "For signed percentage change p per period, the multiplier is 1+p/100."
+        },
+        "hint": {
+          "ru": "Сначала переведи процент в долю, затем учти исходные 100%.",
+          "kk": "Алдымен пайызды үлеске айналдыр, кейін бастапқы 100%-ды ескер.",
+          "en": "Convert percent to a fraction, then account for the original 100%."
+        },
+        "steps": [
+          {
+            "ru": "r=1.08",
+            "kk": "r=1.08",
+            "en": "r=1.08"
+          },
+          {
+            "ru": "r−1=0.08",
+            "kk": "r−1=0.08",
+            "en": "r−1=0.08"
+          },
+          {
+            "ru": "p=0.08·100=8",
+            "kk": "p=0.08·100=8",
+            "en": "p=0.08·100=8"
+          }
+        ],
+        "check": {
+          "ru": "100·1.08−100=8",
+          "kk": "100·1.08−100=8",
+          "en": "100·1.08−100=8"
+        },
+        "trap": {
+          "ru": "Процент изменения не равен доле оставшейся величины.",
+          "kk": "Өзгеріс пайызы қалған шаманың үлесіне тең емес.",
+          "en": "The percent change is not the fraction of the amount remaining."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди процентное изменение со знаком, введи число без %: r=0.87",
+            "kk": "Таңбалы пайыздық өзгерісті тап, %-сыз сан енгіз: r=0.87",
+            "en": "Find the signed percentage change, enter a number without %: r=0.87"
+          },
+          "answer": "-13",
+          "solution": {
+            "ru": "(0.87−1)·100=−13",
+            "kk": "(0.87−1)·100=−13",
+            "en": "(0.87−1)·100=−13"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-05",
@@ -2972,7 +4630,88 @@
           "kk": "$4 + мильге $2"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При равных шагах входа и ненулевых выходах постоянное положительное отношение согласуется с экспоненциальной моделью.",
+          "kk": "Кіріс қадамдары тең, шығыстар нөл емес болса, тұрақты оң қатынас көрсеткіштік модельге сәйкес.",
+          "en": "With equally spaced inputs and nonzero outputs, a constant positive ratio fits an exponential model."
+        },
+        "hint": {
+          "ru": "Раздели следующее значение на предыдущее и сравни отношения.",
+          "kk": "Келесі мәнді алдыңғысына бөліп, қатынастарды салыстыр.",
+          "en": "Divide each next value by the previous one and compare ratios."
+        },
+        "steps": [
+          {
+            "ru": "15%=0.15",
+            "kk": "15%=0.15",
+            "en": "15%=0.15"
+          },
+          {
+            "ru": "r=1−0.15=0.85",
+            "kk": "r=1−0.15=0.85",
+            "en": "r=1−0.15=0.85"
+          },
+          {
+            "ru": "P(t)=P₀·0.85^t",
+            "kk": "P(t)=P₀·0.85^t",
+            "en": "P(t)=P₀·0.85^t"
+          }
+        ],
+        "check": {
+          "ru": "100,85,72.25 ⇒ 85/100=72.25/85=0.85",
+          "kk": "100,85,72.25 ⇒ 85/100=72.25/85=0.85",
+          "en": "100,85,72.25 ⇒ 85/100=72.25/85=0.85"
+        },
+        "trap": {
+          "ru": "Не путай постоянное отношение с постоянной разностью.",
+          "kk": "Тұрақты қатынасты тұрақты айырмамен шатастырма.",
+          "en": "Do not confuse a constant ratio with a constant difference."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди множитель изменения: p=−18%",
+            "kk": "Өзгеріс көбейткішін тап: p=−18%",
+            "en": "Find the change factor: p=−18%"
+          },
+          "answer": "0.82",
+          "solution": {
+            "ru": "1−0.18=0.82",
+            "kk": "1−0.18=0.82",
+            "en": "1−0.18=0.82"
+          }
+        },
+        "option_rationales": {
+          "+5 liters/min": {
+            "ru": "L(t)=L₀+5t",
+            "kk": "L(t)=L₀+5t",
+            "en": "L(t)=L₀+5t"
+          },
+          "+$20/hour": {
+            "ru": "C(t)=C₀+20t",
+            "kk": "C(t)=C₀+20t",
+            "en": "C(t)=C₀+20t"
+          },
+          "loses 15% value/year": {
+            "ru": "P(t)=P₀·0.85^t",
+            "kk": "P(t)=P₀·0.85^t",
+            "en": "P(t)=P₀·0.85^t"
+          },
+          "$4 + $2/mile": {
+            "ru": "C(m)=4+2m",
+            "kk": "C(m)=4+2m",
+            "en": "C(m)=4+2m"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-06",
@@ -2995,7 +4734,66 @@
         "ru": "$1000 растут на 10% за один период. Найдите новую сумму.",
         "kk": "$1000 бір кезеңде 10%-ға өседі. Жаңа соманы табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном процентном изменении p за период множитель равен 1+p/100, где p — процент со знаком.",
+          "kk": "Периодтағы тұрақты пайыздық өзгеріс p болса, көбейткіш 1+p/100, мұндағы p таңбалы пайыз.",
+          "en": "For signed percentage change p per period, the multiplier is 1+p/100."
+        },
+        "hint": {
+          "ru": "Сначала переведи процент в долю, затем учти исходные 100%.",
+          "kk": "Алдымен пайызды үлеске айналдыр, кейін бастапқы 100%-ды ескер.",
+          "en": "Convert percent to a fraction, then account for the original 100%."
+        },
+        "steps": [
+          {
+            "ru": "10%=0.10",
+            "kk": "10%=0.10",
+            "en": "10%=0.10"
+          },
+          {
+            "ru": "r=1.10",
+            "kk": "r=1.10",
+            "en": "r=1.10"
+          },
+          {
+            "ru": "1000·1.10=1100",
+            "kk": "1000·1.10=1100",
+            "en": "1000·1.10=1100"
+          }
+        ],
+        "check": {
+          "ru": "1100−1000=100",
+          "kk": "1100−1000=100",
+          "en": "1100−1000=100"
+        },
+        "trap": {
+          "ru": "Процент изменения не равен доле оставшейся величины.",
+          "kk": "Өзгеріс пайызы қалған шаманың үлесіне тең емес.",
+          "en": "The percent change is not the fraction of the amount remaining."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: 750·1.12",
+            "kk": "Есепте: 750·1.12",
+            "en": "Calculate: 750·1.12"
+          },
+          "answer": "840",
+          "solution": {
+            "ru": "750+90=840",
+            "kk": "750+90=840",
+            "en": "750+90=840"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-07",
@@ -3018,7 +4816,66 @@
         "ru": "800 бактерий увеличиваются на 25% каждый час. Найдите количество через 2 часа.",
         "kk": "800 бактерия саны сағат сайын 25%-ға өседі. 2 сағаттан кейінгі санын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Экспоненциальная модель P(t)=P₀·r^t умножает текущее значение на r за каждый единичный шаг.",
+          "kk": "P(t)=P₀·r^t көрсеткіштік моделі әр бірлік қадамда ағымдағы мәнді r-ге көбейтеді.",
+          "en": "An exponential model P(t)=P₀·r^t multiplies the current value by r each unit step."
+        },
+        "hint": {
+          "ru": "Найди начальное значение, множитель и число периодов.",
+          "kk": "Бастапқы мәнді, көбейткішті және период санын тап.",
+          "en": "Identify the initial value, multiplier and number of periods."
+        },
+        "steps": [
+          {
+            "ru": "r=1.25",
+            "kk": "r=1.25",
+            "en": "r=1.25"
+          },
+          {
+            "ru": "P(1)=800·1.25=1000",
+            "kk": "P(1)=800·1.25=1000",
+            "en": "P(1)=800·1.25=1000"
+          },
+          {
+            "ru": "P(2)=1000·1.25=1250",
+            "kk": "P(2)=1000·1.25=1250",
+            "en": "P(2)=1000·1.25=1250"
+          }
+        ],
+        "check": {
+          "ru": "1250/1000=1000/800=1.25",
+          "kk": "1250/1000=1000/800=1.25",
+          "en": "1250/1000=1000/800=1.25"
+        },
+        "trap": {
+          "ru": "Не складывай проценты разных периодов: база изменения меняется.",
+          "kk": "Әртүрлі период пайыздарын қоспа: өзгеріс негізі ауысады.",
+          "en": "Do not add percentages across periods; the base changes."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: P(3), P(t)=200·1.5^t",
+            "kk": "Есепте: P(3), P(t)=200·1.5^t",
+            "en": "Calculate: P(3), P(t)=200·1.5^t"
+          },
+          "answer": "675",
+          "solution": {
+            "ru": "200·(1.5)³=675",
+            "kk": "200·(1.5)³=675",
+            "en": "200·(1.5)³=675"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-08",
@@ -3041,7 +4898,66 @@
         "ru": "Вычислите 500(0,9)².",
         "kk": "500(0,9)² мәнін есептеңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Экспоненциальная модель P(t)=P₀·r^t умножает текущее значение на r за каждый единичный шаг.",
+          "kk": "P(t)=P₀·r^t көрсеткіштік моделі әр бірлік қадамда ағымдағы мәнді r-ге көбейтеді.",
+          "en": "An exponential model P(t)=P₀·r^t multiplies the current value by r each unit step."
+        },
+        "hint": {
+          "ru": "Найди начальное значение, множитель и число периодов.",
+          "kk": "Бастапқы мәнді, көбейткішті және период санын тап.",
+          "en": "Identify the initial value, multiplier and number of periods."
+        },
+        "steps": [
+          {
+            "ru": "0.9²=0.81",
+            "kk": "0.9²=0.81",
+            "en": "0.9²=0.81"
+          },
+          {
+            "ru": "500·0.81",
+            "kk": "500·0.81",
+            "en": "500·0.81"
+          },
+          {
+            "ru": "405",
+            "kk": "405",
+            "en": "405"
+          }
+        ],
+        "check": {
+          "ru": "500→450→405",
+          "kk": "500→450→405",
+          "en": "500→450→405"
+        },
+        "trap": {
+          "ru": "Не складывай проценты разных периодов: база изменения меняется.",
+          "kk": "Әртүрлі период пайыздарын қоспа: өзгеріс негізі ауысады.",
+          "en": "Do not add percentages across periods; the base changes."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: 640·(0.75)²",
+            "kk": "Есепте: 640·(0.75)²",
+            "en": "Calculate: 640·(0.75)²"
+          },
+          "answer": "360",
+          "solution": {
+            "ru": "640·0.5625=360",
+            "kk": "640·0.5625=360",
+            "en": "640·0.5625=360"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-09",
@@ -3093,7 +5009,88 @@
           "kk": "+1.2%"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном процентном изменении p за период множитель равен 1+p/100, где p — процент со знаком.",
+          "kk": "Периодтағы тұрақты пайыздық өзгеріс p болса, көбейткіш 1+p/100, мұндағы p таңбалы пайыз.",
+          "en": "For signed percentage change p per period, the multiplier is 1+p/100."
+        },
+        "hint": {
+          "ru": "Сначала переведи процент в долю, затем учти исходные 100%.",
+          "kk": "Алдымен пайызды үлеске айналдыр, кейін бастапқы 100%-ды ескер.",
+          "en": "Convert percent to a fraction, then account for the original 100%."
+        },
+        "steps": [
+          {
+            "ru": "1.12=1+0.12",
+            "kk": "1.12=1+0.12",
+            "en": "1.12=1+0.12"
+          },
+          {
+            "ru": "0.12·100=12",
+            "kk": "0.12·100=12",
+            "en": "0.12·100=12"
+          },
+          {
+            "ru": "+12%",
+            "kk": "+12%",
+            "en": "+12%"
+          }
+        ],
+        "check": {
+          "ru": "100→112",
+          "kk": "100→112",
+          "en": "100→112"
+        },
+        "trap": {
+          "ru": "Процент изменения не равен доле оставшейся величины.",
+          "kk": "Өзгеріс пайызы қалған шаманың үлесіне тең емес.",
+          "en": "The percent change is not the fraction of the amount remaining."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди процентное изменение со знаком, введи число без %: r=1.075",
+            "kk": "Таңбалы пайыздық өзгерісті тап, %-сыз сан енгіз: r=1.075",
+            "en": "Find the signed percentage change, enter a number without %: r=1.075"
+          },
+          "answer": "7.5",
+          "solution": {
+            "ru": "(1.075−1)·100=7.5",
+            "kk": "(1.075−1)·100=7.5",
+            "en": "(1.075−1)·100=7.5"
+          }
+        },
+        "option_rationales": {
+          "+112%": {
+            "ru": "+112% ⇒ r=2.12",
+            "kk": "+112% ⇒ r=2.12",
+            "en": "+112% ⇒ r=2.12"
+          },
+          "+12%": {
+            "ru": "+12% ⇒ r=1.12",
+            "kk": "+12% ⇒ r=1.12",
+            "en": "+12% ⇒ r=1.12"
+          },
+          "-12%": {
+            "ru": "−12% ⇒ r=0.88",
+            "kk": "−12% ⇒ r=0.88",
+            "en": "−12% ⇒ r=0.88"
+          },
+          "+1.2%": {
+            "ru": "+1.2% ⇒ r=1.012",
+            "kk": "+1.2% ⇒ r=1.012",
+            "en": "+1.2% ⇒ r=1.012"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-10",
@@ -3116,7 +5113,66 @@
         "ru": "P(t)=1200(1,5)^(t/3). На сколько процентов растёт P за каждые 3 единицы времени?",
         "kk": "P(t)=1200(1,5)^(t/3). Әр 3 уақыт бірлігінде P неше пайызға өседі?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В P(t)=P₀·r^(t/k) множитель r относится к k единицам времени, а единичный множитель равен r^(1/k).",
+          "kk": "P(t)=P₀·r^(t/k) формуласында r көбейткіші k уақыт бірлігіне, бірлік көбейткіш r^(1/k)-ге тең.",
+          "en": "In P(t)=P₀·r^(t/k), r applies to k time units; the unit factor is r^(1/k)."
+        },
+        "hint": {
+          "ru": "Сколько раз увеличивается показатель при указанном шаге времени?",
+          "kk": "Берілген уақыт қадамында көрсеткіш қаншаға артады?",
+          "en": "How much does the exponent change over the specified time step?"
+        },
+        "steps": [
+          {
+            "ru": "(t+3)/3=t/3+1",
+            "kk": "(t+3)/3=t/3+1",
+            "en": "(t+3)/3=t/3+1"
+          },
+          {
+            "ru": "P(t+3)/P(t)=1.5",
+            "kk": "P(t+3)/P(t)=1.5",
+            "en": "P(t+3)/P(t)=1.5"
+          },
+          {
+            "ru": "(1.5−1)·100=50",
+            "kk": "(1.5−1)·100=50",
+            "en": "(1.5−1)·100=50"
+          }
+        ],
+        "check": {
+          "ru": "P(0)=1200; P(3)=1800",
+          "kk": "P(0)=1200; P(3)=1800",
+          "en": "P(0)=1200; P(3)=1800"
+        },
+        "trap": {
+          "ru": "Не дели процент за несколько периодов на их число: извлеки корень из множителя.",
+          "kk": "Бірнеше период пайызын олардың санына бөлме: көбейткіштен түбір ал.",
+          "en": "Do not divide a multi-period percent by the period count; take a root of the factor."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "P(t)=600·1.25^(t/4). На сколько процентов P растёт за 4 единицы времени?",
+            "kk": "P(t)=600·1.25^(t/4). P 4 уақыт бірлігінде неше пайыз өседі?",
+            "en": "P(t)=600·1.25^(t/4). By what percent does P grow over 4 time units?"
+          },
+          "answer": "25",
+          "solution": {
+            "ru": "r=1.25 ⇒ p=25",
+            "kk": "r=1.25 ⇒ p=25",
+            "en": "r=1.25 ⇒ p=25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-01",
@@ -3168,7 +5224,88 @@
           "kk": "Модульді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При равных шагах входа и ненулевых выходах постоянное положительное отношение согласуется с экспоненциальной моделью.",
+          "kk": "Кіріс қадамдары тең, шығыстар нөл емес болса, тұрақты оң қатынас көрсеткіштік модельге сәйкес.",
+          "en": "With equally spaced inputs and nonzero outputs, a constant positive ratio fits an exponential model."
+        },
+        "hint": {
+          "ru": "Раздели следующее значение на предыдущее и сравни отношения.",
+          "kk": "Келесі мәнді алдыңғысына бөліп, қатынастарды салыстыр.",
+          "en": "Divide each next value by the previous one and compare ratios."
+        },
+        "steps": [
+          {
+            "ru": "x: 0,1,2",
+            "kk": "x: 0,1,2",
+            "en": "x: 0,1,2"
+          },
+          {
+            "ru": "y: 3,6,12",
+            "kk": "y: 3,6,12",
+            "en": "y: 3,6,12"
+          },
+          {
+            "ru": "6/3=12/6=2",
+            "kk": "6/3=12/6=2",
+            "en": "6/3=12/6=2"
+          }
+        ],
+        "check": {
+          "ru": "y=3·2^x",
+          "kk": "y=3·2^x",
+          "en": "y=3·2^x"
+        },
+        "trap": {
+          "ru": "Не путай постоянное отношение с постоянной разностью.",
+          "kk": "Тұрақты қатынасты тұрақты айырмамен шатастырма.",
+          "en": "Do not confuse a constant ratio with a constant difference."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди отношение следующего значения к предыдущему: 8,12,18,27",
+            "kk": "Келесі мәннің алдыңғыға қатынасын тап: 8,12,18,27",
+            "en": "Find the ratio of next to previous output: 8,12,18,27"
+          },
+          "answer": "1.5",
+          "solution": {
+            "ru": "12/8=18/12=27/18=1.5",
+            "kk": "12/8=18/12=27/18=1.5",
+            "en": "12/8=18/12=27/18=1.5"
+          }
+        },
+        "option_rationales": {
+          "linear": {
+            "ru": "Линейная модель обычно имеет постоянную разность.",
+            "kk": "Сызықтық модель әдетте тұрақты айырмаға ие.",
+            "en": "A linear model normally has constant differences."
+          },
+          "exponential": {
+            "ru": "Постоянное положительное отношение при равных шагах подходит показательной модели.",
+            "kk": "Тең қадамдағы тұрақты оң қатынас көрсеткіштік модельге сәйкес.",
+            "en": "A constant positive ratio at equal steps fits an exponential model."
+          },
+          "quadratic": {
+            "ru": "Квадратичная модель имеет постоянные вторые разности.",
+            "kk": "Квадраттық модельдің екінші айырмалары тұрақты.",
+            "en": "A quadratic model has constant second differences."
+          },
+          "absolute": {
+            "ru": "Модуль даёт кусочно-линейную модель.",
+            "kk": "Модуль бөліктеп сызықтық модель береді.",
+            "en": "Absolute value gives a piecewise-linear model."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-02",
@@ -3191,7 +5328,66 @@
         "ru": "Последовательным входам соответствуют 100,120,144. Найдите общий множитель роста.",
         "kk": "Қатар тұрған кірістерге 100,120,144 сәйкес. Ортақ өсу көбейткішін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При равных шагах входа и ненулевых выходах постоянное положительное отношение согласуется с экспоненциальной моделью.",
+          "kk": "Кіріс қадамдары тең, шығыстар нөл емес болса, тұрақты оң қатынас көрсеткіштік модельге сәйкес.",
+          "en": "With equally spaced inputs and nonzero outputs, a constant positive ratio fits an exponential model."
+        },
+        "hint": {
+          "ru": "Раздели следующее значение на предыдущее и сравни отношения.",
+          "kk": "Келесі мәнді алдыңғысына бөліп, қатынастарды салыстыр.",
+          "en": "Divide each next value by the previous one and compare ratios."
+        },
+        "steps": [
+          {
+            "ru": "120/100=1.2",
+            "kk": "120/100=1.2",
+            "en": "120/100=1.2"
+          },
+          {
+            "ru": "144/120=1.2",
+            "kk": "144/120=1.2",
+            "en": "144/120=1.2"
+          },
+          {
+            "ru": "r=1.2",
+            "kk": "r=1.2",
+            "en": "r=1.2"
+          }
+        ],
+        "check": {
+          "ru": "100·1.2²=144",
+          "kk": "100·1.2²=144",
+          "en": "100·1.2²=144"
+        },
+        "trap": {
+          "ru": "Не путай постоянное отношение с постоянной разностью.",
+          "kk": "Тұрақты қатынасты тұрақты айырмамен шатастырма.",
+          "en": "Do not confuse a constant ratio with a constant difference."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди отношение следующего значения к предыдущему: 80,100,125",
+            "kk": "Келесі мәннің алдыңғыға қатынасын тап: 80,100,125",
+            "en": "Find the ratio of next to previous output: 80,100,125"
+          },
+          "answer": "1.25",
+          "solution": {
+            "ru": "100/80=125/100=1.25",
+            "kk": "100/80=125/100=1.25",
+            "en": "100/80=125/100=1.25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-03",
@@ -3214,7 +5410,66 @@
         "ru": "400 растёт на 5% за период в течение двух периодов. Найдите итог.",
         "kk": "400 екі кезең бойы әр кезеңде 5%-ға өседі. Соңғы мәнді табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Экспоненциальная модель P(t)=P₀·r^t умножает текущее значение на r за каждый единичный шаг.",
+          "kk": "P(t)=P₀·r^t көрсеткіштік моделі әр бірлік қадамда ағымдағы мәнді r-ге көбейтеді.",
+          "en": "An exponential model P(t)=P₀·r^t multiplies the current value by r each unit step."
+        },
+        "hint": {
+          "ru": "Найди начальное значение, множитель и число периодов.",
+          "kk": "Бастапқы мәнді, көбейткішті және период санын тап.",
+          "en": "Identify the initial value, multiplier and number of periods."
+        },
+        "steps": [
+          {
+            "ru": "r=1+0.05=1.05",
+            "kk": "r=1+0.05=1.05",
+            "en": "r=1+0.05=1.05"
+          },
+          {
+            "ru": "1.05²=1.1025",
+            "kk": "1.05²=1.1025",
+            "en": "1.05²=1.1025"
+          },
+          {
+            "ru": "400·1.1025=441",
+            "kk": "400·1.1025=441",
+            "en": "400·1.1025=441"
+          }
+        ],
+        "check": {
+          "ru": "400→420→441",
+          "kk": "400→420→441",
+          "en": "400→420→441"
+        },
+        "trap": {
+          "ru": "Не складывай проценты разных периодов: база изменения меняется.",
+          "kk": "Әртүрлі период пайыздарын қоспа: өзгеріс негізі ауысады.",
+          "en": "Do not add percentages across periods; the base changes."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: 600·(1.1)²",
+            "kk": "Есепте: 600·(1.1)²",
+            "en": "Calculate: 600·(1.1)²"
+          },
+          "answer": "726",
+          "solution": {
+            "ru": "600·1.21=726",
+            "kk": "600·1.21=726",
+            "en": "600·1.21=726"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-04",
@@ -3237,7 +5492,66 @@
         "ru": "После роста на 20% величина равна 240. Найдите первоначальное значение.",
         "kk": "20% өсімнен кейін шама 240. Бастапқы мәнді табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Чтобы восстановить начальную величину после изменения, раздели конечную на множитель изменения.",
+          "kk": "Өзгерістен кейін бастапқы шаманы табу үшін соңғы мәнді өзгеріс көбейткішіне бөл.",
+          "en": "To recover an initial value, divide the final value by the change factor."
+        },
+        "hint": {
+          "ru": "Запиши уравнение «начальная величина × множитель = итог».",
+          "kk": "«Бастапқы шама × көбейткіш = соңғы мән» теңдеуін жаз.",
+          "en": "Write initial value × multiplier = final value."
+        },
+        "steps": [
+          {
+            "ru": "1.2P=240",
+            "kk": "1.2P=240",
+            "en": "1.2P=240"
+          },
+          {
+            "ru": "P=240/1.2",
+            "kk": "P=240/1.2",
+            "en": "P=240/1.2"
+          },
+          {
+            "ru": "P=200",
+            "kk": "P=200",
+            "en": "P=200"
+          }
+        ],
+        "check": {
+          "ru": "200·1.2=240",
+          "kk": "200·1.2=240",
+          "en": "200·1.2=240"
+        },
+        "trap": {
+          "ru": "Не вычитай исходный процент от уже изменённой величины.",
+          "kk": "Бастапқы пайызды өзгерген шамадан азайтпа.",
+          "en": "Do not subtract the original percent from the changed amount."
+        },
+        "alternative": {
+          "ru": "Если 240 — это 120%, то 1% равен 2, а 100% равны 200.",
+          "kk": "240 саны 120% болса, 1% 2-ге, 100% 200-ге тең.",
+          "en": "If 240 is 120%, then 1% is 2 and 100% is 200."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди начальное значение: 1.25P=375",
+            "kk": "Бастапқы мәнді тап: 1.25P=375",
+            "en": "Find the initial value: 1.25P=375"
+          },
+          "answer": "300",
+          "solution": {
+            "ru": "375/1.25=300",
+            "kk": "375/1.25=300",
+            "en": "375/1.25=300"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-05",
@@ -3260,7 +5574,66 @@
         "ru": "P(t)=1600(0,5)^(t/4). Найдите P(8).",
         "kk": "P(t)=1600(0,5)^(t/4). P(8) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В P(t)=P₀·r^(t/k) множитель r относится к k единицам времени, а единичный множитель равен r^(1/k).",
+          "kk": "P(t)=P₀·r^(t/k) формуласында r көбейткіші k уақыт бірлігіне, бірлік көбейткіш r^(1/k)-ге тең.",
+          "en": "In P(t)=P₀·r^(t/k), r applies to k time units; the unit factor is r^(1/k)."
+        },
+        "hint": {
+          "ru": "Сколько раз увеличивается показатель при указанном шаге времени?",
+          "kk": "Берілген уақыт қадамында көрсеткіш қаншаға артады?",
+          "en": "How much does the exponent change over the specified time step?"
+        },
+        "steps": [
+          {
+            "ru": "8/4=2",
+            "kk": "8/4=2",
+            "en": "8/4=2"
+          },
+          {
+            "ru": "0.5²=0.25",
+            "kk": "0.5²=0.25",
+            "en": "0.5²=0.25"
+          },
+          {
+            "ru": "1600·0.25=400",
+            "kk": "1600·0.25=400",
+            "en": "1600·0.25=400"
+          }
+        ],
+        "check": {
+          "ru": "1600→800→400",
+          "kk": "1600→800→400",
+          "en": "1600→800→400"
+        },
+        "trap": {
+          "ru": "Не дели процент за несколько периодов на их число: извлеки корень из множителя.",
+          "kk": "Бірнеше период пайызын олардың санына бөлме: көбейткіштен түбір ал.",
+          "en": "Do not divide a multi-period percent by the period count; take a root of the factor."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: P(9), P(t)=810·(1/3)^(t/3)",
+            "kk": "Есепте: P(9), P(t)=810·(1/3)^(t/3)",
+            "en": "Calculate: P(9), P(t)=810·(1/3)^(t/3)"
+          },
+          "answer": "30",
+          "solution": {
+            "ru": "810·(1/3)³=30",
+            "kk": "810·(1/3)³=30",
+            "en": "810·(1/3)³=30"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-06",
@@ -3283,7 +5656,66 @@
         "ru": "Величина увеличивается на 10%, затем уменьшается на 10%. Каково итоговое процентное изменение?",
         "kk": "Шама 10%-ға өсіп, кейін 10%-ға азаяды. Жалпы пайыздық өзгеріс қандай?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном процентном изменении p за период множитель равен 1+p/100, где p — процент со знаком.",
+          "kk": "Периодтағы тұрақты пайыздық өзгеріс p болса, көбейткіш 1+p/100, мұндағы p таңбалы пайыз.",
+          "en": "For signed percentage change p per period, the multiplier is 1+p/100."
+        },
+        "hint": {
+          "ru": "Сначала переведи процент в долю, затем учти исходные 100%.",
+          "kk": "Алдымен пайызды үлеске айналдыр, кейін бастапқы 100%-ды ескер.",
+          "en": "Convert percent to a fraction, then account for the original 100%."
+        },
+        "steps": [
+          {
+            "ru": "r₁=1.1; r₂=0.9",
+            "kk": "r₁=1.1; r₂=0.9",
+            "en": "r₁=1.1; r₂=0.9"
+          },
+          {
+            "ru": "r₁r₂=0.99",
+            "kk": "r₁r₂=0.99",
+            "en": "r₁r₂=0.99"
+          },
+          {
+            "ru": "p=(0.99−1)·100=−1",
+            "kk": "p=(0.99−1)·100=−1",
+            "en": "p=(0.99−1)·100=−1"
+          }
+        ],
+        "check": {
+          "ru": "100→110→99",
+          "kk": "100→110→99",
+          "en": "100→110→99"
+        },
+        "trap": {
+          "ru": "Процент изменения не равен доле оставшейся величины.",
+          "kk": "Өзгеріс пайызы қалған шаманың үлесіне тең емес.",
+          "en": "The percent change is not the fraction of the amount remaining."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди процентное изменение со знаком, введи число без %: r₁=1.2; r₂=0.8",
+            "kk": "Таңбалы пайыздық өзгерісті тап, %-сыз сан енгіз: r₁=1.2; r₂=0.8",
+            "en": "Find the signed percentage change, enter a number without %: r₁=1.2; r₂=0.8"
+          },
+          "answer": "-4",
+          "solution": {
+            "ru": "1.2·0.8=0.96 ⇒ −4%",
+            "kk": "1.2·0.8=0.96 ⇒ −4%",
+            "en": "1.2·0.8=0.96 ⇒ −4%"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-07",
@@ -3306,7 +5738,66 @@
         "ru": "Сравните L(x)=100+20x и E(x)=100(1,2)^x при x=2. Найдите E(2)−L(2).",
         "kk": "L(x)=100+20x және E(x)=100(1,2)^x функцияларын x=2 кезінде салыстырыңыз. E(2)−L(2) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Экспоненциальная модель P(t)=P₀·r^t умножает текущее значение на r за каждый единичный шаг.",
+          "kk": "P(t)=P₀·r^t көрсеткіштік моделі әр бірлік қадамда ағымдағы мәнді r-ге көбейтеді.",
+          "en": "An exponential model P(t)=P₀·r^t multiplies the current value by r each unit step."
+        },
+        "hint": {
+          "ru": "Найди начальное значение, множитель и число периодов.",
+          "kk": "Бастапқы мәнді, көбейткішті және период санын тап.",
+          "en": "Identify the initial value, multiplier and number of periods."
+        },
+        "steps": [
+          {
+            "ru": "E(2)=100·1.2²=144",
+            "kk": "E(2)=100·1.2²=144",
+            "en": "E(2)=100·1.2²=144"
+          },
+          {
+            "ru": "L(2)=100+20·2=140",
+            "kk": "L(2)=100+20·2=140",
+            "en": "L(2)=100+20·2=140"
+          },
+          {
+            "ru": "E(2)−L(2)=4",
+            "kk": "E(2)−L(2)=4",
+            "en": "E(2)−L(2)=4"
+          }
+        ],
+        "check": {
+          "ru": "E(1)=L(1)=120",
+          "kk": "E(1)=L(1)=120",
+          "en": "E(1)=L(1)=120"
+        },
+        "trap": {
+          "ru": "Не складывай проценты разных периодов: база изменения меняется.",
+          "kk": "Әртүрлі период пайыздарын қоспа: өзгеріс негізі ауысады.",
+          "en": "Do not add percentages across periods; the base changes."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Вычисли: E(2)−L(2), E(x)=200·1.1^x; L(x)=200+20x",
+            "kk": "Есепте: E(2)−L(2), E(x)=200·1.1^x; L(x)=200+20x",
+            "en": "Calculate: E(2)−L(2), E(x)=200·1.1^x; L(x)=200+20x"
+          },
+          "answer": "2",
+          "solution": {
+            "ru": "242−240=2",
+            "kk": "242−240=2",
+            "en": "242−240=2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-08",
@@ -3329,7 +5820,66 @@
         "ru": "Решите 2^x=32.",
         "kk": "2^x=32 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При b>0 и b≠1 функция b^x строго монотонна, поэтому одинаковые степени одного основания имеют одинаковые показатели.",
+          "kk": "b>0 және b≠1 болса, b^x қатаң монотонды, сондықтан бір негіздің тең дәрежелерінің көрсеткіштері тең.",
+          "en": "For b>0 and b≠1, b^x is strictly monotone, so equal powers of one base have equal exponents."
+        },
+        "hint": {
+          "ru": "Представь правую часть как степень левого основания.",
+          "kk": "Оң жақты сол негіздің дәрежесі түрінде жаз.",
+          "en": "Express the right side as a power of the left base."
+        },
+        "steps": [
+          {
+            "ru": "32=2·2·2·2·2",
+            "kk": "32=2·2·2·2·2",
+            "en": "32=2·2·2·2·2"
+          },
+          {
+            "ru": "32=2⁵",
+            "kk": "32=2⁵",
+            "en": "32=2⁵"
+          },
+          {
+            "ru": "2^x=2⁵ ⇒ x=5",
+            "kk": "2^x=2⁵ ⇒ x=5",
+            "en": "2^x=2⁵ ⇒ x=5"
+          }
+        ],
+        "check": {
+          "ru": "2⁵=32",
+          "kk": "2⁵=32",
+          "en": "2⁵=32"
+        },
+        "trap": {
+          "ru": "Не дели число справа на основание вместо поиска показателя.",
+          "kk": "Көрсеткішті іздеудің орнына оң жақты негізге бөлме.",
+          "en": "Do not divide the right side by the base instead of finding the exponent."
+        },
+        "alternative": {
+          "ru": "Используй логарифм: x=log₂32, затем проверь степенью.",
+          "kk": "Логарифмді қолдан: x=log₂32, кейін дәрежемен тексер.",
+          "en": "Use x=log₂32 and verify by exponentiation."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди x: 4^x=64",
+            "kk": "x-ті тап: 4^x=64",
+            "en": "Find x: 4^x=64"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "64=4³ ⇒ x=3",
+            "kk": "64=4³ ⇒ x=3",
+            "en": "64=4³ ⇒ x=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-09",
@@ -3381,7 +5931,88 @@
           "kk": "15"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При постоянном процентном изменении p за период множитель равен 1+p/100, где p — процент со знаком.",
+          "kk": "Периодтағы тұрақты пайыздық өзгеріс p болса, көбейткіш 1+p/100, мұндағы p таңбалы пайыз.",
+          "en": "For signed percentage change p per period, the multiplier is 1+p/100."
+        },
+        "hint": {
+          "ru": "Сначала переведи процент в долю, затем учти исходные 100%.",
+          "kk": "Алдымен пайызды үлеске айналдыр, кейін бастапқы 100%-ды ескер.",
+          "en": "Convert percent to a fraction, then account for the original 100%."
+        },
+        "steps": [
+          {
+            "ru": "15%=0.15",
+            "kk": "15%=0.15",
+            "en": "15%=0.15"
+          },
+          {
+            "ru": "1−0.15",
+            "kk": "1−0.15",
+            "en": "1−0.15"
+          },
+          {
+            "ru": "r=0.85",
+            "kk": "r=0.85",
+            "en": "r=0.85"
+          }
+        ],
+        "check": {
+          "ru": "100→85",
+          "kk": "100→85",
+          "en": "100→85"
+        },
+        "trap": {
+          "ru": "Процент изменения не равен доле оставшейся величины.",
+          "kk": "Өзгеріс пайызы қалған шаманың үлесіне тең емес.",
+          "en": "The percent change is not the fraction of the amount remaining."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди множитель изменения: p=−12%",
+            "kk": "Өзгеріс көбейткішін тап: p=−12%",
+            "en": "Find the change factor: p=−12%"
+          },
+          "answer": "0.88",
+          "solution": {
+            "ru": "1−0.12=0.88",
+            "kk": "1−0.12=0.88",
+            "en": "1−0.12=0.88"
+          }
+        },
+        "option_rationales": {
+          "15": {
+            "ru": "15≠0.85",
+            "kk": "15≠0.85",
+            "en": "15≠0.85"
+          },
+          ".15": {
+            "ru": "0.15=1−0.85",
+            "kk": "0.15=1−0.85",
+            "en": "0.15=1−0.85"
+          },
+          ".85": {
+            "ru": "0.85=1−0.15",
+            "kk": "0.85=1−0.15",
+            "en": "0.85=1−0.15"
+          },
+          "1.15": {
+            "ru": "1.15=1+0.15",
+            "kk": "1.15=1+0.15",
+            "en": "1.15=1+0.15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-10",
@@ -3404,7 +6035,66 @@
         "ru": "P(t)=500(1,44)^(t/2). На сколько процентов увеличивается P за одну единицу времени?",
         "kk": "P(t)=500(1,44)^(t/2). Бір уақыт бірлігінде P неше пайызға өседі?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В P(t)=P₀·r^(t/k) множитель r относится к k единицам времени, а единичный множитель равен r^(1/k).",
+          "kk": "P(t)=P₀·r^(t/k) формуласында r көбейткіші k уақыт бірлігіне, бірлік көбейткіш r^(1/k)-ге тең.",
+          "en": "In P(t)=P₀·r^(t/k), r applies to k time units; the unit factor is r^(1/k)."
+        },
+        "hint": {
+          "ru": "Сколько раз увеличивается показатель при указанном шаге времени?",
+          "kk": "Берілген уақыт қадамында көрсеткіш қаншаға артады?",
+          "en": "How much does the exponent change over the specified time step?"
+        },
+        "steps": [
+          {
+            "ru": "r²=1.44",
+            "kk": "r²=1.44",
+            "en": "r²=1.44"
+          },
+          {
+            "ru": "r=√1.44=1.2",
+            "kk": "r=√1.44=1.2",
+            "en": "r=√1.44=1.2"
+          },
+          {
+            "ru": "(1.2−1)·100=20",
+            "kk": "(1.2−1)·100=20",
+            "en": "(1.2−1)·100=20"
+          }
+        ],
+        "check": {
+          "ru": "1.2·1.2=1.44",
+          "kk": "1.2·1.2=1.44",
+          "en": "1.2·1.2=1.44"
+        },
+        "trap": {
+          "ru": "Не дели процент за несколько периодов на их число: извлеки корень из множителя.",
+          "kk": "Бірнеше период пайызын олардың санына бөлме: көбейткіштен түбір ал.",
+          "en": "Do not divide a multi-period percent by the period count; take a root of the factor."
+        },
+        "alternative": {
+          "ru": "Составь таблицу значений за последовательные периоды, каждый раз умножая на один и тот же коэффициент.",
+          "kk": "Тізбекті периодтар үшін мәндер кестесін құрып, әр жолы бірдей коэффициентке көбейт.",
+          "en": "Build a table of consecutive periods, multiplying by the same factor each time."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "P(t)=800·1.21^(t/2). Найди процент роста за одну единицу времени.",
+            "kk": "P(t)=800·1.21^(t/2). Бір уақыт бірлігіндегі өсу пайызын тап.",
+            "en": "P(t)=800·1.21^(t/2). Find the percentage growth per time unit."
+          },
+          "answer": "10",
+          "solution": {
+            "ru": "√1.21=1.1 ⇒ p=10",
+            "kk": "√1.21=1.1 ⇒ p=10",
+            "en": "√1.21=1.1 ⇒ p=10"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-01",
