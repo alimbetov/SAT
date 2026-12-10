@@ -2679,6 +2679,23 @@ def normalization_self_test():
     assert result["summary"]["conservedQuestions"] == 2
     assert result["summary"]["independentlyApprovedAliases"] == 0
     assert result["projectedKnowledgeCoverageMatrix"]["rows"][0]["guidedDistinctExactTasks"] == 1
+    hold = [("same", ["a", "b"], "distinct learning outcomes")]
+    kept = normalized_knowledge_projection(rows, evidence, flags, roles, fingerprints, [], hold)
+    assert kept["candidateAliases"] == {}
+    assert kept["summary"]["authorSeparateGroups"] == 1
+    assert kept["summary"]["projectedCandidates"] == 2
+    assert kept["summary"]["unreviewedSameObjectiveGroups"] == 0
+    assert kept["summary"]["independentlyApprovedAliases"] == 0
+    assert kept["authorSeparationProposals"][0]["status"] == "AUTHOR_KEEP_SEPARATE_PENDING_GRANULARITY_REVIEW"
+    pending = normalized_knowledge_projection(rows, evidence, flags, roles, fingerprints, [])
+    assert pending["unreviewedSameObjectiveLabels"] == ["same"]
+    for merges, holds in ((group, hold), ([], hold + hold), ([], [("same", ["a"], "incomplete")])):
+        try:
+            normalized_knowledge_projection(rows, evidence, flags, roles, fingerprints, merges, holds)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Unsafe separation review must fail closed")
     for invalid in ([("t.same", "same", ["a"], "partial")], group + group):
         try:
             normalized_knowledge_projection(rows, evidence, flags, roles, fingerprints, invalid)
@@ -2912,6 +2929,12 @@ def build():
         {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints)
     normalization = normalized_knowledge_projection(micro_rows, micro_evidence, teaching_metrics,
         {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints, separations=NORMALIZATION_AUTHOR_SEPARATIONS)
+    # R3B.5 closes equal-label triage only, not independent semantic review.
+    normalization_summary = normalization["summary"]
+    if normalization_summary["unreviewedSameObjectiveGroups"]:
+        raise ValueError("New cross-candidate objective requires explicit author disposition")
+    if normalization_summary["authorDispositionGroups"] != normalization_summary["sameObjectiveCrossCandidateGroups"]:
+        raise ValueError("Incomplete normalization review accounting")
     micro_coverage = []
     for micro_id, ids in sorted(micro_rows.items()):
         metrics = Counter()
