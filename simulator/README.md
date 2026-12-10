@@ -16,6 +16,10 @@ Optional trusted private home LAN only: set SAT_BIND to the computer's LAN addre
 
 The earlier R1–R8 sections below are historical snapshots, not current inventory. Exact-commit CI and family usability review are required before labeling this release accepted.
 
+## FAMILY-UX-R1 — hero dashboard candidate
+
+Rollback reference: b404a6fe4905afd3de0cfe560fd395a992794ca9 (51/51 browser tests on that commit). Updated hero selection cards show actual local XP/level and attempted-question progress; no external images, new profile IDs or storage keys. The student dashboard adds direct continue, review and statistics navigation, plus five non-overlapping bank groups: mathematics 784, SAT Math/R&W 180, English foundation/diagnostic 212, CS 100, mixed diagnostic 25. These are navigation groups, not new subject inventory or grade-level qualification. The existing bank selector, learning routes, lesson player, scoring, H1–H3, review logic and local progress remain available. New dashboard controls localized KK/RU/EN; login remains Russian as before. Responsive CSS supports the existing light/dark system theme. New browser cases cover group conservation, navigation, actual profile XP, storage continuity and narrow mobile width. Candidate pending exact-SHA CI and real learner usability review.
+
 ## Historical R1 documentation
 
 ## Local launch

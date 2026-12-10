@@ -134,6 +134,38 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 /* END DESIGN R5.1A CSS */
 /* AUDIT-RQ: stack subject tabs at narrow widths rather than splitting localized words. */
 @media(max-width:360px){.subject-tabs{flex-direction:column;align-items:stretch}.subject-tabs button{flex:1 1 auto;width:100%;min-height:44px}#profileStrip .grow{overflow-wrap:anywhere;min-width:0}}
+
+/* FAMILY-UX-R1: simulator-only dashboard, compatible with shared lesson design. */
+#profiles.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+#profiles .profile{position:relative;min-height:112px;align-items:center;padding:14px;gap:12px;border-inline-start:4px solid var(--hero-accent,var(--accent));transition:border-color .15s,box-shadow .15s}
+#profiles .profile:hover{border-color:var(--hero-accent,var(--accent));box-shadow:0 0 0 2px var(--accent-soft)}
+#profiles .avatar{width:52px;height:52px;border-radius:16px;box-shadow:inset 0 0 0 1px #ffffff38;font-size:1rem}
+#profiles .profile-copy{flex:1;min-width:0;display:block}
+#profiles .profile-level{font-size:.75rem;color:var(--muted);display:block;margin-top:4px}
+#profileStrip{border-inline-start:5px solid var(--hero-accent,var(--accent));padding:18px}
+#heroBadge{width:58px;height:58px;border-radius:18px;font-size:1.1rem}
+#heroHome{margin:0 0 14px;padding:18px}
+#heroHome h2,#heroHome h3{margin:0 0 10px}
+#heroHome .hero-home-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#heroHome .hero-home-head p{margin:0;overflow-wrap:anywhere}
+#heroHome .hero-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+#heroHome .hero-nav button{flex:1 1 135px;min-width:0;overflow-wrap:anywhere;font-weight:600}
+#heroSubjects{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+#heroSubjects button{min-width:0;text-align:left;display:flex;flex-direction:column;gap:6px;padding:12px;border-radius:14px;white-space:normal;overflow-wrap:anywhere;background:var(--paper);border-top:3px solid var(--subject-accent)}
+#heroSubjects button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);border-top-color:var(--subject-accent)}
+.hero-subject-symbol{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-weight:750;font-size:1rem}
+.hero-subject-name{font-size:.9rem;font-weight:700}
+.hero-subject-count{font-size:.76rem;color:var(--muted)}
+#familyRouteBanks button{min-width:0;overflow-wrap:anywhere;white-space:normal}
+#familyRouteBanks button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+#questionPanel:focus,#studySidebar:focus,#coachLearning:focus{outline:2px solid var(--accent);outline-offset:3px}
+#questionPanel h2{line-height:1.45}
+#answerActions{padding-top:12px;border-top:1px solid var(--border)}
+#coachPanel{border-inline-start:4px solid var(--accent)}
+@media(max-width:850px){#heroSubjects{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){#profiles.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:8px}#profiles .profile{min-height:118px;flex-direction:column;align-items:flex-start;padding:10px;gap:6px}#profiles .avatar{width:40px;height:40px;border-radius:12px}#profiles .profile-copy{width:100%}#heroSubjects{grid-template-columns:repeat(2,minmax(0,1fr))}#heroHome{padding:12px}#heroSubjects button{padding:10px}#heroBadge{width:44px;height:44px;border-radius:13px}#profileStrip{padding:12px}#heroHome .hero-nav button{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){#profiles .profile{transition:none}}
+/* END FAMILY-UX-R1 */
 </style>
 </head>
 <body>
@@ -146,6 +178,7 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
   <div class="mission-card"><p class="eyebrow" id="missionEyebrow">Моя миссия</p><div class="mission-title"><h2 id="missionTitle">Задания сегодня</h2><label><span class="small" id="missionGoalLabel">Цель</span> <select id="missionGoal" aria-labelledby="missionGoalLabel"><option value="5">5</option><option value="10">10</option><option value="15">15</option></select></label></div><div id="missionCount" class="metric">0/5</div><progress id="missionProgress" max="5" value="0" aria-labelledby="missionTitle"></progress><p id="missionMessage" aria-live="polite"></p></div>
   <div class="xp-card"><p class="eyebrow" id="xpEyebrow">Личный путь</p><div class="mission-title"><h2 id="levelLabel">Уровень 1</h2><span id="xpValue" class="metric">0 XP</span></div><progress id="levelProgress" max="50" value="0" aria-labelledby="levelLabel"></progress><p id="xpDetail"></p><ul id="achievementList" aria-label="Достижения"></ul></div>
 </section>
+<section class="panel" id="heroHome" aria-labelledby="heroHomeTitle"><div class="hero-home-head"><h2 id="heroHomeTitle">Моя академия</h2><p id="heroHomeProgress" class="small" aria-live="polite"></p></div><div class="hero-nav"><button type="button" class="primary" id="heroContinue">Продолжить обучение</button><button type="button" id="heroReview">Повторение</button><button type="button" id="heroProgress">Моя статистика</button></div><h3 id="heroSubjectsTitle">Учебные направления</h3><div id="heroSubjects" role="group" aria-labelledby="heroSubjectsTitle"></div><p id="heroSubjectsNote" class="small"></p></section>
 <section class="panel" id="studySettings"><div class="subject-tabs" role="group" aria-label="Учебные направления" id="subjectTabs"><button type="button" data-track="math" aria-pressed="true" id="trackMath">Математика</button><button type="button" data-track="english" aria-pressed="false" id="trackEnglish">Английский</button><button type="button" data-track="cs" aria-pressed="false" id="trackCS">Информатика</button></div><div class="settings-row"><label><span id="bankLabel">Учебный банк</span><select id="bank"></select></label><label><span id="languageLabel">Язык пояснений</span><select id="lang"><option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option></select></label></div></section>
 <section class="panel" id="familyRoute"><h2 id="familyRouteTitle">Учебный маршрут</h2><label for="familyRouteSelect" id="familyRouteLabel">Выбери класс</label> <select id="familyRouteSelect"><option value="free">Все банки</option><option value="grade6">6 класс · Foundation</option><option value="grade9">9 класс · SAT Bridge</option></select><p id="familyRouteNote" class="small"></p><div class="row" id="familyRouteBanks"></div></section>
 <div id="learningLayout"><div id="studyMain"><div id="questionProgress"><div id="stats" aria-live="polite"></div><progress id="progress" value="0" max="1" aria-label="Прогресс учебного банка"></progress></div>
@@ -632,6 +665,46 @@ const academyLabels={
  kk:{brand:"Білім академиясы",subtitle:"SAT Training · Математика, ағылшын және информатика",mission:"Менің миссиям",today:"Бүгінгі тапсырмалар",goal:"Мақсат",journey:"Жеке жол",level:"Деңгей",next:"Келесі деңгейге дейін",ready:"Миссия орындалды! Демалуға немесе жалғастыруға болады.",start:"Өз қарқыныңмен шеш. Бүгін әр бірегей тапсырма бір рет есептеледі.",ach:"Жетістіктер",badges:["Алғашқы дұрыс жауап","Түзетілген қате","10 дұрыс орындалған тапсырма"],unearned:"Әлі алынбаған",earned:"Алынды",math:"Математика",english:"Ағылшын",cs:"Информатика",bank:"Тапсырмалар банкі",language:"Түсіндірме тілі",logout:"Кейіпкерді ауыстыру",check:"Тексеру",nextQ:"Келесі",prev:"Артқа",retry:"Тапсырманы қайталау",answer:"Жауабың",correct:"Дұрыс нұсқа",wrong:"Сенің нұсқаң",xpHelp:"Алғашқы дұрыс жауапқа 10 XP, түзетілген қатеге 5 XP. XP — SAT балы емес."},
  en:{brand:"Knowledge Academy",subtitle:"SAT Training · Math, English & Computer Science",mission:"My mission",today:"Today's questions",goal:"Goal",journey:"My journey",level:"Level",next:"To next level",ready:"Mission complete! Take a break or keep learning.",start:"Learn at your own pace. Each unique question attempted today counts once.",ach:"Achievements",badges:["First correct answer","Mistake corrected","10 correctly solved questions"],unearned:"Not yet earned",earned:"Earned",math:"Math",english:"English",cs:"Informatics",bank:"Question bank",language:"Explanation language",logout:"Switch hero",check:"Check",nextQ:"Next",prev:"Back",retry:"Retry question",answer:"Your answer",correct:"Correct choice",wrong:"Your choice",xpHelp:"10 XP for a correct first answer, 5 XP for correcting an error. XP is not an SAT score."}
 };
+const heroGroups=[
+ {id:"math",banks:["fm","dm","da","dv","dp","dg","mm","tm"],symbol:"∑",color:"#3984db"},
+ {id:"sat",banks:["sm","rw"],symbol:"SAT",color:"#bb842d"},
+ {id:"english",banks:["ef","de"],symbol:"Aa",color:"#23835e"},
+ {id:"cs",banks:["cs"],symbol:"{}",color:"#8762bc"},
+ {id:"pilot",banks:["pi"],symbol:"✓",color:"#65758d"}
+];
+const heroHomeLabels={
+ ru:{title:"Моя академия",continue:"Продолжить обучение",review:"Повторение",progress:"Моя статистика",subjects:"Учебные направления",note:"Карточки — непересекающиеся группы банков. SAT Math находится в разделе SAT; общая диагностика содержит математику и английский.",done:"выполнено",count:"заданий",math:"Математика",sat:"SAT Practice",english:"Английский",cs:"Информатика",pilot:"Диагностика"},
+ kk:{title:"Менің академиям",continue:"Оқуды жалғастыру",review:"Қайталау",progress:"Менің статистикам",subjects:"Оқу бағыттары",note:"Карточкаларда тапсырмалар қайталанбайды. SAT математикасы SAT бөлімінде; жалпы диагностикада математика мен ағылшын тілі бар.",done:"орындалды",count:"тапсырма",math:"Математика",sat:"SAT Practice",english:"Ағылшын",cs:"Информатика",pilot:"Диагностика"},
+ en:{title:"My academy",continue:"Continue learning",review:"Review",progress:"My statistics",subjects:"Learning subjects",note:"Cards group banks without overlap. SAT Math is in SAT; the mixed diagnostic contains math and English.",done:"completed",count:"questions",math:"Mathematics",sat:"SAT Practice",english:"English",cs:"Computer science",pilot:"Diagnostic"}
+};
+function focusHeroSection(id){
+ const target=$(id);if(!active||!target||target.hidden)return;
+ target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView({block:"start",behavior:"auto"});
+}
+$("heroContinue").onclick=()=>focusHeroSection($("questionPanel").hidden?"studySettings":"questionPanel");
+$("heroReview").onclick=()=>{if(!active)return;if($("questionPanel").hidden){focusHeroSection("studySettings");return;}$("coachLearning").open=true;focusHeroSection("coachLearning");};
+$("heroProgress").onclick=()=>focusHeroSection("studySidebar");
+for(const group of heroGroups){
+ const b=node("button");b.type="button";b.dataset.subject=group.id;b.style.setProperty("--subject-accent",group.color);
+ const symbol=node("span",group.symbol);symbol.className="hero-subject-symbol";symbol.setAttribute("aria-hidden","true");
+ const name=node("span");name.className="hero-subject-name";const count=node("span");count.className="hero-subject-count";
+ b.append(symbol,name,count);$("heroSubjects").append(b);
+ b.onclick=async()=>{if(!active)return;const st=state();if(group.banks.includes(st.bank)){focusHeroSection($("questionPanel").hidden?"studySettings":"questionPanel");return;}
+ const learner=active;st.bank=group.banks[0];$("bank").value=st.bank;save();await load();
+ if(active===learner&&state().bank===group.banks[0])focusHeroSection($("questionPanel").hidden?"studySettings":"questionPanel");};
+}
+function renderHeroHome(st,p){
+ const labels=heroHomeLabels[st.lang]||heroHomeLabels.ru;
+ $("profileStrip").style.setProperty("--hero-accent",p[4]);
+ $("heroHomeTitle").textContent=labels.title;$("heroContinue").textContent=labels.continue;$("heroReview").textContent=labels.review;$("heroProgress").textContent=labels.progress;
+ $("heroSubjectsTitle").textContent=labels.subjects;$("heroSubjectsNote").textContent=labels.note;
+ $("heroHomeProgress").textContent=Object.keys(st.answers).length+"/"+totalQuestions+" "+labels.done;
+ for(const b of $("heroSubjects").querySelectorAll("button")){
+  const group=heroGroups.find(g=>g.id===b.dataset.subject),count=group.banks.reduce((sum,id)=>sum+sources[id][2],0);
+  b.querySelector(".hero-subject-name").textContent=labels[group.id];b.querySelector(".hero-subject-count").textContent=count+" "+labels.count;
+  b.setAttribute("aria-pressed",String(group.banks.includes(st.bank)));
+ }
+}
 const englishBanks=new Set(["ef","rw","de"]);
 function academyTrack(id){return id==="cs"?"cs":englishBanks.has(id)?"english":"math";}
 function academyMetrics(st,day){
@@ -669,6 +742,7 @@ function renderAcademy(){
  document.querySelector('label[for="mathInput"]').textContent=labels.answer;
  for(const button of $("subjectTabs").querySelectorAll("button"))button.setAttribute("aria-pressed",String(button.dataset.track===academyTrack(st.bank)));
  renderFamilyRoute();
+ renderHeroHome(st,p);
 }
 $("missionGoal").onchange=()=>{if(!active)return;const value=Number($("missionGoal").value);if([5,10,15].includes(value)){state().missionGoal=value;save();renderAcademy();}};
 for(const button of $("subjectTabs").querySelectorAll("button"))button.onclick=()=>{if(!active)return;const track=button.dataset.track;if(academyTrack(state().bank)===track)return;const id={math:"fm",english:"ef",cs:"cs"}[track];$("bank").value=id;$("bank").dispatchEvent(new Event("change"));};
@@ -677,7 +751,7 @@ function renderDashboard(){renderAcademy();const st=state(),first=firstRecords(s
 function current(){return bankData[state().positions[state().bank]||0];}
 function node(tag,text){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;}
 for(const [id,label] of Object.entries(sources)){const o=node("option",label[0]);o.value=id;$("bank").append(o);}
-function renderProfiles(){$("profiles").replaceChildren();const query=$("profileSearch").value.trim().toLocaleLowerCase();const group=$("profileGroup").value;const visible=profiles.filter(p=>(group==="all"||p[5]===group)&&[p[0],p[1],p[2]].some(v=>v.toLocaleLowerCase().includes(query)));$("profileCount").textContent=visible.length+" / "+profiles.length+" героев";for(const p of visible){const b=node("button");b.className="profile";const av=node("span",p[3]);av.className="avatar";av.style.setProperty("--avatar",p[4]);const label=node("span");label.append(node("strong",p[1]),node("br"),node("span",p[2]));const done=Object.keys(store[p[0]]?.answers||{}).length;const detail=node("div",done+"/"+totalQuestions+" выполнено");detail.className="small";label.append(detail);const pp=node("progress");pp.className="profile-progress";pp.max=totalQuestions;pp.value=Math.min(done,totalQuestions);pp.setAttribute("aria-label",done+"/"+totalQuestions);label.append(pp);b.append(av,label);b.addEventListener("click",()=>login(p[0]));$("profiles").append(b);}}
+function renderProfiles(){$("profiles").replaceChildren();const query=$("profileSearch").value.trim().toLocaleLowerCase();const group=$("profileGroup").value;const visible=profiles.filter(p=>(group==="all"||p[5]===group)&&[p[0],p[1],p[2]].some(v=>v.toLocaleLowerCase().includes(query)));$("profileCount").textContent=visible.length+" / "+profiles.length+" героев";for(const p of visible){const b=node("button");b.className="profile";b.style.setProperty("--hero-accent",p[4]);const av=node("span",p[3]);av.className="avatar";av.style.setProperty("--avatar",p[4]);const label=node("span");label.className="profile-copy";label.append(node("strong",p[1]),node("br"),node("span",p[2]));const metrics=academyMetrics(store[p[0]]||{},localDay(new Date().toISOString()));const level=node("span","Уровень "+metrics.level+" · "+metrics.xp+" XP");level.className="profile-level";label.append(level);const done=Object.keys(store[p[0]]?.answers||{}).length;const detail=node("div",done+"/"+totalQuestions+" выполнено");detail.className="small";label.append(detail);const pp=node("progress");pp.className="profile-progress";pp.max=totalQuestions;pp.value=Math.min(done,totalQuestions);pp.setAttribute("aria-label",done+"/"+totalQuestions);label.append(pp);b.append(av,label);b.addEventListener("click",()=>login(p[0]));$("profiles").append(b);}}
 async function login(id){if(!profiles.some(p=>p[0]===id))return;retrying=null;active=id;const st=state();if(!sources[st.bank])st.bank="fm";if(!["ru","kk","en"].includes(st.lang))st.lang="ru";$("login").hidden=true;$("app").hidden=false;$("who").textContent=profiles.find(p=>p[0]===id)[1];$("bank").value=st.bank;$("lang").value=st.lang;await load();}
 async function load(){retrying=null;$("reset").disabled=true;$("weakNext").disabled=true;const version=++loadVersion,st=state(),id=st.bank;bankData=[];$("questionPanel").hidden=true;$("loadStatus").textContent="Загрузка заданий…";try{const response=await fetch("../practice/question_bank/"+sources[id][1],{cache:"no-store"});if(!response.ok)throw Error("HTTP "+response.status);const data=await response.json();if(!Array.isArray(data.questions)||data.questions.length!==sources[id][2])throw Error("Unexpected bank count");if(data.questions.some(q=>!q||typeof q.id!=="string"||!q.id.trim())||new Set(data.questions.map(q=>q.id)).size!==data.questions.length)throw Error("Invalid or duplicate question ID");if(version!==loadVersion||!active)return;bankData=data.questions;st.positions[id]=Math.max(0,Math.min(bankData.length-1,Math.trunc(Number(st.positions[id])||0)));$("loadStatus").textContent="";$("questionPanel").hidden=false;$("reset").disabled=false;render();}catch(e){if(version===loadVersion){$("loadStatus").textContent="Не удалось загрузить банк. Запустите сайт через HTTP из корня репозитория. "+e.message;$("reset").disabled=false;renderDashboard();}}}
 function norm(v){return String(v).trim().toLowerCase().replace(/\s+/g,"").replace(/−/g,"-").replace(/π/g,"pi").replace(/,/g,".").replace(/\u00b2/g,"^2").replace(/\u00b3/g,"^3");}
