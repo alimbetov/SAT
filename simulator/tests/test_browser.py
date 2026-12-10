@@ -57,6 +57,18 @@ class SimulatorTests(unittest.TestCase):
         }""")
         self.assertEqual(data, {"attempted":4,"independent":2,"correct":1,"assisted":1,"unknown":1})
 
+    def test_guided_solution_records_h4_and_excludes_independent_evidence(self):
+        self.select_hero("Iron Man")
+        expect(self.page.locator("#guidedPanel")).to_be_hidden()
+        self.page.locator("#guidedOpen").click()
+        expect(self.page.locator("#guidedPanel")).to_contain_text("7/8")
+        expect(self.page.locator("#feedback")).to_be_hidden()
+        self.page.reload()
+        self.select_hero("Iron Man")
+        self.answer_math("7/8")
+        self.assertEqual(self.page.evaluate("state().history[0].assistance"),4)
+        self.assertEqual(self.page.evaluate("learningEvidence(bankData,state(),'fractions').independent"),0)
+
     def test_adaptive_difficulty_requires_evidence_and_comparable_scale(self):
         self.select_hero("Iron Man")
         data = self.page.evaluate("""() => {

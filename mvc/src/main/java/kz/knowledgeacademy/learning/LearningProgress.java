@@ -32,7 +32,7 @@ public class LearningProgress {
     public static List<Review> schedule(List<Event> events,Map<String,String> titles,Instant now){
         Map<String,Review> states=new HashMap<>();
         for(var e:events){
-            if(e.at()==null||e.at().isAfter(now)||e.assistance()==null||e.assistance()<0||e.assistance()>3)continue;
+            if(e.at()==null||e.at().isAfter(now)||e.assistance()==null||e.assistance()<0||e.assistance()>4)continue;
             var prior=states.get(e.question());
             if(prior!=null&&e.at().isBefore(prior.last()))continue;
             boolean independent=e.correct()&&e.independent();

@@ -78,6 +78,7 @@ public class LearningController {
             model.addAttribute("recommendation",tutor.recommend(learner,bank,number).orElse(null));
             model.addAttribute("assistance",a.getAssistance());
         }else{learner=browser.getOrCreate(req,res);}
+        model.addAttribute("guidedAvailable",banks.extra(bank,number,lang).isPresent());
         model.addAttribute("question",q);model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
         model.addAttribute("tutorMode",tutor.mode(learner));model.addAttribute("hintDepth",tutor.depth(learner,q.id()));
         model.addAttribute("summary",history.summary(learner));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("submission",UUID.randomUUID());
@@ -99,6 +100,13 @@ public class LearningController {
     public TutorService.Hint hint(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam int depth,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
         language(lang);privatePage(res);question(bank,number,lang);UUID learner=browser.require(req,csrf);
         try{return tutor.hint(learner,bank,number,lang,depth);}catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid hint stage");}
+    }
+    @PostMapping("/learn/{bank}/{number}/solution")
+    @ResponseBody
+    public TutorService.Guided solution(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);question(bank,number,lang);
+        UUID learner=browser.require(req,csrf);
+        try{return tutor.solution(learner,bank,number,lang);}catch(NoSuchElementException e){throw new ResponseStatusException(HttpStatus.NOT_FOUND,"Detailed solution unavailable");}
     }
     @PostMapping("/learn/{bank}/{number}/tutor-mode")
     public RedirectView tutorMode(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam String mode,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){

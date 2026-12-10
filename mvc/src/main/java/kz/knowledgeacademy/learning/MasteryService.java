@@ -9,7 +9,7 @@ import org.springframework.transaction.annotation.Transactional;
 @Service
 public class MasteryService {
     public record Event(String bank,String question,int number,boolean correct,boolean first,Integer assistance,Instant at) {
-        public boolean known(){return assistance!=null&&assistance>=0&&assistance<=3;}
+        public boolean known(){return assistance!=null&&assistance>=0&&assistance<=4;}
         public boolean independent(){return known()&&assistance==0;}
     }
     public record Evidence(int attempted,int independent,int correct,int assisted,int unknown) {

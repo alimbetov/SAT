@@ -108,6 +108,20 @@ class MvcIntegrationTest {
         assertEquals(303,post(a,"/learn/fm/1/tutor-mode?lang=en","mode=junior&csrf="+field(modePage,"csrf")).statusCode());
         assertTrue(post(a,hint,"depth=1&csrf="+csrf).body().contains("Draw a sketch"));
     }
+    @Test void guidedSolutionRequiresCsrfAndRecordsH4WithoutSubmission() throws Exception {
+        var a=browser();var b=browser();String route="/learn/fm/1?lang=en";
+        String page=get(a,route).body(),csrf=field(page,"csrf"),solution="/learn/fm/1/solution?lang=en";
+        assertFalse(page.contains("7/8"));
+        assertEquals(403,post(a,solution,"csrf=bad").statusCode());
+        var disclosed=post(a,solution,"csrf="+csrf);
+        assertEquals(200,disclosed.statusCode());assertTrue(disclosed.body().contains("7/8"));
+        assertTrue(get(a,route).body().contains("data-depth=\"4\""));
+        assertTrue(get(b,route).body().contains("data-depth=\"0\""));
+        assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">0"));
+        String result=path(redirect(post(a,route,form(get(a,route).body(),"7/8"))));
+        assertTrue(get(a,result).body().contains("H4"));
+        assertTrue(get(a,route).body().contains("data-depth=\"0\""));
+    }
     @Test void knowledgeMapIsRenderedAndOwnerScoped() throws Exception {
         var a=browser();var b=browser();String route="/learn/fm/1?lang=en";
         redirect(post(a,route,form(get(a,route).body(),"7/8")));

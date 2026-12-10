@@ -10,7 +10,12 @@
 <input type="hidden" name="csrf" th:value="${csrf}"><label><span th:text="${lang == 'kk' ? 'Түсіндіру стилі' : lang == 'en' ? 'Explanation style' : 'Стиль объяснений'}"></span> <select name="mode"><option value="standard" th:selected="${tutorMode == 'standard'}">Standard</option><option value="junior" th:selected="${tutorMode == 'junior'}">Junior 6–8</option><option value="senior" th:selected="${tutorMode == 'senior'}">Senior 9–11</option></select></label>
 <button type="submit" th:text="${lang == 'kk' ? 'Сақтау' : lang == 'en' ? 'Save' : 'Сохранить'}"></button></form>
 <button id="hintNext" type="button" th:attr="data-url=@{/learn/{b}/{n}/hint(b=${bank.id()},n=${question.number()},lang=${lang})},data-depth=${hintDepth},data-csrf=${csrf}" th:text="${lang == 'kk' ? 'Көмек' : lang == 'en' ? 'Hint' : 'Подсказка'}"></button>
-<p id="hintText" aria-live="polite"></p><noscript>JavaScript is required for interactive hints.</noscript></section>
+<p id="hintText" aria-live="polite"></p>
+<div th:if="${guidedAvailable}">
+<p th:text="${lang == 'kk' ? 'Шешімді қарау көмектесілген әрекет ретінде есептеледі.' : lang == 'en' ? 'Viewing the solution records assisted practice.' : 'Просмотр решения будет учтён как помощь, а не самостоятельная попытка.'}"></p>
+<button id="guidedOpen" type="button" th:attr="data-url=@{/learn/{b}/{n}/solution(b=${bank.id()},n=${question.number()},lang=${lang})},data-csrf=${csrf}" th:text="${lang == 'kk' ? 'Толық шешімді көрсету' : lang == 'en' ? 'Show detailed solution' : 'Показать подробное решение'}"></button>
+<section id="guidedPanel" hidden aria-live="polite"></section></div>
+<p th:unless="${guidedAvailable}" th:text="${lang == 'kk' ? 'Толық шешім әлі дайын емес.' : lang == 'en' ? 'Detailed solution is not authored yet.' : 'Подробное решение пока не подготовлено.'}"></p><noscript>JavaScript is required for interactive hints.</noscript></section>
 <form th:if="${result == null}" method="post" th:action="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang=${lang})}">
 <input type="hidden" name="csrf" th:value="${csrf}"><input type="hidden" name="submission" th:value="${submission}"><div th:unless="${question.options().isEmpty()}"><label class="option" th:each="o : ${question.options()}"><input type="radio" name="answer" required th:value="${o.value()}"><span th:text="${o.label()}"></span></label></div>
 <label th:if="${question.options().isEmpty()}"><span th:text="${lang == 'kk' ? 'Жауап' : lang == 'en' ? 'Your answer' : 'Ваш ответ'}"></span><input name="answer" required maxlength="2000" autocomplete="off"></label>

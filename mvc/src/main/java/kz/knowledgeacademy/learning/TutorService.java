@@ -16,6 +16,16 @@ public class TutorService {
         this.profiles=profiles;this.hints=hints;this.attempts=attempts;this.bank=bank;this.mastery=mastery;
     }
     public record Hint(int depth,String text){}
+    public record Guided(int depth,kz.knowledgeacademy.bank.ExtraLesson lesson){}
+    @Transactional
+    public Guided solution(UUID learner,String bankId,int number,String lang){
+        profiles.lockById(learner).orElseThrow();
+        var q=bank.question(bankId,number,lang);
+        var lesson=bank.extra(bankId,number,lang).orElseThrow();
+        var state=hints.findByLearnerIdAndQuestionId(learner,q.id()).orElseGet(()->new PendingHint(learner,q.id(),4));
+        state.mark(4);hints.save(state);
+        return new Guided(4,lesson);
+    }
     public record Recommendation(int number,String kind){}
     private static String loc(String lang,String ru,String kk,String en){return switch(lang){case "kk"->kk;case "en"->en;default->ru;};}
     @Transactional(readOnly=true)

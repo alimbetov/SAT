@@ -3,7 +3,7 @@ package kz.knowledgeacademy.bank;
 import java.util.List;
 import tools.jackson.databind.JsonNode;
 
-/** Post-attempt presentation model. Never include this in the unanswered question view. */
+/** Solution presentation model. Before submission, disclose only through recorded guided assistance. */
 public record ExtraLesson(String concept,List<String> steps,String check,String trap,String alternative,
                           List<ChoiceRationale> options,String transferPrompt,
                           String graphJson,String triangleJson,String traceJson) {
