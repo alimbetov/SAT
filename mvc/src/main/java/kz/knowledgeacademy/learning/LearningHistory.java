@@ -11,8 +11,9 @@ public class LearningHistory {
     private final LearnerRepository profiles;
     private final AttemptRepository attempts;
     private final QuestionBank bank;
-    public LearningHistory(LearnerRepository profiles,AttemptRepository attempts,QuestionBank bank){
-        this.profiles=profiles; this.attempts=attempts; this.bank=bank;
+    private final HintRepository hints;
+    public LearningHistory(LearnerRepository profiles,AttemptRepository attempts,QuestionBank bank,HintRepository hints){
+        this.profiles=profiles; this.attempts=attempts; this.bank=bank;this.hints=hints;
     }
     @Transactional
     public UUID createProfile(String hash){return profiles.save(new LearnerProfile(hash)).getId();}
@@ -30,7 +31,10 @@ public class LearningHistory {
         }
         var result=bank.check(bankId,number,lang,answer);
         boolean first=!attempts.existsByLearnerIdAndQuestionId(learner,question.id());
-        return attempts.save(new LearningAttempt(learner,submission,bankId,question.id(),number,answer,result.correct(),first));
+        var pending=hints.findByLearnerIdAndQuestionId(learner,question.id());
+        int depth=pending.map(PendingHint::getDepth).orElse(0);
+        pending.ifPresent(hints::delete);
+        return attempts.save(new LearningAttempt(learner,submission,bankId,question.id(),number,answer,result.correct(),first,depth));
     }
     @Transactional(readOnly=true)
     public Optional<LearningAttempt> result(UUID learner,UUID id){return attempts.findByIdAndLearnerId(id,learner);}

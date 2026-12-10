@@ -4,12 +4,19 @@
 <body><main><header><a th:href="@{/(lang=${lang})}">Knowledge Academy</a><h1 th:text="${bank.title()}"></h1><nav aria-label="Language"><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang='kk',attempt=${parentAttempt})}">Қазақша</a><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang='ru',attempt=${parentAttempt})}">Русский</a><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang='en',attempt=${parentAttempt})}">English</a></nav></header>
 <section class="panel"><p class="meta" th:text="${question.number() + ' / ' + question.total() + ' · ' + question.id()}"></p>
 <h2 th:text="${question.stem()}"></h2><p class="passage" th:unless="${question.passage().isBlank()}" th:text="${question.passage()}"></p><p class="passage" th:unless="${question.given().isBlank()}" th:text="${question.given()}"></p>
-<details th:if="${result == null and !question.hint().isBlank()}"><summary th:text="${lang == 'kk' ? 'Көмек' : lang == 'en' ? 'Hint' : 'Подсказка'}"></summary><p th:text="${question.hint()}"></p></details>
+<section id="qTutor" class="feedback" th:if="${result == null}">
+<h3>Q · <span th:text="${lang == 'kk' ? 'Оқу көмекшісі' : lang == 'en' ? 'Learning companion' : 'Учебный помощник'}"></span></h3>
+<form method="post" th:action="@{/learn/{b}/{n}/tutor-mode(b=${bank.id()},n=${question.number()},lang=${lang})}">
+<input type="hidden" name="csrf" th:value="${csrf}"><label><span th:text="${lang == 'kk' ? 'Түсіндіру стилі' : lang == 'en' ? 'Explanation style' : 'Стиль объяснений'}"></span> <select name="mode"><option value="standard" th:selected="${tutorMode == 'standard'}">Standard</option><option value="junior" th:selected="${tutorMode == 'junior'}">Junior 6–8</option><option value="senior" th:selected="${tutorMode == 'senior'}">Senior 9–11</option></select></label>
+<button type="submit" th:text="${lang == 'kk' ? 'Сақтау' : lang == 'en' ? 'Save' : 'Сохранить'}"></button></form>
+<button id="hintNext" type="button" th:attr="data-url=@{/learn/{b}/{n}/hint(b=${bank.id()},n=${question.number()},lang=${lang})},data-depth=${hintDepth},data-csrf=${csrf}" th:text="${lang == 'kk' ? 'Көмек' : lang == 'en' ? 'Hint' : 'Подсказка'}"></button>
+<p id="hintText" aria-live="polite"></p><noscript>JavaScript is required for interactive hints.</noscript></section>
 <form th:if="${result == null}" method="post" th:action="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang=${lang})}">
 <input type="hidden" name="csrf" th:value="${csrf}"><input type="hidden" name="submission" th:value="${submission}"><div th:unless="${question.options().isEmpty()}"><label class="option" th:each="o : ${question.options()}"><input type="radio" name="answer" required th:value="${o.value()}"><span th:text="${o.label()}"></span></label></div>
 <label th:if="${question.options().isEmpty()}"><span th:text="${lang == 'kk' ? 'Жауап' : lang == 'en' ? 'Your answer' : 'Ваш ответ'}"></span><input name="answer" required maxlength="2000" autocomplete="off"></label>
 <button type="submit" th:text="${lang == 'kk' ? 'Тексеру' : lang == 'en' ? 'Check' : 'Проверить'}"></button></form>
 <section id="result" class="feedback" th:if="${result != null}"><strong th:text="${result.correct() ? (lang == 'kk' ? 'Дұрыс' : lang == 'en' ? 'Correct' : 'Правильно') : (lang == 'kk' ? 'Жауапты салыстыр' : lang == 'en' ? 'Compare your answer' : 'Сравни ответ с ключом')}"></strong><p th:text="${result.expected()}"></p><p th:text="${result.explanation()}"></p><a th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()},lang=${lang})}" th:text="${lang == 'kk' ? 'Қайталау' : lang == 'en' ? 'Retry' : 'Повторить'}"></a></section>
+<section id="qFeedback" class="feedback" th:if="${result != null}"><h3>Q</h3><p th:if="${tutorError != null and !tutorError.isBlank()}" th:text="${tutorError}"></p><p th:if="${assistance != null}" th:text="${'H'+assistance}"></p><a id="qRecommendation" th:if="${recommendation != null}" th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${recommendation.number()},lang=${lang})}" th:text="${lang == 'kk' ? 'Ұсынылған тапсырма' : lang == 'en' ? 'Recommended question' : 'Рекомендованное задание'}"></a></section>
 <section id="extraLesson" class="feedback" th:if="${extra != null}">
 <h2>EXTRA · <span th:text="${lang == 'kk' ? 'Тереңдетілген талдау' : lang == 'en' ? 'Deep explanation' : 'Углублённый разбор'}"></span></h2>
 <h3 th:text="${lang == 'kk' ? 'Негізгі идея' : lang == 'en' ? 'Core idea' : 'Основная идея'}"></h3><p th:text="${extra.concept()}"></p>
@@ -32,4 +39,4 @@
 </div></section>
 </section>
 <nav class="actions"><a th:if="${question.number() > 1}" th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()-1},lang=${lang})}" th:text="${lang == 'kk' ? 'Артқа' : lang == 'en' ? 'Previous' : 'Назад'}"></a><a th:if="${question.number() < question.total()}" th:href="@{/learn/{b}/{n}(b=${bank.id()},n=${question.number()+1},lang=${lang})}" th:text="${lang == 'kk' ? 'Келесі' : lang == 'en' ? 'Next' : 'Следующее'}"></a></nav>
-</section></main><script defer th:src="@{/extra-visuals.js}"></script></body></html>
+</section></main><script defer th:src="@{/extra-visuals.js}"></script><script defer th:src="@{/tutor.js}"></script></body></html>

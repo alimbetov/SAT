@@ -10,7 +10,10 @@ public class LearnerProfile {
     @Id private UUID id;
     @Column(name="token_hash",nullable=false,unique=true,length=64) private String tokenHash;
     @Column(name="created_at",nullable=false) private Instant createdAt;
+    @Column(name="tutor_mode",nullable=false,length=16) private String tutorMode="standard";
     protected LearnerProfile() {}
     LearnerProfile(String hash) { id=UUID.randomUUID(); tokenHash=hash; createdAt=Instant.now(); }
     public UUID getId() { return id; }
+    public String getTutorMode(){return tutorMode;}
+    void setTutorMode(String mode){tutorMode=mode;}
 }

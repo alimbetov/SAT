@@ -78,6 +78,19 @@ public final class QuestionBank {
         return new Question(text(q,"id"),stem,text(q,"passage_en"),text(q,"given"),List.copyOf(options),
             localized(q.path("pedagogy").path("hint"),lang),number,content.get(bank).size());
     }
+    public record SkillItem(int number,String id,String skill){}
+    public List<SkillItem> skillItems(String bank){
+        var rows=content.get(bank);if(rows==null)throw new NoSuchElementException();
+        List<SkillItem> result=new ArrayList<>();
+        for(int i=0;i<rows.size();i++)result.add(new SkillItem(i+1,text(rows.get(i),"id"),text(rows.get(i),"skill")));
+        return List.copyOf(result);
+    }
+    public Optional<String> choiceRationale(String bank,int number,String lang,String answer){
+        var q=raw(bank,number);
+        if(!q.path("options_en").isArray())return Optional.empty();
+        String value=localized(q.path("pedagogy").path("option_rationales").path(answer),lang);
+        return value.isBlank()?Optional.empty():Optional.of(value);
+    }
     public Optional<ExtraLesson> extra(String bank,int number,String lang){
         var q=raw(bank,number);var p=q.path("pedagogy");
         if(!p.isObject())return Optional.empty();

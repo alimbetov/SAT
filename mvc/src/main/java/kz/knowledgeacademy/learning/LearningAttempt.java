@@ -17,13 +17,15 @@ public class LearningAttempt {
     @Column(nullable=false) private boolean correct;
     @Column(name="first_attempt",nullable=false) private boolean firstAttempt;
     @Column(name="submitted_at",nullable=false) private Instant submittedAt;
+    @Column private Integer assistance;
     protected LearningAttempt() {}
-    LearningAttempt(UUID learnerId,UUID submissionId,String bankId,String questionId,int questionNumber,String answer,boolean correct,boolean firstAttempt) {
+    LearningAttempt(UUID learnerId,UUID submissionId,String bankId,String questionId,int questionNumber,String answer,boolean correct,boolean firstAttempt,int assistance) {
         this.id=UUID.randomUUID(); this.learnerId=learnerId; this.submissionId=submissionId; this.bankId=bankId;
         this.questionId=questionId; this.questionNumber=questionNumber; this.answer=answer;
-        this.correct=correct; this.firstAttempt=firstAttempt; this.submittedAt=Instant.now();
+        this.correct=correct; this.firstAttempt=firstAttempt; this.assistance=assistance; this.submittedAt=Instant.now();
     }
     public UUID getId(){return id;}
+    public Integer getAssistance(){return assistance;}
     public String getBankId(){return bankId;}
     public String getQuestionId(){return questionId;}
     public int getQuestionNumber(){return questionNumber;}

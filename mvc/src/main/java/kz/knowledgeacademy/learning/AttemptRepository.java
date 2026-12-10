@@ -10,5 +10,6 @@ public interface AttemptRepository extends JpaRepository<LearningAttempt,UUID> {
     long countByLearnerId(UUID learnerId);
     long countByLearnerIdAndFirstAttemptTrue(UUID learnerId);
     long countByLearnerIdAndFirstAttemptTrueAndCorrectTrue(UUID learnerId);
+    List<LearningAttempt> findByLearnerIdAndBankIdOrderBySubmittedAtDescIdDesc(UUID learnerId,String bankId);
     List<LearningAttempt> findTop20ByLearnerIdOrderBySubmittedAtDescIdDesc(UUID learnerId);
 }

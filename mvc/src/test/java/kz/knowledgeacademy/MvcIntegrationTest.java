@@ -89,6 +89,25 @@ class MvcIntegrationTest {
         assertTrue(get(a,"/history?lang=en").body().contains("id=\"attemptCount\">1"));
         assertTrue(get(a,"/history?lang=en").body().contains("id=\"firstScore\">1/1"));
     }
+    @Test void tutorHintsPersistAndAreRecordedServerSide() throws Exception {
+        var a=browser();var b=browser();String route="/learn/fm/1?lang=en";
+        String page=get(a,route).body(),csrf=field(page,"csrf");
+        String hint="/learn/fm/1/hint?lang=en";
+        assertEquals(400,post(a,hint,"depth=3&csrf="+csrf).statusCode());
+        assertEquals(403,post(a,hint,"depth=1&csrf=bad").statusCode());
+        assertEquals(200,post(a,hint,"depth=1&csrf="+csrf).statusCode());
+        assertTrue(post(a,hint,"depth=2&csrf="+csrf).body().contains("Authored hint"));
+        String reload=get(a,route).body();
+        assertTrue(reload.contains("data-depth=\"2\""));
+        assertTrue(get(b,route).body().contains("data-depth=\"0\""));
+        String result=path(redirect(post(a,route,form(reload,"0"))));
+        assertTrue(get(a,result).body().contains("H2"));
+        assertTrue(get(a,result).body().contains("exact cause"));
+        assertTrue(get(a,route).body().contains("data-depth=\"0\""));
+        String modePage=get(a,route).body();
+        assertEquals(303,post(a,"/learn/fm/1/tutor-mode?lang=en","mode=junior&csrf="+field(modePage,"csrf")).statusCode());
+        assertTrue(post(a,hint,"depth=1&csrf="+csrf).body().contains("Draw a sketch"));
+    }
     @Test void concurrentSubmissionsOnlyOneFirstAttempt() throws Exception {
         var c=browser();String route="/learn/fm/1?lang=en";
         String one=form(get(c,route).body(),"7/8"),two=form(get(c,route).body(),"7/8");

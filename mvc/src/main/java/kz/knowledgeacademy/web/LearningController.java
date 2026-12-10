@@ -4,6 +4,7 @@ import jakarta.servlet.http.*;
 import kz.knowledgeacademy.bank.QuestionBank;
 import kz.knowledgeacademy.learning.LearningHistory;
 import kz.knowledgeacademy.learning.TransferService;
+import kz.knowledgeacademy.learning.TutorService;
 import java.util.*;
 import org.springframework.http.*;
 import org.springframework.stereotype.Controller;
@@ -18,7 +19,8 @@ public class LearningController {
     private final LearningHistory history;
     private final BrowserLearner browser;
     private final TransferService transfers;
-    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;}
+    private final TutorService tutor;
+    public LearningController(QuestionBank banks,LearningHistory history,BrowserLearner browser,TransferService transfers,TutorService tutor){this.banks=banks;this.history=history;this.browser=browser;this.transfers=transfers;this.tutor=tutor;}
     private static String language(String lang){
         if(!Set.of("ru","kk","en").contains(lang))throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Unknown language");
         return lang;
@@ -51,8 +53,12 @@ public class LearningController {
             model.addAttribute("extra",banks.extra(bank,number,lang).orElse(null));
             model.addAttribute("parentAttempt",a.getId());
             model.addAttribute("transferResult",transfers.result(learner,a.getId(),bank,number,lang).orElse(null));
+            model.addAttribute("tutorError",tutor.error(bank,number,lang,a.getAnswer(),a.isCorrect()));
+            model.addAttribute("recommendation",tutor.recommend(learner,bank,number).orElse(null));
+            model.addAttribute("assistance",a.getAssistance());
         }else{learner=browser.getOrCreate(req,res);}
         model.addAttribute("question",q);model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
+        model.addAttribute("tutorMode",tutor.mode(learner));model.addAttribute("hintDepth",tutor.depth(learner,q.id()));
         model.addAttribute("summary",history.summary(learner));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("submission",UUID.randomUUID());
         return "learn";
     }
@@ -66,6 +72,18 @@ public class LearningController {
             redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
         }catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid answer");}
         catch(LearningHistory.SubmissionConflict e){throw new ResponseStatusException(HttpStatus.CONFLICT,"Submission already used");}
+    }
+    @PostMapping("/learn/{bank}/{number}/hint")
+    @ResponseBody
+    public TutorService.Hint hint(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam int depth,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);question(bank,number,lang);UUID learner=browser.require(req,csrf);
+        try{return tutor.hint(learner,bank,number,lang,depth);}catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid hint stage");}
+    }
+    @PostMapping("/learn/{bank}/{number}/tutor-mode")
+    public RedirectView tutorMode(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam String mode,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
+        language(lang);privatePage(res);question(bank,number,lang);
+        try{tutor.changeMode(browser.require(req,csrf),mode);}catch(IllegalArgumentException e){throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid mode");}
+        var redirect=new RedirectView("/learn/"+bank+"/"+number+"?lang="+lang,true);redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
     }
     @PostMapping("/learn/{bank}/{number}/transfer")
     public RedirectView transfer(@PathVariable String bank,@PathVariable int number,@RequestParam(defaultValue="ru") String lang,@RequestParam UUID parent,@RequestParam String answer,@RequestParam String csrf,HttpServletRequest req,HttpServletResponse res){
