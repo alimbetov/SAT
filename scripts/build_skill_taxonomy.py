@@ -2159,6 +2159,21 @@ def build():
     duplicate_clusters = sorted(sorted(ids) for ids in duplicate_sets.values() if len(ids) > 1)
     if any(frozenset(ids) not in KNOWN_EXACT_DUPLICATES for ids in duplicate_clusters):
         raise ValueError("Unregistered exact duplicate cluster")
+    # MASTERY-R2C.2: fail closed if runtime aliases diverge from observed exact duplicates.
+    mastery_source = ROOT / "mvc/src/main/java/kz/knowledgeacademy/learning/MasteryService.java"
+    source_digests[str(mastery_source.relative_to(ROOT))] = hashlib.sha256(mastery_source.read_bytes()).hexdigest()
+    alias_block = re.search(r'EXACT_TASK_ALIASES\s*=\s*Map\.of\((.*?)\);', mastery_source.read_text(encoding="utf-8"), re.S)
+    if alias_block is None:
+        raise ValueError("Runtime exact-task alias registry missing")
+    alias_pairs = re.findall(r'"([^"]+)"\s*,\s*"([^"]+)"', alias_block.group(1))
+    aliases = dict(alias_pairs)
+    if len(aliases) != len(alias_pairs) or set(aliases).intersection(aliases.values()):
+        raise ValueError("Invalid or chained runtime duplicate aliases")
+    runtime_clusters = defaultdict(set)
+    for alias, canonical in aliases.items():
+        runtime_clusters[canonical].update((alias, canonical))
+    if {frozenset(ids) for ids in runtime_clusters.values()} != {frozenset(ids) for ids in duplicate_clusters}:
+        raise ValueError("Runtime duplicate aliases diverge from canonical exact duplicate clusters")
     def capacity(ids):
         distinct = len({fingerprints[qid] for qid in ids})
         return {"questionIds": sorted(ids), "registeredItems": len(ids),
@@ -2284,6 +2299,7 @@ def build():
                     "explicitSplitQuestions": sum(len(g["questionTopicCandidates"]) for g in groups),
                     "semanticAcceptedGroups": 0,
                     "exactDuplicateClusters": len(duplicate_clusters),
+                    "runtimeDuplicateAliasParity": "PASS",
                     "distinctExactTasks": len(duplicate_sets),
                     "rawMasteryInventoryShortGroups": len(raw_short),
                     "rawMasteryInventoryMissingTasks": sum(g["masteryInventory"]["missingDistinctTasks"] for g in raw_short),
