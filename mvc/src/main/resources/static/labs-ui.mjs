@@ -1,4 +1,4 @@
-import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep,fractionModel,guidedEquation} from "./labs-model.mjs";
+import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep,fractionModel,guidedEquation,regression} from "./labs-model.mjs";
 const lang=document.documentElement.lang;
 const tr=(ru,kk,en)=>lang==="kk"?kk:lang==="en"?en:ru;
 const root=document.getElementById("labs"),fmt=n=>Number(n.toFixed(3)).toString();
@@ -43,6 +43,31 @@ function button(p,text,action){const b=el("button",text,p);b.type="button";b.add
 function valuesView(p,values,active=[]){p.replaceChildren();values.forEach((v,i)=>{const n=el("span",String(v),p);if(active.includes(i)){n.className="active";n.setAttribute("aria-label",String(v)+" "+tr("выбран","таңдалған","selected"));}});}
 function frameControls(p,frames,render){let index=0;const controls=el("div",undefined,p);controls.className="lab-controls";let back,next;function refresh(){render(frames[index],index,frames.length);back.disabled=index===0;next.disabled=index===frames.length-1;}
  back=button(controls,tr("Назад","Артқа","Back"),()=>{if(index>0)index--;refresh();});next=button(controls,tr("Шаг","Қадам","Step"),()=>{if(index<frames.length-1)index++;refresh();});button(controls,tr("Сначала","Басынан","Restart"),()=>{index=0;refresh();});refresh();return replacement=>{frames=replacement;index=0;refresh();};}
+
+const reg=panel(tr("Линейная регрессия и остатки","Сызықтық регрессия және қалдықтар","Linear regression and residuals"),tr("Измени наклон и свободный член. Остаток = наблюдение − прогноз. Минимизируй сумму квадратов остатков.","Көлбеулік пен бос мүшені өзгерт. Қалдық = бақылау − болжам. Қалдық квадраттарының қосындысын азайт.","Adjust slope and intercept. Residual = observed − predicted. Minimize the sum of squared residuals."));
+reg.id="regressionLab";
+const rp=[[1,3],[2,6],[3,6],[4,10],[5,11],[6,14],[7,15]],rs=svg(reg),ro=output(reg);
+let ra,rb,exact=null;
+function drawRegression(){
+ const a=exact?exact.slope:Number(ra.value),b=exact?exact.intercept:Number(rb.value),r=regression(rp,a,b);
+ rs.replaceChildren();rs.setAttribute("aria-label",tr("Наблюдения, прямая и вертикальные остатки","Бақылаулар, түзу және тік қалдықтар","Observed points, fitted line and vertical residuals"));
+ const X=x=>30+x*35,Y=y=>175-y*7;
+ const defs=shape(rs,"defs",{}),clip=shape(defs,"clipPath",{id:"regressionClip"});shape(clip,"rect",{x:30,y:0,width:280,height:175});
+ for(let x=0;x<=8;x++){line(rs,X(x),0,X(x),175,"#8883");shape(rs,"text",{x:X(x),y:188,"text-anchor":"middle","font-size":9,fill:"currentColor"}).textContent=x;}
+ for(let y=0;y<=25;y+=5){line(rs,30,Y(y),310,Y(y),"#8883");shape(rs,"text",{x:24,y:Y(y)+3,"text-anchor":"end","font-size":9,fill:"currentColor"}).textContent=y;}
+ const g=shape(rs,"g",{"clip-path":"url(#regressionClip)"});
+ line(g,X(0),Y(b),X(8),Y(a*8+b),"#258267");
+ for(const [x,y] of rp){shape(g,"line",{x1:X(x),y1:Y(y),x2:X(x),y2:Y(a*x+b),stroke:"#cb8b30","stroke-dasharray":"4 2","stroke-width":1.6});shape(g,"circle",{cx:X(x),cy:Y(y),r:4,fill:"#5489bd"});}
+ ro.textContent="ŷ = "+fmt(a)+"x + ("+fmt(b)+") · SSE = "+fmt(r.sse)+" · RMSE = "+fmt(r.rmse);
+}
+const manualRegression=()=>{exact=null;drawRegression();};
+ra=slider(reg,tr("Наклон","Көлбеулік","Slope"),0,4,2,.1,manualRegression);
+rb=slider(reg,tr("Свободный член","Бос мүше","Intercept"),-3,7,1,.1,manualRegression);
+ra.id="regressionSlope";rb.id="regressionIntercept";
+button(reg,tr("Оптимальная прямая","Оңтайлы түзу","Least-squares line"),()=>{exact=regression(rp,0,0).best;drawRegression();});
+el("p",tr("Оптимальная прямая вычисляется точно; любое движение ползунка возвращает ручной режим. Это учебная подгонка, не доказательство причинности.","Оңтайлы түзу дәл есептеледі; жүгірткіні жылжыту қол режиміне қайтарады. Бұл оқу сәйкестендіруі, себептілік дәлелі емес.","The best line is calculated without slider rounding; moving either slider returns to manual mode. Model fit is not causal evidence."),reg);
+drawRegression();
+
 const sort=panel("Bubble Sort",tr("Сравнивай соседние элементы и наблюдай обмены.","Көрші элементтерді салыстыр және ауыстыр.","Compare adjacent elements and observe swaps."));
 const sv=el("div",undefined,sort);sv.className="array-values";const sout=output(sort);
 const kinds={start:tr("Начало","Басы","Start"),compare:tr("Сравнение","Салыстыру","Compare"),swap:tr("Обмен","Ауыстыру","Swap"),keep:tr("Без обмена","Ауыстыру жоқ","Keep"),done:tr("Отсортировано","Сұрыпталды","Sorted"),found:tr("Найдено","Табылды","Found"),left:tr("Левая половина","Сол бөлік","Left half"),right:tr("Правая половина","Оң бөлік","Right half"),missing:tr("Не найдено","Табылмады","Not found")};

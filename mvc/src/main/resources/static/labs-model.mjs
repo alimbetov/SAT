@@ -43,3 +43,12 @@ export function guidedEquation(a,b,c,d){
  const n=sign*constant/g||0,den=Math.abs(coefficient)/g;
  return {kind:"one",coefficient,constant,n,den,left:a*n+b*den,right:c*n+d*den};
 }
+
+export function regression(points,slope,intercept){
+ if(!Array.isArray(points)||points.length<2||points.length>100||!points.every(p=>Array.isArray(p)&&p.length===2&&p.every(v=>Number.isFinite(v)&&Math.abs(v)<=1000))||![slope,intercept].every(v=>Number.isFinite(v)&&Math.abs(v)<=1000000))throw Error("Invalid regression input");
+ const n=points.length,mx=points.reduce((s,p)=>s+p[0],0)/n,my=points.reduce((s,p)=>s+p[1],0)/n;
+ const sxx=points.reduce((s,p)=>s+(p[0]-mx)**2,0),sxy=points.reduce((s,p)=>s+(p[0]-mx)*(p[1]-my),0);
+ const residuals=points.map(([x,y])=>y-(slope*x+intercept)),sse=residuals.reduce((s,e)=>s+e*e,0);
+ const best=sxx===0?null:{slope:sxy/sxx,intercept:my-(sxy/sxx)*mx};
+ return {residuals,sse,rmse:Math.sqrt(sse/n),best};
+}

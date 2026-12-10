@@ -7230,7 +7230,106 @@
           "kk": "Пайыздық өзгеріс"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При равновероятных исходах раздели число благоприятных на общее число.",
+          "kk": "Тең ықтималды нәтижелерде қолайлы нәтиже санын жалпы санға бөл.",
+          "en": "For equally likely outcomes divide favorable count by total count."
+        },
+        "hint": {
+          "ru": "При равновероятных исходах раздели число благоприятных на общее число.",
+          "kk": "Тең ықтималды нәтижелерде қолайлы нәтиже санын жалпы санға бөл.",
+          "en": "For equally likely outcomes divide favorable count by total count."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "При равновероятных исходах раздели число благоприятных на общее число.",
+            "kk": "Тең ықтималды нәтижелерде қолайлы нәтиже санын жалпы санға бөл.",
+            "en": "For equally likely outcomes divide favorable count by total count."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При равновероятных исходах раздели число благоприятных на общее число.",
+            "kk": "Тең ықтималды нәтижелерде қолайлы нәтиже санын жалпы санға бөл.",
+            "en": "For equally likely outcomes divide favorable count by total count."
+          },
+          {
+            "ru": "Число благоприятных исходов делим на число всех равновероятных исходов.",
+            "kk": "Қолайлы нәтижелер санын барлық тең ықтималды нәтижелер санына бөлеміз.",
+            "en": "Divide favorable outcomes by all equally likely outcomes."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Число благоприятных исходов делим на число всех равновероятных исходов.",
+          "kk": "Қолайлы нәтижелер санын барлық тең ықтималды нәтижелер санына бөлеміз.",
+          "en": "Divide favorable outcomes by all equally likely outcomes."
+        },
+        "trap": {
+          "ru": "Обратное отношение может превышать 1.",
+          "kk": "Кері қатынас 1-ден асуы мүмкін.",
+          "en": "Reciprocal can exceed 1."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из 8 равновероятных исходов 3 благоприятны. Найди вероятность.",
+            "kk": "8 тең ықтималды нәтиженің 3-еуі қолайлы. Ықтималдықты тап.",
+            "en": "Of 8 equally likely outcomes 3 are favorable. Find probability."
+          },
+          "answer": "3/8",
+          "solution": {
+            "ru": "3/8",
+            "kk": "3/8",
+            "en": "3/8"
+          }
+        },
+        "option_rationales": {
+          "favorable/total": {
+            "ru": "Правильный порядок деления.",
+            "kk": "Бөлудің дұрыс реті.",
+            "en": "Correct division order."
+          },
+          "total/favorable": {
+            "ru": "Обратное отношение может превышать 1.",
+            "kk": "Кері қатынас 1-ден асуы мүмкін.",
+            "en": "Reciprocal can exceed 1."
+          },
+          "mean/range": {
+            "ru": "Среднее и размах описывают данные.",
+            "kk": "Орташа мен ауқым деректерді сипаттайды.",
+            "en": "Mean and range describe data."
+          },
+          "percent change": {
+            "ru": "Процентное изменение сравнивает величины.",
+            "kk": "Пайыздық өзгеріс шамаларды салыстырады.",
+            "en": "Percent change compares quantities."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-02",
@@ -7282,7 +7381,106 @@
           "kk": "Шартты елемеу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Given that ограничивает пространство исходов условием.",
+          "kk": "Given that нәтижелер кеңістігін шартпен шектейді.",
+          "en": "Given that restricts the sample space to the condition."
+        },
+        "hint": {
+          "ru": "Given that ограничивает пространство исходов условием.",
+          "kk": "Given that нәтижелер кеңістігін шартпен шектейді.",
+          "en": "Given that restricts the sample space to the condition."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Given that ограничивает пространство исходов условием.",
+            "kk": "Given that нәтижелер кеңістігін шартпен шектейді.",
+            "en": "Given that restricts the sample space to the condition."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Given that ограничивает пространство исходов условием.",
+            "kk": "Given that нәтижелер кеңістігін шартпен шектейді.",
+            "en": "Given that restricts the sample space to the condition."
+          },
+          {
+            "ru": "Ограничиваем пространство исходов заданным условием, а не всеми исходами.",
+            "kk": "Нәтижелер кеңістігін барлық нәтижемен емес, берілген шартпен шектейміз.",
+            "en": "Restrict the sample space to the stated condition."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Ограничиваем пространство исходов заданным условием, а не всеми исходами.",
+          "kk": "Нәтижелер кеңістігін барлық нәтижемен емес, берілген шартпен шектейміз.",
+          "en": "Restrict the sample space to the stated condition."
+        },
+        "trap": {
+          "ru": "Не увеличивай знаменатель произвольно.",
+          "kk": "Бөлімді еркін үлкейтпе.",
+          "en": "Do not arbitrarily enlarge denominator."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из 12 девочек 3 играют в шахматы. При выборе девочки найди вероятность шахмат.",
+            "kk": "12 қыздың 3-еуі шахмат ойнайды. Қыз таңдалса, шахмат ықтималдығын тап.",
+            "en": "Of 12 girls 3 play chess. Given a girl is selected, find probability of chess."
+          },
+          "answer": "1/4",
+          "solution": {
+            "ru": "3/12=1/4",
+            "kk": "3/12=1/4",
+            "en": "3/12=1/4"
+          }
+        },
+        "option_rationales": {
+          "enlarge denominator": {
+            "ru": "Не увеличивай знаменатель произвольно.",
+            "kk": "Бөлімді еркін үлкейтпе.",
+            "en": "Do not arbitrarily enlarge denominator."
+          },
+          "restrict sample space": {
+            "ru": "Оставь только исходы условия.",
+            "kk": "Шартқа сай нәтижелерді ғана қалдыр.",
+            "en": "Keep only conditioned outcomes."
+          },
+          "multiply all counts": {
+            "ru": "Умножение всех чисел не требуется.",
+            "kk": "Барлық санды көбейту қажет емес.",
+            "en": "No need to multiply counts."
+          },
+          "ignore condition": {
+            "ru": "Игнорирование условия меняет вопрос.",
+            "kk": "Шартты елемеу сұрақты өзгертеді.",
+            "en": "Ignoring condition changes the question."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-03",
@@ -7305,7 +7503,83 @@
         "ru": "Честный шестигранный кубик. Найдите вероятность выпадения 5. Введите числитель дроби со знаменателем 6.",
         "kk": "Әділ алты қырлы текше. 5 түсу ықтималдығын табыңыз. Бөлімі 6 болатын бөлшектің алымын енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У честного кубика шесть равновероятных граней; только одна содержит 5.",
+          "kk": "Әділ текшенің алты тең ықтималды жағы бар; біреуінде 5 бар.",
+          "en": "A fair die has six equally likely faces; only one shows 5."
+        },
+        "hint": {
+          "ru": "У честного кубика шесть равновероятных граней; только одна содержит 5.",
+          "kk": "Әділ текшенің алты тең ықтималды жағы бар; біреуінде 5 бар.",
+          "en": "A fair die has six equally likely faces; only one shows 5."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "У честного кубика шесть равновероятных граней; только одна содержит 5.",
+            "kk": "Әділ текшенің алты тең ықтималды жағы бар; біреуінде 5 бар.",
+            "en": "A fair die has six equally likely faces; only one shows 5."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "У честного кубика шесть равновероятных граней; только одна содержит 5.",
+            "kk": "Әділ текшенің алты тең ықтималды жағы бар; біреуінде 5 бар.",
+            "en": "A fair die has six equally likely faces; only one shows 5."
+          },
+          {
+            "ru": "Один из шести исходов благоприятен: 1/6, числитель 1.",
+            "kk": "Алты нәтиженің біреуі қолайлы: 1/6, алымы 1.",
+            "en": "One of six outcomes is favorable: 1/6, numerator 1."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Один из шести исходов благоприятен: 1/6, числитель 1.",
+          "kk": "Алты нәтиженің біреуі қолайлы: 1/6, алымы 1.",
+          "en": "One of six outcomes is favorable: 1/6, numerator 1."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди вероятность чётного числа на честном кубике.",
+            "kk": "Әділ текшеде жұп сан ықтималдығын тап.",
+            "en": "Find probability of even on a fair die."
+          },
+          "answer": "1/2",
+          "solution": {
+            "ru": "3/6=1/2",
+            "kk": "3/6=1/2",
+            "en": "3/6=1/2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-04",
@@ -7328,7 +7602,83 @@
         "ru": "В мешке 3 красных и 7 синих шаров. Найдите вероятность случайно выбрать красный в виде десятичной дроби.",
         "kk": "Қапта 3 қызыл және 7 көк шар бар. Кездейсоқ қызыл шар алу ықтималдығын ондық бөлшекпен жазыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сложи количества всех цветов: знаменатель равен 3+7.",
+          "kk": "Барлық түстер санын қос: бөлім 3+7.",
+          "en": "Add all color counts: denominator is 3+7."
+        },
+        "hint": {
+          "ru": "Сложи количества всех цветов: знаменатель равен 3+7.",
+          "kk": "Барлық түстер санын қос: бөлім 3+7.",
+          "en": "Add all color counts: denominator is 3+7."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Сложи количества всех цветов: знаменатель равен 3+7.",
+            "kk": "Барлық түстер санын қос: бөлім 3+7.",
+            "en": "Add all color counts: denominator is 3+7."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сложи количества всех цветов: знаменатель равен 3+7.",
+            "kk": "Барлық түстер санын қос: бөлім 3+7.",
+            "en": "Add all color counts: denominator is 3+7."
+          },
+          {
+            "ru": "3/(3+7)=0,3.",
+            "kk": "3/(3+7)=0,3.",
+            "en": "3/(3+7)=0.3."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "3/(3+7)=0,3.",
+          "kk": "3/(3+7)=0,3.",
+          "en": "3/(3+7)=0.3."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В мешке 4 красных и 6 синих. Найди вероятность синего.",
+            "kk": "Қапта 4 қызыл, 6 көк. Көк ықтималдығын тап.",
+            "en": "Bag has 4 red and 6 blue. Find probability of blue."
+          },
+          "answer": "0.6",
+          "solution": {
+            "ru": "6/10=0.6",
+            "kk": "6/10=0.6",
+            "en": "6/10=0.6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-05",
@@ -7351,7 +7701,83 @@
         "ru": "Если P(A)=0,35, найдите P(не A).",
         "kk": "P(A)=0,35 болса, P(A емес) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Дополнение события имеет вероятность 1−P(A).",
+          "kk": "Оқиғаның толықтауыш ықтималдығы 1−P(A).",
+          "en": "Complement probability is 1−P(A)."
+        },
+        "hint": {
+          "ru": "Дополнение события имеет вероятность 1−P(A).",
+          "kk": "Оқиғаның толықтауыш ықтималдығы 1−P(A).",
+          "en": "Complement probability is 1−P(A)."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Дополнение события имеет вероятность 1−P(A).",
+            "kk": "Оқиғаның толықтауыш ықтималдығы 1−P(A).",
+            "en": "Complement probability is 1−P(A)."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Дополнение события имеет вероятность 1−P(A).",
+            "kk": "Оқиғаның толықтауыш ықтималдығы 1−P(A).",
+            "en": "Complement probability is 1−P(A)."
+          },
+          {
+            "ru": "Вероятности события и дополнения дают 1. 1−0,35=0,65.",
+            "kk": "Оқиға мен толықтауыш ықтималдықтарының қосындысы 1. 1−0,35=0,65.",
+            "en": "Complement probability: 1−0.35=0.65."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Вероятности события и дополнения дают 1. 1−0,35=0,65.",
+          "kk": "Оқиға мен толықтауыш ықтималдықтарының қосындысы 1. 1−0,35=0,65.",
+          "en": "Complement probability: 1−0.35=0.65."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "P(B)=0.42. Найди P(not B).",
+            "kk": "P(B)=0.42. P(not B) тап.",
+            "en": "P(B)=0.42. Find P(not B)."
+          },
+          "answer": "0.58",
+          "solution": {
+            "ru": "1−0.42=0.58",
+            "kk": "1−0.42=0.58",
+            "en": "1−0.42=0.58"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-06",
@@ -7374,7 +7800,83 @@
         "ru": "Из 20 учеников младшей группы 8 изучают физику. Найдите вероятность изучения физики при выборе ученика этой группы. Ответ десятичной дробью.",
         "kk": "Кіші топтағы 20 оқушының 8-і физика оқиды. Осы топтан кездейсоқ таңдалған оқушының физика оқу ықтималдығын ондық бөлшекпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Условие junior оставляет в знаменателе только 20 учащихся.",
+          "kk": "Junior шарты бөлімде тек 20 оқушыны қалдырады.",
+          "en": "Given junior, denominator is only the 20 juniors."
+        },
+        "hint": {
+          "ru": "Условие junior оставляет в знаменателе только 20 учащихся.",
+          "kk": "Junior шарты бөлімде тек 20 оқушыны қалдырады.",
+          "en": "Given junior, denominator is only the 20 juniors."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Условие junior оставляет в знаменателе только 20 учащихся.",
+            "kk": "Junior шарты бөлімде тек 20 оқушыны қалдырады.",
+            "en": "Given junior, denominator is only the 20 juniors."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Условие junior оставляет в знаменателе только 20 учащихся.",
+            "kk": "Junior шарты бөлімде тек 20 оқушыны қалдырады.",
+            "en": "Given junior, denominator is only the 20 juniors."
+          },
+          {
+            "ru": "Условие ограничивает знаменатель двадцатью учениками: 8/20=0,4.",
+            "kk": "Шарт бөлімді 20 оқушымен шектейді: 8/20=0,4.",
+            "en": "Restrict to the 20 juniors: 8/20=0.4."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Условие ограничивает знаменатель двадцатью учениками: 8/20=0,4.",
+          "kk": "Шарт бөлімді 20 оқушымен шектейді: 8/20=0,4.",
+          "en": "Restrict to the 20 juniors: 8/20=0.4."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из 25 старшеклассников 10 изучают химию. При выборе старшеклассника найди вероятность химии.",
+            "kk": "25 жоғары сынып оқушысының 10-ы химия оқиды. Жоғары сынып оқушысы таңдалса, химия ықтималдығын тап.",
+            "en": "Of 25 seniors 10 take chemistry. Given a senior, find chemistry probability."
+          },
+          "answer": "0.4",
+          "solution": {
+            "ru": "10/25=0.4",
+            "kk": "10/25=0.4",
+            "en": "10/25=0.4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-07",
@@ -7426,7 +7928,106 @@
           "kk": "Әрқашан 1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В P(A|B) условие B задаёт знаменатель, пересечение — числитель.",
+          "kk": "P(A|B) формуласында B бөлімді, қиылысу алымды анықтайды.",
+          "en": "In P(A|B), B determines denominator and intersection determines numerator."
+        },
+        "hint": {
+          "ru": "В P(A|B) условие B задаёт знаменатель, пересечение — числитель.",
+          "kk": "P(A|B) формуласында B бөлімді, қиылысу алымды анықтайды.",
+          "en": "In P(A|B), B determines denominator and intersection determines numerator."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "В P(A|B) условие B задаёт знаменатель, пересечение — числитель.",
+            "kk": "P(A|B) формуласында B бөлімді, қиылысу алымды анықтайды.",
+            "en": "In P(A|B), B determines denominator and intersection determines numerator."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "В P(A|B) условие B задаёт знаменатель, пересечение — числитель.",
+            "kk": "P(A|B) формуласында B бөлімді, қиылысу алымды анықтайды.",
+            "en": "In P(A|B), B determines denominator and intersection determines numerator."
+          },
+          {
+            "ru": "При условии B считаем только исходы в B; в числителе пересечение A и B.",
+            "kk": "B шарты кезінде тек B нәтижелерін санаймыз; алымда A мен B қиылысуы.",
+            "en": "Count outcomes in B in the denominator and A∩B in the numerator."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "При условии B считаем только исходы в B; в числителе пересечение A и B.",
+          "kk": "B шарты кезінде тек B нәтижелерін санаймыз; алымда A мен B қиылысуы.",
+          "en": "Count outcomes in B in the denominator and A∩B in the numerator."
+        },
+        "trap": {
+          "ru": "Все исходы относятся к безусловной вероятности.",
+          "kk": "Барлық нәтиже шартсыз ықтималдыққа қатысты.",
+          "en": "All outcomes belong to unconditional probability."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В B 30 человек, 9 также в A. Найди P(A|B).",
+            "kk": "B-де 30 адам, 9-ы A-да. P(A|B) тап.",
+            "en": "B contains 30 people, 9 also in A. Find P(A|B)."
+          },
+          "answer": "0.3",
+          "solution": {
+            "ru": "9/30=0.3",
+            "kk": "9/30=0.3",
+            "en": "9/30=0.3"
+          }
+        },
+        "option_rationales": {
+          "all outcomes": {
+            "ru": "Все исходы относятся к безусловной вероятности.",
+            "kk": "Барлық нәтиже шартсыз ықтималдыққа қатысты.",
+            "en": "All outcomes belong to unconditional probability."
+          },
+          "outcomes in B": {
+            "ru": "B определяет условный знаменатель.",
+            "kk": "B шартты бөлімді анықтайды.",
+            "en": "B defines the conditional denominator."
+          },
+          "outcomes in A only": {
+            "ru": "A — не условие.",
+            "kk": "A шарт емес.",
+            "en": "A is not the condition."
+          },
+          "1 always": {
+            "ru": "Знаменатель подсчёта не всегда 1.",
+            "kk": "Санау бөлімі әрқашан 1 емес.",
+            "en": "Count denominator is not always one."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-08",
@@ -7449,7 +8050,83 @@
         "ru": "Независимые события имеют P(A)=0,4 и P(B)=0,5. Найдите P(A и B).",
         "kk": "Тәуелсіз оқиғалар үшін P(A)=0,4 және P(B)=0,5. P(A және B) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При независимости P(A∩B)=P(A)P(B).",
+          "kk": "Тәуелсіздікте P(A∩B)=P(A)P(B).",
+          "en": "Under independence P(A∩B)=P(A)P(B)."
+        },
+        "hint": {
+          "ru": "При независимости P(A∩B)=P(A)P(B).",
+          "kk": "Тәуелсіздікте P(A∩B)=P(A)P(B).",
+          "en": "Under independence P(A∩B)=P(A)P(B)."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "При независимости P(A∩B)=P(A)P(B).",
+            "kk": "Тәуелсіздікте P(A∩B)=P(A)P(B).",
+            "en": "Under independence P(A∩B)=P(A)P(B)."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При независимости P(A∩B)=P(A)P(B).",
+            "kk": "Тәуелсіздікте P(A∩B)=P(A)P(B).",
+            "en": "Under independence P(A∩B)=P(A)P(B)."
+          },
+          {
+            "ru": "Для независимых событий произведение: 0,4·0,5=0,2.",
+            "kk": "Тәуелсіз оқиғалар үшін көбейтінді: 0,4·0,5=0,2.",
+            "en": "Independence gives 0.4·0.5=0.2."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Для независимых событий произведение: 0,4·0,5=0,2.",
+          "kk": "Тәуелсіз оқиғалар үшін көбейтінді: 0,4·0,5=0,2.",
+          "en": "Independence gives 0.4·0.5=0.2."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Независимые P(A)=0.3, P(B)=0.8. Найди пересечение.",
+            "kk": "Тәуелсіз P(A)=0.3, P(B)=0.8. Қиылысуды тап.",
+            "en": "Independent P(A)=0.3, P(B)=0.8. Find intersection."
+          },
+          "answer": "0.24",
+          "solution": {
+            "ru": "0.3×0.8=0.24",
+            "kk": "0.3×0.8=0.24",
+            "en": "0.3×0.8=0.24"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-09",
@@ -7489,7 +8166,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Независимость — правило произведения, несовместность — нулевое пересечение.",
+          "kk": "Тәуелсіздік — көбейтінді ережесі, үйлеспеушілік — нөл қиылысу.",
+          "en": "Independence is product equality; mutual exclusion is zero intersection."
+        },
+        "hint": {
+          "ru": "Независимость — правило произведения, несовместность — нулевое пересечение.",
+          "kk": "Тәуелсіздік — көбейтінді ережесі, үйлеспеушілік — нөл қиылысу.",
+          "en": "Independence is product equality; mutual exclusion is zero intersection."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Независимость — правило произведения, несовместность — нулевое пересечение.",
+            "kk": "Тәуелсіздік — көбейтінді ережесі, үйлеспеушілік — нөл қиылысу.",
+            "en": "Independence is product equality; mutual exclusion is zero intersection."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Независимость — правило произведения, несовместность — нулевое пересечение.",
+            "kk": "Тәуелсіздік — көбейтінді ережесі, үйлеспеушілік — нөл қиылысу.",
+            "en": "Independence is product equality; mutual exclusion is zero intersection."
+          },
+          {
+            "ru": "Нет. Независимость означает P(A∩B)=P(A)P(B), несовместность — P(A∩B)=0.",
+            "kk": "Жоқ. Тәуелсіздік P(A∩B)=P(A)P(B), үйлесімсіздік P(A∩B)=0 дегенді білдіреді.",
+            "en": "No. Independence means P(A∩B)=P(A)P(B); mutual exclusion means P(A∩B)=0."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Нет. Независимость означает P(A∩B)=P(A)P(B), несовместность — P(A∩B)=0.",
+          "kk": "Жоқ. Тәуелсіздік P(A∩B)=P(A)P(B), үйлесімсіздік P(A∩B)=0 дегенді білдіреді.",
+          "en": "No. Independence means P(A∩B)=P(A)P(B); mutual exclusion means P(A∩B)=0."
+        },
+        "trap": {
+          "ru": "Понятия задают разные свойства.",
+          "kk": "Ұғымдар бөлек қасиеттерді анықтайды.",
+          "en": "The concepts differ."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "P(A)=0.2, P(B)=0.3, P(A∩B)=0.06. Независимы? yes/no",
+            "kk": "P(A)=0.2, P(B)=0.3, P(A∩B)=0.06. Тәуелсіз бе? yes/no",
+            "en": "P(A)=0.2, P(B)=0.3, intersection=0.06. Independent? yes/no"
+          },
+          "answer": "yes",
+          "solution": {
+            "ru": "0.2×0.3=0.06",
+            "kk": "0.2×0.3=0.06",
+            "en": "0.2×0.3=0.06"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Понятия задают разные свойства.",
+            "kk": "Ұғымдар бөлек қасиеттерді анықтайды.",
+            "en": "The concepts differ."
+          },
+          "no": {
+            "ru": "При положительных вероятностях несовместность исключает независимость.",
+            "kk": "Оң ықтималдықтарда үйлеспеушілік тәуелсіздікті жоққа шығарады.",
+            "en": "Positive-probability mutually exclusive events are dependent."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-10",
@@ -7512,7 +8278,83 @@
         "ru": "Из 24 изучающих испанский 15 играют в команде. Найдите условную вероятность участия в команде, сократите дробь и введите числитель.",
         "kk": "Испан тілін оқитын 24 оқушының 15-і командада ойнайды. Командада ойнаудың шартты ықтималдығын табыңыз, бөлшекті қысқартып, алымын енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сначала возьми 15 из 24, затем сократи дробь на 3.",
+          "kk": "Алдымен 24-тен 15-ті ал, кейін 3-ке қысқарт.",
+          "en": "Start with 15 out of 24, then reduce by 3."
+        },
+        "hint": {
+          "ru": "Сначала возьми 15 из 24, затем сократи дробь на 3.",
+          "kk": "Алдымен 24-тен 15-ті ал, кейін 3-ке қысқарт.",
+          "en": "Start with 15 out of 24, then reduce by 3."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Сначала возьми 15 из 24, затем сократи дробь на 3.",
+            "kk": "Алдымен 24-тен 15-ті ал, кейін 3-ке қысқарт.",
+            "en": "Start with 15 out of 24, then reduce by 3."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сначала возьми 15 из 24, затем сократи дробь на 3.",
+            "kk": "Алдымен 24-тен 15-ті ал, кейін 3-ке қысқарт.",
+            "en": "Start with 15 out of 24, then reduce by 3."
+          },
+          {
+            "ru": "15/24=5/8. Числитель 5.",
+            "kk": "15/24=5/8. Алымы 5.",
+            "en": "15/24=5/8; numerator 5."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "15/24=5/8. Числитель 5.",
+          "kk": "15/24=5/8. Алымы 5.",
+          "en": "15/24=5/8; numerator 5."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "12 из 18 участников в команде. Найди вероятность дробью.",
+            "kk": "18 қатысушының 12-сі командада. Ықтималдықты бөлшекпен тап.",
+            "en": "12 of 18 are on a team. Find probability as fraction."
+          },
+          "answer": "2/3",
+          "solution": {
+            "ru": "12/18=2/3",
+            "kk": "12/18=2/3",
+            "en": "12/18=2/3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-01",
@@ -7535,7 +8377,83 @@
         "ru": "Всего 40 учеников. 24 изучают испанский, из них 15 играют в команде. Из остальных 16 учеников 5 играют в команде. Найдите P(участие в команде) десятичной дробью.",
         "kk": "Барлығы 40 оқушы. 24-і испан тілін оқиды, олардың 15-і командада ойнайды. Қалған 16 оқушының 5-еуі командада ойнайды. P(командада ойнау) мәнін ондық бөлшекпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сложи членов команды из обеих групп и раздели на всех 40 учеников.",
+          "kk": "Екі топтың команда мүшелерін қосып, барлық 40 оқушыға бөл.",
+          "en": "Add team members from both groups, divide by all 40 students."
+        },
+        "hint": {
+          "ru": "Сложи членов команды из обеих групп и раздели на всех 40 учеников.",
+          "kk": "Екі топтың команда мүшелерін қосып, барлық 40 оқушыға бөл.",
+          "en": "Add team members from both groups, divide by all 40 students."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Сложи членов команды из обеих групп и раздели на всех 40 учеников.",
+            "kk": "Екі топтың команда мүшелерін қосып, барлық 40 оқушыға бөл.",
+            "en": "Add team members from both groups, divide by all 40 students."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сложи членов команды из обеих групп и раздели на всех 40 учеников.",
+            "kk": "Екі топтың команда мүшелерін қосып, барлық 40 оқушыға бөл.",
+            "en": "Add team members from both groups, divide by all 40 students."
+          },
+          {
+            "ru": "В команде 15+5=20 учеников из 40. 20/40=0,5.",
+            "kk": "Командада 40 оқушының 15+5=20-сы бар. 20/40=0,5.",
+            "en": "Team members total 15+5=20 out of 40: 0.5."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "В команде 15+5=20 учеников из 40. 20/40=0,5.",
+          "kk": "Командада 40 оқушының 15+5=20-сы бар. 20/40=0,5.",
+          "en": "Team members total 15+5=20 out of 40: 0.5."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "50 учеников, 12 спортсменов в первой группе, 8 во второй. Найди вероятность спортсмена.",
+            "kk": "50 оқушы, бірінші топта 12, екіншісінде 8 спортшы. Спортшы ықтималдығын тап.",
+            "en": "50 students, 12 athletes in first group, 8 in second. Find athlete probability."
+          },
+          "answer": "0.4",
+          "solution": {
+            "ru": "20/50=0.4",
+            "kk": "20/50=0.4",
+            "en": "20/50=0.4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-02",
@@ -7558,7 +8476,83 @@
         "ru": "Всего 40 учеников. 24 изучают испанский, из них 15 играют в команде. Из остальных 16 учеников 5 играют в команде. Найдите P(команда | испанский). Введите знаменатель несокращённой дроби.",
         "kk": "Барлығы 40 оқушы. 24-і испан тілін оқиды, олардың 15-і командада ойнайды. Қалған 16 оқушының 5-еуі командада ойнайды. P(команда | испан тілі) табыңыз. Қысқартылмаған бөлшектің бөлімін енгізіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Условие Spanish оставляет знаменатель 24; не сокращай дробь, если спрашивают исходный знаменатель.",
+          "kk": "Spanish шарты бөлімді 24 етеді; бастапқы бөлім сұралса бөлшекті қысқартпа.",
+          "en": "Given Spanish, denominator is 24; do not reduce when original denominator is requested."
+        },
+        "hint": {
+          "ru": "Условие Spanish оставляет знаменатель 24; не сокращай дробь, если спрашивают исходный знаменатель.",
+          "kk": "Spanish шарты бөлімді 24 етеді; бастапқы бөлім сұралса бөлшекті қысқартпа.",
+          "en": "Given Spanish, denominator is 24; do not reduce when original denominator is requested."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Условие Spanish оставляет знаменатель 24; не сокращай дробь, если спрашивают исходный знаменатель.",
+            "kk": "Spanish шарты бөлімді 24 етеді; бастапқы бөлім сұралса бөлшекті қысқартпа.",
+            "en": "Given Spanish, denominator is 24; do not reduce when original denominator is requested."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Условие Spanish оставляет знаменатель 24; не сокращай дробь, если спрашивают исходный знаменатель.",
+            "kk": "Spanish шарты бөлімді 24 етеді; бастапқы бөлім сұралса бөлшекті қысқартпа.",
+            "en": "Given Spanish, denominator is 24; do not reduce when original denominator is requested."
+          },
+          {
+            "ru": "Условие «испанский» ограничивает выбор 24 учениками. Дробь 15/24, знаменатель 24.",
+            "kk": "«Испан тілі» шарты таңдауды 24 оқушымен шектейді. Бөлшек 15/24, бөлімі 24.",
+            "en": "Condition on the 24 Spanish students: 15/24; denominator 24."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Условие «испанский» ограничивает выбор 24 учениками. Дробь 15/24, знаменатель 24.",
+          "kk": "«Испан тілі» шарты таңдауды 24 оқушымен шектейді. Бөлшек 15/24, бөлімі 24.",
+          "en": "Condition on the 24 Spanish students: 15/24; denominator 24."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из 30 изучающих French 12 в команде. Найди несокращённый знаменатель P(team|French).",
+            "kk": "French оқитын 30 адамның 12-сі командада. P(team|French) қысқартылмаған бөлімін тап.",
+            "en": "12 of 30 French students are on a team. Find original denominator of P(team|French)."
+          },
+          "answer": "30",
+          "solution": {
+            "ru": "12/30",
+            "kk": "12/30",
+            "en": "12/30"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-03",
@@ -7581,7 +8575,83 @@
         "ru": "Всего 40 учеников. 24 изучают испанский, из них 15 играют в команде. Из остальных 16 учеников 5 играют в команде. Найдите P(испанский | команда) десятичной дробью.",
         "kk": "Барлығы 40 оқушы. 24-і испан тілін оқиды, олардың 15-і командада ойнайды. Қалған 16 оқушының 5-еуі командада ойнайды. P(испан тілі | команда) мәнін ондық бөлшекпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При условии team знаменатель 15+5, а не 24.",
+          "kk": "Team шарты кезінде бөлім 15+5, 24 емес.",
+          "en": "Given team, denominator is 15+5, not 24."
+        },
+        "hint": {
+          "ru": "При условии team знаменатель 15+5, а не 24.",
+          "kk": "Team шарты кезінде бөлім 15+5, 24 емес.",
+          "en": "Given team, denominator is 15+5, not 24."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "При условии team знаменатель 15+5, а не 24.",
+            "kk": "Team шарты кезінде бөлім 15+5, 24 емес.",
+            "en": "Given team, denominator is 15+5, not 24."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При условии team знаменатель 15+5, а не 24.",
+            "kk": "Team шарты кезінде бөлім 15+5, 24 емес.",
+            "en": "Given team, denominator is 15+5, not 24."
+          },
+          {
+            "ru": "Из 20 участников команды 15 изучают испанский: 15/20=0,75.",
+            "kk": "20 команда мүшесінің 15-і испан тілін оқиды: 15/20=0,75.",
+            "en": "15 of the 20 team members study Spanish: 0.75."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Из 20 участников команды 15 изучают испанский: 15/20=0,75.",
+          "kk": "20 команда мүшесінің 15-і испан тілін оқиды: 15/20=0,75.",
+          "en": "15 of the 20 team members study Spanish: 0.75."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В команде 18 человек, 12 изучают French. Найди P(French|team).",
+            "kk": "Командада 18 адам, 12-сі French оқиды. P(French|team) тап.",
+            "en": "Team has 18 members, 12 study French. Find P(French|team)."
+          },
+          "answer": "2/3",
+          "solution": {
+            "ru": "12/18=2/3",
+            "kk": "12/18=2/3",
+            "en": "12/18=2/3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-04",
@@ -7621,7 +8691,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Обращение условия меняет знаменатель; сравни 15/24 и 15/20.",
+          "kk": "Шартты кері ауыстыру бөлімді өзгертеді; 15/24 пен 15/20 салыстыр.",
+          "en": "Reversing condition changes denominator; compare 15/24 and 15/20."
+        },
+        "hint": {
+          "ru": "Обращение условия меняет знаменатель; сравни 15/24 и 15/20.",
+          "kk": "Шартты кері ауыстыру бөлімді өзгертеді; 15/24 пен 15/20 салыстыр.",
+          "en": "Reversing condition changes denominator; compare 15/24 and 15/20."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Обращение условия меняет знаменатель; сравни 15/24 и 15/20.",
+            "kk": "Шартты кері ауыстыру бөлімді өзгертеді; 15/24 пен 15/20 салыстыр.",
+            "en": "Reversing condition changes denominator; compare 15/24 and 15/20."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Обращение условия меняет знаменатель; сравни 15/24 и 15/20.",
+            "kk": "Шартты кері ауыстыру бөлімді өзгертеді; 15/24 пен 15/20 салыстыр.",
+            "en": "Reversing condition changes denominator; compare 15/24 and 15/20."
+          },
+          {
+            "ru": "Нет. Здесь 15/24=0,625, а 15/20=0,75; знаменатели различаются.",
+            "kk": "Жоқ. Мұнда 15/24=0,625, ал 15/20=0,75; бөлімдері әртүрлі.",
+            "en": "No. Here 15/24=0.625 and 15/20=0.75; the denominators differ."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Нет. Здесь 15/24=0,625, а 15/20=0,75; знаменатели различаются.",
+          "kk": "Жоқ. Мұнда 15/24=0,625, ал 15/20=0,75; бөлімдері әртүрлі.",
+          "en": "No. Here 15/24=0.625 and 15/20=0.75; the denominators differ."
+        },
+        "trap": {
+          "ru": "Разные знаменатели дают разные значения в этом примере.",
+          "kk": "Бұл мысалда әртүрлі бөлімдер әртүрлі мән береді.",
+          "en": "Different denominators yield different values here."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A:10, B:20, пересечение 5. Найди P(A|B).",
+            "kk": "A:10, B:20, қиылысу 5. P(A|B) тап.",
+            "en": "A:10, B:20, intersection 5. Find P(A|B)."
+          },
+          "answer": "1/4",
+          "solution": {
+            "ru": "5/20=1/4",
+            "kk": "5/20=1/4",
+            "en": "5/20=1/4"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Разные знаменатели дают разные значения в этом примере.",
+            "kk": "Бұл мысалда әртүрлі бөлімдер әртүрлі мән береді.",
+            "en": "Different denominators yield different values here."
+          },
+          "no": {
+            "ru": "Контрпример опровергает равенство как общее правило.",
+            "kk": "Қарсы мысал жалпы теңдік ережесін жоққа шығарады.",
+            "en": "Counterexample refutes general equality."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-05",
@@ -7644,7 +8803,83 @@
         "ru": "Независимые события имеют P(A)=0,6, P(B)=0,3. Найдите P(A и B).",
         "kk": "Тәуелсіз оқиғалар үшін P(A)=0,6, P(B)=0,3. P(A және B) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Для независимых событий умножь 0.6 на 0.3.",
+          "kk": "Тәуелсіз оқиғалар үшін 0.6-ны 0.3-ке көбейт.",
+          "en": "For independent events multiply 0.6 by 0.3."
+        },
+        "hint": {
+          "ru": "Для независимых событий умножь 0.6 на 0.3.",
+          "kk": "Тәуелсіз оқиғалар үшін 0.6-ны 0.3-ке көбейт.",
+          "en": "For independent events multiply 0.6 by 0.3."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Для независимых событий умножь 0.6 на 0.3.",
+            "kk": "Тәуелсіз оқиғалар үшін 0.6-ны 0.3-ке көбейт.",
+            "en": "For independent events multiply 0.6 by 0.3."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Для независимых событий умножь 0.6 на 0.3.",
+            "kk": "Тәуелсіз оқиғалар үшін 0.6-ны 0.3-ке көбейт.",
+            "en": "For independent events multiply 0.6 by 0.3."
+          },
+          {
+            "ru": "0,6·0,3=0,18.",
+            "kk": "0,6·0,3=0,18.",
+            "en": "0.6·0.3=0.18."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "0,6·0,3=0,18.",
+          "kk": "0,6·0,3=0,18.",
+          "en": "0.6·0.3=0.18."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Независимые P(A)=0.7, P(B)=0.2. Найди пересечение.",
+            "kk": "Тәуелсіз P(A)=0.7, P(B)=0.2. Қиылысуды тап.",
+            "en": "Independent P(A)=0.7, P(B)=0.2. Find intersection."
+          },
+          "answer": "0.14",
+          "solution": {
+            "ru": "0.7×0.2=0.14",
+            "kk": "0.7×0.2=0.14",
+            "en": "0.7×0.2=0.14"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-06",
@@ -7667,7 +8902,83 @@
         "ru": "Несовместные события имеют P(A)=0,4 и P(B)=0,2. Найдите P(A или B).",
         "kk": "Үйлесімсіз оқиғалар үшін P(A)=0,4 және P(B)=0,2. P(A немесе B) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Несовместные события не пересекаются; вероятности объединения складываются.",
+          "kk": "Үйлеспейтін оқиғалар қиылыспайды; бірігу ықтималдықтары қосылады.",
+          "en": "Mutually exclusive events do not overlap; union probabilities add."
+        },
+        "hint": {
+          "ru": "Несовместные события не пересекаются; вероятности объединения складываются.",
+          "kk": "Үйлеспейтін оқиғалар қиылыспайды; бірігу ықтималдықтары қосылады.",
+          "en": "Mutually exclusive events do not overlap; union probabilities add."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Несовместные события не пересекаются; вероятности объединения складываются.",
+            "kk": "Үйлеспейтін оқиғалар қиылыспайды; бірігу ықтималдықтары қосылады.",
+            "en": "Mutually exclusive events do not overlap; union probabilities add."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Несовместные события не пересекаются; вероятности объединения складываются.",
+            "kk": "Үйлеспейтін оқиғалар қиылыспайды; бірігу ықтималдықтары қосылады.",
+            "en": "Mutually exclusive events do not overlap; union probabilities add."
+          },
+          {
+            "ru": "Пересечение пусто, поэтому P(A∪B)=0,4+0,2=0,6.",
+            "kk": "Қиылысуы бос, сондықтан P(A∪B)=0,4+0,2=0,6.",
+            "en": "No overlap: P(A∪B)=0.4+0.2=0.6."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Пересечение пусто, поэтому P(A∪B)=0,4+0,2=0,6.",
+          "kk": "Қиылысуы бос, сондықтан P(A∪B)=0,4+0,2=0,6.",
+          "en": "No overlap: P(A∪B)=0.4+0.2=0.6."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Несовместные A и B: 0.25 и 0.35. Найди объединение.",
+            "kk": "Үйлеспейтін A және B: 0.25 және 0.35. Бірігуді тап.",
+            "en": "Mutually exclusive A and B: 0.25 and 0.35. Find union."
+          },
+          "answer": "0.6",
+          "solution": {
+            "ru": "0.25+0.35=0.6",
+            "kk": "0.25+0.35=0.6",
+            "en": "0.25+0.35=0.6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-07",
@@ -7690,7 +9001,83 @@
         "ru": "Если P(A)=0,72, найдите P(не A).",
         "kk": "P(A)=0,72 болса, P(A емес) табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Полное пространство имеет вероятность 1; вычти 0.72.",
+          "kk": "Толық кеңістік ықтималдығы 1; 0.72-ні азайт.",
+          "en": "Entire space has probability 1; subtract 0.72."
+        },
+        "hint": {
+          "ru": "Полное пространство имеет вероятность 1; вычти 0.72.",
+          "kk": "Толық кеңістік ықтималдығы 1; 0.72-ні азайт.",
+          "en": "Entire space has probability 1; subtract 0.72."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Полное пространство имеет вероятность 1; вычти 0.72.",
+            "kk": "Толық кеңістік ықтималдығы 1; 0.72-ні азайт.",
+            "en": "Entire space has probability 1; subtract 0.72."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Полное пространство имеет вероятность 1; вычти 0.72.",
+            "kk": "Толық кеңістік ықтималдығы 1; 0.72-ні азайт.",
+            "en": "Entire space has probability 1; subtract 0.72."
+          },
+          {
+            "ru": "1−0,72=0,28.",
+            "kk": "1−0,72=0,28.",
+            "en": "1−0.72=0.28."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "1−0,72=0,28.",
+          "kk": "1−0,72=0,28.",
+          "en": "1−0.72=0.28."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "P(A)=0.81. Найди дополнение.",
+            "kk": "P(A)=0.81. Толықтауышты тап.",
+            "en": "P(A)=0.81. Find complement."
+          },
+          "answer": "0.19",
+          "solution": {
+            "ru": "1−0.81=0.19",
+            "kk": "1−0.81=0.19",
+            "en": "1−0.81=0.19"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-08",
@@ -7713,7 +9100,83 @@
         "ru": "В мешке 3 красных и 2 синих шара. Без возвращения найдите вероятность двух красных подряд, десятичной дробью.",
         "kk": "Қапта 3 қызыл, 2 көк шар бар. Қайтарусыз қатарынан екі қызыл алу ықтималдығын ондық бөлшекпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После первого красного без возвращения остаётся 2 красных из 4; перемножь условные вероятности.",
+          "kk": "Бірінші қызыл қайтарусыз алынғанда 4-тен 2 қызыл қалады; шартты ықтималдықтарды көбейт.",
+          "en": "After one red without replacement 2 red of 4 remain; multiply conditional probabilities."
+        },
+        "hint": {
+          "ru": "После первого красного без возвращения остаётся 2 красных из 4; перемножь условные вероятности.",
+          "kk": "Бірінші қызыл қайтарусыз алынғанда 4-тен 2 қызыл қалады; шартты ықтималдықтарды көбейт.",
+          "en": "After one red without replacement 2 red of 4 remain; multiply conditional probabilities."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "После первого красного без возвращения остаётся 2 красных из 4; перемножь условные вероятности.",
+            "kk": "Бірінші қызыл қайтарусыз алынғанда 4-тен 2 қызыл қалады; шартты ықтималдықтарды көбейт.",
+            "en": "After one red without replacement 2 red of 4 remain; multiply conditional probabilities."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "После первого красного без возвращения остаётся 2 красных из 4; перемножь условные вероятности.",
+            "kk": "Бірінші қызыл қайтарусыз алынғанда 4-тен 2 қызыл қалады; шартты ықтималдықтарды көбейт.",
+            "en": "After one red without replacement 2 red of 4 remain; multiply conditional probabilities."
+          },
+          {
+            "ru": "Сначала 3/5; после красного остаются 2 красных из 4. 3/5·2/4=0,3.",
+            "kk": "Алдымен 3/5; қызылдан кейін төрт шардың екеуі қызыл. 3/5·2/4=0,3.",
+            "en": "First 3/5; after a red, 2/4 remain. Product 0.3."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Сначала 3/5; после красного остаются 2 красных из 4. 3/5·2/4=0,3.",
+          "kk": "Алдымен 3/5; қызылдан кейін төрт шардың екеуі қызыл. 3/5·2/4=0,3.",
+          "en": "First 3/5; after a red, 2/4 remain. Product 0.3."
+        },
+        "trap": {
+          "ru": "Не подменяй условную вероятность безусловной и не округляй без необходимости.",
+          "kk": "Шартты ықтималдықты шартсызбен алмастырма, қажетсіз дөңгелектеме.",
+          "en": "Do not substitute unconditional probability or round unnecessarily."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "4 красных и 2 синих. Без возвращения найди вероятность двух красных подряд.",
+            "kk": "4 қызыл, 2 көк. Қайтарусыз қатарынан екі қызыл ықтималдығын тап.",
+            "en": "4 red, 2 blue. Without replacement find probability of two consecutive reds."
+          },
+          "answer": "0.4",
+          "solution": {
+            "ru": "4/6×3/5=0.4",
+            "kk": "4/6×3/5=0.4",
+            "en": "4/6×3/5=0.4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-09",
@@ -7753,7 +9216,96 @@
           "kk": "Тәуелді"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Без возвращения первый выбор меняет состав оставшихся исходов.",
+          "kk": "Қайтарусыз бірінші таңдау қалған нәтижелер құрамын өзгертеді.",
+          "en": "Without replacement the first draw changes remaining composition."
+        },
+        "hint": {
+          "ru": "Без возвращения первый выбор меняет состав оставшихся исходов.",
+          "kk": "Қайтарусыз бірінші таңдау қалған нәтижелер құрамын өзгертеді.",
+          "en": "Without replacement the first draw changes remaining composition."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Без возвращения первый выбор меняет состав оставшихся исходов.",
+            "kk": "Қайтарусыз бірінші таңдау қалған нәтижелер құрамын өзгертеді.",
+            "en": "Without replacement the first draw changes remaining composition."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Без возвращения первый выбор меняет состав оставшихся исходов.",
+            "kk": "Қайтарусыз бірінші таңдау қалған нәтижелер құрамын өзгертеді.",
+            "en": "Without replacement the first draw changes remaining composition."
+          },
+          {
+            "ru": "Зависимыми: первый выбор меняет состав оставшихся объектов.",
+            "kk": "Тәуелді: бірінші таңдау қалған нысандар құрамын өзгертеді.",
+            "en": "Dependent: the first draw changes the remaining population."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Зависимыми: первый выбор меняет состав оставшихся объектов.",
+          "kk": "Тәуелді: бірінші таңдау қалған нысандар құрамын өзгертеді.",
+          "en": "Dependent: the first draw changes the remaining population."
+        },
+        "trap": {
+          "ru": "Независимость не гарантирована при изменении состава.",
+          "kk": "Құрам өзгергенде тәуелсіздік кепілденбейді.",
+          "en": "Independence is not guaranteed as composition changes."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "5 красных, 5 синих; один красный удалён. Найди вероятность следующего красного.",
+            "kk": "5 қызыл, 5 көк; бір қызыл алынды. Келесі қызыл ықтималдығын тап.",
+            "en": "5 red, 5 blue; one red removed. Find next-red probability."
+          },
+          "answer": "4/9",
+          "solution": {
+            "ru": "4/9",
+            "kk": "4/9",
+            "en": "4/9"
+          }
+        },
+        "option_rationales": {
+          "independent": {
+            "ru": "Независимость не гарантирована при изменении состава.",
+            "kk": "Құрам өзгергенде тәуелсіздік кепілденбейді.",
+            "en": "Independence is not guaranteed as composition changes."
+          },
+          "dependent": {
+            "ru": "Условная вероятность обычно меняется.",
+            "kk": "Шартты ықтималдық әдетте өзгереді.",
+            "en": "Conditional probability generally changes."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-10",
@@ -7793,7 +9345,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Сравни совместную вероятность с произведением 0.5×0.4.",
+          "kk": "Бірлескен ықтималдықты 0.5×0.4 көбейтіндісімен салыстыр.",
+          "en": "Compare joint probability with product 0.5×0.4."
+        },
+        "hint": {
+          "ru": "Сравни совместную вероятность с произведением 0.5×0.4.",
+          "kk": "Бірлескен ықтималдықты 0.5×0.4 көбейтіндісімен салыстыр.",
+          "en": "Compare joint probability with product 0.5×0.4."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи событие и условие, если оно есть.",
+            "kk": "Оқиғаны және бар болса шартты анықта.",
+            "en": "Identify the event and any condition."
+          },
+          {
+            "ru": "Сравни совместную вероятность с произведением 0.5×0.4.",
+            "kk": "Бірлескен ықтималдықты 0.5×0.4 көбейтіндісімен салыстыр.",
+            "en": "Compare joint probability with product 0.5×0.4."
+          },
+          {
+            "ru": "Запиши нужное отношение или правило до вычисления.",
+            "kk": "Есептеуден бұрын қажетті қатынас не ережені жаз.",
+            "en": "Write the relevant ratio or rule before calculating."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравни совместную вероятность с произведением 0.5×0.4.",
+            "kk": "Бірлескен ықтималдықты 0.5×0.4 көбейтіндісімен салыстыр.",
+            "en": "Compare joint probability with product 0.5×0.4."
+          },
+          {
+            "ru": "Да: 0,5·0,4=0,2 совпадает с вероятностью пересечения.",
+            "kk": "Иә: 0,5·0,4=0,2 қиылысу ықтималдығына тең.",
+            "en": "Yes: 0.5·0.4=0.2 equals the joint probability."
+          },
+          {
+            "ru": "Проверь: вероятность лежит от 0 до 1; если спрашивают часть дроби, укажи именно её.",
+            "kk": "Тексер: ықтималдық 0 мен 1 арасында; бөлшек бөлігі сұралса, соны енгіз.",
+            "en": "Check probability is between 0 and 1; if a fraction component is requested, return that component."
+          }
+        ],
+        "check": {
+          "ru": "Да: 0,5·0,4=0,2 совпадает с вероятностью пересечения.",
+          "kk": "Иә: 0,5·0,4=0,2 қиылысу ықтималдығына тең.",
+          "en": "Yes: 0.5·0.4=0.2 equals the joint probability."
+        },
+        "trap": {
+          "ru": "Отрицание противоречит равенству в исходной задаче.",
+          "kk": "Теріске шығару бастапқы теңдікке қайшы.",
+          "en": "No contradicts equality in the original question."
+        },
+        "alternative": {
+          "ru": "Проверь через таблицу исходов или дерево вероятностей.",
+          "kk": "Нәтижелер кестесі не ықтималдық ағашы арқылы тексер.",
+          "en": "Verify using an outcome table or probability tree."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "P(A)=0.4, P(B)=0.5, пересечение=0.1. Независимы? yes/no",
+            "kk": "P(A)=0.4, P(B)=0.5, қиылысу=0.1. Тәуелсіз бе? yes/no",
+            "en": "P(A)=0.4, P(B)=0.5, intersection=0.1. Independent? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "0.4×0.5=0.2≠0.1",
+            "kk": "0.4×0.5=0.2≠0.1",
+            "en": "0.4×0.5=0.2≠0.1"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "В исходной задаче произведение равно пересечению.",
+            "kk": "Бастапқы есепте көбейтінді қиылысуға тең.",
+            "en": "Product equals intersection in original question."
+          },
+          "no": {
+            "ru": "Отрицание противоречит равенству в исходной задаче.",
+            "kk": "Теріске шығару бастапқы теңдікке қайшы.",
+            "en": "No contradicts equality in the original question."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-01",
@@ -9791,7 +11432,106 @@
           "kk": "Қаланың барлық тұрғыны"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Популяция — все объекты, о которых хотят сделать вывод; выборка — измеренная часть.",
+          "kk": "Популяция — қорытынды жасалатын барлық нысан; іріктеме — өлшенген бөлігі.",
+          "en": "Population is the entire target group; sample is the observed subset."
+        },
+        "hint": {
+          "ru": "Популяция — все объекты, о которых хотят сделать вывод; выборка — измеренная часть.",
+          "kk": "Популяция — қорытынды жасалатын барлық нысан; іріктеме — өлшенген бөлігі.",
+          "en": "Population is the entire target group; sample is the observed subset."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Популяция — все объекты, о которых хотят сделать вывод; выборка — измеренная часть.",
+            "kk": "Популяция — қорытынды жасалатын барлық нысан; іріктеме — өлшенген бөлігі.",
+            "en": "Population is the entire target group; sample is the observed subset."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Популяция — все объекты, о которых хотят сделать вывод; выборка — измеренная часть.",
+            "kk": "Популяция — қорытынды жасалатын барлық нысан; іріктеме — өлшенген бөлігі.",
+            "en": "Population is the entire target group; sample is the observed subset."
+          },
+          {
+            "ru": "Все ученики школы — целевая совокупность; опрошенные составляют выборку.",
+            "kk": "Мектептің барлық оқушысы — мақсатты жиынтық; сауалнамаға қатысқандар іріктеме болады.",
+            "en": "All students at the school form the population; surveyed students form the sample."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Все ученики школы — целевая совокупность; опрошенные составляют выборку.",
+          "kk": "Мектептің барлық оқушысы — мақсатты жиынтық; сауалнамаға қатысқандар іріктеме болады.",
+          "en": "All students at the school form the population; surveyed students form the sample."
+        },
+        "trap": {
+          "ru": "Это выборка, а не вся популяция.",
+          "kk": "Бұл іріктеме, бүкіл популяция емес.",
+          "en": "This is sample, not population."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Из 600 учеников школы опросили 80. Сколько человек в целевой популяции школы?",
+            "kk": "600 мектеп оқушысының 80-іне сауалнама жүргізілді. Мектептің мақсатты популяциясында неше адам бар?",
+            "en": "80 of 600 school students were surveyed. What is the target population size?"
+          },
+          "answer": "600",
+          "solution": {
+            "ru": "population=600; sample=80",
+            "kk": "population=600; sample=80",
+            "en": "population=600; sample=80"
+          }
+        },
+        "option_rationales": {
+          "surveyed students": {
+            "ru": "Это выборка, а не вся популяция.",
+            "kk": "Бұл іріктеме, бүкіл популяция емес.",
+            "en": "This is sample, not population."
+          },
+          "all students at school": {
+            "ru": "Все ученики школы — целевая группа.",
+            "kk": "Мектептің барлық оқушысы — мақсатты топ.",
+            "en": "All school students form the target."
+          },
+          "tallest students": {
+            "ru": "Высокие ученики — только подгруппа.",
+            "kk": "Бойы ұзындар — тек ішкі топ.",
+            "en": "Tallest students are a subgroup."
+          },
+          "all city residents": {
+            "ru": "Город шире целевой школы.",
+            "kk": "Қала мақсатты мектептен кең.",
+            "en": "City exceeds school target."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-02",
@@ -9843,7 +11583,106 @@
           "kk": "Ең жоғары балл алғандар"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайный отбор из целевой популяции уменьшает риск систематического смещения отбора.",
+          "kk": "Мақсатты популяциядан кездейсоқ іріктеу жүйелі ығысу қаупін азайтады.",
+          "en": "Random sampling from the target population reduces selection bias risk."
+        },
+        "hint": {
+          "ru": "Случайный отбор из целевой популяции уменьшает риск систематического смещения отбора.",
+          "kk": "Мақсатты популяциядан кездейсоқ іріктеу жүйелі ығысу қаупін азайтады.",
+          "en": "Random sampling from the target population reduces selection bias risk."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Случайный отбор из целевой популяции уменьшает риск систематического смещения отбора.",
+            "kk": "Мақсатты популяциядан кездейсоқ іріктеу жүйелі ығысу қаупін азайтады.",
+            "en": "Random sampling from the target population reduces selection bias risk."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Случайный отбор из целевой популяции уменьшает риск систематического смещения отбора.",
+            "kk": "Мақсатты популяциядан кездейсоқ іріктеу жүйелі ығысу қаупін азайтады.",
+            "en": "Random sampling from the target population reduces selection bias risk."
+          },
+          {
+            "ru": "Случайный отбор из целевой совокупности уменьшает риск систематического отбора.",
+            "kk": "Мақсатты жиынтықтан кездейсоқ іріктеу жүйелі іріктеу қаупін азайтады.",
+            "en": "Random sampling from the target population reduces selection bias risk."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Случайный отбор из целевой совокупности уменьшает риск систематического отбора.",
+          "kk": "Мақсатты жиынтықтан кездейсоқ іріктеу жүйелі іріктеу қаупін азайтады.",
+          "en": "Random sampling from the target population reduces selection bias risk."
+        },
+        "trap": {
+          "ru": "Добровольцы могут отличаться от остальных.",
+          "kk": "Еріктілер басқалардан өзгеше болуы мүмкін.",
+          "en": "Volunteers may differ from others."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для опроса всей школы выбирают случайных учеников или только волонтёров? Введи random или volunteers.",
+            "kk": "Бүкіл мектеп сауалнамасына кездейсоқ оқушылар не тек еріктілер таңдала ма? Random не volunteers енгіз.",
+            "en": "To survey the school, choose random students or only volunteers? Enter random or volunteers."
+          },
+          "answer": "random",
+          "solution": {
+            "ru": "random selection from target frame",
+            "kk": "random selection from target frame",
+            "en": "random selection from target frame"
+          }
+        },
+        "option_rationales": {
+          "random sample from target population": {
+            "ru": "Случайный отбор поддерживает обобщение.",
+            "kk": "Кездейсоқ іріктеу жалпылауды қолдайды.",
+            "en": "Random sampling supports generalization."
+          },
+          "volunteers only": {
+            "ru": "Добровольцы могут отличаться от остальных.",
+            "kk": "Еріктілер басқалардан өзгеше болуы мүмкін.",
+            "en": "Volunteers may differ from others."
+          },
+          "largest club": {
+            "ru": "Один клуб не охватывает всю популяцию.",
+            "kk": "Бір клуб бүкіл популяцияны қамтымайды.",
+            "en": "One club does not cover population."
+          },
+          "top scorers": {
+            "ru": "Лучшие ученики — смещённая подгруппа.",
+            "kk": "Үздік оқушылар — ығысқан ішкі топ.",
+            "en": "Top scorers form a selected subgroup."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-03",
@@ -9866,7 +11705,83 @@
         "ru": "Оценка 62%, погрешность ±3 процентных пункта. Найдите нижнюю границу.",
         "kk": "Бағалау 62%, қателік шегі ±3 пайыздық тармақ. Төменгі шекараны табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Нижняя граница интервала = оценка − погрешность в процентных пунктах.",
+          "kk": "Интервалдың төменгі шегі = баға − пайыздық тармақтағы қателік шегі.",
+          "en": "Lower endpoint = estimate minus margin in percentage points."
+        },
+        "hint": {
+          "ru": "Нижняя граница интервала = оценка − погрешность в процентных пунктах.",
+          "kk": "Интервалдың төменгі шегі = баға − пайыздық тармақтағы қателік шегі.",
+          "en": "Lower endpoint = estimate minus margin in percentage points."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Нижняя граница интервала = оценка − погрешность в процентных пунктах.",
+            "kk": "Интервалдың төменгі шегі = баға − пайыздық тармақтағы қателік шегі.",
+            "en": "Lower endpoint = estimate minus margin in percentage points."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Нижняя граница интервала = оценка − погрешность в процентных пунктах.",
+            "kk": "Интервалдың төменгі шегі = баға − пайыздық тармақтағы қателік шегі.",
+            "en": "Lower endpoint = estimate minus margin in percentage points."
+          },
+          {
+            "ru": "62−3=59%.",
+            "kk": "62−3=59%.",
+            "en": "62−3=59%."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "62−3=59%.",
+          "kk": "62−3=59%.",
+          "en": "62−3=59%."
+        },
+        "trap": {
+          "ru": "Не путай процентные пункты с относительным процентным изменением.",
+          "kk": "Пайыздық тармақты салыстырмалы пайыздық өзгеріспен шатастырма.",
+          "en": "Do not confuse percentage points with relative percent change."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 68% ±4 пункта. Введи нижнюю границу без знака процента.",
+            "kk": "Баға 68% ±4 тармақ. Төменгі шекті пайыз белгісінсіз енгіз.",
+            "en": "Estimate 68% ±4 points. Enter lower endpoint without percent sign."
+          },
+          "answer": "64",
+          "solution": {
+            "ru": "68−4=64",
+            "kk": "68−4=64",
+            "en": "68−4=64"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-04",
@@ -9889,7 +11804,83 @@
         "ru": "Оценка 54%, погрешность ±4 процентных пункта. Найдите верхнюю границу.",
         "kk": "Бағалау 54%, қателік шегі ±4 пайыздық тармақ. Жоғарғы шекараны табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Верхняя граница интервала = оценка + погрешность.",
+          "kk": "Интервалдың жоғарғы шегі = баға + қателік шегі.",
+          "en": "Upper endpoint = estimate plus margin."
+        },
+        "hint": {
+          "ru": "Верхняя граница интервала = оценка + погрешность.",
+          "kk": "Интервалдың жоғарғы шегі = баға + қателік шегі.",
+          "en": "Upper endpoint = estimate plus margin."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Верхняя граница интервала = оценка + погрешность.",
+            "kk": "Интервалдың жоғарғы шегі = баға + қателік шегі.",
+            "en": "Upper endpoint = estimate plus margin."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Верхняя граница интервала = оценка + погрешность.",
+            "kk": "Интервалдың жоғарғы шегі = баға + қателік шегі.",
+            "en": "Upper endpoint = estimate plus margin."
+          },
+          {
+            "ru": "54+4=58%.",
+            "kk": "54+4=58%.",
+            "en": "54+4=58%."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "54+4=58%.",
+          "kk": "54+4=58%.",
+          "en": "54+4=58%."
+        },
+        "trap": {
+          "ru": "Не путай процентные пункты с относительным процентным изменением.",
+          "kk": "Пайыздық тармақты салыстырмалы пайыздық өзгеріспен шатастырма.",
+          "en": "Do not confuse percentage points with relative percent change."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 43% ±6 пунктов. Введи верхнюю границу.",
+            "kk": "Баға 43% ±6 тармақ. Жоғарғы шекті енгіз.",
+            "en": "Estimate 43% ±6 points. Enter upper endpoint."
+          },
+          "answer": "49",
+          "solution": {
+            "ru": "43+6=49",
+            "kk": "43+6=49",
+            "en": "43+6=49"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-05",
@@ -9941,7 +11932,106 @@
           "kk": "Себептілік"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При одинаковом дизайне и доверительном уровне стандартная ошибка обычно уменьшается с ростом n.",
+          "kk": "Бірдей дизайн мен сенім деңгейінде n өскенде стандартты қате әдетте азаяды.",
+          "en": "Holding design and confidence level fixed, standard error usually falls as n grows."
+        },
+        "hint": {
+          "ru": "При одинаковом дизайне и доверительном уровне стандартная ошибка обычно уменьшается с ростом n.",
+          "kk": "Бірдей дизайн мен сенім деңгейінде n өскенде стандартты қате әдетте азаяды.",
+          "en": "Holding design and confidence level fixed, standard error usually falls as n grows."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "При одинаковом дизайне и доверительном уровне стандартная ошибка обычно уменьшается с ростом n.",
+            "kk": "Бірдей дизайн мен сенім деңгейінде n өскенде стандартты қате әдетте азаяды.",
+            "en": "Holding design and confidence level fixed, standard error usually falls as n grows."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При одинаковом дизайне и доверительном уровне стандартная ошибка обычно уменьшается с ростом n.",
+            "kk": "Бірдей дизайн мен сенім деңгейінде n өскенде стандартты қате әдетте азаяды.",
+            "en": "Holding design and confidence level fixed, standard error usually falls as n grows."
+          },
+          {
+            "ru": "Случайная изменчивость уменьшается, поэтому при одинаковом дизайне и уровне доверия погрешность обычно меньше.",
+            "kk": "Кездейсоқ өзгергіштік азаяды, сондықтан тәсіл мен сенімділік деңгейі бірдей болса, қателік шегі әдетте кішірек.",
+            "en": "Sampling variability generally decreases; with the same design and confidence level the margin tends to shrink."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Случайная изменчивость уменьшается, поэтому при одинаковом дизайне и уровне доверия погрешность обычно меньше.",
+          "kk": "Кездейсоқ өзгергіштік азаяды, сондықтан тәсіл мен сенімділік деңгейі бірдей болса, қателік шегі әдетте кішірек.",
+          "en": "Sampling variability generally decreases; with the same design and confidence level the margin tends to shrink."
+        },
+        "trap": {
+          "ru": "При прочих равных погрешность обычно уменьшается.",
+          "kk": "Басқа шарттар тең болса, қателік әдетте азаяды.",
+          "en": "Margin generally falls."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Если n увеличилось в 4 раза, во сколько раз новая стандартная ошибка меньше старой? Введи отношение новой к старой.",
+            "kk": "n 4 есе артса, жаңа стандартты қатенің ескіге қатынасын енгіз.",
+            "en": "If n quadruples, enter the ratio of new to old standard error under the usual inverse-square-root approximation."
+          },
+          "answer": "0.5",
+          "solution": {
+            "ru": "1/sqrt(4)=0.5",
+            "kk": "1/sqrt(4)=0.5",
+            "en": "1/sqrt(4)=0.5"
+          }
+        },
+        "option_rationales": {
+          "larger margin": {
+            "ru": "При прочих равных погрешность обычно уменьшается.",
+            "kk": "Басқа шарттар тең болса, қателік әдетте азаяды.",
+            "en": "Margin generally falls."
+          },
+          "smaller margin": {
+            "ru": "Это ожидаемый результат при прочих равных.",
+            "kk": "Басқа шарттар тең болса, бұл күтілетін нәтиже.",
+            "en": "Expected holding other factors fixed."
+          },
+          "more bias automatically": {
+            "ru": "Размер сам по себе не создаёт смещение.",
+            "kk": "Көлем өздігінен ығысу тудырмайды.",
+            "en": "Size itself does not automatically cause bias."
+          },
+          "causation": {
+            "ru": "Размер не доказывает причинность.",
+            "kk": "Көлем себептілікті дәлелдемейді.",
+            "en": "Size does not establish causation."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-06",
@@ -9981,7 +12071,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Большая выборка уменьшает случайную вариативность, но не устраняет систематическое смещение.",
+          "kk": "Үлкен іріктеме кездейсоқ өзгергіштікті азайтады, бірақ жүйелі ығысуды жоймайды.",
+          "en": "Large samples reduce random variability but do not eliminate systematic bias."
+        },
+        "hint": {
+          "ru": "Большая выборка уменьшает случайную вариативность, но не устраняет систематическое смещение.",
+          "kk": "Үлкен іріктеме кездейсоқ өзгергіштікті азайтады, бірақ жүйелі ығысуды жоймайды.",
+          "en": "Large samples reduce random variability but do not eliminate systematic bias."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Большая выборка уменьшает случайную вариативность, но не устраняет систематическое смещение.",
+            "kk": "Үлкен іріктеме кездейсоқ өзгергіштікті азайтады, бірақ жүйелі ығысуды жоймайды.",
+            "en": "Large samples reduce random variability but do not eliminate systematic bias."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Большая выборка уменьшает случайную вариативность, но не устраняет систематическое смещение.",
+            "kk": "Үлкен іріктеме кездейсоқ өзгергіштікті азайтады, бірақ жүйелі ығысуды жоймайды.",
+            "en": "Large samples reduce random variability but do not eliminate systematic bias."
+          },
+          {
+            "ru": "Нет. Большое количество наблюдений не исправляет систематический перекос отбора.",
+            "kk": "Жоқ. Бақылаулар санының көптігі іріктеудегі жүйелі ығысуды түзетпейді.",
+            "en": "No. More observations do not automatically correct selection bias."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Нет. Большое количество наблюдений не исправляет систематический перекос отбора.",
+          "kk": "Жоқ. Бақылаулар санының көптігі іріктеудегі жүйелі ығысуды түзетпейді.",
+          "en": "No. More observations do not automatically correct selection bias."
+        },
+        "trap": {
+          "ru": "Размер не исправляет смещённый отбор.",
+          "kk": "Көлем ығысқан іріктеуді түземейді.",
+          "en": "Size does not fix biased recruitment."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "10000 добровольцев из одного клуба. Гарантирует ли размер представительность школы? yes/no",
+            "kk": "Бір клубтан 10000 ерікті. Көлем мектептің өкілділігін кепілдей ме? yes/no",
+            "en": "10000 volunteers from one club. Does size guarantee school representativeness? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "selection mechanism still matters",
+            "kk": "selection mechanism still matters",
+            "en": "selection mechanism still matters"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Размер не исправляет смещённый отбор.",
+            "kk": "Көлем ығысқан іріктеуді түземейді.",
+            "en": "Size does not fix biased recruitment."
+          },
+          "no": {
+            "ru": "Верно: дизайн важен независимо от размера.",
+            "kk": "Дұрыс: дизайн көлемге қарамастан маңызды.",
+            "en": "Correct: design matters regardless of size."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-07",
@@ -10033,7 +12212,106 @@
           "kk": "График салу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайный отбор помогает обобщать результаты; случайное назначение воздействия поддерживает причинный вывод.",
+          "kk": "Кездейсоқ іріктеу жалпылауға, әсерді кездейсоқ тағайындау себептік қорытындыға көмектеседі.",
+          "en": "Random sampling helps generalize; random assignment supports causal inference."
+        },
+        "hint": {
+          "ru": "Случайный отбор помогает обобщать результаты; случайное назначение воздействия поддерживает причинный вывод.",
+          "kk": "Кездейсоқ іріктеу жалпылауға, әсерді кездейсоқ тағайындау себептік қорытындыға көмектеседі.",
+          "en": "Random sampling helps generalize; random assignment supports causal inference."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Случайный отбор помогает обобщать результаты; случайное назначение воздействия поддерживает причинный вывод.",
+            "kk": "Кездейсоқ іріктеу жалпылауға, әсерді кездейсоқ тағайындау себептік қорытындыға көмектеседі.",
+            "en": "Random sampling helps generalize; random assignment supports causal inference."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Случайный отбор помогает обобщать результаты; случайное назначение воздействия поддерживает причинный вывод.",
+            "kk": "Кездейсоқ іріктеу жалпылауға, әсерді кездейсоқ тағайындау себептік қорытындыға көмектеседі.",
+            "en": "Random sampling helps generalize; random assignment supports causal inference."
+          },
+          {
+            "ru": "Обобщению на целевую совокупность. Причинность требует другого обоснования.",
+            "kk": "Мақсатты жиынтыққа жалпылауға. Себептілік басқа негіздемені талап етеді.",
+            "en": "Generalization to the target population, not causal identification by itself."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Обобщению на целевую совокупность. Причинность требует другого обоснования.",
+          "kk": "Мақсатты жиынтыққа жалпылауға. Себептілік басқа негіздемені талап етеді.",
+          "en": "Generalization to the target population, not causal identification by itself."
+        },
+        "trap": {
+          "ru": "Отбор не назначает воздействие.",
+          "kk": "Іріктеу әсер тағайындамайды.",
+          "en": "Sampling does not assign treatment."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайно выбрали жителей города без вмешательства. Что поддерживается: generalization или causation?",
+            "kk": "Қала тұрғындары араласусыз кездейсоқ таңдалды. Generalization не causation?",
+            "en": "Randomly sampled city residents without intervention. Which is supported: generalization or causation?"
+          },
+          "answer": "generalization",
+          "solution": {
+            "ru": "sampling supports population inference",
+            "kk": "sampling supports population inference",
+            "en": "sampling supports population inference"
+          }
+        },
+        "option_rationales": {
+          "causation": {
+            "ru": "Отбор не назначает воздействие.",
+            "kk": "Іріктеу әсер тағайындамайды.",
+            "en": "Sampling does not assign treatment."
+          },
+          "generalization": {
+            "ru": "Обобщение — основная роль случайного отбора.",
+            "kk": "Жалпылау — кездейсоқ іріктеудің негізгі рөлі.",
+            "en": "Generalization is sampling's role."
+          },
+          "factoring": {
+            "ru": "Факторизация не относится к отбору.",
+            "kk": "Көбейткіштерге жіктеу іріктеуге қатысты емес.",
+            "en": "Factoring is unrelated."
+          },
+          "graphing": {
+            "ru": "Графики не определяют рамку выборки.",
+            "kk": "Графиктер іріктеме шеңберін анықтамайды.",
+            "en": "Graphs do not define sampling frame."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-08",
@@ -10085,7 +12363,106 @@
           "kk": "Іріктеме көлемі"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Margin of error описывает неопределённость оценки из-за выборки при заданных предпосылках.",
+          "kk": "Margin of error берілген алғышарттарда іріктеуден болатын баға белгісіздігін сипаттайды.",
+          "en": "Margin of error describes sampling uncertainty under stated assumptions."
+        },
+        "hint": {
+          "ru": "Margin of error описывает неопределённость оценки из-за выборки при заданных предпосылках.",
+          "kk": "Margin of error берілген алғышарттарда іріктеуден болатын баға белгісіздігін сипаттайды.",
+          "en": "Margin of error describes sampling uncertainty under stated assumptions."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Margin of error описывает неопределённость оценки из-за выборки при заданных предпосылках.",
+            "kk": "Margin of error берілген алғышарттарда іріктеуден болатын баға белгісіздігін сипаттайды.",
+            "en": "Margin of error describes sampling uncertainty under stated assumptions."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Margin of error описывает неопределённость оценки из-за выборки при заданных предпосылках.",
+            "kk": "Margin of error берілген алғышарттарда іріктеуден болатын баға белгісіздігін сипаттайды.",
+            "en": "Margin of error describes sampling uncertainty under stated assumptions."
+          },
+          {
+            "ru": "Как меру выборочной неопределённости оценки при заданных предпосылках, а не точное отклонение от истинного значения.",
+            "kk": "Берілген алғышарттардағы бағалаудың іріктемелік белгісіздік өлшемі, нақты мәннен дәл ауытқу емес.",
+            "en": "A measure of sampling uncertainty under stated assumptions, not the exact population error."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Как меру выборочной неопределённости оценки при заданных предпосылках, а не точное отклонение от истинного значения.",
+          "kk": "Берілген алғышарттардағы бағалаудың іріктемелік белгісіздік өлшемі, нақты мәннен дәл ауытқу емес.",
+          "en": "A measure of sampling uncertainty under stated assumptions, not the exact population error."
+        },
+        "trap": {
+          "ru": "Не подсчитывает нечестные ответы.",
+          "kk": "Адал емес жауаптарды санамайды.",
+          "en": "Does not count dishonest responses."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 40% ±3 пункта. Найди ширину интервала в пунктах.",
+            "kk": "Баға 40% ±3 тармақ. Интервал енін тармақпен тап.",
+            "en": "Estimate 40% ±3 points. Find interval width in points."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "43−37=6",
+            "kk": "43−37=6",
+            "en": "43−37=6"
+          }
+        },
+        "option_rationales": {
+          "number of dishonest respondents": {
+            "ru": "Не подсчитывает нечестные ответы.",
+            "kk": "Адал емес жауаптарды санамайды.",
+            "en": "Does not count dishonest responses."
+          },
+          "uncertainty around estimate": {
+            "ru": "Это диапазон неопределённости вокруг оценки.",
+            "kk": "Бұл баға маңындағы белгісіздік ауқымы.",
+            "en": "It describes uncertainty around estimate."
+          },
+          "exact population error": {
+            "ru": "Фактическая ошибка неизвестна.",
+            "kk": "Нақты қате белгісіз.",
+            "en": "Actual error is unknown."
+          },
+          "sample size": {
+            "ru": "Размер выборки — отдельная величина.",
+            "kk": "Іріктеме көлемі бөлек шама.",
+            "en": "Sample size is separate."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-09",
@@ -10137,7 +12514,106 @@
           "kk": "Ешқайсысы"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При прочих равных большая случайная выборка даёт меньшую стандартную ошибку.",
+          "kk": "Басқа шарттар тең болса, үлкен кездейсоқ іріктеме стандартты қатені азайтады.",
+          "en": "All else equal, larger random samples have lower standard error."
+        },
+        "hint": {
+          "ru": "При прочих равных большая случайная выборка даёт меньшую стандартную ошибку.",
+          "kk": "Басқа шарттар тең болса, үлкен кездейсоқ іріктеме стандартты қатені азайтады.",
+          "en": "All else equal, larger random samples have lower standard error."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "При прочих равных большая случайная выборка даёт меньшую стандартную ошибку.",
+            "kk": "Басқа шарттар тең болса, үлкен кездейсоқ іріктеме стандартты қатені азайтады.",
+            "en": "All else equal, larger random samples have lower standard error."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При прочих равных большая случайная выборка даёт меньшую стандартную ошибку.",
+            "kk": "Басқа шарттар тең болса, үлкен кездейсоқ іріктеме стандартты қатені азайтады.",
+            "en": "All else equal, larger random samples have lower standard error."
+          },
+          {
+            "ru": "При прочих равных B: больший объём обычно снижает стандартную ошибку.",
+            "kk": "Басқа шарттар бірдей болса, B: үлкен көлем стандартты қатені әдетте азайтады.",
+            "en": "All else equal, B: larger samples generally reduce standard error."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "При прочих равных B: больший объём обычно снижает стандартную ошибку.",
+          "kk": "Басқа шарттар бірдей болса, B: үлкен көлем стандартты қатені әдетте азайтады.",
+          "en": "All else equal, B: larger samples generally reduce standard error."
+        },
+        "trap": {
+          "ru": "Меньшая выборка обычно менее точна.",
+          "kk": "Кіші іріктеме әдетте дәлірек емес.",
+          "en": "Smaller sample usually less precise."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Одинаковый дизайн: n=150 или n=600. Введи размер обычно более точной выборки.",
+            "kk": "Бірдей дизайн: n=150 не n=600. Әдетте дәлірек іріктеме көлемін енгіз.",
+            "en": "Same design: n=150 or n=600. Enter size usually more precise."
+          },
+          "answer": "600",
+          "solution": {
+            "ru": "600>150",
+            "kk": "600>150",
+            "en": "600>150"
+          }
+        },
+        "option_rationales": {
+          "A": {
+            "ru": "Меньшая выборка обычно менее точна.",
+            "kk": "Кіші іріктеме әдетте дәлірек емес.",
+            "en": "Smaller sample usually less precise."
+          },
+          "B": {
+            "ru": "Большая выборка обычно точнее при прочих равных.",
+            "kk": "Басқа шарттар тең болса, үлкен іріктеме дәлірек.",
+            "en": "Larger sample usually more precise."
+          },
+          "equal": {
+            "ru": "Равенство не следует из одинакового метода.",
+            "kk": "Бірдей әдіс теңдікті білдірмейді.",
+            "en": "Same method does not imply equal precision."
+          },
+          "neither": {
+            "ru": "Можно сравнить при прочих равных.",
+            "kk": "Басқа шарттар тең болса салыстыруға болады.",
+            "en": "Comparison is possible all else equal."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-10",
@@ -10189,7 +12665,106 @@
           "kk": "56"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Согласующееся значение находится между оценкой минус и плюс погрешность включительно.",
+          "kk": "Сәйкес мән баға минус және плюс қателік шегі арасында, шеттерімен қоса жатады.",
+          "en": "A consistent value lies between estimate minus and plus margin inclusive."
+        },
+        "hint": {
+          "ru": "Согласующееся значение находится между оценкой минус и плюс погрешность включительно.",
+          "kk": "Сәйкес мән баға минус және плюс қателік шегі арасында, шеттерімен қоса жатады.",
+          "en": "A consistent value lies between estimate minus and plus margin inclusive."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Согласующееся значение находится между оценкой минус и плюс погрешность включительно.",
+            "kk": "Сәйкес мән баға минус және плюс қателік шегі арасында, шеттерімен қоса жатады.",
+            "en": "A consistent value lies between estimate minus and plus margin inclusive."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Согласующееся значение находится между оценкой минус и плюс погрешность включительно.",
+            "kk": "Сәйкес мән баға минус және плюс қателік шегі арасында, шеттерімен қоса жатады.",
+            "en": "A consistent value lies between estimate minus and plus margin inclusive."
+          },
+          {
+            "ru": "Интервал [43%,53%]. Из вариантов подходит 51%.",
+            "kk": "Аралық [43%,53%]. Нұсқалардың ішінде 51% сәйкес.",
+            "en": "Interval [43%,53%]; 51% is inside."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Интервал [43%,53%]. Из вариантов подходит 51%.",
+          "kk": "Аралық [43%,53%]. Нұсқалардың ішінде 51% сәйкес.",
+          "en": "Interval [43%,53%]; 51% is inside."
+        },
+        "trap": {
+          "ru": "39 ниже 43.",
+          "kk": "39 саны 43-тен кіші.",
+          "en": "39 below 43."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 60% ±4 пункта. Согласуется ли 63%? yes/no",
+            "kk": "Баға 60% ±4 тармақ. 63% сәйкес пе? yes/no",
+            "en": "Estimate 60% ±4 points. Is 63% consistent? yes/no"
+          },
+          "answer": "yes",
+          "solution": {
+            "ru": "56≤63≤64",
+            "kk": "56≤63≤64",
+            "en": "56≤63≤64"
+          }
+        },
+        "option_rationales": {
+          "39": {
+            "ru": "39 ниже 43.",
+            "kk": "39 саны 43-тен кіші.",
+            "en": "39 below 43."
+          },
+          "42": {
+            "ru": "42 ниже 43.",
+            "kk": "42 саны 43-тен кіші.",
+            "en": "42 below 43."
+          },
+          "51": {
+            "ru": "51 входит в [43,53].",
+            "kk": "51 [43,53] аралығында.",
+            "en": "51 is in [43,53]."
+          },
+          "56": {
+            "ru": "56 выше 53.",
+            "kk": "56 саны 53-тен үлкен.",
+            "en": "56 above 53."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-01",
@@ -10241,7 +12816,106 @@
           "kk": "Арифметика"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Смещение отбора возникает, когда доступ к участию систематически связан с исследуемой характеристикой.",
+          "kk": "Іріктеу ығысуы қатысу мүмкіндігі зерттелетін қасиетпен жүйелі байланысты болғанда туады.",
+          "en": "Selection bias arises when access to participation systematically relates to the studied characteristic."
+        },
+        "hint": {
+          "ru": "Смещение отбора возникает, когда доступ к участию систематически связан с исследуемой характеристикой.",
+          "kk": "Іріктеу ығысуы қатысу мүмкіндігі зерттелетін қасиетпен жүйелі байланысты болғанда туады.",
+          "en": "Selection bias arises when access to participation systematically relates to the studied characteristic."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Смещение отбора возникает, когда доступ к участию систематически связан с исследуемой характеристикой.",
+            "kk": "Іріктеу ығысуы қатысу мүмкіндігі зерттелетін қасиетпен жүйелі байланысты болғанда туады.",
+            "en": "Selection bias arises when access to participation systematically relates to the studied characteristic."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Смещение отбора возникает, когда доступ к участию систематически связан с исследуемой характеристикой.",
+            "kk": "Іріктеу ығысуы қатысу мүмкіндігі зерттелетін қасиетпен жүйелі байланысты болғанда туады.",
+            "en": "Selection bias arises when access to participation systematically relates to the studied characteristic."
+          },
+          {
+            "ru": "Смещения отбора: посетители спортзала могут систематически отличаться от остальных.",
+            "kk": "Іріктеу ығысуы: спортзалға келушілер басқалардан жүйелі түрде ерекшеленуі мүмкін.",
+            "en": "Selection bias: gym users may differ systematically from other students."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Смещения отбора: посетители спортзала могут систематически отличаться от остальных.",
+          "kk": "Іріктеу ығысуы: спортзалға келушілер басқалардан жүйелі түрде ерекшеленуі мүмкін.",
+          "en": "Selection bias: gym users may differ systematically from other students."
+        },
+        "trap": {
+          "ru": "Никто не назначает воздействие.",
+          "kk": "Ешкім әсер тағайындамайды.",
+          "en": "No treatment assigned."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Опрос о спорте только в фитнес-клубе. Назови риск: selection bias или random assignment.",
+            "kk": "Спорт туралы сауалнама тек фитнес клубта. Қауіпті ата: selection bias не random assignment.",
+            "en": "Survey about exercise only in a gym. Name risk: selection bias or random assignment."
+          },
+          "answer": "selection bias",
+          "solution": {
+            "ru": "gym users differ from broader target",
+            "kk": "gym users differ from broader target",
+            "en": "gym users differ from broader target"
+          }
+        },
+        "option_rationales": {
+          "selection bias": {
+            "ru": "Посетители спортзала могут отличаться от других учеников.",
+            "kk": "Спортзалға келушілер басқа оқушылардан өзгеше болуы мүмкін.",
+            "en": "Gym users may differ from other students."
+          },
+          "random assignment": {
+            "ru": "Никто не назначает воздействие.",
+            "kk": "Ешкім әсер тағайындамайды.",
+            "en": "No treatment assigned."
+          },
+          "causation": {
+            "ru": "Опрос не устанавливает причину.",
+            "kk": "Сауалнама себепті анықтамайды.",
+            "en": "Survey does not establish causation."
+          },
+          "arithmetic": {
+            "ru": "Проблема в отборе, не вычислениях.",
+            "kk": "Мәселе есептеуде емес, іріктеуде.",
+            "en": "Problem is recruitment, not arithmetic."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-02",
@@ -10293,7 +12967,106 @@
           "kk": "Ештеңе айтуға болмайды"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При одинаковом дизайне стандартная ошибка примерно пропорциональна 1/√n.",
+          "kk": "Бірдей дизайнда стандартты қате шамамен 1/√n-ге пропорционал.",
+          "en": "Under comparable design standard error scales approximately as 1/sqrt(n)."
+        },
+        "hint": {
+          "ru": "При одинаковом дизайне стандартная ошибка примерно пропорциональна 1/√n.",
+          "kk": "Бірдей дизайнда стандартты қате шамамен 1/√n-ге пропорционал.",
+          "en": "Under comparable design standard error scales approximately as 1/sqrt(n)."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "При одинаковом дизайне стандартная ошибка примерно пропорциональна 1/√n.",
+            "kk": "Бірдей дизайнда стандартты қате шамамен 1/√n-ге пропорционал.",
+            "en": "Under comparable design standard error scales approximately as 1/sqrt(n)."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При одинаковом дизайне стандартная ошибка примерно пропорциональна 1/√n.",
+            "kk": "Бірдей дизайнда стандартты қате шамамен 1/√n-ге пропорционал.",
+            "en": "Under comparable design standard error scales approximately as 1/sqrt(n)."
+          },
+          {
+            "ru": "При прочих равных n=800 даёт меньшую выборочную неопределённость.",
+            "kk": "Басқа шарттар бірдей болса, n=800 іріктемелік белгісіздікті азайтады.",
+            "en": "All else equal, n=800 has lower sampling uncertainty."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "При прочих равных n=800 даёт меньшую выборочную неопределённость.",
+          "kk": "Басқа шарттар бірдей болса, n=800 іріктемелік белгісіздікті азайтады.",
+          "en": "All else equal, n=800 has lower sampling uncertainty."
+        },
+        "trap": {
+          "ru": "200 меньше 800, поэтому обычно ошибка выше.",
+          "kk": "200 саны 800-ден кіші, сондықтан қате әдетте жоғары.",
+          "en": "200 is smaller, usually higher error."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Размер вырос с 100 до 400. Найди отношение новой стандартной ошибки к старой.",
+            "kk": "Көлем 100-ден 400-ге өсті. Жаңа стандартты қатенің ескіге қатынасын тап.",
+            "en": "Sample size grows from 100 to 400. Find new/old standard error ratio under usual approximation."
+          },
+          "answer": "0.5",
+          "solution": {
+            "ru": "sqrt(100/400)=0.5",
+            "kk": "sqrt(100/400)=0.5",
+            "en": "sqrt(100/400)=0.5"
+          }
+        },
+        "option_rationales": {
+          "200": {
+            "ru": "200 меньше 800, поэтому обычно ошибка выше.",
+            "kk": "200 саны 800-ден кіші, сондықтан қате әдетте жоғары.",
+            "en": "200 is smaller, usually higher error."
+          },
+          "800": {
+            "ru": "800 обычно даёт меньшую ошибку.",
+            "kk": "800 әдетте аз қате береді.",
+            "en": "800 usually lower error."
+          },
+          "equal": {
+            "ru": "Равенство не ожидается при прочих равных.",
+            "kk": "Басқа шарттар тең болса, теңдік күтілмейді.",
+            "en": "Equality not expected all else equal."
+          },
+          "cannot say anything": {
+            "ru": "Условие допускает общее сравнение.",
+            "kk": "Шарт жалпы салыстыруға мүмкіндік береді.",
+            "en": "Stem allows general comparison."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-03",
@@ -10316,7 +13089,83 @@
         "ru": "Оценка 55% ±4 процентных пункта. Найдите ширину интервала в процентных пунктах.",
         "kk": "Бағалау 55% ±4 пайыздық тармақ. Аралық енін пайыздық тармақпен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Ширина симметричного интервала равна удвоенной погрешности.",
+          "kk": "Симметриялы интервал ені қателік шегінің екі есесіне тең.",
+          "en": "Symmetric interval width is twice the margin."
+        },
+        "hint": {
+          "ru": "Ширина симметричного интервала равна удвоенной погрешности.",
+          "kk": "Симметриялы интервал ені қателік шегінің екі есесіне тең.",
+          "en": "Symmetric interval width is twice the margin."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Ширина симметричного интервала равна удвоенной погрешности.",
+            "kk": "Симметриялы интервал ені қателік шегінің екі есесіне тең.",
+            "en": "Symmetric interval width is twice the margin."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Ширина симметричного интервала равна удвоенной погрешности.",
+            "kk": "Симметриялы интервал ені қателік шегінің екі есесіне тең.",
+            "en": "Symmetric interval width is twice the margin."
+          },
+          {
+            "ru": "Границы 51% и 59%; ширина 59−51=8 пунктов.",
+            "kk": "Шекаралар 51% және 59%; ені 59−51=8 тармақ.",
+            "en": "Endpoints 51% and 59%; width 8 percentage points."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Границы 51% и 59%; ширина 59−51=8 пунктов.",
+          "kk": "Шекаралар 51% және 59%; ені 59−51=8 тармақ.",
+          "en": "Endpoints 51% and 59%; width 8 percentage points."
+        },
+        "trap": {
+          "ru": "Не путай процентные пункты с относительным процентным изменением.",
+          "kk": "Пайыздық тармақты салыстырмалы пайыздық өзгеріспен шатастырма.",
+          "en": "Do not confuse percentage points with relative percent change."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 70% ±6 пунктов. Найди ширину в процентных пунктах.",
+            "kk": "Баға 70% ±6 тармақ. Енін пайыздық тармақпен тап.",
+            "en": "Estimate 70% ±6 points. Find width in percentage points."
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "76−64=12",
+            "kk": "76−64=12",
+            "en": "76−64=12"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-04",
@@ -10356,7 +13205,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Удвоение n обычно уменьшает стандартную ошибку примерно в √2 раза, а не в два.",
+          "kk": "n екі еселенсе, стандартты қате әдетте екі емес, шамамен √2 есе азаяды.",
+          "en": "Doubling n usually reduces standard error by factor sqrt(2), not two."
+        },
+        "hint": {
+          "ru": "Удвоение n обычно уменьшает стандартную ошибку примерно в √2 раза, а не в два.",
+          "kk": "n екі еселенсе, стандартты қате әдетте екі емес, шамамен √2 есе азаяды.",
+          "en": "Doubling n usually reduces standard error by factor sqrt(2), not two."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Удвоение n обычно уменьшает стандартную ошибку примерно в √2 раза, а не в два.",
+            "kk": "n екі еселенсе, стандартты қате әдетте екі емес, шамамен √2 есе азаяды.",
+            "en": "Doubling n usually reduces standard error by factor sqrt(2), not two."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Удвоение n обычно уменьшает стандартную ошибку примерно в √2 раза, а не в два.",
+            "kk": "n екі еселенсе, стандартты қате әдетте екі емес, шамамен √2 есе азаяды.",
+            "en": "Doubling n usually reduces standard error by factor sqrt(2), not two."
+          },
+          {
+            "ru": "Нет. Для простой случайной выборки при обычных предпосылках зависимость примерно 1/√n, а не 1/n.",
+            "kk": "Жоқ. Қалыпты алғышарттарда қарапайым кездейсоқ іріктеме үшін тәуелділік шамамен 1/n емес, 1/√n.",
+            "en": "No. Under common simple random sampling assumptions the margin scales roughly as 1/√n, not 1/n."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Нет. Для простой случайной выборки при обычных предпосылках зависимость примерно 1/√n, а не 1/n.",
+          "kk": "Жоқ. Қалыпты алғышарттарда қарапайым кездейсоқ іріктеме үшін тәуелділік шамамен 1/n емес, 1/√n.",
+          "en": "No. Under common simple random sampling assumptions the margin scales roughly as 1/√n, not 1/n."
+        },
+        "trap": {
+          "ru": "Это неверно: зависимость обычно корневая.",
+          "kk": "Бұл қате: тәуелділік әдетте түбірлік.",
+          "en": "False: dependence is usually inverse square root."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Во сколько раз увеличить n, чтобы стандартная ошибка примерно уменьшилась вдвое?",
+            "kk": "Стандартты қате шамамен екі есе азаю үшін n-ді неше есе арттыру керек?",
+            "en": "By what factor increase n to approximately halve standard error?"
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "1/sqrt(4)=1/2",
+            "kk": "1/sqrt(4)=1/2",
+            "en": "1/sqrt(4)=1/2"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Это неверно: зависимость обычно корневая.",
+            "kk": "Бұл қате: тәуелділік әдетте түбірлік.",
+            "en": "False: dependence is usually inverse square root."
+          },
+          "no": {
+            "ru": "Верно: точное деление пополам не гарантируется.",
+            "kk": "Дұрыс: дәл екіге бөлу кепілденбейді.",
+            "en": "Correct: exact halving not guaranteed."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-05",
@@ -10408,7 +13346,106 @@
           "kk": "Қалдық"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Смещение неответов возможно, когда ответившие систематически отличаются от отказавшихся.",
+          "kk": "Жауап бермеу ығысуы жауап бергендер бас тартқандардан жүйелі өзгеше болса мүмкін.",
+          "en": "Nonresponse bias arises when responders systematically differ from nonresponders."
+        },
+        "hint": {
+          "ru": "Смещение неответов возможно, когда ответившие систематически отличаются от отказавшихся.",
+          "kk": "Жауап бермеу ығысуы жауап бергендер бас тартқандардан жүйелі өзгеше болса мүмкін.",
+          "en": "Nonresponse bias arises when responders systematically differ from nonresponders."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Смещение неответов возможно, когда ответившие систематически отличаются от отказавшихся.",
+            "kk": "Жауап бермеу ығысуы жауап бергендер бас тартқандардан жүйелі өзгеше болса мүмкін.",
+            "en": "Nonresponse bias arises when responders systematically differ from nonresponders."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Смещение неответов возможно, когда ответившие систематически отличаются от отказавшихся.",
+            "kk": "Жауап бермеу ығысуы жауап бергендер бас тартқандардан жүйелі өзгеше болса мүмкін.",
+            "en": "Nonresponse bias arises when responders systematically differ from nonresponders."
+          },
+          {
+            "ru": "Смещение из-за отсутствия ответов: ответившие могут отличаться от отказавшихся.",
+            "kk": "Жауап бермеу ығысуы: жауап бергендер бас тартқандардан ерекшеленуі мүмкін.",
+            "en": "Nonresponse bias: respondents may differ systematically from nonrespondents."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Смещение из-за отсутствия ответов: ответившие могут отличаться от отказавшихся.",
+          "kk": "Жауап бермеу ығысуы: жауап бергендер бас тартқандардан ерекшеленуі мүмкін.",
+          "en": "Nonresponse bias: respondents may differ systematically from nonrespondents."
+        },
+        "trap": {
+          "ru": "Распределение воздействий не описано.",
+          "kk": "Әсерлерді бөлу сипатталмаған.",
+          "en": "No assignment described."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Выбрали 200 человек; 140 ответили. Найди долю ответивших.",
+            "kk": "200 адам таңдалды; 140 жауап берді. Жауап берген үлесін тап.",
+            "en": "200 selected; 140 respond. Find response proportion."
+          },
+          "answer": "0.7",
+          "solution": {
+            "ru": "140/200=0.7",
+            "kk": "140/200=0.7",
+            "en": "140/200=0.7"
+          }
+        },
+        "option_rationales": {
+          "nonresponse bias": {
+            "ru": "Отказы могут изменить состав ответивших.",
+            "kk": "Бас тартулар жауап берушілер құрамын өзгертуі мүмкін.",
+            "en": "Refusals may change responder composition."
+          },
+          "random assignment": {
+            "ru": "Распределение воздействий не описано.",
+            "kk": "Әсерлерді бөлу сипатталмаған.",
+            "en": "No assignment described."
+          },
+          "factor theorem": {
+            "ru": "Теорема о множителях не связана с опросом.",
+            "kk": "Көбейткіш теоремасы сауалнамаға қатысы жоқ.",
+            "en": "Factor theorem is unrelated."
+          },
+          "residual": {
+            "ru": "Остаток модели не является риском отказов.",
+            "kk": "Модель қалдығы бас тарту қаупі емес.",
+            "en": "Residual is not a nonresponse issue."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-06",
@@ -10448,7 +13485,96 @@
           "kk": "Жоқ, іріктеу шеңбері шектеулі"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Рамка выборки определяет, кто вообще может быть отобран; исключённые классы нельзя автоматически представить.",
+          "kk": "Іріктеу шеңбері кім таңдала алатынын анықтайды; шығарылған сыныптарды автоматты білдіре алмайды.",
+          "en": "Sampling frame determines eligibility; excluded grades are not automatically represented."
+        },
+        "hint": {
+          "ru": "Рамка выборки определяет, кто вообще может быть отобран; исключённые классы нельзя автоматически представить.",
+          "kk": "Іріктеу шеңбері кім таңдала алатынын анықтайды; шығарылған сыныптарды автоматты білдіре алмайды.",
+          "en": "Sampling frame determines eligibility; excluded grades are not automatically represented."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Рамка выборки определяет, кто вообще может быть отобран; исключённые классы нельзя автоматически представить.",
+            "kk": "Іріктеу шеңбері кім таңдала алатынын анықтайды; шығарылған сыныптарды автоматты білдіре алмайды.",
+            "en": "Sampling frame determines eligibility; excluded grades are not automatically represented."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Рамка выборки определяет, кто вообще может быть отобран; исключённые классы нельзя автоматически представить.",
+            "kk": "Іріктеу шеңбері кім таңдала алатынын анықтайды; шығарылған сыныптарды автоматты білдіре алмайды.",
+            "en": "Sampling frame determines eligibility; excluded grades are not automatically represented."
+          },
+          {
+            "ru": "Нет: рамка отбора ограничена 12 классом. Остальные классы не представлены.",
+            "kk": "Жоқ: іріктеу шеңбері 12-сыныппен шектелген. Қалған сыныптар қамтылмаған.",
+            "en": "No; the sampling frame excludes other grades."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Нет: рамка отбора ограничена 12 классом. Остальные классы не представлены.",
+          "kk": "Жоқ: іріктеу шеңбері 12-сыныппен шектелген. Қалған сыныптар қамтылмаған.",
+          "en": "No; the sampling frame excludes other grades."
+        },
+        "trap": {
+          "ru": "Случайность внутри класса не охватывает другие классы.",
+          "kk": "Сынып ішіндегі кездейсоқтық басқа сыныптарды қамтымайды.",
+          "en": "Randomness within grade does not cover others."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайная выборка только из 9 класса. Гарантирует ли она обобщение на всю школу? yes/no",
+            "kk": "Тек 9-сыныптан кездейсоқ іріктеме. Бүкіл мектепке жалпылауды кепілдей ме? yes/no",
+            "en": "Random sample only from grade 9. Does it guarantee school-wide generalization? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "sampling frame excludes other grades",
+            "kk": "sampling frame excludes other grades",
+            "en": "sampling frame excludes other grades"
+          }
+        },
+        "option_rationales": {
+          "yes automatically": {
+            "ru": "Случайность внутри класса не охватывает другие классы.",
+            "kk": "Сынып ішіндегі кездейсоқтық басқа сыныптарды қамтымайды.",
+            "en": "Randomness within grade does not cover others."
+          },
+          "no, target frame is limited": {
+            "ru": "Верно: рамка ограничена одним классом.",
+            "kk": "Дұрыс: шеңбер бір сыныппен шектелген.",
+            "en": "Correct: frame limited to one grade."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-07",
@@ -10500,7 +13626,106 @@
           "kk": "Көбейткіштерге жіктеу"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Случайная выборка поддерживает обобщение на целевую совокупность при корректной рамке и измерении.",
+          "kk": "Кездейсоқ іріктеме дұрыс шеңбер мен өлшеуде мақсатты жиынға жалпылауды қолдайды.",
+          "en": "Random sampling supports generalization under sound frame and measurement."
+        },
+        "hint": {
+          "ru": "Случайная выборка поддерживает обобщение на целевую совокупность при корректной рамке и измерении.",
+          "kk": "Кездейсоқ іріктеме дұрыс шеңбер мен өлшеуде мақсатты жиынға жалпылауды қолдайды.",
+          "en": "Random sampling supports generalization under sound frame and measurement."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Случайная выборка поддерживает обобщение на целевую совокупность при корректной рамке и измерении.",
+            "kk": "Кездейсоқ іріктеме дұрыс шеңбер мен өлшеуде мақсатты жиынға жалпылауды қолдайды.",
+            "en": "Random sampling supports generalization under sound frame and measurement."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Случайная выборка поддерживает обобщение на целевую совокупность при корректной рамке и измерении.",
+            "kk": "Кездейсоқ іріктеме дұрыс шеңбер мен өлшеуде мақсатты жиынға жалпылауды қолдайды.",
+            "en": "Random sampling supports generalization under sound frame and measurement."
+          },
+          {
+            "ru": "Обобщение на совокупность, из которой сделан отбор.",
+            "kk": "Іріктеу жүргізілген жиынтыққа жалпылауды.",
+            "en": "Generalization to the sampled target population."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Обобщение на совокупность, из которой сделан отбор.",
+          "kk": "Іріктеу жүргізілген жиынтыққа жалпылауды.",
+          "en": "Generalization to the sampled target population."
+        },
+        "trap": {
+          "ru": "Случайная выборка сама не доказывает причинность.",
+          "kk": "Кездейсоқ іріктеу себептілікті өздігінен дәлелдемейді.",
+          "en": "Random sample alone does not prove causation."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Случайно опросили учеников одной школы. Введи school или country как целевую популяцию.",
+            "kk": "Бір мектеп оқушылары кездейсоқ сұралды. Мақсатты популяцияны енгіз: school не country.",
+            "en": "Randomly surveyed students of one school. Enter school or country as target population."
+          },
+          "answer": "school",
+          "solution": {
+            "ru": "school sampling frame",
+            "kk": "school sampling frame",
+            "en": "school sampling frame"
+          }
+        },
+        "option_rationales": {
+          "causation": {
+            "ru": "Случайная выборка сама не доказывает причинность.",
+            "kk": "Кездейсоқ іріктеу себептілікті өздігінен дәлелдемейді.",
+            "en": "Random sample alone does not prove causation."
+          },
+          "generalization": {
+            "ru": "Это основная цель отбора.",
+            "kk": "Бұл іріктеудің негізгі мақсаты.",
+            "en": "This is the sampling purpose."
+          },
+          "tangent lines": {
+            "ru": "Касательные не относятся к выборке.",
+            "kk": "Жанамалар іріктеуге қатысты емес.",
+            "en": "Tangents unrelated."
+          },
+          "factoring": {
+            "ru": "Факторизация не относится к выборке.",
+            "kk": "Жіктеу іріктеуге қатысты емес.",
+            "en": "Factoring unrelated."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-08",
@@ -10540,7 +13765,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Проверь принадлежность значения интервалу [estimate−margin, estimate+margin].",
+          "kk": "Мәннің [estimate−margin, estimate+margin] аралығына тиістілігін тексер.",
+          "en": "Check whether value lies within the estimate plus/minus margin interval."
+        },
+        "hint": {
+          "ru": "Проверь принадлежность значения интервалу [estimate−margin, estimate+margin].",
+          "kk": "Мәннің [estimate−margin, estimate+margin] аралығына тиістілігін тексер.",
+          "en": "Check whether value lies within the estimate plus/minus margin interval."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Проверь принадлежность значения интервалу [estimate−margin, estimate+margin].",
+            "kk": "Мәннің [estimate−margin, estimate+margin] аралығына тиістілігін тексер.",
+            "en": "Check whether value lies within the estimate plus/minus margin interval."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Проверь принадлежность значения интервалу [estimate−margin, estimate+margin].",
+            "kk": "Мәннің [estimate−margin, estimate+margin] аралығына тиістілігін тексер.",
+            "en": "Check whether value lies within the estimate plus/minus margin interval."
+          },
+          {
+            "ru": "Да: 49≤50≤55.",
+            "kk": "Иә: 49≤50≤55.",
+            "en": "Yes: 49≤50≤55."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Да: 49≤50≤55.",
+          "kk": "Иә: 49≤50≤55.",
+          "en": "Yes: 49≤50≤55."
+        },
+        "trap": {
+          "ru": "Отрицание противоречит границам исходного интервала.",
+          "kk": "Теріске шығару бастапқы интервал шектеріне қайшы.",
+          "en": "No contradicts original interval bounds."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 75% ±2 пункта. Согласуется ли 72%? yes/no",
+            "kk": "Баға 75% ±2 тармақ. 72% сәйкес пе? yes/no",
+            "en": "Estimate 75% ±2 points. Is 72% consistent? yes/no"
+          },
+          "answer": "no",
+          "solution": {
+            "ru": "72<73",
+            "kk": "72<73",
+            "en": "72<73"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "50 находится между 49 и 55.",
+            "kk": "50 саны 49 бен 55 арасында.",
+            "en": "50 lies between 49 and 55."
+          },
+          "no": {
+            "ru": "Отрицание противоречит границам исходного интервала.",
+            "kk": "Теріске шығару бастапқы интервал шектеріне қайшы.",
+            "en": "No contradicts original interval bounds."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-09",
@@ -10580,7 +13894,96 @@
           "kk": "Жоқ"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Погрешность в процентных пунктах характеризует статистическую неопределённость, не долю неверных ответов.",
+          "kk": "Пайыздық тармақтағы қателік шегі статистикалық белгісіздікті сипаттайды, қате жауап үлесін емес.",
+          "en": "Margin in percentage points describes statistical uncertainty, not fraction of wrong responses."
+        },
+        "hint": {
+          "ru": "Погрешность в процентных пунктах характеризует статистическую неопределённость, не долю неверных ответов.",
+          "kk": "Пайыздық тармақтағы қателік шегі статистикалық белгісіздікті сипаттайды, қате жауап үлесін емес.",
+          "en": "Margin in percentage points describes statistical uncertainty, not fraction of wrong responses."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "Погрешность в процентных пунктах характеризует статистическую неопределённость, не долю неверных ответов.",
+            "kk": "Пайыздық тармақтағы қателік шегі статистикалық белгісіздікті сипаттайды, қате жауап үлесін емес.",
+            "en": "Margin in percentage points describes statistical uncertainty, not fraction of wrong responses."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Погрешность в процентных пунктах характеризует статистическую неопределённость, не долю неверных ответов.",
+            "kk": "Пайыздық тармақтағы қателік шегі статистикалық белгісіздікті сипаттайды, қате жауап үлесін емес.",
+            "en": "Margin in percentage points describes statistical uncertainty, not fraction of wrong responses."
+          },
+          {
+            "ru": "Нет. Погрешность описывает выборочную неопределённость, а не ошибки отдельных респондентов.",
+            "kk": "Жоқ. Қателік шегі жеке респонденттердің қателерін емес, іріктемелік белгісіздікті сипаттайды.",
+            "en": "No. A margin of error describes sampling uncertainty, not individual mistakes."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "Нет. Погрешность описывает выборочную неопределённость, а не ошибки отдельных респондентов.",
+          "kk": "Жоқ. Қателік шегі жеке респонденттердің қателерін емес, іріктемелік белгісіздікті сипаттайды.",
+          "en": "No. A margin of error describes sampling uncertainty, not individual mistakes."
+        },
+        "trap": {
+          "ru": "Погрешность не измеряет ошибочные ответы людей.",
+          "kk": "Қателік шегі адамдардың қате жауаптарын өлшемейді.",
+          "en": "Margin does not measure wrong responses."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Оценка 28% ±5 пунктов. Найди верхнюю границу.",
+            "kk": "Баға 28% ±5 тармақ. Жоғарғы шекті тап.",
+            "en": "Estimate 28% ±5 points. Find upper endpoint."
+          },
+          "answer": "33",
+          "solution": {
+            "ru": "28+5=33",
+            "kk": "28+5=33",
+            "en": "28+5=33"
+          }
+        },
+        "option_rationales": {
+          "yes": {
+            "ru": "Погрешность не измеряет ошибочные ответы людей.",
+            "kk": "Қателік шегі адамдардың қате жауаптарын өлшемейді.",
+            "en": "Margin does not measure wrong responses."
+          },
+          "no": {
+            "ru": "Верно: это неопределённость оценки.",
+            "kk": "Дұрыс: бұл бағаның белгісіздігі.",
+            "en": "Correct: uncertainty of estimate."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-2-10",
@@ -10632,7 +14035,106 @@
           "kk": "Дәлдік n-ге байланысты емес"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При сопоставимом дизайне четырёхкратный размер обычно даёт примерно вдвое меньшую стандартную ошибку.",
+          "kk": "Салыстырмалы дизайнда төрт есе көлем әдетте шамамен екі есе аз стандартты қате береді.",
+          "en": "Comparable design and quadruple sample size usually halve standard error approximately."
+        },
+        "hint": {
+          "ru": "При сопоставимом дизайне четырёхкратный размер обычно даёт примерно вдвое меньшую стандартную ошибку.",
+          "kk": "Салыстырмалы дизайнда төрт есе көлем әдетте шамамен екі есе аз стандартты қате береді.",
+          "en": "Comparable design and quadruple sample size usually halve standard error approximately."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Определи, спрашивают ли про отбор, точность или границу интервала.",
+            "kk": "Іріктеу, дәлдік не интервал шегі сұралғанын анықта.",
+            "en": "Identify whether the question concerns sampling, precision or interval endpoints."
+          },
+          {
+            "ru": "При сопоставимом дизайне четырёхкратный размер обычно даёт примерно вдвое меньшую стандартную ошибку.",
+            "kk": "Салыстырмалы дизайнда төрт есе көлем әдетте шамамен екі есе аз стандартты қате береді.",
+            "en": "Comparable design and quadruple sample size usually halve standard error approximately."
+          },
+          {
+            "ru": "Проверь целевую популяцию и предпосылки либо вычисли нужную границу.",
+            "kk": "Мақсатты популяция мен алғышарттарды тексер не қажетті шекті есепте.",
+            "en": "Check target population and assumptions or calculate the required endpoint."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "При сопоставимом дизайне четырёхкратный размер обычно даёт примерно вдвое меньшую стандартную ошибку.",
+            "kk": "Салыстырмалы дизайнда төрт есе көлем әдетте шамамен екі есе аз стандартты қате береді.",
+            "en": "Comparable design and quadruple sample size usually halve standard error approximately."
+          },
+          {
+            "ru": "При прочих равных n=1600 даёт примерно вдвое меньшую стандартную ошибку.",
+            "kk": "Басқа шарттар бірдей болса, n=1600 стандартты қатені шамамен екі есе азайтады.",
+            "en": "All else equal, n=1600 gives roughly half the standard error."
+          },
+          {
+            "ru": "Отличай случайную погрешность от систематического смещения.",
+            "kk": "Кездейсоқ қатені жүйелі ығысудан ажырат.",
+            "en": "Distinguish random error from systematic bias."
+          }
+        ],
+        "check": {
+          "ru": "При прочих равных n=1600 даёт примерно вдвое меньшую стандартную ошибку.",
+          "kk": "Басқа шарттар бірдей болса, n=1600 стандартты қатені шамамен екі есе азайтады.",
+          "en": "All else equal, n=1600 gives roughly half the standard error."
+        },
+        "trap": {
+          "ru": "400 — меньшая выборка.",
+          "kk": "400 — кіші іріктеме.",
+          "en": "400 is smaller sample."
+        },
+        "alternative": {
+          "ru": "Нарисуй рамку отбора или числовую прямую с границами интервала.",
+          "kk": "Іріктеу шеңберін не интервал шектері бар сан түзуін сыз.",
+          "en": "Draw the sampling frame or interval on a number line."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Размер вырос с 500 до 2000. Найди отношение новой ошибки к старой при обычном приближении.",
+            "kk": "Көлем 500-ден 2000-ға өсті. Қалыпты жуықтауда жаңа қатенің ескіге қатынасын тап.",
+            "en": "Sample grows from 500 to 2000. Find new/old standard error under usual approximation."
+          },
+          "answer": "0.5",
+          "solution": {
+            "ru": "sqrt(500/2000)=0.5",
+            "kk": "sqrt(500/2000)=0.5",
+            "en": "sqrt(500/2000)=0.5"
+          }
+        },
+        "option_rationales": {
+          "n=400": {
+            "ru": "400 — меньшая выборка.",
+            "kk": "400 — кіші іріктеме.",
+            "en": "400 is smaller sample."
+          },
+          "n=1600": {
+            "ru": "1600 — обычно более точная оценка.",
+            "kk": "1600 — әдетте дәлірек баға.",
+            "en": "1600 generally more precise."
+          },
+          "always identical": {
+            "ru": "Точность не обязана совпадать.",
+            "kk": "Дәлдік тең болуға міндетті емес.",
+            "en": "Precision need not match."
+          },
+          "precision unrelated to n": {
+            "ru": "Размер влияет на случайную ошибку.",
+            "kk": "Көлем кездейсоқ қатеге әсер етеді.",
+            "en": "Size affects random error."
+          }
+        }
+      },
+      "choice_order_policy": "profile_permute_v1"
     },
     {
       "id": "PV2-DR-PSD-two_variable_data_scatterplots-1-01",

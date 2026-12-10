@@ -1,2 +1,5 @@
 # STEM labs R8–R9
 MVC page /labs, standalone JavaScript ES modules, no external runtime or arbitrary code evaluation. Five mathematics labs (linear equation, quadratic graph, right triangle, two dice probability, descriptive statistics), three CS lab types (bubble sort, binary search, stack/queue). Controls localized KK/RU/EN, accessible native sliders and buttons. Pure model tests plus HTTP resource checks in CI. No score or mastery side effects. This is an exploratory laboratory foundation, not full curriculum, not a code execution sandbox. Browser interaction tests and independent pedagogical review remain open.
+
+## R5.3 Regression laboratory candidate
+MVC /labs gains an interactive regression panel: fixed teaching data, manually controlled slope/intercept, signed residuals, SSE and RMSE, exact least-squares fit (manual mode resumes on slider motion). Pure regression model validates finite bounded inputs and represents constant-x degeneracy as null best fit. Unit tests authored; no score/mastery writes. Static simulator parity and browser UAT remain open. Existing descriptive-statistics panel unchanged.
