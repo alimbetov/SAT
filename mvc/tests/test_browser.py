@@ -84,6 +84,25 @@ class BrowserAcceptance(unittest.TestCase):
         expect(self.page.locator("#submittedAnswer")).to_have_text("0")
         expect(self.page.locator("#transferForm")).to_be_visible()
 
+    def test_ux_knowledge_map_filters_and_evidence(self):
+        self.page.set_viewport_size({"width": 390, "height": 844})
+        for lang in ("ru", "kk", "en"):
+            self.visit("/knowledge?lang=" + lang + "&view=started")
+            expect(self.page.locator("#topicStarted")).to_have_text("0")
+            expect(self.page.locator("#emptySkills")).to_be_visible()
+            self.assertTrue(self.page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        self.answer("/learn/fm/1?lang=en", "7/8")
+        self.visit("/knowledge?lang=en&view=started")
+        expect(self.page.locator("#topicStarted")).to_have_text("1")
+        expect(self.page.locator("#skillMap .skill-card")).to_have_count(1)
+        expect(self.page.locator("#skillMap .skill-card")).to_contain_text("1 / 1")
+        self.page.locator("#knowledgeFilters select[name=subject]").select_option("english")
+        self.page.locator("#knowledgeFilters button").click()
+        expect(self.page.locator("#emptySkills")).to_be_visible()
+        self.visit("/knowledge?lang=en&view=new&subject=math")
+        expect(self.page.locator("#skillMap .skill-card").first).to_be_visible()
+        expect(self.page.locator("#skillMap progress")).to_have_count(0)
+
     def test_ux_onboarding_draft_and_isolation(self):
         self.visit("/?lang=en")
         expect(self.page.locator("#firstStart")).to_be_visible()

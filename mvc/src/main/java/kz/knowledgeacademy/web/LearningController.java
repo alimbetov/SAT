@@ -82,10 +82,37 @@ public class LearningController {
         var redirect=new RedirectView("/?lang="+lang,true);redirect.setExposeModelAttributes(false);redirect.setStatusCode(HttpStatus.SEE_OTHER);return redirect;
     }
     @GetMapping("/knowledge")
-    public String knowledge(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
+    public String knowledge(@RequestParam(defaultValue="ru") String lang,
+            @RequestParam(defaultValue="all") String subject,@RequestParam(defaultValue="all") String view,
+            Model model,HttpServletRequest req,HttpServletResponse res){
         model.addAttribute("lang",language(lang));privatePage(res);
+        if(!Set.of("all","math","english","cs","mixed").contains(subject)
+            ||!Set.of("all","started","practice","new","progress").contains(view))
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Invalid knowledge filter");
         UUID learner=browser.getOrCreate(req,res);
-        model.addAttribute("skills",mastery.map(learner));return "knowledge";
+        var rows=mastery.map(learner).stream().filter(s->subject.equals("all")||subject.equals(skillSubject(s.bank()))).toList();
+        model.addAttribute("subject",subject);model.addAttribute("view",view);
+        model.addAttribute("topicTotal",rows.size());
+        model.addAttribute("topicStarted",rows.stream().filter(s->s.evidence().attempted()>0).count());
+        model.addAttribute("topicPractice",rows.stream().filter(s->s.evidence().status().equals("practice")).count());
+        model.addAttribute("topicProgress",rows.stream().filter(s->s.evidence().status().equals("progress")).count());
+        var visible=rows.stream().filter(s->switch(view){
+            case "started" -> s.evidence().attempted()>0;
+            case "practice" -> s.evidence().status().equals("practice");
+            case "new" -> s.evidence().attempted()==0;
+            case "progress" -> s.evidence().status().equals("progress");
+            default -> true;
+        }).sorted(Comparator.comparingInt(s->skillPriority(s.evidence()))).toList();
+        model.addAttribute("skills",visible);return "knowledge";
+    }
+    private static String skillSubject(String bank){
+        return switch(bank){case "ef","rw","de" -> "english";case "cs" -> "cs";case "pi" -> "mixed";default -> "math";};
+    }
+    private static int skillPriority(MasteryService.Evidence e){
+        if(e.status().equals("practice"))return 0;
+        if(e.attempted()>0&&e.status().equals("insufficient"))return 1;
+        if(e.status().equals("progress"))return 2;
+        return 3;
     }
     @GetMapping("/history")
     public String history(@RequestParam(defaultValue="ru") String lang,Model model,HttpServletRequest req,HttpServletResponse res){
