@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original English foundation exercises; English target sentences intentionally not translated to preserve assessment. Trilingual instructions and explanations. CEFR labels provisional; independent linguistic review and semantic deduplication pending. Transfer responses are model answers. R13.5 author review: clarified immediate decision, explicit prohibition, formal American English register and model-answer transfer instructions.",
+  "notes": "Original English foundation exercises; English target sentences intentionally not translated to preserve assessment. Trilingual instructions and explanations. CEFR labels provisional; independent linguistic review and semantic deduplication pending. Transfer responses are model answers. R13.5 author review: clarified immediate decision, explicit prohibition, formal American English register and model-answer transfer instructions. Extra pedagogy pilot: two hand-authored lessons; independent content and Kazakh review pending.",
   "questions": [
     {
       "id": "R13-EF-001",
@@ -30,6 +30,87 @@
       "transfer": {
         "stem_en": "I need ___ umbrella.",
         "answer_en": "an"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Неопределённый артикль a/an ставится перед исчисляемым существительным в единственном числе, когда речь идёт об одном неопределённом объекте. Выбор зависит от первого звука, а не буквы.",
+          "kk": "A/an белгісіздік артиклі бір белгісіз нысанды білдіретін жекеше саналатын зат есімнің алдында қолданылады. Таңдау әріпке емес, алғашқы дыбысқа байланысты.",
+          "en": "Use a/an before a singular countable noun referring to one nonspecific object. Choose by the first sound, not the first letter."
+        },
+        "hint": {
+          "ru": "Произнеси elephant. Начинается ли слово с гласного звука?",
+          "kk": "Elephant сөзін айт. Ол дауысты дыбыстан бастала ма?",
+          "en": "Say elephant aloud. Does it begin with a vowel sound?"
+        },
+        "steps": [
+          {
+            "ru": "Elephant — исчисляемое существительное в единственном числе.",
+            "kk": "Elephant — жекеше саналатын зат есім.",
+            "en": "Elephant is a singular countable noun."
+          },
+          {
+            "ru": "Слон упоминается без указания на конкретное ранее известное животное; нужен неопределённый артикль.",
+            "kk": "Піл бұрыннан белгілі нақты жануар ретінде көрсетілмеген; белгісіздік артиклі қажет.",
+            "en": "No particular previously identified elephant is specified, so use an indefinite article."
+          },
+          {
+            "ru": "Первый звук /e/ или /ɛ/ — гласный. Выбираем an elephant.",
+            "kk": "Алғашқы /e/ немесе /ɛ/ дыбысы — дауысты. An elephant нұсқасын таңдаймыз.",
+            "en": "The initial /e/ or /ɛ/ is a vowel sound. Choose an elephant."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: We saw an elephant at the zoo. Перевод: Мы увидели слона в зоопарке.",
+          "kk": "Толық сөйлем: We saw an elephant at the zoo. Аудармасы: Біз хайуанаттар бағында піл көрдік.",
+          "en": "Complete sentence: We saw an elephant at the zoo."
+        },
+        "trap": {
+          "ru": "Ориентируйся на звук: an hour (h не произносится), a university (первый звук /j/).",
+          "kk": "Дыбысқа назар аудар: an hour (h айтылмайды), a university (алғашқы дыбыс /j/).",
+          "en": "Listen to the sound: an hour (silent h), but a university (initial /j/)."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни артиклем: She waited for ___ hour.",
+            "kk": "Артикль қой: She waited for ___ hour.",
+            "en": "Complete with an article: She waited for ___ hour."
+          },
+          "answer": "an",
+          "solution": {
+            "ru": "Hour начинается с гласного звука, хотя пишется с h: an hour.",
+            "kk": "Hour h әрпімен жазылғанымен, дауысты дыбыстан басталады: an hour.",
+            "en": "Hour begins with a vowel sound despite its written h: an hour."
+          }
+        },
+        "alternative": {
+          "ru": "Быстрый алгоритм: один предмет? неизвестный конкретный объект? гласный звук? Тогда an.",
+          "kk": "Жылдам алгоритм: бір зат па? нақты қай зат екені белгісіз бе? дауысты дыбыс па? Онда an.",
+          "en": "Quick decision: one countable object, nonspecific reference, vowel sound → an."
+        },
+        "option_rationales": {
+          "a": {
+            "ru": "Перед гласным звуком здесь нужен an, не a.",
+            "kk": "Мұнда дауысты дыбыстың алдында a емес, an қажет.",
+            "en": "Before this vowel sound use an, not a."
+          },
+          "an": {
+            "ru": "Верно: соответствует числу и начальному звуку.",
+            "kk": "Дұрыс: санға және алғашқы дыбысқа сәйкес.",
+            "en": "Correct: matches singular countability and initial sound."
+          },
+          "the two": {
+            "ru": "После two нужна форма elephants во множественном числе; к тому же речь об одном животном.",
+            "kk": "Two сөзінен кейін elephants көпше түрі қажет; мұнда бір жануар туралы айтылған.",
+            "en": "Two requires plural elephants; the stem refers to one animal."
+          },
+          "many": {
+            "ru": "Many требует исчисляемого существительного во множественном числе: many elephants.",
+            "kk": "Many көпше түрдегі саналатын зат есімді қажет етеді: many elephants.",
+            "en": "Many requires a plural countable noun: many elephants."
+          }
+        }
       }
     },
     {
@@ -958,6 +1039,87 @@
       "transfer": {
         "stem_en": "___ the task was difficult, she finished it. (Although/Despite)",
         "answer_en": "Although"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Уступка показывает, что ожидаемое препятствие не остановило действие. Although + подлежащее + сказуемое; despite / in spite of + именная группа или -ing форма.",
+          "kk": "Қарсылық мәнді құрылым күтілген кедергінің әрекетті тоқтатпағанын көрсетеді. Although + бастауыш + баяндауыш; despite / in spite of + есім тіркесі немесе -ing формасы.",
+          "en": "Concession shows that an expected obstacle did not prevent an action. Although takes a finite clause; despite/in spite of take a noun phrase or -ing form."
+        },
+        "hint": {
+          "ru": "После пропуска уже есть подлежащее the forecast и сказуемое was. Какой союз может вводить целое придаточное?",
+          "kk": "Бос орыннан кейін the forecast бастауышы және was баяндауышы бар. Толық бағыныңқы сөйлемді қандай жалғаулық енгізе алады?",
+          "en": "After the blank, the forecast is a subject and was is a finite verb. Which connector accepts a complete clause?"
+        },
+        "steps": [
+          {
+            "ru": "Определяем структуру: the forecast was unfavorable — полное придаточное с глаголом.",
+            "kk": "Құрылымды анықтаймыз: the forecast was unfavorable — етістігі бар толық бағыныңқы сөйлем.",
+            "en": "Identify the structure: the forecast was unfavorable is a finite clause."
+          },
+          {
+            "ru": "Смысл: прогноз был неблагоприятным, но экспедиция продолжилась. Нужна уступка, не причина.",
+            "kk": "Мағынасы: болжам қолайсыз болды, бірақ экспедиция жалғасты. Себеп емес, қарсылық мәні қажет.",
+            "en": "Meaning: the expedition continued despite an unfavorable forecast. The relation is concession, not cause."
+          },
+          {
+            "ru": "Although подходит по структуре и смыслу: Although the forecast was unfavorable, the expedition continued.",
+            "kk": "Although құрылымға да, мағынаға да сәйкес: Although the forecast was unfavorable, the expedition continued.",
+            "en": "Although fits both grammar and meaning: Although the forecast was unfavorable, the expedition continued."
+          }
+        ],
+        "check": {
+          "ru": "Перефразируем без изменения смысла: Despite the unfavorable forecast, the expedition continued.",
+          "kk": "Мағынасын өзгертпей қайта құрамыз: Despite the unfavorable forecast, the expedition continued.",
+          "en": "Paraphrase without changing meaning: Despite the unfavorable forecast, the expedition continued."
+        },
+        "trap": {
+          "ru": "Although и despite близки по смыслу, но не взаимозаменяемы без перестройки. Despite the forecast was unfavorable — некорректно; despite the fact that the forecast was unfavorable — корректно.",
+          "kk": "Although және despite мағыналас, бірақ құрылымды өзгертпей алмастыруға болмайды. Despite the forecast was unfavorable — қате; despite the fact that the forecast was unfavorable — дұрыс.",
+          "en": "Although and despite have similar meanings but different syntax. Despite the forecast was unfavorable is incorrect; despite the fact that the forecast was unfavorable is correct."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Выбери Although или Despite: ___ the heavy rain, the match continued.",
+            "kk": "Although не Despite таңда: ___ the heavy rain, the match continued.",
+            "en": "Choose Although or Despite: ___ the heavy rain, the match continued."
+          },
+          "answer": "Despite",
+          "solution": {
+            "ru": "The heavy rain — именная группа, без личного глагола. Поэтому Despite.",
+            "kk": "The heavy rain — есім тіркесі, жіктелген етістік жоқ. Сондықтан Despite.",
+            "en": "The heavy rain is a noun phrase without a finite verb, so use Despite."
+          }
+        },
+        "alternative": {
+          "ru": "Преобразование: Although it was raining heavily → Despite the heavy rain.",
+          "kk": "Түрлендіру: Although it was raining heavily → Despite the heavy rain.",
+          "en": "Transformation: Although it was raining heavily → Despite the heavy rain."
+        },
+        "option_rationales": {
+          "Despite": {
+            "ru": "Смысл верен, но после despite нужна именная группа или -ing форма.",
+            "kk": "Мағына сәйкес, бірақ despite-тен кейін есім тіркесі немесе -ing форма қажет.",
+            "en": "Meaning fits but despite requires a noun phrase or -ing form."
+          },
+          "Although": {
+            "ru": "Верно: вводит уступительное придаточное с was.",
+            "kk": "Дұрыс: was бар қарсылықты бағыныңқы сөйлемді енгізеді.",
+            "en": "Correct: introduces a concessive finite clause containing was."
+          },
+          "Because of": {
+            "ru": "Обозначает причину и требует именной группы, а не этого придаточного.",
+            "kk": "Себепті білдіреді әрі бұл бағыныңқы сөйлемнің орнына есім тіркесін қажет етеді.",
+            "en": "Expresses cause and takes a noun phrase, not this finite clause."
+          },
+          "In spite of": {
+            "ru": "Смысл уступки подходит, но грамматически требуется именная группа или -ing форма.",
+            "kk": "Қарсылық мағынасы сәйкес, бірақ есім тіркесі немесе -ing форма қажет.",
+            "en": "Concessive meaning fits, but it needs a noun phrase or -ing form."
+          }
+        }
       }
     },
     {
