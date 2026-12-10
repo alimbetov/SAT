@@ -34,3 +34,12 @@ export function fractionModel(a,b,c,d,op){
  const raw=op==="add"?[left+right,common]:op==="subtract"?[left-right,common]:op==="multiply"?[a*c,b*d]:[a*d,b*c];
  const g=gcd(raw[0],raw[1]);return {kind:"number",common,left,right,raw,n:raw[0]/g,d:raw[1]/g};
 }
+
+export function guidedEquation(a,b,c,d){
+ if(![a,b,c,d].every(v=>Number.isInteger(v)&&Math.abs(v)<=24))throw Error("Invalid coefficients");
+ const coefficient=a-c,constant=d-b;
+ if(coefficient===0)return {kind:constant===0?"all":"none",coefficient,constant};
+ const gcd=(x,y)=>y?gcd(y,x%y):Math.abs(x),g=gcd(constant,coefficient),sign=Math.sign(coefficient);
+ const n=sign*constant/g||0,den=Math.abs(coefficient)/g;
+ return {kind:"one",coefficient,constant,n,den,left:a*n+b*den,right:c*n+d*den};
+}

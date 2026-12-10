@@ -40,7 +40,7 @@ class BrowserAcceptance(unittest.TestCase):
 
     def labs(self, lang="en"):
         self.visit("/labs?lang=" + lang)
-        expect(self.page.locator(".lab-panel")).to_have_count(10)
+        expect(self.page.locator(".lab-panel")).to_have_count(11)
 
     def panel(self, title):
         return self.page.locator(".lab-panel").filter(has=self.page.get_by_role("heading", name=title, exact=True))
@@ -70,6 +70,20 @@ class BrowserAcceptance(unittest.TestCase):
             expect(lab.locator("ol")).to_contain_text(answer)
         lab.locator("input").nth(2).fill("0")
         expect(lab).to_contain_text("Division by zero is undefined")
+
+    def test_guided_equation_lab_exact_steps(self):
+        self.labs()
+        p=self.page.locator("#equationLab")
+        expect(p.locator("ol li")).to_have_count(0)
+        for _ in range(4): p.get_by_role("button",name="Next step").click()
+        expect(p.locator("ol")).to_contain_text("x = 5")
+        expect(p.locator("ol")).to_contain_text("22 = 22")
+        p.locator("input").nth(2).fill("3")
+        for _ in range(3): p.get_by_role("button",name="Next step").click()
+        expect(p.locator("ol")).to_contain_text("No solution")
+        p.locator("input").nth(3).fill("7")
+        for _ in range(3): p.get_by_role("button",name="Next step").click()
+        expect(p.locator("ol")).to_contain_text("infinitely many solutions")
 
     def test_five_math_labs(self):
         self.labs()

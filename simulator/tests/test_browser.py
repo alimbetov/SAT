@@ -44,6 +44,15 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#bank").select_option(bank)
         expect(self.page.locator("#meta")).to_contain_text(prefix)
 
+    def test_equation_lab_guided_steps(self):
+        self.select_hero("Iron Man")
+        self.page.locator("#equationLabToggle").click()
+        lab=self.page.locator("#equationLab")
+        expect(lab.locator("ol li")).to_have_count(0)
+        for _ in range(4): lab.locator("button").first.click()
+        expect(lab.locator("ol")).to_contain_text("x = 5")
+        expect(lab.locator("ol")).to_contain_text("22 = 22")
+
     def test_learning_evidence_excludes_legacy_help_and_retries(self):
         self.select_hero("Iron Man")
         data = self.page.evaluate("""() => {

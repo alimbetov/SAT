@@ -1,4 +1,4 @@
-import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep,fractionModel} from "./labs-model.mjs";
+import {equation,quadratic,triangle,diceProbability,stats,bubbleFrames,binaryFrames,structureStep,fractionModel,guidedEquation} from "./labs-model.mjs";
 const lang=document.documentElement.lang;
 const tr=(ru,kk,en)=>lang==="kk"?kk:lang==="en"?en:ru;
 const root=document.getElementById("labs"),fmt=n=>Number(n.toFixed(3)).toString();
@@ -93,3 +93,39 @@ function mountFractionLab(parent,lang,model){
  next.onclick=()=>{stage=Math.min(3,stage+1);draw();};for(const n of [select,...nums])n.addEventListener("input",()=>{stage=0;draw();});draw();
 }
 const fractions=el('section',undefined,root);fractions.id='fractionLab';fractions.className='lab-panel panel';mountFractionLab(fractions,lang,fractionModel);
+
+function mountEquationLab(parent,lang,model){
+ const tr=(ru,kk,en)=>lang==="kk"?kk:lang==="en"?en:ru;
+ const el=(tag,text,host=parent)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;host.append(n);return n;};
+ parent.replaceChildren();el("h2",tr("Уравнения: равенство двух частей","Теңдеу: екі жақтың теңдігі","Equations: balance both sides"));
+ el("p",tr("Изменяй коэффициенты ax+b=cx+d. Одинаковое действие над обеими частями сохраняет равенство.","ax+b=cx+d коэффициенттерін өзгерт. Екі жаққа бірдей амал қолдану теңдікті сақтайды.","Change ax+b=cx+d coefficients. The same operation on both sides preserves equality."));
+ const controls=el("div"),inputs=[3,7,0,25].map((v,i)=>{const label=el("label",["a","b","c","d"][i]+" ",controls),n=el("input",undefined,label);n.type="number";n.min=-24;n.max=24;n.step=1;n.value=i===3?22:v;n.style.width="4.5em";return n;});
+ const equationView=el("div"),out=el("div");out.setAttribute("aria-live","polite");
+ const next=el("button",tr("Следующий шаг","Келесі қадам","Next step"));next.type="button";
+ const reset=el("button",tr("Сначала","Басынан","Restart"));reset.type="button";let stage=0;
+ const expr=(a,b)=>a+"x "+(b<0?"− "+Math.abs(b):"+ "+b);
+ function draw(){
+  out.replaceChildren();equationView.replaceChildren();const [a,b,c,d]=inputs.map(n=>n.value.trim()===""?NaN:Number(n.value));let r;
+  try{r=model(a,b,c,d);}catch(e){el("p",tr("Введи целые коэффициенты от −24 до 24.","−24 пен 24 аралығындағы бүтін коэффициенттерді енгіз.","Enter integer coefficients from −24 to 24."),out);next.disabled=true;return;}
+  const original=expr(a,b)+" = "+expr(c,d);el("p",original,equationView);
+  const reduced=String(r.coefficient)+"x = "+r.constant;
+  const balance=el("div",undefined,equationView);balance.style.display="flex";balance.style.alignItems="center";balance.style.gap="8px";balance.style.justifyContent="center";
+  const tile=(s)=>{const t=el("span",s,balance);t.style.border="1px solid currentColor";t.style.borderRadius="8px";t.style.padding="8px";t.style.flex="1";t.style.textAlign="center";};
+  if(stage===0){tile(expr(a,b));el("strong","=",balance);tile(expr(c,d));}
+  else if(stage===1){tile(expr(r.coefficient,b));el("strong","=",balance);tile(String(d));}
+  else{tile(r.coefficient+"x");el("strong","=",balance);tile(String(r.constant));}
+  const steps=[
+   tr("Вычитаем "+c+"x из обеих частей, чтобы собрать переменные слева: ","Екі жақтан "+c+"x азайтып, айнымалыларды сол жаққа жинаймыз: ","Subtract "+c+"x from both sides to collect variables on the left: ")+expr(r.coefficient,b)+" = "+d,
+   tr("Вычитаем "+b+" из обеих частей, чтобы убрать постоянное слагаемое: ","Тұрақты қосылғышты жою үшін екі жақтан "+b+" азайтамыз: ","Subtract "+b+" from both sides to remove the constant: ")+reduced
+  ];
+  if(r.kind==="one"){
+   const x=r.den===1?String(r.n):r.n+"/"+r.den;
+   steps.push(tr("Делим обе части на ненулевой коэффициент "+r.coefficient+": ","Екі жақты нөл емес "+r.coefficient+" коэффициентіне бөлеміз: ","Divide both sides by the nonzero coefficient "+r.coefficient+": ")+"x = "+x);
+   const v=r.den===1?String(r.left):r.left+"/"+r.den;
+   steps.push(tr("Подстановка в исходное уравнение: ","Бастапқы теңдеуге қою: ","Substitute in the original equation: ")+a+"×("+x+") + ("+b+") = "+c+"×("+x+") + ("+d+"); "+v+" = "+v);
+  }else steps.push(r.kind==="all"?tr("0 = 0 верно при любом x: бесконечно много решений.","0 = 0 кез келген x үшін дұрыс: шексіз көп шешім.","0 = 0 holds for every x: infinitely many solutions."):tr("0 = "+r.constant+" — противоречие. Решений нет; делить на ноль нельзя.","0 = "+r.constant+" — қайшылық. Шешім жоқ; нөлге бөлуге болмайды.","0 = "+r.constant+" is a contradiction. No solution; division by zero is invalid."));
+  const ol=el("ol",undefined,out);steps.slice(0,stage).forEach(s=>el("li",s,ol));next.disabled=stage>=steps.length;
+ }
+ next.onclick=()=>{stage++;draw();};reset.onclick=()=>{stage=0;draw();};inputs.forEach(n=>n.addEventListener("input",()=>{stage=0;draw();}));draw();
+}
+const guidedAlgebra=el('section',undefined,root);guidedAlgebra.id='equationLab';guidedAlgebra.className='lab-panel panel';mountEquationLab(guidedAlgebra,lang,guidedEquation);

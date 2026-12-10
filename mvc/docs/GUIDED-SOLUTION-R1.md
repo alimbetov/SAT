@@ -15,3 +15,6 @@ Added ten diagnostic A1 EXTRA lessons (Present Simple, articles/plurals/demonstr
 
 ## R6.1E recovery
 MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used legacy transfer key Although for an EXTRA transfer whose distinct stem is a noun phrase ('the heavy rain') and whose correct key is Despite. Fixed test reference and added negative Although assertion. Neither main question nor either transfer content was changed. Successor exact-SHA CI pending.
+
+## R6.2C / R5.2
+15 additional A2 diagnostic lessons (30/80 legacy diagnostic and 10/20 English pilot = 40/100 English diagnostic), global EXTRA 749; individual progressive hints 125. Added standalone guided equation lab in MVC and static simulator with integer coefficients in [-24,24], exact rational solutions, degenerate cases, and substitution verification. Existing immediate-result algebra lab retained. New model and browser tests added; predecessor fraction lab CI and successor CI pending. Standalone labs do not write question assistance or mastery events. Independent editorial qualification pending.
