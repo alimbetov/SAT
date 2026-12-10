@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending.",
+  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending. R5.6A.1: 20 observational studies and experiments localized; distinction between sampling and assignment and limits of inference explicit. Independent review pending.",
   "questions": [
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-01",
@@ -13,7 +13,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "no assigned treatment."
+        "ru": "Воздействие не назначено: это наблюдательное исследование.",
+        "kk": "Әсер ету тағайындалмаған: бұл бақылаулық зерттеу.",
+        "en": "No treatment is assigned: this is an observational study."
       },
       "stem_en": "Researchers record sleep and grades without assigning behavior.",
       "options_en": [
@@ -23,7 +25,35 @@
         "control treatment"
       ],
       "key": "B",
-      "answer_en": "observational study"
+      "answer_en": "observational study",
+      "stem": {
+        "en": "Researchers record sleep and grades without assigning behavior.",
+        "ru": "Исследователи регистрируют сон и оценки, не назначая участникам поведение. Какой это тип исследования?",
+        "kk": "Зерттеушілер қатысушылардың мінез-құлқын белгілемей, ұйқысы мен бағаларын тіркейді. Бұл қандай зерттеу?"
+      },
+      "options_localized": [
+        {
+          "en": "experiment",
+          "ru": "Эксперимент",
+          "kk": "Эксперимент"
+        },
+        {
+          "en": "observational study",
+          "ru": "Наблюдательное исследование",
+          "kk": "Бақылаулық зерттеу"
+        },
+        {
+          "en": "random assignment",
+          "ru": "Случайное распределение",
+          "kk": "Кездейсоқ бөлу"
+        },
+        {
+          "en": "control treatment",
+          "ru": "Контрольное воздействие",
+          "kk": "Бақылау әсері"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-02",
@@ -35,7 +65,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "assignment→causation."
+        "ru": "Случайное распределение уменьшает систематические различия групп в среднем и поддерживает причинный вывод в корректном эксперименте.",
+        "kk": "Кездейсоқ бөлу топтардың жүйелі айырмашылықтарын орта есеппен азайтады және дұрыс экспериментте себептік қорытындыны қолдайды.",
+        "en": "Random assignment balances baseline factors on average and supports causal inference in a well-run experiment."
       },
       "stem_en": "Feature most directly supporting causation?",
       "options_en": [
@@ -45,7 +77,35 @@
         "volunteer survey"
       ],
       "key": "A",
-      "answer_en": "random assignment"
+      "answer_en": "random assignment",
+      "stem": {
+        "en": "Feature most directly supporting causation?",
+        "ru": "Что наиболее непосредственно поддерживает вывод о причинности?",
+        "kk": "Себептік қорытындыны ең тікелей не қолдайды?"
+      },
+      "options_localized": [
+        {
+          "en": "random assignment",
+          "ru": "Случайное распределение",
+          "kk": "Кездейсоқ бөлу"
+        },
+        {
+          "en": "large graph",
+          "ru": "Большой график",
+          "kk": "Үлкен график"
+        },
+        {
+          "en": "high correlation",
+          "ru": "Высокая корреляция",
+          "kk": "Жоғары корреляция"
+        },
+        {
+          "en": "volunteer survey",
+          "ru": "Опрос добровольцев",
+          "kk": "Еріктілер сауалнамасы"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-03",
@@ -57,7 +117,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sampling supports generalization, not causation."
+        "ru": "Случайный отбор помогает обобщать связь на жителей города, но не доказывает причинность.",
+        "kk": "Кездейсоқ іріктеу байланысты қала тұрғындарына жалпылауға көмектеседі, бірақ себептілікті дәлелдемейді.",
+        "en": "Random sampling supports generalizing the association to city residents, not a causal claim."
       },
       "stem_en": "Random sample of city residents shows exercise associated with health. Best claim?",
       "options_en": [
@@ -67,7 +129,35 @@
         "experiment"
       ],
       "key": "B",
-      "answer_en": "association can be generalized more reasonably"
+      "answer_en": "association can be generalized more reasonably",
+      "stem": {
+        "en": "Random sample of city residents shows exercise associated with health. Best claim?",
+        "ru": "Случайная выборка жителей города выявила связь физической активности со здоровьем. Какой вывод обоснован лучше всего?",
+        "kk": "Қала тұрғындарының кездейсоқ іріктемесі дене белсенділігі мен денсаулық байланысын көрсетті. Қай қорытынды ең негізді?"
+      },
+      "options_localized": [
+        {
+          "en": "exercise definitely causes health",
+          "ru": "Физическая активность точно улучшает здоровье",
+          "kk": "Дене белсенділігі денсаулықты міндетті түрде жақсартады"
+        },
+        {
+          "en": "association can be generalized more reasonably",
+          "ru": "Связь можно обобщить более обоснованно",
+          "kk": "Байланысты негіздірек жалпылауға болады"
+        },
+        {
+          "en": "all exercisers healthy",
+          "ru": "Все занимающиеся спортом здоровы",
+          "kk": "Спортпен айналысатындардың бәрі сау"
+        },
+        {
+          "en": "experiment",
+          "ru": "Эксперимент",
+          "kk": "Эксперимент"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-04",
@@ -79,7 +169,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "baseline comparison."
+        "ru": "Она обеспечивает базу сравнения с группой вмешательства, но не устраняет все ошибки.",
+        "kk": "Ол әсер ету тобымен салыстыру негізін береді, бірақ барлық қатені жоймайды.",
+        "en": "A control group provides a comparison baseline; it does not eliminate all error."
       },
       "stem_en": "Main purpose of control group?",
       "options_en": [
@@ -89,7 +181,35 @@
         "increase correlation"
       ],
       "key": "A",
-      "answer_en": "comparison baseline"
+      "answer_en": "comparison baseline",
+      "stem": {
+        "en": "Main purpose of control group?",
+        "ru": "Какова основная цель контрольной группы?",
+        "kk": "Бақылау тобының негізгі мақсаты қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "comparison baseline",
+          "ru": "База сравнения",
+          "kk": "Салыстыру негізі"
+        },
+        {
+          "en": "guarantee random sample",
+          "ru": "Гарантия случайной выборки",
+          "kk": "Кездейсоқ іріктеме кепілдігі"
+        },
+        {
+          "en": "remove all error",
+          "ru": "Устранение всех ошибок",
+          "kk": "Барлық қатені жою"
+        },
+        {
+          "en": "increase correlation",
+          "ru": "Усиление корреляции",
+          "kk": "Корреляцияны күшейту"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-05",
@@ -101,7 +221,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "selection→who."
+        "ru": "На кого можно обоснованно распространять результаты. Случайный отбор не назначает вмешательство.",
+        "kk": "Нәтижелерді кімге негізді жалпылауға болады. Кездейсоқ іріктеу әсер етуді тағайындамайды.",
+        "en": "Random sampling supports inference to the target population, not causal identification."
       },
       "stem_en": "Random sampling mainly answers:",
       "options_en": [
@@ -111,7 +233,35 @@
         "which graph"
       ],
       "key": "A",
-      "answer_en": "who can results generalize to"
+      "answer_en": "who can results generalize to",
+      "stem": {
+        "en": "Random sampling mainly answers:",
+        "ru": "На какой вопрос прежде всего отвечает случайный отбор?",
+        "kk": "Кездейсоқ іріктеу ең алдымен қай сұраққа жауап береді?"
+      },
+      "options_localized": [
+        {
+          "en": "who can results generalize to",
+          "ru": "На кого можно обобщить результаты",
+          "kk": "Нәтижелерді кімге жалпылауға болады"
+        },
+        {
+          "en": "what caused outcome",
+          "ru": "Что вызвало результат",
+          "kk": "Нәтижеге не себеп болды"
+        },
+        {
+          "en": "how to factor",
+          "ru": "Как разложить на множители",
+          "kk": "Көбейткіштерге қалай жіктеу"
+        },
+        {
+          "en": "which graph",
+          "ru": "Какой график",
+          "kk": "Қай график"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-06",
@@ -123,7 +273,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "assignment→why/cause."
+        "ru": "Оно помогает сопоставить группы и оценить причинный эффект, но не гарантирует представительность.",
+        "kk": "Ол топтарды салыстыруға және себептік әсерді бағалауға көмектеседі, бірақ өкілдікке кепілдік бермейді.",
+        "en": "Random assignment supports causal inference rather than representative sampling."
       },
       "stem_en": "Random assignment mainly strengthens:",
       "options_en": [
@@ -133,7 +285,35 @@
         "unit conversion"
       ],
       "key": "A",
-      "answer_en": "causal inference"
+      "answer_en": "causal inference",
+      "stem": {
+        "en": "Random assignment mainly strengthens:",
+        "ru": "Что прежде всего усиливает случайное распределение?",
+        "kk": "Кездейсоқ бөлу ең алдымен нені күшейтеді?"
+      },
+      "options_localized": [
+        {
+          "en": "causal inference",
+          "ru": "Причинный вывод",
+          "kk": "Себептік қорытынды"
+        },
+        {
+          "en": "representativeness",
+          "ru": "Представительность",
+          "kk": "Өкілдік"
+        },
+        {
+          "en": "margin formula",
+          "ru": "Формула погрешности",
+          "kk": "Қателік формуласы"
+        },
+        {
+          "en": "unit conversion",
+          "ru": "Преобразование единиц",
+          "kk": "Өлшем бірліктерін түрлендіру"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-07",
@@ -145,7 +325,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "association ≠ causation."
+        "ru": "Нет. Общий третий фактор или обратная причинность могут объяснять связь.",
+        "kk": "Жоқ. Ортақ үшінші фактор немесе кері себептілік байланысты түсіндіруі мүмкін.",
+        "en": "No. Confounding or reverse causation can explain an association."
       },
       "stem_en": "Strong correlation alone proves causation?",
       "options_en": [
@@ -153,7 +335,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Strong correlation alone proves causation?",
+        "ru": "Доказывает ли сильная корреляция сама по себе причинность?",
+        "kk": "Күшті корреляция өздігінен себептілікті дәлелдей ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-08",
@@ -165,7 +365,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "separate causal validity from external generalization."
+        "ru": "Случайное распределение поддерживает причинный вывод для участников, но набор из одного клуба ограничивает обобщение.",
+        "kk": "Кездейсоқ бөлу қатысушыларға қатысты себептік қорытындыны қолдайды, бірақ бір клубтан жинау жалпылауды шектейді.",
+        "en": "Random assignment supports causal inference for participants; recruitment from one club limits generalization."
       },
       "stem_en": "Randomized experiment uses volunteers from one sports club. Strongest conclusion?",
       "options_en": [
@@ -175,7 +377,35 @@
         "volunteers are random sample"
       ],
       "key": "A",
-      "answer_en": "causal inference may apply to participants; broad generalization limited"
+      "answer_en": "causal inference may apply to participants; broad generalization limited",
+      "stem": {
+        "en": "Randomized experiment uses volunteers from one sports club. Strongest conclusion?",
+        "ru": "Рандомизированный эксперимент проведён с добровольцами одного спортивного клуба. Каков наиболее обоснованный вывод?",
+        "kk": "Рандомизацияланған эксперимент бір спорт клубының еріктілерімен жүргізілді. Ең негізді қорытынды қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "causal inference may apply to participants; broad generalization limited",
+          "ru": "Причинный вывод возможен для участников; обобщение ограничено",
+          "kk": "Қатысушыларға себептік қорытынды мүмкін; жалпылау шектеулі"
+        },
+        {
+          "en": "applies to all adults",
+          "ru": "Применимо ко всем взрослым",
+          "kk": "Барлық ересекке қолданылады"
+        },
+        {
+          "en": "no causal inference",
+          "ru": "Нет причинного вывода",
+          "kk": "Себептік қорытынды жоқ"
+        },
+        {
+          "en": "volunteers are random sample",
+          "ru": "Добровольцы — случайная выборка",
+          "kk": "Еріктілер — кездейсоқ іріктеме"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-09",
@@ -187,7 +417,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sampling and assignment solve different problems."
+        "ru": "Нет. Распределение определяет группы воздействия, а отбор определяет состав участников.",
+        "kk": "Жоқ. Бөлу әсер ету топтарын, ал іріктеу қатысушылар құрамын анықтайды.",
+        "en": "No. Assignment determines treatment groups; sampling determines who participates."
       },
       "stem_en": "Random assignment guarantees representative sampling?",
       "options_en": [
@@ -195,7 +427,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Random assignment guarantees representative sampling?",
+        "ru": "Гарантирует ли случайное распределение представительную выборку?",
+        "kk": "Кездейсоқ бөлу өкілді іріктемеге кепілдік бере ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-10",
@@ -207,7 +457,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "random sample supports population association."
+        "ru": "Можно оценивать связь в целевой совокупности, но наблюдение не устанавливает причинный эффект.",
+        "kk": "Мақсатты жиынтықтағы байланысты бағалауға болады, бірақ бақылау себептік әсерді анықтамайды.",
+        "en": "Population association may be estimated; observation alone does not establish a treatment effect."
       },
       "stem_en": "A random sample is observed but no treatment assigned. Which is justified?",
       "options_en": [
@@ -217,7 +469,35 @@
         "treatment effect proven"
       ],
       "key": "A",
-      "answer_en": "population association may be estimated"
+      "answer_en": "population association may be estimated",
+      "stem": {
+        "en": "A random sample is observed but no treatment assigned. Which is justified?",
+        "ru": "Случайную выборку наблюдают без назначения воздействия. Какой вывод допустим?",
+        "kk": "Кездейсоқ іріктемені әсер етуді тағайындамай бақылайды. Қай қорытынды негізді?"
+      },
+      "options_localized": [
+        {
+          "en": "population association may be estimated",
+          "ru": "Можно оценить связь в совокупности",
+          "kk": "Жиынтықтағы байланысты бағалауға болады"
+        },
+        {
+          "en": "causation is proven",
+          "ru": "Причинность доказана",
+          "kk": "Себептілік дәлелденген"
+        },
+        {
+          "en": "nothing can be generalized",
+          "ru": "Ничего нельзя обобщить",
+          "kk": "Ештеңені жалпылауға болмайды"
+        },
+        {
+          "en": "treatment effect proven",
+          "ru": "Эффект воздействия доказан",
+          "kk": "Әсер ету нәтижесі дәлелденген"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-01",
@@ -229,7 +509,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "intervention/treatment assignment."
+        "ru": "Назначенное вмешательство отличает эксперимент от наблюдательного исследования.",
+        "kk": "Тағайындалған араласу экспериментті бақылаулық зерттеуден ажыратады.",
+        "en": "Assigned intervention distinguishes an experiment from an observational study."
       },
       "stem_en": "Researchers assign a treatment. Study type?",
       "options_en": [
@@ -239,7 +521,35 @@
         "census"
       ],
       "key": "B",
-      "answer_en": "experiment"
+      "answer_en": "experiment",
+      "stem": {
+        "en": "Researchers assign a treatment. Study type?",
+        "ru": "Исследователи назначают воздействие. Какой тип исследования?",
+        "kk": "Зерттеушілер әсер етуді тағайындайды. Зерттеу түрі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "observational",
+          "ru": "Наблюдательное",
+          "kk": "Бақылаулық"
+        },
+        {
+          "en": "experiment",
+          "ru": "Эксперимент",
+          "kk": "Эксперимент"
+        },
+        {
+          "en": "survey only",
+          "ru": "Только опрос",
+          "kk": "Тек сауалнама"
+        },
+        {
+          "en": "census",
+          "ru": "Перепись",
+          "kk": "Санақ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-02",
@@ -251,7 +561,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sample→who, assignment→why."
+        "ru": "Она поддерживает оценку связи в совокупности, но не сама по себе причинный вывод.",
+        "kk": "Ол жиынтықтағы байланысты бағалауды қолдайды, бірақ өздігінен себептік қорытындыны емес.",
+        "en": "Random sampling supports population association more than causation without an appropriate experimental design."
       },
       "stem_en": "Random sample but no random assignment supports:",
       "options_en": [
@@ -261,7 +573,35 @@
         "only arithmetic"
       ],
       "key": "B",
-      "answer_en": "population association more than causation"
+      "answer_en": "population association more than causation",
+      "stem": {
+        "en": "Random sample but no random assignment supports:",
+        "ru": "Что поддерживает случайная выборка без случайного распределения?",
+        "kk": "Кездейсоқ бөлусіз кездейсоқ іріктеу нені қолдайды?"
+      },
+      "options_localized": [
+        {
+          "en": "causal claim",
+          "ru": "Причинное утверждение",
+          "kk": "Себептік тұжырым"
+        },
+        {
+          "en": "population association more than causation",
+          "ru": "Связь в совокупности, а не причинность",
+          "kk": "Себептіліктен гөрі жиынтықтағы байланыс"
+        },
+        {
+          "en": "nothing",
+          "ru": "Ничего",
+          "kk": "Ештеңе"
+        },
+        {
+          "en": "only arithmetic",
+          "ru": "Только арифметика",
+          "kk": "Тек арифметика"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-03",
@@ -273,7 +613,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "internal vs external validity."
+        "ru": "Причинный вывод для участников может быть обоснован; добровольный набор ограничивает внешнюю применимость.",
+        "kk": "Қатысушыларға қатысты себептік қорытынды негізді болуы мүмкін; ерікті іріктеу сыртқы қолданылуды шектейді.",
+        "en": "Causation may be supported for participants; volunteer recruitment limits broader generalization."
       },
       "stem_en": "Volunteers are randomly assigned to treatments. Best statement?",
       "options_en": [
@@ -283,7 +625,35 @@
         "assignment=sample"
       ],
       "key": "A",
-      "answer_en": "causation may be supported for participants, broad generalization limited"
+      "answer_en": "causation may be supported for participants, broad generalization limited",
+      "stem": {
+        "en": "Volunteers are randomly assigned to treatments. Best statement?",
+        "ru": "Добровольцев случайно распределяют по группам воздействия. Какое утверждение лучше?",
+        "kk": "Еріктілерді әсер ету топтарына кездейсоқ бөледі. Қай тұжырым жақсырақ?"
+      },
+      "options_localized": [
+        {
+          "en": "causation may be supported for participants, broad generalization limited",
+          "ru": "Причинность может быть обоснована для участников, обобщение ограничено",
+          "kk": "Қатысушыларға себептілік негізделуі мүмкін, жалпылау шектеулі"
+        },
+        {
+          "en": "generalizes to everyone",
+          "ru": "Обобщается на всех",
+          "kk": "Барлығына жалпыланады"
+        },
+        {
+          "en": "no causation",
+          "ru": "Нет причинности",
+          "kk": "Себептілік жоқ"
+        },
+        {
+          "en": "assignment=sample",
+          "ru": "Распределение равно отбору",
+          "kk": "Бөлу іріктеуге тең"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-04",
@@ -295,7 +665,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "strongest design when both mechanisms are appropriate."
+        "ru": "Отбор поддерживает обобщение на совокупность, распределение — оценку причинного эффекта.",
+        "kk": "Іріктеу жиынтыққа жалпылауды, бөлу себептік әсерді бағалауды қолдайды.",
+        "en": "Sampling supports generalization; assignment supports causal inference, assuming sound implementation."
       },
       "stem_en": "Random sample + random assignment, well-run study, best supports:",
       "options_en": [
@@ -305,7 +677,35 @@
         "graph shape only"
       ],
       "key": "B",
-      "answer_en": "generalization and causation"
+      "answer_en": "generalization and causation",
+      "stem": {
+        "en": "Random sample + random assignment, well-run study, best supports:",
+        "ru": "Случайный отбор и случайное распределение в корректном исследовании лучше всего поддерживают что?",
+        "kk": "Дұрыс зерттеуде кездейсоқ іріктеу мен кездейсоқ бөлу нені жақсырақ қолдайды?"
+      },
+      "options_localized": [
+        {
+          "en": "neither inference",
+          "ru": "Ни один вывод",
+          "kk": "Ешбір қорытынды"
+        },
+        {
+          "en": "generalization and causation",
+          "ru": "Обобщение и причинность",
+          "kk": "Жалпылау және себептілік"
+        },
+        {
+          "en": "causation only",
+          "ru": "Только причинность",
+          "kk": "Тек себептілік"
+        },
+        {
+          "en": "graph shape only",
+          "ru": "Только форма графика",
+          "kk": "Тек график пішіні"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-05",
@@ -317,7 +717,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "confounding."
+        "ru": "Это потенциальный смешивающий фактор: он может создавать или искажать наблюдаемую связь.",
+        "kk": "Бұл ықтимал аралас әсер етуші фактор: ол байқалған байланысты тудыруы немесе бұрмалауы мүмкін.",
+        "en": "A potential confounder can create or distort an observed association."
       },
       "stem_en": "A third variable related to both explanatory and response variables is a:",
       "options_en": [
@@ -327,7 +729,35 @@
         "tangent"
       ],
       "key": "A",
-      "answer_en": "confounder"
+      "answer_en": "confounder",
+      "stem": {
+        "en": "A third variable related to both explanatory and response variables is a:",
+        "ru": "Как называют третью переменную, связанную с объясняющей переменной и откликом?",
+        "kk": "Түсіндіруші айнымалымен және жауап айнымалысымен байланысты үшінші айнымалы қалай аталады?"
+      },
+      "options_localized": [
+        {
+          "en": "confounder",
+          "ru": "Смешивающий фактор",
+          "kk": "Аралас әсер етуші фактор"
+        },
+        {
+          "en": "residual",
+          "ru": "Остаток",
+          "kk": "Қалдық"
+        },
+        {
+          "en": "quartile",
+          "ru": "Квартиль",
+          "kk": "Квартиль"
+        },
+        {
+          "en": "tangent",
+          "ru": "Касательная",
+          "kk": "Жанама"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-06",
@@ -339,7 +769,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "comparison baseline."
+        "ru": "Базу сравнения: различия с группой воздействия помогают оценивать эффект.",
+        "kk": "Салыстыру негізін: әсер ету тобымен айырмашылықтар әсерді бағалауға көмектеседі.",
+        "en": "A comparison baseline helps evaluate differences attributable to the treatment."
       },
       "stem_en": "Control group mainly provides:",
       "options_en": [
@@ -349,7 +781,35 @@
         "no variability"
       ],
       "key": "A",
-      "answer_en": "comparison baseline"
+      "answer_en": "comparison baseline",
+      "stem": {
+        "en": "Control group mainly provides:",
+        "ru": "Что прежде всего обеспечивает контрольная группа?",
+        "kk": "Бақылау тобы ең алдымен нені қамтамасыз етеді?"
+      },
+      "options_localized": [
+        {
+          "en": "comparison baseline",
+          "ru": "База сравнения",
+          "kk": "Салыстыру негізі"
+        },
+        {
+          "en": "bigger population",
+          "ru": "Большая совокупность",
+          "kk": "Үлкен жиынтық"
+        },
+        {
+          "en": "guaranteed generalization",
+          "ru": "Гарантированное обобщение",
+          "kk": "Кепілді жалпылау"
+        },
+        {
+          "en": "no variability",
+          "ru": "Нет изменчивости",
+          "kk": "Өзгергіштік жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-07",
@@ -361,7 +821,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "isolate treatment effect."
+        "ru": "Эффект вмешательства, отделяя его от ожиданий и других общих условий при корректном дизайне.",
+        "kk": "Дұрыс тәсілде араласу әсерін күтулерден және басқа ортақ шарттардан ажыратады.",
+        "en": "A well-designed placebo/control comparison helps isolate the treatment effect from expectation and other shared conditions."
       },
       "stem_en": "Placebo/control design can help isolate:",
       "options_en": [
@@ -371,7 +833,35 @@
         "units"
       ],
       "key": "A",
-      "answer_en": "treatment effect"
+      "answer_en": "treatment effect",
+      "stem": {
+        "en": "Placebo/control design can help isolate:",
+        "ru": "Что помогает выделить дизайн с плацебо и контролем?",
+        "kk": "Плацебо және бақылау тәсілі нені ажыратуға көмектеседі?"
+      },
+      "options_localized": [
+        {
+          "en": "treatment effect",
+          "ru": "Эффект вмешательства",
+          "kk": "Араласу әсері"
+        },
+        {
+          "en": "sample size formula",
+          "ru": "Формула объёма выборки",
+          "kk": "Іріктеме көлемінің формуласы"
+        },
+        {
+          "en": "slope",
+          "ru": "Угловой коэффициент",
+          "kk": "Бұрыштық коэффициент"
+        },
+        {
+          "en": "units",
+          "ru": "Единицы измерения",
+          "kk": "Өлшем бірліктері"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-08",
@@ -383,7 +873,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "size does not convert observation into experiment."
+        "ru": "Нет. Большой размер уменьшает случайную ошибку, но не устраняет смешивание факторов автоматически.",
+        "kk": "Жоқ. Үлкен көлем кездейсоқ қатені азайтады, бірақ аралас факторларды автоматты жоймайды.",
+        "en": "No. Large samples can reduce sampling noise but do not automatically eliminate confounding."
       },
       "stem_en": "Huge observational sample proves causation?",
       "options_en": [
@@ -391,7 +883,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Huge observational sample proves causation?",
+        "ru": "Доказывает ли огромная наблюдательная выборка причинность?",
+        "kk": "Өте үлкен бақылаулық іріктеме себептілікті дәлелдей ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-09",
@@ -403,7 +913,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "no assigned treatment."
+        "ru": "Это наблюдательное исследование: исследователи не назначали лечение.",
+        "kk": "Бұл бақылаулық зерттеу: зерттеушілер ем тағайындамаған.",
+        "en": "Observational: the researchers did not assign treatment."
       },
       "stem_en": "Researchers analyze past medical records without assigning treatment.",
       "options_en": [
@@ -411,7 +923,25 @@
         "randomized experiment"
       ],
       "key": "A",
-      "answer_en": "observational"
+      "answer_en": "observational",
+      "stem": {
+        "en": "Researchers analyze past medical records without assigning treatment.",
+        "ru": "Исследователи анализируют прежние медицинские записи, не назначая лечение. Какой это тип исследования?",
+        "kk": "Зерттеушілер ем тағайындамай, бұрынғы медициналық жазбаларды талдайды. Бұл қандай зерттеу?"
+      },
+      "options_localized": [
+        {
+          "en": "observational",
+          "ru": "Наблюдательное",
+          "kk": "Бақылаулық"
+        },
+        {
+          "en": "randomized experiment",
+          "ru": "Рандомизированный эксперимент",
+          "kk": "Рандомизацияланған эксперимент"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-2-10",
@@ -423,7 +953,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "random selection + random assignment."
+        "ru": "При корректном дизайне метод может влиять на результат, а выборка поддерживает обобщение на округ. Необходима оценка статистической неопределённости.",
+        "kk": "Дұрыс тәсілде әдіс нәтижеге әсер етуі мүмкін, іріктеу округке жалпылауды қолдайды. Статистикалық белгісіздікті бағалау қажет.",
+        "en": "A well-run study may support a treatment effect and generalization to district students; statistical uncertainty still matters."
       },
       "stem_en": "Students are randomly sampled from a school district, then randomly assigned to two study methods. If one group scores higher, strongest supported claim?",
       "options_en": [
@@ -433,7 +965,35 @@
         "random assignment prevents causation"
       ],
       "key": "A",
-      "answer_en": "method may cause improvement and result may generalize to district students"
+      "answer_en": "method may cause improvement and result may generalize to district students",
+      "stem": {
+        "en": "Students are randomly sampled from a school district, then randomly assigned to two study methods. If one group scores higher, strongest supported claim?",
+        "ru": "Учеников случайно отобрали из школьного округа, затем случайно распределили между двумя методами обучения. Одна группа набрала больше баллов. Какой вывод наиболее обоснован?",
+        "kk": "Оқушылар мектеп округінен кездейсоқ іріктеліп, екі оқу әдісіне кездейсоқ бөлінді. Бір топ жоғары балл алды. Қай қорытынды ең негізді?"
+      },
+      "options_localized": [
+        {
+          "en": "method may cause improvement and result may generalize to district students",
+          "ru": "Метод может улучшать результат, вывод может распространяться на учеников округа",
+          "kk": "Әдіс нәтижені жақсартуы мүмкін, қорытынды округ оқушыларына жалпылануы мүмкін"
+        },
+        {
+          "en": "association only",
+          "ru": "Только связь",
+          "kk": "Тек байланыс"
+        },
+        {
+          "en": "no generalization",
+          "ru": "Нет обобщения",
+          "kk": "Жалпылау жоқ"
+        },
+        {
+          "en": "random assignment prevents causation",
+          "ru": "Случайное распределение препятствует причинности",
+          "kk": "Кездейсоқ бөлу себептілікке кедергі жасайды"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-01",
