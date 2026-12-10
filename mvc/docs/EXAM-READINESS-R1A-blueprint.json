@@ -1,0 +1,951 @@
+{
+  "schema_version": 1,
+  "increment": "EDU-SAT-GAZ-EXAM-READINESS-R1A",
+  "status": "AUTHOR_STRUCTURAL_CANDIDATE",
+  "as_of": "2026-12-10",
+  "source_commit": "dd14779ba797825818ae146d070786c09ae7652e",
+  "sources": {
+    "structure": "https://satsuite.collegeboard.org/sat/whats-on-the-test/structure",
+    "rw": "https://satsuite.collegeboard.org/k12-educators/about/alignment/reading",
+    "math": "https://satsuite.collegeboard.org/k12-educators/about/alignment/math",
+    "benchmark": "https://satsuite.collegeboard.org/practice/bluebook"
+  },
+  "exam": {
+    "break_minutes": 10,
+    "rw": {
+      "modules": 2,
+      "questions_per_module": 27,
+      "minutes_per_module": 32
+    },
+    "math": {
+      "modules": 2,
+      "questions_per_module": 22,
+      "minutes_per_module": 35
+    },
+    "routing": "module_2_adapts_to_module_1; local routing is uncalibrated"
+  },
+  "rw": {
+    "source_path": "practice/question_bank/r13_4_sat_reading_writing.json",
+    "source_blob_sha": "37a7d75d46928e35aae72376a40e6ff0677aaf65",
+    "count": 120,
+    "difficulty": {
+      "provisional_medium": 120
+    },
+    "structural": {
+      "key_consistency": 120,
+      "distinct_four_options": 120,
+      "explanation_en_ru_kk": 120,
+      "hints_en_ru_kk": 120,
+      "mnemonic_en_ru_kk": 120,
+      "recall_en_ru_kk": 120,
+      "transfer_complete": 120,
+      "rationales_all_four_en_ru_kk": 120
+    },
+    "domains": [
+      {
+        "domain": "Information and Ideas",
+        "approx_percent": 26,
+        "proposed_training_target": 156,
+        "observed_count": 31,
+        "skills": [
+          {
+            "id": "central_ideas_and_details",
+            "aliases": [
+              "central",
+              "central_ideas"
+            ],
+            "observed_count": 9
+          },
+          {
+            "id": "command_of_evidence_textual",
+            "aliases": [
+              "textual_evidence",
+              "command_of_evidence_textual"
+            ],
+            "observed_count": 6
+          },
+          {
+            "id": "command_of_evidence_quantitative",
+            "aliases": [
+              "quantitative_evidence",
+              "command_of_evidence_quantitative"
+            ],
+            "observed_count": 6
+          },
+          {
+            "id": "inferences",
+            "aliases": [
+              "inference",
+              "inferences"
+            ],
+            "observed_count": 10
+          }
+        ]
+      },
+      {
+        "domain": "Craft and Structure",
+        "approx_percent": 28,
+        "proposed_training_target": 168,
+        "observed_count": 32,
+        "skills": [
+          {
+            "id": "words_in_context",
+            "aliases": [
+              "words",
+              "words_in_context"
+            ],
+            "observed_count": 15
+          },
+          {
+            "id": "text_structure_and_purpose",
+            "aliases": [
+              "purpose",
+              "structure",
+              "text_structure_purpose"
+            ],
+            "observed_count": 10
+          },
+          {
+            "id": "cross_text_connections",
+            "aliases": [
+              "cross_text",
+              "cross_text_connections"
+            ],
+            "observed_count": 7
+          }
+        ]
+      },
+      {
+        "domain": "Expression of Ideas",
+        "approx_percent": 20,
+        "proposed_training_target": 120,
+        "observed_count": 27,
+        "skills": [
+          {
+            "id": "rhetorical_synthesis",
+            "aliases": [
+              "synthesis",
+              "rhetorical_synthesis"
+            ],
+            "observed_count": 12
+          },
+          {
+            "id": "transitions",
+            "aliases": [
+              "transition",
+              "transitions"
+            ],
+            "observed_count": 15
+          }
+        ]
+      },
+      {
+        "domain": "Standard English Conventions",
+        "approx_percent": 26,
+        "proposed_training_target": 156,
+        "observed_count": 30,
+        "skills": [
+          {
+            "id": "boundaries",
+            "aliases": [
+              "boundaries"
+            ],
+            "observed_count": 14
+          },
+          {
+            "id": "form_structure_and_sense",
+            "aliases": [
+              "form",
+              "form_structure_sense"
+            ],
+            "observed_count": 16
+          }
+        ]
+      }
+    ],
+    "item_mapping": [
+      {
+        "id": "R13-RW-001",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central"
+      },
+      {
+        "id": "R13-RW-002",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central"
+      },
+      {
+        "id": "R13-RW-003",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central"
+      },
+      {
+        "id": "R13-RW-004",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central"
+      },
+      {
+        "id": "R13-RW-005",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central"
+      },
+      {
+        "id": "R13-RW-006",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_textual",
+        "source_skill": "textual_evidence"
+      },
+      {
+        "id": "R13-RW-007",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_textual",
+        "source_skill": "textual_evidence"
+      },
+      {
+        "id": "R13-RW-008",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_textual",
+        "source_skill": "textual_evidence"
+      },
+      {
+        "id": "R13-RW-009",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_textual",
+        "source_skill": "textual_evidence"
+      },
+      {
+        "id": "R13-RW-010",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_quantitative",
+        "source_skill": "quantitative_evidence"
+      },
+      {
+        "id": "R13-RW-011",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_quantitative",
+        "source_skill": "quantitative_evidence"
+      },
+      {
+        "id": "R13-RW-012",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_quantitative",
+        "source_skill": "quantitative_evidence"
+      },
+      {
+        "id": "R13-RW-013",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inference"
+      },
+      {
+        "id": "R13-RW-014",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inference"
+      },
+      {
+        "id": "R13-RW-015",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inference"
+      },
+      {
+        "id": "R13-RW-016",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inference"
+      },
+      {
+        "id": "R13-RW-017",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-018",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-019",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-020",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-021",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-022",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-023",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-024",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "purpose"
+      },
+      {
+        "id": "R13-RW-025",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "purpose"
+      },
+      {
+        "id": "R13-RW-026",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "purpose"
+      },
+      {
+        "id": "R13-RW-027",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "purpose"
+      },
+      {
+        "id": "R13-RW-028",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "structure"
+      },
+      {
+        "id": "R13-RW-029",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "purpose"
+      },
+      {
+        "id": "R13-RW-030",
+        "domain": "Craft and Structure",
+        "skill": "cross_text_connections",
+        "source_skill": "cross_text"
+      },
+      {
+        "id": "R13-RW-031",
+        "domain": "Craft and Structure",
+        "skill": "cross_text_connections",
+        "source_skill": "cross_text"
+      },
+      {
+        "id": "R13-RW-032",
+        "domain": "Craft and Structure",
+        "skill": "cross_text_connections",
+        "source_skill": "cross_text"
+      },
+      {
+        "id": "R13-RW-033",
+        "domain": "Craft and Structure",
+        "skill": "cross_text_connections",
+        "source_skill": "cross_text"
+      },
+      {
+        "id": "R13-RW-034",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-035",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-036",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-037",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-038",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-039",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-040",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-041",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-042",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-043",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-044",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-045",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-046",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-047",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-048",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-049",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-050",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-051",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-052",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-053",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-054",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-055",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-056",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-057",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-058",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-059",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-060",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-061",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inference"
+      },
+      {
+        "id": "R13-RW-062",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-063",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-064",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-065",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central_ideas"
+      },
+      {
+        "id": "R13-RW-066",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inferences"
+      },
+      {
+        "id": "R13-RW-067",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_quantitative",
+        "source_skill": "command_of_evidence_quantitative"
+      },
+      {
+        "id": "R13-RW-068",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inferences"
+      },
+      {
+        "id": "R13-RW-069",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central_ideas"
+      },
+      {
+        "id": "R13-RW-070",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words_in_context"
+      },
+      {
+        "id": "R13-RW-071",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "text_structure_purpose"
+      },
+      {
+        "id": "R13-RW-072",
+        "domain": "Craft and Structure",
+        "skill": "cross_text_connections",
+        "source_skill": "cross_text_connections"
+      },
+      {
+        "id": "R13-RW-073",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words_in_context"
+      },
+      {
+        "id": "R13-RW-074",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "text_structure_purpose"
+      },
+      {
+        "id": "R13-RW-075",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transitions"
+      },
+      {
+        "id": "R13-RW-076",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "rhetorical_synthesis"
+      },
+      {
+        "id": "R13-RW-077",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transitions"
+      },
+      {
+        "id": "R13-RW-078",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "rhetorical_synthesis"
+      },
+      {
+        "id": "R13-RW-079",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transitions"
+      },
+      {
+        "id": "R13-RW-080",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form_structure_sense"
+      },
+      {
+        "id": "R13-RW-081",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-082",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form_structure_sense"
+      },
+      {
+        "id": "R13-RW-083",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-084",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form_structure_sense"
+      },
+      {
+        "id": "R13-RW-085",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_textual",
+        "source_skill": "command_of_evidence_textual"
+      },
+      {
+        "id": "R13-RW-086",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inferences"
+      },
+      {
+        "id": "R13-RW-087",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_quantitative",
+        "source_skill": "command_of_evidence_quantitative"
+      },
+      {
+        "id": "R13-RW-088",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central_ideas"
+      },
+      {
+        "id": "R13-RW-089",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inferences"
+      },
+      {
+        "id": "R13-RW-090",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words_in_context"
+      },
+      {
+        "id": "R13-RW-091",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words_in_context"
+      },
+      {
+        "id": "R13-RW-092",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "text_structure_purpose"
+      },
+      {
+        "id": "R13-RW-093",
+        "domain": "Craft and Structure",
+        "skill": "cross_text_connections",
+        "source_skill": "cross_text_connections"
+      },
+      {
+        "id": "R13-RW-094",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words_in_context"
+      },
+      {
+        "id": "R13-RW-095",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transitions"
+      },
+      {
+        "id": "R13-RW-096",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "rhetorical_synthesis"
+      },
+      {
+        "id": "R13-RW-097",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transitions"
+      },
+      {
+        "id": "R13-RW-098",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "rhetorical_synthesis"
+      },
+      {
+        "id": "R13-RW-099",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transitions"
+      },
+      {
+        "id": "R13-RW-100",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form_structure_sense"
+      },
+      {
+        "id": "R13-RW-101",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-102",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form_structure_sense"
+      },
+      {
+        "id": "R13-RW-103",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-104",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form_structure_sense"
+      },
+      {
+        "id": "R13-RW-105",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_textual",
+        "source_skill": "textual_evidence"
+      },
+      {
+        "id": "R13-RW-106",
+        "domain": "Information and Ideas",
+        "skill": "command_of_evidence_quantitative",
+        "source_skill": "quantitative_evidence"
+      },
+      {
+        "id": "R13-RW-107",
+        "domain": "Information and Ideas",
+        "skill": "inferences",
+        "source_skill": "inference"
+      },
+      {
+        "id": "R13-RW-108",
+        "domain": "Information and Ideas",
+        "skill": "central_ideas_and_details",
+        "source_skill": "central"
+      },
+      {
+        "id": "R13-RW-109",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-110",
+        "domain": "Craft and Structure",
+        "skill": "text_structure_and_purpose",
+        "source_skill": "purpose"
+      },
+      {
+        "id": "R13-RW-111",
+        "domain": "Craft and Structure",
+        "skill": "cross_text_connections",
+        "source_skill": "cross_text"
+      },
+      {
+        "id": "R13-RW-112",
+        "domain": "Craft and Structure",
+        "skill": "words_in_context",
+        "source_skill": "words"
+      },
+      {
+        "id": "R13-RW-113",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-114",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-115",
+        "domain": "Expression of Ideas",
+        "skill": "rhetorical_synthesis",
+        "source_skill": "synthesis"
+      },
+      {
+        "id": "R13-RW-116",
+        "domain": "Expression of Ideas",
+        "skill": "transitions",
+        "source_skill": "transition"
+      },
+      {
+        "id": "R13-RW-117",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-118",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      },
+      {
+        "id": "R13-RW-119",
+        "domain": "Standard English Conventions",
+        "skill": "form_structure_and_sense",
+        "source_skill": "form"
+      },
+      {
+        "id": "R13-RW-120",
+        "domain": "Standard English Conventions",
+        "skill": "boundaries",
+        "source_skill": "boundaries"
+      }
+    ],
+    "unmapped_ids": []
+  },
+  "math": {
+    "source_path": "practice/question_bank/r13_2_sat_math.json",
+    "source_blob_sha": "43e57812727115d8a877ab9a3dab8b2ef9ff0f83",
+    "count": 60,
+    "domains": [
+      {
+        "domain": "Algebra",
+        "approx_percent": 35,
+        "official_skill_ids": [
+          "linear_equations_one_variable",
+          "linear_equations_two_variables",
+          "linear_functions",
+          "systems_two_linear_equations",
+          "linear_inequalities"
+        ],
+        "observed_domain_count": 21
+      },
+      {
+        "domain": "Advanced Math",
+        "approx_percent": 35,
+        "official_skill_ids": [
+          "equivalent_expressions",
+          "nonlinear_equations_and_systems",
+          "nonlinear_functions"
+        ],
+        "observed_domain_count": 21
+      },
+      {
+        "domain": "Problem-Solving and Data Analysis",
+        "approx_percent": 15,
+        "official_skill_ids": [
+          "ratios_rates_proportions_units",
+          "percentages",
+          "one_variable_data",
+          "two_variable_data",
+          "probability_and_conditional_probability",
+          "sample_inference_and_margin_of_error",
+          "evaluating_statistical_claims"
+        ],
+        "observed_domain_count": 9
+      },
+      {
+        "domain": "Geometry and Trigonometry",
+        "approx_percent": 15,
+        "official_skill_ids": [
+          "area_and_volume",
+          "lines_angles_triangles",
+          "right_triangles_and_trigonometry",
+          "circles"
+        ],
+        "observed_domain_count": 9
+      }
+    ],
+    "skill_mapping_status": "PENDING_ITEM_LEVEL_CONTENT_REVIEW"
+  },
+  "limitations": [
+    "Alias mapping is an author candidate, not independent semantic qualification.",
+    "Other 12 registered banks not mapped in this increment.",
+    "Official percentage weights approximate; 600 training counts are project targets.",
+    "No operational item calibration or score equivalence."
+  ]
+}
