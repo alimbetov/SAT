@@ -411,6 +411,104 @@
       "transfer": {
         "stem_en": "They have a dog. ___ dog is small.",
         "answer_en": "Their"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Притяжательное определение ставится перед существительным.",
+          "kk": "Тәуелдік анықтауыш зат есімнің алдында тұрады.",
+          "en": "A possessive determiner precedes a noun."
+        },
+        "hint": {
+          "ru": "После пропуска есть существительное; нужен определитель, не самостоятельное местоимение.",
+          "kk": "Бос орыннан кейін зат есім бар; дербес есімдік емес, анықтауыш керек.",
+          "en": "A noun follows the blank; use a determiner, not a standalone pronoun."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Кому принадлежит classroom? Посмотри на We.",
+            "kk": "Classroom кімге тиесілі? We сөзіне қара.",
+            "en": "Who owns the classroom? Look at We."
+          },
+          {
+            "ru": "После пропуска есть существительное; нужен определитель, не самостоятельное местоимение.",
+            "kk": "Бос орыннан кейін зат есім бар; дербес есімдік емес, анықтауыш керек.",
+            "en": "A noun follows the blank; use a determiner, not a standalone pronoun."
+          },
+          {
+            "ru": "Сопоставь we → our, they → their.",
+            "kk": "We → our, they → their сәйкестігін қара.",
+            "en": "Compare we → our, they → their."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Кому принадлежит classroom? Посмотри на We.",
+            "kk": "Classroom кімге тиесілі? We сөзіне қара.",
+            "en": "Who owns the classroom? Look at We."
+          },
+          {
+            "ru": "После пропуска есть существительное; нужен определитель, не самостоятельное местоимение.",
+            "kk": "Бос орыннан кейін зат есім бар; дербес есімдік емес, анықтауыш керек.",
+            "en": "A noun follows the blank; use a determiner, not a standalone pronoun."
+          },
+          {
+            "ru": "We обозначает владельцев, а classroom — принадлежащий им предмет. Our classroom означает наш класс.",
+            "kk": "We иелерін, classroom оларға тиесілі затты білдіреді. Our classroom — біздің сынып.",
+            "en": "We identifies the owners; classroom identifies the possession. Our classroom expresses that relationship."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: We have a new classroom. Our classroom is large.",
+          "kk": "Толық сөйлем: We have a new classroom. Our classroom is large.",
+          "en": "Complete sentence: We have a new classroom. Our classroom is large."
+        },
+        "trap": {
+          "ru": "Не выбирай форму только по знакомому слову: Us — объектная форма.",
+          "kk": "Тек таныс сөзге қарап таңдама: Us толықтауыш формасы.",
+          "en": "Do not choose by familiarity alone: Us is an object form."
+        },
+        "alternative": {
+          "ru": "Сопоставь we → our, they → their.",
+          "kk": "We → our, they → their сәйкестігін қара.",
+          "en": "Compare we → our, they → their."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: They have a dog. ___ dog is small.",
+            "kk": "Бос орынды толтыр: They have a dog. ___ dog is small.",
+            "en": "Complete: They have a dog. ___ dog is small."
+          },
+          "answer": "Their",
+          "solution": {
+            "ru": "Примени то же правило: They have a dog. Their dog is small.",
+            "kk": "Сол ережені қолдан: They have a dog. Their dog is small.",
+            "en": "Apply the same rule: They have a dog. Their dog is small."
+          }
+        },
+        "option_rationales": {
+          "Our": {
+            "ru": "Our стоит перед существительным.",
+            "kk": "Our зат есім алдында тұрады.",
+            "en": "Our precedes a noun."
+          },
+          "Us": {
+            "ru": "Us — объектная форма.",
+            "kk": "Us толықтауыш формасы.",
+            "en": "Us is an object form."
+          },
+          "We": {
+            "ru": "We — подлежащее.",
+            "kk": "We бастауыш формасы.",
+            "en": "We is a subject form."
+          },
+          "Ours": {
+            "ru": "Ours заменяет целую именную группу.",
+            "kk": "Ours тұтас есім тобын алмастырады.",
+            "en": "Ours replaces an entire noun phrase."
+          }
+        }
       }
     },
     {
@@ -440,6 +538,104 @@
       "transfer": {
         "stem_en": "The doors ___ closed.",
         "answer_en": "are"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В Present Simple глагол be согласуется с подлежащим: I am, he/she/it is, we/you/they are.",
+          "kk": "Present Simple-де be бастауышпен қиысады: I am, he/she/it is, we/you/they are.",
+          "en": "Present simple be agrees with the subject: I am, he/she/it is, we/you/they are."
+        },
+        "hint": {
+          "ru": "Open здесь описывает состояние, а не действие.",
+          "kk": "Open мұнда әрекетті емес, күйді білдіреді.",
+          "en": "Open describes a state here, not an action."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сколько окон обозначает two windows?",
+            "kk": "Two windows неше терезені білдіреді?",
+            "en": "How many windows does two windows refer to?"
+          },
+          {
+            "ru": "Open здесь описывает состояние, а не действие.",
+            "kk": "Open мұнда әрекетті емес, күйді білдіреді.",
+            "en": "Open describes a state here, not an action."
+          },
+          {
+            "ru": "Замени two windows местоимением they и выбери соответствующую форму be.",
+            "kk": "Two windows орнына they қойып, be формасын таңда.",
+            "en": "Replace two windows with they and choose the matching form of be."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сколько окон обозначает two windows?",
+            "kk": "Two windows неше терезені білдіреді?",
+            "en": "How many windows does two windows refer to?"
+          },
+          {
+            "ru": "Open здесь описывает состояние, а не действие.",
+            "kk": "Open мұнда әрекетті емес, күйді білдіреді.",
+            "en": "Open describes a state here, not an action."
+          },
+          {
+            "ru": "Windows — множественное число; open — прилагательное. Нужна связка are: окна открыты.",
+            "kk": "Windows көпше түрде; open сын есім. Are байланыстырғышы қажет: терезелер ашық.",
+            "en": "Windows is plural; open is an adjective. The linking verb is are."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The two windows are open.",
+          "kk": "Толық сөйлем: The two windows are open.",
+          "en": "Complete sentence: The two windows are open."
+        },
+        "trap": {
+          "ru": "Не выбирай форму только по знакомому слову: Is относится к единственному числу.",
+          "kk": "Тек таныс сөзге қарап таңдама: Is жекеше түрге қатысты.",
+          "en": "Do not choose by familiarity alone: Is agrees with a singular third-person subject."
+        },
+        "alternative": {
+          "ru": "Замени two windows местоимением they и выбери соответствующую форму be.",
+          "kk": "Two windows орнына they қойып, be формасын таңда.",
+          "en": "Replace two windows with they and choose the matching form of be."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The doors ___ closed.",
+            "kk": "Бос орынды толтыр: The doors ___ closed.",
+            "en": "Complete: The doors ___ closed."
+          },
+          "answer": "are",
+          "solution": {
+            "ru": "Примени то же правило: The doors are closed.",
+            "kk": "Сол ережені қолдан: The doors are closed.",
+            "en": "Apply the same rule: The doors are closed."
+          }
+        },
+        "option_rationales": {
+          "is": {
+            "ru": "Is относится к единственному числу.",
+            "kk": "Is жекеше түрге қатысты.",
+            "en": "Is agrees with a singular third-person subject."
+          },
+          "am": {
+            "ru": "Am употребляется с I.",
+            "kk": "Am I-мен қолданылады.",
+            "en": "Am agrees with I."
+          },
+          "are": {
+            "ru": "Are согласуется с windows.",
+            "kk": "Are windows сөзімен қиысады.",
+            "en": "Are agrees with windows."
+          },
+          "be": {
+            "ru": "Be — исходная форма, не личная форма здесь.",
+            "kk": "Be негізгі форма, мұнда жіктелген форма емес.",
+            "en": "Be is the base form, not the finite form needed here."
+          }
+        }
       }
     },
     {
@@ -469,6 +665,104 @@
       "transfer": {
         "stem_en": "___ her book on the shelf?",
         "answer_en": "Is"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В общем вопросе с be личная форма be перемещается перед подлежащим.",
+          "kk": "Be бар жалпы сұрақта жіктелген be бастауыш алдына шығады.",
+          "en": "In a yes/no question with be, the finite form precedes the subject."
+        },
+        "hint": {
+          "ru": "Bag обозначает один предмет; under the desk описывает место.",
+          "kk": "Bag бір затты білдіреді; under the desk орнын сипаттайды.",
+          "en": "Bag is singular; under the desk describes location."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Найди подлежащее: your bag.",
+            "kk": "Бастауышты тап: your bag.",
+            "en": "Identify the subject: your bag."
+          },
+          {
+            "ru": "Bag обозначает один предмет; under the desk описывает место.",
+            "kk": "Bag бір затты білдіреді; under the desk орнын сипаттайды.",
+            "en": "Bag is singular; under the desk describes location."
+          },
+          {
+            "ru": "Составь утверждение Your bag ... under the desk, затем перенеси связку в начало.",
+            "kk": "Your bag ... under the desk хабарлы сөйлемін құрып, байланыстырғышты басына шығар.",
+            "en": "Form Your bag ... under the desk, then move the linking verb to the front."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Найди подлежащее: your bag.",
+            "kk": "Бастауышты тап: your bag.",
+            "en": "Identify the subject: your bag."
+          },
+          {
+            "ru": "Bag обозначает один предмет; under the desk описывает место.",
+            "kk": "Bag бір затты білдіреді; under the desk орнын сипаттайды.",
+            "en": "Bag is singular; under the desk describes location."
+          },
+          {
+            "ru": "Bag соответствует it. В утверждении используется is; вопрос начинается с Is. Твоя сумка под партой?",
+            "kk": "Bag it есімдігіне сәйкес. Хабарлы сөйлемде is, сұрақ басында Is қолданылады. Сөмкең партаның астында ма?",
+            "en": "Bag corresponds to it. The statement uses is; the question begins with Is."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: Is your bag under the desk?",
+          "kk": "Толық сөйлем: Is your bag under the desk?",
+          "en": "Complete sentence: Is your bag under the desk?"
+        },
+        "trap": {
+          "ru": "Не выбирай форму только по знакомому слову: Are требует множественного подлежащего или you.",
+          "kk": "Тек таныс сөзге қарап таңдама: Are көпше бастауышпен немесе you-мен қолданылады.",
+          "en": "Do not choose by familiarity alone: Are agrees with plural subjects or you."
+        },
+        "alternative": {
+          "ru": "Составь утверждение Your bag ... under the desk, затем перенеси связку в начало.",
+          "kk": "Your bag ... under the desk хабарлы сөйлемін құрып, байланыстырғышты басына шығар.",
+          "en": "Form Your bag ... under the desk, then move the linking verb to the front."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ her book on the shelf?",
+            "kk": "Бос орынды толтыр: ___ her book on the shelf?",
+            "en": "Complete: ___ her book on the shelf?"
+          },
+          "answer": "Is",
+          "solution": {
+            "ru": "Примени то же правило: Is her book on the shelf?",
+            "kk": "Сол ережені қолдан: Is her book on the shelf?",
+            "en": "Apply the same rule: Is her book on the shelf?"
+          }
+        },
+        "option_rationales": {
+          "Is": {
+            "ru": "Is согласуется с bag.",
+            "kk": "Is bag сөзімен қиысады.",
+            "en": "Is agrees with bag."
+          },
+          "Are": {
+            "ru": "Are требует множественного подлежащего или you.",
+            "kk": "Are көпше бастауышпен немесе you-мен қолданылады.",
+            "en": "Are agrees with plural subjects or you."
+          },
+          "Am": {
+            "ru": "Am используется с I.",
+            "kk": "Am I-мен қолданылады.",
+            "en": "Am agrees with I."
+          },
+          "Do": {
+            "ru": "Do требует смыслового глагола, которого здесь нет.",
+            "kk": "Do мұнда жоқ мағыналы етістікті қажет етеді.",
+            "en": "Do requires a lexical verb, absent here."
+          }
+        }
       }
     },
     {
@@ -498,6 +792,104 @@
       "transfer": {
         "stem_en": "The shop ___ at ten every day. (close)",
         "answer_en": "closes"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В Present Simple для третьего лица единственного числа обычный глагол получает -s или -es.",
+          "kk": "Present Simple-де үшінші жақ жекеше түрінде етістікке -s не -es жалғанады.",
+          "en": "Present simple lexical verbs take -s or -es with third-person singular subjects."
+        },
+        "hint": {
+          "ru": "The museum можно заменить it.",
+          "kk": "The museum орнына it қоюға болады.",
+          "en": "The museum can be replaced by it."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Every day обозначает регулярное действие.",
+            "kk": "Every day тұрақты әрекетті білдіреді.",
+            "en": "Every day signals a routine."
+          },
+          {
+            "ru": "The museum можно заменить it.",
+            "kk": "The museum орнына it қоюға болады.",
+            "en": "The museum can be replaced by it."
+          },
+          {
+            "ru": "Сравни I open и it ...; проверь, что at уже стоит после пропуска.",
+            "kk": "I open және it ... салыстыр; at бос орыннан кейін тұрғанын тексер.",
+            "en": "Compare I open and it ...; notice at already follows the blank."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Every day обозначает регулярное действие.",
+            "kk": "Every day тұрақты әрекетті білдіреді.",
+            "en": "Every day signals a routine."
+          },
+          {
+            "ru": "The museum можно заменить it.",
+            "kk": "The museum орнына it қоюға болады.",
+            "en": "The museum can be replaced by it."
+          },
+          {
+            "ru": "Museum — единственное число, every day — расписание. Opens — личная форма: музей открывается в девять каждый день.",
+            "kk": "Museum жекеше, every day кестені білдіреді. Opens жіктелген форма: музей күн сайын тоғызда ашылады.",
+            "en": "Museum is singular and every day signals a schedule. Opens is the finite form."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: The museum opens at nine every day.",
+          "kk": "Толық сөйлем: The museum opens at nine every day.",
+          "en": "Complete sentence: The museum opens at nine every day."
+        },
+        "trap": {
+          "ru": "Не выбирай форму только по знакомому слову: Open не имеет окончания третьего лица.",
+          "kk": "Тек таныс сөзге қарап таңдама: Open үшінші жақ жалғауынсыз.",
+          "en": "Do not choose by familiarity alone: Open lacks third-person singular -s."
+        },
+        "alternative": {
+          "ru": "Сравни I open и it ...; проверь, что at уже стоит после пропуска.",
+          "kk": "I open және it ... салыстыр; at бос орыннан кейін тұрғанын тексер.",
+          "en": "Compare I open and it ...; notice at already follows the blank."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The shop ___ at ten every day. (close)",
+            "kk": "Бос орынды толтыр: The shop ___ at ten every day. (close)",
+            "en": "Complete: The shop ___ at ten every day. (close)"
+          },
+          "answer": "closes",
+          "solution": {
+            "ru": "Примени то же правило: The shop closes at ten every day. (close)",
+            "kk": "Сол ережені қолдан: The shop closes at ten every day. (close)",
+            "en": "Apply the same rule: The shop closes at ten every day. (close)"
+          }
+        },
+        "option_rationales": {
+          "open": {
+            "ru": "Open не имеет окончания третьего лица.",
+            "kk": "Open үшінші жақ жалғауынсыз.",
+            "en": "Open lacks third-person singular -s."
+          },
+          "opening": {
+            "ru": "Opening без вспомогательного глагола не образует сказуемое.",
+            "kk": "Opening көмекші етістіксіз баяндауыш болмайды.",
+            "en": "Opening lacks an auxiliary."
+          },
+          "is open at": {
+            "ru": "Is open at создаёт повтор at at.",
+            "kk": "Is open at нұсқасы at at қайталауын тудырады.",
+            "en": "Is open at duplicates the existing at."
+          },
+          "opens": {
+            "ru": "Opens согласуется с museum.",
+            "kk": "Opens museum сөзімен қиысады.",
+            "en": "Opens agrees with museum."
+          }
+        }
       }
     },
     {
@@ -527,6 +919,104 @@
       "transfer": {
         "stem_en": "My friends ___ drink tea. (negative)",
         "answer_en": "don't"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Отрицание Present Simple: do/does + not + исходная форма глагола.",
+          "kk": "Present Simple болымсыздығы: do/does + not + етістіктің негізгі формасы.",
+          "en": "Present simple negation uses do/does + not + base verb."
+        },
+        "hint": {
+          "ru": "Eat — смысловой глагол, поэтому отрицание требует вспомогательного do.",
+          "kk": "Eat мағыналы етістік, болымсыздыққа do көмекшісі керек.",
+          "en": "Eat is a lexical verb, so negation requires do-support."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Cousins — один человек или несколько?",
+            "kk": "Cousins бір адам ба, бірнеше ме?",
+            "en": "Is cousins singular or plural?"
+          },
+          {
+            "ru": "Eat — смысловой глагол, поэтому отрицание требует вспомогательного do.",
+            "kk": "Eat мағыналы етістік, болымсыздыққа do көмекшісі керек.",
+            "en": "Eat is a lexical verb, so negation requires do-support."
+          },
+          {
+            "ru": "Сравни they do not и he does not; выбери согласование.",
+            "kk": "They do not және he does not салыстыр; қиысуды таңда.",
+            "en": "Compare they do not and he does not; choose agreement."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Cousins — один человек или несколько?",
+            "kk": "Cousins бір адам ба, бірнеше ме?",
+            "en": "Is cousins singular or plural?"
+          },
+          {
+            "ru": "Eat — смысловой глагол, поэтому отрицание требует вспомогательного do.",
+            "kk": "Eat мағыналы етістік, болымсыздыққа do көмекшісі керек.",
+            "en": "Eat is a lexical verb, so negation requires do-support."
+          },
+          {
+            "ru": "Cousins соответствует they; do not сокращается до don't. Мои двоюродные братья и сёстры не едят мясо.",
+            "kk": "Cousins they-ге сәйкес; do not қысқартылып don't болады. Менің немере туыстарым ет жемейді.",
+            "en": "Cousins corresponds to they; do not contracts to don't."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: My cousins don't eat meat.",
+          "kk": "Толық сөйлем: My cousins don't eat meat.",
+          "en": "Complete sentence: My cousins don't eat meat."
+        },
+        "trap": {
+          "ru": "Не выбирай форму только по знакомому слову: Doesn't требует третьего лица единственного числа.",
+          "kk": "Тек таныс сөзге қарап таңдама: Doesn't үшінші жақ жекеше түріне қажет.",
+          "en": "Do not choose by familiarity alone: Doesn't requires third-person singular."
+        },
+        "alternative": {
+          "ru": "Сравни they do not и he does not; выбери согласование.",
+          "kk": "They do not және he does not салыстыр; қиысуды таңда.",
+          "en": "Compare they do not and he does not; choose agreement."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: My friends ___ drink tea. (negative)",
+            "kk": "Бос орынды толтыр: My friends ___ drink tea. (negative)",
+            "en": "Complete: My friends ___ drink tea. (negative)"
+          },
+          "answer": "don't",
+          "solution": {
+            "ru": "Примени то же правило: My friends don't drink tea. (negative)",
+            "kk": "Сол ережені қолдан: My friends don't drink tea. (negative)",
+            "en": "Apply the same rule: My friends don't drink tea. (negative)"
+          }
+        },
+        "option_rationales": {
+          "doesn't": {
+            "ru": "Doesn't требует третьего лица единственного числа.",
+            "kk": "Doesn't үшінші жақ жекеше түріне қажет.",
+            "en": "Doesn't requires third-person singular."
+          },
+          "don't": {
+            "ru": "Don't согласуется с cousins.",
+            "kk": "Don't cousins сөзімен қиысады.",
+            "en": "Don't agrees with cousins."
+          },
+          "isn't": {
+            "ru": "Isn't не образует отрицание eat.",
+            "kk": "Isn't eat болымсыздығын жасамайды.",
+            "en": "Isn't cannot negate base eat here."
+          },
+          "not": {
+            "ru": "Not без вспомогательного глагола недостаточно.",
+            "kk": "Not көмекші етістіксіз жеткіліксіз.",
+            "en": "Not alone lacks the auxiliary."
+          }
+        }
       }
     },
     {
@@ -556,6 +1046,104 @@
       "transfer": {
         "stem_en": "When ___ the lesson start?",
         "answer_en": "does"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В вопросе Present Simple: вопросительное слово + do/does + подлежащее + исходный глагол.",
+          "kk": "Present Simple сұрағы: сұрау сөзі + do/does + бастауыш + негізгі етістік.",
+          "en": "Present simple question: wh-word + do/does + subject + base verb."
+        },
+        "hint": {
+          "ru": "Train — единственное число; leave уже стоит в исходной форме.",
+          "kk": "Train жекеше, leave негізгі формада тұр.",
+          "en": "Train is singular; leave is already in base form."
+        },
+        "progressive_hints": [
+          {
+            "ru": "On Mondays обозначает регулярность.",
+            "kk": "On Mondays тұрақтылықты білдіреді.",
+            "en": "On Mondays signals a routine."
+          },
+          {
+            "ru": "Train — единственное число; leave уже стоит в исходной форме.",
+            "kk": "Train жекеше, leave негізгі формада тұр.",
+            "en": "Train is singular; leave is already in base form."
+          },
+          {
+            "ru": "Выбери вспомогательный глагол для it в вопросе Present Simple.",
+            "kk": "Present Simple сұрағында it үшін көмекші етістікті таңда.",
+            "en": "Choose the auxiliary for it in a present simple question."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "On Mondays обозначает регулярность.",
+            "kk": "On Mondays тұрақтылықты білдіреді.",
+            "en": "On Mondays signals a routine."
+          },
+          {
+            "ru": "Train — единственное число; leave уже стоит в исходной форме.",
+            "kk": "Train жекеше, leave негізгі формада тұр.",
+            "en": "Train is singular; leave is already in base form."
+          },
+          {
+            "ru": "Train соответствует it, поэтому используется does; leave остаётся без -s. Во сколько поезд отправляется по понедельникам?",
+            "kk": "Train it-ке сәйкес, does қолданылады; leave -s жалғауынсыз қалады. Пойыз дүйсенбіде нешеде жүреді?",
+            "en": "Train corresponds to it, so does carries agreement and leave remains in base form."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: What time does the train leave on Mondays?",
+          "kk": "Толық сөйлем: What time does the train leave on Mondays?",
+          "en": "Complete sentence: What time does the train leave on Mondays?"
+        },
+        "trap": {
+          "ru": "Не выбирай форму только по знакомому слову: Do не согласуется с train.",
+          "kk": "Тек таныс сөзге қарап таңдама: Do train сөзімен қиыспайды.",
+          "en": "Do not choose by familiarity alone: Do does not agree with train."
+        },
+        "alternative": {
+          "ru": "Выбери вспомогательный глагол для it в вопросе Present Simple.",
+          "kk": "Present Simple сұрағында it үшін көмекші етістікті таңда.",
+          "en": "Choose the auxiliary for it in a present simple question."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: When ___ the lesson start?",
+            "kk": "Бос орынды толтыр: When ___ the lesson start?",
+            "en": "Complete: When ___ the lesson start?"
+          },
+          "answer": "does",
+          "solution": {
+            "ru": "Примени то же правило: When does the lesson start?",
+            "kk": "Сол ережені қолдан: When does the lesson start?",
+            "en": "Apply the same rule: When does the lesson start?"
+          }
+        },
+        "option_rationales": {
+          "do": {
+            "ru": "Do не согласуется с train.",
+            "kk": "Do train сөзімен қиыспайды.",
+            "en": "Do does not agree with train."
+          },
+          "is": {
+            "ru": "Is потребовал бы другой конструкции, например leaving.",
+            "kk": "Is leaving сияқты басқа құрылымды қажет етеді.",
+            "en": "Is would require another construction, such as leaving."
+          },
+          "does": {
+            "ru": "Does согласуется и оставляет leave в основной форме.",
+            "kk": "Does қиысады және leave негізгі формада қалады.",
+            "en": "Does agrees and leaves leave in base form."
+          },
+          "has": {
+            "ru": "Has потребовал бы причастия left.",
+            "kk": "Has left есімшесін қажет етеді.",
+            "en": "Has would require the participle left."
+          }
+        }
       }
     },
     {
@@ -585,6 +1173,104 @@
       "transfer": {
         "stem_en": "I know that boy. I often help ___.",
         "answer_en": "him"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После переходного глагола используется объектная форма местоимения.",
+          "kk": "Сабақты етістіктен кейін есімдіктің толықтауыш формасы қолданылады.",
+          "en": "A transitive verb takes an object pronoun."
+        },
+        "hint": {
+          "ru": "I выполняет действие help; студенты получают помощь.",
+          "kk": "I help әрекетін орындайды; студенттер көмек алады.",
+          "en": "I performs help; the students receive it."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Кого обозначает those students?",
+            "kk": "Those students кімді білдіреді?",
+            "en": "Who does those students refer to?"
+          },
+          {
+            "ru": "I выполняет действие help; студенты получают помощь.",
+            "kk": "I help әрекетін орындайды; студенттер көмек алады.",
+            "en": "I performs help; the students receive it."
+          },
+          {
+            "ru": "Сравни they как подлежащее и объектную форму после глагола.",
+            "kk": "They бастауыш формасын етістіктен кейінгі толықтауыш формасымен салыстыр.",
+            "en": "Compare subject they with the object form after a verb."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Кого обозначает those students?",
+            "kk": "Those students кімді білдіреді?",
+            "en": "Who does those students refer to?"
+          },
+          {
+            "ru": "I выполняет действие help; студенты получают помощь.",
+            "kk": "I help әрекетін орындайды; студенттер көмек алады.",
+            "en": "I performs help; the students receive it."
+          },
+          {
+            "ru": "Those students — множественное число, объект help. Them: я часто помогаю им.",
+            "kk": "Those students көпше түрде, help толықтауышы. Them: мен оларға жиі көмектесемін.",
+            "en": "Those students is plural and the object of help. Them is required."
+          }
+        ],
+        "check": {
+          "ru": "Полное предложение: I know those students. I often help them.",
+          "kk": "Толық сөйлем: I know those students. I often help them.",
+          "en": "Complete sentence: I know those students. I often help them."
+        },
+        "trap": {
+          "ru": "Не выбирай форму только по знакомому слову: They — подлежащее.",
+          "kk": "Тек таныс сөзге қарап таңдама: They бастауыш.",
+          "en": "Do not choose by familiarity alone: They is a subject pronoun."
+        },
+        "alternative": {
+          "ru": "Сравни they как подлежащее и объектную форму после глагола.",
+          "kk": "They бастауыш формасын етістіктен кейінгі толықтауыш формасымен салыстыр.",
+          "en": "Compare subject they with the object form after a verb."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I know that boy. I often help ___.",
+            "kk": "Бос орынды толтыр: I know that boy. I often help ___.",
+            "en": "Complete: I know that boy. I often help ___."
+          },
+          "answer": "him",
+          "solution": {
+            "ru": "Примени то же правило: I know that boy. I often help him.",
+            "kk": "Сол ережені қолдан: I know that boy. I often help him.",
+            "en": "Apply the same rule: I know that boy. I often help him."
+          }
+        },
+        "option_rationales": {
+          "they": {
+            "ru": "They — подлежащее.",
+            "kk": "They бастауыш.",
+            "en": "They is a subject pronoun."
+          },
+          "them": {
+            "ru": "Them — объектная форма.",
+            "kk": "Them толықтауыш формасы.",
+            "en": "Them is the object form."
+          },
+          "their": {
+            "ru": "Their требует существительного.",
+            "kk": "Their зат есімді қажет етеді.",
+            "en": "Their requires a noun."
+          },
+          "theirs": {
+            "ru": "Theirs обозначает принадлежность.",
+            "kk": "Theirs тиесілілікті білдіреді.",
+            "en": "Theirs expresses possession."
+          }
+        }
       }
     },
     {
