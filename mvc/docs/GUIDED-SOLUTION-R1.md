@@ -72,3 +72,6 @@ Three existing items PV2-MIX-ADV-01–03 receive task-specific trilingual EXTRA,
 
 ## Knowledge Academy R7.2A.5A — Mixed Geometry pilot
 10 task-specific trilingual EXTRA and H1–H3 for PV2-MIX-GEO-01–10. Original question fields, IDs and keys unchanged. Mixed Geometry 10/20, Mixed Math 70/80, Mathematics EXTRA 747/849, Global EXTRA 1067/1169 and individual hints 565/1169 based on prior inventory. Updated JVM and browser fallback assertions. Author checks only; exact SHA CI and independent editorial/leakage review pending.
+
+## Knowledge Academy R7.2B.1 — Timed Mathematics pilot and Mixed fallback recovery
+Mixed Math 80/80 reached by concurrent R7.2A.5 commit. Six original timed items PV2-TIMED-1-01–06 receive localized EXTRA and H1–H3; original fields preserved. Timed Math 6/44. Updated exact EXTRA and transfer assertions; moved stale fallback tests from covered Mixed item to uncovered Timed item 07. Author checks only; exact SHA CI and independent review pending.

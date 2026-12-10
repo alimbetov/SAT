@@ -206,9 +206,9 @@ class SimulatorTests(unittest.TestCase):
 
     def test_coach_fallback_localization_and_profile_isolation(self):
         self.select_hero("Iron Man")
-        self.change_bank("mm", "PV2-MIX-ALG-01")
-        self.page.evaluate("state().positions.mm=70;save();render()")
-        expect(self.page.locator("#meta")).to_contain_text("PV2-MIX-GEO-11")
+        self.change_bank("tm", "PV2-TIMED-1-01")
+        self.page.evaluate("state().positions.tm=6;save();render()")
+        expect(self.page.locator("#meta")).to_contain_text("PV2-TIMED-1-07")
         self.page.locator("#lang").select_option("kk")
         self.page.locator("#coachHint").click()
         self.page.locator("#coachMore").click()
