@@ -42,6 +42,69 @@ RW_TOPICS = {
     "form_structure_sense": ("form", "form_structure_sense"),
 }
 RW_ALIAS = {alias: topic for topic, aliases in RW_TOPICS.items() for alias in aliases}
+# Author-reviewed topic candidates; not approved micro-skill equivalences.
+FOUNDATION_TOPICS = set(["fractions","decimals","integers","order_operations","divisibility","ratios","rates","percent","equations","expressions","geometry","coordinates","patterns","statistics","probability","roots"])
+SAT_MATH_TOPICS = {
+    "linear": "math.alg.linear_equations",
+    "identity": "math.alg.linear_equations",
+    "slope": "math.alg.linear_functions",
+    "intercept": "math.alg.linear_functions",
+    "parallel": "math.alg.linear_functions",
+    "perpendicular": "math.alg.linear_functions",
+    "function_a": "math.alg.linear_functions",
+    "function_b": "math.alg.linear_functions",
+    "systems_x": "math.alg.systems_of_equations",
+    "systems_y": "math.alg.systems_of_equations",
+    "systems_parameter": "math.alg.systems_of_equations",
+    "intersection": "math.alg.systems_of_equations",
+    "inequality": "math.alg.linear_inequalities",
+    "inequality_max": "math.alg.linear_inequalities",
+    "larger_root": "math.adv.quadratics",
+    "no_real_roots": "math.adv.quadratics",
+    "minimum": "math.adv.quadratics",
+    "maximum": "math.adv.quadratics",
+    "nonnegative_root": "math.adv.quadratics",
+    "parameter_a": "math.adv.quadratics",
+    "coefficient": "math.adv.equivalent_expressions",
+    "polynomial_a": "math.adv.polynomial_functions",
+    "growth": "math.adv.exponential_functions",
+    "exponential_t": "math.adv.exponential_functions",
+    "exponential_b": "math.adv.exponential_functions",
+    "rational": "math.adv.rational_expressions_equations",
+    "radical": "math.adv.radicals_and_radical_equations",
+    "smaller_root": "math.adv.absolute_value",
+    "sum_x": "math.adv.nonlinear_equations_systems",
+    "intersections": "math.adv.nonlinear_equations_systems",
+    "rate": "math.psd.ratios_rates_units",
+    "percent": "math.psd.percentages",
+    "mean": "math.psd.one_variable_statistics",
+    "range": "math.psd.one_variable_statistics",
+    "weighted_mean": "math.psd.one_variable_statistics",
+    "residual": "math.psd.two_variable_data_scatterplots",
+    "conditional": "math.psd.probability_conditional_probability",
+    "sampling": "math.psd.sampling_margin_of_error",
+    "margin": "math.psd.sampling_margin_of_error",
+    "angle": "math.geo.lines_angles_triangles",
+    "similarity": "math.geo.lines_angles_triangles",
+    "leg": "math.geo.right_triangles_trigonometry",
+    "sin": "math.geo.right_triangles_trigonometry",
+    "radians": "math.geo.right_triangles_trigonometry",
+    "sector": "math.geo.circles",
+    "radius": "math.geo.circles",
+    "cylinder": "math.geo.area_volume",
+    "volume_ratio": "math.geo.area_volume"
+}
+# Preserve the raw group; classify ambiguous items explicitly, never by name alone.
+SPLIT_CANDIDATES = {
+    ("sm", "inequality_count"): {
+        "R13-SM-016": "math.alg.linear_inequalities",
+        "R13-SM-039": "math.adv.absolute_value",
+    },
+    ("sm", "simplify"): {
+        "R13-SM-029": "math.adv.rational_expressions_equations",
+        "R13-SM-030": "math.adv.equivalent_expressions",
+    },
+}
 METRICS = ("extra", "hints", "mnemonic", "recall", "transfer")
 
 
@@ -52,6 +115,10 @@ def raw_id(bank, skill):
 
 
 def topic_candidate(bank, skill):
+    if bank == "fm" and skill in FOUNDATION_TOPICS:
+        return "math.foundation." + skill
+    if bank == "sm":
+        return SAT_MATH_TOPICS.get(skill)
     if bank in ("dm", "pi"):
         match = re.fullmatch(r"(ALG|ADV|PSD|GEO)-(\d{2})", skill)
         if match:
@@ -103,9 +170,14 @@ def build():
             raise ValueError("Source group count mismatch")
         gid = raw_id(bank, skill)
         parent = topic_candidate(bank, skill)
+        split = SPLIT_CANDIDATES.get((bank, skill), {})
+        if split and set(split) != set(ids):
+            raise ValueError("Split mapping must cover exact source IDs: " + gid)
         entry = {
             "rawGroupId": gid, "bank": bank, "rawSkill": skill,
             "candidateTopicId": parent, "semanticStatus": "PENDING_REVIEW",
+            "questionTopicCandidates": split,
+            "splitRequired": bool(split),
             "questionIds": ids,
             "items": count,
             "coverage": {metric: {"present": row.get(metric, 0),
@@ -141,6 +213,8 @@ def build():
                     "candidateTopics": len(parents),
                     "topicMappedRawGroups": sum(len(v) for v in parents.values()),
                     "topicUnmappedRawGroups": sum(g["candidateTopicId"] is None for g in groups),
+                    "explicitSplitGroups": sum(g["splitRequired"] for g in groups),
+                    "explicitSplitQuestions": sum(len(g["questionTopicCandidates"]) for g in groups),
                     "semanticAcceptedGroups": 0,
                     "smallRawGroups": sum(g["items"] <= 2 for g in groups),
                     "galaxyNodes": inventory["galaxy_nodes"],
@@ -158,7 +232,13 @@ def self_test():
     assert topic_candidate("rw", "transition") == topic_candidate("rw", "transitions")
     assert topic_candidate("rw", "purpose") == topic_candidate("rw", "structure")
     assert topic_candidate("rw", "boundaries") != topic_candidate("rw", "form")
-    assert topic_candidate("sm", "maximum") is None
+    assert topic_candidate("sm", "maximum") == "math.adv.quadratics"
+    assert topic_candidate("sm", "inequality_count") is None
+    assert topic_candidate("sm", "simplify") is None
+    assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
+    assert len(SAT_MATH_TOPICS) == 48
+    assert len(FOUNDATION_TOPICS) == 16
+    assert len(set(SPLIT_CANDIDATES[("sm", "inequality_count")].values())) == 2
     assert topic_candidate("pi", "EN-A1-01") is None
     assert topic_candidate("dm", "ADV-99") is None
     assert raw_id("mm", "Slope") != raw_id("tm", "Slope")
