@@ -9146,6 +9146,514 @@
           }
         }
       }
+    },
+    {
+      "id": "R13-EF-073",
+      "level": "A1",
+      "skill": "irregular_plural",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The farmer has one sheep and the neighbor has three ___.",
+      "options_en": [
+        "sheeps",
+        "sheep",
+        "sheepes",
+        "sheep's"
+      ],
+      "key": "B",
+      "answer_en": "sheep",
+      "explanation": {
+        "en": "The plural is identical to the singular.",
+        "ru": "Множественное число совпадает с единственным.",
+        "kk": "Көпше түрі жекеше түрімен бірдей."
+      },
+      "transfer": {
+        "stem_en": "One deer crossed the road, then two ___. (deer/deers)",
+        "answer_en": "deer"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Some animal nouns have identical singular and plural forms.",
+          "ru": "У некоторых названий животных формы единственного и множественного числа совпадают.",
+          "kk": "Кейбір жануар атауларының жекеше және көпше түрі бірдей."
+        },
+        "hint": {
+          "en": "Look at the number before the gap.",
+          "ru": "Посмотри на число перед пропуском.",
+          "kk": "Бос орын алдындағы санға қара."
+        },
+        "progressive_hints": [
+          {
+            "en": "Look at the number before the gap.",
+            "ru": "Посмотри на число перед пропуском.",
+            "kk": "Бос орын алдындағы санға қара."
+          },
+          {
+            "en": "The noun names an animal with an irregular plural.",
+            "ru": "Это название животного с особой формой множественного числа.",
+            "kk": "Бұл көпше түрі ерекше жануар атауы."
+          },
+          {
+            "en": "Check whether this noun needs any ending in the plural.",
+            "ru": "Проверь, требуется ли этому слову окончание во множественном числе.",
+            "kk": "Бұл сөзге көпше түрде жалғау керек пе, тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Look at the number before the gap.",
+            "ru": "Посмотри на число перед пропуском.",
+            "kk": "Бос орын алдындағы санға қара."
+          },
+          {
+            "en": "The noun names an animal with an irregular plural.",
+            "ru": "Это название животного с особой формой множественного числа.",
+            "kk": "Бұл көпше түрі ерекше жануар атауы."
+          },
+          {
+            "en": "The plural is identical to the singular.",
+            "ru": "Множественное число совпадает с единственным.",
+            "kk": "Көпше түрі жекеше түрімен бірдей."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer: sheep.",
+          "ru": "Проверь выбранный ответ: sheep.",
+          "kk": "Таңдалған жауапты тексер: sheep."
+        },
+        "trap": {
+          "en": "The ending -es is not used here.",
+          "ru": "Окончание -es здесь не используется.",
+          "kk": "Мұнда -es жалғауы қолданылмайды."
+        },
+        "alternative": {
+          "en": "Check whether this noun needs any ending in the plural.",
+          "ru": "Проверь, требуется ли этому слову окончание во множественном числе.",
+          "kk": "Бұл сөзге көпше түрде жалғау керек пе, тексер."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "One deer crossed the road, then two ___. (deer/deers)",
+            "ru": "Выполни задание: One deer crossed the road, then two ___. (deer/deers)",
+            "kk": "Тапсырманы орында: One deer crossed the road, then two ___. (deer/deers)"
+          },
+          "answer": "deer",
+          "solution": {
+            "en": "Deer also has an unchanged plural.",
+            "ru": "Deer также не меняется во множественном числе.",
+            "kk": "Deer сөзінің көпше түрі де өзгермейді."
+          }
+        },
+        "option_rationales": {
+          "sheeps": {
+            "en": "This noun does not take plural -s.",
+            "ru": "Это существительное не получает -s во множественном числе.",
+            "kk": "Бұл зат есім көпше түрде -s қабылдамайды."
+          },
+          "sheep": {
+            "en": "The plural is identical to the singular.",
+            "ru": "Множественное число совпадает с единственным.",
+            "kk": "Көпше түрі жекеше түрімен бірдей."
+          },
+          "sheepes": {
+            "en": "The ending -es is not used here.",
+            "ru": "Окончание -es здесь не используется.",
+            "kk": "Мұнда -es жалғауы қолданылмайды."
+          },
+          "sheep's": {
+            "en": "The apostrophe marks possession, not this plural.",
+            "ru": "Апостроф обозначает принадлежность, а не множественное число.",
+            "kk": "Апостроф көптікті емес, меншіктілікті білдіреді."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-074",
+      "level": "A2",
+      "skill": "frequency_questions",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "___ do the library volunteers meet? — Twice a month.",
+      "options_en": [
+        "How often",
+        "How much",
+        "How long",
+        "How far"
+      ],
+      "key": "A",
+      "answer_en": "How often",
+      "explanation": {
+        "en": "This asks about frequency.",
+        "ru": "Этот вариант спрашивает о частоте.",
+        "kk": "Бұл нұсқа жиілікті сұрайды."
+      },
+      "transfer": {
+        "stem_en": "___ does the ferry depart? — Every hour. (How often/How far)",
+        "answer_en": "How often"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Questions about recurrence use a frequency expression.",
+          "ru": "Вопрос о повторяемости требует выражения частоты.",
+          "kk": "Қайталану туралы сұрақ жиілікті білдіретін тіркесті қажет етеді."
+        },
+        "hint": {
+          "en": "Read the answer before choosing the question phrase.",
+          "ru": "Вначале прочитай ответ.",
+          "kk": "Алдымен жауапты оқы."
+        },
+        "progressive_hints": [
+          {
+            "en": "Read the answer before choosing the question phrase.",
+            "ru": "Вначале прочитай ответ.",
+            "kk": "Алдымен жауапты оқы."
+          },
+          {
+            "en": "Twice a month describes recurrence, not duration.",
+            "ru": "Twice a month обозначает повторяемость, а не длительность.",
+            "kk": "Twice a month ұзақтықты емес, қайталануын білдіреді."
+          },
+          {
+            "en": "Choose the phrase asking about occurrences over time.",
+            "ru": "Выбери выражение, спрашивающее о повторениях за период.",
+            "kk": "Белгілі уақыттағы қайталануды сұрайтын тіркесті таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Read the answer before choosing the question phrase.",
+            "ru": "Вначале прочитай ответ.",
+            "kk": "Алдымен жауапты оқы."
+          },
+          {
+            "en": "Twice a month describes recurrence, not duration.",
+            "ru": "Twice a month обозначает повторяемость, а не длительность.",
+            "kk": "Twice a month ұзақтықты емес, қайталануын білдіреді."
+          },
+          {
+            "en": "This asks about frequency.",
+            "ru": "Этот вариант спрашивает о частоте.",
+            "kk": "Бұл нұсқа жиілікті сұрайды."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer: How often.",
+          "ru": "Проверь выбранный ответ: How often.",
+          "kk": "Таңдалған жауапты тексер: How often."
+        },
+        "trap": {
+          "en": "This asks about quantity or price.",
+          "ru": "Этот вариант спрашивает о количестве или цене.",
+          "kk": "Бұл нұсқа мөлшерді не бағаны сұрайды."
+        },
+        "alternative": {
+          "en": "Choose the phrase asking about occurrences over time.",
+          "ru": "Выбери выражение, спрашивающее о повторениях за период.",
+          "kk": "Белгілі уақыттағы қайталануды сұрайтын тіркесті таңда."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "___ does the ferry depart? — Every hour. (How often/How far)",
+            "ru": "Выполни задание: ___ does the ferry depart? — Every hour. (How often/How far)",
+            "kk": "Тапсырманы орында: ___ does the ferry depart? — Every hour. (How often/How far)"
+          },
+          "answer": "How often",
+          "solution": {
+            "en": "Every hour specifies frequency.",
+            "ru": "Every hour обозначает частоту.",
+            "kk": "Every hour жиілікті білдіреді."
+          }
+        },
+        "option_rationales": {
+          "How often": {
+            "en": "This asks about frequency.",
+            "ru": "Этот вариант спрашивает о частоте.",
+            "kk": "Бұл нұсқа жиілікті сұрайды."
+          },
+          "How much": {
+            "en": "This asks about quantity or price.",
+            "ru": "Этот вариант спрашивает о количестве или цене.",
+            "kk": "Бұл нұсқа мөлшерді не бағаны сұрайды."
+          },
+          "How long": {
+            "en": "This asks about duration.",
+            "ru": "Этот вариант спрашивает о длительности.",
+            "kk": "Бұл нұсқа ұзақтықты сұрайды."
+          },
+          "How far": {
+            "en": "This asks about distance.",
+            "ru": "Этот вариант спрашивает о расстоянии.",
+            "kk": "Бұл нұсқа қашықтықты сұрайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-075",
+      "level": "B1",
+      "skill": "present_perfect_continuous",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "The paint is still wet. The workers are taking a short break after working on the wall all morning. Which sentence emphasizes the ongoing activity?",
+      "options_en": [
+        "They have painted the wall completely.",
+        "They had painted the wall before yesterday.",
+        "They have been painting the wall.",
+        "They will paint the wall tomorrow."
+      ],
+      "key": "C",
+      "answer_en": "They have been painting the wall.",
+      "explanation": {
+        "en": "This emphasizes the recent ongoing activity.",
+        "ru": "Это подчёркивает недавний продолжительный процесс.",
+        "kk": "Бұл жақында жалғасқан әрекет барысын көрсетеді."
+      },
+      "transfer": {
+        "stem_en": "The ground is wet because it ___ all afternoon. (has been raining/will rain)",
+        "answer_en": "has been raining"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Present perfect continuous emphasizes activity extending toward the present rather than completion.",
+          "ru": "Present Perfect Continuous подчёркивает процесс до настоящего, а не завершённость.",
+          "kk": "Present Perfect Continuous аяқталуды емес, осы шаққа дейін созылған әрекетті көрсетеді."
+        },
+        "hint": {
+          "en": "Find the expression connecting the activity to now.",
+          "ru": "Найди выражение, связывающее действие с настоящим.",
+          "kk": "Әрекетті қазіргі уақытпен байланыстыратын тіркесті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find the expression connecting the activity to now.",
+            "ru": "Найди выражение, связывающее действие с настоящим.",
+            "kk": "Әрекетті қазіргі уақытпен байланыстыратын тіркесті тап."
+          },
+          {
+            "en": "The question asks about activity, not a completed result.",
+            "ru": "Вопрос касается процесса, а не завершённого результата.",
+            "kk": "Сұрақ аяқталған нәтижені емес, әрекет барысын сұрайды."
+          },
+          {
+            "en": "Look for a perfect construction with an -ing main verb.",
+            "ru": "Ищи перфектную конструкцию с основной формой -ing.",
+            "kk": "Негізгі етістігі -ing түріндегі перфект құрылымды ізде."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Find the expression connecting the activity to now.",
+            "ru": "Найди выражение, связывающее действие с настоящим.",
+            "kk": "Әрекетті қазіргі уақытпен байланыстыратын тіркесті тап."
+          },
+          {
+            "en": "The question asks about activity, not a completed result.",
+            "ru": "Вопрос касается процесса, а не завершённого результата.",
+            "kk": "Сұрақ аяқталған нәтижені емес, әрекет барысын сұрайды."
+          },
+          {
+            "en": "This emphasizes the recent ongoing activity.",
+            "ru": "Это подчёркивает недавний продолжительный процесс.",
+            "kk": "Бұл жақында жалғасқан әрекет барысын көрсетеді."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer: They have been painting the wall..",
+          "ru": "Проверь выбранный ответ: They have been painting the wall..",
+          "kk": "Таңдалған жауапты тексер: They have been painting the wall.."
+        },
+        "trap": {
+          "en": "This describes a future event.",
+          "ru": "Это описывает будущее событие.",
+          "kk": "Бұл болашақ оқиғаны сипаттайды."
+        },
+        "alternative": {
+          "en": "Look for a perfect construction with an -ing main verb.",
+          "ru": "Ищи перфектную конструкцию с основной формой -ing.",
+          "kk": "Негізгі етістігі -ing түріндегі перфект құрылымды ізде."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The ground is wet because it ___ all afternoon. (has been raining/will rain)",
+            "ru": "Выполни задание: The ground is wet because it ___ all afternoon. (has been raining/will rain)",
+            "kk": "Тапсырманы орында: The ground is wet because it ___ all afternoon. (has been raining/will rain)"
+          },
+          "answer": "has been raining",
+          "solution": {
+            "en": "The perfect continuous connects recent rain with the present result.",
+            "ru": "Продолженный перфект связывает недавний дождь с нынешним результатом.",
+            "kk": "Созылыңқы перфект жақындағы жаңбырды қазіргі нәтижемен байланыстырады."
+          }
+        },
+        "option_rationales": {
+          "They have painted the wall completely.": {
+            "en": "Completely emphasizes a finished result.",
+            "ru": "Completely подчёркивает завершённый результат.",
+            "kk": "Completely аяқталған нәтижені көрсетеді."
+          },
+          "They had painted the wall before yesterday.": {
+            "en": "This places the event before a past reference point.",
+            "ru": "Это помещает событие до момента в прошлом.",
+            "kk": "Бұл оқиғаны өткен шақтағы бір мезгілден бұрын орналастырады."
+          },
+          "They have been painting the wall.": {
+            "en": "This emphasizes the recent ongoing activity.",
+            "ru": "Это подчёркивает недавний продолжительный процесс.",
+            "kk": "Бұл жақында жалғасқан әрекет барысын көрсетеді."
+          },
+          "They will paint the wall tomorrow.": {
+            "en": "This describes a future event.",
+            "ru": "Это описывает будущее событие.",
+            "kk": "Бұл болашақ оқиғаны сипаттайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R13-EF-076",
+      "level": "B2",
+      "skill": "cleft_sentence",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выбери правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңда."
+      },
+      "stem_en": "Choose the grammatical it-cleft emphasizing the time: ___ the alarm stopped.",
+      "options_en": [
+        "It was at noon what",
+        "It at noon was that",
+        "It was at noon which",
+        "It was at noon that"
+      ],
+      "key": "D",
+      "answer_en": "It was at noon that",
+      "explanation": {
+        "en": "This follows the standard time-focused it-cleft structure.",
+        "ru": "Это стандартная структура it-cleft с выделением времени.",
+        "kk": "Бұл мезгілді ерекшелеуші it-cleft құрылымына сәйкес."
+      },
+      "transfer": {
+        "stem_en": "It was on Tuesday ___ the results arrived. (that/what)",
+        "answer_en": "that"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An it-cleft uses it + be + focused element + that-clause.",
+          "ru": "It-cleft строится как it + be + выделенный элемент + придаточное с that.",
+          "kk": "It-cleft it + be + ерекшеленген мүше + that бағыныңқылы сөйлемі арқылы құрылады."
+        },
+        "hint": {
+          "en": "Identify the time phrase being emphasized.",
+          "ru": "Найди выделяемое обстоятельство времени.",
+          "kk": "Ерекшеленетін мезгіл тіркесін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the time phrase being emphasized.",
+            "ru": "Найди выделяемое обстоятельство времени.",
+            "kk": "Ерекшеленетін мезгіл тіркесін тап."
+          },
+          {
+            "en": "A cleft needs a form of be before the focused element.",
+            "ru": "В cleft перед выделенным элементом нужна форма be.",
+            "kk": "Cleft құрылымында ерекшеленген мүшенің алдында be түрі қажет."
+          },
+          {
+            "en": "Use the standard cleft linker, not a noun-relative word.",
+            "ru": "Используй стандартный союз cleft, а не относительное слово для существительного.",
+            "kk": "Зат есімнің қатыстық сөзін емес, cleft құрылымының жалғаулығын қолдан."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Identify the time phrase being emphasized.",
+            "ru": "Найди выделяемое обстоятельство времени.",
+            "kk": "Ерекшеленетін мезгіл тіркесін тап."
+          },
+          {
+            "en": "A cleft needs a form of be before the focused element.",
+            "ru": "В cleft перед выделенным элементом нужна форма be.",
+            "kk": "Cleft құрылымында ерекшеленген мүшенің алдында be түрі қажет."
+          },
+          {
+            "en": "This follows the standard time-focused it-cleft structure.",
+            "ru": "Это стандартная структура it-cleft с выделением времени.",
+            "kk": "Бұл мезгілді ерекшелеуші it-cleft құрылымына сәйкес."
+          }
+        ],
+        "check": {
+          "en": "Check the selected answer: It was at noon that.",
+          "ru": "Проверь выбранный ответ: It was at noon that.",
+          "kk": "Таңдалған жауапты тексер: It was at noon that."
+        },
+        "trap": {
+          "en": "What is not the standard linker in this it-cleft.",
+          "ru": "What не является стандартным союзом такой it-cleft.",
+          "kk": "What бұл it-cleft құрылымының қалыпты жалғаулығы емес."
+        },
+        "alternative": {
+          "en": "Use the standard cleft linker, not a noun-relative word.",
+          "ru": "Используй стандартный союз cleft, а не относительное слово для существительного.",
+          "kk": "Зат есімнің қатыстық сөзін емес, cleft құрылымының жалғаулығын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "It was on Tuesday ___ the results arrived. (that/what)",
+            "ru": "Выполни задание: It was on Tuesday ___ the results arrived. (that/what)",
+            "kk": "Тапсырманы орында: It was on Tuesday ___ the results arrived. (that/what)"
+          },
+          "answer": "that",
+          "solution": {
+            "en": "The standard it-cleft linker is that.",
+            "ru": "Стандартный союз it-cleft — that.",
+            "kk": "It-cleft құрылымының қалыпты жалғаулығы — that."
+          }
+        },
+        "option_rationales": {
+          "It was at noon what": {
+            "en": "What is not the standard linker in this it-cleft.",
+            "ru": "What не является стандартным союзом такой it-cleft.",
+            "kk": "What бұл it-cleft құрылымының қалыпты жалғаулығы емес."
+          },
+          "It at noon was that": {
+            "en": "The form of be belongs before the focused phrase.",
+            "ru": "Форма be должна стоять перед выделенным оборотом.",
+            "kk": "Be түрі ерекшеленген тіркестің алдында тұрады."
+          },
+          "It was at noon which": {
+            "en": "Which does not introduce this time-focused cleft clause.",
+            "ru": "Which не вводит такое придаточное с выделением времени.",
+            "kk": "Which мезгілді ерекшелеуші бұл бағыныңқы сөйлемді енгізбейді."
+          },
+          "It was at noon that": {
+            "en": "This follows the standard time-focused it-cleft structure.",
+            "ru": "Это стандартная структура it-cleft с выделением времени.",
+            "kk": "Бұл мезгілді ерекшелеуші it-cleft құрылымына сәйкес."
+          }
+        }
+      }
     }
   ]
 }
