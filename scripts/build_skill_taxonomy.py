@@ -456,6 +456,16 @@ def build():
                             for topic, members in sorted(parents.items())],
         "rawGroups": groups,
         "reviewQueue": sorted(gaps, key=lambda g: (g["items"], g["rawGroupId"])),
+        # Structural gaps are not a substitute for the complete semantic review backlog.
+        # Preserve the legacy reviewQueue contract for downstream structural consumers.
+        "semanticReviewQueue": [
+            {"rawGroupId": g["rawGroupId"], "bank": g["bank"],
+             "rawSkill": g["rawSkill"], "candidateTopicId": g["candidateTopicId"],
+             "questionIds": g["questionIds"], "questionTopicCandidates": g["questionTopicCandidates"],
+             "splitRequired": g["splitRequired"], "semanticStatus": g["semanticStatus"]}
+            for g in sorted(groups, key=lambda g: (g["bank"], g["rawGroupId"]))
+            if g["semanticStatus"] == "PENDING_REVIEW"
+        ],
     }
 
 
@@ -495,6 +505,11 @@ if __name__ == "__main__":
     if args.self_test:
         self_test()
     result = build()
+    pending = {g["rawGroupId"] for g in result["rawGroups"]
+               if g["semanticStatus"] == "PENDING_REVIEW"}
+    queue = result["semanticReviewQueue"]
+    if len(queue) != len(pending) or {g["rawGroupId"] for g in queue} != pending:
+        raise ValueError("Semantic review backlog does not conserve pending source groups")
     rendered = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
     if args.output:
         args.output.write_text(rendered, encoding="utf-8")
