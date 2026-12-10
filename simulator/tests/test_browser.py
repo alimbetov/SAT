@@ -149,6 +149,30 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#extraBody")).to_contain_text("All answer choices explained")
         expect(self.page.locator("#extraBody li")).to_have_count(7)
 
+    def test_computer_science_and_historical_banks(self):
+        self.select_hero("Iron Man")
+        expect(self.page.locator("#summary")).to_contain_text("/424")
+        self.change_bank("cs", "CS-001")
+        self.answer_math("24")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        for _ in range(12):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-013")
+        expect(self.page.locator("#options button")).to_have_count(4)
+        expect(self.page.locator("#options button").nth(1)).to_contain_text("Оперативная память")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#options button").nth(1)).to_contain_text("Жедел жад")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.change_bank("dm", "D1-")
+        expect(self.page.locator("#options button")).to_have_count(4)
+        self.page.locator("#options button").first.click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#explanation")).to_contain_text("English — перевод пока не готов")
+        self.change_bank("de", "D1-EN-")
+        expect(self.page.locator("#options button")).to_have_count(4)
+
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
         self.select_hero("Iron Man")
