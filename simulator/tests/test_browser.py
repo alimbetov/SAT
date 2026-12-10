@@ -3,6 +3,7 @@ Run against an HTTP-served repository or the simulator Docker image.
 Never uses real student data.
 """
 import os
+import json
 import unittest
 from playwright.sync_api import sync_playwright, expect
 
@@ -1196,6 +1197,82 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#logout").click()
         self.select_hero("Black Widow")
         expect(self.page.locator("#familyAnalytics")).to_be_hidden()
+
+    def test_progress_backup_roundtrip_preserves_all_local_profiles(self):
+        self.select_hero("Iron Man")
+        self.answer_math("7/8")
+        self.page.locator("#familyRouteSelect").select_option("grade6")
+        self.page.locator("#lang").select_option("kk")
+        self.page.locator("#logout").click()
+        self.select_hero("Black Widow")
+        self.answer_math("1")
+        self.page.locator("#logout").click()
+        self.page.locator("#familyBackup summary").click()
+        with self.page.expect_download() as pending:
+            self.page.locator("#backupExport").click()
+        download=pending.value
+        payload=json.loads(download.path().read_text(encoding="utf-8"))
+        self.assertEqual(payload["format"],"intenkit-family-progress")
+        self.assertEqual(len(payload["profiles"]),2)
+        self.assertEqual(payload["profiles"]["iron-man"]["familyRoute"],"grade6")
+        self.assertEqual(payload["profiles"]["iron-man"]["lang"],"kk")
+        self.page.evaluate("localStorage.removeItem(key)")
+        self.page.reload()
+        self.page.locator("#familyBackup summary").click()
+        self.page.locator("#backupFile").set_input_files({"name":"progress.json","mimeType":"application/json","buffer":json.dumps(payload).encode()})
+        expect(self.page.locator("#backupRestore")).to_be_enabled()
+        self.page.once("dialog",lambda d:d.dismiss())
+        self.page.locator("#backupRestore").click()
+        self.assertEqual(self.page.evaluate("Object.keys(store).length"),0)
+        self.page.once("dialog",lambda d:d.accept())
+        self.page.locator("#backupRestore").click()
+        expect(self.page.locator("#backupStatus")).to_contain_text("Прогресс восстановлен")
+        self.page.reload()
+        self.select_hero("Iron Man")
+        expect(self.page.locator("#xpValue")).to_have_text("10 XP")
+        expect(self.page.locator("#lang")).to_have_value("kk")
+        self.assertEqual(self.page.evaluate("state().history.length"),1)
+        self.page.locator("#logout").click()
+        self.select_hero("Black Widow")
+        self.assertEqual(self.page.evaluate("state().history.length"),1)
+        expect(self.page.locator("#xpValue")).to_have_text("0 XP")
+
+    def test_backup_rejects_malformed_and_storage_failure_without_overwrite(self):
+        self.select_hero("Iron Man")
+        self.answer_math("7/8")
+        self.page.locator("#logout").click()
+        self.page.locator("#familyBackup summary").click()
+        before=self.page.evaluate("localStorage.getItem(key)")
+        payload=self.page.evaluate("JSON.parse(JSON.stringify(makeProgressBackup()))")
+        broken=dict(payload,version=999)
+        for body in (b"not json",json.dumps(broken).encode(),b'{"format":"intenkit-family-progress","version":1,"createdAt":"2026-12-10T00:00:00Z","profiles":{"__proto__":{}}}'):
+            self.page.locator("#backupFile").set_input_files({"name":"broken.json","mimeType":"application/json","buffer":body})
+            expect(self.page.locator("#backupStatus")).to_contain_text("Копия отклонена")
+            expect(self.page.locator("#backupRestore")).to_be_disabled()
+            self.assertEqual(self.page.evaluate("localStorage.getItem(key)"),before)
+        payload["profiles"]={}
+        self.page.locator("#backupFile").set_input_files({"name":"valid.json","mimeType":"application/json","buffer":json.dumps(payload).encode()})
+        expect(self.page.locator("#backupRestore")).to_be_enabled()
+        self.page.evaluate("Storage.prototype.setItem=function(){throw new Error('quota')}")
+        self.page.once("dialog",lambda d:d.accept())
+        self.page.locator("#backupRestore").click()
+        expect(self.page.locator("#backupStatus")).to_contain_text("Текущий прогресс не изменён")
+        self.assertEqual(self.page.evaluate("localStorage.getItem(key)"),before)
+        self.assertEqual(self.page.evaluate("Object.keys(store).length"),1)
+
+    def test_family_release_responsive_language_matrix(self):
+        self.select_hero("Iron Man")
+        self.page.locator("#heroGalaxyOpen").click()
+        expect(self.page.locator("#galaxyStatus")).to_contain_text("1301",timeout=15000)
+        self.page.locator("#heroLabsOpen").click()
+        self.page.locator("#heroFamilyOpen").click()
+        for lang in ("ru","kk","en"):
+            self.page.locator("#lang").select_option(lang)
+            for width in (320,375,768,1024,1920):
+                self.page.set_viewport_size({"width":width,"height":900})
+                self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"),width,(lang,width))
+                expect(self.page.locator("#questionPanel")).to_be_visible()
+        self.assertEqual(self.page.evaluate("state().history.length"),0)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
