@@ -665,9 +665,6 @@ def build():
         "candidateTopics": [{"topicId": topic, "rawGroupIds": sorted(members)}
                             for topic, members in sorted(parents.items())],
         "topicCoverage": topic_coverage,
-        "semanticReviewQueue": [{"rawGroupId": g["rawGroupId"], "bank": g["bank"],
-                                 "rawSkill": g["rawSkill"], "questionIds": g["questionIds"],
-                                 "status": "PENDING_REVIEW"} for g in groups],
         "rawGroups": groups,
         "reviewQueue": sorted(gaps, key=lambda g: (g["items"], g["rawGroupId"])),
         # Structural gaps are not a substitute for the complete semantic review backlog.
@@ -676,7 +673,8 @@ def build():
             {"rawGroupId": g["rawGroupId"], "bank": g["bank"],
              "rawSkill": g["rawSkill"], "candidateTopicId": g["candidateTopicId"],
              "questionIds": g["questionIds"], "questionTopicCandidates": g["questionTopicCandidates"],
-             "splitRequired": g["splitRequired"], "semanticStatus": g["semanticStatus"]}
+             "splitRequired": g["splitRequired"], "semanticStatus": g["semanticStatus"],
+             "status": g["semanticStatus"]}
             for g in sorted(groups, key=lambda g: (g["bank"], g["rawGroupId"]))
             if g["semanticStatus"] == "PENDING_REVIEW"
         ],
