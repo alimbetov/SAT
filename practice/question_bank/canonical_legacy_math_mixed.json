@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original historical mixed sets imported with source provenance, plain-text LaTeX preserved; source-key mapping only, independent review and translations pending. A few originally answer-only entries have supplemental author notes.",
+  "notes": "Original historical mixed sets imported with source provenance, plain-text LaTeX preserved; source-key mapping only, independent review and translations pending. A few originally answer-only entries have supplemental author notes. R5.6C.1A: 40 mixed algebra/advanced tasks localized, answer keys preserved.",
   "questions": [
     {
       "id": "PV2-MIX-ALG-01",
@@ -22,8 +22,38 @@
       "key": "C",
       "answer_en": "6",
       "explanation": {
-        "en": "3x=18, so x=6."
-      }
+        "ru": "Вычитаем 7, затем делим на 3: x=6.",
+        "kk": "7-ні азайтып, 3-ке бөлеміз: x=6.",
+        "en": "Subtract 7, then divide by 3: x=6."
+      },
+      "stem": {
+        "en": "What value of x satisfies\n\n3x+7=25",
+        "ru": "Какое x удовлетворяет 3x+7=25?",
+        "kk": "3x+7=25 теңдеуін қандай x қанағаттандырады?"
+      },
+      "options_localized": [
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "5",
+          "ru": "5",
+          "kk": "5"
+        },
+        {
+          "en": "6",
+          "ru": "6",
+          "kk": "6"
+        },
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-02",
@@ -37,8 +67,16 @@
       "stem_en": "Solve:\n\n5x-9=2x+12",
       "answer": "7",
       "explanation": {
-        "en": "3x=21."
-      }
+        "ru": "5x−2x=12+9 ⇒ 3x=21 ⇒ x=7.",
+        "kk": "5x−2x=12+9 ⇒ 3x=21 ⇒ x=7.",
+        "en": "Collect terms: 3x=21, so x=7."
+      },
+      "stem": {
+        "en": "Solve:\n\n5x-9=2x+12",
+        "ru": "Решите 5x−9=2x+12.",
+        "kk": "5x−9=2x+12 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-03",
@@ -59,8 +97,38 @@
       "key": "B",
       "answer_en": "4",
       "explanation": {
-        "en": "Both sides must be identical: 4(x+2)=4x+8."
-      }
+        "ru": "Для тождества коэффициенты должны совпасть: k=4, 2k=8.",
+        "kk": "Тепе-теңдік үшін коэффициенттер тең болуы керек: k=4, 2k=8.",
+        "en": "An identity requires matching coefficients: k=4 and 2k=8."
+      },
+      "stem": {
+        "en": "For what value of k does the equation have infinitely many solutions?\n\nk(x+2)=4x+8",
+        "ru": "При каком k у k(x+2)=4x+8 бесконечно много решений?",
+        "kk": "Қандай k кезінде k(x+2)=4x+8 теңдеуінің шешімдері шексіз көп?"
+      },
+      "options_localized": [
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "6",
+          "ru": "6",
+          "kk": "6"
+        },
+        {
+          "en": "8",
+          "ru": "8",
+          "kk": "8"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-04",
@@ -81,8 +149,38 @@
       "key": "C",
       "answer_en": "3x+5=3x-2",
       "explanation": {
-        "en": "Subtracting 3x gives 5=-2, impossible."
-      }
+        "ru": "В 3x+5=3x−2 после вычитания 3x получается 5=−2, противоречие.",
+        "kk": "3x+5=3x−2 теңдеуінен 3x-ті азайтсақ, 5=−2 қайшылығы шығады.",
+        "en": "Subtract 3x to obtain the contradiction 5=−2."
+      },
+      "stem": {
+        "en": "Which equation has no solution?",
+        "ru": "Какое уравнение не имеет решений?",
+        "kk": "Қай теңдеудің шешімі жоқ?"
+      },
+      "options_localized": [
+        {
+          "en": "2x+3=11",
+          "ru": "2x+3=11",
+          "kk": "2x+3=11"
+        },
+        {
+          "en": "4(x+1)=4x+4",
+          "ru": "4(x+1)=4x+4",
+          "kk": "4(x+1)=4x+4"
+        },
+        {
+          "en": "3x+5=3x-2",
+          "ru": "3x+5=3x-2",
+          "kk": "3x+5=3x-2"
+        },
+        {
+          "en": "5x-7=2x+8",
+          "ru": "5x-7=2x+8",
+          "kk": "5x-7=2x+8"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-05",
@@ -96,8 +194,16 @@
       "stem_en": "A line passes through (2,3) and (6,11). What is its slope?",
       "answer": "2",
       "explanation": {
-        "en": "m=(11-3)/(6-2)=8/4=2."
-      }
+        "ru": "m=(11−3)/(6−2)=2.",
+        "kk": "m=(11−3)/(6−2)=2.",
+        "en": "Slope = change in y / change in x = 8/4=2."
+      },
+      "stem": {
+        "en": "A line passes through (2,3) and (6,11). What is its slope?",
+        "ru": "Прямая проходит через (2,3) и (6,11). Найдите угловой коэффициент.",
+        "kk": "Түзу (2,3) және (6,11) арқылы өтеді. Бұрыштық коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-06",
@@ -118,8 +224,38 @@
       "key": "D",
       "answer_en": "7",
       "explanation": {
-        "en": "In y=mx+b, b=7."
-      }
+        "ru": "На оси y координата x=0, поэтому y=7.",
+        "kk": "y осінде x=0, сондықтан y=7.",
+        "en": "Set x=0 to get y=7."
+      },
+      "stem": {
+        "en": "What is the y-intercept of\n\ny=-3x+7",
+        "ru": "Найдите ординату пересечения y=−3x+7 с осью y.",
+        "kk": "y=−3x+7 түзуінің y осімен қиылысу ординатасын табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "-3",
+          "ru": "-3",
+          "kk": "-3"
+        },
+        {
+          "en": "-7",
+          "ru": "-7",
+          "kk": "-7"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "7",
+          "ru": "7",
+          "kk": "7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-07",
@@ -140,8 +276,38 @@
       "key": "B",
       "answer_en": "y=4x-3",
       "explanation": {
-        "en": "y-5=4(x-2), so y=4x-3."
-      }
+        "ru": "y=4x+b; 5=8+b ⇒ b=−3.",
+        "kk": "y=4x+b; 5=8+b ⇒ b=−3.",
+        "en": "Substitute the point: 5=8+b, so b=−3."
+      },
+      "stem": {
+        "en": "A line has slope 4 and passes through (2,5). Which equation represents the line?",
+        "ru": "Прямая с наклоном 4 проходит через (2,5). Выберите уравнение.",
+        "kk": "Бұрыштық коэффициенті 4 түзу (2,5) арқылы өтеді. Теңдеуін таңдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "y=4x+3",
+          "ru": "y=4x+3",
+          "kk": "y=4x+3"
+        },
+        {
+          "en": "y=4x-3",
+          "ru": "y=4x-3",
+          "kk": "y=4x-3"
+        },
+        {
+          "en": "y=2x+1",
+          "ru": "y=2x+1",
+          "kk": "y=2x+1"
+        },
+        {
+          "en": "y=5x-2",
+          "ru": "y=5x-2",
+          "kk": "y=5x-2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-08",
@@ -155,8 +321,16 @@
       "stem_en": "For the line\n\n2x+3y=12\nwhat is the x-intercept?",
       "answer": "6",
       "explanation": {
-        "en": "Set y=0: 2x=12."
-      }
+        "ru": "На оси x значение y=0. 2x=12 ⇒ x=6.",
+        "kk": "x осінде y=0. 2x=12 ⇒ x=6.",
+        "en": "Set y=0: 2x=12, so x=6."
+      },
+      "stem": {
+        "en": "For the line\n\n2x+3y=12\nwhat is the x-intercept?",
+        "ru": "Найдите абсциссу пересечения 2x+3y=12 с осью x.",
+        "kk": "2x+3y=12 түзуінің x осімен қиылысу абсциссасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-09",
@@ -177,8 +351,38 @@
       "key": "D",
       "answer_en": "5/2",
       "explanation": {
-        "en": "Parallel lines have equal slopes."
-      }
+        "ru": "Невертикальные параллельные прямые имеют одинаковый наклон: 5/2.",
+        "kk": "Вертикаль емес параллель түзулердің коэффициенттері тең: 5/2.",
+        "en": "Nonvertical parallel lines have equal slopes: 5/2."
+      },
+      "stem": {
+        "en": "A line is parallel to\n\ny=\\frac52x-7.\nWhich value must be its slope?",
+        "ru": "Прямая параллельна y=(5/2)x−7. Найдите её угловой коэффициент.",
+        "kk": "Түзу y=(5/2)x−7 түзуіне параллель. Бұрыштық коэффициентін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "-5/2",
+          "ru": "-5/2",
+          "kk": "-5/2"
+        },
+        {
+          "en": "-2/5",
+          "ru": "-2/5",
+          "kk": "-2/5"
+        },
+        {
+          "en": "2/5",
+          "ru": "2/5",
+          "kk": "2/5"
+        },
+        {
+          "en": "5/2",
+          "ru": "5/2",
+          "kk": "5/2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-10",
@@ -199,8 +403,38 @@
       "key": "C",
       "answer_en": "3/2",
       "explanation": {
-        "en": "Perpendicular slope is the negative reciprocal."
-      }
+        "ru": "Произведение наклонов −1, поэтому m=−1/(−2/3)=3/2.",
+        "kk": "Коэффициенттер көбейтіндісі −1, сондықтан m=3/2.",
+        "en": "Perpendicular slopes multiply to −1; the required slope is 3/2."
+      },
+      "stem": {
+        "en": "A line has slope -2/3. What is the slope of a perpendicular line?",
+        "ru": "Наклон прямой −2/3. Найдите наклон перпендикулярной прямой.",
+        "kk": "Түзудің бұрыштық коэффициенті −2/3. Перпендикуляр түзудің коэффициентін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "-3/2",
+          "ru": "-3/2",
+          "kk": "-3/2"
+        },
+        {
+          "en": "2/3",
+          "ru": "2/3",
+          "kk": "2/3"
+        },
+        {
+          "en": "3/2",
+          "ru": "3/2",
+          "kk": "3/2"
+        },
+        {
+          "en": "-2/3",
+          "ru": "-2/3",
+          "kk": "-2/3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-11",
@@ -214,8 +448,16 @@
       "stem_en": "Solve for x:\n\n\\begin{cases}\nx+y=9\\\\\nx-y=1\n\\end{cases}",
       "answer": "5",
       "explanation": {
-        "en": "Add equations: 2x=10."
-      }
+        "ru": "Складываем уравнения: 2x=10 ⇒ x=5.",
+        "kk": "Теңдеулерді қосамыз: 2x=10 ⇒ x=5.",
+        "en": "Add equations to eliminate y: 2x=10, x=5."
+      },
+      "stem": {
+        "en": "Solve for x:\n\n\\begin{cases}\nx+y=9\\\\\nx-y=1\n\\end{cases}",
+        "ru": "Найдите x в системе: x+y=9; x−y=1.",
+        "kk": "x+y=9; x−y=1 жүйесіндегі x-ті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-12",
@@ -229,8 +471,16 @@
       "stem_en": "For the system\n\n\\begin{cases}\n2x+3y=13\\\\\nx+y=5\n\\end{cases}\nwhat is the value of y?",
       "answer": "3",
       "explanation": {
-        "en": "From x=5-y; substitute to get 10-2y+3y=13."
-      }
+        "ru": "Вычитаем удвоенное второе уравнение из первого: y=13−10=3.",
+        "kk": "Бірінші теңдеуден екіншісінің екі есесін азайтамыз: y=3.",
+        "en": "Subtract twice the second equation from the first: y=3."
+      },
+      "stem": {
+        "en": "For the system\n\n\\begin{cases}\n2x+3y=13\\\\\nx+y=5\n\\end{cases}\nwhat is the value of y?",
+        "ru": "Найдите y в системе: 2x+3y=13; x+y=5.",
+        "kk": "2x+3y=13; x+y=5 жүйесіндегі y-ті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-13",
@@ -251,8 +501,38 @@
       "key": "A",
       "answer_en": "y=2x+1,\n\\quad y=2x-4",
       "explanation": {
-        "en": "Same slope, different intercepts → parallel distinct lines."
-      }
+        "ru": "y=2x+1 и y=2x−4 имеют одинаковый наклон, но разные свободные члены. Пересечения нет.",
+        "kk": "y=2x+1 және y=2x−4 коэффициенттері тең, бос мүшелері әртүрлі. Қиылыспайды.",
+        "en": "Equal slopes and unequal intercepts give distinct parallel lines."
+      },
+      "stem": {
+        "en": "Which system has no solution?",
+        "ru": "Какая система не имеет решений?",
+        "kk": "Қай жүйенің шешімі жоқ?"
+      },
+      "options_localized": [
+        {
+          "en": "y=2x+1,\n\\quad y=2x-4",
+          "ru": "y=2x+1,\n\\quad y=2x-4",
+          "kk": "y=2x+1,\n\\quad y=2x-4"
+        },
+        {
+          "en": "y=x+2,\n\\quad y=-x+6",
+          "ru": "y=x+2,\n\\quad y=-x+6",
+          "kk": "y=x+2,\n\\quad y=-x+6"
+        },
+        {
+          "en": "y=3x-1,\n\\quad 2y=6x-2",
+          "ru": "y=3x-1,\n\\quad 2y=6x-2",
+          "kk": "y=3x-1,\n\\quad 2y=6x-2"
+        },
+        {
+          "en": "x+y=8,\n\\quad x-y=2",
+          "ru": "x+y=8,\n\\quad x-y=2",
+          "kk": "x+y=8,\n\\quad x-y=2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-14",
@@ -273,8 +553,38 @@
       "key": "B",
       "answer_en": "x<-3",
       "explanation": {
-        "en": "-3x>9; divide by -3 and reverse the sign."
-      }
+        "ru": "−3x>9; при делении на −3 знак меняется: x<−3.",
+        "kk": "−3x>9; −3-ке бөлгенде белгі өзгереді: x<−3.",
+        "en": "Subtract 6, then divide by −3 and reverse the inequality."
+      },
+      "stem": {
+        "en": "Solve:\n\n-3x+6>15",
+        "ru": "Решите −3x+6>15.",
+        "kk": "−3x+6>15 теңсіздігін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "x>3",
+          "ru": "x>3",
+          "kk": "x>3"
+        },
+        {
+          "en": "x<-3",
+          "ru": "x<-3",
+          "kk": "x<-3"
+        },
+        {
+          "en": "x>-3",
+          "ru": "x>-3",
+          "kk": "x>-3"
+        },
+        {
+          "en": "x<3",
+          "ru": "x<3",
+          "kk": "x<3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-15",
@@ -288,8 +598,16 @@
       "stem_en": "A student has $119. A calculator costs $35, and each notebook costs $12. What is the greatest number of notebooks the student can buy if the total cost cannot exceed $119?",
       "answer": "7",
       "explanation": {
-        "en": "35+12n<=119; 12n<=84; n<=7."
-      }
+        "ru": "35+12n≤119 ⇒ n≤7. Семь тетрадей и калькулятор стоят ровно $119.",
+        "kk": "35+12n≤119 ⇒ n≤7. Жеті дәптер мен калькулятор дәл $119 тұрады.",
+        "en": "35+12n≤119 gives n≤7; seven fits exactly."
+      },
+      "stem": {
+        "en": "A student has $119. A calculator costs $35, and each notebook costs $12. What is the greatest number of notebooks the student can buy if the total cost cannot exceed $119?",
+        "ru": "У ученика $119. Калькулятор стоит $35, тетрадь $12. Сколько тетрадей максимум можно купить?",
+        "kk": "Оқушыда $119 бар. Калькулятор $35, дәптер $12 тұрады. Ең көп неше дәптер алуға болады?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-16",
@@ -310,8 +628,38 @@
       "key": "C",
       "answer_en": "(2,4)",
       "explanation": {
-        "en": "4>2(2)-1=3."
-      }
+        "ru": "При x=2 нужно y>3. Из вариантов подходит (2,4); (3,4) не подходит, так как 4<5.",
+        "kk": "x=2 кезінде y>3 керек. (2,4) сәйкес; (3,4) сәйкес емес, өйткені 4<5.",
+        "en": "At x=2 require y>3; (2,4) works. At x=3 require y>5."
+      },
+      "stem": {
+        "en": "Which point satisfies\n\ny>2x-1?",
+        "ru": "Какая точка удовлетворяет y>2x−1?",
+        "kk": "Қай нүкте y>2x−1 теңсіздігін қанағаттандырады?"
+      },
+      "options_localized": [
+        {
+          "en": "(2,2)",
+          "ru": "(2,2)",
+          "kk": "(2,2)"
+        },
+        {
+          "en": "(2,3)",
+          "ru": "(2,3)",
+          "kk": "(2,3)"
+        },
+        {
+          "en": "(2,4)",
+          "ru": "(2,4)",
+          "kk": "(2,4)"
+        },
+        {
+          "en": "(3,4)",
+          "ru": "(3,4)",
+          "kk": "(3,4)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-17",
@@ -325,8 +673,16 @@
       "stem_en": "If\n\nf(x)=4x-7,\nwhat is f(6)?",
       "answer": "17",
       "explanation": {
-        "en": "4(6)-7=17."
-      }
+        "ru": "f(6)=4·6−7=17.",
+        "kk": "f(6)=4·6−7=17.",
+        "en": "Substitute 6: 24−7=17."
+      },
+      "stem": {
+        "en": "If\n\nf(x)=4x-7,\nwhat is f(6)?",
+        "ru": "Если f(x)=4x−7, найдите f(6).",
+        "kk": "f(x)=4x−7 болса, f(6) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-18",
@@ -347,8 +703,38 @@
       "key": "C",
       "answer_en": "A(t)=120+8t",
       "explanation": {
-        "en": "Initial amount 120, rate +8 per minute."
-      }
+        "ru": "Начальное количество 120, прирост 8t, итог A(t)=120+8t.",
+        "kk": "Бастапқы мөлшер 120, өсім 8t, сондықтан A(t)=120+8t.",
+        "en": "Initial amount plus constant inflow: A(t)=120+8t."
+      },
+      "stem": {
+        "en": "A water tank contains 120 liters and is filled at a constant rate of 8 liters per minute. Which expression gives the amount A(t) after t minutes?",
+        "ru": "В баке 120 литров воды, поступает 8 литров в минуту. Какая формула задаёт A(t) через t минут?",
+        "kk": "Бакта 120 литр су бар, минутына 8 литр қосылады. t минуттан кейін A(t) қандай формуламен беріледі?"
+      },
+      "options_localized": [
+        {
+          "en": "A(t)=120-8t",
+          "ru": "A(t)=120-8t",
+          "kk": "A(t)=120-8t"
+        },
+        {
+          "en": "A(t)=8+120t",
+          "ru": "A(t)=8+120t",
+          "kk": "A(t)=8+120t"
+        },
+        {
+          "en": "A(t)=120+8t",
+          "ru": "A(t)=120+8t",
+          "kk": "A(t)=120+8t"
+        },
+        {
+          "en": "A(t)=128t",
+          "ru": "A(t)=128t",
+          "kk": "A(t)=128t"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-19",
@@ -362,8 +748,16 @@
       "stem_en": "For what value of k does\n\n(k-1)x+4=3x+4\nhave infinitely many solutions?",
       "answer": "4",
       "explanation": {
-        "en": "Match the coefficient of x: k-1=3."
-      }
+        "ru": "Свободные члены уже равны. k−1=3 ⇒ k=4.",
+        "kk": "Бос мүшелер тең. k−1=3 ⇒ k=4.",
+        "en": "Match coefficients: k−1=3, k=4."
+      },
+      "stem": {
+        "en": "For what value of k does\n\n(k-1)x+4=3x+4\nhave infinitely many solutions?",
+        "ru": "При каком k у (k−1)x+4=3x+4 бесконечно много решений?",
+        "kk": "Қандай k кезінде (k−1)x+4=3x+4 теңдеуінің шешімдері шексіз көп?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ALG-20",
@@ -377,8 +771,16 @@
       "stem_en": "A subscription charges a one-time fee of $18 plus $5 per month. The total cost was $63. How many months was the subscription active?",
       "answer": "9",
       "explanation": {
-        "en": "18+5m=63; 5m=45; m=9."
-      }
+        "ru": "18+5m=63 ⇒ 5m=45 ⇒ m=9.",
+        "kk": "18+5m=63 ⇒ 5m=45 ⇒ m=9.",
+        "en": "Subtract the fixed fee and divide by the monthly fee: 9."
+      },
+      "stem": {
+        "en": "A subscription charges a one-time fee of $18 plus $5 per month. The total cost was $63. How many months was the subscription active?",
+        "ru": "Подписка стоит $18 единовременно и $5 в месяц. Всего заплатили $63. Сколько месяцев действовала подписка?",
+        "kk": "Жазылымға бір рет $18 және айына $5 төленеді. Барлығы $63. Жазылым неше ай қолданылды?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-01",
@@ -392,8 +794,16 @@
       "stem_en": "What is the larger solution of\nx^2-5x+6=0?",
       "answer": "3",
       "explanation": {
-        "en": "(x-2)(x-3)=0."
-      }
+        "ru": "(x−2)(x−3)=0, корни 2 и 3. Больший 3.",
+        "kk": "(x−2)(x−3)=0, түбірлер 2 және 3. Үлкені 3.",
+        "en": "Factor: (x−2)(x−3)=0; larger root 3."
+      },
+      "stem": {
+        "en": "What is the larger solution of\nx^2-5x+6=0?",
+        "ru": "Найдите больший корень x²−5x+6=0.",
+        "kk": "x²−5x+6=0 теңдеуінің үлкен түбірін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-02",
@@ -414,8 +824,38 @@
       "key": "B",
       "answer_en": "(4,-7)",
       "explanation": {
-        "en": "Vertex form is a(x-h)^2+k."
-      }
+        "ru": "В форме (x−h)²+k вершина (h,k)=(4,−7).",
+        "kk": "(x−h)²+k түрінде төбе (h,k)=(4,−7).",
+        "en": "Vertex form gives (h,k)=(4,−7)."
+      },
+      "stem": {
+        "en": "What is the vertex of\ny=(x-4)^2-7?",
+        "ru": "Найдите вершину y=(x−4)²−7.",
+        "kk": "y=(x−4)²−7 параболасының төбесін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(-4,-7)",
+          "ru": "(-4,-7)",
+          "kk": "(-4,-7)"
+        },
+        {
+          "en": "(4,-7)",
+          "ru": "(4,-7)",
+          "kk": "(4,-7)"
+        },
+        {
+          "en": "(4,7)",
+          "ru": "(4,7)",
+          "kk": "(4,7)"
+        },
+        {
+          "en": "(-4,7)",
+          "ru": "(-4,7)",
+          "kk": "(-4,7)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-03",
@@ -429,8 +869,16 @@
       "stem_en": "For what value of k does\nx^2+4x+k=0\nhave exactly one real solution?",
       "answer": "4",
       "explanation": {
-        "en": "One real root means D=0: 16-4k=0."
-      }
+        "ru": "D=16−4k=0 ⇒ k=4.",
+        "kk": "D=16−4k=0 ⇒ k=4.",
+        "en": "Set discriminant to zero: 16−4k=0."
+      },
+      "stem": {
+        "en": "For what value of k does\nx^2+4x+k=0\nhave exactly one real solution?",
+        "ru": "При каком k у x²+4x+k=0 ровно один действительный корень?",
+        "kk": "Қандай k кезінде x²+4x+k=0 теңдеуінің дәл бір нақты түбірі бар?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-04",
@@ -451,8 +899,38 @@
       "key": "C",
       "answer_en": "(x-3)(x+3)",
       "explanation": {
-        "en": "Difference of squares."
-      }
+        "ru": "Разность квадратов: x²−3²=(x−3)(x+3).",
+        "kk": "Квадраттар айырмасы: x²−3²=(x−3)(x+3).",
+        "en": "Difference of squares: (x−3)(x+3)."
+      },
+      "stem": {
+        "en": "Which expression is equivalent to x^2-9?",
+        "ru": "Какое выражение равносильно x²−9?",
+        "kk": "Қай өрнек x²−9-ға теңбе-тең?"
+      },
+      "options_localized": [
+        {
+          "en": "(x-9)(x+1)",
+          "ru": "(x-9)(x+1)",
+          "kk": "(x-9)(x+1)"
+        },
+        {
+          "en": "(x-3)^2",
+          "ru": "(x-3)^2",
+          "kk": "(x-3)^2"
+        },
+        {
+          "en": "(x-3)(x+3)",
+          "ru": "(x-3)(x+3)",
+          "kk": "(x-3)(x+3)"
+        },
+        {
+          "en": "(x+9)(x-1)",
+          "ru": "(x+9)(x-1)",
+          "kk": "(x+9)(x-1)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-05",
@@ -473,8 +951,38 @@
       "key": "A",
       "answer_en": "x+3",
       "explanation": {
-        "en": "Factor numerator: 2x(x+3)."
-      }
+        "ru": "Числитель 2x(x+3). Сокращаем ненулевой множитель 2x: x+3.",
+        "kk": "Алым 2x(x+3). Нөлден өзге 2x көбейткішін қысқартамыз: x+3.",
+        "en": "Factor 2x and cancel it on the stated domain: x+3."
+      },
+      "stem": {
+        "en": "For x\\ne0, which expression is equivalent to\n\\frac{2x^2+6x}{2x}?",
+        "ru": "При x≠0 упростите (2x²+6x)/(2x).",
+        "kk": "x≠0 кезінде (2x²+6x)/(2x) өрнегін ықшамдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "x+3",
+          "ru": "x+3",
+          "kk": "x+3"
+        },
+        {
+          "en": "x+6",
+          "ru": "x+6",
+          "kk": "x+6"
+        },
+        {
+          "en": "2x+3",
+          "ru": "2x+3",
+          "kk": "2x+3"
+        },
+        {
+          "en": "x^2+3",
+          "ru": "x^2+3",
+          "kk": "x^2+3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-06",
@@ -488,8 +996,16 @@
       "stem_en": "If (x-2) is a factor of\nP(x)=x^2+kx-6,\nwhat is k?",
       "answer": "1",
       "explanation": {
-        "en": "P(2)=4+2k-6=0."
-      }
+        "ru": "По теореме о множителе P(2)=4+2k−6=0 ⇒ k=1.",
+        "kk": "Көбейткіш теоремасы бойынша P(2)=4+2k−6=0 ⇒ k=1.",
+        "en": "Factor theorem: P(2)=0, hence k=1."
+      },
+      "stem": {
+        "en": "If (x-2) is a factor of\nP(x)=x^2+kx-6,\nwhat is k?",
+        "ru": "Если (x−2) — множитель P(x)=x²+kx−6, найдите k.",
+        "kk": "(x−2) P(x)=x²+kx−6 көпмүшесінің көбейткіші болса, k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-07",
@@ -503,8 +1019,16 @@
       "stem_en": "What is the remainder when\nP(x)=x^3-4x+5\nis divided by (x-2)?",
       "answer": "5",
       "explanation": {
-        "en": "Remainder is P(2)=8-8+5."
-      }
+        "ru": "Остаток P(2)=8−8+5=5.",
+        "kk": "Қалдық P(2)=8−8+5=5.",
+        "en": "Remainder theorem: P(2)=5."
+      },
+      "stem": {
+        "en": "What is the remainder when\nP(x)=x^3-4x+5\nis divided by (x-2)?",
+        "ru": "Найдите остаток от деления P(x)=x³−4x+5 на (x−2).",
+        "kk": "P(x)=x³−4x+5 көпмүшесін (x−2)-ге бөлгендегі қалдықты табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-08",
@@ -525,8 +1049,38 @@
       "key": "B",
       "answer_en": "500(1.08)^t",
       "explanation": {
-        "en": "Growth factor is 1+0.08=1.08."
-      }
+        "ru": "Множитель каждого года 1,08; P(t)=500(1,08)^t.",
+        "kk": "Әр жылдың көбейткіші 1,08; P(t)=500(1,08)^t.",
+        "en": "Multiply by 1.08 each year: 500(1.08)^t."
+      },
+      "stem": {
+        "en": "A population starts at 500 and grows by 8% each year. Which model represents the population after t years?",
+        "ru": "Начальная численность 500, ежегодный рост 8%. Выберите модель через t лет.",
+        "kk": "Бастапқы саны 500, жыл сайын 8% өседі. t жылдан кейінгі модельді таңдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "500(0.92)^t",
+          "ru": "500(0.92)^t",
+          "kk": "500(0.92)^t"
+        },
+        {
+          "en": "500(1.08)^t",
+          "ru": "500(1.08)^t",
+          "kk": "500(1.08)^t"
+        },
+        {
+          "en": "508^t",
+          "ru": "508^t",
+          "kk": "508^t"
+        },
+        {
+          "en": "500+8t",
+          "ru": "500+8t",
+          "kk": "500+8t"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-09",
@@ -547,8 +1101,38 @@
       "key": "C",
       "answer_en": "1200(0.85)^t",
       "explanation": {
-        "en": "Remaining factor is 1-0.15=0.85."
-      }
+        "ru": "Остаётся 85% каждый год: 1200(0,85)^t.",
+        "kk": "Жыл сайын 85% қалады: 1200(0,85)^t.",
+        "en": "Retain 85% each year: 1200(0.85)^t."
+      },
+      "stem": {
+        "en": "A machine worth $1200 loses 15% of its value each year. Which model gives its value after t years?",
+        "ru": "Машина стоит $1200 и ежегодно теряет 15% стоимости. Выберите модель через t лет.",
+        "kk": "Машина $1200 тұрады және жыл сайын құнының 15%-ын жоғалтады. t жылдан кейінгі модельді таңдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "1200(1.15)^t",
+          "ru": "1200(1.15)^t",
+          "kk": "1200(1.15)^t"
+        },
+        {
+          "en": "1200(0.15)^t",
+          "ru": "1200(0.15)^t",
+          "kk": "1200(0.15)^t"
+        },
+        {
+          "en": "1200(0.85)^t",
+          "ru": "1200(0.85)^t",
+          "kk": "1200(0.85)^t"
+        },
+        {
+          "en": "1200-15t",
+          "ru": "1200-15t",
+          "kk": "1200-15t"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-10",
@@ -562,8 +1146,16 @@
       "stem_en": "Solve:\n2^{x+1}=16",
       "answer": "3",
       "explanation": {
-        "en": "16=2^4, so x+1=4."
-      }
+        "ru": "16=2⁴ ⇒ x+1=4 ⇒ x=3.",
+        "kk": "16=2⁴ ⇒ x+1=4 ⇒ x=3.",
+        "en": "Equal bases give x+1=4, x=3."
+      },
+      "stem": {
+        "en": "Solve:\n2^{x+1}=16",
+        "ru": "Решите 2^(x+1)=16.",
+        "kk": "2^(x+1)=16 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-11",
@@ -577,8 +1169,16 @@
       "stem_en": "Solve:\n\\frac{3}{x-1}=6",
       "answer": "3/2",
       "explanation": {
-        "en": "3=6(x-1)."
-      }
+        "ru": "x≠1; 3=6(x−1) ⇒ x=3/2. Проверка: 3/(1/2)=6.",
+        "kk": "x≠1; 3=6(x−1) ⇒ x=3/2. Тексеру: 3/(1/2)=6.",
+        "en": "Exclude 1; solve 3=6(x−1) to obtain 3/2 and verify."
+      },
+      "stem": {
+        "en": "Solve:\n\\frac{3}{x-1}=6",
+        "ru": "Решите 3/(x−1)=6.",
+        "kk": "3/(x−1)=6 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-12",
@@ -599,8 +1199,38 @@
       "key": "C",
       "answer_en": "-3 and 3",
       "explanation": {
-        "en": "Denominator (x-3)(x+3) cannot be zero."
-      }
+        "ru": "Знаменатель (x−3)(x+3) равен нулю при ±3.",
+        "kk": "Бөлім (x−3)(x+3) ±3 кезінде нөлге тең.",
+        "en": "Denominator factors as (x−3)(x+3); exclude ±3."
+      },
+      "stem": {
+        "en": "For\n\\frac{x+2}{x^2-9},\nwhich values are excluded from the domain?",
+        "ru": "Какие значения исключены из области определения (x+2)/(x²−9)?",
+        "kk": "(x+2)/(x²−9) өрнегінің анықталу облысынан қандай мәндер алынып тасталады?"
+      },
+      "options_localized": [
+        {
+          "en": "-2 only",
+          "ru": "Только −2",
+          "kk": "Тек −2"
+        },
+        {
+          "en": "3 only",
+          "ru": "Только 3",
+          "kk": "Тек 3"
+        },
+        {
+          "en": "-3 and 3",
+          "ru": "−3 и 3",
+          "kk": "−3 және 3"
+        },
+        {
+          "en": "-2 and 2",
+          "ru": "−2 и 2",
+          "kk": "−2 және 2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-13",
@@ -614,8 +1244,16 @@
       "stem_en": "Solve:\n\\sqrt{x+5}=4",
       "answer": "11",
       "explanation": {
-        "en": "Square both sides: x+5=16."
-      }
+        "ru": "x+5=16 ⇒ x=11; √16=4 подтверждает ответ.",
+        "kk": "x+5=16 ⇒ x=11; √16=4 жауапты растайды.",
+        "en": "Square to get x=11; verify √16=4."
+      },
+      "stem": {
+        "en": "Solve:\n\\sqrt{x+5}=4",
+        "ru": "Решите √(x+5)=4.",
+        "kk": "√(x+5)=4 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-14",
@@ -629,8 +1267,16 @@
       "stem_en": "Solve:\n\\sqrt{x}=x-2",
       "answer": "4",
       "explanation": {
-        "en": "Squaring gives candidates 1,4; only 4 satisfies the original equation."
-      }
+        "ru": "x≥2. x=(x−2)² ⇒ (x−1)(x−4)=0. Только 4 допустимо; √4=2.",
+        "kk": "x≥2. x=(x−2)² ⇒ (x−1)(x−4)=0. Тек 4 жарамды; √4=2.",
+        "en": "Require x≥2; squaring gives 1 and 4, but only 4 works."
+      },
+      "stem": {
+        "en": "Solve:\n\\sqrt{x}=x-2",
+        "ru": "Решите √x=x−2.",
+        "kk": "√x=x−2 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-15",
@@ -644,8 +1290,16 @@
       "stem_en": "The equation\n|2x-3|=7\nhas two solutions. What is the sum of the solutions?",
       "answer": "3",
       "explanation": {
-        "en": "Solutions are 5 and -2."
-      }
+        "ru": "2x−3=±7 ⇒ x=5 или −2. Сумма 3.",
+        "kk": "2x−3=±7 ⇒ x=5 немесе −2. Қосындысы 3.",
+        "en": "The two branches give 5 and −2; sum 3."
+      },
+      "stem": {
+        "en": "The equation\n|2x-3|=7\nhas two solutions. What is the sum of the solutions?",
+        "ru": "У |2x−3|=7 два решения. Найдите их сумму.",
+        "kk": "|2x−3|=7 теңдеуінің екі шешімі бар. Қосындысын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-16",
@@ -666,8 +1320,38 @@
       "key": "C",
       "answer_en": "2",
       "explanation": {
-        "en": "x^2=4 gives x=±2."
-      }
+        "ru": "x²=4 ⇒ x=±2. Две точки пересечения.",
+        "kk": "x²=4 ⇒ x=±2. Екі қиылысу нүктесі.",
+        "en": "x²=4 gives two intersections."
+      },
+      "stem": {
+        "en": "How many real solutions does the system have?\ny=x^2\ny=4",
+        "ru": "Сколько действительных решений у системы y=x²; y=4?",
+        "kk": "y=x²; y=4 жүйесінің неше нақты шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-17",
@@ -681,8 +1365,16 @@
       "stem_en": "One intersection of\ny=x^2\nand\ny=2x+3\nhas positive x-coordinate. What is that x-coordinate?",
       "answer": "3",
       "explanation": {
-        "en": "x^2=2x+3 → (x-3)(x+1)=0."
-      }
+        "ru": "x²−2x−3=(x−3)(x+1)=0. Положительный корень 3.",
+        "kk": "x²−2x−3=(x−3)(x+1)=0. Оң түбір 3.",
+        "en": "Factor to obtain roots 3 and −1; choose 3."
+      },
+      "stem": {
+        "en": "One intersection of\ny=x^2\nand\ny=2x+3\nhas positive x-coordinate. What is that x-coordinate?",
+        "ru": "Найдите положительную абсциссу пересечения y=x² и y=2x+3.",
+        "kk": "y=x² және y=2x+3 графиктерінің қиылысуының оң абсциссасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-18",
@@ -703,8 +1395,38 @@
       "key": "C",
       "answer_en": "a(x-h)^2+k",
       "explanation": {
-        "en": "Vertex form displays (h,k) directly."
-      }
+        "ru": "Вершинная форма a(x−h)²+k: при x=h значение k, минимум при a>0, максимум при a<0.",
+        "kk": "Төбелік түрі a(x−h)²+k: x=h кезінде k, a>0 болса минимум, a<0 болса максимум.",
+        "en": "Vertex form a(x−h)²+k exposes extremum k."
+      },
+      "stem": {
+        "en": "Which form most directly shows the maximum or minimum value of a quadratic function?",
+        "ru": "Какая форма квадратной функции непосредственно показывает максимум или минимум?",
+        "kk": "Квадраттық функцияның қай түрі максимумды не минимумды тікелей көрсетеді?"
+      },
+      "options_localized": [
+        {
+          "en": "ax^2+bx+c",
+          "ru": "ax^2+bx+c",
+          "kk": "ax^2+bx+c"
+        },
+        {
+          "en": "a(x-r_1)(x-r_2)",
+          "ru": "a(x-r_1)(x-r_2)",
+          "kk": "a(x-r_1)(x-r_2)"
+        },
+        {
+          "en": "a(x-h)^2+k",
+          "ru": "a(x-h)^2+k",
+          "kk": "a(x-h)^2+k"
+        },
+        {
+          "en": "mx+b",
+          "ru": "mx+b",
+          "kk": "mx+b"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-19",
@@ -718,8 +1440,16 @@
       "stem_en": "The quadratic\nx^2-6x+k=0\nhas roots that differ by 4. What is k?",
       "answer": "5",
       "explanation": {
-        "en": "Roots are centered at 3; if they differ by 4, roots are 1 and 5, product k=5."
-      }
+        "ru": "Сумма корней 6, разность 4, значит корни 1 и 5. Произведение k=5.",
+        "kk": "Түбірлер қосындысы 6, айырмасы 4, демек 1 және 5. Көбейтінді k=5.",
+        "en": "Sum 6 and difference 4 give roots 1 and 5; product 5."
+      },
+      "stem": {
+        "en": "The quadratic\nx^2-6x+k=0\nhas roots that differ by 4. What is k?",
+        "ru": "Корни x²−6x+k=0 различаются на 4. Найдите k.",
+        "kk": "x²−6x+k=0 түбірлерінің айырмасы 4. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-ADV-20",
@@ -733,8 +1463,16 @@
       "stem_en": "For x\\ne2, solve\n\\frac{x^2-4}{x-2}=7.",
       "answer": "5",
       "explanation": {
-        "en": "For x≠2, expression simplifies to x+2=7."
-      }
+        "ru": "Сокращаем (x−2)(x+2)/(x−2)=x+2. x=5 допустим.",
+        "kk": "(x−2)(x+2)/(x−2)=x+2. x=5 жарамды.",
+        "en": "Cancel the nonzero factor; x+2=7 gives x=5."
+      },
+      "stem": {
+        "en": "For x\\ne2, solve\n\\frac{x^2-4}{x-2}=7.",
+        "ru": "При x≠2 решите (x²−4)/(x−2)=7.",
+        "kk": "x≠2 кезінде (x²−4)/(x−2)=7 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-MIX-PSD-01",
