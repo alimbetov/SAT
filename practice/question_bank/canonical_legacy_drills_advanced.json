@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending. R5.5A: 40 absolute-value and equivalent-expression drills localized; English explanations rewritten. Repeated stem absolute_value-1-10 / 2-02 remains for later deduplication. R5.5B: exponential and nonlinear systems, 80/180 trilingual drills. Independent review pending. R5.5C.1: nonlinear functions and polynomial functions localized; 120/180. Original keys preserved.",
+  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending. R5.5A: 40 absolute-value and equivalent-expression drills localized; English explanations rewritten. Repeated stem absolute_value-1-10 / 2-02 remains for later deduplication. R5.5B: exponential and nonlinear systems, 80/180 trilingual drills. Independent review pending. R5.5C.1: nonlinear functions and polynomial functions localized; 120/180. Original keys preserved. R5.5C.2: quadratics, radicals and rational expressions localized; 180/180. Original keys preserved. Independent review pending.",
   "questions": [
     {
       "id": "PV2-DR-ADV-absolute_value-1-01",
@@ -4194,7 +4194,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factored form → roots."
+        "ru": "В произведении каждый линейный множитель можно приравнять к нулю.",
+        "kk": "Көбейтіндіде әр сызықтық көбейткішті нөлге теңестіруге болады.",
+        "en": "Factored form exposes roots through the zero-product property."
       },
       "stem_en": "Which form shows roots most directly?",
       "options_en": [
@@ -4204,7 +4206,35 @@
         "table"
       ],
       "key": "B",
-      "answer_en": "a(x-r1)(x-r2)"
+      "answer_en": "a(x-r1)(x-r2)",
+      "stem": {
+        "en": "Which form shows roots most directly?",
+        "ru": "Какая форма непосредственно показывает корни?",
+        "kk": "Қай түр түбірлерді тікелей көрсетеді?"
+      },
+      "options_localized": [
+        {
+          "en": "ax²+bx+c",
+          "ru": "ax²+bx+c",
+          "kk": "ax²+bx+c"
+        },
+        {
+          "en": "a(x-r1)(x-r2)",
+          "ru": "a(x-r1)(x-r2)",
+          "kk": "a(x-r1)(x-r2)"
+        },
+        {
+          "en": "a(x-h)²+k",
+          "ru": "a(x-h)²+k",
+          "kk": "a(x-h)²+k"
+        },
+        {
+          "en": "table",
+          "ru": "Таблица",
+          "kk": "Кесте"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-02",
@@ -4216,7 +4246,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "vertex form; inside sign reverses."
+        "ru": "Квадрат минимален при x=2; y=5. Вершина (2,5).",
+        "kk": "Квадрат x=2 кезінде ең кіші; y=5. Төбесі (2,5).",
+        "en": "The square vanishes at x=2; vertex (2,5)."
       },
       "stem_en": "What is the vertex of y=(x-2)²+5?",
       "options_en": [
@@ -4226,7 +4258,35 @@
         "(-2,-5)"
       ],
       "key": "B",
-      "answer_en": "(2,5)"
+      "answer_en": "(2,5)",
+      "stem": {
+        "en": "What is the vertex of y=(x-2)²+5?",
+        "ru": "Найдите вершину y=(x−2)²+5.",
+        "kk": "y=(x−2)²+5 графигінің төбесін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(-2,5)",
+          "ru": "(-2,5)",
+          "kk": "(-2,5)"
+        },
+        {
+          "en": "(2,5)",
+          "ru": "(2,5)",
+          "kk": "(2,5)"
+        },
+        {
+          "en": "(2,-5)",
+          "ru": "(2,-5)",
+          "kk": "(2,-5)"
+        },
+        {
+          "en": "(-2,-5)",
+          "ru": "(-2,-5)",
+          "kk": "(-2,-5)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-03",
@@ -4238,10 +4298,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor (x-3)(x-4)."
+        "ru": "(x−3)(x−4)=0. Корни 3 и 4, больший 4.",
+        "kk": "(x−3)(x−4)=0. Түбірлері 3 және 4, үлкені 4.",
+        "en": "(x−3)(x−4)=0; roots 3 and 4, larger 4."
       },
       "stem_en": "Find the larger root of x²-7x+12=0.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Find the larger root of x²-7x+12=0.",
+        "ru": "Найдите больший корень x²−7x+12=0.",
+        "kk": "x²−7x+12=0 теңдеуінің үлкен түбірін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-04",
@@ -4253,10 +4321,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "-b/(2a)."
+        "ru": "x=−b/(2a)=−6/2=−3.",
+        "kk": "x=−b/(2a)=−6/2=−3.",
+        "en": "The axis is x=−b/(2a)=−3."
       },
       "stem_en": "Find the axis of symmetry of y=x²+6x+1.",
-      "answer": "-3"
+      "answer": "-3",
+      "stem": {
+        "en": "Find the axis of symmetry of y=x²+6x+1.",
+        "ru": "Найдите абсциссу оси симметрии y=x²+6x+1.",
+        "kk": "y=x²+6x+1 симметрия осінің абсциссасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-05",
@@ -4268,7 +4344,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "discriminant 16-28<0."
+        "ru": "D=16−28=−12<0. Действительных корней нет.",
+        "kk": "D=16−28=−12<0. Нақты түбір жоқ.",
+        "en": "D=16−28=−12<0, so no real roots."
       },
       "stem_en": "How many real solutions does x²-4x+7=0 have?",
       "options_en": [
@@ -4278,7 +4356,35 @@
         "infinitely many"
       ],
       "key": "A",
-      "answer_en": "0"
+      "answer_en": "0",
+      "stem": {
+        "en": "How many real solutions does x²-4x+7=0 have?",
+        "ru": "Сколько действительных решений у x²−4x+7=0?",
+        "kk": "x²−4x+7=0 теңдеуінің неше нақты шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "infinitely many",
+          "ru": "Бесконечно много",
+          "kk": "Шексіз көп"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-06",
@@ -4290,10 +4396,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "downward parabola; vertex gives maximum."
+        "ru": "−2(x+1)²≤0. При x=−1 получаем максимум 8.",
+        "kk": "−2(x+1)²≤0. x=−1 кезінде максимум 8.",
+        "en": "−2(x+1)²≤0; maximum 8 at x=−1."
       },
       "stem_en": "What is the maximum value of y=-2(x+1)²+8?",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "What is the maximum value of y=-2(x+1)²+8?",
+        "ru": "Найдите максимум y=−2(x+1)²+8.",
+        "kk": "y=−2(x+1)²+8 функциясының максимумын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-07",
@@ -4305,10 +4419,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "direct root product."
+        "ru": "4·5=20; по Виету это c/a.",
+        "kk": "4·5=20; Виет бойынша c/a.",
+        "en": "4·5=20, also c/a by Vieta's formulas."
       },
       "stem_en": "The roots of x²-9x+20=0 are 4 and 5. Find their product.",
-      "answer": "20"
+      "answer": "20",
+      "stem": {
+        "en": "The roots of x²-9x+20=0 are 4 and 5. Find their product.",
+        "ru": "Корни x²−9x+20=0 равны 4 и 5. Найдите произведение.",
+        "kk": "x²−9x+20=0 түбірлері 4 және 5. Көбейтіндісін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-08",
@@ -4320,10 +4442,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "vertex time -b/(2a)."
+        "ru": "t=−20/(2·(−5))=2. Ветви направлены вниз.",
+        "kk": "t=−20/(2·(−5))=2. Парабола төмен қарай ашылады.",
+        "en": "t=−20/(2·(−5))=2; the parabola opens downward."
       },
       "stem_en": "h(t)=-5t²+20t+1. At what time is maximum height reached?",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "h(t)=-5t²+20t+1. At what time is maximum height reached?",
+        "ru": "h(t)=−5t²+20t+1. Когда достигается максимальная высота?",
+        "kk": "h(t)=−5t²+20t+1. Ең үлкен биіктік қай уақытта алынады?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-09",
@@ -4335,7 +4465,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "trap: remember ±."
+        "ru": "x=±√25=±5. Оба знака дают квадрат 25.",
+        "kk": "x=±√25=±5. Екі таңба да 25 квадратын береді.",
+        "en": "x=±√25=±5; both square to 25."
       },
       "stem_en": "Solve x²=25.",
       "options_en": [
@@ -4345,7 +4477,35 @@
         "25"
       ],
       "key": "C",
-      "answer_en": "±5"
+      "answer_en": "±5",
+      "stem": {
+        "en": "Solve x²=25.",
+        "ru": "Решите x²=25.",
+        "kk": "x²=25 теңдеуін шешіңіз."
+      },
+      "options_localized": [
+        {
+          "en": "5 only",
+          "ru": "Только 5",
+          "kk": "Тек 5"
+        },
+        {
+          "en": "-5 only",
+          "ru": "Только −5",
+          "kk": "Тек −5"
+        },
+        {
+          "en": "±5",
+          "ru": "±5",
+          "kk": "±5"
+        },
+        {
+          "en": "25",
+          "ru": "25",
+          "kk": "25"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-1-10",
@@ -4357,10 +4517,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "substitute (0,16)."
+        "ru": "16=a(−2)(−8)=16a ⇒ a=1.",
+        "kk": "16=a(−2)(−8)=16a ⇒ a=1.",
+        "en": "16=16a, giving a=1."
       },
       "stem_en": "f(x)=a(x-2)(x-8) passes through (0,16). Find a.",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "f(x)=a(x-2)(x-8) passes through (0,16). Find a.",
+        "ru": "f(x)=a(x−2)(x−8) проходит через (0,16). Найдите a.",
+        "kk": "f(x)=a(x−2)(x−8) графигі (0,16) арқылы өтеді. a табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-01",
@@ -4372,7 +4540,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x=±7; simplest structure wins."
+        "ru": "Извлекаем квадратный корень с обоими знаками: x=±7.",
+        "kk": "Квадрат түбірді екі таңбамен аламыз: x=±7.",
+        "en": "Take square roots with both signs: x=±7."
       },
       "stem_en": "Fastest method for x²=49?",
       "options_en": [
@@ -4382,7 +4552,35 @@
         "complete square"
       ],
       "key": "B",
-      "answer_en": "square root"
+      "answer_en": "square root",
+      "stem": {
+        "en": "Fastest method for x²=49?",
+        "ru": "Какой метод быстрее для x²=49?",
+        "kk": "x²=49 үшін қай әдіс жылдам?"
+      },
+      "options_localized": [
+        {
+          "en": "quadratic formula",
+          "ru": "Формула квадратного уравнения",
+          "kk": "Квадрат теңдеу формуласы"
+        },
+        {
+          "en": "square root",
+          "ru": "Извлечение корня",
+          "kk": "Түбір алу"
+        },
+        {
+          "en": "graph only",
+          "ru": "Только график",
+          "kk": "Тек график"
+        },
+        {
+          "en": "complete square",
+          "ru": "Выделение полного квадрата",
+          "kk": "Толық квадрат бөлу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-02",
@@ -4394,10 +4592,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "perfect square (x-5)²."
+        "ru": "(x−5)²=0 ⇒ x=5.",
+        "kk": "(x−5)²=0 ⇒ x=5.",
+        "en": "(x−5)²=0 gives x=5."
       },
       "stem_en": "Solve x²-10x+25=0.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve x²-10x+25=0.",
+        "ru": "Решите x²−10x+25=0.",
+        "kk": "x²−10x+25=0 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-03",
@@ -4409,10 +4615,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "discriminant zero."
+        "ru": "D=36−4k=0 ⇒ k=9.",
+        "kk": "D=36−4k=0 ⇒ k=9.",
+        "en": "D=36−4k=0 gives k=9."
       },
       "stem_en": "For what k does x²+6x+k=0 have exactly one real root?",
-      "answer": "9"
+      "answer": "9",
+      "stem": {
+        "en": "For what k does x²+6x+k=0 have exactly one real root?",
+        "ru": "При каком k у x²+6x+k=0 ровно один действительный корень?",
+        "kk": "Қандай k кезінде x²+6x+k=0 теңдеуінің дәл бір нақты түбірі бар?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-04",
@@ -4424,10 +4638,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "vertex x=2, then evaluate."
+        "ru": "y=2(x−2)²−5. Минимум −5 при x=2.",
+        "kk": "y=2(x−2)²−5. x=2 кезінде минимум −5.",
+        "en": "y=2(x−2)²−5; minimum −5 at x=2."
       },
       "stem_en": "Find the minimum value of y=2x²-8x+3.",
-      "answer": "-5"
+      "answer": "-5",
+      "stem": {
+        "en": "Find the minimum value of y=2x²-8x+3.",
+        "ru": "Найдите минимум y=2x²−8x+3.",
+        "kk": "y=2x²−8x+3 функциясының минимумын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-05",
@@ -4439,10 +4661,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "complete square."
+        "ru": "(x−3)²=x²−6x+9, поэтому k=13−9=4.",
+        "kk": "(x−3)²=x²−6x+9, сондықтан k=13−9=4.",
+        "en": "(x−3)²=x²−6x+9, so k=4."
       },
       "stem_en": "Rewrite x²-6x+13=(x-3)²+k. Find k.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Rewrite x²-6x+13=(x-3)²+k. Find k.",
+        "ru": "Представьте x²−6x+13=(x−3)²+k. Найдите k.",
+        "kk": "x²−6x+13=(x−3)²+k түрінде жазыңыз. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-06",
@@ -4454,7 +4684,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "inside sign reverses."
+        "ru": "x+4=0 ⇒ x=−4, y=−7.",
+        "kk": "x+4=0 ⇒ x=−4, y=−7.",
+        "en": "x+4=0 gives vertex (−4,−7)."
       },
       "stem_en": "Vertex of y=(x+4)²-7?",
       "options_en": [
@@ -4464,7 +4696,35 @@
         "(4,7)"
       ],
       "key": "B",
-      "answer_en": "(-4,-7)"
+      "answer_en": "(-4,-7)",
+      "stem": {
+        "en": "Vertex of y=(x+4)²-7?",
+        "ru": "Найдите вершину y=(x+4)²−7.",
+        "kk": "y=(x+4)²−7 графигінің төбесін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "(4,-7)",
+          "ru": "(4,-7)",
+          "kk": "(4,-7)"
+        },
+        {
+          "en": "(-4,-7)",
+          "ru": "(-4,-7)",
+          "kk": "(-4,-7)"
+        },
+        {
+          "en": "(-4,7)",
+          "ru": "(-4,7)",
+          "kk": "(-4,7)"
+        },
+        {
+          "en": "(4,7)",
+          "ru": "(4,7)",
+          "kk": "(4,7)"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-07",
@@ -4476,10 +4736,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor x²-6x+5."
+        "ru": "x²−6x+5=(x−1)(x−5)=0. Больший корень 5.",
+        "kk": "x²−6x+5=(x−1)(x−5)=0. Үлкен түбір 5.",
+        "en": "(x−1)(x−5)=0; larger root 5."
       },
       "stem_en": "Graphs y=x² and y=6x-5 intersect at two x-values. Find the larger one.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Graphs y=x² and y=6x-5 intersect at two x-values. Find the larger one.",
+        "ru": "Графики y=x² и y=6x−5 пересекаются дважды. Найдите большую абсциссу.",
+        "kk": "y=x² және y=6x−5 графиктері екі нүктеде қиылысады. Үлкен абсциссаны табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-08",
@@ -4491,10 +4759,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "(x-3)(x-7)=x²-10x+21."
+        "ru": "(x−3)(x−7)=x²−10x+21. Коэффициент −10.",
+        "kk": "(x−3)(x−7)=x²−10x+21. Коэффициент −10.",
+        "en": "Expand (x−3)(x−7)=x²−10x+21."
       },
       "stem_en": "A monic quadratic has roots 3 and 7. Find the coefficient of x.",
-      "answer": "-10"
+      "answer": "-10",
+      "stem": {
+        "en": "A monic quadratic has roots 3 and 7. Find the coefficient of x.",
+        "ru": "Приведённое квадратное уравнение имеет корни 3 и 7. Найдите коэффициент при x.",
+        "kk": "Бас коэффициенті 1 квадрат теңдеудің түбірлері 3 және 7. x коэффициентін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-09",
@@ -4506,10 +4782,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x²+3x-40=0."
+        "ru": "x(x+3)=40 ⇒ (x+8)(x−5)=0. Длина положительна: 5.",
+        "kk": "x(x+3)=40 ⇒ (x+8)(x−5)=0. Ұзындық оң: 5.",
+        "en": "x(x+3)=40 gives roots −8 and 5; positive length 5."
       },
       "stem_en": "A rectangle has side lengths x and x+3 and area 40. Find positive x.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "A rectangle has side lengths x and x+3 and area 40. Find positive x.",
+        "ru": "Прямоугольник со сторонами x и x+3 имеет площадь 40. Найдите положительное x.",
+        "kk": "Қабырғалары x және x+3 тіктөртбұрыштың ауданы 40. Оң x-ті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-quadratics-2-10",
@@ -4521,10 +4805,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "minimum/vertex value."
+        "ru": "y=(x−3)²+4. Минимум 4, поэтому k=4.",
+        "kk": "y=(x−3)²+4. Минимум 4, сондықтан k=4.",
+        "en": "y=(x−3)²+4; the horizontal tangent has k=4."
       },
       "stem_en": "The horizontal line y=k touches y=x²-6x+13 at exactly one point. Find k.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "The horizontal line y=k touches y=x²-6x+13 at exactly one point. Find k.",
+        "ru": "Горизонтальная прямая y=k касается y=x²−6x+13 в одной точке. Найдите k.",
+        "kk": "y=k көлденең түзуі y=x²−6x+13 параболасына бір нүктеде жанасады. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-01",
@@ -4536,7 +4828,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "extract perfect square 25."
+        "ru": "50=25·2, поэтому √50=5√2.",
+        "kk": "50=25·2, сондықтан √50=5√2.",
+        "en": "√50=√(25·2)=5√2."
       },
       "stem_en": "Simplify √50.",
       "options_en": [
@@ -4546,7 +4840,35 @@
         "50"
       ],
       "key": "A",
-      "answer_en": "5√2"
+      "answer_en": "5√2",
+      "stem": {
+        "en": "Simplify √50.",
+        "ru": "Упростите √50.",
+        "kk": "√50 өрнегін ықшамдаңыз."
+      },
+      "options_localized": [
+        {
+          "en": "5√2",
+          "ru": "5√2",
+          "kk": "5√2"
+        },
+        {
+          "en": "10√5",
+          "ru": "10√5",
+          "kk": "10√5"
+        },
+        {
+          "en": "25√2",
+          "ru": "25√2",
+          "kk": "25√2"
+        },
+        {
+          "en": "50",
+          "ru": "50",
+          "kk": "50"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-02",
@@ -4558,7 +4880,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "fractional exponent."
+        "ru": "Для x≥0 степень 1/2 означает арифметический квадратный корень √x.",
+        "kk": "x≥0 үшін 1/2 дәрежесі арифметикалық квадрат түбір √x-ті білдіреді.",
+        "en": "For x≥0, exponent 1/2 denotes the principal square root √x."
       },
       "stem_en": "x^(1/2) equals:",
       "options_en": [
@@ -4568,7 +4892,35 @@
         "2x"
       ],
       "key": "B",
-      "answer_en": "√x"
+      "answer_en": "√x",
+      "stem": {
+        "en": "x^(1/2) equals:",
+        "ru": "Чему равно x^(1/2) в действительной области определения?",
+        "kk": "Нақты анықталу облысында x^(1/2) неге тең?"
+      },
+      "options_localized": [
+        {
+          "en": "x/2",
+          "ru": "x/2",
+          "kk": "x/2"
+        },
+        {
+          "en": "√x",
+          "ru": "√x",
+          "kk": "√x"
+        },
+        {
+          "en": "x²",
+          "ru": "x²",
+          "kk": "x²"
+        },
+        {
+          "en": "2x",
+          "ru": "2x",
+          "kk": "2x"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-03",
@@ -4580,7 +4932,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "denominator of exponent is root index."
+        "ru": "При действительной интерпретации рациональной степени ∛(x²)=x^(2/3).",
+        "kk": "Рационал дәрежені нақты сандарда түсіндіргенде ∛(x²)=x^(2/3).",
+        "en": "With real rational-power interpretation, ∛(x²)=x^(2/3)."
       },
       "stem_en": "∛(x²) equals:",
       "options_en": [
@@ -4590,7 +4944,35 @@
         "x²/3"
       ],
       "key": "A",
-      "answer_en": "x^(2/3)"
+      "answer_en": "x^(2/3)",
+      "stem": {
+        "en": "∛(x²) equals:",
+        "ru": "Чему равно ∛(x²)?",
+        "kk": "∛(x²) неге тең?"
+      },
+      "options_localized": [
+        {
+          "en": "x^(2/3)",
+          "ru": "x^(2/3)",
+          "kk": "x^(2/3)"
+        },
+        {
+          "en": "x^(3/2)",
+          "ru": "x^(3/2)",
+          "kk": "x^(3/2)"
+        },
+        {
+          "en": "x^6",
+          "ru": "x^6",
+          "kk": "x^6"
+        },
+        {
+          "en": "x²/3",
+          "ru": "x²/3",
+          "kk": "x²/3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-04",
@@ -4602,10 +4984,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "square both sides."
+        "ru": "x+1=25 ⇒ x=24. Проверка √25=5.",
+        "kk": "x+1=25 ⇒ x=24. Тексеру √25=5.",
+        "en": "x+1=25 gives x=24; check √25=5."
       },
       "stem_en": "Solve √(x+1)=5.",
-      "answer": "24"
+      "answer": "24",
+      "stem": {
+        "en": "Solve √(x+1)=5.",
+        "ru": "Решите √(x+1)=5.",
+        "kk": "√(x+1)=5 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-05",
@@ -4617,10 +5007,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "candidates 3,-1; check original."
+        "ru": "x≥0; x²−2x−3=(x−3)(x+1)=0. −1 исключён; √9=3.",
+        "kk": "x≥0; x²−2x−3=(x−3)(x+1)=0. −1 жарамсыз; √9=3.",
+        "en": "Require x≥0. Squaring gives roots 3 and −1; reject −1, verify 3."
       },
       "stem_en": "Solve √(2x+3)=x for the valid real solution.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve √(2x+3)=x for the valid real solution.",
+        "ru": "Решите √(2x+3)=x, найдите допустимый действительный корень.",
+        "kk": "√(2x+3)=x теңдеуінің жарамды нақты түбірін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-06",
@@ -4632,10 +5030,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "radicand must be nonnegative."
+        "ru": "x−4≥0 ⇒ x≥4. Минимум 4.",
+        "kk": "x−4≥0 ⇒ x≥4. Ең кіші мән 4.",
+        "en": "x−4≥0 gives x≥4; minimum 4."
       },
       "stem_en": "What is the least x in the domain of √(x-4)?",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "What is the least x in the domain of √(x-4)?",
+        "ru": "Найдите наименьшее x в области определения √(x−4).",
+        "kk": "√(x−4) анықталу облысындағы ең кіші x-ті табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-07",
@@ -4647,10 +5053,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "√36·√2."
+        "ru": "72=36·2, значит √72=6√2. a=6.",
+        "kk": "72=36·2, демек √72=6√2. a=6.",
+        "en": "√72=√(36·2)=6√2; a=6."
       },
       "stem_en": "Simplify √72 = a√2. Find a.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Simplify √72 = a√2. Find a.",
+        "ru": "Упростите √72=a√2. Найдите a.",
+        "kk": "√72=a√2 өрнегін ықшамдаңыз. a табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-08",
@@ -4662,7 +5076,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "classic radical trap."
+        "ru": "√(a+b) не равно сумме корней: при a=b=1 имеем √2≠2.",
+        "kk": "√(a+b) түбірлер қосындысына тең емес: a=b=1 кезінде √2≠2.",
+        "en": "√(a+b)=√a+√b is generally false; a=b=1 gives √2≠2."
       },
       "stem_en": "Which is generally false?",
       "options_en": [
@@ -4672,7 +5088,35 @@
         "a^(1/2)=√a"
       ],
       "key": "B",
-      "answer_en": "√(a+b)=√a+√b"
+      "answer_en": "√(a+b)=√a+√b",
+      "stem": {
+        "en": "Which is generally false?",
+        "ru": "Какое равенство в общем случае неверно?",
+        "kk": "Қай теңдік жалпы жағдайда дұрыс емес?"
+      },
+      "options_localized": [
+        {
+          "en": "√(ab)=√a√b for suitable nonnegative values",
+          "ru": "√(ab)=√a√b для неотрицательных a,b",
+          "kk": "Теріс емес a,b үшін √(ab)=√a√b"
+        },
+        {
+          "en": "√(a+b)=√a+√b",
+          "ru": "√(a+b)=√a+√b",
+          "kk": "√(a+b)=√a+√b"
+        },
+        {
+          "en": "(√a)²=a for a≥0",
+          "ru": "(√a)²=a при a≥0",
+          "kk": "a≥0 кезінде (√a)²=a"
+        },
+        {
+          "en": "a^(1/2)=√a",
+          "ru": "a^(1/2)=√a",
+          "kk": "a^(1/2)=√a"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-09",
@@ -4684,10 +5128,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "square."
+        "ru": "x=7²=49. Проверка √49=7.",
+        "kk": "x=7²=49. Тексеру √49=7.",
+        "en": "x=49; verify √49=7."
       },
       "stem_en": "Solve √x=7.",
-      "answer": "49"
+      "answer": "49",
+      "stem": {
+        "en": "Solve √x=7.",
+        "ru": "Решите √x=7.",
+        "kk": "√x=7 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-1-10",
@@ -4699,10 +5151,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "squaring gives candidates 4,-1; check domain/sign."
+        "ru": "x≥1. x+5=(x−1)² ⇒ (x−4)(x+1)=0. Только 4 допустим: √9=3.",
+        "kk": "x≥1. x+5=(x−1)² ⇒ (x−4)(x+1)=0. Тек 4 жарамды: √9=3.",
+        "en": "Require x≥1. Squaring gives roots 4 and −1; only 4 works."
       },
       "stem_en": "Solve √(x+5)=x-1.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Solve √(x+5)=x-1.",
+        "ru": "Решите √(x+5)=x−1.",
+        "kk": "√(x+5)=x−1 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-01",
@@ -4714,7 +5174,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "isolate, square, solve, check."
+        "ru": "Корень уже изолирован. Проверяем x≥1, затем возводим в квадрат; после решения проверяем исходное равенство.",
+        "kk": "Түбір жеке тұр. x≥1 шартын тексеріп, квадраттаймыз; соңында бастапқы теңдікті тексереміз.",
+        "en": "The radical is already isolated. Require x≥1, then square and check candidates."
       },
       "stem_en": "Best first move in √(2x+5)=x-1?",
       "options_en": [
@@ -4724,7 +5186,35 @@
         "find slope"
       ],
       "key": "A",
-      "answer_en": "isolate radical"
+      "answer_en": "isolate radical",
+      "stem": {
+        "en": "Best first move in √(2x+5)=x-1?",
+        "ru": "Какой первый этап метода для √(2x+5)=x−1?",
+        "kk": "√(2x+5)=x−1 үшін әдістің алғашқы кезеңі қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "isolate radical",
+          "ru": "Изолировать корень",
+          "kk": "Түбірді жеке қалдыру"
+        },
+        {
+          "en": "factor denominator",
+          "ru": "Разложить знаменатель",
+          "kk": "Бөлімді жіктеу"
+        },
+        {
+          "en": "take log",
+          "ru": "Взять логарифм",
+          "kk": "Логарифм алу"
+        },
+        {
+          "en": "find slope",
+          "ru": "Найти наклон",
+          "kk": "Бұрыштық коэффициентті табу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-02",
@@ -4736,10 +5226,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "3x+1=16."
+        "ru": "3x+1=16 ⇒ x=5. Проверка √16=4.",
+        "kk": "3x+1=16 ⇒ x=5. Тексеру √16=4.",
+        "en": "3x+1=16 gives x=5; verify √16=4."
       },
       "stem_en": "Solve √(3x+1)=4.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve √(3x+1)=4.",
+        "ru": "Решите √(3x+1)=4.",
+        "kk": "√(3x+1)=4 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-03",
@@ -4751,10 +5249,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "candidates 3,-2; -2 fails original sign."
+        "ru": "x≥0; x²−x−6=(x−3)(x+2)=0. −2 исключён, 3 подходит.",
+        "kk": "x≥0; x²−x−6=(x−3)(x+2)=0. −2 жарамсыз, 3 сәйкес.",
+        "en": "Require x≥0. Roots 3 and −2 after squaring; only 3 works."
       },
       "stem_en": "Solve √(x+6)=x for the valid real solution.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve √(x+6)=x for the valid real solution.",
+        "ru": "Решите √(x+6)=x, найдите допустимый действительный корень.",
+        "kk": "√(x+6)=x теңдеуінің жарамды нақты түбірін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-04",
@@ -4766,10 +5272,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "fourth root then cube."
+        "ru": "Четвёртый корень из 16 равен 2, затем 2³=8.",
+        "kk": "16-ның төртінші түбірі 2, кейін 2³=8.",
+        "en": "Take the fourth root of 16, giving 2, then cube: 8."
       },
       "stem_en": "Evaluate 16^(3/4).",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "Evaluate 16^(3/4).",
+        "ru": "Вычислите 16^(3/4).",
+        "kk": "16^(3/4) мәнін есептеңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-05",
@@ -4781,10 +5295,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "√9·√2·x."
+        "ru": "√18=3√2, √x²=|x|=x. Поэтому a=3.",
+        "kk": "√18=3√2, √x²=|x|=x. Сондықтан a=3.",
+        "en": "√18=3√2 and √x²=|x|=x for x≥0; a=3."
       },
       "stem_en": "Assuming x≥0, simplify √(18x²)=a x√2. Find a.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Assuming x≥0, simplify √(18x²)=a x√2. Find a.",
+        "ru": "При x≥0 упростите √(18x²)=ax√2. Найдите a.",
+        "kk": "x≥0 кезінде √(18x²)=ax√2 өрнегін ықшамдаңыз. a табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-06",
@@ -4796,7 +5318,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "mandatory check after squaring."
+        "ru": "Квадрат стирает различие знаков; могут появиться посторонние корни. Проверяем исходное уравнение.",
+        "kk": "Квадраттау таңбалар айырмасын жояды; бөгде түбірлер пайда болуы мүмкін. Бастапқы теңдеуді тексереміз.",
+        "en": "Squaring loses sign information and can introduce extraneous solutions; check the original equation."
       },
       "stem_en": "Squaring both sides can create:",
       "options_en": [
@@ -4806,7 +5330,35 @@
         "unit error only"
       ],
       "key": "B",
-      "answer_en": "extraneous solutions"
+      "answer_en": "extraneous solutions",
+      "stem": {
+        "en": "Squaring both sides can create:",
+        "ru": "Что может появиться при возведении обеих частей в квадрат?",
+        "kk": "Екі жақты квадраттағанда не пайда болуы мүмкін?"
+      },
+      "options_localized": [
+        {
+          "en": "new valid domain always",
+          "ru": "Всегда новая допустимая область",
+          "kk": "Әрқашан жаңа жарамды облыс"
+        },
+        {
+          "en": "extraneous solutions",
+          "ru": "Посторонние корни",
+          "kk": "Бөгде түбірлер"
+        },
+        {
+          "en": "linear slope",
+          "ru": "Наклон прямой",
+          "kk": "Түзудің бұрыштық коэффициенті"
+        },
+        {
+          "en": "unit error only",
+          "ru": "Только ошибка единиц",
+          "kk": "Тек өлшем бірлігі қатесі"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-07",
@@ -4818,10 +5370,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "2x-1=25."
+        "ru": "2x−1=25 ⇒ x=13. Проверка √25=5.",
+        "kk": "2x−1=25 ⇒ x=13. Тексеру √25=5.",
+        "en": "2x−1=25 gives x=13; check √25=5."
       },
       "stem_en": "Solve √(2x-1)=5.",
-      "answer": "13"
+      "answer": "13",
+      "stem": {
+        "en": "Solve √(2x-1)=5.",
+        "ru": "Решите √(2x−1)=5.",
+        "kk": "√(2x−1)=5 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-08",
@@ -4833,10 +5393,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "square."
+        "ru": "x+2=16 ⇒ x=14. Проверка √16=4.",
+        "kk": "x+2=16 ⇒ x=14. Тексеру √16=4.",
+        "en": "x+2=16 gives x=14; check √16=4."
       },
       "stem_en": "Solve √(x+2)=4.",
-      "answer": "14"
+      "answer": "14",
+      "stem": {
+        "en": "Solve √(x+2)=4.",
+        "ru": "Решите √(x+2)=4.",
+        "kk": "√(x+2)=4 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-09",
@@ -4848,10 +5416,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "candidates 0,7; RHS requires x≥3."
+        "ru": "x≥3. x+9=(x−3)² ⇒ x(x−7)=0. Только 7 допустим: √16=4.",
+        "kk": "x≥3. x+9=(x−3)² ⇒ x(x−7)=0. Тек 7 жарамды: √16=4.",
+        "en": "Require x≥3. Squaring gives 0 and 7; only 7 satisfies the original."
       },
       "stem_en": "Solve √(x+9)=x-3.",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "Solve √(x+9)=x-3.",
+        "ru": "Решите √(x+9)=x−3.",
+        "kk": "√(x+9)=x−3 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-radicals_and_radical_equations-2-10",
@@ -4863,10 +5439,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "candidates 3,8; RHS nonnegative eliminates 8."
+        "ru": "−1≤x≤5. x+1=(5−x)² ⇒ (x−3)(x−8)=0. Только 3 допустим: √4=2.",
+        "kk": "−1≤x≤5. x+1=(5−x)² ⇒ (x−3)(x−8)=0. Тек 3 жарамды: √4=2.",
+        "en": "Require −1≤x≤5. Squaring gives 3 and 8; only 3 works."
       },
       "stem_en": "Solve √(x+1)=5-x.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve √(x+1)=5-x.",
+        "ru": "Решите √(x+1)=5−x.",
+        "kk": "√(x+1)=5−x теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-01",
@@ -4878,10 +5462,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "denominator zero."
+        "ru": "Знаменатель равен нулю при x=7.",
+        "kk": "Бөлім x=7 кезінде нөлге тең.",
+        "en": "The denominator vanishes at x=7."
       },
       "stem_en": "For what x is 5/(x-7) undefined?",
-      "answer": "7"
+      "answer": "7",
+      "stem": {
+        "en": "For what x is 5/(x-7) undefined?",
+        "ru": "При каком x выражение 5/(x−7) не определено?",
+        "kk": "Қандай x кезінде 5/(x−7) өрнегі анықталмаған?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-02",
@@ -4893,10 +5485,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "restrictions are ±3."
+        "ru": "x²−9=(x−3)(x+3). Исключены ±3; положительное 3.",
+        "kk": "x²−9=(x−3)(x+3). ±3 жарамсыз; оң мән 3.",
+        "en": "Denominator factors as (x−3)(x+3); positive excluded value 3."
       },
       "stem_en": "List the positive excluded value for (x+1)/(x²-9).",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "List the positive excluded value for (x+1)/(x²-9).",
+        "ru": "Укажите положительное исключённое значение для (x+1)/(x²−9).",
+        "kk": "(x+1)/(x²−9) үшін жарамсыз оң мәнді көрсетіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-03",
@@ -4908,10 +5508,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "(x-4)(x+4)/(x-4)."
+        "ru": "(x−4)(x+4)/(x−4)=x+4. Ответ 4.",
+        "kk": "(x−4)(x+4)/(x−4)=x+4. Жауап 4.",
+        "en": "For x≠4, cancel the factor x−4 to get x+4. Answer 4."
       },
       "stem_en": "Simplify (x²-16)/(x-4) for x≠4. Enter the constant added to x.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Simplify (x²-16)/(x-4) for x≠4. Enter the constant added to x.",
+        "ru": "Упростите (x²−16)/(x−4) при x≠4. Введите постоянное слагаемое при x.",
+        "kk": "x≠4 кезінде (x²−16)/(x−4) ықшамдаңыз. x-ке қосылатын тұрақты санды енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-04",
@@ -4923,10 +5531,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cross multiply."
+        "ru": "x≠0. Перемножаем крест-накрест: 18=6x ⇒ x=3.",
+        "kk": "x≠0. Айқыш көбейтеміз: 18=6x ⇒ x=3.",
+        "en": "Require x≠0; cross-multiply 18=6x, giving x=3."
       },
       "stem_en": "Solve 2/x=6/9.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve 2/x=6/9.",
+        "ru": "Решите 2/x=6/9.",
+        "kk": "2/x=6/9 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-05",
@@ -4938,7 +5554,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "include both factors."
+        "ru": "Различные линейные множители x и x+2 дают x(x+2); x≠0,−2.",
+        "kk": "Әртүрлі x және x+2 сызықтық көбейткіштері x(x+2) береді; x≠0,−2.",
+        "en": "Distinct linear factors x and x+2 give LCD x(x+2), excluding 0 and −2."
       },
       "stem_en": "LCD of 1/x and 1/(x+2)?",
       "options_en": [
@@ -4948,7 +5566,35 @@
         "x²+2"
       ],
       "key": "C",
-      "answer_en": "x(x+2)"
+      "answer_en": "x(x+2)",
+      "stem": {
+        "en": "LCD of 1/x and 1/(x+2)?",
+        "ru": "Найдите наименьший общий знаменатель 1/x и 1/(x+2).",
+        "kk": "1/x және 1/(x+2) бөлшектерінің ең кіші ортақ бөлімін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": "2x",
+          "ru": "2x",
+          "kk": "2x"
+        },
+        {
+          "en": "x+2",
+          "ru": "x+2",
+          "kk": "x+2"
+        },
+        {
+          "en": "x(x+2)",
+          "ru": "x(x+2)",
+          "kk": "x(x+2)"
+        },
+        {
+          "en": "x²+2",
+          "ru": "x²+2",
+          "kk": "x²+2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-06",
@@ -4960,10 +5606,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "solve after clearing denominator."
+        "ru": "x≠2. x+1=2x−4 ⇒ x=5. Проверка 6/3=2.",
+        "kk": "x≠2. x+1=2x−4 ⇒ x=5. Тексеру 6/3=2.",
+        "en": "Exclude 2. x+1=2x−4 gives 5; verify 6/3=2."
       },
       "stem_en": "Solve (x+1)/(x-2)=2.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve (x+1)/(x-2)=2.",
+        "ru": "Решите (x+1)/(x−2)=2.",
+        "kk": "(x+1)/(x−2)=2 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-07",
@@ -4975,7 +5629,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "only factors cancel."
+        "ru": "Только ненулевые общие множители числителя и знаменателя, а не отдельные слагаемые.",
+        "kk": "Тек алым мен бөлімнің нөлден өзге ортақ көбейткіштерін, жеке қосылғыштарды емес.",
+        "en": "Cancel only common nonzero factors of numerator and denominator, not individual terms."
       },
       "stem_en": "Which can be canceled?",
       "options_en": [
@@ -4985,7 +5641,35 @@
         "additions"
       ],
       "key": "B",
-      "answer_en": "common factors"
+      "answer_en": "common factors",
+      "stem": {
+        "en": "Which can be canceled?",
+        "ru": "Что можно сокращать в дроби?",
+        "kk": "Бөлшекте нені қысқартуға болады?"
+      },
+      "options_localized": [
+        {
+          "en": "terms across x+2",
+          "ru": "Слагаемые в x+2",
+          "kk": "x+2 ішіндегі қосылғыштар"
+        },
+        {
+          "en": "common factors",
+          "ru": "Общие множители",
+          "kk": "Ортақ көбейткіштер"
+        },
+        {
+          "en": "anything equal-looking",
+          "ru": "Любые похожие выражения",
+          "kk": "Ұқсас көрінетін кез келген өрнек"
+        },
+        {
+          "en": "additions",
+          "ru": "Слагаемые",
+          "kk": "Қосылғыштар"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-08",
@@ -4997,10 +5681,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cross multiply; check restrictions."
+        "ru": "x≠1,−2. 3(x+2)=6(x−1) ⇒ 12=3x ⇒ x=4.",
+        "kk": "x≠1,−2. 3(x+2)=6(x−1) ⇒ 12=3x ⇒ x=4.",
+        "en": "Exclude 1 and −2. Cross-multiply to get 12=3x, hence x=4."
       },
       "stem_en": "Solve 3/(x-1)=6/(x+2).",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Solve 3/(x-1)=6/(x+2).",
+        "ru": "Решите 3/(x−1)=6/(x+2).",
+        "kk": "3/(x−1)=6/(x+2) теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-09",
@@ -5012,7 +5704,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "original domain restriction survives simplification."
+        "ru": "Нет. Исходный знаменатель при x=5 равен нулю.",
+        "kk": "Жоқ. Бастапқы бөлім x=5 кезінде нөл.",
+        "en": "No. The original denominator vanishes at x=5."
       },
       "stem_en": "After simplifying (x²-25)/(x-5) to x+5, is x=5 allowed?",
       "options_en": [
@@ -5020,7 +5714,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "After simplifying (x²-25)/(x-5) to x+5, is x=5 allowed?",
+        "ru": "После упрощения (x²−25)/(x−5) до x+5 допустимо ли x=5?",
+        "kk": "(x²−25)/(x−5) өрнегін x+5-ке ықшамдағаннан кейін x=5 жарамды ма?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-1-10",
@@ -5032,10 +5744,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "denominator factors (x-3)(x+2)."
+        "ru": "Знаменатель (x−3)(x+2); исключены 3 и −2. Положительное 3.",
+        "kk": "Бөлім (x−3)(x+2); 3 және −2 жарамсыз. Оң мән 3.",
+        "en": "Denominator (x−3)(x+2) excludes 3 and −2; positive 3."
       },
       "stem_en": "(x²-9)/(x²-x-6) simplifies, but one positive x remains excluded. Find it.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "(x²-9)/(x²-x-6) simplifies, but one positive x remains excluded. Find it.",
+        "ru": "(x²−9)/(x²−x−6) упрощается, но одно положительное x остаётся исключённым. Найдите его.",
+        "kk": "(x²−9)/(x²−x−6) ықшамдалады, бірақ бір оң x жарамсыз болып қалады. Оны табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-01",
@@ -5047,7 +5767,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "domain before algebra."
+        "ru": "Определить ограничения: все исходные знаменатели должны быть ненулевыми.",
+        "kk": "Шектеулерді анықтау: барлық бастапқы бөлімдер нөлден өзге болуы тиіс.",
+        "en": "Find domain restrictions: every original denominator must be nonzero."
       },
       "stem_en": "First step before solving a rational equation?",
       "options_en": [
@@ -5057,7 +5779,35 @@
         "ignore denominators"
       ],
       "key": "A",
-      "answer_en": "find restrictions"
+      "answer_en": "find restrictions",
+      "stem": {
+        "en": "First step before solving a rational equation?",
+        "ru": "Каков первый шаг решения рационального уравнения?",
+        "kk": "Рационал теңдеуді шешудің алғашқы қадамы қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "find restrictions",
+          "ru": "Найти ограничения",
+          "kk": "Шектеулерді табу"
+        },
+        {
+          "en": "square both sides",
+          "ru": "Возвести обе части в квадрат",
+          "kk": "Екі жақты квадраттау"
+        },
+        {
+          "en": "differentiate",
+          "ru": "Дифференцировать",
+          "kk": "Туынды алу"
+        },
+        {
+          "en": "ignore denominators",
+          "ru": "Игнорировать знаменатели",
+          "kk": "Бөлімдерді елемеу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-02",
@@ -5069,10 +5819,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiply by 2x; check x≠0."
+        "ru": "x≠0. 1/x=1/2 ⇒ x=2.",
+        "kk": "x≠0. 1/x=1/2 ⇒ x=2.",
+        "en": "Exclude 0; 1/x=1/2 gives x=2."
       },
       "stem_en": "Solve 1/x + 1/2 = 1.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "Solve 1/x + 1/2 = 1.",
+        "ru": "Решите 1/x+1/2=1.",
+        "kk": "1/x+1/2=1 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-03",
@@ -5084,10 +5842,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cross multiply; valid."
+        "ru": "x≠1,−2. 2(x+2)=x−1 ⇒ x=−5. Проверка −1/3=−1/3.",
+        "kk": "x≠1,−2. 2(x+2)=x−1 ⇒ x=−5. Тексеру −1/3=−1/3.",
+        "en": "Exclude 1 and −2. Cross-multiply: 2x+4=x−1, giving −5."
       },
       "stem_en": "Solve 2/(x-1)=1/(x+2).",
-      "answer": "-5"
+      "answer": "-5",
+      "stem": {
+        "en": "Solve 2/(x-1)=1/(x+2).",
+        "ru": "Решите 2/(x−1)=1/(x+2).",
+        "kk": "2/(x−1)=1/(x+2) теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-04",
@@ -5099,10 +5865,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "clear denominator."
+        "ru": "x≠3. x+3=3x−9 ⇒ 12=2x ⇒ x=6.",
+        "kk": "x≠3. x+3=3x−9 ⇒ 12=2x ⇒ x=6.",
+        "en": "Exclude 3. x+3=3x−9 gives x=6."
       },
       "stem_en": "Solve (x+3)/(x-3)=3.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Solve (x+3)/(x-3)=3.",
+        "ru": "Решите (x+3)/(x−3)=3.",
+        "kk": "(x+3)/(x−3)=3 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-05",
@@ -5114,10 +5888,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x factors cancel, restriction x≠0 remains."
+        "ru": "Умножаем на обратную дробь: (1/x)(x/2)=1/2.",
+        "kk": "Кері бөлшекке көбейтеміз: (1/x)(x/2)=1/2.",
+        "en": "Multiply by reciprocal: (1/x)(x/2)=1/2."
       },
       "stem_en": "Simplify (1/x)/(2/x) for x≠0. Enter the result.",
-      "answer": "1/2"
+      "answer": "1/2",
+      "stem": {
+        "en": "Simplify (1/x)/(2/x) for x≠0. Enter the result.",
+        "ru": "Упростите (1/x)/(2/x) при x≠0.",
+        "kk": "x≠0 кезінде (1/x)/(2/x) өрнегін ықшамдаңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-06",
@@ -5129,7 +5911,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "removable hole is still undefined in original expression."
+        "ru": "Получается 0/0, исходное выражение не определено. Упрощение x+2 не восстанавливает исключённую точку.",
+        "kk": "0/0 шығады, бастапқы өрнек анықталмаған. x+2 ықшам түрі жарамсыз нүктені қалпына келтірмейді.",
+        "en": "The original expression gives 0/0 and is undefined; cancellation cannot restore the excluded input."
       },
       "stem_en": "What is (x²-4)/(x-2) at x=2?",
       "options_en": [
@@ -5139,7 +5923,35 @@
         "2"
       ],
       "key": "C",
-      "answer_en": "undefined"
+      "answer_en": "undefined",
+      "stem": {
+        "en": "What is (x²-4)/(x-2) at x=2?",
+        "ru": "Чему равно (x²−4)/(x−2) при x=2?",
+        "kk": "x=2 кезінде (x²−4)/(x−2) неге тең?"
+      },
+      "options_localized": [
+        {
+          "en": "4",
+          "ru": "4",
+          "kk": "4"
+        },
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "undefined",
+          "ru": "Не определено",
+          "kk": "Анықталмаған"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-07",
@@ -5151,7 +5963,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "denominator zero at x=k."
+        "ru": "x−k=0 при x=k, поэтому это значение исключено.",
+        "kk": "x=k кезінде x−k=0, сондықтан бұл мән жарамсыз.",
+        "en": "The denominator is zero when x=k, so exclude k."
       },
       "stem_en": "In 1/(x-k), which x is excluded?",
       "options_en": [
@@ -5161,7 +5975,35 @@
         "-k"
       ],
       "key": "C",
-      "answer_en": "k"
+      "answer_en": "k",
+      "stem": {
+        "en": "In 1/(x-k), which x is excluded?",
+        "ru": "В 1/(x−k) какое x исключено?",
+        "kk": "1/(x−k) өрнегінде қай x жарамсыз?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "k",
+          "ru": "k",
+          "kk": "k"
+        },
+        {
+          "en": "-k",
+          "ru": "-k",
+          "kk": "-k"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-08",
@@ -5173,10 +6015,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x=4x-4."
+        "ru": "x≠1. x=4x−4 ⇒ 3x=4 ⇒ x=4/3.",
+        "kk": "x≠1. x=4x−4 ⇒ 3x=4 ⇒ x=4/3.",
+        "en": "Exclude 1. x=4x−4 gives x=4/3."
       },
       "stem_en": "Solve x/(x-1)=4.",
-      "answer": "4/3"
+      "answer": "4/3",
+      "stem": {
+        "en": "Solve x/(x-1)=4.",
+        "ru": "Решите x/(x−1)=4.",
+        "kk": "x/(x−1)=4 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-09",
@@ -5188,10 +6038,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x=2,3."
+        "ru": "Знаменатель (x−2)(x−3) обнуляется при 2 и 3. Два значения.",
+        "kk": "Бөлім (x−2)(x−3) 2 және 3 кезінде нөлге тең. Екі мән.",
+        "en": "Denominator factors as (x−2)(x−3); two excluded values."
       },
       "stem_en": "How many excluded values does (x+1)/(x²-5x+6) have?",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "How many excluded values does (x+1)/(x²-5x+6) have?",
+        "ru": "Сколько исключённых значений у (x+1)/(x²−5x+6)?",
+        "kk": "(x+1)/(x²−5x+6) өрнегінің неше жарамсыз мәні бар?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-rational_expressions_equations-2-10",
@@ -5203,10 +6061,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "simplify to x+3=8; x=3 excluded but not candidate."
+        "ru": "x≠3. Сокращаем до x+3=8 ⇒ x=5. Проверка (25−9)/(5−3)=8.",
+        "kk": "x≠3. x+3=8 түріне қысқартамыз ⇒ x=5. Тексеру (25−9)/(5−3)=8.",
+        "en": "Exclude 3; cancel to x+3=8, giving 5. Check (25−9)/(5−3)=8."
       },
       "stem_en": "Solve (x²-9)/(x-3)=8, respecting the original domain.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve (x²-9)/(x-3)=8, respecting the original domain.",
+        "ru": "Решите (x²−9)/(x−3)=8 с учётом исходной области определения.",
+        "kk": "Бастапқы анықталу облысын ескеріп, (x²−9)/(x−3)=8 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     }
   ]
 }
