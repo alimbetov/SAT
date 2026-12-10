@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.2A: 40 Advanced Math diagnostic items localized (stems, options, explanations); original EN keys retained. Independent language review pending. R5.2B: 20 more localized diagnostic math items; 60/120 total, independent review pending. R6.3A: first structured interactive polynomial graph lesson. R5.2C: remaining 60 diagnostic math items localized; 120/120 trilingual stems, explanations and options. Original English and keys retained; independent review pending.",
+  "notes": "Lossless source key import; English only, not independently reviewed; source provenance retained. Rejected mismatches excluded. R5.2A: 40 Advanced Math diagnostic items localized (stems, options, explanations); original EN keys retained. Independent language review pending. R5.2B: 20 more localized diagnostic math items; 60/120 total, independent review pending. R6.3A: first structured interactive polynomial graph lesson. R5.2C: remaining 60 diagnostic math items localized; 120/120 trilingual stems, explanations and options. Original English and keys retained; independent review pending. R6.8A: interactive right-triangle sine lesson.",
   "questions": [
     {
       "id": "D1-ADV-01-Q1",
@@ -5824,7 +5824,97 @@
           "kk": "4/5"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Синус острого угла в прямоугольном треугольнике — отношение противолежащего катета к гипотенузе. При подобии это отношение сохраняется.",
+          "kk": "Тікбұрышты үшбұрыштағы сүйір бұрыштың синусы — қарсы катеттің гипотенузаға қатынасы. Ұқсастық кезінде бұл қатынас сақталады.",
+          "en": "Sine of an acute angle in a right triangle is the opposite leg divided by the hypotenuse. Similar triangles preserve this ratio."
+        },
+        "hint": {
+          "ru": "Найди катет напротив θ и сторону напротив прямого угла.",
+          "kk": "θ-ға қарсы катетті және тік бұрышқа қарсы қабырғаны тап.",
+          "en": "Find the leg opposite θ and the side opposite the right angle."
+        },
+        "steps": [
+          {
+            "ru": "Противолежащий катет 6, гипотенуза 10.",
+            "kk": "Қарсы катет 6, гипотенуза 10.",
+            "en": "Opposite leg 6, hypotenuse 10."
+          },
+          {
+            "ru": "sin θ=6/10.",
+            "kk": "sin θ=6/10.",
+            "en": "sin θ=6/10."
+          },
+          {
+            "ru": "Сокращаем на 2: 3/5.",
+            "kk": "2-ге қысқартамыз: 3/5.",
+            "en": "Reduce by 2: 3/5."
+          }
+        ],
+        "check": {
+          "ru": "3/5=0,6 находится между 0 и 1. Прилежащий катет √(100−36)=8.",
+          "kk": "3/5=0,6 нөл мен бір арасында. Іргелес катет √(100−36)=8.",
+          "en": "3/5=0.6 is between 0 and 1. Adjacent leg √(100−36)=8."
+        },
+        "trap": {
+          "ru": "Не путай синус с тангенсом 6/8 или косинусом 8/10.",
+          "kk": "Синусты 6/8 тангенсімен немесе 8/10 косинусымен шатастырма.",
+          "en": "Do not confuse sine with tangent 6/8 or cosine 8/10."
+        },
+        "alternative": {
+          "ru": "Уменьшим стороны вдвое: подобный треугольник 3–4–5 даёт 3/5.",
+          "kk": "Қабырғаларды екі есе кішірейтеміз: ұқсас 3–4–5 үшбұрышы 3/5 береді.",
+          "en": "Halve every side: similar triangle 3–4–5 gives 3/5."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Противолежащий катет 5, гипотенуза 13. Найди sin θ.",
+            "kk": "Қарсы катет 5, гипотенуза 13. sin θ тап.",
+            "en": "Opposite leg 5, hypotenuse 13. Find sin θ."
+          },
+          "answer": "5/13",
+          "solution": {
+            "ru": "sin θ=5/13.",
+            "kk": "sin θ=5/13.",
+            "en": "sin θ=5/13."
+          }
+        },
+        "option_rationales": {
+          "3/5": {
+            "ru": "Верно: 6/10=3/5.",
+            "kk": "Дұрыс: 6/10=3/5.",
+            "en": "Correct: 6/10=3/5."
+          },
+          "3/4": {
+            "ru": "Это тангенс 6/8.",
+            "kk": "Бұл 6/8 тангенсі.",
+            "en": "This is tangent 6/8."
+          },
+          "5/3": {
+            "ru": "Обратное отношение 10/6, больше 1.",
+            "kk": "10/6 кері қатынасы, 1-ден үлкен.",
+            "en": "Reciprocal 10/6, greater than 1."
+          },
+          "4/5": {
+            "ru": "Это косинус 8/10.",
+            "kk": "Бұл 8/10 косинусы.",
+            "en": "This is cosine 8/10."
+          }
+        },
+        "triangle": {
+          "title": {
+            "ru": "Синус в прямоугольном треугольнике",
+            "kk": "Тікбұрышты үшбұрыштағы синус",
+            "en": "Sine in a right triangle"
+          },
+          "hypotenuse": 10,
+          "opposite": 6
+        }
+      }
     },
     {
       "id": "D1-GEO-03-Q3",
