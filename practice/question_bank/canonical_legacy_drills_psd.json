@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending. R5.6A.1: 20 observational studies and experiments localized; distinction between sampling and assignment and limits of inference explicit. Independent review pending. R5.6A.2: 40 statistics and percentage drills localized; 60/140. Original IDs and keys retained.",
+  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending. R5.6A.1: 20 observational studies and experiments localized; distinction between sampling and assignment and limits of inference explicit. Independent review pending. R5.6A.2: 40 statistics and percentage drills localized; 60/140. Original IDs and keys retained. R5.6A.3: probability and ratios localized, 100/140. Restored shared Q1–Q4 probability context from original source blob 998ee1ca645b0a83890144e133a373da75482d42.",
   "questions": [
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-01",
@@ -2249,7 +2249,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "favorable over relevant total."
+        "ru": "Число благоприятных исходов делим на число всех равновероятных исходов.",
+        "kk": "Қолайлы нәтижелер санын барлық тең ықтималды нәтижелер санына бөлеміз.",
+        "en": "Divide favorable outcomes by all equally likely outcomes."
       },
       "stem_en": "Basic probability is:",
       "options_en": [
@@ -2259,7 +2261,35 @@
         "percent change"
       ],
       "key": "A",
-      "answer_en": "favorable/total"
+      "answer_en": "favorable/total",
+      "stem": {
+        "en": "Basic probability is:",
+        "ru": "Как вычисляется вероятность при равновероятных исходах?",
+        "kk": "Тең ықтималды нәтижелер кезінде ықтималдық қалай есептеледі?"
+      },
+      "options_localized": [
+        {
+          "en": "favorable/total",
+          "ru": "Благоприятные / все",
+          "kk": "Қолайлы / барлық"
+        },
+        {
+          "en": "total/favorable",
+          "ru": "Все / благоприятные",
+          "kk": "Барлық / қолайлы"
+        },
+        {
+          "en": "mean/range",
+          "ru": "Среднее / размах",
+          "kk": "Орташа / ауқым"
+        },
+        {
+          "en": "percent change",
+          "ru": "Процентное изменение",
+          "kk": "Пайыздық өзгеріс"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-02",
@@ -2271,7 +2301,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "“shrink the room.”"
+        "ru": "Ограничиваем пространство исходов заданным условием, а не всеми исходами.",
+        "kk": "Нәтижелер кеңістігін барлық нәтижемен емес, берілген шартпен шектейміз.",
+        "en": "Restrict the sample space to the stated condition."
       },
       "stem_en": "Phrase **given that** means:",
       "options_en": [
@@ -2281,7 +2313,35 @@
         "ignore condition"
       ],
       "key": "B",
-      "answer_en": "restrict sample space"
+      "answer_en": "restrict sample space",
+      "stem": {
+        "en": "Phrase **given that** means:",
+        "ru": "Что означает выражение «при условии, что»?",
+        "kk": "«Шарт орындалғанда» тіркесі нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "enlarge denominator",
+          "ru": "Увеличить знаменатель",
+          "kk": "Бөлімді үлкейту"
+        },
+        {
+          "en": "restrict sample space",
+          "ru": "Ограничить пространство исходов",
+          "kk": "Нәтижелер кеңістігін шектеу"
+        },
+        {
+          "en": "multiply all counts",
+          "ru": "Умножить все количества",
+          "kk": "Барлық сандарды көбейту"
+        },
+        {
+          "en": "ignore condition",
+          "ru": "Игнорировать условие",
+          "kk": "Шартты елемеу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-03",
@@ -2293,10 +2353,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "probability 1/6."
+        "ru": "Один из шести исходов благоприятен: 1/6, числитель 1.",
+        "kk": "Алты нәтиженің біреуі қолайлы: 1/6, алымы 1.",
+        "en": "One of six outcomes is favorable: 1/6, numerator 1."
       },
       "stem_en": "Fair die: probability of rolling 5. Enter fraction numerator when denominator is 6.",
-      "answer": "1"
+      "answer": "1",
+      "stem": {
+        "en": "Fair die: probability of rolling 5. Enter fraction numerator when denominator is 6.",
+        "ru": "Честный шестигранный кубик. Найдите вероятность выпадения 5. Введите числитель дроби со знаменателем 6.",
+        "kk": "Әділ алты қырлы текше. 5 түсу ықтималдығын табыңыз. Бөлімі 6 болатын бөлшектің алымын енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-04",
@@ -2308,10 +2376,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "3/10."
+        "ru": "3/(3+7)=0,3.",
+        "kk": "3/(3+7)=0,3.",
+        "en": "3/(3+7)=0.3."
       },
       "stem_en": "Bag has 3 red, 7 blue. Find probability red as decimal.",
-      "answer": "0.3"
+      "answer": "0.3",
+      "stem": {
+        "en": "Bag has 3 red, 7 blue. Find probability red as decimal.",
+        "ru": "В мешке 3 красных и 7 синих шаров. Найдите вероятность случайно выбрать красный в виде десятичной дроби.",
+        "kk": "Қапта 3 қызыл және 7 көк шар бар. Кездейсоқ қызыл шар алу ықтималдығын ондық бөлшекпен жазыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-05",
@@ -2323,10 +2399,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "complement."
+        "ru": "Вероятности события и дополнения дают 1. 1−0,35=0,65.",
+        "kk": "Оқиға мен толықтауыш ықтималдықтарының қосындысы 1. 1−0,35=0,65.",
+        "en": "Complement probability: 1−0.35=0.65."
       },
       "stem_en": "If P(A)=0.35, find P(not A).",
-      "answer": "0.65"
+      "answer": "0.65",
+      "stem": {
+        "en": "If P(A)=0.35, find P(not A).",
+        "ru": "Если P(A)=0,35, найдите P(не A).",
+        "kk": "P(A)=0,35 болса, P(A емес) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-06",
@@ -2338,10 +2422,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "8/20."
+        "ru": "Условие ограничивает знаменатель двадцатью учениками: 8/20=0,4.",
+        "kk": "Шарт бөлімді 20 оқушымен шектейді: 8/20=0,4.",
+        "en": "Restrict to the 20 juniors: 8/20=0.4."
       },
       "stem_en": "20 juniors; 8 take physics. Given junior, find probability of physics as decimal.",
-      "answer": "0.4"
+      "answer": "0.4",
+      "stem": {
+        "en": "20 juniors; 8 take physics. Given junior, find probability of physics as decimal.",
+        "ru": "Из 20 учеников младшей группы 8 изучают физику. Найдите вероятность изучения физики при выборе ученика этой группы. Ответ десятичной дробью.",
+        "kk": "Кіші топтағы 20 оқушының 8-і физика оқиды. Осы топтан кездейсоқ таңдалған оқушының физика оқу ықтималдығын ондық бөлшекпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-07",
@@ -2353,7 +2445,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "condition defines denominator."
+        "ru": "При условии B считаем только исходы в B; в числителе пересечение A и B.",
+        "kk": "B шарты кезінде тек B нәтижелерін санаймыз; алымда A мен B қиылысуы.",
+        "en": "Count outcomes in B in the denominator and A∩B in the numerator."
       },
       "stem_en": "For P(A|B), denominator is:",
       "options_en": [
@@ -2363,7 +2457,35 @@
         "1 always"
       ],
       "key": "B",
-      "answer_en": "outcomes in B"
+      "answer_en": "outcomes in B",
+      "stem": {
+        "en": "For P(A|B), denominator is:",
+        "ru": "Что находится в знаменателе при подсчёте P(A|B) по равновероятным исходам?",
+        "kk": "Тең ықтималды нәтижелер бойынша P(A|B) есептегенде бөлімде не болады?"
+      },
+      "options_localized": [
+        {
+          "en": "all outcomes",
+          "ru": "Все исходы",
+          "kk": "Барлық нәтиже"
+        },
+        {
+          "en": "outcomes in B",
+          "ru": "Исходы в B",
+          "kk": "B-дегі нәтижелер"
+        },
+        {
+          "en": "outcomes in A only",
+          "ru": "Только исходы в A",
+          "kk": "Тек A-дағы нәтижелер"
+        },
+        {
+          "en": "1 always",
+          "ru": "Всегда 1",
+          "kk": "Әрқашан 1"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-08",
@@ -2375,10 +2497,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiply independent probabilities."
+        "ru": "Для независимых событий произведение: 0,4·0,5=0,2.",
+        "kk": "Тәуелсіз оқиғалар үшін көбейтінді: 0,4·0,5=0,2.",
+        "en": "Independence gives 0.4·0.5=0.2."
       },
       "stem_en": "Independent events have P(A)=.4, P(B)=.5. Find P(A and B).",
-      "answer": "0.2"
+      "answer": "0.2",
+      "stem": {
+        "en": "Independent events have P(A)=.4, P(B)=.5. Find P(A and B).",
+        "ru": "Независимые события имеют P(A)=0,4 и P(B)=0,5. Найдите P(A и B).",
+        "kk": "Тәуелсіз оқиғалар үшін P(A)=0,4 және P(B)=0,5. P(A және B) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-09",
@@ -2390,7 +2520,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "distinct concepts."
+        "ru": "Нет. Независимость означает P(A∩B)=P(A)P(B), несовместность — P(A∩B)=0.",
+        "kk": "Жоқ. Тәуелсіздік P(A∩B)=P(A)P(B), үйлесімсіздік P(A∩B)=0 дегенді білдіреді.",
+        "en": "No. Independence means P(A∩B)=P(A)P(B); mutual exclusion means P(A∩B)=0."
       },
       "stem_en": "Independent and mutually exclusive mean the same thing?",
       "options_en": [
@@ -2398,7 +2530,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Independent and mutually exclusive mean the same thing?",
+        "ru": "Означают ли независимость и несовместность одно и то же?",
+        "kk": "Тәуелсіздік пен үйлесімсіздік бір ұғым ба?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-10",
@@ -2410,10 +2560,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "15/24=5/8."
+        "ru": "15/24=5/8. Числитель 5.",
+        "kk": "15/24=5/8. Алымы 5.",
+        "en": "15/24=5/8; numerator 5."
       },
       "stem_en": "Of 24 Spanish students, 15 play on a team. Given Spanish, find probability team as a fraction in simplest form; enter numerator.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Of 24 Spanish students, 15 play on a team. Given Spanish, find probability team as a fraction in simplest form; enter numerator.",
+        "ru": "Из 24 изучающих испанский 15 играют в команде. Найдите условную вероятность участия в команде, сократите дробь и введите числитель.",
+        "kk": "Испан тілін оқитын 24 оқушының 15-і командада ойнайды. Командада ойнаудың шартты ықтималдығын табыңыз, бөлшекті қысқартып, алымын енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-01",
@@ -2425,10 +2583,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "team total20/40."
+        "ru": "В команде 15+5=20 учеников из 40. 20/40=0,5.",
+        "kk": "Командада 40 оқушының 15+5=20-сы бар. 20/40=0,5.",
+        "en": "Team members total 15+5=20 out of 40: 0.5."
       },
-      "stem_en": "Find P(team) as decimal.",
-      "answer": "0.5"
+      "stem_en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Find P(team) as decimal.",
+      "answer": "0.5",
+      "stem": {
+        "en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Find P(team) as decimal.",
+        "ru": "Всего 40 учеников. 24 изучают испанский, из них 15 играют в команде. Из остальных 16 учеников 5 играют в команде. Найдите P(участие в команде) десятичной дробью.",
+        "kk": "Барлығы 40 оқушы. 24-і испан тілін оқиды, олардың 15-і командада ойнайды. Қалған 16 оқушының 5-еуі командада ойнайды. P(командада ойнау) мәнін ондық бөлшекпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-02",
@@ -2440,10 +2606,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "condition shrinks denominator to Spanish group."
+        "ru": "Условие «испанский» ограничивает выбор 24 учениками. Дробь 15/24, знаменатель 24.",
+        "kk": "«Испан тілі» шарты таңдауды 24 оқушымен шектейді. Бөлшек 15/24, бөлімі 24.",
+        "en": "Condition on the 24 Spanish students: 15/24; denominator 24."
       },
-      "stem_en": "Find P(team | Spanish). Enter denominator of the unsimplified fraction.",
-      "answer": "24"
+      "stem_en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Find P(team | Spanish). Enter denominator of the unsimplified fraction.",
+      "answer": "24",
+      "stem": {
+        "en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Find P(team | Spanish). Enter denominator of the unsimplified fraction.",
+        "ru": "Всего 40 учеников. 24 изучают испанский, из них 15 играют в команде. Из остальных 16 учеников 5 играют в команде. Найдите P(команда | испанский). Введите знаменатель несокращённой дроби.",
+        "kk": "Барлығы 40 оқушы. 24-і испан тілін оқиды, олардың 15-і командада ойнайды. Қалған 16 оқушының 5-еуі командада ойнайды. P(команда | испан тілі) табыңыз. Қысқартылмаған бөлшектің бөлімін енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-03",
@@ -2455,10 +2629,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "15/20."
+        "ru": "Из 20 участников команды 15 изучают испанский: 15/20=0,75.",
+        "kk": "20 команда мүшесінің 15-і испан тілін оқиды: 15/20=0,75.",
+        "en": "15 of the 20 team members study Spanish: 0.75."
       },
-      "stem_en": "Find P(Spanish | team) as decimal.",
-      "answer": "0.75"
+      "stem_en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Find P(Spanish | team) as decimal.",
+      "answer": "0.75",
+      "stem": {
+        "en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Find P(Spanish | team) as decimal.",
+        "ru": "Всего 40 учеников. 24 изучают испанский, из них 15 играют в команде. Из остальных 16 учеников 5 играют в команде. Найдите P(испанский | команда) десятичной дробью.",
+        "kk": "Барлығы 40 оқушы. 24-і испан тілін оқиды, олардың 15-і командада ойнайды. Қалған 16 оқушының 5-еуі командада ойнайды. P(испан тілі | команда) мәнін ондық бөлшекпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-04",
@@ -2470,15 +2652,35 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "denominators differ."
+        "ru": "Нет. Здесь 15/24=0,625, а 15/20=0,75; знаменатели различаются.",
+        "kk": "Жоқ. Мұнда 15/24=0,625, ал 15/20=0,75; бөлімдері әртүрлі.",
+        "en": "No. Here 15/24=0.625 and 15/20=0.75; the denominators differ."
       },
-      "stem_en": "Are P(team|Spanish) and P(Spanish|team) necessarily equal?",
+      "stem_en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Are P(team|Spanish) and P(Spanish|team) necessarily equal?",
       "options_en": [
         "yes",
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "40 students total. 24 study Spanish; 15 of those play on a team. Of the 16 non-Spanish students, 5 play on a team. Are P(team|Spanish) and P(Spanish|team) necessarily equal?",
+        "ru": "Всего 40 учеников. 24 изучают испанский, из них 15 играют в команде. Из остальных 16 учеников 5 играют в команде. Обязательно ли P(команда | испанский) равно P(испанский | команда)?",
+        "kk": "Барлығы 40 оқушы. 24-і испан тілін оқиды, олардың 15-і командада ойнайды. Қалған 16 оқушының 5-еуі командада ойнайды. P(команда | испан тілі) міндетті түрде P(испан тілі | команда) мәніне тең бе?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-05",
@@ -2490,10 +2692,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "independence product."
+        "ru": "0,6·0,3=0,18.",
+        "kk": "0,6·0,3=0,18.",
+        "en": "0.6·0.3=0.18."
       },
       "stem_en": "Independent events have P(A)=.6, P(B)=.3. Find P(A and B).",
-      "answer": "0.18"
+      "answer": "0.18",
+      "stem": {
+        "en": "Independent events have P(A)=.6, P(B)=.3. Find P(A and B).",
+        "ru": "Независимые события имеют P(A)=0,6, P(B)=0,3. Найдите P(A и B).",
+        "kk": "Тәуелсіз оқиғалар үшін P(A)=0,6, P(B)=0,3. P(A және B) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-06",
@@ -2505,10 +2715,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "no overlap, add probabilities."
+        "ru": "Пересечение пусто, поэтому P(A∪B)=0,4+0,2=0,6.",
+        "kk": "Қиылысуы бос, сондықтан P(A∪B)=0,4+0,2=0,6.",
+        "en": "No overlap: P(A∪B)=0.4+0.2=0.6."
       },
       "stem_en": "Mutually exclusive events have P(A)=.4, P(B)=.2. Find P(A or B).",
-      "answer": "0.6"
+      "answer": "0.6",
+      "stem": {
+        "en": "Mutually exclusive events have P(A)=.4, P(B)=.2. Find P(A or B).",
+        "ru": "Несовместные события имеют P(A)=0,4 и P(B)=0,2. Найдите P(A или B).",
+        "kk": "Үйлесімсіз оқиғалар үшін P(A)=0,4 және P(B)=0,2. P(A немесе B) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-07",
@@ -2520,10 +2738,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "complement."
+        "ru": "1−0,72=0,28.",
+        "kk": "1−0,72=0,28.",
+        "en": "1−0.72=0.28."
       },
       "stem_en": "If P(A)=.72, find P(not A).",
-      "answer": "0.28"
+      "answer": "0.28",
+      "stem": {
+        "en": "If P(A)=.72, find P(not A).",
+        "ru": "Если P(A)=0,72, найдите P(не A).",
+        "kk": "P(A)=0,72 болса, P(A емес) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-08",
@@ -2535,10 +2761,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "3/5×2/4."
+        "ru": "Сначала 3/5; после красного остаются 2 красных из 4. 3/5·2/4=0,3.",
+        "kk": "Алдымен 3/5; қызылдан кейін төрт шардың екеуі қызыл. 3/5·2/4=0,3.",
+        "en": "First 3/5; after a red, 2/4 remain. Product 0.3."
       },
       "stem_en": "Bag has 3 red,2 blue. Without replacement, find P(red then red) as decimal.",
-      "answer": "0.3"
+      "answer": "0.3",
+      "stem": {
+        "en": "Bag has 3 red,2 blue. Without replacement, find P(red then red) as decimal.",
+        "ru": "В мешке 3 красных и 2 синих шара. Без возвращения найдите вероятность двух красных подряд, десятичной дробью.",
+        "kk": "Қапта 3 қызыл, 2 көк шар бар. Қайтарусыз қатарынан екі қызыл алу ықтималдығын ондық бөлшекпен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-09",
@@ -2550,7 +2784,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "first draw changes second probabilities."
+        "ru": "Зависимыми: первый выбор меняет состав оставшихся объектов.",
+        "kk": "Тәуелді: бірінші таңдау қалған нысандар құрамын өзгертеді.",
+        "en": "Dependent: the first draw changes the remaining population."
       },
       "stem_en": "Draws without replacement are generally:",
       "options_en": [
@@ -2558,7 +2794,25 @@
         "dependent"
       ],
       "key": "B",
-      "answer_en": "dependent"
+      "answer_en": "dependent",
+      "stem": {
+        "en": "Draws without replacement are generally:",
+        "ru": "Последовательные выборы без возвращения обычно являются:",
+        "kk": "Қайтарусыз кезекті таңдаулар әдетте:"
+      },
+      "options_localized": [
+        {
+          "en": "independent",
+          "ru": "Независимые",
+          "kk": "Тәуелсіз"
+        },
+        {
+          "en": "dependent",
+          "ru": "Зависимые",
+          "kk": "Тәуелді"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-2-10",
@@ -2570,7 +2824,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": ".5×.4=.2."
+        "ru": "Да: 0,5·0,4=0,2 совпадает с вероятностью пересечения.",
+        "kk": "Иә: 0,5·0,4=0,2 қиылысу ықтималдығына тең.",
+        "en": "Yes: 0.5·0.4=0.2 equals the joint probability."
       },
       "stem_en": "P(A)=.5, P(B)=.4, P(A and B)=.2. Are A and B independent?",
       "options_en": [
@@ -2578,7 +2834,25 @@
         "no"
       ],
       "key": "A",
-      "answer_en": "yes"
+      "answer_en": "yes",
+      "stem": {
+        "en": "P(A)=.5, P(B)=.4, P(A and B)=.2. Are A and B independent?",
+        "ru": "P(A)=0,5, P(B)=0,4, P(A и B)=0,2. Независимы ли A и B?",
+        "kk": "P(A)=0,5, P(B)=0,4, P(A және B)=0,2. A және B тәуелсіз бе?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-01",
@@ -2590,7 +2864,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "“per 1” is the unit-rate cue."
+        "ru": "Она показывает количество на одну единицу другой величины.",
+        "kk": "Ол басқа шаманың бір бірлігіне шаққандағы мөлшерді көрсетеді.",
+        "en": "A unit rate tells how much per one unit."
       },
       "stem_en": "A unit rate answers:",
       "options_en": [
@@ -2600,7 +2876,35 @@
         "median"
       ],
       "key": "B",
-      "answer_en": "how much per 1 unit"
+      "answer_en": "how much per 1 unit",
+      "stem": {
+        "en": "A unit rate answers:",
+        "ru": "На какой вопрос отвечает удельная величина?",
+        "kk": "Бірлікке шаққандағы шама қай сұраққа жауап береді?"
+      },
+      "options_localized": [
+        {
+          "en": "total only",
+          "ru": "Только общее количество",
+          "kk": "Тек жалпы мөлшер"
+        },
+        {
+          "en": "how much per 1 unit",
+          "ru": "Сколько на одну единицу",
+          "kk": "Бір бірлікке қанша"
+        },
+        {
+          "en": "percent only",
+          "ru": "Только процент",
+          "kk": "Тек пайыз"
+        },
+        {
+          "en": "median",
+          "ru": "Медиана",
+          "kk": "Медиана"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-02",
@@ -2612,7 +2916,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "different units create a rate."
+        "ru": "60 км/ч сравнивает расстояние и время; это скорость.",
+        "kk": "60 км/сағ қашықтық пен уақытты салыстырады; бұл жылдамдық.",
+        "en": "60 km/h compares distance with time."
       },
       "stem_en": "Which is a rate?",
       "options_en": [
@@ -2622,7 +2928,35 @@
         "7:7"
       ],
       "key": "B",
-      "answer_en": "60 km/h"
+      "answer_en": "60 km/h",
+      "stem": {
+        "en": "Which is a rate?",
+        "ru": "Какой вариант является отношением величин с разными единицами?",
+        "kk": "Қай нұсқа әртүрлі өлшем бірліктері бар шамалардың қатынасы?"
+      },
+      "options_localized": [
+        {
+          "en": "3:2 red:blue",
+          "ru": "3:2 красные:синие",
+          "kk": "3:2 қызыл:көк"
+        },
+        {
+          "en": "60 km/h",
+          "ru": "60 км/ч",
+          "kk": "60 км/сағ"
+        },
+        {
+          "en": "4/5 students",
+          "ru": "4/5 учеников",
+          "kk": "Оқушылардың 4/5 бөлігі"
+        },
+        {
+          "en": "7:7",
+          "ru": "7:7",
+          "kk": "7:7"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-03",
@@ -2634,10 +2968,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "15/5 dollars per notebook."
+        "ru": "15/5=3 доллара.",
+        "kk": "15/5=3 доллар.",
+        "en": "15/5=3 dollars per notebook."
       },
       "stem_en": "5 notebooks cost $15. Find dollars per notebook.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "5 notebooks cost $15. Find dollars per notebook.",
+        "ru": "5 тетрадей стоят $15. Найдите цену одной тетради в долларах.",
+        "kk": "5 дәптер $15 тұрады. Бір дәптердің доллармен бағасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-04",
@@ -2649,10 +2991,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "distance/time."
+        "ru": "24/3=8 км/ч.",
+        "kk": "24/3=8 км/сағ.",
+        "en": "24/3=8 km/h."
       },
       "stem_en": "A runner covers 24 km in 3 h. Find km/h.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "A runner covers 24 km in 3 h. Find km/h.",
+        "ru": "Бегун преодолевает 24 км за 3 часа. Найдите скорость в км/ч.",
+        "kk": "Жүгіруші 3 сағатта 24 км жүреді. Жылдамдығын км/сағ-пен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-05",
@@ -2664,10 +3014,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "scale ratio by factor 4."
+        "ru": "Одна доля 12/3=4 чашки. Сахара 2·4=8.",
+        "kk": "Бір үлес 12/3=4 кесе. Қант 2·4=8.",
+        "en": "One share is 12/3=4 cups; sugar is 2·4=8."
       },
       "stem_en": "Flour:sugar=3:2. If flour=12 cups, find sugar cups.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "Flour:sugar=3:2. If flour=12 cups, find sugar cups.",
+        "ru": "Мука и сахар в отношении 3:2. Муки 12 чашек. Сколько чашек сахара?",
+        "kk": "Ұн мен қант қатынасы 3:2. Ұн 12 кесе. Қант неше кесе?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-06",
@@ -2679,10 +3037,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "hours×60 min/hour."
+        "ru": "2,5·60=150 минут.",
+        "kk": "2,5·60=150 минут.",
+        "en": "2.5·60=150 minutes."
       },
       "stem_en": "Convert 2.5 hours to minutes.",
-      "answer": "150"
+      "answer": "150",
+      "stem": {
+        "en": "Convert 2.5 hours to minutes.",
+        "ru": "Переведите 2,5 часа в минуты.",
+        "kk": "2,5 сағатты минутқа айналдырыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-07",
@@ -2694,10 +3060,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "k=y/x."
+        "ru": "k=18/4=4,5.",
+        "kk": "k=18/4=4,5.",
+        "en": "k=18/4=4.5."
       },
       "stem_en": "y is directly proportional to x, and y=18 when x=4. Find k in y=kx.",
-      "answer": "4.5"
+      "answer": "4.5",
+      "stem": {
+        "en": "y is directly proportional to x, and y=18 when x=4. Find k in y=kx.",
+        "ru": "y прямо пропорционально x, y=18 при x=4. Найдите k в y=kx.",
+        "kk": "y шамасы x-ке тура пропорционал, x=4 кезінде y=18. y=kx теңдеуіндегі k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-08",
@@ -2709,7 +3083,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "units reveal operation."
+        "ru": "Средняя скорость: единица расстояния на единицу времени.",
+        "kk": "Орташа жылдамдық: уақыт бірлігіне шаққандағы қашықтық.",
+        "en": "Average speed: distance per unit time."
       },
       "stem_en": "distance ÷ time gives:",
       "options_en": [
@@ -2719,7 +3095,35 @@
         "percent"
       ],
       "key": "B",
-      "answer_en": "speed"
+      "answer_en": "speed",
+      "stem": {
+        "en": "distance ÷ time gives:",
+        "ru": "Что получается при делении расстояния на время?",
+        "kk": "Қашықтықты уақытқа бөлгенде не шығады?"
+      },
+      "options_localized": [
+        {
+          "en": "area",
+          "ru": "Площадь",
+          "kk": "Аудан"
+        },
+        {
+          "en": "speed",
+          "ru": "Скорость",
+          "kk": "Жылдамдық"
+        },
+        {
+          "en": "volume",
+          "ru": "Объём",
+          "kk": "Көлем"
+        },
+        {
+          "en": "percent",
+          "ru": "Процент",
+          "kk": "Пайыз"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-09",
@@ -2731,7 +3135,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "nonzero fixed term breaks direct proportion."
+        "ru": "y=5x+8 имеет ненулевой свободный член и не проходит через начало координат.",
+        "kk": "y=5x+8 бос мүшесі нөл емес, координаталар басынан өтпейді.",
+        "en": "y=5x+8 has nonzero intercept and does not pass through the origin."
       },
       "stem_en": "Which is NOT directly proportional?",
       "options_en": [
@@ -2741,7 +3147,35 @@
         "y=x/3"
       ],
       "key": "C",
-      "answer_en": "y=5x+8"
+      "answer_en": "y=5x+8",
+      "stem": {
+        "en": "Which is NOT directly proportional?",
+        "ru": "Какая функция НЕ является прямой пропорциональностью?",
+        "kk": "Қай функция тура пропорционал ЕМЕС?"
+      },
+      "options_localized": [
+        {
+          "en": "y=5x",
+          "ru": "y=5x",
+          "kk": "y=5x"
+        },
+        {
+          "en": "y=0.2x",
+          "ru": "y=0.2x",
+          "kk": "y=0.2x"
+        },
+        {
+          "en": "y=5x+8",
+          "ru": "y=5x+8",
+          "kk": "y=5x+8"
+        },
+        {
+          "en": "y=x/3",
+          "ru": "y=x/3",
+          "kk": "y=x/3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-10",
@@ -2753,10 +3187,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "6.5×8."
+        "ru": "6,5·8=52 км.",
+        "kk": "6,5·8=52 км.",
+        "en": "6.5·8=52 km."
       },
       "stem_en": "Map scale 1 cm : 8 km. A map distance is 6.5 cm. Find actual km.",
-      "answer": "52"
+      "answer": "52",
+      "stem": {
+        "en": "Map scale 1 cm : 8 km. A map distance is 6.5 cm. Find actual km.",
+        "ru": "Масштаб карты 1 см : 8 км. На карте 6,5 см. Найдите действительное расстояние в км.",
+        "kk": "Карта масштабы 1 см : 8 км. Картада 6,5 см. Нақты қашықтықты км-мен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-01",
@@ -2768,10 +3210,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "rate×time."
+        "ru": "60·2,5=150 км.",
+        "kk": "60·2,5=150 км.",
+        "en": "60·2.5=150 km."
       },
       "stem_en": "A car travels 60 km/h for 2.5 h. Find distance in km.",
-      "answer": "150"
+      "answer": "150",
+      "stem": {
+        "en": "A car travels 60 km/h for 2.5 h. Find distance in km.",
+        "ru": "Автомобиль едет 60 км/ч в течение 2,5 часа. Найдите расстояние в км.",
+        "kk": "Автокөлік 2,5 сағат бойы 60 км/сағ жылдамдықпен жүреді. Қашықтықты км-мен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-02",
@@ -2783,10 +3233,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "72×1000/3600; units cancel."
+        "ru": "72·1000/3600=20 м/с.",
+        "kk": "72·1000/3600=20 м/с.",
+        "en": "72·1000/3600=20 m/s."
       },
       "stem_en": "Convert 72 km/h to m/s.",
-      "answer": "20"
+      "answer": "20",
+      "stem": {
+        "en": "Convert 72 km/h to m/s.",
+        "ru": "Переведите 72 км/ч в м/с.",
+        "kk": "72 км/сағ шамасын м/с-қа айналдырыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-03",
@@ -2798,10 +3256,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "area uses k²."
+        "ru": "Два линейных измерения масштабируются втрое; площадь в 3²=9 раз.",
+        "kk": "Екі сызықтық өлшем үш есе өзгереді; аудан 3²=9 есе.",
+        "en": "Two linear dimensions scale by 3, so area scales by 3²=9."
       },
       "stem_en": "A similarity scale factor is 3. By what factor does area change?",
-      "answer": "9"
+      "answer": "9",
+      "stem": {
+        "en": "A similarity scale factor is 3. By what factor does area change?",
+        "ru": "Коэффициент подобия равен 3. Во сколько раз изменится площадь?",
+        "kk": "Ұқсастық коэффициенті 3. Аудан неше есе өзгереді?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-04",
@@ -2813,10 +3279,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "unit rate 60 g/serving."
+        "ru": "300/5=60 г на порцию; 60·8=480 г.",
+        "kk": "300/5=60 г бір үлеске; 60·8=480 г.",
+        "en": "300/5=60 g per serving; 60·8=480 g."
       },
       "stem_en": "A recipe uses 300 g for 5 servings. At same rate, grams for 8 servings?",
-      "answer": "480"
+      "answer": "480",
+      "stem": {
+        "en": "A recipe uses 300 g for 5 servings. At same rate, grams for 8 servings?",
+        "ru": "Для 5 порций нужно 300 г. При той же пропорции сколько граммов для 8 порций?",
+        "kk": "5 үлеске 300 г қажет. Сол қатынаста 8 үлеске неше грамм қажет?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-05",
@@ -2828,7 +3302,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "$4 vs $3.60 per item."
+        "ru": "A: 12/3=4; B: 18/5=3,6. B дешевле.",
+        "kk": "A: 12/3=4; B: 18/5=3,6. B арзанырақ.",
+        "en": "A: 4 per item; B: 3.6 per item. B is cheaper."
       },
       "stem_en": "Pack A: $12 for 3 items. Pack B: $18 for 5. Cheaper per item?",
       "options_en": [
@@ -2838,7 +3314,35 @@
         "cannot tell"
       ],
       "key": "B",
-      "answer_en": "B"
+      "answer_en": "B",
+      "stem": {
+        "en": "Pack A: $12 for 3 items. Pack B: $18 for 5. Cheaper per item?",
+        "ru": "Упаковка A: $12 за 3 товара. B: $18 за 5. Где дешевле единица товара?",
+        "kk": "A қаптамасы: 3 тауар $12. B: 5 тауар $18. Қайсысында бір тауар арзан?"
+      },
+      "options_localized": [
+        {
+          "en": "A",
+          "ru": "A",
+          "kk": "A"
+        },
+        {
+          "en": "B",
+          "ru": "B",
+          "kk": "B"
+        },
+        {
+          "en": "equal",
+          "ru": "Одинаково",
+          "kk": "Бірдей"
+        },
+        {
+          "en": "cannot tell",
+          "ru": "Нельзя определить",
+          "kk": "Анықтау мүмкін емес"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-06",
@@ -2850,7 +3354,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "reciprocal rate; units matter."
+        "ru": "Меняем числитель и знаменатель: 1/30 галлона на милю.",
+        "kk": "Алым мен бөлімді ауыстырамыз: бір мильге 1/30 галлон.",
+        "en": "Take the reciprocal: 1/30 gallon per mile."
       },
       "stem_en": "Fuel efficiency is 30 miles/gallon. Which reciprocal is gallons/mile?",
       "options_en": [
@@ -2860,7 +3366,35 @@
         "1/3"
       ],
       "key": "B",
-      "answer_en": "1/30"
+      "answer_en": "1/30",
+      "stem": {
+        "en": "Fuel efficiency is 30 miles/gallon. Which reciprocal is gallons/mile?",
+        "ru": "Расход топлива задан как 30 миль/галлон. Какое обратное отношение выражено в галлонах/милю?",
+        "kk": "Жанармай тиімділігі 30 миль/галлон. Галлон/миль бірлігіндегі кері қатынас қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "30",
+          "ru": "30",
+          "kk": "30"
+        },
+        {
+          "en": "1/30",
+          "ru": "1/30",
+          "kk": "1/30"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        },
+        {
+          "en": "1/3",
+          "ru": "1/3",
+          "kk": "1/3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-07",
@@ -2872,10 +3406,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "direct proportion."
+        "ru": "7,5·12=90.",
+        "kk": "7,5·12=90.",
+        "en": "7.5·12=90."
       },
       "stem_en": "y=7.5x. Find y when x=12.",
-      "answer": "90"
+      "answer": "90",
+      "stem": {
+        "en": "y=7.5x. Find y when x=12.",
+        "ru": "y=7,5x. Найдите y при x=12.",
+        "kk": "y=7,5x. x=12 кезінде y табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-08",
@@ -2887,10 +3429,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "×24."
+        "ru": "2,5·24=60 часов.",
+        "kk": "2,5·24=60 сағат.",
+        "en": "2.5·24=60 hours."
       },
       "stem_en": "Convert 2.5 days to hours.",
-      "answer": "60"
+      "answer": "60",
+      "stem": {
+        "en": "Convert 2.5 days to hours.",
+        "ru": "Переведите 2,5 суток в часы.",
+        "kk": "2,5 тәулікті сағатқа айналдырыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-09",
@@ -2902,10 +3452,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "g/cm³."
+        "ru": "540/60=9 г/см³.",
+        "kk": "540/60=9 г/см³.",
+        "en": "540/60=9 g/cm³."
       },
       "stem_en": "Density = mass/volume. A sample has mass 540 g and volume 60 cm³. Find density.",
-      "answer": "9"
+      "answer": "9",
+      "stem": {
+        "en": "Density = mass/volume. A sample has mass 540 g and volume 60 cm³. Find density.",
+        "ru": "Плотность равна массе, делённой на объём. Масса 540 г, объём 60 см³. Найдите плотность в г/см³.",
+        "kk": "Тығыздық масса мен көлемнің қатынасына тең. Масса 540 г, көлем 60 см³. Тығыздықты г/см³-пен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-10",
@@ -2917,10 +3475,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "30 mi/gal → 10 gal → $38."
+        "ru": "180/6=30 миль/галлон; 300/30=10 галлонов; 10·3,80=38 долларов.",
+        "kk": "180/6=30 миль/галлон; 300/30=10 галлон; 10·3,80=38 доллар.",
+        "en": "180/6=30 miles/gallon; 300/30=10 gallons; cost 10·3.80=$38."
       },
       "stem_en": "A car travels 180 miles on 6 gallons. At same rate, fuel costs $3.80/gallon. Find fuel cost for 300 miles.",
-      "answer": "38"
+      "answer": "38",
+      "stem": {
+        "en": "A car travels 180 miles on 6 gallons. At same rate, fuel costs $3.80/gallon. Find fuel cost for 300 miles.",
+        "ru": "Автомобиль проезжает 180 миль на 6 галлонах. При том же расходе и цене $3,80 за галлон найдите стоимость топлива на 300 миль.",
+        "kk": "Автокөлік 6 галлонмен 180 миль жүреді. Сол тиімділікте және галлоны $3,80 болса, 300 мильге жанармай құнын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-01",
