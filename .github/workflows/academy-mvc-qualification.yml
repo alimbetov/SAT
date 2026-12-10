@@ -14,7 +14,7 @@ permissions:
   contents: read
 jobs:
   mvc-verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.55 supports Ubuntu 24.04; ubuntu-latest moved to 26.04
     services:
       postgres:
         image: postgres:16
