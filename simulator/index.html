@@ -181,6 +181,20 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
 #heroGalaxy:focus{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:520px){#heroGalaxy{padding:12px}#galaxyFilters{grid-template-columns:minmax(0,1fr)}}
 
+/* FAMILY-UX-R3/R4: optional library and review center. */
+#heroLibrary{margin:0 0 14px;min-width:0}
+#heroLibrary h2{margin:0 0 8px}
+#libraryControls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+#libraryControls select{max-width:100%;min-width:0}
+#libraryRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px}
+.library-card{padding:12px;border:1px solid var(--border);border-radius:12px;min-width:0;overflow-wrap:anywhere}
+.library-card p{margin:5px 0;font-size:.85rem;color:var(--muted)}
+.library-card button{width:100%;white-space:normal;overflow-wrap:anywhere;margin-top:8px}
+#libraryPreview{min-width:0;overflow-wrap:anywhere;margin:12px 0}
+#libraryPreview svg{max-width:100%}
+#libraryPreview input{max-width:100%}
+#libraryPreview:focus,#heroLibrary:focus{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:520px){#heroLibrary{padding:12px}#libraryControls>*{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -193,8 +207,9 @@ progress::-webkit-progress-bar{background:#dfe6f1;border-radius:999px}progress::
   <div class="mission-card"><p class="eyebrow" id="missionEyebrow">Моя миссия</p><div class="mission-title"><h2 id="missionTitle">Задания сегодня</h2><label><span class="small" id="missionGoalLabel">Цель</span> <select id="missionGoal" aria-labelledby="missionGoalLabel"><option value="5">5</option><option value="10">10</option><option value="15">15</option></select></label></div><div id="missionCount" class="metric">0/5</div><progress id="missionProgress" max="5" value="0" aria-labelledby="missionTitle"></progress><p id="missionMessage" aria-live="polite"></p></div>
   <div class="xp-card"><p class="eyebrow" id="xpEyebrow">Личный путь</p><div class="mission-title"><h2 id="levelLabel">Уровень 1</h2><span id="xpValue" class="metric">0 XP</span></div><progress id="levelProgress" max="50" value="0" aria-labelledby="levelLabel"></progress><p id="xpDetail"></p><ul id="achievementList" aria-label="Достижения"></ul></div>
 </section>
-<section class="panel" id="heroHome" aria-labelledby="heroHomeTitle"><div class="hero-home-head"><h2 id="heroHomeTitle">Моя академия</h2><p id="heroHomeProgress" class="small" aria-live="polite"></p></div><div class="hero-nav"><button type="button" class="primary" id="heroContinue">Продолжить обучение</button><button type="button" id="heroReview">Повторение</button><button type="button" id="heroProgress">Моя статистика</button><button type="button" id="heroGalaxyOpen" aria-controls="heroGalaxy" aria-expanded="false">Карта знаний</button></div><h3 id="heroSubjectsTitle">Учебные направления</h3><div id="heroSubjects" role="group" aria-labelledby="heroSubjectsTitle"></div><p id="heroSubjectsNote" class="small"></p></section>
+<section class="panel" id="heroHome" aria-labelledby="heroHomeTitle"><div class="hero-home-head"><h2 id="heroHomeTitle">Моя академия</h2><p id="heroHomeProgress" class="small" aria-live="polite"></p></div><div class="hero-nav"><button type="button" class="primary" id="heroContinue">Продолжить обучение</button><button type="button" id="heroReview">Повторение</button><button type="button" id="heroProgress">Моя статистика</button><button type="button" id="heroGalaxyOpen" aria-controls="heroGalaxy" aria-expanded="false">Карта знаний</button><button type="button" id="heroMemoryOpen" aria-controls="heroLibrary" aria-expanded="false">Студия памяти</button><button type="button" id="heroLabsOpen" aria-controls="heroLibrary" aria-expanded="false">STEM-лаборатории</button></div><h3 id="heroSubjectsTitle">Учебные направления</h3><div id="heroSubjects" role="group" aria-labelledby="heroSubjectsTitle"></div><p id="heroSubjectsNote" class="small"></p></section>
 <section class="panel" id="heroGalaxy" aria-labelledby="galaxyTitle" hidden><div class="row"><h2 class="grow" id="galaxyTitle">Карта знаний</h2><button type="button" id="galaxyClose">Закрыть</button></div><p id="galaxyNote" class="small"></p><p id="galaxyStatus" role="status"></p><button type="button" id="galaxyRetry" hidden>Повторить загрузку</button><div id="galaxyFilters" hidden><label><span id="galaxyBankLabel">Учебный банк</span><select id="galaxyBank"></select></label><label><span id="galaxySearchLabel">Поиск навыка</span><input type="search" id="galaxySearch" autocomplete="off"></label></div><p id="galaxySummary" class="small"></p><div id="galaxyRows"></div></section>
+<section class="panel" id="heroLibrary" aria-labelledby="libraryTitle" hidden><div class="row"><h2 id="libraryTitle" class="grow"></h2><button type="button" id="libraryClose">Закрыть</button></div><p id="libraryNote" class="small"></p><p id="libraryStatus" role="status"></p><button type="button" id="libraryRetry" hidden>Повторить загрузку</button><div id="libraryControls" hidden><label><span id="libraryBankLabel">Банк</span> <select id="libraryBank"></select></label><label><span id="libraryModeLabel">Режим</span> <select id="libraryMode"></select></label></div><p id="librarySummary" class="small"></p><div id="libraryPreview" class="panel" hidden></div><div id="libraryRows"></div><button type="button" id="libraryMore" hidden>Показать ещё</button></section>
 <section class="panel" id="studySettings"><div class="subject-tabs" role="group" aria-label="Учебные направления" id="subjectTabs"><button type="button" data-track="math" aria-pressed="true" id="trackMath">Математика</button><button type="button" data-track="english" aria-pressed="false" id="trackEnglish">Английский</button><button type="button" data-track="cs" aria-pressed="false" id="trackCS">Информатика</button></div><div class="settings-row"><label><span id="bankLabel">Учебный банк</span><select id="bank"></select></label><label><span id="languageLabel">Язык пояснений</span><select id="lang"><option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option></select></label></div></section>
 <section class="panel" id="familyRoute"><h2 id="familyRouteTitle">Учебный маршрут</h2><label for="familyRouteSelect" id="familyRouteLabel">Выбери класс</label> <select id="familyRouteSelect"><option value="free">Все банки</option><option value="grade6">6 класс · Foundation</option><option value="grade9">9 класс · SAT Bridge</option></select><p id="familyRouteNote" class="small"></p><div class="row" id="familyRouteBanks"></div></section>
 <div id="learningLayout"><div id="studyMain"><div id="questionProgress"><div id="stats" aria-live="polite"></div><progress id="progress" value="0" max="1" aria-label="Прогресс учебного банка"></progress></div>
@@ -737,7 +752,12 @@ async function ensureGalaxy(){
    const lists=await Promise.all(Object.entries(sources).map(async ([bank,source])=>{
     const response=await fetch("../practice/question_bank/"+source[1],{cache:"no-store"});if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();if(!Array.isArray(data.questions)||data.questions.length!==source[2])throw Error("Bank count");
-    return data.questions.map((q,index)=>({bank,id:q.id,skill:typeof q.skill==="string"&&q.skill.trim()?q.skill:"other",index}));
+    return data.questions.map((q,index)=>{
+     const p=q.pedagogy||{},tri=x=>["kk","ru","en"].every(l=>typeof x?.[l]==="string"&&x[l].trim());
+     return {bank,id:q.id,skill:typeof q.skill==="string"&&q.skill.trim()?q.skill:"other",index,
+       memory:tri(p.mnemonic)&&tri(p.recall_prompt)?{mnemonic:p.mnemonic,recall:p.recall_prompt}:null,
+       models:["graph","trace","triangle"].filter(k=>!!p[k]).map(k=>({kind:k,data:p[k]}))};
+    });
    }));
    const seen=new Set(),groups=new Map();
    for(const row of lists.flat()){
@@ -746,7 +766,7 @@ async function ensureGalaxy(){
    }
    if(seen.size!==totalQuestions)throw Error("Inventory count");
    galaxyCatalog=[...groups.values()].sort((a,b)=>a.bank.localeCompare(b.bank)||a.skill.localeCompare(b.skill));
-  }catch(e){galaxyError=true;}finally{galaxyPending=null;renderGalaxy();}
+  }catch(e){galaxyError=true;}finally{galaxyPending=null;renderGalaxy();renderLibrary();}
  })();
  renderGalaxy();return galaxyPending;
 }
@@ -783,6 +803,78 @@ $("heroGalaxyOpen").onclick=()=>{if(!active)return;if(!$("heroGalaxy").hidden){c
 $("galaxyClose").onclick=()=>{closeGalaxy();$("heroGalaxyOpen").focus();};
 $("galaxyRetry").onclick=()=>{void ensureGalaxy();};
 $("galaxyBank").onchange=renderGalaxy;$("galaxySearch").oninput=renderGalaxy;
+const libraryLabels={
+ ru:{memory:"Студия памяти",labs:"STEM-лаборатории",close:"Закрыть",retry:"Повторить загрузку",loading:"Загрузка учебных материалов…",error:"Не удалось загрузить полный каталог.",bank:"Банк",all:"Все банки",mode:"Режим",cards:"Карточки памяти",due:"К повторению сейчас",upcoming:"Будущие повторения",models:"Учебные модели",graph:"График",trace:"Трассировка алгоритма",triangle:"Треугольник",fraction:"Дроби",equation:"Уравнения",standalone:"Свободные лаборатории",noteMemory:"Мнемотехника открывается после попытки. Повторение использует существующий график 1/3/7 дней. Просмотр карточек не даёт XP.",noteLabs:"Свободные лаборатории доступны сразу. Модели конкретных задач открываются после попытки, чтобы не раскрывать решение заранее.",practice:"Решить задание",open:"Открыть",review:"Повторить",recall:"Вспомни без подсказки",reveal:"Показать мнемотехнику",more:"Показать ещё",empty:"Нет материалов в этом разделе",items:"материалов",planned:"Запланировано",attemptFirst:"Сначала реши задание"},
+ kk:{memory:"Есте сақтау студиясы",labs:"STEM зертханалары",close:"Жабу",retry:"Қайта жүктеу",loading:"Оқу материалдары жүктелуде…",error:"Толық каталог жүктелмеді.",bank:"Жинақ",all:"Барлық жинақтар",mode:"Режим",cards:"Есте сақтау карточкалары",due:"Қазір қайталау",upcoming:"Алдағы қайталаулар",models:"Оқу модельдері",graph:"График",trace:"Алгоритм трассировкасы",triangle:"Үшбұрыш",fraction:"Бөлшектер",equation:"Теңдеулер",standalone:"Еркін зертханалар",noteMemory:"Мнемотехника талпыныстан кейін ашылады. Қайталау 1/3/7 күндік кестені қолданады. Карточкаларды қарау XP бермейді.",noteLabs:"Еркін зертханалар бірден қолжетімді. Тапсырманың модельдері шешімді алдын ала ашпау үшін талпыныстан кейін көрсетіледі.",practice:"Тапсырманы шешу",open:"Ашу",review:"Қайталау",recall:"Көмексіз еске түсір",reveal:"Мнемотехниканы көрсету",more:"Тағы көрсету",empty:"Бұл бөлімде материал жоқ",items:"материал",planned:"Жоспарланған",attemptFirst:"Алдымен тапсырманы шеш"},
+ en:{memory:"Memory studio",labs:"STEM labs",close:"Close",retry:"Retry loading",loading:"Loading learning materials…",error:"Unable to load the full catalog.",bank:"Bank",all:"All banks",mode:"Mode",cards:"Memory cards",due:"Due now",upcoming:"Upcoming reviews",models:"Learning models",graph:"Graph",trace:"Algorithm trace",triangle:"Triangle",fraction:"Fractions",equation:"Equations",standalone:"Free labs",noteMemory:"Memory aids unlock after an attempt. Reviews use the existing 1/3/7-day schedule. Viewing cards awards no XP.",noteLabs:"Free labs are always available. Question-specific models unlock after an attempt to avoid revealing solutions early.",practice:"Solve question",open:"Open",review:"Review",recall:"Recall without looking",reveal:"Reveal memory aid",more:"Show more",empty:"No materials in this section",items:"materials",planned:"Scheduled",attemptFirst:"Attempt the question first"}
+};
+let libraryType=null,libraryLimit=20,librarySelected=null;
+function libraryText(){return libraryLabels[active?state().lang:"ru"]||libraryLabels.ru;}
+function libraryItems(){return galaxyCatalog?galaxyCatalog.flatMap(g=>g.items):[];}
+function closeLibrary(){libraryType=null;librarySelected=null;$("heroLibrary").hidden=true;$("heroMemoryOpen").setAttribute("aria-expanded","false");$("heroLabsOpen").setAttribute("aria-expanded","false");$("libraryRows").replaceChildren();$("libraryPreview").replaceChildren();$("libraryPreview").hidden=true;}
+function openLibrary(type){
+ if(!active)return;if(libraryType===type){closeLibrary();return;}
+ libraryType=type;libraryLimit=20;librarySelected=null;$("heroLibrary").hidden=false;$("libraryBank").value="all";
+ $("libraryMode").replaceChildren();for(const value of type==="memory"?["cards","due","upcoming"]:["models","graph","trace","triangle"]){const o=node("option");o.value=value;$("libraryMode").append(o);}
+ $("heroMemoryOpen").setAttribute("aria-expanded",String(type==="memory"));$("heroLabsOpen").setAttribute("aria-expanded",String(type==="labs"));
+ renderLibrary();focusHeroSection("heroLibrary");void ensureGalaxy();
+}
+async function libraryPractice(row,review=false){
+ if(!active)return;const learner=active,st=state();st.bank=row.bank;st.positions[row.bank]=row.index;$("bank").value=row.bank;save();await load();
+ if(active!==learner||state().bank!==row.bank||!current()||current().id!==row.id)return;
+ if(review&&state().answers[row.id]&&!$("retry").hidden)$("retry").click();
+ focusHeroSection("questionPanel");
+}
+function renderLibraryPreview(){
+ const host=$("libraryPreview");host.replaceChildren();host.hidden=true;
+ if(!librarySelected||!active||!libraryType)return;
+ const l=libraryText(),lang=state().lang;
+ if(librarySelected.free){host.hidden=false;const name=librarySelected.free;if(name==="fraction")mountFractionLab(host,lang,fractionModel);else mountEquationLab(host,lang,guidedEquation);return;}
+ const row=libraryItems().find(x=>x.id===librarySelected.id);if(!row||!state().answers[row.id])return;
+ host.hidden=false;host.append(node("h3",row.id+" · "+row.skill.replace(/_/g," ")));
+ if(libraryType==="memory"&&row.memory){
+  host.append(node("h4",l.recall),node("p",extraText(row.memory.recall,lang)));
+  const detail=node("details");detail.append(node("summary",l.reveal),node("p",extraText(row.memory.mnemonic,lang)));const visual=node("div");detail.append(visual);academyMemoryDiagram(visual,row.id,lang);host.append(detail);
+ }else if(libraryType==="labs"){
+  const m=row.models.find(m=>m.kind===librarySelected.kind);if(!m){host.hidden=true;return;}
+  if(m.kind==="graph")renderGraph(host,m.data,lang);else if(m.kind==="trace")renderTrace(host,m.data,lang);else if(m.kind==="triangle")renderTriangle(host,m.data,lang);
+ }
+}
+function renderLibrary(){
+ if(!active)return;const l=libraryText();$("heroMemoryOpen").textContent=l.memory;$("heroLabsOpen").textContent=l.labs;if(!libraryType)return;
+ $("libraryTitle").textContent=l[libraryType];$("libraryClose").textContent=l.close;$("libraryRetry").textContent=l.retry;$("libraryNote").textContent=libraryType==="memory"?l.noteMemory:l.noteLabs;
+ $("libraryBankLabel").textContent=l.bank;$("libraryModeLabel").textContent=l.mode;$("libraryBank").options[0].textContent=l.all;
+ for(const o of $("libraryMode").options)o.textContent=l[o.value];$("libraryMore").textContent=l.more;
+ $("libraryStatus").textContent=galaxyCatalog?"":galaxyError?l.error:l.loading;$("libraryRetry").hidden=!galaxyError;$("libraryControls").hidden=!galaxyCatalog;
+ const host=$("libraryRows");host.replaceChildren();$("librarySummary").textContent="";$("libraryMore").hidden=true;
+ if(libraryType==="labs"){const free=node("article");free.className="library-card";free.append(node("strong",l.standalone));for(const name of ["fraction","equation"]){const b=node("button",l[name]);b.type="button";b.dataset.freeLab=name;b.onclick=()=>{librarySelected={free:name};renderLibraryPreview();focusHeroSection("libraryPreview");};free.append(b);}host.append(free);}
+ if(!galaxyCatalog){renderLibraryPreview();return;}
+ const st=state(),bank=$("libraryBank").value,mode=$("libraryMode").value,items=libraryItems(),now=Date.now();
+ let rows=[];
+ if(libraryType==="memory"){
+  if(mode==="cards")rows=items.filter(x=>x.memory).map(row=>({row}));
+  else {const byId=new Map(items.map(x=>[x.id,x]));rows=reviewPlan(items,st,now).filter(x=>mode==="due"?x.due<=now:x.due>now).map(schedule=>({row:byId.get(schedule.id),schedule}));}
+ }else rows=items.flatMap(row=>row.models.filter(m=>mode==="models"||m.kind===mode).map(m=>({row,kind:m.kind})));
+ rows=rows.filter(x=>bank==="all"||x.row.bank===bank);
+ $("librarySummary").textContent=rows.length+" "+l.items;
+ for(const {row,kind,schedule} of rows.slice(0,libraryLimit)){
+  const card=node("article");card.className="library-card";card.dataset.question=row.id;card.dataset.kind=kind||mode;
+  card.append(node("strong",row.id+" · "+row.skill.replace(/_/g," ")),node("p",sources[row.bank][0]));
+  if(kind)card.append(node("p",l[kind]));if(schedule)card.append(node("p",l.planned+": "+new Date(schedule.due).toLocaleString(st.lang)));
+  const canView=!!st.answers[row.id]&&!schedule,b=node("button",schedule?l.review:canView?l.open:l.practice);b.type="button";
+  b.onclick=()=>{if(!active)return;if(schedule||!state().answers[row.id]){void libraryPractice(row,!!schedule);return;}librarySelected={id:row.id,kind};renderLibraryPreview();focusHeroSection("libraryPreview");};
+  card.append(b);host.append(card);
+ }
+ if(!rows.length)host.append(node("p",l.empty));$("libraryMore").hidden=rows.length<=libraryLimit;renderLibraryPreview();
+}
+const libraryAll=node("option","Все банки");libraryAll.value="all";$("libraryBank").append(libraryAll);
+for(const [bank,source] of Object.entries(sources)){const o=node("option",source[0]);o.value=bank;$("libraryBank").append(o);}
+$("heroMemoryOpen").onclick=()=>openLibrary("memory");$("heroLabsOpen").onclick=()=>openLibrary("labs");
+$("libraryClose").onclick=()=>{const id=libraryType==="memory"?"heroMemoryOpen":"heroLabsOpen";closeLibrary();$(id).focus();};
+$("libraryRetry").onclick=()=>{void ensureGalaxy();};
+$("libraryBank").onchange=$("libraryMode").onchange=()=>{libraryLimit=20;librarySelected=null;renderLibrary();};
+$("libraryMore").onclick=()=>{libraryLimit+=20;renderLibrary();};
+
 const englishBanks=new Set(["ef","rw","de"]);
 function academyTrack(id){return id==="cs"?"cs":englishBanks.has(id)?"english":"math";}
 function academyMetrics(st,day){
@@ -821,7 +913,7 @@ function renderAcademy(){
  for(const button of $("subjectTabs").querySelectorAll("button"))button.setAttribute("aria-pressed",String(button.dataset.track===academyTrack(st.bank)));
  renderFamilyRoute();
  renderHeroHome(st,p);
- renderGalaxy();
+ renderGalaxy();renderLibrary();
 }
 $("missionGoal").onchange=()=>{if(!active)return;const value=Number($("missionGoal").value);if([5,10,15].includes(value)){state().missionGoal=value;save();renderAcademy();}};
 for(const button of $("subjectTabs").querySelectorAll("button"))button.onclick=()=>{if(!active)return;const track=button.dataset.track;if(academyTrack(state().bank)===track)return;const id={math:"fm",english:"ef",cs:"cs"}[track];$("bank").value=id;$("bank").dispatchEvent(new Event("change"));};
@@ -1136,7 +1228,7 @@ $("weakNext").onclick=()=>{const st=state(),i=weakTarget(bankData,firstRecords(s
 function move(delta){retrying=null;const st=state(),i=(st.positions[st.bank]||0)+delta;if(i>=0&&i<bankData.length){st.positions[st.bank]=i;save();render();}}
 $("next").onclick=()=>move(1);$("prev").onclick=()=>move(-1);
 $("bank").onchange=()=>{state().bank=$("bank").value;save();load();};$("lang").onchange=()=>{state().lang=$("lang").value;save();render();};
-$("logout").onclick=()=>{closeGalaxy();++loadVersion;active=null;bankData=[];$("app").hidden=true;$("login").hidden=false;$("brandTitle").textContent=academyLabels.ru.brand;$("brandSubtitle").textContent=academyLabels.ru.subtitle;renderProfiles();};
+$("logout").onclick=()=>{closeLibrary();closeGalaxy();++loadVersion;active=null;bankData=[];$("app").hidden=true;$("login").hidden=false;$("brandTitle").textContent=academyLabels.ru.brand;$("brandSubtitle").textContent=academyLabels.ru.subtitle;renderProfiles();};
 $("reset").onclick=()=>{if(!active||!confirm("Удалить прогресс только выбранного героя?"))return;const st=state();st.answers={};st.positions={};st.history=[];st.coachPending={};retrying=null;save();if(bankData.length)render();else renderDashboard();};
 $("mathInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!$("check").disabled)$("check").click();});
 $("extraHint").querySelector("summary").addEventListener("click",()=>{if(active&&current()&&!$("extraHint").hidden&&!$("extraHint").open)tutorMark(state(),current().id,2);});
