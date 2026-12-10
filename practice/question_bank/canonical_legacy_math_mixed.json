@@ -1,0 +1,1407 @@
+{
+  "schema_version": "canonical-import/1",
+  "status": "candidate",
+  "notes": "Original historical mixed sets imported with source provenance, plain-text LaTeX preserved; source-key mapping only, independent review and translations pending. A few originally answer-only entries have supplemental author notes.",
+  "questions": [
+    {
+      "id": "PV2-MIX-ALG-01",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 1,
+      "skill": "Linear equation",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "What value of x satisfies\n\n3x+7=25",
+      "options_en": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "key": "C",
+      "answer_en": "6",
+      "explanation": {
+        "en": "3x=18, so x=6."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-02",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 2,
+      "skill": "Linear equation",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Solve:\n\n5x-9=2x+12",
+      "answer": "7",
+      "explanation": {
+        "en": "3x=21."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-03",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 3,
+      "skill": "Infinite solutions",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "For what value of k does the equation have infinitely many solutions?\n\nk(x+2)=4x+8",
+      "options_en": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "key": "B",
+      "answer_en": "4",
+      "explanation": {
+        "en": "Both sides must be identical: 4(x+2)=4x+8."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-04",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 4,
+      "skill": "Number of solutions",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which equation has no solution?",
+      "options_en": [
+        "2x+3=11",
+        "4(x+1)=4x+4",
+        "3x+5=3x-2",
+        "5x-7=2x+8"
+      ],
+      "key": "C",
+      "answer_en": "3x+5=3x-2",
+      "explanation": {
+        "en": "Subtracting 3x gives 5=-2, impossible."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-05",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 5,
+      "skill": "Slope",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A line passes through (2,3) and (6,11). What is its slope?",
+      "answer": "2",
+      "explanation": {
+        "en": "m=(11-3)/(6-2)=8/4=2."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-06",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 6,
+      "skill": "y-intercept",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "What is the y-intercept of\n\ny=-3x+7",
+      "options_en": [
+        "-3",
+        "-7",
+        "3",
+        "7"
+      ],
+      "key": "D",
+      "answer_en": "7",
+      "explanation": {
+        "en": "In y=mx+b, b=7."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-07",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 7,
+      "skill": "Equation of a line",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A line has slope 4 and passes through (2,5). Which equation represents the line?",
+      "options_en": [
+        "y=4x+3",
+        "y=4x-3",
+        "y=2x+1",
+        "y=5x-2"
+      ],
+      "key": "B",
+      "answer_en": "y=4x-3",
+      "explanation": {
+        "en": "y-5=4(x-2), so y=4x-3."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-08",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 8,
+      "skill": "x-intercept",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "For the line\n\n2x+3y=12\nwhat is the x-intercept?",
+      "answer": "6",
+      "explanation": {
+        "en": "Set y=0: 2x=12."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-09",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 9,
+      "skill": "Parallel lines",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A line is parallel to\n\ny=\\frac52x-7.\nWhich value must be its slope?",
+      "options_en": [
+        "-5/2",
+        "-2/5",
+        "2/5",
+        "5/2"
+      ],
+      "key": "D",
+      "answer_en": "5/2",
+      "explanation": {
+        "en": "Parallel lines have equal slopes."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-10",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 10,
+      "skill": "Perpendicular lines",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A line has slope -2/3. What is the slope of a perpendicular line?",
+      "options_en": [
+        "-3/2",
+        "2/3",
+        "3/2",
+        "-2/3"
+      ],
+      "key": "C",
+      "answer_en": "3/2",
+      "explanation": {
+        "en": "Perpendicular slope is the negative reciprocal."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-11",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 11,
+      "skill": "Linear system",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Solve for x:\n\n\\begin{cases}\nx+y=9\\\\\nx-y=1\n\\end{cases}",
+      "answer": "5",
+      "explanation": {
+        "en": "Add equations: 2x=10."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-12",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 12,
+      "skill": "Linear system",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "For the system\n\n\\begin{cases}\n2x+3y=13\\\\\nx+y=5\n\\end{cases}\nwhat is the value of y?",
+      "answer": "3",
+      "explanation": {
+        "en": "From x=5-y; substitute to get 10-2y+3y=13."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-13",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 13,
+      "skill": "System number of solutions",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which system has no solution?",
+      "options_en": [
+        "y=2x+1,\n\\quad y=2x-4",
+        "y=x+2,\n\\quad y=-x+6",
+        "y=3x-1,\n\\quad 2y=6x-2",
+        "x+y=8,\n\\quad x-y=2"
+      ],
+      "key": "A",
+      "answer_en": "y=2x+1,\n\\quad y=2x-4",
+      "explanation": {
+        "en": "Same slope, different intercepts → parallel distinct lines."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-14",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 14,
+      "skill": "Inequality",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Solve:\n\n-3x+6>15",
+      "options_en": [
+        "x>3",
+        "x<-3",
+        "x>-3",
+        "x<3"
+      ],
+      "key": "B",
+      "answer_en": "x<-3",
+      "explanation": {
+        "en": "-3x>9; divide by -3 and reverse the sign."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-15",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 15,
+      "skill": "Word problem / inequality",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A student has $119. A calculator costs $35, and each notebook costs $12. What is the greatest number of notebooks the student can buy if the total cost cannot exceed $119?",
+      "answer": "7",
+      "explanation": {
+        "en": "35+12n<=119; 12n<=84; n<=7."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-16",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 16,
+      "skill": "Inequality in two variables",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which point satisfies\n\ny>2x-1?",
+      "options_en": [
+        "(2,2)",
+        "(2,3)",
+        "(2,4)",
+        "(3,4)"
+      ],
+      "key": "C",
+      "answer_en": "(2,4)",
+      "explanation": {
+        "en": "4>2(2)-1=3."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-17",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 17,
+      "skill": "Linear function",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "If\n\nf(x)=4x-7,\nwhat is f(6)?",
+      "answer": "17",
+      "explanation": {
+        "en": "4(6)-7=17."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-18",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 18,
+      "skill": "Slope interpretation",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A water tank contains 120 liters and is filled at a constant rate of 8 liters per minute. Which expression gives the amount A(t) after t minutes?",
+      "options_en": [
+        "A(t)=120-8t",
+        "A(t)=8+120t",
+        "A(t)=120+8t",
+        "A(t)=128t"
+      ],
+      "key": "C",
+      "answer_en": "A(t)=120+8t",
+      "explanation": {
+        "en": "Initial amount 120, rate +8 per minute."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-19",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 19,
+      "skill": "Parameter / infinite solutions",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "For what value of k does\n\n(k-1)x+4=3x+4\nhave infinitely many solutions?",
+      "answer": "4",
+      "explanation": {
+        "en": "Match the coefficient of x: k-1=3."
+      }
+    },
+    {
+      "id": "PV2-MIX-ALG-20",
+      "source_path": "practice/question_bank/algebra_set_01.md",
+      "source_blob": "34eaeb43c1953d44af453ac59b81dd436aaca248",
+      "source_number": 20,
+      "skill": "Word problem",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A subscription charges a one-time fee of $18 plus $5 per month. The total cost was $63. How many months was the subscription active?",
+      "answer": "9",
+      "explanation": {
+        "en": "18+5m=63; 5m=45; m=9."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-01",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 1,
+      "skill": "Quadratic roots",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "What is the larger solution of\nx^2-5x+6=0?",
+      "answer": "3",
+      "explanation": {
+        "en": "(x-2)(x-3)=0."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-02",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 2,
+      "skill": "Vertex",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "What is the vertex of\ny=(x-4)^2-7?",
+      "options_en": [
+        "(-4,-7)",
+        "(4,-7)",
+        "(4,7)",
+        "(-4,7)"
+      ],
+      "key": "B",
+      "answer_en": "(4,-7)",
+      "explanation": {
+        "en": "Vertex form is a(x-h)^2+k."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-03",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 3,
+      "skill": "Discriminant / parameter",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "For what value of k does\nx^2+4x+k=0\nhave exactly one real solution?",
+      "answer": "4",
+      "explanation": {
+        "en": "One real root means D=0: 16-4k=0."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-04",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 4,
+      "skill": "Factoring",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which expression is equivalent to x^2-9?",
+      "options_en": [
+        "(x-9)(x+1)",
+        "(x-3)^2",
+        "(x-3)(x+3)",
+        "(x+9)(x-1)"
+      ],
+      "key": "C",
+      "answer_en": "(x-3)(x+3)",
+      "explanation": {
+        "en": "Difference of squares."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-05",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 5,
+      "skill": "Equivalent expressions",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "For x\\ne0, which expression is equivalent to\n\\frac{2x^2+6x}{2x}?",
+      "options_en": [
+        "x+3",
+        "x+6",
+        "2x+3",
+        "x^2+3"
+      ],
+      "key": "A",
+      "answer_en": "x+3",
+      "explanation": {
+        "en": "Factor numerator: 2x(x+3)."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-06",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 6,
+      "skill": "Factor theorem",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "If (x-2) is a factor of\nP(x)=x^2+kx-6,\nwhat is k?",
+      "answer": "1",
+      "explanation": {
+        "en": "P(2)=4+2k-6=0."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-07",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 7,
+      "skill": "Remainder theorem",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "What is the remainder when\nP(x)=x^3-4x+5\nis divided by (x-2)?",
+      "answer": "5",
+      "explanation": {
+        "en": "Remainder is P(2)=8-8+5."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-08",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 8,
+      "skill": "Exponential growth",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A population starts at 500 and grows by 8% each year. Which model represents the population after t years?",
+      "options_en": [
+        "500(0.92)^t",
+        "500(1.08)^t",
+        "508^t",
+        "500+8t"
+      ],
+      "key": "B",
+      "answer_en": "500(1.08)^t",
+      "explanation": {
+        "en": "Growth factor is 1+0.08=1.08."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-09",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 9,
+      "skill": "Exponential decay",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A machine worth $1200 loses 15% of its value each year. Which model gives its value after t years?",
+      "options_en": [
+        "1200(1.15)^t",
+        "1200(0.15)^t",
+        "1200(0.85)^t",
+        "1200-15t"
+      ],
+      "key": "C",
+      "answer_en": "1200(0.85)^t",
+      "explanation": {
+        "en": "Remaining factor is 1-0.15=0.85."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-10",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 10,
+      "skill": "Exponential equation",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Solve:\n2^{x+1}=16",
+      "answer": "3",
+      "explanation": {
+        "en": "16=2^4, so x+1=4."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-11",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 11,
+      "skill": "Rational equation",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Solve:\n\\frac{3}{x-1}=6",
+      "answer": "3/2",
+      "explanation": {
+        "en": "3=6(x-1)."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-12",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 12,
+      "skill": "Rational restrictions",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "For\n\\frac{x+2}{x^2-9},\nwhich values are excluded from the domain?",
+      "options_en": [
+        "-2 only",
+        "3 only",
+        "-3 and 3",
+        "-2 and 2"
+      ],
+      "key": "C",
+      "answer_en": "-3 and 3",
+      "explanation": {
+        "en": "Denominator (x-3)(x+3) cannot be zero."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-13",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 13,
+      "skill": "Radical equation",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Solve:\n\\sqrt{x+5}=4",
+      "answer": "11",
+      "explanation": {
+        "en": "Square both sides: x+5=16."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-14",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 14,
+      "skill": "Extraneous solution",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Solve:\n\\sqrt{x}=x-2",
+      "answer": "4",
+      "explanation": {
+        "en": "Squaring gives candidates 1,4; only 4 satisfies the original equation."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-15",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 15,
+      "skill": "Absolute value",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "The equation\n|2x-3|=7\nhas two solutions. What is the sum of the solutions?",
+      "answer": "3",
+      "explanation": {
+        "en": "Solutions are 5 and -2."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-16",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 16,
+      "skill": "Nonlinear system",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "How many real solutions does the system have?\ny=x^2\ny=4",
+      "options_en": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "key": "C",
+      "answer_en": "2",
+      "explanation": {
+        "en": "x^2=4 gives x=±2."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-17",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 17,
+      "skill": "Line-parabola intersections",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "One intersection of\ny=x^2\nand\ny=2x+3\nhas positive x-coordinate. What is that x-coordinate?",
+      "answer": "3",
+      "explanation": {
+        "en": "x^2=2x+3 → (x-3)(x+1)=0."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-18",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 18,
+      "skill": "Quadratic representation",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which form most directly shows the maximum or minimum value of a quadratic function?",
+      "options_en": [
+        "ax^2+bx+c",
+        "a(x-r_1)(x-r_2)",
+        "a(x-h)^2+k",
+        "mx+b"
+      ],
+      "key": "C",
+      "answer_en": "a(x-h)^2+k",
+      "explanation": {
+        "en": "Vertex form displays (h,k) directly."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-19",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 19,
+      "skill": "Parameter / roots",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "The quadratic\nx^2-6x+k=0\nhas roots that differ by 4. What is k?",
+      "answer": "5",
+      "explanation": {
+        "en": "Roots are centered at 3; if they differ by 4, roots are 1 and 5, product k=5."
+      }
+    },
+    {
+      "id": "PV2-MIX-ADV-20",
+      "source_path": "practice/question_bank/advanced_math_set_01.md",
+      "source_blob": "44eec63ff27a59b4045d198821228195613d5b73",
+      "source_number": 20,
+      "skill": "Rational + quadratic reasoning",
+      "difficulty": "750–800",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "For x\\ne2, solve\n\\frac{x^2-4}{x-2}=7.",
+      "answer": "5",
+      "explanation": {
+        "en": "For x≠2, expression simplifies to x+2=7."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-01",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 1,
+      "skill": "Ratio",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "The ratio of boys to girls in a club is 3:5. There are 40 students total. How many are boys?",
+      "answer": "15",
+      "explanation": {
+        "en": "3/(3+5)=3/8; 3/8×40=15."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-02",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 2,
+      "skill": "Unit rate",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A car travels 180 miles in 3 hours at a constant speed. What is the speed in miles per hour?",
+      "answer": "60",
+      "explanation": {
+        "en": "180/3=60 mph."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-03",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 3,
+      "skill": "Unit conversion",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "How many minutes are in 2.5 hours?",
+      "answer": "150",
+      "explanation": {
+        "en": "2.5×60=150."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-04",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 4,
+      "skill": "Percentage increase",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "An item costs $80. Its price increases by 15%. What is the new price, in dollars?",
+      "answer": "92",
+      "explanation": {
+        "en": "80(1.15)=92."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-05",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 5,
+      "skill": "Reverse percentage",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "After a 20% increase, a price is $120. What was the original price?",
+      "answer": "100",
+      "explanation": {
+        "en": "1.20x=120."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-06",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 6,
+      "skill": "Percent change",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A quantity increases from 50 to 65. What is the percent increase?",
+      "answer": "30%",
+      "explanation": {
+        "en": "(65-50)/50=15/50=0.30."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-07",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 7,
+      "skill": "Mean",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "What is the mean of 4, 7, 9, 10?",
+      "answer": "7.5",
+      "explanation": {
+        "en": "Sum is 30; 30/4=7.5."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-08",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 8,
+      "skill": "Missing value from mean",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Five numbers have a mean of 12. Four of the numbers have a sum of 50. What is the fifth number?",
+      "answer": "10",
+      "explanation": {
+        "en": "Total sum must be 5×12=60; 60-50=10."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-09",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 9,
+      "skill": "Median",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "What is the median of 3, 5, 8, 9, 20?",
+      "options_en": [
+        "5",
+        "8",
+        "9",
+        "20"
+      ],
+      "key": "B",
+      "answer_en": "8",
+      "explanation": {
+        "en": "10. **8**. Q1=(4+6)/2=5, Q3=(12+14)/2=13; 13-5=8."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-11",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 11,
+      "skill": "Standard deviation",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which data set has the greater standard deviation?",
+      "options_en": [
+        "9, 10, 11",
+        "0, 10, 20",
+        "They have the same standard deviation",
+        "Cannot be determined"
+      ],
+      "key": "B",
+      "answer_en": "0, 10, 20",
+      "explanation": {
+        "en": "Its values are spread much farther from the mean."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-12",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 12,
+      "skill": "Scatterplot association",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "As study time increases, test score tends to increase. Which type of association best describes the relationship?",
+      "options_en": [
+        "Positive",
+        "Negative",
+        "None",
+        "Causal by definition"
+      ],
+      "key": "A",
+      "answer_en": "Positive",
+      "explanation": {
+        "en": "Both variables tend to increase together."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-13",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 13,
+      "skill": "Linear model",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A line of best fit is\n\ny=2.5x+4.\nWhat value does the model predict when x=8?",
+      "answer": "24",
+      "explanation": {
+        "en": "2.5(8)+4=24."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-14",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 14,
+      "skill": "Residual",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "For x=8, a model predicts 24, but the observed value is 22. What is the residual observed - predicted?",
+      "answer": "-2",
+      "explanation": {
+        "en": "22-24=-2."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-15",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 15,
+      "skill": "Probability",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A bag contains 3 red balls and 7 blue balls. One ball is selected at random. What is the probability of selecting a red ball? Enter a decimal or fraction.",
+      "answer": "3/10",
+      "explanation": {
+        "en": "16. **5/12**. Conditional denominator is the 24 female students: 10/24=5/12."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-17",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 17,
+      "skill": "Sampling",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A school wants to estimate the fraction of all its students who prefer a later start time. Which method is most likely to produce a representative sample?",
+      "options_en": [
+        "Ask only members of the debate team",
+        "Ask the first 100 students entering the cafeteria",
+        "Randomly select students from the complete school roster",
+        "Post an optional online poll and use whoever responds"
+      ],
+      "key": "C",
+      "answer_en": "Randomly select students from the complete school roster",
+      "explanation": {
+        "en": "Random selection from the full roster best supports representativeness."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-18",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 18,
+      "skill": "Margin of error",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A poll estimates support at 62% with a margin of error of ±4 percentage points. Which interval is consistent with the estimate?",
+      "options_en": [
+        "54%–58%",
+        "58%–66%",
+        "60%–64%",
+        "62%–68%"
+      ],
+      "key": "B",
+      "answer_en": "58%–66%",
+      "explanation": {
+        "en": "62±4."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-19",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 19,
+      "skill": "Sample size / margin of error",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "All else equal, what generally happens to the margin of error when the random sample size becomes much larger?",
+      "options_en": [
+        "It increases",
+        "It decreases",
+        "It always becomes zero",
+        "It becomes unrelated to sample size"
+      ],
+      "key": "B",
+      "answer_en": "It decreases",
+      "explanation": {
+        "en": "Larger random samples generally reduce sampling variability and margin of error."
+      }
+    },
+    {
+      "id": "PV2-MIX-PSD-20",
+      "source_path": "practice/question_bank/psda_set_01.md",
+      "source_blob": "f4396c3590ad5ddcc6c4459736299247b489b2d3",
+      "source_number": 20,
+      "skill": "Experiment / causation",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Researchers randomly assign participants to receive either a new study method or the usual study method. The new-method group later performs significantly better. Which conclusion is best supported?",
+      "options_en": [
+        "The study proves the method works for every student everywhere.",
+        "Random assignment strengthens a causal conclusion about the treatment for the studied population.",
+        "The result shows only correlation because experiments cannot support causation.",
+        "The result can automatically be generalized to every population."
+      ],
+      "key": "B",
+      "answer_en": "Random assignment strengthens a causal conclusion about the treatment for the studied population.",
+      "explanation": {
+        "en": "Random assignment supports causal inference; generalization still depends on sampling/population design."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-01",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 1,
+      "skill": "Rectangle area",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A rectangle has length 12 and width 7. What is its area?",
+      "answer": "84",
+      "explanation": {
+        "en": "12×7."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-02",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 2,
+      "skill": "Perimeter",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A rectangle has side lengths 5 and 9. What is its perimeter?",
+      "answer": "28",
+      "explanation": {
+        "en": "2(5+9)."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-03",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 3,
+      "skill": "Triangle area",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A triangle has base 10 and height 7. What is its area?",
+      "answer": "35",
+      "explanation": {
+        "en": "1/2(10)(7)."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-04",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 4,
+      "skill": "Surface area",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A cube has side length 4. What is its total surface area?",
+      "answer": "96",
+      "explanation": {
+        "en": "A cube has 6 faces: 6(4^2)=96."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-05",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 5,
+      "skill": "Circle circumference",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A circle has radius 6. What is its circumference?",
+      "options_en": [
+        "6π",
+        "12π",
+        "18π",
+        "36π"
+      ],
+      "key": "B",
+      "answer_en": "12π",
+      "explanation": {
+        "en": "C=2πr."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-06",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 6,
+      "skill": "Circle area",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A circle has diameter 10. What is its area?",
+      "options_en": [
+        "10π",
+        "20π",
+        "25π",
+        "100π"
+      ],
+      "key": "C",
+      "answer_en": "25π",
+      "explanation": {
+        "en": "Radius is 5; A=πr^2."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-07",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 7,
+      "skill": "Arc length",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A circle has radius 8. What is the length of a 90° arc?",
+      "options_en": [
+        "2π",
+        "4π",
+        "8π",
+        "16π"
+      ],
+      "key": "B",
+      "answer_en": "4π",
+      "explanation": {
+        "en": "Quarter of circumference 16π."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-08",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 8,
+      "skill": "Sector area",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A circle has radius 6. What is the area of a 60° sector?",
+      "options_en": [
+        "3π",
+        "6π",
+        "12π",
+        "18π"
+      ],
+      "key": "B",
+      "answer_en": "6π",
+      "explanation": {
+        "en": "60/360 × 36π = 6π."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-09",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 9,
+      "skill": "Tangent",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "A radius is drawn to the point where a tangent touches a circle. What angle is formed between the radius and tangent?",
+      "options_en": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "key": "D",
+      "answer_en": "90°",
+      "explanation": {
+        "en": "A tangent is perpendicular to the radius at the point of tangency."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-10",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 10,
+      "skill": "Circle equation",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which equation represents a circle centered at (3,-2) with radius 5?",
+      "options_en": [
+        "(x+3)^2+(y-2)^2=25",
+        "(x-3)^2+(y+2)^2=25",
+        "(x-3)^2+(y+2)^2=5",
+        "(x+3)^2+(y-2)^2=5"
+      ],
+      "key": "B",
+      "answer_en": "(x-3)^2+(y+2)^2=25",
+      "explanation": {
+        "en": "Circle form is (x-h)^2+(y-k)^2=r^2."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-11",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 11,
+      "skill": "Completing the square",
+      "difficulty": "Hard",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "The equation\n\nx^2+y^2-6x+4y-12=0\nrepresents a circle. What is its radius?",
+      "answer": "5",
+      "explanation": {
+        "en": "Completing squares gives (x-3)^2+(y+2)^2=25."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-12",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 12,
+      "skill": "Triangle angles",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Two angles of a triangle are 50° and 60°. What is the third angle?",
+      "answer": "70°",
+      "explanation": {
+        "en": "Triangle angles sum to 180°."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-13",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 13,
+      "skill": "Exterior angle",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "The two remote interior angles of a triangle are 35° and 65°. What is the corresponding exterior angle?",
+      "answer": "100°",
+      "explanation": {
+        "en": "Exterior angle equals sum of remote interior angles."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-14",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 14,
+      "skill": "Similar triangles",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "Two similar triangles have a scale factor of 3/2 from the smaller triangle to the larger triangle. A side of the smaller triangle has length 8. What is the corresponding side length of the larger triangle?",
+      "answer": "12",
+      "explanation": {
+        "en": "8×3/2=12."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-15",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 15,
+      "skill": "Pythagorean theorem",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "A right triangle has legs 6 and 8. What is the hypotenuse?",
+      "answer": "10",
+      "explanation": {
+        "en": "6^2+8^2=100."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-16",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 16,
+      "skill": "45-45-90 triangle",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "In a 45°-45°-90° triangle, each leg has length 7. What is the hypotenuse?",
+      "options_en": [
+        "7",
+        "7√2",
+        "14",
+        "14√2"
+      ],
+      "key": "B",
+      "answer_en": "7√2",
+      "explanation": {
+        "en": "17. **10**. In 30-60-90, hypotenuse is twice the shortest side."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-18",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 18,
+      "skill": "Sine",
+      "difficulty": "Easy",
+      "quality": "legacy_import_candidate",
+      "type": "constructed_response",
+      "stem_en": "In a right triangle, relative to angle θ, the opposite side has length 6 and the hypotenuse has length 10. What is sin θ? Enter a fraction or decimal.",
+      "answer": "3/5",
+      "explanation": {
+        "en": "sin θ=opposite/hypotenuse=6/10."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-19",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 19,
+      "skill": "Complementary trig",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which expression is equal to sin(35°)?",
+      "options_en": [
+        "cos(35°)",
+        "cos(55°)",
+        "sin(55°)",
+        "tan(55°)"
+      ],
+      "key": "B",
+      "answer_en": "cos(55°)",
+      "explanation": {
+        "en": "sin θ=cos(90°-θ)."
+      }
+    },
+    {
+      "id": "PV2-MIX-GEO-20",
+      "source_path": "practice/question_bank/geometry_trigonometry_set_01.md",
+      "source_blob": "47b76043dc447c275dc8e03b362055cc9ee9697f",
+      "source_number": 20,
+      "skill": "Degrees/radians",
+      "difficulty": "Medium",
+      "quality": "legacy_import_candidate",
+      "type": "multiple_choice",
+      "stem_en": "Which radian measure is equivalent to 150°?",
+      "options_en": [
+        "π/6",
+        "π/3",
+        "5π/6",
+        "3π/2"
+      ],
+      "key": "C",
+      "answer_en": "5π/6",
+      "explanation": {
+        "en": "150×π/180=5π/6."
+      }
+    }
+  ]
+}
