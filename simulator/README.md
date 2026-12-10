@@ -31,3 +31,31 @@ R13 matches the broad domain distribution, but 60 Math and 60 R&W yield at most 
 Recommendation: qualify R13 first and import reviewed historical material, then prioritize original R&W passages with stronger distractors, charts, literary/scientific/humanities texts and difficulty tiers; Math needs graphical reasoning, two-variable inequalities, experiments/observational studies, variability, and realistic mixed-format tasks. Reserve at least four disjoint full-length internal mock forms (176 Math + 216 R&W) outside instructional practice. This is an engineering target, not a College Board requirement. Use official Bluebook practice for external calibration, not a raw-to-scaled score conversion: https://satsuite.collegeboard.org/practice/bluebook .
 
 Next: R1.1 browser E2E isolation and scoring tests, Docker serving, canonical reviewed-bank import, R13.5 pedagogical qualification, then R14 targeted R&W expansion.
+
+## Docker launch (R1.2)
+
+From the repository root:
+
+```sh
+docker compose -f simulator/compose.yaml up --build -d
+```
+
+Open http://127.0.0.1:8080/simulator/ . Stop with:
+
+```sh
+docker compose -f simulator/compose.yaml down
+```
+
+The image serves only the simulator and four R13 banks, runs as UID/GID 10001, and Compose binds to loopback with read-only filesystem and dropped capabilities. This is not a public hosting configuration. Browser progress remains local to the same origin.
+
+## R1.1 qualification
+
+The Playwright suite `simulator/tests/test_browser.py` exercises 50 profile entries, filters, isolation/reload/reset, retries and first-score invariance, self-review scoring, four banks and three languages, mobile layout, and HTTP bank failure/recovery. The workflow `.github/workflows/sat-simulator.yml` builds and serves the Docker image before running these checks. Actual green CI acceptance is required; the existence of tests does not prove execution.
+
+Local browser test (with server already running):
+
+```sh
+python -m pip install playwright==1.51.0
+python -m playwright install chromium
+python simulator/tests/test_browser.py
+```
