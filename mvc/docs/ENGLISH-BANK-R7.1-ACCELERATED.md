@@ -53,3 +53,6 @@ EF 117–132 integrated, four per provisional level, 33 each. EF 132, English 35
 
 ## RELEASE-R3C.1 — Math Diagnostic expressions, quadratics, polynomials and exponentials
 20 existing diagnostic records gain individual EN/RU/KK H1–H3. Prior keys, stems, transfers and existing hints preserved. Math Diagnostic guided 20/120; global guided 1201/1301. Author structural checks only; exact-SHA CI, semantic, linguistic and leakage review pending.
+
+## RELEASE-R3C — Advanced and Algebra Diagnostic closure
+45 existing records gain item-specific EN/RU/KK H1–H3. Prior keys, question fields, transfers and hints retained. Diagnostic 65/120, global guided 1246/1301. Independent semantic and leakage review and CI pending.
