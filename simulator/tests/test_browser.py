@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1097")
+        expect(self.page.locator("#summary")).to_contain_text("/1101")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -241,6 +241,21 @@ class SimulatorTests(unittest.TestCase):
         expect(trace.locator("tbody tr")).to_have_count(1)
         self.page.locator("#lang").select_option("en")
         expect(trace.locator("thead")).to_contain_text("x before check")
+
+    def test_interactive_quadratic_graph(self):
+        self.select_hero("Iron Man")
+        self.change_bank("dm", "D1-ADV-01-Q1")
+        for _ in range(43):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("D1-ADV-09-Q4")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator(".graph-values")).to_contain_text("x = 1")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 2x − 1: 1")
+        self.page.locator(".graph-x").evaluate("(e) => { e.value = '2'; e.dispatchEvent(new Event('input')); }")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = x²: 4")
+        expect(self.page.locator(".graph-values")).to_contain_text("y = 2x − 1: 3")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
