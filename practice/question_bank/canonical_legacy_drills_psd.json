@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending. R5.6A.1: 20 observational studies and experiments localized; distinction between sampling and assignment and limits of inference explicit. Independent review pending.",
+  "notes": "Original source questions and key explanations. Mixed English/Russian wording possible; independent review and translation pending. R5.6A.1: 20 observational studies and experiments localized; distinction between sampling and assignment and limits of inference explicit. Independent review pending. R5.6A.2: 40 statistics and percentage drills localized; 60/140. Original IDs and keys retained.",
   "questions": [
     {
       "id": "PV2-DR-PSD-observational_studies_experiments-1-01",
@@ -1005,7 +1005,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "center vs spread distinction."
+        "ru": "Среднее арифметическое характеризует центр, а размах, IQR и стандартное отклонение — разброс.",
+        "kk": "Арифметикалық орта ортаны, ал өзгеріс ауқымы, IQR және стандартты ауытқу шашырауды сипаттайды.",
+        "en": "The mean describes center; range, IQR and standard deviation describe spread."
       },
       "stem_en": "Which measure describes center?",
       "options_en": [
@@ -1015,7 +1017,35 @@
         "standard deviation"
       ],
       "key": "A",
-      "answer_en": "mean"
+      "answer_en": "mean",
+      "stem": {
+        "en": "Which measure describes center?",
+        "ru": "Какая мера описывает центр распределения?",
+        "kk": "Қай көрсеткіш үлестірімнің ортасын сипаттайды?"
+      },
+      "options_localized": [
+        {
+          "en": "mean",
+          "ru": "Среднее",
+          "kk": "Арифметикалық орта"
+        },
+        {
+          "en": "range",
+          "ru": "Размах",
+          "kk": "Өзгеріс ауқымы"
+        },
+        {
+          "en": "IQR",
+          "ru": "Межквартильный размах",
+          "kk": "Квартильаралық ауқым"
+        },
+        {
+          "en": "standard deviation",
+          "ru": "Стандартное отклонение",
+          "kk": "Стандартты ауытқу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-02",
@@ -1027,7 +1057,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "box plot exposes quartiles."
+        "ru": "На диаграмме размаха границы коробки соответствуют Q1 и Q3, линия внутри — медиане.",
+        "kk": "Қораптық диаграммада қорап шеттері Q1 және Q3, ішкі сызық медианаға сәйкес.",
+        "en": "A box plot shows Q1 and Q3 at the box edges and the median inside."
       },
       "stem_en": "Which display directly shows median and quartiles?",
       "options_en": [
@@ -1037,7 +1069,35 @@
         "line graph"
       ],
       "key": "B",
-      "answer_en": "box plot"
+      "answer_en": "box plot",
+      "stem": {
+        "en": "Which display directly shows median and quartiles?",
+        "ru": "Какой график непосредственно показывает медиану и квартили?",
+        "kk": "Қай диаграмма медиана мен квартильдерді тікелей көрсетеді?"
+      },
+      "options_localized": [
+        {
+          "en": "scatterplot",
+          "ru": "Диаграмма рассеяния",
+          "kk": "Шашырау диаграммасы"
+        },
+        {
+          "en": "box plot",
+          "ru": "Диаграмма размаха",
+          "kk": "Қораптық диаграмма"
+        },
+        {
+          "en": "pie chart",
+          "ru": "Круговая диаграмма",
+          "kk": "Дөңгелек диаграмма"
+        },
+        {
+          "en": "line graph",
+          "ru": "Линейный график",
+          "kk": "Сызықтық график"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-03",
@@ -1049,10 +1109,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sum/count."
+        "ru": "(3+5+7+9)/4=24/4=6.",
+        "kk": "(3+5+7+9)/4=24/4=6.",
+        "en": "(3+5+7+9)/4=6."
       },
       "stem_en": "Find mean of 3,5,7,9.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "Find mean of 3,5,7,9.",
+        "ru": "Найдите среднее чисел 3,5,7,9.",
+        "kk": "3,5,7,9 сандарының арифметикалық ортасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-04",
@@ -1064,10 +1132,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "sort then middle."
+        "ru": "Пять значений уже упорядочены; третье значение 8.",
+        "kk": "Бес мән реттелген; үшінші мән 8.",
+        "en": "The five values are sorted; the third is 8."
       },
       "stem_en": "Find median of 2,4,8,10,20.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "Find median of 2,4,8,10,20.",
+        "ru": "Найдите медиану 2,4,8,10,20.",
+        "kk": "2,4,8,10,20 сандарының медианасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-05",
@@ -1079,10 +1155,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "max-min."
+        "ru": "Максимум минус минимум: 30−4=26.",
+        "kk": "Максимумнан минимумды азайтамыз: 30−4=26.",
+        "en": "Maximum minus minimum: 30−4=26."
       },
       "stem_en": "Find range of 4,5,5,6,30.",
-      "answer": "26"
+      "answer": "26",
+      "stem": {
+        "en": "Find range of 4,5,5,6,30.",
+        "ru": "Найдите размах 4,5,5,6,30.",
+        "kk": "4,5,5,6,30 сандарының өзгеріс ауқымын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-06",
@@ -1094,10 +1178,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "mean×count."
+        "ru": "Сумма равна среднему, умноженному на количество: 12·5=60.",
+        "kk": "Қосынды орташа мән мен санның көбейтіндісіне тең: 12·5=60.",
+        "en": "Sum equals mean times count: 12·5=60."
       },
       "stem_en": "Mean of five numbers is 12. Find their sum.",
-      "answer": "60"
+      "answer": "60",
+      "stem": {
+        "en": "Mean of five numbers is 12. Find their sum.",
+        "ru": "Среднее пяти чисел равно 12. Найдите их сумму.",
+        "kk": "Бес санның арифметикалық ортасы 12. Қосындысын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-07",
@@ -1109,7 +1201,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "median resists outliers."
+        "ru": "Медиана определяется порядком, а не величиной крайних наблюдений. Среднее чувствительно к их величине.",
+        "kk": "Медиана шеткі бақылаулар шамасымен емес, ретімен анықталады. Орташа мән олардың шамасына сезімтал.",
+        "en": "Median depends on rank rather than extreme magnitudes; mean is sensitive to them."
       },
       "stem_en": "Which is more resistant to an extreme outlier?",
       "options_en": [
@@ -1119,7 +1213,35 @@
         "range"
       ],
       "key": "B",
-      "answer_en": "median"
+      "answer_en": "median",
+      "stem": {
+        "en": "Which is more resistant to an extreme outlier?",
+        "ru": "Какая мера центра устойчивее к экстремальному выбросу?",
+        "kk": "Ортаның қай көрсеткіші шеткі ауытқыма мәнге төзімдірек?"
+      },
+      "options_localized": [
+        {
+          "en": "mean",
+          "ru": "Среднее",
+          "kk": "Арифметикалық орта"
+        },
+        {
+          "en": "median",
+          "ru": "Медиана",
+          "kk": "Медиана"
+        },
+        {
+          "en": "standard deviation",
+          "ru": "Стандартное отклонение",
+          "kk": "Стандартты ауытқу"
+        },
+        {
+          "en": "range",
+          "ru": "Размах",
+          "kk": "Өзгеріс ауқымы"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-08",
@@ -1131,7 +1253,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "mean follows tail/outlier."
+        "ru": "Большие значения увеличивают сумму и тянут среднее вправо.",
+        "kk": "Үлкен мәндер қосындыны арттырып, орташа мәнді оңға ығыстырады.",
+        "en": "Large values increase the sum and pull the mean right."
       },
       "stem_en": "A long right tail usually pulls the mean:",
       "options_en": [
@@ -1141,7 +1265,35 @@
         "nowhere"
       ],
       "key": "B",
-      "answer_en": "right"
+      "answer_en": "right",
+      "stem": {
+        "en": "A long right tail usually pulls the mean:",
+        "ru": "Длинный правый хвост обычно смещает среднее в какую сторону?",
+        "kk": "Ұзын оң жақ құйрық әдетте орташа мәнді қай жаққа ығыстырады?"
+      },
+      "options_localized": [
+        {
+          "en": "left",
+          "ru": "Влево",
+          "kk": "Солға"
+        },
+        {
+          "en": "right",
+          "ru": "Вправо",
+          "kk": "Оңға"
+        },
+        {
+          "en": "to zero",
+          "ru": "К нулю",
+          "kk": "Нөлге"
+        },
+        {
+          "en": "nowhere",
+          "ru": "Никуда",
+          "kk": "Ешқайда"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-09",
@@ -1153,7 +1305,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "same center can hide different spread/shape."
+        "ru": "Нет. Например, {4,6} и {0,10} имеют среднее 5, но разные размахи 2 и 10.",
+        "kk": "Жоқ. Мысалы, {4,6} және {0,10} жиындарының ортасы 5, бірақ ауқымдары 2 және 10.",
+        "en": "No. {4,6} and {0,10} both average 5, but their ranges differ."
       },
       "stem_en": "Two data sets have same mean. Must they have same spread?",
       "options_en": [
@@ -1161,7 +1315,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Two data sets have same mean. Must they have same spread?",
+        "ru": "У двух наборов одинаковое среднее. Обязательно ли одинаков их разброс?",
+        "kk": "Екі деректер жиынының ортасы бірдей. Шашырауы міндетті түрде бірдей ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-1-10",
@@ -1173,7 +1345,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "more spread → larger SD."
+        "ru": "При описанном большем разбросе вокруг среднего стандартное отклонение B больше.",
+        "kk": "Орташа мән айналасындағы сипатталған үлкен шашырау кезінде B стандартты ауытқуы үлкен.",
+        "en": "Given the stated greater spread around the mean, B has greater standard deviation."
       },
       "stem_en": "Set A is tightly clustered; Set B is widely spread, same mean. Which has larger standard deviation?",
       "options_en": [
@@ -1183,7 +1357,35 @@
         "impossible"
       ],
       "key": "B",
-      "answer_en": "B"
+      "answer_en": "B",
+      "stem": {
+        "en": "Set A is tightly clustered; Set B is widely spread, same mean. Which has larger standard deviation?",
+        "ru": "Набор A тесно сгруппирован, B широко рассеян; средние одинаковы. У какого набора больше стандартное отклонение?",
+        "kk": "A жиыны тығыз, B жиыны кең шашыраған; орталары бірдей. Қайсының стандартты ауытқуы үлкен?"
+      },
+      "options_localized": [
+        {
+          "en": "A",
+          "ru": "A",
+          "kk": "A"
+        },
+        {
+          "en": "B",
+          "ru": "B",
+          "kk": "B"
+        },
+        {
+          "en": "equal",
+          "ru": "Одинаково",
+          "kk": "Бірдей"
+        },
+        {
+          "en": "impossible",
+          "ru": "Невозможно определить",
+          "kk": "Анықтау мүмкін емес"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-01",
@@ -1195,10 +1397,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "center shifts by same additive constant."
+        "ru": "Сумма увеличится на 10n, поэтому среднее увеличится на 10.",
+        "kk": "Қосынды 10n-ге, сондықтан орташа 10-ға артады.",
+        "en": "The sum increases by 10n, so the mean increases by 10."
       },
       "stem_en": "Add 10 to every value. By how much does mean change?",
-      "answer": "10"
+      "answer": "10",
+      "stem": {
+        "en": "Add 10 to every value. By how much does mean change?",
+        "ru": "К каждому значению прибавили 10. На сколько изменится среднее?",
+        "kk": "Әр мәнге 10 қосылды. Орташа мән қаншаға өзгереді?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-02",
@@ -1210,10 +1420,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "spread unchanged by translation."
+        "ru": "Все отклонения от нового среднего прежние: (x+10)−(m+10)=x−m. Изменение 0.",
+        "kk": "Жаңа ортадан ауытқулар өзгермейді: (x+10)−(m+10)=x−m. Өзгеріс 0.",
+        "en": "Deviations from the shifted mean are unchanged; change is 0."
       },
       "stem_en": "Add 10 to every value. By how much does standard deviation change?",
-      "answer": "0"
+      "answer": "0",
+      "stem": {
+        "en": "Add 10 to every value. By how much does standard deviation change?",
+        "ru": "К каждому значению прибавили 10. На сколько изменится стандартное отклонение?",
+        "kk": "Әр мәнге 10 қосылды. Стандартты ауытқу қаншаға өзгереді?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-03",
@@ -1225,10 +1443,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiplying scales spread."
+        "ru": "Отклонения удваиваются, дисперсия учетверяется, её корень удваивается.",
+        "kk": "Ауытқулар екі еселенеді, дисперсия төрт есе, оның түбірі екі есе өседі.",
+        "en": "Deviations double, variance quadruples, and standard deviation doubles."
       },
       "stem_en": "Multiply every value by 2. By what factor does standard deviation change?",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "Multiply every value by 2. By what factor does standard deviation change?",
+        "ru": "Каждое значение умножили на 2. Во сколько раз изменится стандартное отклонение?",
+        "kk": "Әр мән 2-ге көбейтілді. Стандартты ауытқу неше есе өзгереді?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-04",
@@ -1240,7 +1466,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "mean moves toward outlier."
+        "ru": "Среднее учитывает величину выброса; медиана определяется центральной позицией.",
+        "kk": "Орташа мән ауытқыма шамасын ескереді; медиана ортаңғы орынмен анықталады.",
+        "en": "Mean depends on the magnitude of the outlier; median depends on central rank."
       },
       "stem_en": "Add one huge high outlier. Which usually changes more?",
       "options_en": [
@@ -1250,7 +1478,35 @@
         "neither"
       ],
       "key": "B",
-      "answer_en": "mean"
+      "answer_en": "mean",
+      "stem": {
+        "en": "Add one huge high outlier. Which usually changes more?",
+        "ru": "Добавили одно очень большое значение. Что обычно меняется сильнее?",
+        "kk": "Бір өте үлкен мән қосылды. Әдетте қайсысы көбірек өзгереді?"
+      },
+      "options_localized": [
+        {
+          "en": "median",
+          "ru": "Медиана",
+          "kk": "Медиана"
+        },
+        {
+          "en": "mean",
+          "ru": "Среднее",
+          "kk": "Арифметикалық орта"
+        },
+        {
+          "en": "both exactly same",
+          "ru": "Оба совершенно одинаково",
+          "kk": "Екеуі дәл бірдей"
+        },
+        {
+          "en": "neither",
+          "ru": "Ни одна",
+          "kk": "Ешқайсысы"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-05",
@@ -1262,10 +1518,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "Q3-Q1."
+        "ru": "IQR=Q3−Q1=20−12=8.",
+        "kk": "IQR=Q3−Q1=20−12=8.",
+        "en": "IQR=Q3−Q1=8."
       },
       "stem_en": "If Q1=12 and Q3=20, find IQR.",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "If Q1=12 and Q3=20, find IQR.",
+        "ru": "Если Q1=12 и Q3=20, найдите межквартильный размах IQR.",
+        "kk": "Q1=12 және Q3=20 болса, квартильаралық ауқым IQR табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-06",
@@ -1277,7 +1541,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "numeric bins."
+        "ru": "Гистограмма группирует числовые наблюдения по интервалам; при равной ширине высота показывает частоту или относительную частоту.",
+        "kk": "Гистограмма сандық бақылауларды аралықтарға топтайды; ені тең болғанда биіктік жиілікті не салыстырмалы жиілікті көрсетеді.",
+        "en": "A histogram groups numerical observations into intervals; for equal widths, heights show frequencies or relative frequencies."
       },
       "stem_en": "Histogram bars represent:",
       "options_en": [
@@ -1287,7 +1553,35 @@
         "probabilities only"
       ],
       "key": "B",
-      "answer_en": "frequencies in numeric intervals"
+      "answer_en": "frequencies in numeric intervals",
+      "stem": {
+        "en": "Histogram bars represent:",
+        "ru": "Что представляют столбцы гистограммы?",
+        "kk": "Гистограмма бағандары нені көрсетеді?"
+      },
+      "options_localized": [
+        {
+          "en": "individual labeled categories only",
+          "ru": "Только отдельные именованные категории",
+          "kk": "Тек жеке атаулы санаттар"
+        },
+        {
+          "en": "frequencies in numeric intervals",
+          "ru": "Частоты в числовых интервалах",
+          "kk": "Сандық аралықтардағы жиіліктер"
+        },
+        {
+          "en": "two-variable points",
+          "ru": "Точки двух переменных",
+          "kk": "Екі айнымалы нүктелері"
+        },
+        {
+          "en": "probabilities only",
+          "ru": "Только вероятности",
+          "kk": "Тек ықтималдықтар"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-07",
@@ -1299,7 +1593,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "center and spread are independent features."
+        "ru": "Нет: медиана определяет центр, но Q1 и Q3 могут различаться.",
+        "kk": "Жоқ: медиана ортаны анықтайды, бірақ Q1 және Q3 әртүрлі болуы мүмкін.",
+        "en": "No; the median locates the center but Q1 and Q3 can differ."
       },
       "stem_en": "Same median guarantees same IQR?",
       "options_en": [
@@ -1307,7 +1603,25 @@
         "no"
       ],
       "key": "B",
-      "answer_en": "no"
+      "answer_en": "no",
+      "stem": {
+        "en": "Same median guarantees same IQR?",
+        "ru": "Гарантирует ли одинаковая медиана одинаковый IQR?",
+        "kk": "Бірдей медиана бірдей IQR-ге кепілдік бере ме?"
+      },
+      "options_localized": [
+        {
+          "en": "yes",
+          "ru": "Да",
+          "kk": "Иә"
+        },
+        {
+          "en": "no",
+          "ru": "Нет",
+          "kk": "Жоқ"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-08",
@@ -1319,10 +1633,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "weighted mean (1400+2400)/50."
+        "ru": "(20·70+30·80)/(20+30)=3800/50=76. Группы взвешиваются по численности.",
+        "kk": "(20·70+30·80)/(20+30)=3800/50=76. Топтар саны бойынша салмақталады.",
+        "en": "(20·70+30·80)/50=76; weight groups by their sizes."
       },
       "stem_en": "20 students average 70; 30 students average 80. Find combined mean.",
-      "answer": "76"
+      "answer": "76",
+      "stem": {
+        "en": "20 students average 70; 30 students average 80. Find combined mean.",
+        "ru": "Средний балл 20 учеников равен 70, 30 учеников — 80. Найдите общее среднее.",
+        "kk": "20 оқушының орташа балы 70, 30 оқушыныкі 80. Жалпы орташа балды табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-09",
@@ -1334,10 +1656,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "total 60, known sum48."
+        "ru": "Сумма 60; известная сумма 48. Пятое 60−48=12.",
+        "kk": "Қосынды 60; белгілі қосынды 48. Бесінші 60−48=12.",
+        "en": "Total 60; known sum 48; missing value 12."
       },
       "stem_en": "Five numbers have mean 12. Four are 10,11,13,14. Find fifth.",
-      "answer": "12"
+      "answer": "12",
+      "stem": {
+        "en": "Five numbers have mean 12. Four are 10,11,13,14. Find fifth.",
+        "ru": "Среднее пяти чисел равно 12. Четыре числа: 10,11,13,14. Найдите пятое.",
+        "kk": "Бес санның ортасы 12. Төртеуі 10,11,13,14. Бесіншісін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-one_variable_statistics-2-10",
@@ -1349,10 +1679,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "old sum90, new sum120."
+        "ru": "Старая сумма 90, новая 120. Добавили 120−90=30.",
+        "kk": "Ескі қосынды 90, жаңа 120. Қосылған мән 120−90=30.",
+        "en": "Old total 90; new total 120; added value 30."
       },
       "stem_en": "Five values have mean 18. A sixth value is added and new mean is 20. Find added value.",
-      "answer": "30"
+      "answer": "30",
+      "stem": {
+        "en": "Five values have mean 18. A sixth value is added and new mean is 20. Find added value.",
+        "ru": "Среднее пяти значений равно 18. Добавили шестое, новое среднее 20. Найдите добавленное значение.",
+        "kk": "Бес мәннің ортасы 18. Алтыншы мән қосылғанда жаңа орта 20. Қосылған мәнді табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-01",
@@ -1364,7 +1702,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "“of” → multiply."
+        "ru": "30%=0,30, поэтому 90 умножается на 0,30.",
+        "kk": "30%=0,30, сондықтан 90 саны 0,30-ға көбейтіледі.",
+        "en": "30%=0.30; multiply 90 by 0.30."
       },
       "stem_en": "“30% of 90” means:",
       "options_en": [
@@ -1374,7 +1714,35 @@
         "multiply by 30"
       ],
       "key": "B",
-      "answer_en": "multiply by .30"
+      "answer_en": "multiply by .30",
+      "stem": {
+        "en": "“30% of 90” means:",
+        "ru": "Что означает «30% от 90»?",
+        "kk": "«90 санының 30%-ы» нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "add .30",
+          "ru": "Прибавить 0,30",
+          "kk": "0,30 қосу"
+        },
+        {
+          "en": "multiply by .30",
+          "ru": "Умножить на 0,30",
+          "kk": "0,30-ға көбейту"
+        },
+        {
+          "en": "divide by 30",
+          "ru": "Разделить на 30",
+          "kk": "30-ға бөлу"
+        },
+        {
+          "en": "multiply by 30",
+          "ru": "Умножить на 30",
+          "kk": "30-ға көбейту"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-02",
@@ -1386,7 +1754,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1+.15."
+        "ru": "100%+15%=115%=1,15.",
+        "kk": "100%+15%=115%=1,15.",
+        "en": "100%+15%=115%=1.15."
       },
       "stem_en": "Increase by 15% uses multiplier:",
       "options_en": [
@@ -1396,7 +1766,35 @@
         "15"
       ],
       "key": "C",
-      "answer_en": "1.15"
+      "answer_en": "1.15",
+      "stem": {
+        "en": "Increase by 15% uses multiplier:",
+        "ru": "Какой множитель соответствует увеличению на 15%?",
+        "kk": "15%-ға арттыруға қай көбейткіш сәйкес?"
+      },
+      "options_localized": [
+        {
+          "en": ".15",
+          "ru": ".15",
+          "kk": ".15"
+        },
+        {
+          "en": ".85",
+          "ru": ".85",
+          "kk": ".85"
+        },
+        {
+          "en": "1.15",
+          "ru": "1.15",
+          "kk": "1.15"
+        },
+        {
+          "en": "15",
+          "ru": "15",
+          "kk": "15"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-03",
@@ -1408,10 +1806,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "90×.30."
+        "ru": "90·0,30=27.",
+        "kk": "90·0,30=27.",
+        "en": "90·0.30=27."
       },
       "stem_en": "Find 30% of 90.",
-      "answer": "27"
+      "answer": "27",
+      "stem": {
+        "en": "Find 30% of 90.",
+        "ru": "Найдите 30% от 90.",
+        "kk": "90 санының 30%-ын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-04",
@@ -1423,10 +1829,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiply by .90."
+        "ru": "Остаётся 90%: 50·0,90=45.",
+        "kk": "90% қалады: 50·0,90=45.",
+        "en": "90% remains: 50·0.90=45."
       },
       "stem_en": "A $50 item is discounted 10%. Find sale price.",
-      "answer": "45"
+      "answer": "45",
+      "stem": {
+        "en": "A $50 item is discounted 10%. Find sale price.",
+        "ru": "Товар за $50 продаётся со скидкой 10%. Найдите новую цену.",
+        "kk": "$50 тұратын тауар 10% жеңілдікпен сатылады. Жаңа бағасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-05",
@@ -1438,10 +1852,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "change/base=60/400."
+        "ru": "(460−400)/400·100=15%.",
+        "kk": "(460−400)/400·100=15%.",
+        "en": "(460−400)/400·100=15%."
       },
       "stem_en": "A value rises from 400 to 460. Find percent increase.",
-      "answer": "15"
+      "answer": "15",
+      "stem": {
+        "en": "A value rises from 400 to 460. Find percent increase.",
+        "ru": "Величина выросла с 400 до 460. Найдите процент роста.",
+        "kk": "Шама 400-ден 460-қа өсті. Өсу пайызын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-06",
@@ -1453,10 +1875,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "reverse percent: 96/.8."
+        "ru": "0,8P=96 ⇒ P=120. Процент берётся от исходной цены.",
+        "kk": "0,8P=96 ⇒ P=120. Пайыз бастапқы бағадан алынады.",
+        "en": "0.8P=96 gives P=120."
       },
       "stem_en": "After a 20% discount, a product costs $96. Find original price.",
-      "answer": "120"
+      "answer": "120",
+      "stem": {
+        "en": "After a 20% discount, a product costs $96. Find original price.",
+        "ru": "После скидки 20% товар стоит $96. Найдите исходную цену.",
+        "kk": "20% жеңілдіктен кейін тауар $96 тұрады. Бастапқы бағасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-07",
@@ -1468,10 +1898,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "250×1.08."
+        "ru": "250·1,08=270.",
+        "kk": "250·1,08=270.",
+        "en": "250·1.08=270."
       },
       "stem_en": "A quantity of 250 increases by 8%. Find new value.",
-      "answer": "270"
+      "answer": "270",
+      "stem": {
+        "en": "A quantity of 250 increases by 8%. Find new value.",
+        "ru": "Величина 250 увеличивается на 8%. Найдите новое значение.",
+        "kk": "250 шамасы 8%-ға өседі. Жаңа мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-08",
@@ -1483,10 +1921,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "80×.075."
+        "ru": "80·0,075=6. Это налог, не итоговый счёт.",
+        "kk": "80·0,075=6. Бұл жалпы шот емес, салық.",
+        "en": "80·0.075=6, the tax amount, not the final bill."
       },
       "stem_en": "A bill is $80 before 7.5% tax. Find the tax amount.",
-      "answer": "6"
+      "answer": "6",
+      "stem": {
+        "en": "A bill is $80 before 7.5% tax. Find the tax amount.",
+        "ru": "Счёт $80 до налога 7,5%. Найдите сумму налога.",
+        "kk": "7,5% салыққа дейін шот $80. Салық сомасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-09",
@@ -1498,7 +1944,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "base is original value."
+        "ru": "Изменение сравнивается с исходным ненулевым значением: (новое−старое)/старое.",
+        "kk": "Өзгеріс бастапқы нөлден өзге мәнмен салыстырылады: (жаңа−ескі)/ескі.",
+        "en": "Divide the change by the nonzero original value."
       },
       "stem_en": "Percent change denominator should usually be:",
       "options_en": [
@@ -1508,7 +1956,35 @@
         "100"
       ],
       "key": "B",
-      "answer_en": "old/original value"
+      "answer_en": "old/original value",
+      "stem": {
+        "en": "Percent change denominator should usually be:",
+        "ru": "Какой знаменатель обычно используется при расчёте процентного изменения?",
+        "kk": "Пайыздық өзгерісті есептегенде әдетте қай бөлім қолданылады?"
+      },
+      "options_localized": [
+        {
+          "en": "new value",
+          "ru": "Новое значение",
+          "kk": "Жаңа мән"
+        },
+        {
+          "en": "old/original value",
+          "ru": "Старое/исходное значение",
+          "kk": "Ескі/бастапқы мән"
+        },
+        {
+          "en": "difference",
+          "ru": "Разность",
+          "kk": "Айырма"
+        },
+        {
+          "en": "100",
+          "ru": "100",
+          "kk": "100"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-1-10",
@@ -1520,10 +1996,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1.1²=1.21."
+        "ru": "1,1²=1,21, рост 21%, а не 20%.",
+        "kk": "1,1²=1,21, өсім 20% емес, 21%.",
+        "en": "1.1²=1.21, hence 21% growth, not 20%."
       },
       "stem_en": "A value increases 10% twice. Find total percent increase.",
-      "answer": "21"
+      "answer": "21",
+      "stem": {
+        "en": "A value increases 10% twice. Find total percent increase.",
+        "ru": "Величина дважды увеличивается на 10%. Найдите общий процент роста.",
+        "kk": "Шама екі рет 10%-ға өседі. Жалпы өсу пайызын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-01",
@@ -1535,10 +2019,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "divide by 1.25."
+        "ru": "1,25P=125 ⇒ P=100.",
+        "kk": "1,25P=125 ⇒ P=100.",
+        "en": "1.25P=125 gives P=100."
       },
       "stem_en": "After a 25% increase, a value is 125. Find original.",
-      "answer": "100"
+      "answer": "100",
+      "stem": {
+        "en": "After a 25% increase, a value is 125. Find original.",
+        "ru": "После увеличения на 25% величина равна 125. Найдите исходное значение.",
+        "kk": "25% өсімнен кейін шама 125. Бастапқы мәнін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-02",
@@ -1550,10 +2042,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1.2×.8=.96."
+        "ru": "100·1,2·0,8=96. Второй процент берётся от 120.",
+        "kk": "100·1,2·0,8=96. Екінші пайыз 120-дан алынады.",
+        "en": "100·1.2·0.8=96; the second change uses 120 as its base."
       },
       "stem_en": "Start 100, increase 20%, then decrease 20%. Find final value.",
-      "answer": "96"
+      "answer": "96",
+      "stem": {
+        "en": "Start 100, increase 20%, then decrease 20%. Find final value.",
+        "ru": "Начните со 100, увеличьте на 20%, затем уменьшите на 20%. Найдите итог.",
+        "kk": "100-ден бастаңыз, 20%-ға арттырып, кейін 20%-ға азайтыңыз. Соңғы мәнді табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-03",
@@ -1565,10 +2065,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "120/800."
+        "ru": "(920−800)/800·100=15%.",
+        "kk": "(920−800)/800·100=15%.",
+        "en": "(920−800)/800·100=15%."
       },
       "stem_en": "Population rises 800→920. Find percent increase.",
-      "answer": "15"
+      "answer": "15",
+      "stem": {
+        "en": "Population rises 800→920. Find percent increase.",
+        "ru": "Население выросло с 800 до 920. Найдите процент роста.",
+        "kk": "Халық саны 800-ден 920-ға өсті. Өсу пайызын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-04",
@@ -1580,10 +2088,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "80×1.25×.8."
+        "ru": "80·1,25·0,8=80. Множители взаимно обратны.",
+        "kk": "80·1,25·0,8=80. Көбейткіштер өзара кері.",
+        "en": "80·1.25·0.8=80; the factors are reciprocals."
       },
       "stem_en": "$80 increased 25%, then discounted 20%. Find final price.",
-      "answer": "80"
+      "answer": "80",
+      "stem": {
+        "en": "$80 increased 25%, then discounted 20%. Find final price.",
+        "ru": "Цену $80 увеличили на 25%, затем снизили на 20%. Найдите итоговую цену.",
+        "kk": "$80 бағаны 25%-ға арттырып, кейін 20%-ға төмендетті. Соңғы бағасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-05",
@@ -1595,10 +2111,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "change/base=10/40."
+        "ru": "(50−40)/40·100=25%. Абсолютная разность 10 процентных пунктов.",
+        "kk": "(50−40)/40·100=25%. Абсолют айырма 10 пайыздық тармақ.",
+        "en": "Relative growth is (50−40)/40·100=25%; the difference is 10 percentage points."
       },
       "stem_en": "A rate rises from 40% to 50%. Find the relative percent increase, not percentage-point increase.",
-      "answer": "25"
+      "answer": "25",
+      "stem": {
+        "en": "A rate rises from 40% to 50%. Find the relative percent increase, not percentage-point increase.",
+        "ru": "Показатель вырос с 40% до 50%. Найдите относительный процент роста, не процентные пункты.",
+        "kk": "Көрсеткіш 40%-дан 50%-ға өсті. Пайыздық тармақты емес, салыстырмалы өсу пайызын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-06",
@@ -1610,10 +2134,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiplier .7×1.1=.77."
+        "ru": "0,7·1,1=0,77. Осталось 77%, снижение 23%.",
+        "kk": "0,7·1,1=0,77. 77% қалды, төмендеу 23%.",
+        "en": "0.7·1.1=0.77; the final price is 23% lower."
       },
       "stem_en": "Price is discounted 30%, then 10% tax is added. Compared with original, what percent lower is final price?",
-      "answer": "23"
+      "answer": "23",
+      "stem": {
+        "en": "Price is discounted 30%, then 10% tax is added. Compared with original, what percent lower is final price?",
+        "ru": "После скидки 30% начислили налог 10%. На сколько процентов итог ниже исходной цены?",
+        "kk": "30% жеңілдіктен кейін 10% салық қосылды. Соңғы баға бастапқыдан неше пайызға төмен?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-07",
@@ -1625,10 +2157,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1.05³-1."
+        "ru": "(1,05³−1)·100=15,7625%.",
+        "kk": "(1,05³−1)·100=15,7625%.",
+        "en": "(1.05³−1)·100=15.7625%."
       },
       "stem_en": "A quantity grows 5% for 3 periods. Find total percent increase, to 4 decimal places.",
-      "answer": "15.7625"
+      "answer": "15.7625",
+      "stem": {
+        "en": "A quantity grows 5% for 3 periods. Find total percent increase, to 4 decimal places.",
+        "ru": "Величина растёт на 5% три периода. Найдите общий процент роста с четырьмя десятичными знаками.",
+        "kk": "Шама үш кезеңде 5%-дан өседі. Жалпы өсімді үтірден кейін төрт таңбамен табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-08",
@@ -1640,10 +2180,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "170/.85."
+        "ru": "0,85P=170 ⇒ P=200.",
+        "kk": "0,85P=170 ⇒ P=200.",
+        "en": "0.85P=170 gives P=200."
       },
       "stem_en": "After a 15% decrease, value is 170. Find original.",
-      "answer": "200"
+      "answer": "200",
+      "stem": {
+        "en": "After a 15% decrease, value is 170. Find original.",
+        "ru": "После уменьшения на 15% величина равна 170. Найдите исходное значение.",
+        "kk": "15%-ға азайғаннан кейін шама 170. Бастапқы мәнді табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-09",
@@ -1655,10 +2203,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1.25B=100."
+        "ru": "A=1,25B ⇒ B=100/1,25=80.",
+        "kk": "A=1,25B ⇒ B=100/1,25=80.",
+        "en": "A=1.25B gives B=80."
       },
       "stem_en": "A is 25% greater than B. If A=100, find B.",
-      "answer": "80"
+      "answer": "80",
+      "stem": {
+        "en": "A is 25% greater than B. If A=100, find B.",
+        "ru": "A на 25% больше B. Если A=100, найдите B.",
+        "kk": "A шамасы B-дан 25%-ға үлкен. A=100 болса, B табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-percentages-2-10",
@@ -1670,10 +2226,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "(1+p/100)×.8=1."
+        "ru": "(1+p/100)·0,8=1 ⇒ 1+p/100=1,25 ⇒ p=25.",
+        "kk": "(1+p/100)·0,8=1 ⇒ 1+p/100=1,25 ⇒ p=25.",
+        "en": "(1+p/100)·0.8=1 gives p=25."
       },
       "stem_en": "A price is increased by p%, then discounted 20%, returning exactly to original. Find p.",
-      "answer": "25"
+      "answer": "25",
+      "stem": {
+        "en": "A price is increased by p%, then discounted 20%, returning exactly to original. Find p.",
+        "ru": "Цену увеличили на p%, затем снизили на 20%, вернувшись точно к исходной. Найдите p.",
+        "kk": "Бағаны p%-ға арттырып, кейін 20%-ға азайтқанда бастапқы баға шықты. p табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-01",
