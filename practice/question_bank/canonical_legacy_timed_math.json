@@ -836,7 +836,83 @@
         "ru": "Найдите больший корень x²−8x+15=0.",
         "kk": "x²−8x+15=0 теңдеуінің үлкен түбірін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "For a monic quadratic, two factors can be found using the sum and product of its roots.",
+          "ru": "Для приведённого квадратного уравнения множители можно найти по сумме и произведению корней.",
+          "kk": "Келтірілген квадрат теңдеудің көбейткіштерін түбірлердің қосындысы мен көбейтіндісі арқылы табуға болады."
+        },
+        "hint": {
+          "en": "Find two positive integers whose product is 15.",
+          "ru": "Найди два положительных целых числа, произведение которых равно 15.",
+          "kk": "Көбейтіндісі 15 болатын екі оң бүтін санды тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Find two positive integers whose product is 15.",
+            "ru": "Найди два положительных целых числа, произведение которых равно 15.",
+            "kk": "Көбейтіндісі 15 болатын екі оң бүтін санды тап."
+          },
+          {
+            "en": "Their sum must be 8.",
+            "ru": "Их сумма должна быть равна 8.",
+            "kk": "Олардың қосындысы 8 болуы керек."
+          },
+          {
+            "en": "Set each factor equal to zero and compare the roots.",
+            "ru": "Приравняй каждый множитель к нулю и сравни корни.",
+            "kk": "Әр көбейткішті нөлге теңестіріп, түбірлерді салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²−8x+15=(x−3)(x−5)",
+            "ru": "x²−8x+15=(x−3)(x−5)",
+            "kk": "x²−8x+15=(x−3)(x−5)"
+          },
+          {
+            "en": "x−3=0 or x−5=0",
+            "ru": "x−3=0 or x−5=0",
+            "kk": "x−3=0 or x−5=0"
+          },
+          {
+            "en": "max(3,5)=5",
+            "ru": "max(3,5)=5",
+            "kk": "max(3,5)=5"
+          }
+        ],
+        "check": {
+          "en": "5²−8·5+15=0",
+          "ru": "5²−8·5+15=0",
+          "kk": "5²−8·5+15=0"
+        },
+        "trap": {
+          "en": "The signs in the factors are opposite to the root signs.",
+          "ru": "Знаки в множителях противоположны знакам корней.",
+          "kk": "Көбейткіштердегі таңбалар түбірлердің таңбаларына қарама-қарсы."
+        },
+        "alternative": {
+          "en": "Use the quadratic formula with discriminant 64−60.",
+          "ru": "Примени формулу корней с дискриминантом 64−60.",
+          "kk": "64−60 дискриминанты арқылы түбірлер формуласын қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the larger root of z²−11z+24=0.",
+            "ru": "Найди больший корень z²−11z+24=0.",
+            "kk": "z²−11z+24=0 теңдеуінің үлкен түбірін тап."
+          },
+          "answer": "8",
+          "solution": {
+            "en": "(z−3)(z−8)=0; max(3,8)=8",
+            "ru": "(z−3)(z−8)=0; max(3,8)=8",
+            "kk": "(z−3)(z−8)=0; max(3,8)=8"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-08",
@@ -890,7 +966,105 @@
           "kk": "(2,9)"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Vertex form y=a(x−h)²+k has vertex (h,k).",
+          "ru": "Вершинная форма y=a(x−h)²+k имеет вершину (h,k).",
+          "kk": "y=a(x−h)²+k төбелік түрінің төбесі (h,k)."
+        },
+        "hint": {
+          "en": "Look for the squared expression in the formula.",
+          "ru": "Найди выражение под квадратом.",
+          "kk": "Квадратталған өрнекті тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Look for the squared expression in the formula.",
+            "ru": "Найди выражение под квадратом.",
+            "kk": "Квадратталған өрнекті тап."
+          },
+          {
+            "en": "Find the input that makes x+2 zero.",
+            "ru": "Найди значение x, при котором x+2 равно нулю.",
+            "kk": "x+2 нөл болатын x мәнін тап."
+          },
+          {
+            "en": "Evaluate y at that input.",
+            "ru": "Вычисли y при найденном x.",
+            "kk": "Табылған x кезінде y-ті есепте."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x+2=0",
+            "ru": "x+2=0",
+            "kk": "x+2=0"
+          },
+          {
+            "en": "x=−2",
+            "ru": "x=−2",
+            "kk": "x=−2"
+          },
+          {
+            "en": "y=0²−9=−9",
+            "ru": "y=0²−9=−9",
+            "kk": "y=0²−9=−9"
+          }
+        ],
+        "check": {
+          "en": "y(−3)=−8; y(−2)=−9; y(−1)=−8",
+          "ru": "y(−3)=−8; y(−2)=−9; y(−1)=−8",
+          "kk": "y(−3)=−8; y(−2)=−9; y(−1)=−8"
+        },
+        "trap": {
+          "en": "The horizontal shift is opposite to the sign inside the parentheses.",
+          "ru": "Горизонтальный сдвиг имеет знак, противоположный знаку в скобках.",
+          "kk": "Көлденең ығысу жақша ішіндегі таңбаға қарама-қарсы."
+        },
+        "alternative": {
+          "en": "Expand to x²+4x−5 and use xvertex=−b/(2a).",
+          "ru": "Раскрой до x²+4x−5 и используй xвершины=−b/(2a).",
+          "kk": "x²+4x−5 түріне ашып, xтөбе=−b/(2a) қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Find the x-coordinate of the vertex of y=2(x−7)²+3.",
+            "ru": "Найди абсциссу вершины y=2(x−7)²+3.",
+            "kk": "y=2(x−7)²+3 төбесінің абсциссасын тап."
+          },
+          "answer": "7",
+          "solution": {
+            "en": "x−7=0; x=7",
+            "ru": "x−7=0; x=7",
+            "kk": "x−7=0; x=7"
+          }
+        },
+        "option_rationales": {
+          "(2,-9)": {
+            "en": "y(2)=7≠−9",
+            "ru": "y(2)=7≠−9",
+            "kk": "y(2)=7≠−9"
+          },
+          "(-2,-9)": {
+            "en": "y(−2)=−9",
+            "ru": "y(−2)=−9",
+            "kk": "y(−2)=−9"
+          },
+          "(-2,9)": {
+            "en": "y(−2)=−9≠9",
+            "ru": "y(−2)=−9≠9",
+            "kk": "y(−2)=−9≠9"
+          },
+          "(2,9)": {
+            "en": "y(2)=7≠9",
+            "ru": "y(2)=7≠9",
+            "kk": "y(2)=7≠9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-09",
@@ -915,7 +1089,83 @@
         "ru": "Если 3^x=27, найдите x.",
         "kk": "3^x=27 болса, x табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Equal positive exponential bases other than 1 imply equal exponents.",
+          "ru": "При одинаковых положительных основаниях, отличных от 1, равенство степеней означает равенство показателей.",
+          "kk": "1-ден өзгеше бірдей оң негіздерде дәрежелер тең болса, көрсеткіштер тең."
+        },
+        "hint": {
+          "en": "Write 27 as a product of factors 3.",
+          "ru": "Представь 27 произведением множителей 3.",
+          "kk": "27-ні 3 көбейткіштерінің көбейтіндісі түрінде жаз."
+        },
+        "progressive_hints": [
+          {
+            "en": "Write 27 as a product of factors 3.",
+            "ru": "Представь 27 произведением множителей 3.",
+            "kk": "27-ні 3 көбейткіштерінің көбейтіндісі түрінде жаз."
+          },
+          {
+            "en": "Rewrite the right side as a power of 3.",
+            "ru": "Запиши правую часть как степень числа 3.",
+            "kk": "Оң жақты 3-тің дәрежесі түрінде жаз."
+          },
+          {
+            "en": "Compare the exponents once the bases match.",
+            "ru": "Основания совпали; сравни показатели.",
+            "kk": "Негіздер тең болғанда көрсеткіштерді салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "3·3·3=27",
+            "ru": "3·3·3=27",
+            "kk": "3·3·3=27"
+          },
+          {
+            "en": "3ˣ=3³",
+            "ru": "3ˣ=3³",
+            "kk": "3ˣ=3³"
+          },
+          {
+            "en": "x=3",
+            "ru": "x=3",
+            "kk": "x=3"
+          }
+        ],
+        "check": {
+          "en": "3³=27",
+          "ru": "3³=27",
+          "kk": "3³=27"
+        },
+        "trap": {
+          "en": "Do not divide 27 by 3; exponentiation is repeated multiplication.",
+          "ru": "Не дели 27 на 3: степень означает повторное умножение.",
+          "kk": "27-ні 3-ке бөлме: дәреже қайталанатын көбейту."
+        },
+        "alternative": {
+          "en": "Use x=log₃27 if logarithms are available.",
+          "ru": "Если знаком с логарифмами, используй x=log₃27.",
+          "kk": "Логарифмдерді білсең, x=log₃27 қолдан."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve 5^(z+1)=625.",
+            "ru": "Реши 5^(z+1)=625.",
+            "kk": "5^(z+1)=625 теңдеуін шеш."
+          },
+          "answer": "3",
+          "solution": {
+            "en": "625=5⁴; z+1=4; z=3",
+            "ru": "625=5⁴; z+1=4; z=3",
+            "kk": "625=5⁴; z+1=4; z=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-10",
@@ -969,7 +1219,105 @@
           "kk": "900-12t"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "An exponential decrease by p percent multiplies the current amount by 1−p/100 each period.",
+          "ru": "При экспоненциальном уменьшении на p процентов текущая величина каждый период умножается на 1−p/100.",
+          "kk": "Экспоненциалды p пайыз кему кезінде ағымдағы шама әр кезеңде 1−p/100-ге көбейеді."
+        },
+        "hint": {
+          "en": "Separate the initial amount from the annual percentage.",
+          "ru": "Отдели начальную величину от годового процента.",
+          "kk": "Бастапқы шаманы жылдық пайыздан ажырат."
+        },
+        "progressive_hints": [
+          {
+            "en": "Separate the initial amount from the annual percentage.",
+            "ru": "Отдели начальную величину от годового процента.",
+            "kk": "Бастапқы шаманы жылдық пайыздан ажырат."
+          },
+          {
+            "en": "Convert 12% into a decimal and subtract it from 1.",
+            "ru": "Преобразуй 12% в десятичную дробь и вычти из 1.",
+            "kk": "12%-ды ондық бөлшекке айналдырып, 1-ден азайт."
+          },
+          {
+            "en": "Apply the remaining fraction repeatedly for t years.",
+            "ru": "Умножай на оставшуюся долю каждый год в течение t лет.",
+            "kk": "Қалған үлеске t жыл бойы әр жылы көбейт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Q(0)=900",
+            "ru": "Q(0)=900",
+            "kk": "Q(0)=900"
+          },
+          {
+            "en": "q=1−0.12=0.88",
+            "ru": "q=1−0.12=0.88",
+            "kk": "q=1−0.12=0.88"
+          },
+          {
+            "en": "Q(t)=900(0.88)^t",
+            "ru": "Q(t)=900(0.88)^t",
+            "kk": "Q(t)=900(0.88)^t"
+          }
+        ],
+        "check": {
+          "en": "Q(1)=792; 900−792=108=0.12·900",
+          "ru": "Q(1)=792; 900−792=108=0.12·900",
+          "kk": "Q(1)=792; 900−792=108=0.12·900"
+        },
+        "trap": {
+          "en": "The decrease is relative to the current amount, not a fixed subtraction of 12.",
+          "ru": "Уменьшение относится к текущей величине, а не к постоянному вычитанию 12.",
+          "kk": "Кему ағымдағы шамаға қатысты, тұрақты 12-ні азайту емес."
+        },
+        "alternative": {
+          "en": "Build the sequence 900, 792, 696.96 and identify the constant ratio.",
+          "ru": "Построй последовательность 900, 792, 696,96 и найди постоянное отношение.",
+          "kk": "900, 792, 696,96 тізбегін құрып, тұрақты қатынасты тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "An amount of 800 decreases 25% each year. Find its value after two years.",
+            "ru": "800 уменьшается на 25% ежегодно. Найди величину через два года.",
+            "kk": "800 шамасы жыл сайын 25%-ға кемиді. Екі жылдан кейінгі мәнін тап."
+          },
+          "answer": "450",
+          "solution": {
+            "en": "800·(0.75)²=450",
+            "ru": "800·(0.75)²=450",
+            "kk": "800·(0.75)²=450"
+          }
+        },
+        "option_rationales": {
+          "900(1.12)^t": {
+            "en": "Q(1)=1008>900",
+            "ru": "Q(1)=1008>900",
+            "kk": "Q(1)=1008>900"
+          },
+          "900(0.88)^t": {
+            "en": "Q(1)=792",
+            "ru": "Q(1)=792",
+            "kk": "Q(1)=792"
+          },
+          "900(0.12)^t": {
+            "en": "Q(1)=108",
+            "ru": "Q(1)=108",
+            "kk": "Q(1)=108"
+          },
+          "900-12t": {
+            "en": "Q(1)=888≠792",
+            "ru": "Q(1)=888≠792",
+            "kk": "Q(1)=888≠792"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-11",
@@ -994,7 +1342,83 @@
         "ru": "Решите √(x+1)=5.",
         "kk": "√(x+1)=5 теңдеуін шешіңіз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Squaring both sides of a radical equation is valid for candidates, which must then be checked.",
+          "ru": "Возведение обеих частей уравнения с корнем в квадрат даёт кандидатов, которые необходимо проверить.",
+          "kk": "Түбірлі теңдеудің екі жағын квадраттау тексерілуі тиіс үміткер шешімдерді береді."
+        },
+        "hint": {
+          "en": "The square root is already isolated.",
+          "ru": "Квадратный корень уже изолирован.",
+          "kk": "Квадрат түбір жеке тұр."
+        },
+        "progressive_hints": [
+          {
+            "en": "The square root is already isolated.",
+            "ru": "Квадратный корень уже изолирован.",
+            "kk": "Квадрат түбір жеке тұр."
+          },
+          {
+            "en": "Square both sides of the equality.",
+            "ru": "Возведи обе части равенства в квадрат.",
+            "kk": "Теңдіктің екі жағын квадратта."
+          },
+          {
+            "en": "Subtract 1 and verify the radicand is nonnegative.",
+            "ru": "Вычти 1 и проверь неотрицательность подкоренного выражения.",
+            "kk": "1-ді азайтып, түбір астындағы өрнектің теріс емес екенін тексер."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x+1=5²",
+            "ru": "x+1=5²",
+            "kk": "x+1=5²"
+          },
+          {
+            "en": "x=25−1",
+            "ru": "x=25−1",
+            "kk": "x=25−1"
+          },
+          {
+            "en": "x=24",
+            "ru": "x=24",
+            "kk": "x=24"
+          }
+        ],
+        "check": {
+          "en": "√(24+1)=√25=5",
+          "ru": "√(24+1)=√25=5",
+          "kk": "√(24+1)=√25=5"
+        },
+        "trap": {
+          "en": "Do not square just the variable or forget the final check.",
+          "ru": "Не возводи в квадрат только переменную и не забывай проверку.",
+          "kk": "Тек айнымалыны квадраттама және тексеруді ұмытпа."
+        },
+        "alternative": {
+          "en": "Reverse the square-root operation: find the number whose square root is 5.",
+          "ru": "Выполни обратное действие: найди число, квадратный корень которого равен 5.",
+          "kk": "Кері амалды орында: квадрат түбірі 5 болатын санды тап."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Solve √(z−3)=7.",
+            "ru": "Реши √(z−3)=7.",
+            "kk": "√(z−3)=7 теңдеуін шеш."
+          },
+          "answer": "52",
+          "solution": {
+            "en": "z−3=49; z=52; √49=7",
+            "ru": "z−3=49; z=52; √49=7",
+            "kk": "z−3=49; z=52; √49=7"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-12",
@@ -1048,7 +1472,105 @@
           "kk": "−1 және 1"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A rational expression is undefined where its denominator equals zero.",
+          "ru": "Рациональное выражение не определено в точках, где знаменатель равен нулю.",
+          "kk": "Рационал өрнек бөлімі нөлге тең нүктелерде анықталмаған."
+        },
+        "hint": {
+          "en": "Which part cannot be zero: numerator or denominator?",
+          "ru": "Какая часть не может быть нулём: числитель или знаменатель?",
+          "kk": "Қай бөлік нөл бола алмайды: алым ба, бөлім бе?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which part cannot be zero: numerator or denominator?",
+            "ru": "Какая часть не может быть нулём: числитель или знаменатель?",
+            "kk": "Қай бөлік нөл бола алмайды: алым ба, бөлім бе?"
+          },
+          {
+            "en": "Factor x²−16 as a difference of squares.",
+            "ru": "Разложи x²−16 как разность квадратов.",
+            "kk": "x²−16 өрнегін квадраттар айырмасы ретінде жікте."
+          },
+          {
+            "en": "Set each denominator factor equal to zero.",
+            "ru": "Приравняй каждый множитель знаменателя к нулю.",
+            "kk": "Бөлімнің әр көбейткішін нөлге теңестір."
+          }
+        ],
+        "steps": [
+          {
+            "en": "x²−16=(x−4)(x+4)",
+            "ru": "x²−16=(x−4)(x+4)",
+            "kk": "x²−16=(x−4)(x+4)"
+          },
+          {
+            "en": "x−4=0 or x+4=0",
+            "ru": "x−4=0 or x+4=0",
+            "kk": "x−4=0 or x+4=0"
+          },
+          {
+            "en": "x∉{−4,4}",
+            "ru": "x∉{−4,4}",
+            "kk": "x∉{−4,4}"
+          }
+        ],
+        "check": {
+          "en": "(−4)²−16=0; 4²−16=0; (−1)²−16=−15",
+          "ru": "(−4)²−16=0; 4²−16=0; (−1)²−16=−15",
+          "kk": "(−4)²−16=0; 4²−16=0; (−1)²−16=−15"
+        },
+        "trap": {
+          "en": "A zero numerator is allowed when the denominator is nonzero.",
+          "ru": "Нулевой числитель допустим, если знаменатель ненулевой.",
+          "kk": "Бөлім нөл болмаса, алымның нөл болуы рұқсат."
+        },
+        "alternative": {
+          "en": "Solve x²=16 directly and keep both roots.",
+          "ru": "Реши x²=16 напрямую, сохрани оба корня.",
+          "kk": "x²=16 теңдеуін тікелей шешіп, екі түбірді де сақта."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "For (z−2)/(z²−49), enter the positive excluded value.",
+            "ru": "Для (z−2)/(z²−49) введи положительное исключённое значение.",
+            "kk": "(z−2)/(z²−49) үшін анықталу облысына кірмейтін оң мәнді енгіз."
+          },
+          "answer": "7",
+          "solution": {
+            "en": "z²=49; z=±7; positive=7",
+            "ru": "z²=49; z=±7; positive=7",
+            "kk": "z²=49; z=±7; positive=7"
+          }
+        },
+        "option_rationales": {
+          "-1 only": {
+            "en": "(−1)²−16=−15≠0",
+            "ru": "(−1)²−16=−15≠0",
+            "kk": "(−1)²−16=−15≠0"
+          },
+          "4 only": {
+            "en": "4²−16=0; (−4)²−16=0",
+            "ru": "4²−16=0; (−4)²−16=0",
+            "kk": "4²−16=0; (−4)²−16=0"
+          },
+          "-4 and 4": {
+            "en": "Both denominator roots are excluded.",
+            "ru": "Оба корня знаменателя исключаются.",
+            "kk": "Бөлімнің екі түбірі де алынып тасталады."
+          },
+          "-1 and 1": {
+            "en": "(±1)²−16=−15≠0",
+            "ru": "(±1)²−16=−15≠0",
+            "kk": "(±1)²−16=−15≠0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-13",
@@ -1073,7 +1595,83 @@
         "ru": "Куртка стоила $150. Скидка 20%. Найдите цену в долларах.",
         "kk": "Күрте $150 тұрды. Жеңілдік 20%. Бағасын доллармен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Sale price equals original price times the remaining fraction after a discount.",
+          "ru": "Цена после скидки равна исходной цене, умноженной на оставшуюся долю.",
+          "kk": "Жеңілдіктен кейінгі баға бастапқы бағаның қалған үлесіне тең."
+        },
+        "hint": {
+          "en": "Identify the original price and discount rate.",
+          "ru": "Определи исходную цену и размер скидки.",
+          "kk": "Бастапқы баға мен жеңілдік мөлшерін анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the original price and discount rate.",
+            "ru": "Определи исходную цену и размер скидки.",
+            "kk": "Бастапқы баға мен жеңілдік мөлшерін анықта."
+          },
+          {
+            "en": "Calculate 20% of 150.",
+            "ru": "Вычисли 20% от 150.",
+            "kk": "150-дің 20%-ын есепте."
+          },
+          {
+            "en": "Subtract the discount amount from the original price.",
+            "ru": "Вычти сумму скидки из исходной цены.",
+            "kk": "Жеңілдік сомасын бастапқы бағадан азайт."
+          }
+        ],
+        "steps": [
+          {
+            "en": "discount=150·0.20=30",
+            "ru": "discount=150·0.20=30",
+            "kk": "discount=150·0.20=30"
+          },
+          {
+            "en": "sale=150−30",
+            "ru": "sale=150−30",
+            "kk": "sale=150−30"
+          },
+          {
+            "en": "sale=120",
+            "ru": "sale=120",
+            "kk": "sale=120"
+          }
+        ],
+        "check": {
+          "en": "120/150=0.8",
+          "ru": "120/150=0.8",
+          "kk": "120/150=0.8"
+        },
+        "trap": {
+          "en": "The discount amount is not the sale price.",
+          "ru": "Сумма скидки — не итоговая цена.",
+          "kk": "Жеңілдік сомасы соңғы баға емес."
+        },
+        "alternative": {
+          "en": "Multiply directly by the remaining 80%.",
+          "ru": "Умножь непосредственно на оставшиеся 80%.",
+          "kk": "Қалған 80%-ға тікелей көбейт."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A bag costs 240 before a 35% discount. Find the sale price.",
+            "ru": "Сумка стоит 240 до скидки 35%. Найди итоговую цену.",
+            "kk": "Сөмкенің бағасы 240, жеңілдік 35%. Соңғы бағаны тап."
+          },
+          "answer": "156",
+          "solution": {
+            "en": "240·0.65=156",
+            "ru": "240·0.65=156",
+            "kk": "240·0.65=156"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-14",
@@ -1127,7 +1725,105 @@
           "kk": "Мода"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "The mean uses every value's magnitude, unlike the median, count or mode.",
+          "ru": "Среднее учитывает величину каждого значения, в отличие от медианы, количества и моды.",
+          "kk": "Орташа мән медиана, санақ және модадан айырмашылығы әр мәннің шамасын ескереді."
+        },
+        "hint": {
+          "en": "Identify the unusually large value.",
+          "ru": "Определи необычно большое значение.",
+          "kk": "Әдеттен тыс үлкен мәнді анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the unusually large value.",
+            "ru": "Определи необычно большое значение.",
+            "kk": "Әдеттен тыс үлкен мәнді анықта."
+          },
+          {
+            "en": "Imagine replacing 20 with an even larger number, keeping it in the last position.",
+            "ru": "Представь замену 20 ещё большим числом, сохраняя его последнюю позицию.",
+            "kk": "20-ны одан да үлкен санмен ауыстырып, соңғы орнын сақта."
+          },
+          {
+            "en": "Which statistic changes proportionally to the changed magnitude?",
+            "ru": "Какая статистика изменяется пропорционально изменению величины?",
+            "kk": "Қай статистика шама өзгерген сайын пропорционалды өзгереді?"
+          }
+        ],
+        "steps": [
+          {
+            "en": "mean=(4+6+7+8+20)/5=9",
+            "ru": "mean=(4+6+7+8+20)/5=9",
+            "kk": "mean=(4+6+7+8+20)/5=9"
+          },
+          {
+            "en": "median=7; count=5",
+            "ru": "median=7; count=5",
+            "kk": "median=7; count=5"
+          },
+          {
+            "en": "replace 20→30: mean=11; median=7; count=5",
+            "ru": "replace 20→30: mean=11; median=7; count=5",
+            "kk": "replace 20→30: mean=11; median=7; count=5"
+          }
+        ],
+        "check": {
+          "en": "No repeated value gives a mode in either version.",
+          "ru": "В обоих вариантах нет повторяющегося значения, поэтому моды нет.",
+          "kk": "Екі нұсқада да қайталанатын мән жоқ, сондықтан мода жоқ."
+        },
+        "trap": {
+          "en": "A large observation does not necessarily move the median if its rank stays last.",
+          "ru": "Большое наблюдение не обязательно сдвигает медиану, если остаётся последним.",
+          "kk": "Үлкен бақылау соңғы орында қалса, медиананы міндетті түрде өзгертпейді."
+        },
+        "alternative": {
+          "en": "Compare sensitivity algebraically: changing one observation by d changes the mean by d/5.",
+          "ru": "Сравни чувствительность алгебраически: изменение одного значения на d меняет среднее на d/5.",
+          "kk": "Сезімталдықты алгебралық салыстыр: бір мәнді d-ға өзгерту орташа мәнді d/5-ке өзгертеді."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "In 2,4,5,7,12 replace 12 with 32. By how much does the mean increase?",
+            "ru": "В 2,4,5,7,12 замени 12 на 32. На сколько вырастет среднее?",
+            "kk": "2,4,5,7,12 қатарында 12-ні 32-ге ауыстыр. Орташа мән қаншаға өседі?"
+          },
+          "answer": "4",
+          "solution": {
+            "en": "(32−12)/5=4",
+            "ru": "(32−12)/5=4",
+            "kk": "(32−12)/5=4"
+          }
+        },
+        "option_rationales": {
+          "Median": {
+            "en": "median=7→7",
+            "ru": "median=7→7",
+            "kk": "median=7→7"
+          },
+          "Mean": {
+            "en": "mean=9→11",
+            "ru": "mean=9→11",
+            "kk": "mean=9→11"
+          },
+          "Number of observations": {
+            "en": "count=5→5",
+            "ru": "count=5→5",
+            "kk": "count=5→5"
+          },
+          "Mode": {
+            "en": "No mode in either set: all values are distinct.",
+            "ru": "Моды нет в обоих наборах: все значения различны.",
+            "kk": "Екі жиында да мода жоқ: барлық мәндер әртүрлі."
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-15",
@@ -1181,7 +1877,105 @@
           "kk": "54%–60%"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A symmetric margin of error gives estimate minus and plus the stated number of percentage points.",
+          "ru": "Симметричная погрешность задаёт оценку минус и плюс указанное число процентных пунктов.",
+          "kk": "Симметриялы қателік бағалаудан көрсетілген пайыздық тармақ санын азайту және қосу арқылы аралық береді."
+        },
+        "hint": {
+          "en": "Identify the central estimate.",
+          "ru": "Определи центральную оценку.",
+          "kk": "Орталық бағалауды анықта."
+        },
+        "progressive_hints": [
+          {
+            "en": "Identify the central estimate.",
+            "ru": "Определи центральную оценку.",
+            "kk": "Орталық бағалауды анықта."
+          },
+          {
+            "en": "Subtract three percentage points for the lower endpoint.",
+            "ru": "Вычти три процентных пункта для нижней границы.",
+            "kk": "Төменгі шек үшін үш пайыздық тармақты азайт."
+          },
+          {
+            "en": "Add three percentage points for the upper endpoint.",
+            "ru": "Прибавь три процентных пункта для верхней границы.",
+            "kk": "Жоғарғы шек үшін үш пайыздық тармақты қос."
+          }
+        ],
+        "steps": [
+          {
+            "en": "lower=54−3=51",
+            "ru": "lower=54−3=51",
+            "kk": "lower=54−3=51"
+          },
+          {
+            "en": "upper=54+3=57",
+            "ru": "upper=54+3=57",
+            "kk": "upper=54+3=57"
+          },
+          {
+            "en": "[51%,57%]",
+            "ru": "[51%,57%]",
+            "kk": "[51%,57%]"
+          }
+        ],
+        "check": {
+          "en": "(51+57)/2=54; (57−51)/2=3",
+          "ru": "(51+57)/2=54; (57−51)/2=3",
+          "kk": "(51+57)/2=54; (57−51)/2=3"
+        },
+        "trap": {
+          "en": "Do not multiply 54 by 3%; the margin is in percentage points.",
+          "ru": "Не умножай 54 на 3%: погрешность дана в процентных пунктах.",
+          "kk": "54-ті 3%-ға көбейтпе: қателік пайыздық тармақпен берілген."
+        },
+        "alternative": {
+          "en": "Use center ± half-width and compare each proposed interval.",
+          "ru": "Используй центр ± полуширина и сравни каждый вариант.",
+          "kk": "Орталық ± жарты енді қолданып, әр нұсқаны салыстыр."
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A survey estimate is 68% with margin ±4 percentage points. Enter the upper endpoint as a number.",
+            "ru": "Оценка опроса 68%, погрешность ±4 процентных пункта. Введи верхнюю границу числом.",
+            "kk": "Сауалнама бағасы 68%, қателік ±4 пайыздық тармақ. Жоғарғы шекті санмен енгіз."
+          },
+          "answer": "72",
+          "solution": {
+            "en": "68+4=72",
+            "ru": "68+4=72",
+            "kk": "68+4=72"
+          }
+        },
+        "option_rationales": {
+          "48%–51%": {
+            "en": "center=49.5; half-width=1.5",
+            "ru": "center=49.5; half-width=1.5",
+            "kk": "center=49.5; half-width=1.5"
+          },
+          "51%–57%": {
+            "en": "center=54; half-width=3",
+            "ru": "center=54; half-width=3",
+            "kk": "center=54; half-width=3"
+          },
+          "53%–55%": {
+            "en": "center=54; half-width=1",
+            "ru": "center=54; half-width=1",
+            "kk": "center=54; half-width=1"
+          },
+          "54%–60%": {
+            "en": "center=57; half-width=3",
+            "ru": "center=57; half-width=3",
+            "kk": "center=57; half-width=3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-TIMED-1-16",

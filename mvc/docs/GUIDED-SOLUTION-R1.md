@@ -75,3 +75,6 @@ Three existing items PV2-MIX-ADV-01–03 receive task-specific trilingual EXTRA,
 
 ## Knowledge Academy R7.2B.1 — Timed Mathematics pilot and Mixed fallback recovery
 Mixed Math 80/80 reached by concurrent R7.2A.5 commit. Six original timed items PV2-TIMED-1-01–06 receive localized EXTRA and H1–H3; original fields preserved. Timed Math 6/44. Updated exact EXTRA and transfer assertions; moved stale fallback tests from covered Mixed item to uncovered Timed item 07. Author checks only; exact SHA CI and independent review pending.
+
+## Knowledge Academy R7.2B.2 — Timed Mathematics expansion
+Nine additional task-specific localized EXTRA and H1–H3 for PV2-TIMED-1-07–15. Timed 15/44; mathematics EXTRA 772/849; global EXTRA 1092/1169 and individual hints 590/1169 based on previous inventory. Original question fields and keys preserved. JVM main/transfer assertions and browser fallback updated. Author checks only; exact SHA CI and independent review pending.
