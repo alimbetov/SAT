@@ -869,14 +869,17 @@ class ExtraLessonTest {
     @Test void englishMemoryAnchorsR71M(){
         var bank=new QuestionBank(new ObjectMapper());
         for(String lang:new String[]{"ru","kk","en"}){
-            for(int n:new int[]{1,7,11,23,35,73,74,75,76}){
-                var e=bank.extra("ef",n,lang).orElseThrow();
-                assertFalse(e.mnemonic().isBlank(),"ef/"+n);
-                assertFalse(e.recallPrompt().isBlank(),"ef/"+n);
-                assertNotEquals(e.mnemonic(),e.recallPrompt());
-                for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("ef",n,lang,h).orElseThrow().isBlank());
+            for(String bankId:new String[]{"ef","rw"}){
+                int count=bankId.equals("ef")?132:120;
+                for(int n=1;n<=count;n++){
+                    var e=bank.extra(bankId,n,lang).orElseThrow();
+                    String context=bankId+"/"+n+"/"+lang;
+                    assertFalse(e.mnemonic().isBlank(),context);
+                    assertFalse(e.recallPrompt().isBlank(),context);
+                    assertNotEquals(e.mnemonic(),e.recallPrompt(),context);
+                    for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint(bankId,n,lang,h).orElseThrow().isBlank(),context+"/"+h);
+                }
             }
-            assertTrue(bank.extra("ef",2,lang).orElseThrow().mnemonic().isBlank());
         }
     }
     @Test void englishExpansionMemoryR71D(){
