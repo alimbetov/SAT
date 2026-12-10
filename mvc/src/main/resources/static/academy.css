@@ -50,3 +50,13 @@
 .ka-diagram-cell span{display:block;overflow-wrap:anywhere}
 @media(max-width:520px){.ka-diagram-cell{flex-basis:100%}.ka-step-controls button{flex:1 1 120px}.ka-step-controls [role=status]{flex-basis:100%}}
 /* END DESIGN R2.1 CSS */
+
+/* DESIGN-R5.1A/R6.1: local recall draft and age-mode presentation */
+.ka-recall-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.ka-recall-actions button{min-height:44px;white-space:normal;max-width:100%;font-size:.87rem}
+.ka-recall-card [role=status],.ka-recall-card small{color:var(--ka-muted);font-size:.82rem}
+[data-learning-mode=junior] .ka-diagram-cell{flex-basis:100%;padding:14px;font-size:1.05rem;line-height:1.6}
+[data-learning-mode=junior] .ka-memory-card,[data-learning-mode=junior] .ka-recall-card{font-size:1.05rem;line-height:1.7}
+[data-learning-mode=senior] .ka-diagram-cell{flex-basis:145px}
+@media(max-width:520px){.ka-recall-actions button{flex:1 1 100%}[data-learning-mode] .ka-diagram-cell{flex-basis:100%}}
+/* END DESIGN R5.1A CSS */

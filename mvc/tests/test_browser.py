@@ -62,6 +62,22 @@ class BrowserAcceptance(unittest.TestCase):
         form.locator('button[type=submit]').click()
         expect(self.page.locator("#extraLesson")).to_be_visible()
 
+    def test_design_recall_draft_persistence_and_locale_isolation(self):
+        self.answer("/learn/ef/96?lang=en", "few")
+        url = self.page.url
+        self.page.locator("#activeRecall summary").click()
+        self.page.locator("#recallDraft").fill("Countable nouns take a few.")
+        self.page.get_by_role("button", name="Save on this device").click()
+        expect(self.page.locator("#activeRecall [role=status]")).to_have_text("Draft saved on this device.")
+        self.page.reload()
+        self.page.locator("#activeRecall summary").click()
+        expect(self.page.locator("#recallDraft")).to_have_value("Countable nouns take a few.")
+        self.page.get_by_role("button", name="Delete draft").click()
+        self.page.reload()
+        self.page.locator("#activeRecall summary").click()
+        expect(self.page.locator("#recallDraft")).to_have_value("")
+        self.assertEqual(url, self.page.url)
+
     def test_design_visual_memory_and_recall_mobile(self):
         self.page.set_viewport_size({"width": 320, "height": 760})
         self.answer("/learn/ef/96?lang=en", "few")

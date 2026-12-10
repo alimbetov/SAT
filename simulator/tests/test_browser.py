@@ -427,6 +427,27 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#recallDraft")).to_be_visible()
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"), 391)
 
+    def test_design_recall_draft_save_reload_and_profile_isolation(self):
+        self.select_hero("Iron Man")
+        self.change_bank("ef", "R13-EF-001")
+        self.page.evaluate("state().positions.ef=72;save();render()")
+        self.page.locator("#lang").select_option("en")
+        self.page.locator('#options button[data-answer-value="sheep"]').click()
+        self.page.locator("#check").click()
+        self.page.locator("#activeRecall summary").click()
+        self.page.locator("#recallDraft").fill("One sheep, many sheep.")
+        self.page.get_by_role("button", name="Save on this device").click()
+        expect(self.page.locator("#activeRecall [role=status]")).to_have_text("Draft saved on this device.")
+        self.page.reload()
+        self.select_hero("Iron Man")
+        self.page.locator("#activeRecall summary").click()
+        expect(self.page.locator("#recallDraft")).to_have_value("One sheep, many sheep.")
+        self.page.get_by_role("button", name="Delete draft").click()
+        expect(self.page.locator("#recallDraft")).to_have_value("")
+        self.page.locator("#lang").select_option("kk")
+        self.page.locator("#activeRecall summary").click()
+        expect(self.page.locator("#recallDraft")).to_have_value("")
+
     def test_design_progressive_steps_and_memory_cleanup(self):
         self.page.set_viewport_size({"width": 320, "height": 760})
         self.select_hero("Iron Man")
