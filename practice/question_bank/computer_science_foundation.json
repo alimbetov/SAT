@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending. R4.3B: four new trilingual EXTRA lessons, dictionary trace; independent review pending. R4.3C: two new EXTRA lessons with trace data, grade balance maintained. R4.4A: two new trilingual EXTRA lessons, spreadsheet COUNT and prefix sums. R4.4B: two new trilingual EXTRA candidates, average with blanks and stack trace.",
   "questions": [
     {
       "id": "CS-001",
@@ -3723,6 +3723,218 @@
               "4",
               "2",
               "[0,3,4,8,10]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-057",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_average",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В A1:A4 находятся 8, пустая ячейка, 0 и 10. Что вернёт =AVERAGE(A1:A4)?",
+        "kk": "A1:A4 ұяшықтарында 8, бос ұяшық, 0 және 10 бар. =AVERAGE(A1:A4) не қайтарады?",
+        "en": "A1:A4 contain 8, a blank cell, 0, and 10. What does =AVERAGE(A1:A4) return?"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "AVERAGE делит сумму чисел на число числовых ячеек. В диапазоне пустые ячейки игнорируются, а нули учитываются.",
+        "kk": "AVERAGE сандар қосындысын сандық ұяшықтар санына бөледі. Ауқымда бос ұяшықтар ескерілмейді, нөлдер есептеледі.",
+        "en": "AVERAGE divides the sum by the number of numeric cells. In a referenced range, blanks are ignored but zeros count."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "AVERAGE делит сумму чисел на число числовых ячеек. В диапазоне пустые ячейки игнорируются, а нули учитываются.",
+          "kk": "AVERAGE сандар қосындысын сандық ұяшықтар санына бөледі. Ауқымда бос ұяшықтар ескерілмейді, нөлдер есептеледі.",
+          "en": "AVERAGE divides the sum by the number of numeric cells. In a referenced range, blanks are ignored but zeros count."
+        },
+        "hint": {
+          "ru": "Сколько в диапазоне именно чисел?",
+          "kk": "Ауқымда нақты неше сан бар?",
+          "en": "How many cells contain numbers?"
+        },
+        "steps": [
+          {
+            "ru": "SUM(A1:A4)=8+0+10=18",
+            "kk": "SUM(A1:A4)=8+0+10=18",
+            "en": "SUM(A1:A4)=8+0+10=18"
+          },
+          {
+            "ru": "COUNT(A1:A4)=3",
+            "kk": "COUNT(A1:A4)=3",
+            "en": "COUNT(A1:A4)=3"
+          },
+          {
+            "ru": "AVERAGE(A1:A4)=18/3=6",
+            "kk": "AVERAGE(A1:A4)=18/3=6",
+            "en": "AVERAGE(A1:A4)=18/3=6"
+          }
+        ],
+        "check": {
+          "ru": "SUM/COUNT даёт тот же ответ 6.",
+          "kk": "SUM/COUNT сол 6 жауабын береді.",
+          "en": "SUM/COUNT gives the same answer, 6."
+        },
+        "trap": {
+          "ru": "Не дели на 4: пустая ячейка не входит в знаменатель. Не исключай 0: это число.",
+          "kk": "4-ке бөлме: бос ұяшық бөлімге кірмейді. 0-ді алып тастама: ол сан.",
+          "en": "Do not divide by 4: the blank is excluded. Do not omit 0: it is numeric."
+        },
+        "alternative": {
+          "ru": "Если заменить пустую ячейку нулём, среднее изменится на 18/4=4,5. Это показывает разницу между нулём и отсутствием данных.",
+          "kk": "Бос ұяшықты нөлмен ауыстырсаң, орташа 18/4=4,5 болады. Бұл нөл мен деректің жоқтығы арасындағы айырманы көрсетеді.",
+          "en": "Replacing the blank with zero changes the average to 18/4=4.5, demonstrating that zero is not missing data."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "В диапазоне 12,0,пустая ячейка,6. Найди AVERAGE.",
+            "kk": "Ауқымда 12,0,бос ұяшық,6 бар. AVERAGE мәнін тап.",
+            "en": "A range contains 12,0,blank,6. Find AVERAGE."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "(12+0+6)/3=6",
+            "kk": "(12+0+6)/3=6",
+            "en": "(12+0+6)/3=6"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-058",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "stack_lifo",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\ns = []\ns.append(4)\ns.append(7)\ns.pop()\ns.append(2)\nprint(s.pop())",
+        "kk": "Python не шығарады?\ns = []\ns.append(4)\ns.append(7)\ns.pop()\ns.append(2)\nprint(s.pop())",
+        "en": "What does Python print?\ns = []\ns.append(4)\ns.append(7)\ns.pop()\ns.append(2)\nprint(s.pop())"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Стек работает по принципу LIFO: последним добавлен — первым извлечён. Для списка Python append добавляет в конец, pop() удаляет и возвращает последний элемент.",
+        "kk": "Стек LIFO қағидасымен жұмыс істейді: соңғы кірген бірінші шығады. Python тізімінде append соңына қосады, pop() соңғы элементті алып, қайтарады.",
+        "en": "A stack follows LIFO: last in, first out. Python list append adds at the end; pop() removes and returns the last item."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Стек работает по принципу LIFO: последним добавлен — первым извлечён. Для списка Python append добавляет в конец, pop() удаляет и возвращает последний элемент.",
+          "kk": "Стек LIFO қағидасымен жұмыс істейді: соңғы кірген бірінші шығады. Python тізімінде append соңына қосады, pop() соңғы элементті алып, қайтарады.",
+          "en": "A stack follows LIFO: last in, first out. Python list append adds at the end; pop() removes and returns the last item."
+        },
+        "hint": {
+          "ru": "Записывай состояние списка после каждой операции, вершина справа.",
+          "kk": "Әр амалдан кейін тізім күйін жаз, төбесі оң жақта.",
+          "en": "Record the list after each operation; the top is on the right."
+        },
+        "steps": [
+          {
+            "ru": "[] → [4] → [4,7]",
+            "kk": "[] → [4] → [4,7]",
+            "en": "[] → [4] → [4,7]"
+          },
+          {
+            "ru": "Первый pop() возвращает 7 и оставляет [4].",
+            "kk": "Бірінші pop() 7 қайтарады, [4] қалады.",
+            "en": "The first pop() returns 7 and leaves [4]."
+          },
+          {
+            "ru": "append(2) даёт [4,2]; последний pop() возвращает 2.",
+            "kk": "append(2) [4,2] береді; соңғы pop() 2 қайтарады.",
+            "en": "append(2) gives [4,2]; the last pop() returns 2."
+          }
+        ],
+        "check": {
+          "ru": "После вывода 2 в стеке остаётся [4].",
+          "kk": "2 шыққаннан кейін стекте [4] қалады.",
+          "en": "After printing 2, [4] remains in the stack."
+        },
+        "trap": {
+          "ru": "Не удаляй первый элемент: это было бы FIFO, а pop() без индекса работает с концом списка.",
+          "kk": "Бірінші элементті жойма: ол FIFO болар еді, ал индекссіз pop() тізімнің соңымен жұмыс істейді.",
+          "en": "Do not remove the first item: that would be FIFO, whereas pop() without an index uses the end."
+        },
+        "alternative": {
+          "ru": "Представь стопку тарелок: снимается верхняя, добавленная последней.",
+          "kk": "Тәрелкелер үйіндісін елестет: соңғы қосылған үстіңгі тәрелке алынады.",
+          "en": "Imagine a stack of plates: the top plate, added last, is removed first."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Стек [5,9,3]. Выполнили pop(), append(8), pop(), затем print(pop()). Что выйдет?",
+            "kk": "Стек [5,9,3]. pop(), append(8), pop(), кейін print(pop()) орындалды. Не шығады?",
+            "en": "Stack [5,9,3]. Execute pop(), append(8), pop(), then print(pop()). What is printed?"
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "[5,9,3]→[5,9]→[5,9,8]→[5,9]→[5]; 9",
+            "kk": "[5,9,3]→[5,9]→[5,9,8]→[5,9]→[5]; 9",
+            "en": "[5,9,3]→[5,9]→[5,9,8]→[5,9]→[5]; 9"
+          }
+        },
+        "trace": {
+          "title": {
+            "ru": "Состояние стека",
+            "kk": "Стек күйі",
+            "en": "Stack state"
+          },
+          "columns": [
+            {
+              "ru": "Операция",
+              "kk": "Амал",
+              "en": "Operation"
+            },
+            {
+              "ru": "Стек",
+              "kk": "Стек",
+              "en": "Stack"
+            },
+            {
+              "ru": "Возвращено",
+              "kk": "Қайтарылды",
+              "en": "Returned"
+            }
+          ],
+          "rows": [
+            [
+              "s=[]",
+              "[]",
+              "—"
+            ],
+            [
+              "append(4)",
+              "[4]",
+              "—"
+            ],
+            [
+              "append(7)",
+              "[4,7]",
+              "—"
+            ],
+            [
+              "pop()",
+              "[4]",
+              "7"
+            ],
+            [
+              "append(2)",
+              "[4,2]",
+              "—"
+            ],
+            [
+              "print(pop())",
+              "[4]",
+              "2"
             ]
           ]
         }
