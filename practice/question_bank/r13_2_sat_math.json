@@ -1,7 +1,7 @@
 {
   "schema_version": "gaz-supplement/1",
   "status": "candidate",
-  "notes": "Original practice. Render stem together with given. Symbolic shared givens and worked steps; full localized explanations, distractors, transfer items, independent verification and deduplication pending. Difficulty labels provisional.",
+  "notes": "Original candidate practice. Render stem together with given. Shared symbolic derivations plus trilingual explanations. Independent review, transfer items, distractors, cross-bank deduplication and canonical admission remain pending.",
   "questions": [
     {
       "id": "R13-SM-001",
@@ -16,7 +16,12 @@
       },
       "given": "5(2x−3)=3(x+9)",
       "answer": "6",
-      "worked_steps": "10x−15=3x+27; 7x=42"
+      "worked_steps": "10x−15=3x+27; 7x=42",
+      "explanation": {
+        "ru": "Раскройте скобки, перенесите члены с x влево, числа вправо.",
+        "kk": "Жақшаларды ашып, x бар мүшелерді солға, сандарды оңға жинаңыз.",
+        "en": "Distribute and collect variable terms on one side."
+      }
     },
     {
       "id": "R13-SM-002",
@@ -31,7 +36,12 @@
       },
       "given": "(x−2)/3+(x+1)/2=9",
       "answer": "11",
-      "worked_steps": "2(x−2)+3(x+1)=54; 5x=55"
+      "worked_steps": "2(x−2)+3(x+1)=54; 5x=55",
+      "explanation": {
+        "ru": "Умножьте обе части на 6, включая каждую дробь; затем решите линейное уравнение.",
+        "kk": "Екі жақтағы әрбір мүшені 6-ға көбейтіп, сызықтық теңдеуді шешіңіз.",
+        "en": "Multiply every term by 6 and solve the resulting linear equation."
+      }
     },
     {
       "id": "R13-SM-003",
@@ -46,7 +56,12 @@
       },
       "given": "7−3(2x−1)=4x",
       "answer": "1",
-      "worked_steps": "10−6x=4x; 10=10x"
+      "worked_steps": "10−6x=4x; 10=10x",
+      "explanation": {
+        "ru": "Раскройте скобки с учётом отрицательного множителя −3.",
+        "kk": "−3 теріс көбейткішін ескеріп, жақшаны ашыңыз.",
+        "en": "Distribute the negative factor −3 to both terms."
+      }
     },
     {
       "id": "R13-SM-004",
@@ -61,7 +76,12 @@
       },
       "given": "0.4x+1.2=0.7x−3",
       "answer": "14",
-      "worked_steps": "4.2=0.3x"
+      "worked_steps": "4.2=0.3x",
+      "explanation": {
+        "ru": "Перенесите десятичные коэффициенты в одну часть и разделите на 0,3.",
+        "kk": "Ондық коэффициенттерді бір жаққа жинап, 0,3-ке бөліңіз.",
+        "en": "Collect decimal coefficients and divide by 0.3."
+      }
     },
     {
       "id": "R13-SM-005",
@@ -76,7 +96,12 @@
       },
       "given": "(3x+5)/4=(x−1)/2",
       "answer": "-7",
-      "worked_steps": "3x+5=2x−2"
+      "worked_steps": "3x+5=2x−2",
+      "explanation": {
+        "ru": "Умножьте обе части на 4; не забудьте множитель 2 справа.",
+        "kk": "Екі жақты 4-ке көбейтіңіз; оң жақтағы 2 көбейткішін ұмытпаңыз.",
+        "en": "Multiply both sides by 4, including the factor 2 on the right."
+      }
     },
     {
       "id": "R13-SM-006",
@@ -91,7 +116,12 @@
       },
       "given": "(−2,7), (4,−5)",
       "answer": "-2",
-      "worked_steps": "(−5−7)/(4+2)=−2"
+      "worked_steps": "(−5−7)/(4+2)=−2",
+      "explanation": {
+        "ru": "Наклон равен изменению y, делённому на изменение x; сохраняйте порядок точек.",
+        "kk": "Көлбеулік коэффициенті y өзгерісінің x өзгерісіне қатынасына тең; нүктелер ретін сақтаңыз.",
+        "en": "Slope is change in y divided by change in x, using consistent point order."
+      }
     },
     {
       "id": "R13-SM-007",
@@ -106,7 +136,12 @@
       },
       "given": "(3,−4), (9,5)",
       "answer": "3/2",
-      "worked_steps": "(5+4)/(9−3)=3/2"
+      "worked_steps": "(5+4)/(9−3)=3/2",
+      "explanation": {
+        "ru": "Разность ординат равна 9, разность абсцисс — 6; сократите дробь.",
+        "kk": "Ординаталар айырмасы 9, абсциссалар айырмасы 6; бөлшекті қысқартыңыз.",
+        "en": "The changes in y and x are 9 and 6; reduce the fraction."
+      }
     },
     {
       "id": "R13-SM-008",
@@ -115,13 +150,18 @@
       "difficulty": "L3",
       "type": "constructed_response",
       "stem": {
-        "kk": "b мәнін табыңыз.",
-        "ru": "Найдите b.",
-        "en": "Find b."
+        "kk": "Түзу берілген нүкте арқылы өтеді. b мәнін табыңыз.",
+        "ru": "Прямая проходит через указанную точку. Найдите b.",
+        "en": "The line passes through the stated point. Find b."
       },
       "given": "y=3x+b; (4,−2)",
       "answer": "-14",
-      "worked_steps": "−2=12+b"
+      "worked_steps": "−2=12+b",
+      "explanation": {
+        "ru": "Подставьте координаты точки в уравнение и выразите b.",
+        "kk": "Нүкте координаталарын теңдеуге қойып, b мәнін табыңыз.",
+        "en": "Substitute the point into the equation and isolate b."
+      }
     },
     {
       "id": "R13-SM-009",
@@ -130,13 +170,18 @@
       "difficulty": "L3",
       "type": "constructed_response",
       "stem": {
-        "kk": "b мәнін табыңыз.",
-        "ru": "Найдите b.",
-        "en": "Find b."
+        "kk": "Түзу берілген нүкте арқылы өтеді. b мәнін табыңыз.",
+        "ru": "Прямая проходит через указанную точку. Найдите b.",
+        "en": "The line passes through the stated point. Find b."
       },
       "given": "y=−2x+b; (−3,8)",
       "answer": "2",
-      "worked_steps": "8=6+b"
+      "worked_steps": "8=6+b",
+      "explanation": {
+        "ru": "Подставьте x=−3 и y=8; произведение двух отрицательных чисел положительно.",
+        "kk": "x=−3 және y=8 қойыңыз; екі теріс санның көбейтіндісі оң.",
+        "en": "Substitute x=−3 and y=8; the product of two negatives is positive."
+      }
     },
     {
       "id": "R13-SM-010",
@@ -151,7 +196,12 @@
       },
       "given": "2x+5y=10",
       "answer": "-2/5",
-      "worked_steps": "y=−2x/5+2"
+      "worked_steps": "y=−2x/5+2",
+      "explanation": {
+        "ru": "Выразите y; параллельные невертикальные прямые имеют одинаковый наклон.",
+        "kk": "y-ті өрнектеңіз; параллель вертикаль емес түзулердің көлбеулік коэффициенттері тең.",
+        "en": "Isolate y; parallel nonvertical lines have equal slopes."
+      }
     },
     {
       "id": "R13-SM-011",
@@ -166,7 +216,12 @@
       },
       "given": "y=−4x+9",
       "answer": "1/4",
-      "worked_steps": "−4m=−1"
+      "worked_steps": "−4m=−1",
+      "explanation": {
+        "ru": "Наклон перпендикуляра — отрицательное обратное число к исходному наклону.",
+        "kk": "Перпендикуляр түзудің көлбеулік коэффициенті бастапқы коэффициентке кері санның теріс таңбалы мәні.",
+        "en": "The perpendicular slope is the negative reciprocal."
+      }
     },
     {
       "id": "R13-SM-012",
@@ -181,7 +236,12 @@
       },
       "given": "2x+y=13; x−y=2",
       "answer": "5",
-      "worked_steps": "3x=15"
+      "worked_steps": "3x=15",
+      "explanation": {
+        "ru": "Сложите уравнения, чтобы исключить y.",
+        "kk": "y айнымалысын жою үшін теңдеулерді қосыңыз.",
+        "en": "Add the equations to eliminate y."
+      }
     },
     {
       "id": "R13-SM-013",
@@ -196,7 +256,12 @@
       },
       "given": "3x+2y=16; x+2y=8",
       "answer": "2",
-      "worked_steps": "2x=8; x=4; 4+2y=8"
+      "worked_steps": "2x=8; x=4; 4+2y=8",
+      "explanation": {
+        "ru": "Вычтите второе уравнение из первого и подставьте найденное x.",
+        "kk": "Екінші теңдеуді біріншіден азайтып, табылған x мәнін қойыңыз.",
+        "en": "Subtract the second equation from the first and substitute x."
+      }
     },
     {
       "id": "R13-SM-014",
@@ -211,7 +276,12 @@
       },
       "given": "2x+3y=9; 4x+ky=20",
       "answer": "6",
-      "worked_steps": "4x+6y=18 conflicts with 20"
+      "worked_steps": "4x+6y=18 conflicts with 20",
+      "explanation": {
+        "ru": "Чтобы прямые были параллельны и различны, коэффициенты должны быть пропорциональны, а свободные члены — нет.",
+        "kk": "Түзулер параллель әрі бөлек болуы үшін коэффициенттер пропорционал, бос мүшелер пропорционал емес болуы керек.",
+        "en": "Proportional coefficients and inconsistent constants give distinct parallel lines."
+      }
     },
     {
       "id": "R13-SM-015",
@@ -226,7 +296,12 @@
       },
       "given": "−3x+7>19",
       "answer": "x<−4",
-      "worked_steps": "−3x>12; divide by −3 and reverse"
+      "worked_steps": "−3x>12; divide by −3 and reverse",
+      "explanation": {
+        "ru": "При делении на отрицательное число знак неравенства меняется.",
+        "kk": "Теріс санға бөлгенде теңсіздік белгісі кері өзгереді.",
+        "en": "Reverse the inequality when dividing by a negative number."
+      }
     },
     {
       "id": "R13-SM-016",
@@ -241,7 +316,12 @@
       },
       "given": "2≤3x−1<14",
       "answer": "4",
-      "worked_steps": "1≤x<5; {1,2,3,4}"
+      "worked_steps": "1≤x<5; {1,2,3,4}",
+      "explanation": {
+        "ru": "Прибавьте 1 и разделите на 3; правая граница не включается.",
+        "kk": "1 қосып, 3-ке бөліңіз; оң жақ шекара кірмейді.",
+        "en": "Add 1 and divide by 3; the upper endpoint is excluded."
+      }
     },
     {
       "id": "R13-SM-017",
@@ -256,7 +336,12 @@
       },
       "given": "45+12n≤140",
       "answer": "7",
-      "worked_steps": "n≤95/12; floor=7"
+      "worked_steps": "n≤95/12; floor=7",
+      "explanation": {
+        "ru": "Верхняя граница нецелая; выбираем целое число ниже неё.",
+        "kk": "Жоғарғы шек бүтін емес; одан төмен ең үлкен бүтін санды таңдаңыз.",
+        "en": "Take the greatest integer not exceeding the upper bound."
+      }
     },
     {
       "id": "R13-SM-018",
@@ -271,7 +356,12 @@
       },
       "given": "f(x)=2x−3; g(x)=−x+12",
       "answer": "7",
-      "worked_steps": "3x=15; x=5; f(5)=7"
+      "worked_steps": "3x=15; x=5; f(5)=7",
+      "explanation": {
+        "ru": "Приравняйте функции, найдите x, затем вычислите значение y.",
+        "kk": "Функцияларды теңестіріп, x-ті табыңыз, кейін y мәнін есептеңіз.",
+        "en": "Equate the functions, solve for x, then evaluate the common output."
+      }
     },
     {
       "id": "R13-SM-019",
@@ -286,7 +376,12 @@
       },
       "given": "f(x)=ax+5; f(4)=−7",
       "answer": "-3",
-      "worked_steps": "4a=−12"
+      "worked_steps": "4a=−12",
+      "explanation": {
+        "ru": "Значение функции при x=4 равно −7; решите уравнение относительно a.",
+        "kk": "x=4 кезіндегі функция мәні −7; a бойынша теңдеуді шешіңіз.",
+        "en": "Use the given function value to solve for a."
+      }
     },
     {
       "id": "R13-SM-020",
@@ -301,7 +396,12 @@
       },
       "given": "f(2)=9; f(7)=24",
       "answer": "3",
-      "worked_steps": "m=15/5=3; b=9−6"
+      "worked_steps": "m=15/5=3; b=9−6",
+      "explanation": {
+        "ru": "Найдите наклон по двум значениям, затем вычислите свободный член.",
+        "kk": "Екі мән арқылы көлбеулік коэффициентін, кейін бос мүшені табыңыз.",
+        "en": "Find the slope from two values, then recover the intercept."
+      }
     },
     {
       "id": "R13-SM-021",
@@ -316,7 +416,12 @@
       },
       "given": "4(x−a)=4x+12",
       "answer": "-3",
-      "worked_steps": "−4a=12"
+      "worked_steps": "−4a=12",
+      "explanation": {
+        "ru": "Для тождества постоянные члены должны совпадать после раскрытия скобок.",
+        "kk": "Тепе-теңдік болуы үшін жақшаны ашқаннан кейін тұрақты мүшелер тең болуы керек.",
+        "en": "For an identity, constants must agree after expansion."
+      }
     },
     {
       "id": "R13-SM-022",
@@ -331,7 +436,12 @@
       },
       "given": "x²−7x+12=0",
       "answer": "4",
-      "worked_steps": "(x−3)(x−4)=0"
+      "worked_steps": "(x−3)(x−4)=0",
+      "explanation": {
+        "ru": "Разложите трёхчлен на множители и выберите больший корень.",
+        "kk": "Үшмүшені көбейткіштерге жіктеп, үлкен түбірді таңдаңыз.",
+        "en": "Factor the quadratic and choose the larger root."
+      }
     },
     {
       "id": "R13-SM-023",
@@ -346,7 +456,12 @@
       },
       "given": "x²+6x+k=0",
       "answer": "k>9",
-      "worked_steps": "D=36−4k<0"
+      "worked_steps": "D=36−4k<0",
+      "explanation": {
+        "ru": "Действительных корней нет, когда дискриминант строго отрицателен.",
+        "kk": "Дискриминант қатаң теріс болғанда нақты түбірлер болмайды.",
+        "en": "No real roots exist when the discriminant is strictly negative."
+      }
     },
     {
       "id": "R13-SM-024",
@@ -361,7 +476,12 @@
       },
       "given": "y=2(x−3)²−8",
       "answer": "-8",
-      "worked_steps": "square≥0; x=3"
+      "worked_steps": "square≥0; x=3",
+      "explanation": {
+        "ru": "Квадрат неотрицателен; минимум достигается при x=3.",
+        "kk": "Квадрат теріс емес; минимум x=3 кезінде алынады.",
+        "en": "A square is nonnegative; the minimum occurs at x=3."
+      }
     },
     {
       "id": "R13-SM-025",
@@ -376,7 +496,12 @@
       },
       "given": "y=−x²+10x−16",
       "answer": "9",
-      "worked_steps": "y=−(x−5)²+9"
+      "worked_steps": "y=−(x−5)²+9",
+      "explanation": {
+        "ru": "Выделите полный квадрат; отрицательный коэффициент означает максимум.",
+        "kk": "Толық квадратты бөліп шығарыңыз; теріс коэффициент максимумды білдіреді.",
+        "en": "Complete the square; the negative leading coefficient gives a maximum."
+      }
     },
     {
       "id": "R13-SM-026",
@@ -391,7 +516,12 @@
       },
       "given": "−5t²+20t+25=0",
       "answer": "5",
-      "worked_steps": "(t−5)(t+1)=0; t≥0"
+      "worked_steps": "(t−5)(t+1)=0; t≥0",
+      "explanation": {
+        "ru": "Разложите уравнение на множители и отбросьте отрицательный корень.",
+        "kk": "Теңдеуді көбейткіштерге жіктеп, теріс түбірді алып тастаңыз.",
+        "en": "Factor and discard the negative root."
+      }
     },
     {
       "id": "R13-SM-027",
@@ -406,7 +536,12 @@
       },
       "given": "(x+4)(x−6)",
       "answer": "-2",
-      "worked_steps": "x²−2x−24"
+      "worked_steps": "x²−2x−24",
+      "explanation": {
+        "ru": "Линейный коэффициент получается сложением двух перекрёстных произведений.",
+        "kk": "Сызықтық коэффициент екі айқас көбейтіндінің қосындысына тең.",
+        "en": "Add the two cross products to obtain the linear coefficient."
+      }
     },
     {
       "id": "R13-SM-028",
@@ -421,7 +556,12 @@
       },
       "given": "P(x)=x³−2x²+ax−6; P(2)=0",
       "answer": "3",
-      "worked_steps": "2a−6=0"
+      "worked_steps": "2a−6=0",
+      "explanation": {
+        "ru": "Подставьте 2 вместо x и воспользуйтесь условием P(2)=0.",
+        "kk": "x орнына 2 қойып, P(2)=0 шартын қолданыңыз.",
+        "en": "Substitute 2 and use the root condition P(2)=0."
+      }
     },
     {
       "id": "R13-SM-029",
@@ -436,7 +576,12 @@
       },
       "given": "(x²−16)/(x−4), x≠4",
       "answer": "x+4",
-      "worked_steps": "(x−4)(x+4)/(x−4)"
+      "worked_steps": "(x−4)(x+4)/(x−4)",
+      "explanation": {
+        "ru": "Разложите разность квадратов и сократите общий множитель, сохранив x≠4.",
+        "kk": "Квадраттар айырмасын жіктеп, ортақ көбейткішті қысқартыңыз; x≠4 шарты сақталады.",
+        "en": "Factor the difference of squares and cancel, retaining x≠4."
+      }
     },
     {
       "id": "R13-SM-030",
@@ -451,7 +596,12 @@
       },
       "given": "(2x³y²)²/(4xy), xy≠0",
       "answer": "x^5y^3",
-      "worked_steps": "4x⁶y⁴/(4xy)=x⁵y³"
+      "worked_steps": "4x⁶y⁴/(4xy)=x⁵y³",
+      "explanation": {
+        "ru": "При возведении степени в степень показатели перемножаются, при делении вычитаются.",
+        "kk": "Дәрежені дәрежеге шығарғанда көрсеткіштер көбейтіледі, бөлгенде азайтылады.",
+        "en": "Multiply exponents under a power and subtract them in a quotient."
+      }
     },
     {
       "id": "R13-SM-031",
@@ -466,7 +616,12 @@
       },
       "given": "200·1.15^t",
       "answer": "15%",
-      "worked_steps": "1.15−1=0.15"
+      "worked_steps": "1.15−1=0.15",
+      "explanation": {
+        "ru": "Множитель роста равен 1 плюс доля прироста.",
+        "kk": "Өсу коэффициенті 1 мен өсім үлесінің қосындысына тең.",
+        "en": "A growth factor equals 1 plus the growth rate."
+      }
     },
     {
       "id": "R13-SM-032",
@@ -481,7 +636,12 @@
       },
       "given": "800·(1/2)^(t/3)=100",
       "answer": "9",
-      "worked_steps": "(1/2)^(t/3)=(1/2)^3"
+      "worked_steps": "(1/2)^(t/3)=(1/2)^3",
+      "explanation": {
+        "ru": "Разделите на 800, представьте 1/8 как (1/2)³ и приравняйте показатели.",
+        "kk": "800-ге бөліп, 1/8-ді (1/2)³ түрінде жазыңыз да, көрсеткіштерді теңестіріңіз.",
+        "en": "Divide by 800 and match exponents with the same base."
+      }
     },
     {
       "id": "R13-SM-033",
@@ -496,7 +656,12 @@
       },
       "given": "f(x)=ab^x; f(0)=6; f(2)=54; b>0",
       "answer": "3",
-      "worked_steps": "a=6; b²=9"
+      "worked_steps": "a=6; b²=9",
+      "explanation": {
+        "ru": "При x=0 получаем a=6; из b²=9 берём положительный корень.",
+        "kk": "x=0 кезінде a=6; b²=9 теңдеуінің оң түбірін аламыз.",
+        "en": "Use f(0)=6, then take the positive square root of 9."
+      }
     },
     {
       "id": "R13-SM-034",
@@ -511,7 +676,12 @@
       },
       "given": "3/(x−1)=1/2",
       "answer": "7",
-      "worked_steps": "x≠1; x−1=6"
+      "worked_steps": "x≠1; x−1=6",
+      "explanation": {
+        "ru": "Исключите нулевой знаменатель, затем перемножьте крест-накрест.",
+        "kk": "Нөлдік бөлімді алып тастап, айқыш көбейтіңіз.",
+        "en": "Exclude a zero denominator before cross-multiplication."
+      }
     },
     {
       "id": "R13-SM-035",
@@ -526,7 +696,12 @@
       },
       "given": "(x+2)/(x−3)=2",
       "answer": "8",
-      "worked_steps": "x≠3; x+2=2x−6"
+      "worked_steps": "x≠3; x+2=2x−6",
+      "explanation": {
+        "ru": "Умножьте обе части на x−3 и проверьте допустимость решения.",
+        "kk": "Екі жақты x−3-ке көбейтіп, шешімнің жарамдылығын тексеріңіз.",
+        "en": "Multiply by x−3 and check that the solution is in the domain."
+      }
     },
     {
       "id": "R13-SM-036",
@@ -541,7 +716,12 @@
       },
       "given": "√(2x+1)=7",
       "answer": "24",
-      "worked_steps": "2x+1=49; √49=7"
+      "worked_steps": "2x+1=49; √49=7",
+      "explanation": {
+        "ru": "Возведите обе части в квадрат и проверьте решение в исходном уравнении.",
+        "kk": "Екі жақты квадраттап, шешімді бастапқы теңдеуде тексеріңіз.",
+        "en": "Square both sides and verify in the original equation."
+      }
     },
     {
       "id": "R13-SM-037",
@@ -556,7 +736,12 @@
       },
       "given": "√(x+6)=x",
       "answer": "3",
-      "worked_steps": "x≥0; (x−3)(x+2)=0; reject −2"
+      "worked_steps": "x≥0; (x−3)(x+2)=0; reject −2",
+      "explanation": {
+        "ru": "Правая часть должна быть неотрицательной; после возведения в квадрат исключите −2.",
+        "kk": "Оң жақ теріс емес болуы тиіс; квадраттағаннан кейін −2-ні алып тастаңыз.",
+        "en": "Require x≥0 and reject the extraneous negative root after squaring."
+      }
     },
     {
       "id": "R13-SM-038",
@@ -571,7 +756,12 @@
       },
       "given": "|2x−5|=9",
       "answer": "-2",
-      "worked_steps": "2x−5=±9; x=7 or −2"
+      "worked_steps": "2x−5=±9; x=7 or −2",
+      "explanation": {
+        "ru": "Модуль даёт две ветви: выражение равно 9 или −9.",
+        "kk": "Модуль екі жағдай береді: өрнек 9-ға немесе −9-ға тең.",
+        "en": "Solve both branches of the absolute-value equation."
+      }
     },
     {
       "id": "R13-SM-039",
@@ -586,7 +776,12 @@
       },
       "given": "|x−4|≤3",
       "answer": "7",
-      "worked_steps": "1≤x≤7"
+      "worked_steps": "1≤x≤7",
+      "explanation": {
+        "ru": "Расстояние от x до 4 не больше 3; посчитайте целые точки вместе с границами.",
+        "kk": "x пен 4 арасындағы қашықтық 3-тен аспайды; шекараларымен бірге бүтін сандарды санаңыз.",
+        "en": "Interpret absolute value as distance and count both endpoints."
+      }
     },
     {
       "id": "R13-SM-040",
@@ -601,7 +796,12 @@
       },
       "given": "y=x²; y=3x+4",
       "answer": "3",
-      "worked_steps": "(x−4)(x+1)=0; 4−1=3"
+      "worked_steps": "(x−4)(x+1)=0; 4−1=3",
+      "explanation": {
+        "ru": "Приравняйте выражения для y и сложите найденные значения x.",
+        "kk": "y үшін берілген өрнектерді теңестіріп, табылған x мәндерін қосыңыз.",
+        "en": "Equate the expressions for y and sum the resulting x-values."
+      }
     },
     {
       "id": "R13-SM-041",
@@ -616,7 +816,12 @@
       },
       "given": "y=x²+2; y=6x−7",
       "answer": "1",
-      "worked_steps": "(x−3)²=0"
+      "worked_steps": "(x−3)²=0",
+      "explanation": {
+        "ru": "После приравнивания получается полный квадрат; единственный корень даёт одну точку.",
+        "kk": "Өрнектерді теңестіргенде толық квадрат шығады; бір түбір бір нүкте береді.",
+        "en": "Equating the curves gives a perfect square with one distinct root."
+      }
     },
     {
       "id": "R13-SM-042",
@@ -631,7 +836,12 @@
       },
       "given": "x²−(a+2)x+2a=0; x=7",
       "answer": "7",
-      "worked_steps": "(x−2)(x−a)=0; 7≠2"
+      "worked_steps": "(x−2)(x−a)=0; 7≠2",
+      "explanation": {
+        "ru": "Разложите на (x−2)(x−a); поскольку 7 не равно 2, a равно 7.",
+        "kk": "(x−2)(x−a) түрінде жіктеңіз; 7 саны 2-ге тең емес, сондықтан a=7.",
+        "en": "Factor into (x−2)(x−a); the given root 7 must equal a."
+      }
     },
     {
       "id": "R13-SM-043",
@@ -646,7 +856,12 @@
       },
       "given": "3.6 km / 12 min",
       "answer": "18",
-      "worked_steps": "12/60=0.2 h; 3.6/0.2=18"
+      "worked_steps": "12/60=0.2 h; 3.6/0.2=18",
+      "explanation": {
+        "ru": "Переведите минуты в часы до вычисления скорости.",
+        "kk": "Жылдамдықты есептемес бұрын минутты сағатқа айналдырыңыз.",
+        "en": "Convert minutes to hours before dividing distance by time."
+      }
     },
     {
       "id": "R13-SM-044",
@@ -661,7 +876,12 @@
       },
       "given": "100 → 120 → 96",
       "answer": "4%",
-      "worked_steps": "(100−96)/100=0.04"
+      "worked_steps": "(100−96)/100=0.04",
+      "explanation": {
+        "ru": "Сравните конечную цену с первоначальной, а не с промежуточной.",
+        "kk": "Соңғы бағаны аралық бағамен емес, бастапқы бағамен салыстырыңыз.",
+        "en": "Compare the final price with the original price."
+      }
     },
     {
       "id": "R13-SM-045",
@@ -676,7 +896,12 @@
       },
       "given": "mean=18; n=5; sum of first 4=67",
       "answer": "23",
-      "worked_steps": "5·18−67=23"
+      "worked_steps": "5·18−67=23",
+      "explanation": {
+        "ru": "Восстановите общую сумму из среднего и количества, затем вычтите известную сумму.",
+        "kk": "Орташа мән мен санынан жалпы қосындыны тауып, белгілі қосындыны азайтыңыз.",
+        "en": "Recover the total from mean times count, then subtract the known sum."
+      }
     },
     {
       "id": "R13-SM-046",
@@ -691,7 +916,12 @@
       },
       "given": "2,4,6,8,10 → 7,9,11,13,15",
       "answer": "0",
-      "worked_steps": "15−7=10−2=8"
+      "worked_steps": "15−7=10−2=8",
+      "explanation": {
+        "ru": "При добавлении одинаковой величины максимум и минимум изменяются одинаково.",
+        "kk": "Бірдей сан қосылғанда максимум мен минимум бірдей өзгереді.",
+        "en": "Adding a constant shifts maximum and minimum equally, preserving range."
+      }
     },
     {
       "id": "R13-SM-047",
@@ -706,7 +936,12 @@
       },
       "given": "ŷ=1.8x+4; x=10; y=25",
       "answer": "3",
-      "worked_steps": "25−(18+4)=3"
+      "worked_steps": "25−(18+4)=3",
+      "explanation": {
+        "ru": "Остаток равен наблюдаемому значению минус прогноз модели.",
+        "kk": "Қалдық нақты мәннен модель болжамын азайту арқылы табылады.",
+        "en": "Residual equals observed minus predicted."
+      }
     },
     {
       "id": "R13-SM-048",
@@ -721,7 +956,12 @@
       },
       "given": "P(A)=24/60; P(A∩B)=9/60",
       "answer": "3/8",
-      "worked_steps": "P(B|A)=9/24"
+      "worked_steps": "P(B|A)=9/24",
+      "explanation": {
+        "ru": "Условная вероятность равна вероятности пересечения, делённой на вероятность условия.",
+        "kk": "Шартты ықтималдық қиылысу ықтималдығының шарт ықтималдығына қатынасына тең.",
+        "en": "Divide joint probability by the conditioning event probability."
+      }
     },
     {
       "id": "R13-SM-049",
@@ -736,7 +976,12 @@
       },
       "given": "70/200; N=1200",
       "answer": "420",
-      "worked_steps": "70/200·1200=420"
+      "worked_steps": "70/200·1200=420",
+      "explanation": {
+        "ru": "Умножьте выборочную долю на размер генеральной совокупности; это оценка.",
+        "kk": "Таңдама үлесін жалпы жиынтық санына көбейтіңіз; бұл бағалау.",
+        "en": "Multiply the sample proportion by population size; the result is an estimate."
+      }
     },
     {
       "id": "R13-SM-050",
@@ -751,7 +996,12 @@
       },
       "given": "48% ± 3 percentage points",
       "answer": "51%",
-      "worked_steps": "48+3=51"
+      "worked_steps": "48+3=51",
+      "explanation": {
+        "ru": "Прибавьте три процентных пункта, а не три процента от 48.",
+        "kk": "48-дің үш пайызын емес, үш пайыздық тармақты қосыңыз.",
+        "en": "Add three percentage points, not three percent of 48."
+      }
     },
     {
       "id": "R13-SM-051",
@@ -766,7 +1016,12 @@
       },
       "given": "n₁=12, mean₁=15; n₂=8, mean₂=25",
       "answer": "19",
-      "worked_steps": "(12·15+8·25)/20=19"
+      "worked_steps": "(12·15+8·25)/20=19",
+      "explanation": {
+        "ru": "Умножьте среднее каждой группы на её размер, сложите суммы и разделите на общее количество.",
+        "kk": "Әр топтың орташа мәнін санына көбейтіп, қосындыларды қосып, жалпы санға бөліңіз.",
+        "en": "Weight each mean by its group size and divide by total count."
+      }
     },
     {
       "id": "R13-SM-052",
@@ -781,7 +1036,12 @@
       },
       "given": "2:3:4",
       "answer": "80°",
-      "worked_steps": "180·4/9=80"
+      "worked_steps": "180·4/9=80",
+      "explanation": {
+        "ru": "Сумма углов равна 180°; наибольший угол составляет 4 из 9 долей.",
+        "kk": "Бұрыштар қосындысы 180°; ең үлкен бұрыш 9 үлестің 4-іне тең.",
+        "en": "Triangle angles sum to 180°; the largest takes four of nine shares."
+      }
     },
     {
       "id": "R13-SM-053",
@@ -796,7 +1056,12 @@
       },
       "given": "area ratio 16:81",
       "answer": "4:9",
-      "worked_steps": "√16:√81=4:9"
+      "worked_steps": "√16:√81=4:9",
+      "explanation": {
+        "ru": "Площади подобных фигур относятся как квадраты соответствующих длин.",
+        "kk": "Ұқсас фигуралардың аудандары сәйкес ұзындықтардың квадраттары сияқты қатынасады.",
+        "en": "Similar figures have area ratio equal to the square of the length ratio."
+      }
     },
     {
       "id": "R13-SM-054",
@@ -811,7 +1076,12 @@
       },
       "given": "c=17; a=8",
       "answer": "15",
-      "worked_steps": "√(17²−8²)=15"
+      "worked_steps": "√(17²−8²)=15",
+      "explanation": {
+        "ru": "По теореме Пифагора вычтите квадрат известного катета из квадрата гипотенузы.",
+        "kk": "Пифагор теоремасы бойынша гипотенуза квадратынан белгілі катет квадратын азайтыңыз.",
+        "en": "Subtract the known leg's square from the hypotenuse's square."
+      }
     },
     {
       "id": "R13-SM-055",
@@ -820,13 +1090,18 @@
       "difficulty": "L3",
       "type": "constructed_response",
       "stem": {
-        "kk": "θ бұрышына қарсы катет 5, гипотенуза 13. sin θ мәнін табыңыз.",
-        "ru": "Противолежащий катет 5, гипотенуза 13. Найдите sin θ.",
-        "en": "Opposite leg is 5, hypotenuse 13. Find sin θ."
+        "kk": "Тікбұрышты үшбұрышта θ бұрышына қарсы катет 5, гипотенуза 13. sin θ мәнін табыңыз.",
+        "ru": "В прямоугольном треугольнике противолежащий катет угла θ равен 5, гипотенуза 13. Найдите sin θ.",
+        "en": "In a right triangle, the leg opposite θ is 5 and the hypotenuse is 13. Find sin θ."
       },
       "given": "opposite=5; hypotenuse=13",
       "answer": "5/13",
-      "worked_steps": "sinθ=5/13"
+      "worked_steps": "sinθ=5/13",
+      "explanation": {
+        "ru": "Синус острого угла равен отношению противолежащего катета к гипотенузе.",
+        "kk": "Сүйір бұрыштың синусы қарсы катеттің гипотенузаға қатынасына тең.",
+        "en": "Sine equals opposite leg divided by hypotenuse."
+      }
     },
     {
       "id": "R13-SM-056",
@@ -841,7 +1116,12 @@
       },
       "given": "r=6; θ=120°",
       "answer": "12π",
-      "worked_steps": "120/360·π·36=12π"
+      "worked_steps": "120/360·π·36=12π",
+      "explanation": {
+        "ru": "Умножьте площадь круга на долю центрального угла от 360°.",
+        "kk": "Дөңгелек ауданын орталық бұрыштың 360°-қа қатынасына көбейтіңіз.",
+        "en": "Multiply circle area by the central angle's fraction of 360°."
+      }
     },
     {
       "id": "R13-SM-057",
@@ -856,7 +1136,12 @@
       },
       "given": "(x−3)²+(y+2)²=49",
       "answer": "7",
-      "worked_steps": "r²=49"
+      "worked_steps": "r²=49",
+      "explanation": {
+        "ru": "Правая часть канонического уравнения окружности равна квадрату радиуса.",
+        "kk": "Шеңбердің канондық теңдеуінің оң жағы радиус квадратына тең.",
+        "en": "The right-hand side of the circle equation is radius squared."
+      }
     },
     {
       "id": "R13-SM-058",
@@ -871,7 +1156,12 @@
       },
       "given": "r=3; h=10",
       "answer": "90π",
-      "worked_steps": "πr²h=90π"
+      "worked_steps": "πr²h=90π",
+      "explanation": {
+        "ru": "Объём цилиндра равен площади круглого основания, умноженной на высоту.",
+        "kk": "Цилиндр көлемі дөңгелек табан ауданы мен биіктіктің көбейтіндісіне тең.",
+        "en": "Cylinder volume is circular base area times height."
+      }
     },
     {
       "id": "R13-SM-059",
@@ -886,7 +1176,12 @@
       },
       "given": "edge factor=1.5",
       "answer": "27/8",
-      "worked_steps": "(3/2)³=27/8"
+      "worked_steps": "(3/2)³=27/8",
+      "explanation": {
+        "ru": "Объём масштабируется как куб линейного коэффициента.",
+        "kk": "Көлем сызықтық масштаб коэффициентінің кубына сәйкес өзгереді.",
+        "en": "Volume scales as the cube of the linear scale factor."
+      }
     },
     {
       "id": "R13-SM-060",
@@ -901,7 +1196,12 @@
       },
       "given": "150°",
       "answer": "5π/6",
-      "worked_steps": "150·π/180=5π/6"
+      "worked_steps": "150·π/180=5π/6",
+      "explanation": {
+        "ru": "Умножьте число градусов на π/180.",
+        "kk": "Градус санын π/180-ге көбейтіңіз.",
+        "en": "Multiply degrees by π/180."
+      }
     }
   ]
 }
