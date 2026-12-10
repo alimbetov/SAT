@@ -104,6 +104,7 @@ public class LearningController {
                 .orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
             var checked=banks.check(bank,number,lang,a.getAnswer());
             model.addAttribute("result",new QuestionBank.Result(a.isCorrect(),checked.expected(),checked.explanation()));
+            model.addAttribute("errorKind",a.isCorrect()?"correct":banks.choiceRationale(bank,number,lang,a.getAnswer()).isPresent()?"choice":"unknown");
             model.addAttribute("submittedAnswer",q.options().stream().filter(o->o.value().equals(a.getAnswer())).map(QuestionBank.Option::label).findFirst().orElse(a.getAnswer()));
             String skill=banks.skillItems(bank).get(number-1).skill();
             String lab=switch(skill){
@@ -125,7 +126,7 @@ public class LearningController {
         }else{learner=browser.getOrCreate(req,res);}
         model.addAttribute("guidedAvailable",banks.extra(bank,number,lang).isPresent());
         model.addAttribute("question",banks.question(bank,number,lang,learner.toString()));model.addAttribute("bank",banks.bank(bank).orElseThrow());model.addAttribute("lang",lang);
-        model.addAttribute("tutorMode",tutor.mode(learner));model.addAttribute("hintDepth",tutor.depth(learner,q.id()));
+        model.addAttribute("draftScope",learner.toString());model.addAttribute("tutorMode",tutor.mode(learner));model.addAttribute("hintDepth",tutor.depth(learner,q.id()));
         model.addAttribute("summary",history.summary(learner));model.addAttribute("csrf",browser.csrf(req));model.addAttribute("submission",UUID.randomUUID());
         return "learn";
     }

@@ -84,6 +84,28 @@ class BrowserAcceptance(unittest.TestCase):
         expect(self.page.locator("#submittedAnswer")).to_have_text("0")
         expect(self.page.locator("#transferForm")).to_be_visible()
 
+    def test_ux_onboarding_draft_and_isolation(self):
+        self.visit("/?lang=en")
+        expect(self.page.locator("#firstStart")).to_be_visible()
+        self.page.locator("#firstStart button[value=junior]").click()
+        expect(self.page.locator("#firstStart")).to_have_count(0)
+        self.page.locator("#continueLearning").click()
+        field = self.page.locator("#mainAnswerForm input[name=answer]")
+        field.fill("3/8")
+        self.page.reload()
+        expect(field).to_have_value("3/8")
+        other = self.browser.new_context()
+        try:
+            page = other.new_page()
+            page.goto(BASE + "/learn/fm/1?lang=en")
+            expect(page.locator("#mainAnswerForm input[name=answer]")).to_have_value("")
+        finally:
+            other.close()
+        self.page.locator("#mainAnswerForm button[type=submit]").click()
+        expect(self.page.locator("#submittedAnswer")).to_have_text("3/8")
+        self.visit("/learn/fm/1?lang=en")
+        expect(self.page.locator("#mainAnswerForm input[name=answer]")).to_have_value("")
+
     def test_ux_dashboard_start_and_resume(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
         for lang in ("ru", "kk", "en"):
