@@ -8708,7 +8708,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Causative have + object + V3: организовать выполнение услуги другим человеком.",
+          "kk": "Causative have + object + V3: қызметті басқа адамға орындату.",
+          "en": "Causative have + object + participle: arrange for someone else to perform a service."
+        },
+        "hint": {
+          "ru": "A professional did it for me — стриг другой человек.",
+          "kk": "A professional did it for me — шашты басқа адам қиды.",
+          "en": "A professional did it for me identifies someone else as the agent."
+        },
+        "progressive_hints": [
+          {
+            "ru": "A professional did it for me — стриг другой человек.",
+            "kk": "A professional did it for me — шашты басқа адам қиды.",
+            "en": "A professional did it for me identifies someone else as the agent."
+          },
+          {
+            "ru": "Causative have + object + V3: организовать выполнение услуги другим человеком.",
+            "kk": "Causative have + object + V3: қызметті басқа адамға орындату.",
+            "en": "Causative have + object + participle: arrange for someone else to perform a service."
+          },
+          {
+            "ru": "Сравни I painted my room и I had my room painted.",
+            "kk": "I painted my room және I had my room painted салыстыр.",
+            "en": "Compare I painted my room and I had my room painted."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "A professional did it for me — стриг другой человек.",
+            "kk": "A professional did it for me — шашты басқа адам қиды.",
+            "en": "A professional did it for me identifies someone else as the agent."
+          },
+          {
+            "ru": "Causative have + object + V3: организовать выполнение услуги другим человеком.",
+            "kk": "Causative have + object + V3: қызметті басқа адамға орындату.",
+            "en": "Causative have + object + participle: arrange for someone else to perform a service."
+          },
+          {
+            "en": "Causative 'have + object + past participle' means someone else did the service: 'had my hair cut'.",
+            "ru": "Causative have + object + past participle: had my hair cut означает, что стрижку выполнил другой человек.",
+            "kk": "Causative have + object + past participle: had my hair cut шашты басқа адамның қиғанын білдіреді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: I had my hair cut at a salon yesterday; a professional did it for me.",
+          "kk": "Тексер: I had my hair cut at a salon yesterday; a professional did it for me.",
+          "en": "Check: I had my hair cut at a salon yesterday; a professional did it for me."
+        },
+        "trap": {
+          "ru": "Cutting my hair не образует личного сказуемого.",
+          "kk": "Cutting my hair жіктелген баяндауыш емес.",
+          "en": "Cutting my hair lacks a finite verb."
+        },
+        "alternative": {
+          "ru": "Сравни I painted my room и I had my room painted.",
+          "kk": "I painted my room және I had my room painted салыстыр.",
+          "en": "Compare I painted my room and I had my room painted."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Yesterday a tailor shortened my trousers for me. I had my trousers ___. (shorten)",
+            "kk": "Бос орынды толтыр: Yesterday a tailor shortened my trousers for me. I had my trousers ___. (shorten)",
+            "en": "Complete: Yesterday a tailor shortened my trousers for me. I had my trousers ___. (shorten)"
+          },
+          "answer": "shortened",
+          "solution": {
+            "ru": "Had + my trousers + shortened: причастие после объекта.",
+            "kk": "Had + my trousers + shortened: нысаннан кейін есімше.",
+            "en": "Had + my trousers + shortened: participle after the object."
+          }
+        },
+        "option_rationales": {
+          "cutting my hair": {
+            "ru": "Cutting my hair не образует личного сказуемого.",
+            "kk": "Cutting my hair жіктелген баяндауыш емес.",
+            "en": "Cutting my hair lacks a finite verb."
+          },
+          "had my hair cut": {
+            "ru": "Had my hair cut выражает заказанную услугу в прошлом.",
+            "kk": "Had my hair cut өткенде жасалған қызметті білдіреді.",
+            "en": "Had my hair cut expresses a past arranged service."
+          },
+          "have cut my hair tomorrow": {
+            "ru": "Have cut my hair tomorrow смешивает времена и не выражает услугу.",
+            "kk": "Have cut my hair tomorrow шақтарды араластырады әрі қызметті білдірмейді.",
+            "en": "Have cut my hair tomorrow conflicts with time and lacks causative meaning."
+          },
+          "was my hair cutting": {
+            "ru": "Was my hair cutting имеет неверный порядок и форму.",
+            "kk": "Was my hair cutting сөз реті мен формасы қате.",
+            "en": "Was my hair cutting has invalid order and form."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-03-Q2",
@@ -8733,7 +8831,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Прошедший пассив: was/were + V3.",
+          "kk": "Өткен шақтағы ырықсыз етіс: was/were + V3.",
+          "en": "Past simple passive: was/were + V3."
+        },
+        "hint": {
+          "ru": "Report — объект действия, committee — исполнитель; yesterday указывает на прошлое.",
+          "kk": "Report әрекет нысаны, committee орындаушы; yesterday өткен шақты көрсетеді.",
+          "en": "Report receives the action; committee is the agent; yesterday marks past time."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Report — объект действия, committee — исполнитель; yesterday указывает на прошлое.",
+            "kk": "Report әрекет нысаны, committee орындаушы; yesterday өткен шақты көрсетеді.",
+            "en": "Report receives the action; committee is the agent; yesterday marks past time."
+          },
+          {
+            "ru": "Прошедший пассив: was/were + V3.",
+            "kk": "Өткен шақтағы ырықсыз етіс: was/were + V3.",
+            "en": "Past simple passive: was/were + V3."
+          },
+          {
+            "ru": "Преобразуй The committee approved the report так, чтобы report стало подлежащим.",
+            "kk": "The committee approved the report сөйлемін report бастауыш болатындай өзгерт.",
+            "en": "Transform The committee approved the report so report is the subject."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Report — объект действия, committee — исполнитель; yesterday указывает на прошлое.",
+            "kk": "Report әрекет нысаны, committee орындаушы; yesterday өткен шақты көрсетеді.",
+            "en": "Report receives the action; committee is the agent; yesterday marks past time."
+          },
+          {
+            "ru": "Прошедший пассив: was/were + V3.",
+            "kk": "Өткен шақтағы ырықсыз етіс: was/were + V3.",
+            "en": "Past simple passive: was/were + V3."
+          },
+          {
+            "en": "Past passive is 'was + past participle': was approved.",
+            "ru": "Отчёт был объектом завершённого вчера действия. Past Simple Passive: was approved; by the committee называет исполнителя.",
+            "kk": "Есеп кеше аяқталған әрекеттің нысаны болды. Past Simple Passive: was approved; by the committee орындаушыны атайды."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: The report was approved by the committee yesterday afternoon.",
+          "kk": "Тексер: The report was approved by the committee yesterday afternoon.",
+          "en": "Check: The report was approved by the committee yesterday afternoon."
+        },
+        "trap": {
+          "ru": "Has approve содержит неверную форму причастия.",
+          "kk": "Has approve есімше формасы қате.",
+          "en": "Has approve has an invalid participle."
+        },
+        "alternative": {
+          "ru": "Преобразуй The committee approved the report так, чтобы report стало подлежащим.",
+          "kk": "The committee approved the report сөйлемін report бастауыш болатындай өзгерт.",
+          "en": "Transform The committee approved the report so report is the subject."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The proposal ___ yesterday. (accept; past passive)",
+            "kk": "Бос орынды толтыр: The proposal ___ yesterday. (accept; past passive)",
+            "en": "Complete: The proposal ___ yesterday. (accept; past passive)"
+          },
+          "answer": "was accepted",
+          "solution": {
+            "ru": "Proposal единственного числа; was + accepted.",
+            "kk": "Proposal жекеше; was + accepted.",
+            "en": "Proposal is singular: was + accepted."
+          }
+        },
+        "option_rationales": {
+          "was approved": {
+            "ru": "Was approved — прошедший пассив единственного числа.",
+            "kk": "Was approved жекеше өткен ырықсыз етіс.",
+            "en": "Was approved is singular past passive."
+          },
+          "has approve": {
+            "ru": "Has approve содержит неверную форму причастия.",
+            "kk": "Has approve есімше формасы қате.",
+            "en": "Has approve has an invalid participle."
+          },
+          "is approving": {
+            "ru": "Is approving делает отчёт исполнителем текущего действия.",
+            "kk": "Is approving есепті қазіргі әрекет орындаушысы етеді.",
+            "en": "Is approving makes the report the agent of an ongoing action."
+          },
+          "was approve": {
+            "ru": "Was approve требует V3, а не V1.",
+            "kk": "Was approve V1 емес, V3 қажет етеді.",
+            "en": "Was approve needs a participle, not the base form."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-03-Q3",
@@ -8758,7 +8954,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Causative get + object + V3; в прошлом get → got.",
+          "kk": "Causative get + object + V3; өткен шақта get → got.",
+          "en": "Causative get + object + participle; past get → got."
+        },
+        "hint": {
+          "ru": "By a mechanic означает, что Клара воспользовалась услугой механика.",
+          "kk": "By a mechanic Клара механик қызметін пайдаланғанын білдіреді.",
+          "en": "By a mechanic shows Clara arranged a service."
+        },
+        "progressive_hints": [
+          {
+            "ru": "By a mechanic означает, что Клара воспользовалась услугой механика.",
+            "kk": "By a mechanic Клара механик қызметін пайдаланғанын білдіреді.",
+            "en": "By a mechanic shows Clara arranged a service."
+          },
+          {
+            "ru": "Causative get + object + V3; в прошлом get → got.",
+            "kk": "Causative get + object + V3; өткен шақта get → got.",
+            "en": "Causative get + object + participle; past get → got."
+          },
+          {
+            "ru": "Сравни She repaired the bike и She got the bike repaired.",
+            "kk": "She repaired the bike және She got the bike repaired салыстыр.",
+            "en": "Compare She repaired the bike and She got the bike repaired."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "By a mechanic означает, что Клара воспользовалась услугой механика.",
+            "kk": "By a mechanic Клара механик қызметін пайдаланғанын білдіреді.",
+            "en": "By a mechanic shows Clara arranged a service."
+          },
+          {
+            "ru": "Causative get + object + V3; в прошлом get → got.",
+            "kk": "Causative get + object + V3; өткен шақта get → got.",
+            "en": "Causative get + object + participle; past get → got."
+          },
+          {
+            "en": "Causative 'got + object + past participle' means a mechanic repaired her car for her.",
+            "ru": "Get + object + past participle описывает услугу: got her car repaired. После car требуется repaired, не repair.",
+            "kk": "Get + object + past participle қызмет көрсетуді білдіреді: got her car repaired. Car сөзінен кейін repair емес, repaired керек."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Last week, Clara got her car repaired by a mechanic after her car broke down.",
+          "kk": "Тексер: Last week, Clara got her car repaired by a mechanic after her car broke down.",
+          "en": "Check: Last week, Clara got her car repaired by a mechanic after her car broke down."
+        },
+        "trap": {
+          "ru": "Got her car repair требует причастия после car.",
+          "kk": "Got her car repair car-дан кейін есімшені қажет етеді.",
+          "en": "Got her car repair needs a participle after car."
+        },
+        "alternative": {
+          "ru": "Сравни She repaired the bike и She got the bike repaired.",
+          "kk": "She repaired the bike және She got the bike repaired салыстыр.",
+          "en": "Compare She repaired the bike and She got the bike repaired."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: A technician fixed my phone yesterday. I got my phone ___. (fix)",
+            "kk": "Бос орынды толтыр: A technician fixed my phone yesterday. I got my phone ___. (fix)",
+            "en": "Complete: A technician fixed my phone yesterday. I got my phone ___. (fix)"
+          },
+          "answer": "fixed",
+          "solution": {
+            "ru": "Get + object + fixed, причастие описывает выполненную услугу.",
+            "kk": "Get + object + fixed, есімше орындалған қызметті сипаттайды.",
+            "en": "Get + object + fixed; the participle describes the service."
+          }
+        },
+        "option_rationales": {
+          "got her car repaired": {
+            "ru": "Got her car repaired выражает услугу механика.",
+            "kk": "Got her car repaired механик қызметін білдіреді.",
+            "en": "Got her car repaired expresses the mechanic's service."
+          },
+          "got her car repair": {
+            "ru": "Got her car repair требует причастия после car.",
+            "kk": "Got her car repair car-дан кейін есімшені қажет етеді.",
+            "en": "Got her car repair needs a participle after car."
+          },
+          "had repaired her car by herself": {
+            "ru": "Had repaired ... by herself противоречит указанию на механика.",
+            "kk": "Had repaired ... by herself механик туралы дерекке қайшы.",
+            "en": "Had repaired by herself contradicts the mechanic context."
+          },
+          "was got her car repair": {
+            "ru": "Was got her car repair грамматически неверно.",
+            "kk": "Was got her car repair грамматикалық қате.",
+            "en": "Was got her car repair is ungrammatical."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-03-Q4",
@@ -8783,7 +9077,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В активном make + object + V1, в пассиве be made + to + V1.",
+          "kk": "Белсендіде make + object + V1, ырықсызда be made + to + V1.",
+          "en": "Active make + object + base verb; passive be made + to-infinitive."
+        },
+        "hint": {
+          "ru": "Was made — пассив от make somebody do something.",
+          "kk": "Was made — make somebody do something құрылымының ырықсыз түрі.",
+          "en": "Was made is the passive of make somebody do something."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Was made — пассив от make somebody do something.",
+            "kk": "Was made — make somebody do something құрылымының ырықсыз түрі.",
+            "en": "Was made is the passive of make somebody do something."
+          },
+          {
+            "ru": "В активном make + object + V1, в пассиве be made + to + V1.",
+            "kk": "Белсендіде make + object + V1, ырықсызда be made + to + V1.",
+            "en": "Active make + object + base verb; passive be made + to-infinitive."
+          },
+          {
+            "ru": "Преобразуй They made him wait в He was made ... wait.",
+            "kk": "They made him wait сөйлемін He was made ... wait түріне өзгерт.",
+            "en": "Transform They made him wait into He was made ... wait."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Was made — пассив от make somebody do something.",
+            "kk": "Was made — make somebody do something құрылымының ырықсыз түрі.",
+            "en": "Was made is the passive of make somebody do something."
+          },
+          {
+            "ru": "В активном make + object + V1, в пассиве be made + to + V1.",
+            "kk": "Белсендіде make + object + V1, ырықсызда be made + to + V1.",
+            "en": "Active make + object + base verb; passive be made + to-infinitive."
+          },
+          {
+            "en": "Passive of 'make somebody do something' becomes 'somebody was made to do something'.",
+            "ru": "В активе make somebody apologize используется без to. В пассиве возвращается to: was made to apologize.",
+            "kk": "Белсенді түрде make somebody apologize to-сыз қолданылады. Ырықсыз түрде to қайта келеді: was made to apologize."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: He was made to apologize publicly for his mistake.",
+          "kk": "Тексер: He was made to apologize publicly for his mistake.",
+          "en": "Check: He was made to apologize publicly for his mistake."
+        },
+        "trap": {
+          "ru": "Apologize без to подходит активу, но не этому пассиву.",
+          "kk": "Apologize to-сыз белсенді түрге сай, бұл ырықсызға емес.",
+          "en": "Bare apologize fits active make, not this passive."
+        },
+        "alternative": {
+          "ru": "Преобразуй They made him wait в He was made ... wait.",
+          "kk": "They made him wait сөйлемін He was made ... wait түріне өзгерт.",
+          "en": "Transform They made him wait into He was made ... wait."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: They made her repeat the answer. She was made ___ the answer. (repeat)",
+            "kk": "Бос орынды толтыр: They made her repeat the answer. She was made ___ the answer. (repeat)",
+            "en": "Complete: They made her repeat the answer. She was made ___ the answer. (repeat)"
+          },
+          "answer": "to repeat",
+          "solution": {
+            "ru": "Пассив восстанавливает to: was made to repeat.",
+            "kk": "Ырықсыз түр to-ны қайтарады: was made to repeat.",
+            "en": "The passive restores to: was made to repeat."
+          }
+        },
+        "option_rationales": {
+          "apologize": {
+            "ru": "Apologize без to подходит активу, но не этому пассиву.",
+            "kk": "Apologize to-сыз белсенді түрге сай, бұл ырықсызға емес.",
+            "en": "Bare apologize fits active make, not this passive."
+          },
+          "apologizing": {
+            "ru": "Apologizing не форма после was made в данном значении.",
+            "kk": "Apologizing бұл мағынада was made-ден кейінгі форма емес.",
+            "en": "Apologizing is not selected by was made here."
+          },
+          "to apologize": {
+            "ru": "To apologize — правильный инфинитив в пассиве.",
+            "kk": "To apologize ырықсыз құрылымдағы дұрыс инфинитив.",
+            "en": "To apologize is the required passive complement."
+          },
+          "apologized": {
+            "ru": "Apologized — прошедшая форма, не инфинитив.",
+            "kk": "Apologized өткен шақ формасы, инфинитив емес.",
+            "en": "Apologized is past form, not infinitive."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-03-Q5",
@@ -8808,7 +9200,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Текущий пассивный процесс: am/is/are + being + V3.",
+          "kk": "Қазіргі ырықсыз үдеріс: am/is/are + being + V3.",
+          "en": "Present continuous passive: am/is/are + being + V3."
+        },
+        "hint": {
+          "ru": "Right now показывает процесс; мост не ремонтирует себя.",
+          "kk": "Right now үдерісті көрсетеді; көпір өзін жөндемейді.",
+          "en": "Right now marks an ongoing action; the bridge receives repair."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Right now показывает процесс; мост не ремонтирует себя.",
+            "kk": "Right now үдерісті көрсетеді; көпір өзін жөндемейді.",
+            "en": "Right now marks an ongoing action; the bridge receives repair."
+          },
+          {
+            "ru": "Текущий пассивный процесс: am/is/are + being + V3.",
+            "kk": "Қазіргі ырықсыз үдеріс: am/is/are + being + V3.",
+            "en": "Present continuous passive: am/is/are + being + V3."
+          },
+          {
+            "ru": "Преобразуй Workers are repairing the road в The road ...",
+            "kk": "Workers are repairing the road сөйлемін The road ... түріне өзгерт.",
+            "en": "Transform Workers are repairing the road into The road ..."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Right now показывает процесс; мост не ремонтирует себя.",
+            "kk": "Right now үдерісті көрсетеді; көпір өзін жөндемейді.",
+            "en": "Right now marks an ongoing action; the bridge receives repair."
+          },
+          {
+            "ru": "Текущий пассивный процесс: am/is/are + being + V3.",
+            "kk": "Қазіргі ырықсыз үдеріс: am/is/are + being + V3.",
+            "en": "Present continuous passive: am/is/are + being + V3."
+          },
+          {
+            "en": "A passive action happening now uses Present Continuous passive 'is being repaired'.",
+            "ru": "Right now указывает на процесс, мост — объект ремонта. Present Continuous Passive: is being repaired.",
+            "kk": "Right now жүріп жатқан әрекетті көрсетеді, көпір — жөндеу нысаны. Present Continuous Passive: is being repaired."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: The old bridge is being repaired right now, so drivers must use the detour.",
+          "kk": "Тексер: The old bridge is being repaired right now, so drivers must use the detour.",
+          "en": "Check: The old bridge is being repaired right now, so drivers must use the detour."
+        },
+        "trap": {
+          "ru": "Repairs — активное настоящее, а мост не исполнитель.",
+          "kk": "Repairs белсенді осы шақ, көпір орындаушы емес.",
+          "en": "Repairs is active present; the bridge is not the agent."
+        },
+        "alternative": {
+          "ru": "Преобразуй Workers are repairing the road в The road ...",
+          "kk": "Workers are repairing the road сөйлемін The road ... түріне өзгерт.",
+          "en": "Transform Workers are repairing the road into The road ..."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The classroom ___ right now. (paint; present continuous passive)",
+            "kk": "Бос орынды толтыр: The classroom ___ right now. (paint; present continuous passive)",
+            "en": "Complete: The classroom ___ right now. (paint; present continuous passive)"
+          },
+          "answer": "is being painted",
+          "solution": {
+            "ru": "Classroom жекеше/единственное число: is + being + painted.",
+            "kk": "Classroom жекеше: is + being + painted.",
+            "en": "Classroom is singular: is + being + painted."
+          }
+        },
+        "option_rationales": {
+          "repairs": {
+            "ru": "Repairs — активное настоящее, а мост не исполнитель.",
+            "kk": "Repairs белсенді осы шақ, көпір орындаушы емес.",
+            "en": "Repairs is active present; the bridge is not the agent."
+          },
+          "is being repaired": {
+            "ru": "Is being repaired выражает текущий пассивный процесс.",
+            "kk": "Is being repaired қазіргі ырықсыз үдерісті білдіреді.",
+            "en": "Is being repaired is ongoing present passive."
+          },
+          "has been repair": {
+            "ru": "Has been repair содержит V1 вместо V3 и не показывает нужный текущий процесс.",
+            "kk": "Has been repair V3 орнына V1 қолданады әрі қажетті үдерісті көрсетпейді.",
+            "en": "Has been repair uses a base verb instead of a participle and lacks the required ongoing aspect."
+          },
+          "was repairing": {
+            "ru": "Was repairing — прошлый активный процесс.",
+            "kk": "Was repairing өткен белсенді үдеріс.",
+            "en": "Was repairing is past active progressive."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-05-Q1",
@@ -8833,7 +9323,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Although/even though + clause; despite/in spite of + noun phrase или V-ing.",
+          "kk": "Although/even though + сөйлем; despite/in spite of + есім тобы не V-ing.",
+          "en": "Although/even though + clause; despite/in spite of + noun phrase or V-ing."
+        },
+        "hint": {
+          "ru": "После пропуска есть it + was raining — полноценное придаточное.",
+          "kk": "Бос орыннан кейін it + was raining толық бағыныңқы сөйлемі бар.",
+          "en": "The blank precedes it + was raining, a complete clause."
+        },
+        "progressive_hints": [
+          {
+            "ru": "После пропуска есть it + was raining — полноценное придаточное.",
+            "kk": "Бос орыннан кейін it + was raining толық бағыныңқы сөйлемі бар.",
+            "en": "The blank precedes it + was raining, a complete clause."
+          },
+          {
+            "ru": "Although/even though + clause; despite/in spite of + noun phrase или V-ing.",
+            "kk": "Although/even though + сөйлем; despite/in spite of + есім тобы не V-ing.",
+            "en": "Although/even though + clause; despite/in spite of + noun phrase or V-ing."
+          },
+          {
+            "ru": "Сравни Despite the cold и Though it was cold.",
+            "kk": "Despite the cold және Though it was cold салыстыр.",
+            "en": "Compare Despite the cold and Though it was cold."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "После пропуска есть it + was raining — полноценное придаточное.",
+            "kk": "Бос орыннан кейін it + was raining толық бағыныңқы сөйлемі бар.",
+            "en": "The blank precedes it + was raining, a complete clause."
+          },
+          {
+            "ru": "Although/even though + clause; despite/in spite of + noun phrase или V-ing.",
+            "kk": "Although/even though + сөйлем; despite/in spite of + есім тобы не V-ing.",
+            "en": "Although/even though + clause; despite/in spite of + noun phrase or V-ing."
+          },
+          {
+            "en": "'Although' introduces a complete subordinate clause; 'despite' and 'in spite of' require a noun phrase or -ing, and 'however' needs independent-clause punctuation.",
+            "ru": "Although вводит полное придаточное it was raining heavily. Despite требует именную группу или -ing; however здесь не подходит по пунктуации.",
+            "kk": "Although it was raining heavily толық бағыныңқы сөйлемін енгізеді. Despite есімдік тіркесті немесе -ing формасын қажет етеді; however мұнда тыныс белгісі жағынан сәйкес емес."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Although it was raining heavily, the team continued playing.",
+          "kk": "Тексер: Although it was raining heavily, the team continued playing.",
+          "en": "Check: Although it was raining heavily, the team continued playing."
+        },
+        "trap": {
+          "ru": "Despite не вводит напрямую полноценное придаточное.",
+          "kk": "Despite толық бағыныңқы сөйлемді тікелей енгізбейді.",
+          "en": "Despite cannot directly introduce a finite clause."
+        },
+        "alternative": {
+          "ru": "Сравни Despite the cold и Though it was cold.",
+          "kk": "Despite the cold және Though it was cold салыстыр.",
+          "en": "Compare Despite the cold and Though it was cold."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ the road was icy, we arrived safely. (Although/Despite)",
+            "kk": "Бос орынды толтыр: ___ the road was icy, we arrived safely. (Although/Despite)",
+            "en": "Complete: ___ the road was icy, we arrived safely. (Although/Despite)"
+          },
+          "answer": "Although",
+          "solution": {
+            "ru": "The road was icy — предложение с подлежащим и сказуемым; Although.",
+            "kk": "The road was icy бастауыш пен баяндауышы бар сөйлем; Although.",
+            "en": "The road was icy is a finite clause; Although."
+          }
+        },
+        "option_rationales": {
+          "Although": {
+            "ru": "Although вводит уступительное придаточное.",
+            "kk": "Although қарсылықты бағыныңқы сөйлемді енгізеді.",
+            "en": "Although introduces a concessive clause."
+          },
+          "Despite": {
+            "ru": "Despite не вводит напрямую полноценное придаточное.",
+            "kk": "Despite толық бағыныңқы сөйлемді тікелей енгізбейді.",
+            "en": "Despite cannot directly introduce a finite clause."
+          },
+          "In spite": {
+            "ru": "In spite требует of и именную группу.",
+            "kk": "In spite of және есім тобын қажет етеді.",
+            "en": "In spite needs of and a noun phrase."
+          },
+          "However": {
+            "ru": "However требует другой связи самостоятельных предложений и пунктуации.",
+            "kk": "However дербес сөйлемдер байланысы мен басқа тыныс белгісін қажет етеді.",
+            "en": "However requires independent-clause linkage and punctuation."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-05-Q2",
@@ -8858,7 +9446,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Despite + noun phrase; although/even though + clause.",
+          "kk": "Despite + есім тобы; although/even though + сөйлем.",
+          "en": "Despite + noun phrase; although/even though + clause."
+        },
+        "hint": {
+          "ru": "The heavy rain — именная группа без личного глагола.",
+          "kk": "The heavy rain жіктелген етістіксіз есім тобы.",
+          "en": "The heavy rain is a noun phrase without a finite verb."
+        },
+        "progressive_hints": [
+          {
+            "ru": "The heavy rain — именная группа без личного глагола.",
+            "kk": "The heavy rain жіктелген етістіксіз есім тобы.",
+            "en": "The heavy rain is a noun phrase without a finite verb."
+          },
+          {
+            "ru": "Despite + noun phrase; although/even though + clause.",
+            "kk": "Despite + есім тобы; although/even though + сөйлем.",
+            "en": "Despite + noun phrase; although/even though + clause."
+          },
+          {
+            "ru": "Замени the heavy rain на it rained heavily и сравни типы конструкций.",
+            "kk": "The heavy rain орнына it rained heavily қойып, құрылым түрлерін салыстыр.",
+            "en": "Replace the heavy rain with it rained heavily and compare structures."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "The heavy rain — именная группа без личного глагола.",
+            "kk": "The heavy rain жіктелген етістіксіз есім тобы.",
+            "en": "The heavy rain is a noun phrase without a finite verb."
+          },
+          {
+            "ru": "Despite + noun phrase; although/even though + clause.",
+            "kk": "Despite + есім тобы; although/even though + сөйлем.",
+            "en": "Despite + noun phrase; although/even though + clause."
+          },
+          {
+            "en": "'Despite' directly precedes the noun phrase 'the heavy rain'; 'although/even though' require a clause.",
+            "ru": "The heavy rain — именная группа, не придаточное предложение. Despite сочетается с ней напрямую; although требует подлежащего и сказуемого.",
+            "kk": "The heavy rain — есімді сөз тіркесі, бағыныңқы сөйлем емес. Despite онымен тікелей тіркеседі; although бастауыш пен баяндауышты қажет етеді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Despite the heavy rain, the match continued.",
+          "kk": "Тексер: Despite the heavy rain, the match continued.",
+          "en": "Check: Despite the heavy rain, the match continued."
+        },
+        "trap": {
+          "ru": "Although требует полноценного придаточного.",
+          "kk": "Although толық бағыныңқы сөйлемді қажет етеді.",
+          "en": "Although requires a clause."
+        },
+        "alternative": {
+          "ru": "Замени the heavy rain на it rained heavily и сравни типы конструкций.",
+          "kk": "The heavy rain орнына it rained heavily қойып, құрылым түрлерін салыстыр.",
+          "en": "Replace the heavy rain with it rained heavily and compare structures."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: ___ the noise, she concentrated. (Although/Despite)",
+            "kk": "Бос орынды толтыр: ___ the noise, she concentrated. (Although/Despite)",
+            "en": "Complete: ___ the noise, she concentrated. (Although/Despite)"
+          },
+          "answer": "Despite",
+          "solution": {
+            "ru": "The noise — именная группа; Despite.",
+            "kk": "The noise есім тобы; Despite.",
+            "en": "The noise is a noun phrase; Despite."
+          }
+        },
+        "option_rationales": {
+          "Although": {
+            "ru": "Although требует полноценного придаточного.",
+            "kk": "Although толық бағыныңқы сөйлемді қажет етеді.",
+            "en": "Although requires a clause."
+          },
+          "Even though": {
+            "ru": "Even though также требует придаточного.",
+            "kk": "Even though де бағыныңқы сөйлемді қажет етеді.",
+            "en": "Even though requires a clause too."
+          },
+          "Despite": {
+            "ru": "Despite правильно сочетается с noun phrase.",
+            "kk": "Despite есім тобымен дұрыс тіркеседі.",
+            "en": "Despite takes a noun phrase."
+          },
+          "Whereas": {
+            "ru": "Whereas вводит придаточное противопоставления, не именную группу.",
+            "kk": "Whereas қарама-қарсы бағыныңқы сөйлемді енгізеді, есім тобын емес.",
+            "en": "Whereas introduces a contrasting clause, not a noun phrase."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-05-Q3",
@@ -8883,7 +9569,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Fronted Not only + auxiliary + subject + V1; Past Simple использует did.",
+          "kk": "Бастапқы Not only + auxiliary + subject + V1; Past Simple did қолданады.",
+          "en": "Fronted Not only + auxiliary + subject + base verb; past simple uses did."
+        },
+        "hint": {
+          "ru": "Not only вынесено в начало; but he also helped устанавливает прошлое.",
+          "kk": "Not only басына шығарылған; but he also helped өткен шақты көрсетеді.",
+          "en": "Not only is fronted; but he also helped establishes past time."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Not only вынесено в начало; but he also helped устанавливает прошлое.",
+            "kk": "Not only басына шығарылған; but he also helped өткен шақты көрсетеді.",
+            "en": "Not only is fronted; but he also helped establishes past time."
+          },
+          {
+            "ru": "Fronted Not only + auxiliary + subject + V1; Past Simple использует did.",
+            "kk": "Бастапқы Not only + auxiliary + subject + V1; Past Simple did қолданады.",
+            "en": "Fronted Not only + auxiliary + subject + base verb; past simple uses did."
+          },
+          {
+            "ru": "Сравни He not only helped и Not only did he help.",
+            "kk": "He not only helped және Not only did he help салыстыр.",
+            "en": "Compare He not only helped with Not only did he help."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Not only вынесено в начало; but he also helped устанавливает прошлое.",
+            "kk": "Not only басына шығарылған; but he also helped өткен шақты көрсетеді.",
+            "en": "Not only is fronted; but he also helped establishes past time."
+          },
+          {
+            "ru": "Fronted Not only + auxiliary + subject + V1; Past Simple использует did.",
+            "kk": "Бастапқы Not only + auxiliary + subject + V1; Past Simple did қолданады.",
+            "en": "Fronted Not only + auxiliary + subject + base verb; past simple uses did."
+          },
+          {
+            "en": "Fronted negative/restrictive adverbial 'Not only' causes subject–auxiliary inversion: 'did he finish'.",
+            "ru": "Вынесенное в начало Not only вызывает инверсию: did he finish. После did используется базовая форма finish.",
+            "kk": "Сөйлем басына шығарылған Not only инверсия туғызады: did he finish. Did-тен кейін finish негізгі формасы қолданылады."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Not only did he finish early, but he also helped his classmates.",
+          "kk": "Тексер: Not only did he finish early, but he also helped his classmates.",
+          "en": "Check: Not only did he finish early, but he also helped his classmates."
+        },
+        "trap": {
+          "ru": "He did не выполняет требуемую инверсию.",
+          "kk": "He did қажетті инверсияны орындамайды.",
+          "en": "He did lacks inversion."
+        },
+        "alternative": {
+          "ru": "Сравни He not only helped и Not only did he help.",
+          "kk": "He not only helped және Not only did he help салыстыр.",
+          "en": "Compare He not only helped with Not only did he help."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Not only ___ solve the puzzle, but she also explained it. (she; past inversion)",
+            "kk": "Бос орынды толтыр: Not only ___ solve the puzzle, but she also explained it. (she; past inversion)",
+            "en": "Complete: Not only ___ solve the puzzle, but she also explained it. (she; past inversion)"
+          },
+          "answer": "did she",
+          "solution": {
+            "ru": "Начальное Not only требует did + she + solve.",
+            "kk": "Бастапқы Not only did + she + solve құрылымын қажет етеді.",
+            "en": "Fronted Not only requires did + she + solve."
+          }
+        },
+        "option_rationales": {
+          "he did": {
+            "ru": "He did не выполняет требуемую инверсию.",
+            "kk": "He did қажетті инверсияны орындамайды.",
+            "en": "He did lacks inversion."
+          },
+          "did he": {
+            "ru": "Did he соответствует инверсии в прошлом.",
+            "kk": "Did he өткен шақтағы инверсияға сай.",
+            "en": "Did he has past inversion."
+          },
+          "he has": {
+            "ru": "He has не инвертировано и требует причастия.",
+            "kk": "He has инверсиясыз және есімше қажет.",
+            "en": "He has lacks inversion and would require a participle."
+          },
+          "he does": {
+            "ru": "He does не инвертировано и обозначает настоящее.",
+            "kk": "He does инверсиясыз, осы шақты білдіреді.",
+            "en": "He does lacks inversion and is present."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-05-Q4",
@@ -8908,7 +9692,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Hardly had + subject + V3 ... when + Past Simple: инверсия Past Perfect.",
+          "kk": "Hardly had + subject + V3 ... when + Past Simple: Past Perfect инверсиясы.",
+          "en": "Hardly had + subject + participle ... when + past simple: past perfect inversion."
+        },
+        "hint": {
+          "ru": "Hardly ... when связывает два почти последовательных прошлых события.",
+          "kk": "Hardly ... when қатар болған екі өткен оқиғаны байланыстырады.",
+          "en": "Hardly ... when links two closely successive past events."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Hardly ... when связывает два почти последовательных прошлых события.",
+            "kk": "Hardly ... when қатар болған екі өткен оқиғаны байланыстырады.",
+            "en": "Hardly ... when links two closely successive past events."
+          },
+          {
+            "ru": "Hardly had + subject + V3 ... when + Past Simple: инверсия Past Perfect.",
+            "kk": "Hardly had + subject + V3 ... when + Past Simple: Past Perfect инверсиясы.",
+            "en": "Hardly had + subject + participle ... when + past simple: past perfect inversion."
+          },
+          {
+            "ru": "Сравни We had hardly sat down when ... и Hardly ... we sat down when ...",
+            "kk": "We had hardly sat down when ... және Hardly ... we sat down when ... салыстыр.",
+            "en": "Compare normal order with fronted Hardly."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Hardly ... when связывает два почти последовательных прошлых события.",
+            "kk": "Hardly ... when қатар болған екі өткен оқиғаны байланыстырады.",
+            "en": "Hardly ... when links two closely successive past events."
+          },
+          {
+            "ru": "Hardly had + subject + V3 ... when + Past Simple: инверсия Past Perfect.",
+            "kk": "Hardly had + subject + V3 ... when + Past Simple: Past Perfect инверсиясы.",
+            "en": "Hardly had + subject + participle ... when + past simple: past perfect inversion."
+          },
+          {
+            "en": "The inversion pattern 'Hardly had + subject + past participle ... when ...' expresses quick sequence in the past.",
+            "ru": "Hardly в начале требует инверсии had + subject + past participle; when вводит следующее событие.",
+            "kk": "Сөйлем басындағы Hardly had + subject + past participle инверсиясын қажет етеді; when кейінгі оқиғаны енгізеді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Hardly had we arrived when the lights went out.",
+          "kk": "Тексер: Hardly had we arrived when the lights went out.",
+          "en": "Check: Hardly had we arrived when the lights went out."
+        },
+        "trap": {
+          "ru": "Have обозначает Present Perfect, не прошлую последовательность.",
+          "kk": "Have Present Perfect-ті білдіреді, өткен ретті емес.",
+          "en": "Have marks present perfect, not the past sequence."
+        },
+        "alternative": {
+          "ru": "Сравни We had hardly sat down when ... и Hardly ... we sat down when ...",
+          "kk": "We had hardly sat down when ... және Hardly ... we sat down when ... салыстыр.",
+          "en": "Compare normal order with fronted Hardly."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: Hardly ___ she sat down when the bell rang. (past perfect inversion)",
+            "kk": "Бос орынды толтыр: Hardly ___ she sat down when the bell rang. (past perfect inversion)",
+            "en": "Complete: Hardly ___ she sat down when the bell rang. (past perfect inversion)"
+          },
+          "answer": "had",
+          "solution": {
+            "ru": "Hardly had she sat down: had + subject + V3.",
+            "kk": "Hardly had she sat down: had + subject + V3.",
+            "en": "Hardly had she sat down uses past perfect inversion."
+          }
+        },
+        "option_rationales": {
+          "had": {
+            "ru": "Had перед we создаёт Past Perfect с инверсией.",
+            "kk": "Had we алдында инверсиялы Past Perfect жасайды.",
+            "en": "Had before we creates past perfect inversion."
+          },
+          "have": {
+            "ru": "Have обозначает Present Perfect, не прошлую последовательность.",
+            "kk": "Have Present Perfect-ті білдіреді, өткен ретті емес.",
+            "en": "Have marks present perfect, not the past sequence."
+          },
+          "will": {
+            "ru": "Will обозначает будущее и не сочетается с arrived здесь.",
+            "kk": "Will болашақты білдіреді және мұнда arrived-пен үйлеспейді.",
+            "en": "Will is future and cannot take arrived here."
+          },
+          "are": {
+            "ru": "Are не образует нужной перфектной конструкции.",
+            "kk": "Are қажетті перфект құрылымын жасамайды.",
+            "en": "Are cannot form the required perfect construction."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-05-Q5",
@@ -8933,7 +9815,105 @@
       },
       "quality": "legacy_import_candidate",
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Cleft: It was + focused person + who/that + verb; who играет роль подлежащего.",
+          "kk": "Cleft: It was + айқындалған адам + who/that + verb; who бастауыш қызметінде.",
+          "en": "Cleft: It was + focused person + who/that + verb; who acts as subject."
+        },
+        "hint": {
+          "ru": "It was Maria ... выделяет человека, выполнившего действие solved.",
+          "kk": "It was Maria ... solved әрекетін орындаған адамды айқындайды.",
+          "en": "It was Maria ... highlights the person who solved it."
+        },
+        "progressive_hints": [
+          {
+            "ru": "It was Maria ... выделяет человека, выполнившего действие solved.",
+            "kk": "It was Maria ... solved әрекетін орындаған адамды айқындайды.",
+            "en": "It was Maria ... highlights the person who solved it."
+          },
+          {
+            "ru": "Cleft: It was + focused person + who/that + verb; who играет роль подлежащего.",
+            "kk": "Cleft: It was + айқындалған адам + who/that + verb; who бастауыш қызметінде.",
+            "en": "Cleft: It was + focused person + who/that + verb; who acts as subject."
+          },
+          {
+            "ru": "В обычном порядке Maria solved the puzzle. Найди относительное слово для Maria как исполнителя.",
+            "kk": "Қалыпты ретте Maria solved the puzzle. Maria орындаушысына сәйкес қатыстық сөзді тап.",
+            "en": "In Maria solved the puzzle, find the relative word for Maria as agent."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "It was Maria ... выделяет человека, выполнившего действие solved.",
+            "kk": "It was Maria ... solved әрекетін орындаған адамды айқындайды.",
+            "en": "It was Maria ... highlights the person who solved it."
+          },
+          {
+            "ru": "Cleft: It was + focused person + who/that + verb; who играет роль подлежащего.",
+            "kk": "Cleft: It was + айқындалған адам + who/that + verb; who бастауыш қызметінде.",
+            "en": "Cleft: It was + focused person + who/that + verb; who acts as subject."
+          },
+          {
+            "en": "Cleft sentence highlights the person who performed the action: 'It was Maria who solved...'.",
+            "ru": "Расщеплённое предложение It was Maria who... выделяет исполнителя. Who — подлежащее при solved; whom был бы дополнением.",
+            "kk": "It was Maria who... айқындаушы құрылымы орындаушыны ерекше көрсетеді. Who — solved етістігінің бастауышы; whom толықтауыш болар еді."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: It was Maria who solved the puzzle, not the other students.",
+          "kk": "Тексер: It was Maria who solved the puzzle, not the other students.",
+          "en": "Check: It was Maria who solved the puzzle, not the other students."
+        },
+        "trap": {
+          "ru": "Whom — объектная форма, а здесь нужно подлежащее.",
+          "kk": "Whom толықтауыш формасы, мұнда бастауыш керек.",
+          "en": "Whom is an object form, but a subject is needed."
+        },
+        "alternative": {
+          "ru": "В обычном порядке Maria solved the puzzle. Найди относительное слово для Maria как исполнителя.",
+          "kk": "Қалыпты ретте Maria solved the puzzle. Maria орындаушысына сәйкес қатыстық сөзді тап.",
+          "en": "In Maria solved the puzzle, find the relative word for Maria as agent."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: It was Aida ___ found the missing book. (who/whom)",
+            "kk": "Бос орынды толтыр: It was Aida ___ found the missing book. (who/whom)",
+            "en": "Complete: It was Aida ___ found the missing book. (who/whom)"
+          },
+          "answer": "who",
+          "solution": {
+            "ru": "Aida выполняет found; who — подлежащее.",
+            "kk": "Aida found әрекетін орындайды; who бастауыш.",
+            "en": "Aida performs found; who is the subject."
+          }
+        },
+        "option_rationales": {
+          "whom": {
+            "ru": "Whom — объектная форма, а здесь нужно подлежащее.",
+            "kk": "Whom толықтауыш формасы, мұнда бастауыш керек.",
+            "en": "Whom is an object form, but a subject is needed."
+          },
+          "whose": {
+            "ru": "Whose выражает принадлежность и требует подходящего существительного.",
+            "kk": "Whose тиесілікті білдіреді және сәйкес зат есімді қажет етеді.",
+            "en": "Whose expresses possession and needs a suitable noun."
+          },
+          "who": {
+            "ru": "Who обозначает человека в роли подлежащего solved.",
+            "kk": "Who solved бастауышы болған адамды білдіреді.",
+            "en": "Who refers to the person as subject of solved."
+          },
+          "which": {
+            "ru": "Which обычно относится к предмету, не человеку в этой конструкции.",
+            "kk": "Which бұл құрылымда әдетте адамға емес, затқа қатысты.",
+            "en": "Which normally refers to things, not a person here."
+          }
+        }
+      }
     }
   ]
 }

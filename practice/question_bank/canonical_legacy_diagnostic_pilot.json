@@ -2651,7 +2651,105 @@
         "en": "Alex is physically present in Almaty now, so simultaneous presence in Paris is impossible: can't be. Must be would express a strong positive deduction."
       },
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Can't + V1: сильный отрицательный вывод о настоящем; must + V1 — сильный положительный.",
+          "kk": "Can't + V1 қазіргі шақтағы мүмкін еместік туралы қорытынды; must + V1 күшті оң қорытынды.",
+          "en": "Can't + base verb marks a strong negative deduction; must marks a positive one."
+        },
+        "hint": {
+          "ru": "Alex физически находится рядом в Алматы, значит одновременное присутствие в Париже невозможно.",
+          "kk": "Alex Алматыда қасында отыр, демек сол сәтте Парижде болуы мүмкін емес.",
+          "en": "Alex is physically in Almaty, ruling out Paris at the same time."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Alex физически находится рядом в Алматы, значит одновременное присутствие в Париже невозможно.",
+            "kk": "Alex Алматыда қасында отыр, демек сол сәтте Парижде болуы мүмкін емес.",
+            "en": "Alex is physically in Almaty, ruling out Paris at the same time."
+          },
+          {
+            "ru": "Can't + V1: сильный отрицательный вывод о настоящем; must + V1 — сильный положительный.",
+            "kk": "Can't + V1 қазіргі шақтағы мүмкін еместік туралы қорытынды; must + V1 күшті оң қорытынды.",
+            "en": "Can't + base verb marks a strong negative deduction; must marks a positive one."
+          },
+          {
+            "ru": "Сравни He must be here при подтверждении и He can't be there при противоречии.",
+            "kk": "Расталған He must be here және қайшылықтағы He can't be there салыстыр.",
+            "en": "Compare evidence supporting a location with evidence ruling it out."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Alex физически находится рядом в Алматы, значит одновременное присутствие в Париже невозможно.",
+            "kk": "Alex Алматыда қасында отыр, демек сол сәтте Парижде болуы мүмкін емес.",
+            "en": "Alex is physically in Almaty, ruling out Paris at the same time."
+          },
+          {
+            "ru": "Can't + V1: сильный отрицательный вывод о настоящем; must + V1 — сильный положительный.",
+            "kk": "Can't + V1 қазіргі шақтағы мүмкін еместік туралы қорытынды; must + V1 күшті оң қорытынды.",
+            "en": "Can't + base verb marks a strong negative deduction; must marks a positive one."
+          },
+          {
+            "ru": "Физически невозможное предположение в настоящем: can't be. Must be означает сильную уверенность в противоположном.",
+            "kk": "Alex дәл қазір Алматыда отыр. Сондықтан оның сол сәтте Парижде болуы мүмкін емес: can't be. Must be керісінше күшті оң болжамды білдіреді.",
+            "en": "Alex is physically present in Almaty now, so simultaneous presence in Paris is impossible: can't be. Must be would express a strong positive deduction."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: Alex is sitting next to me in Almaty right now. He can't be in Paris right now.",
+          "kk": "Тексер: Alex is sitting next to me in Almaty right now. He can't be in Paris right now.",
+          "en": "Check: Alex is sitting next to me in Almaty right now. He can't be in Paris right now."
+        },
+        "trap": {
+          "ru": "Must be утверждает сильную уверенность в Париже, вопреки факту.",
+          "kk": "Must be дерекке қайшы Парижде екеніне күшті сенім білдіреді.",
+          "en": "Must be asserts strong confidence contrary to the evidence."
+        },
+        "alternative": {
+          "ru": "Сравни He must be here при подтверждении и He can't be there при противоречии.",
+          "kk": "Расталған He must be here және қайшылықтағы He can't be there салыстыр.",
+          "en": "Compare evidence supporting a location with evidence ruling it out."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I can see Lena in this room. She ___ be on the other side of town at this instant. (can't/must)",
+            "kk": "Бос орынды толтыр: I can see Lena in this room. She ___ be on the other side of town at this instant. (can't/must)",
+            "en": "Complete: I can see Lena in this room. She ___ be on the other side of town at this instant. (can't/must)"
+          },
+          "answer": "can't",
+          "solution": {
+            "ru": "Физическое присутствие исключает другое место: can't be.",
+            "kk": "Нақты қатысу басқа орынды жоққа шығарады: can't be.",
+            "en": "Physical presence rules out the other location: can't be."
+          }
+        },
+        "option_rationales": {
+          "can't": {
+            "ru": "Can't be выражает невозможность.",
+            "kk": "Can't be мүмкін еместікті білдіреді.",
+            "en": "Can't be expresses impossibility."
+          },
+          "must": {
+            "ru": "Must be утверждает сильную уверенность в Париже, вопреки факту.",
+            "kk": "Must be дерекке қайшы Парижде екеніне күшті сенім білдіреді.",
+            "en": "Must be asserts strong confidence contrary to the evidence."
+          },
+          "might": {
+            "ru": "Might be выражает возможность, исключённую контекстом.",
+            "kk": "Might be мәнмәтін жоққа шығарған мүмкіндікті білдіреді.",
+            "en": "Might be expresses a possibility ruled out by the context."
+          },
+          "should": {
+            "ru": "Should be выражает ожидание, не невозможность.",
+            "kk": "Should be мүмкін еместікті емес, күтілімді білдіреді.",
+            "en": "Should be expresses expectation, not impossibility."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-04-Q2",
@@ -2676,7 +2774,105 @@
         "en": "Excellent results and months of study support a strong deduction about the past: must have plus past participle. This expresses inference, not obligation."
       },
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Must have + V3 выражает сильный вывод о прошлом, а не обязанность.",
+          "kk": "Must have + V3 өткен шақ туралы күшті қорытындыны білдіреді, міндетті емес.",
+          "en": "Must have + participle expresses a strong past deduction, not obligation."
+        },
+        "hint": {
+          "ru": "Excellent results и months of studying служат доказательством прошлой подготовки.",
+          "kk": "Excellent results және months of studying өткен дайындықтың дәлелі.",
+          "en": "Excellent results and months of study support a past inference."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Excellent results и months of studying служат доказательством прошлой подготовки.",
+            "kk": "Excellent results және months of studying өткен дайындықтың дәлелі.",
+            "en": "Excellent results and months of study support a past inference."
+          },
+          {
+            "ru": "Must have + V3 выражает сильный вывод о прошлом, а не обязанность.",
+            "kk": "Must have + V3 өткен шақ туралы күшті қорытындыны білдіреді, міндетті емес.",
+            "en": "Must have + participle expresses a strong past deduction, not obligation."
+          },
+          {
+            "ru": "Отдели наблюдаемый результат от предполагаемой причины; причина произошла раньше.",
+            "kk": "Байқалған нәтижені болжалды себептен ажырат; себеп бұрын болды.",
+            "en": "Separate the observed result from the inferred earlier cause."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Excellent results и months of studying служат доказательством прошлой подготовки.",
+            "kk": "Excellent results және months of studying өткен дайындықтың дәлелі.",
+            "en": "Excellent results and months of study support a past inference."
+          },
+          {
+            "ru": "Must have + V3 выражает сильный вывод о прошлом, а не обязанность.",
+            "kk": "Must have + V3 өткен шақ туралы күшті қорытындыны білдіреді, міндетті емес.",
+            "en": "Must have + participle expresses a strong past deduction, not obligation."
+          },
+          {
+            "ru": "Сильный логический вывод о прошлом: must have + past participle → must have prepared.",
+            "kk": "Жоғары нәтиже мен ұзақ дайындық өткен әрекет туралы күшті қорытындыға негіз болады: must have + past participle. Бұл міндет емес, болжам.",
+            "en": "Excellent results and months of study support a strong deduction about the past: must have plus past participle. This expresses inference, not obligation."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: The exam results are excellent; after months of studying, Mira must have prepared very thoroughly.",
+          "kk": "Тексер: The exam results are excellent; after months of studying, Mira must have prepared very thoroughly.",
+          "en": "Check: The exam results are excellent; after months of studying, Mira must have prepared very thoroughly."
+        },
+        "trap": {
+          "ru": "Can't have отрицает прошлую подготовку вопреки данным.",
+          "kk": "Can't have дерекке қайшы өткен дайындықты жоққа шығарады.",
+          "en": "Can't have denies the preparation contrary to the evidence."
+        },
+        "alternative": {
+          "ru": "Отдели наблюдаемый результат от предполагаемой причины; причина произошла раньше.",
+          "kk": "Байқалған нәтижені болжалды себептен ажырат; себеп бұрын болды.",
+          "en": "Separate the observed result from the inferred earlier cause."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: The road is soaked; the sky was dark all night. It ___ rained. (strong deduction: must have/can't have)",
+            "kk": "Бос орынды толтыр: The road is soaked; the sky was dark all night. It ___ rained. (strong deduction: must have/can't have)",
+            "en": "Complete: The road is soaked; the sky was dark all night. It ___ rained. (strong deduction: must have/can't have)"
+          },
+          "answer": "must have",
+          "solution": {
+            "ru": "Наблюдаемый результат поддерживает вывод: must have rained.",
+            "kk": "Байқалған нәтиже қорытындыны қолдайды: must have rained.",
+            "en": "The observed result supports must have rained."
+          }
+        },
+        "option_rationales": {
+          "can't have": {
+            "ru": "Can't have отрицает прошлую подготовку вопреки данным.",
+            "kk": "Can't have дерекке қайшы өткен дайындықты жоққа шығарады.",
+            "en": "Can't have denies the preparation contrary to the evidence."
+          },
+          "must have": {
+            "ru": "Must have перед prepared образует сильный прошлый вывод.",
+            "kk": "Must have prepared алдында күшті өткен қорытынды жасайды.",
+            "en": "Must have before prepared forms a strong past deduction."
+          },
+          "must": {
+            "ru": "Must prepared неверно: после must нужна основная форма.",
+            "kk": "Must prepared қате: must-тен кейін негізгі форма қажет.",
+            "en": "Must prepared is invalid: must takes a base verb."
+          },
+          "shouldn't have": {
+            "ru": "Shouldn't have выражает отрицательную оценку прошлого действия, не нужный вывод.",
+            "kk": "Shouldn't have өткен әрекетке теріс баға береді, қажетті қорытынды емес.",
+            "en": "Shouldn't have criticizes a past action rather than inferring it."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-04-Q3",
@@ -2701,7 +2897,105 @@
         "en": "Ignoring the instructions caused failure. Should have read expresses regret about a better past action that was not taken. Must have would express a deduction."
       },
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Should have + V3 выражает сожаление или критику несделанного правильного действия.",
+          "kk": "Should have + V3 орындалмаған дұрыс әрекетке өкініш не сын білдіреді.",
+          "en": "Should have + participle expresses regret or criticism about a better past action."
+        },
+        "hint": {
+          "ru": "I failed because I ignored the instructions — ошибка уже произошла.",
+          "kk": "I failed because I ignored the instructions — қате бұрын болды.",
+          "en": "I failed because I ignored the instructions describes a past mistake."
+        },
+        "progressive_hints": [
+          {
+            "ru": "I failed because I ignored the instructions — ошибка уже произошла.",
+            "kk": "I failed because I ignored the instructions — қате бұрын болды.",
+            "en": "I failed because I ignored the instructions describes a past mistake."
+          },
+          {
+            "ru": "Should have + V3 выражает сожаление или критику несделанного правильного действия.",
+            "kk": "Should have + V3 орындалмаған дұрыс әрекетке өкініш не сын білдіреді.",
+            "en": "Should have + participle expresses regret or criticism about a better past action."
+          },
+          {
+            "ru": "Сравни I should read now и I should have read yesterday.",
+            "kk": "I should read now және I should have read yesterday салыстыр.",
+            "en": "Compare present advice with retrospective regret."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "I failed because I ignored the instructions — ошибка уже произошла.",
+            "kk": "I failed because I ignored the instructions — қате бұрын болды.",
+            "en": "I failed because I ignored the instructions describes a past mistake."
+          },
+          {
+            "ru": "Should have + V3 выражает сожаление или критику несделанного правильного действия.",
+            "kk": "Should have + V3 орындалмаған дұрыс әрекетке өкініш не сын білдіреді.",
+            "en": "Should have + participle expresses regret or criticism about a better past action."
+          },
+          {
+            "ru": "Упрёк или сожаление о несделанном действии: should have + past participle. Must have — вывод о прошлом, не сожаление.",
+            "kk": "Нұсқауды оқымау сәтсіздікке әкелді. Should have read орындалмаған дұрыс әрекетке өкініш білдіреді. Must have өткен жағдай туралы қорытынды білдірер еді.",
+            "en": "Ignoring the instructions caused failure. Should have read expresses regret about a better past action that was not taken. Must have would express a deduction."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: I failed the quiz because I ignored the instructions. I should have read them more carefully.",
+          "kk": "Тексер: I failed the quiz because I ignored the instructions. I should have read them more carefully.",
+          "en": "Check: I failed the quiz because I ignored the instructions. I should have read them more carefully."
+        },
+        "trap": {
+          "ru": "Must have read выражало бы вывод о прошлом, противоречащий игнорированию.",
+          "kk": "Must have read елемеу дерегіне қайшы өткен қорытынды білдірер еді.",
+          "en": "Must have read would infer an action contrary to the stated omission."
+        },
+        "alternative": {
+          "ru": "Сравни I should read now и I should have read yesterday.",
+          "kk": "I should read now және I should have read yesterday салыстыр.",
+          "en": "Compare present advice with retrospective regret."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I missed the deadline. I ___ started earlier. (regret: should have/must have)",
+            "kk": "Бос орынды толтыр: I missed the deadline. I ___ started earlier. (regret: should have/must have)",
+            "en": "Complete: I missed the deadline. I ___ started earlier. (regret: should have/must have)"
+          },
+          "answer": "should have",
+          "solution": {
+            "ru": "Сожаление о прошлом: should have + started.",
+            "kk": "Өткенге өкініш: should have + started.",
+            "en": "Past regret: should have + started."
+          }
+        },
+        "option_rationales": {
+          "must have": {
+            "ru": "Must have read выражало бы вывод о прошлом, противоречащий игнорированию.",
+            "kk": "Must have read елемеу дерегіне қайшы өткен қорытынды білдірер еді.",
+            "en": "Must have read would infer an action contrary to the stated omission."
+          },
+          "should have": {
+            "ru": "Should have read выражает сожаление о несделанном.",
+            "kk": "Should have read орындалмаған әрекетке өкініш білдіреді.",
+            "en": "Should have read expresses regret about the omission."
+          },
+          "can have": {
+            "ru": "Can have read не выражает необходимой ретроспективной оценки.",
+            "kk": "Can have read қажетті өткен бағалауды білдірмейді.",
+            "en": "Can have read does not express retrospective regret."
+          },
+          "may": {
+            "ru": "May read относится к возможности/разрешению, а не сожалению о прошлом.",
+            "kk": "May read мүмкіндікке/рұқсатқа қатысты, өткен өкінішке емес.",
+            "en": "May read indicates possibility or permission, not past regret."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-04-Q4",
@@ -2726,7 +3020,105 @@
         "en": "I don't know signals uncertainty about the cause. Might have left expresses a past possibility. Must have would express substantially greater certainty."
       },
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Might have + V3 выражает возможное прошлое событие; must have — сильный вывод.",
+          "kk": "Might have + V3 ықтимал өткен оқиғаны, must have күшті қорытындыны білдіреді.",
+          "en": "Might have + participle marks past possibility; must have a strong deduction."
+        },
+        "hint": {
+          "ru": "I don't know показывает неуверенность в причине включённого света.",
+          "kk": "I don't know жарықтың қосылу себебіне сенімсіздікті көрсетеді.",
+          "en": "I don't know signals uncertainty about why the lights are on."
+        },
+        "progressive_hints": [
+          {
+            "ru": "I don't know показывает неуверенность в причине включённого света.",
+            "kk": "I don't know жарықтың қосылу себебіне сенімсіздікті көрсетеді.",
+            "en": "I don't know signals uncertainty about why the lights are on."
+          },
+          {
+            "ru": "Might have + V3 выражает возможное прошлое событие; must have — сильный вывод.",
+            "kk": "Might have + V3 ықтимал өткен оқиғаны, must have күшті қорытындыны білдіреді.",
+            "en": "Might have + participle marks past possibility; must have a strong deduction."
+          },
+          {
+            "ru": "Выбери степень уверенности, а не обязанность. Have left уже дано.",
+            "kk": "Міндетті емес, сенім дәрежесін таңда. Have left берілген.",
+            "en": "Choose certainty level, not obligation; have left is supplied."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "I don't know показывает неуверенность в причине включённого света.",
+            "kk": "I don't know жарықтың қосылу себебіне сенімсіздікті көрсетеді.",
+            "en": "I don't know signals uncertainty about why the lights are on."
+          },
+          {
+            "ru": "Might have + V3 выражает возможное прошлое событие; must have — сильный вывод.",
+            "kk": "Might have + V3 ықтимал өткен оқиғаны, must have күшті қорытындыны білдіреді.",
+            "en": "Might have + participle marks past possibility; must have a strong deduction."
+          },
+          {
+            "ru": "Неуверенная возможность в прошлом: might have left. Must have выразило бы намного более сильную уверенность, которой в контексте нет.",
+            "kk": "I don't know себебінің белгісіз екенін көрсетеді. Might have left өткендегі мүмкіндікті білдіреді. Must have әлдеқайда күшті сенімді білдірер еді.",
+            "en": "I don't know signals uncertainty about the cause. Might have left expresses a past possibility. Must have would express substantially greater certainty."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: I don't know why the lights are on. Someone might have left them on by accident.",
+          "kk": "Тексер: I don't know why the lights are on. Someone might have left them on by accident.",
+          "en": "Check: I don't know why the lights are on. Someone might have left them on by accident."
+        },
+        "trap": {
+          "ru": "Must выражает слишком сильную уверенность для этого контекста.",
+          "kk": "Must бұл мәнмәтінде тым күшті сенімді білдіреді.",
+          "en": "Must conveys stronger certainty than intended."
+        },
+        "alternative": {
+          "ru": "Выбери степень уверенности, а не обязанность. Have left уже дано.",
+          "kk": "Міндетті емес, сенім дәрежесін таңда. Have left берілген.",
+          "en": "Choose certainty level, not obligation; have left is supplied."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I'm not sure why the window is open. Someone ___ have opened it. (might/must; uncertain possibility)",
+            "kk": "Бос орынды толтыр: I'm not sure why the window is open. Someone ___ have opened it. (might/must; uncertain possibility)",
+            "en": "Complete: I'm not sure why the window is open. Someone ___ have opened it. (might/must; uncertain possibility)"
+          },
+          "answer": "might",
+          "solution": {
+            "ru": "Неуверенная гипотеза о прошлом: might have opened.",
+            "kk": "Өткенге қатысты сенімсіз болжам: might have opened.",
+            "en": "Uncertain past possibility: might have opened."
+          }
+        },
+        "option_rationales": {
+          "must": {
+            "ru": "Must выражает слишком сильную уверенность для этого контекста.",
+            "kk": "Must бұл мәнмәтінде тым күшті сенімді білдіреді.",
+            "en": "Must conveys stronger certainty than intended."
+          },
+          "might": {
+            "ru": "Might выражает возможную, но не подтверждённую причину.",
+            "kk": "Might ықтимал, бірақ расталмаған себепті білдіреді.",
+            "en": "Might expresses a possible but unconfirmed cause."
+          },
+          "can't": {
+            "ru": "Can't исключает возможность без доказательства.",
+            "kk": "Can't дәлелсіз мүмкіндікті жоққа шығарады.",
+            "en": "Can't rules out the possibility without supporting evidence."
+          },
+          "should": {
+            "ru": "Should обычно выражает ожидание или оценку, не нейтральную возможность.",
+            "kk": "Should әдетте күтілім не баға білдіреді, бейтарап мүмкіндік емес.",
+            "en": "Should normally expresses expectation or evaluation, not neutral possibility."
+          }
+        }
+      }
     },
     {
       "id": "D1-EN-B2-04-Q5",
@@ -2751,7 +3143,105 @@
         "en": "Sam was physically in the office at that time, ruling out being on a flight departing from another city simultaneously. Can't have been expresses a negative past deduction."
       },
       "level": "B2",
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Can't have + V3 выражает невозможность прошлого события на основе доказательств.",
+          "kk": "Can't have + V3 дәлелге сүйенген өткен оқиғаның мүмкін еместігін білдіреді.",
+          "en": "Can't have + participle expresses an evidence-based negative past deduction."
+        },
+        "hint": {
+          "ru": "Sam был в офисе в тот же момент, когда рейс вылетал из другого города.",
+          "kk": "Sam басқа қаладан рейс ұшқан дәл сол сәтте кеңседе болған.",
+          "en": "Sam was in the office at the exact time of departure from another city."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Sam был в офисе в тот же момент, когда рейс вылетал из другого города.",
+            "kk": "Sam басқа қаладан рейс ұшқан дәл сол сәтте кеңседе болған.",
+            "en": "Sam was in the office at the exact time of departure from another city."
+          },
+          {
+            "ru": "Can't have + V3 выражает невозможность прошлого события на основе доказательств.",
+            "kk": "Can't have + V3 дәлелге сүйенген өткен оқиғаның мүмкін еместігін білдіреді.",
+            "en": "Can't have + participle expresses an evidence-based negative past deduction."
+          },
+          {
+            "ru": "Сопоставь два места и одно время; have been уже дано.",
+            "kk": "Екі орын мен бір уақытты салыстыр; have been берілген.",
+            "en": "Compare two locations at the same time; have been is supplied."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Sam был в офисе в тот же момент, когда рейс вылетал из другого города.",
+            "kk": "Sam басқа қаладан рейс ұшқан дәл сол сәтте кеңседе болған.",
+            "en": "Sam was in the office at the exact time of departure from another city."
+          },
+          {
+            "ru": "Can't have + V3 выражает невозможность прошлого события на основе доказательств.",
+            "kk": "Can't have + V3 дәлелге сүйенген өткен оқиғаның мүмкін еместігін білдіреді.",
+            "en": "Can't have + participle expresses an evidence-based negative past deduction."
+          },
+          {
+            "ru": "Подтверждённое присутствие в офисе исключает одновременно вылетавший самолёт из другого города: can't have been — отрицательный вывод о прошлом.",
+            "kk": "Sam дәл сол уақытта кеңседе болғандықтан, басқа қаладан ұшқан рейсте болуы мүмкін емес. Can't have been өткендегі мүмкін еместік туралы қорытынды.",
+            "en": "Sam was physically in the office at that time, ruling out being on a flight departing from another city simultaneously. Can't have been expresses a negative past deduction."
+          }
+        ],
+        "check": {
+          "ru": "Проверь: I saw Sam physically in our office at exactly 10 a.m., so he can't have been on a flight departing from another city at the same moment.",
+          "kk": "Тексер: I saw Sam physically in our office at exactly 10 a.m., so he can't have been on a flight departing from another city at the same moment.",
+          "en": "Check: I saw Sam physically in our office at exactly 10 a.m., so he can't have been on a flight departing from another city at the same moment."
+        },
+        "trap": {
+          "ru": "Must выражает положительный вывод, несовместимый с подтверждённым местом.",
+          "kk": "Must расталған орынмен үйлеспейтін оң қорытынды білдіреді.",
+          "en": "Must is a positive deduction inconsistent with the confirmed location."
+        },
+        "alternative": {
+          "ru": "Сопоставь два места и одно время; have been уже дано.",
+          "kk": "Екі орын мен бір уақытты салыстыр; have been берілген.",
+          "en": "Compare two locations at the same time; have been is supplied."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Заполни пропуск: I spoke with her in person at noon here. She ___ have been abroad at noon. (can't/might)",
+            "kk": "Бос орынды толтыр: I spoke with her in person at noon here. She ___ have been abroad at noon. (can't/might)",
+            "en": "Complete: I spoke with her in person at noon here. She ___ have been abroad at noon. (can't/might)"
+          },
+          "answer": "can't",
+          "solution": {
+            "ru": "Подтверждённое присутствие исключает другое место в тот момент: can't have been.",
+            "kk": "Расталған қатысу сол сәтте басқа орынды жоққа шығарады: can't have been.",
+            "en": "Confirmed presence excludes another location at that time: can't have been."
+          }
+        },
+        "option_rationales": {
+          "must": {
+            "ru": "Must выражает положительный вывод, несовместимый с подтверждённым местом.",
+            "kk": "Must расталған орынмен үйлеспейтін оң қорытынды білдіреді.",
+            "en": "Must is a positive deduction inconsistent with the confirmed location."
+          },
+          "might": {
+            "ru": "Might выражает возможность, которую факт исключает.",
+            "kk": "Might дерек жоққа шығарған мүмкіндікті білдіреді.",
+            "en": "Might expresses a possibility the evidence rules out."
+          },
+          "can't": {
+            "ru": "Can't выражает невозможность нахождения на рейсе.",
+            "kk": "Can't рейсте болудың мүмкін еместігін білдіреді.",
+            "en": "Can't expresses impossibility of being on the flight."
+          },
+          "should": {
+            "ru": "Should выражает ожидание, а не логическое исключение.",
+            "kk": "Should логикалық жоққа шығаруды емес, күтілімді білдіреді.",
+            "en": "Should expresses expectation rather than logical exclusion."
+          }
+        }
+      }
     }
   ]
 }

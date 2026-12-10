@@ -18,3 +18,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R6.2C / R5.2
 15 additional A2 diagnostic lessons (30/80 legacy diagnostic and 10/20 English pilot = 40/100 English diagnostic), global EXTRA 749; individual progressive hints 125. Added standalone guided equation lab in MVC and static simulator with integer coefficients in [-24,24], exact rational solutions, degenerate cases, and substitution verification. Existing immediate-result algebra lab retained. New model and browser tests added; predecessor fraction lab CI and successor CI pending. Standalone labs do not write question assistance or mastery events. Independent editorial qualification pending.
+
+## R6.2F B2 diagnostic closure
+25 author candidate EXTRA lessons in B2, 100/100 English diagnostic with H1–H3. Global EXTRA 840/1149 after parallel Quality Engineering additions (baseline 815, not 784). Exact CI and independent review pending. Fraction and equation original commits both passed their two qualification workflows.

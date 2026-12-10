@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(825,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(825,transfers);
+            assertEquals(840,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(840,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -276,6 +276,15 @@ class ExtraLessonTest {
             assertFalse(bank.checkTransfer("de",n,lang,"wrong answer").orElseThrow().correct());
             assertEquals(4,bank.extra("de",n,lang).orElseThrow().options().size());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("de",n,lang,h).orElseThrow().isBlank());
+        }
+    }
+    @Test void diagnosticB2FinalClosure(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var legacy=java.util.List.of("shortened","was accepted","fixed","to repeat","is being painted","Although","Despite","did she","had","who");
+        var pilot=java.util.List.of("can't","must have","should have","might","can't");
+        for(String lang:new String[]{"ru","kk","en"}){
+            for(int n=71;n<=80;n++){assertTrue(bank.checkTransfer("de",n,lang,legacy.get(n-71)).orElseThrow().correct(),"de/"+n);assertEquals(4,bank.extra("de",n,lang).orElseThrow().options().size());for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("de",n,lang,h).orElseThrow().isBlank());}
+            for(int n=21;n<=25;n++){assertTrue(bank.checkTransfer("pi",n,lang,pilot.get(n-21)).orElseThrow().correct(),"pi/"+n);assertEquals(4,bank.extra("pi",n,lang).orElseThrow().options().size());for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("pi",n,lang,h).orElseThrow().isBlank());}
         }
     }
     @Test void transferUsesSeparateAnswer(){
