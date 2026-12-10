@@ -24,7 +24,7 @@ class ExtraLessonTest {
                 if(!e.traceJson().isBlank())traces++;
                 if(!e.transferPrompt().isBlank())transfers++;
             }
-            assertEquals(1201,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1201,transfers);
+            assertEquals(1221,extras);assertEquals(23,graphs);assertEquals(5,triangles);assertEquals(21,traces);assertEquals(1221,transfers);
         }
     }
     @Test void algebraLinearEquationsExtraAndTransferKeys(){
@@ -771,6 +771,19 @@ class ExtraLessonTest {
             assertEquals(4,e.options().size());assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
             for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("ef",n,lang,h).orElseThrow().isBlank());
             assertTrue(bank.checkTransfer("ef",n,lang,transfer.get(n-85)).orElseThrow().correct(),"ef/"+n);
+            assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
+        }
+    }
+    @Test void englishLargeBatchMemoryR71E2(){
+        var bank=new QuestionBank(new ObjectMapper());
+        var primary=java.util.List.of("mine","Where","boxes","third","by","clearly","found","few","It is going to rain.","had to","texting","doesn't it","have already been repaired","to reach","Neither charger worked.","Had the alarm sounded earlier, we would have left sooner.","I needn't have paid.","which","What","did the new process lower");
+        var transfer=java.util.List.of("hers","Where","foxes","second","by","politely","found","few","is going to","had to","drinking","doesn't it","has been painted","to study","Neither","Had","needn't have","which","What","did she write");
+        for(String lang:new String[]{"ru","kk","en"})for(int n=89;n<=108;n++){
+            assertTrue(bank.check("ef",n,lang,primary.get(n-89)).correct(),"ef/"+n);
+            var e=bank.extra("ef",n,lang).orElseThrow();
+            assertEquals(4,e.options().size());assertFalse(e.mnemonic().isBlank());assertFalse(e.recallPrompt().isBlank());
+            for(int h=1;h<=3;h++)assertFalse(bank.progressiveHint("ef",n,lang,h).orElseThrow().isBlank());
+            assertTrue(bank.checkTransfer("ef",n,lang,transfer.get(n-89)).orElseThrow().correct());
             assertFalse(bank.checkTransfer("ef",n,lang,"wrong answer").orElseThrow().correct());
         }
     }

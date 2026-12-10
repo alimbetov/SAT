@@ -17,3 +17,6 @@ Four original RW items 061–064 (one per domain), with localized H1–H3, mnemo
 
 ## RELEASE-R2 — EF 085–088 author increment
 Four new EF candidates, one per provisional A1/A2/B1/B2. EF 88 (22 per level); RW 64; English 252/700; global 1201/1649. All new records have individual localized H1–H3, four rationales, mnemonic, active recall and transfer. Exact normalized stem screen against English banks passed; semantic review pending. Existing records unchanged. Remaining English 448 (212 EF, 236 RW). Exact-SHA CI and independent review pending.
+
+## R7.1E.2 / MEM-R1–R2 — 20-item large batch
+Rebased on concurrent HEAD d002f50; preserve EF 085–088 and append EF 089–108, five candidates per provisional CEFR level. Replaced overlapping negative-any item with ordinal numbers. EF 108 (27 per level), English 272, global 1221; memory coverage 49/272. Remaining English 428 (192 EF, 236 RW). Each new item has trilingual H1–H3, memory anchor, recall prompt, four option rationales and transfer. IDs and existing content preserved. Author checks only; independent semantic review, near-duplicate review, CI and retention evaluation pending. Rule-level overlap with existing items is intentional practice, not evidence of distinct skill coverage. Next increment should prioritize RW.
