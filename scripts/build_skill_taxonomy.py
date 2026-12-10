@@ -496,6 +496,86 @@ SPLIT_CANDIDATES.update({
 # R2C author micro-skill pilot: explicit task objective + worked key check.
 # Evidence is bound to stem, given and key, and is not independent acceptance.
 MICROSKILL_PILOT = {
+  "PV2-DR-GEO-area_volume-1-01": ["identify_area_units","Square centimeters measure two-dimensional area","Units cm² usually signal:","[\"\",[\"length\",\"area\",\"volume\",\"rate\"]]","area"],
+  "PV2-DR-GEO-area_volume-1-02": ["identify_volume_units","Cubic meters measure three-dimensional volume","Units m³ signal:","[\"\",[\"perimeter\",\"area\",\"volume\",\"angle\"]]","volume"],
+  "PV2-DR-GEO-area_volume-1-03": ["rectangle_area","9×4=36","Rectangle length 9, width 4. Find area.","[\"\",[]]","36"],
+  "PV2-DR-GEO-area_volume-1-04": ["rectangle_perimeter","2(7+5)=24","Rectangle sides 7 and 5. Find perimeter.","[\"\",[]]","24"],
+  "PV2-DR-GEO-area_volume-1-05": ["circle_area_radius","π×5²=25π","Circle radius 5 has area kπ. Find k.","[\"\",[]]","25"],
+  "PV2-DR-GEO-area_volume-1-06": ["rectangular_prism_volume","3×4×10=120","Rectangular prism 3×4×10. Find volume.","[\"\",[]]","120"],
+  "PV2-DR-GEO-area_volume-1-07": ["cylinder_volume","π×3²×8=72π","Cylinder r=3,h=8 has volume kπ. Find k.","[\"\",[]]","72"],
+  "PV2-DR-GEO-area_volume-1-08": ["recognize_constant_cross_section_volume","Prisms and cylinders use base area times perpendicular height","base area × height is a useful volume pattern for:","[\"\",[\"prisms/cylinders\",\"lines\",\"angles\",\"percentages\"]]","prisms/cylinders"],
+  "PV2-DR-GEO-area_volume-1-09": ["radius_from_diameter","10/2=5","A circle has diameter 10. Find radius.","[\"\",[]]","5"],
+  "PV2-DR-GEO-area_volume-1-10": ["similar_solid_volume_scale","2³=8","All dimensions of a solid double. By what factor does volume change?","[\"\",[]]","8"],
+  "PV2-DR-GEO-area_volume-2-01": ["identify_surface_area_application","Paint covers the outer faces, not the interior volume","Asked for paint needed to cover outside of a box. Need:","[\"\",[\"volume\",\"surface area\",\"perimeter\",\"slope\"]]","surface area"],
+  "PV2-DR-GEO-area_volume-2-02": ["triangle_area","12×7/2=42","Triangle base12,height7. Find area.","[\"\",[]]","42"],
+  "PV2-DR-GEO-area_volume-2-03": ["closed_cylinder_surface_area","2π×2²+2π×2×5=28π","Closed cylinder r=2,h=5 has surface area kπ. Find k.","[\"\",[]]","28"],
+  "PV2-DR-GEO-area_volume-2-04": ["prism_volume_base_height","18×7=126","A prism has base area18 and height7. Find volume.","[\"\",[]]","126"],
+  "PV2-DR-GEO-area_volume-2-05": ["similar_figure_area_scale","1.5²=2.25","Linear scale factor is 1.5. Find area scale factor.","[\"\",[]]","2.25"],
+  "PV2-DR-GEO-area_volume-2-06": ["radius_from_diameter","14/2=7","Circle diameter 14. Which radius belongs in πr²?","[\"\",[\"14\",\"7\",\"28\",\"196\"]]","7"],
+  "PV2-DR-GEO-area_volume-2-07": ["rectangular_prism_surface_area","2(3×4+3×5+4×5)=94","Rectangular prism dimensions3,4,5. Find surface area.","[\"\",[]]","94"],
+  "PV2-DR-GEO-area_volume-2-08": ["open_box_surface_area","4×3+2×4×2+2×3×2=40","Open-top box dimensions4×3×2. Find surface area excluding top.","[\"\",[]]","40"],
+  "PV2-DR-GEO-area_volume-2-09": ["length_scale_from_volume_ratio","Cube root of 64 is 4","Similar solids have volume ratio64:1. Find corresponding length scale factor.","[\"\",[]]","4"],
+  "PV2-DR-GEO-area_volume-2-10": ["constant_cylinder_volume_inverse_square","Doubling radius quadruples base area; height becomes 12/4=3","A cylinder keeps same volume. Radius doubles from r to2r. Original height12. Find new height.","[\"\",[]]","3"],
+  "PV2-DR-GEO-circles-1-01": ["diameter_from_radius","2×7=14","Circle radius7. Find diameter.","[\"\",[]]","14"],
+  "PV2-DR-GEO-circles-1-02": ["circle_circumference_radius","2π×5=10π","Circle radius5 has circumference kπ. Find k.","[\"\",[]]","10"],
+  "PV2-DR-GEO-circles-1-03": ["circle_area_radius","π×5²=25π","Circle radius5 has area kπ. Find k.","[\"\",[]]","25"],
+  "PV2-DR-GEO-circles-1-04": ["degrees_to_radians","60×π/180=π/3","60° in radians?","[\"\",[\"π/6\",\"π/3\",\"2π/3\",\"3π\"]]","π/3"],
+  "PV2-DR-GEO-circles-1-05": ["circle_center_standard_form","Read h=3 and k=−2 from (x−h)²+(y−k)²","Center of (x-3)²+(y+2)²=25?","[\"\",[\"(3,2)\",\"(-3,2)\",\"(3,-2)\",\"(-3,-2)\"]]","(3,-2)"],
+  "PV2-DR-GEO-circles-1-06": ["circle_radius_standard_form","r²=25, so r=5","Radius of (x-3)²+(y+2)²=25?","[\"\",[]]","5"],
+  "PV2-DR-GEO-circles-1-07": ["arc_length_degree_fraction","72/360×2π×10=4π","Radius10, central angle72°. Arc length=kπ. Find k.","[\"\",[]]","4"],
+  "PV2-DR-GEO-circles-1-08": ["inscribed_angle_half_central","100/2=50 degrees","Central angle100° and inscribed angle intercept same arc. Find inscribed angle.","[\"\",[]]","50"],
+  "PV2-DR-GEO-circles-1-09": ["radius_tangent_perpendicular","Radius to point of tangency forms a right angle with tangent","Radius to tangent point is:","[\"\",[\"parallel to tangent\",\"perpendicular to tangent\",\"same line\",\"unrelated\"]]","perpendicular to tangent"],
+  "PV2-DR-GEO-circles-1-10": ["unit_circle_sine_special_angle","sin(π/3)=√3/2; radicand is 3","On unit circle θ=π/3. Find y-coordinate coefficient in √3/2; enter numerator under the radical.","[\"\",[]]","3"],
+  "PV2-DR-GEO-circles-2-01": ["radians_to_degrees","3π/4×180/π=135","Convert 3π/4 radians to degrees.","[\"\",[]]","135"],
+  "PV2-DR-GEO-circles-2-02": ["arc_length_radian_formula","6×π/3=2π","Arc formula s=rθ, r=6, θ=π/3. Arc=kπ; find k.","[\"\",[]]","2"],
+  "PV2-DR-GEO-circles-2-03": ["sector_area_degree_fraction","90/360×π×6²=9π","Sector radius6, angle90°. Area=kπ; find k.","[\"\",[]]","9"],
+  "PV2-DR-GEO-circles-2-04": ["circle_complete_square_radius","(x−3)²+(y+2)²=25; r=5","x²+y²-6x+4y-12=0. Find radius.","[\"\",[]]","5"],
+  "PV2-DR-GEO-circles-2-05": ["point_circle_membership","3²+4²=25, equal to r²","Point (3,4) relative to circle x²+y²=25:","[\"\",[\"on\",\"inside\",\"outside\",\"center\"]]","on"],
+  "PV2-DR-GEO-circles-2-06": ["tangent_length_pythagorean","Radius and tangent perpendicular; √(13²−5²)=12","Circle radius5. External point is13 from center. Tangent length from point to circle?","[\"\",[]]","12"],
+  "PV2-DR-GEO-circles-2-07": ["arc_length_angle_unit","Formula s=rθ uses radians","In s=rθ, θ must be:","[\"\",[\"degrees only\",\"radians\",\"percent\",\"slope\"]]","radians"],
+  "PV2-DR-GEO-circles-2-08": ["unit_circle_cosine_special_angle","cos(π/4)=√2/2","Unit circle at θ=π/4 has x-coordinate:","[\"\",[\"1/2\",\"√2/2\",\"√3/2\",\"1\"]]","√2/2"],
+  "PV2-DR-GEO-circles-2-09": ["circle_equation_from_center_radius","(x+2)²+(y−3)²=4²","Circle center(-2,3), radius4. Which equation?","[\"\",[\"(x+2)²+(y-3)²=16\",\"(x-2)²+(y+3)²=16\",\"(x+2)²+(y-3)²=4\",\"x²+y²=16\"]]","(x+2)²+(y-3)²=16"],
+  "PV2-DR-GEO-circles-2-10": ["circle_complete_square_center","(x+2)²+(y−3)²=25; h+k=−2+3=1","x²+y²+4x-6y-12=0 has center (h,k). Find h+k.","[\"\",[]]","1"],
+  "PV2-DR-GEO-lines_angles_triangles-1-01": ["supplementary_angle","180−65=115","Supplementary angles are65° and x°. Find x.","[\"\",[]]","115"],
+  "PV2-DR-GEO-lines_angles_triangles-1-02": ["vertical_angle_equality","Opposite vertical angles are congruent","One vertical angle is112°. Find opposite vertical angle.","[\"\",[]]","112"],
+  "PV2-DR-GEO-lines_angles_triangles-1-03": ["triangle_angle_sum","180−45−55=80","Triangle angles45°,55°,x°. Find x.","[\"\",[]]","80"],
+  "PV2-DR-GEO-lines_angles_triangles-1-04": ["triangle_exterior_angle_sum","40+65=105","A triangle exterior angle has remote interior angles40° and65°. Find exterior angle.","[\"\",[]]","105"],
+  "PV2-DR-GEO-lines_angles_triangles-1-05": ["parallel_corresponding_angles","Corresponding angles on parallel lines are equal","With parallel lines, corresponding angles are:","[\"\",[\"equal\",\"always90\",\"supplementary only\",\"unrelated\"]]","equal"],
+  "PV2-DR-GEO-lines_angles_triangles-1-06": ["similar_triangle_corresponding_side","Scale 9/3=3; 5×3=15","Similar triangles: corresponding sides3 and9. Smaller other side5. Find larger corresponding side.","[\"\",[]]","15"],
+  "PV2-DR-GEO-lines_angles_triangles-1-07": ["similarity_preserves_angles","Similarity preserves corresponding angles","Similarity changes corresponding angles?","[\"\",[\"yes\",\"no\"]]","no"],
+  "PV2-DR-GEO-lines_angles_triangles-1-08": ["triangle_congruence_sas","Two sides and their included angle give SAS","Two sides and included angle equal proves:","[\"\",[\"SSS\",\"SAS\",\"AAA congruence\",\"none\"]]","SAS"],
+  "PV2-DR-GEO-lines_angles_triangles-1-09": ["diagram_not_evidence","Appearance alone does not establish equality without given facts or markings","SAT diagram looks isosceles but has no marks saying so. May you assume equal sides?","[\"\",[\"yes\",\"no\"]]","no"],
+  "PV2-DR-GEO-lines_angles_triangles-1-10": ["triangle_angle_ratio","9x=180 gives x=20; largest 4x=80","Triangle angles are 2x,3x,4x. Find largest angle.","[\"\",[]]","80"],
+  "PV2-DR-GEO-lines_angles_triangles-2-01": ["parallel_alternate_interior_angles","Alternate interior angles are equal on parallel lines","Alternate interior angle is68° on parallel lines. Find its equal partner.","[\"\",[]]","68"],
+  "PV2-DR-GEO-lines_angles_triangles-2-02": ["isosceles_base_angle","Equal base angles each (180−40)/2=70","Isosceles triangle vertex angle40°. Find each base angle.","[\"\",[]]","70"],
+  "PV2-DR-GEO-lines_angles_triangles-2-03": ["triangle_exterior_angle_missing_interior","130−50=80","Exterior angle130°, one remote interior50°. Find other remote interior angle.","[\"\",[]]","80"],
+  "PV2-DR-GEO-lines_angles_triangles-2-04": ["similar_triangle_perimeter_scale","Perimeter scales linearly: 24×2.5=60","Similar triangles have side scale factor2.5. Smaller perimeter24. Find larger perimeter.","[\"\",[]]","60"],
+  "PV2-DR-GEO-lines_angles_triangles-2-05": ["triangle_congruence_sss","Three equal corresponding sides give SSS","Three corresponding sides equal proves:","[\"\",[\"SSS\",\"SAS\",\"AAA\",\"similarity only\"]]","SSS"],
+  "PV2-DR-GEO-lines_angles_triangles-2-06": ["triangle_similarity_aaa","Equal angles fix shape but not size","AAA proves:","[\"\",[\"congruence\",\"similarity\",\"perpendicularity\",\"equal side lengths\"]]","similarity"],
+  "PV2-DR-GEO-lines_angles_triangles-2-07": ["parallel_same_side_interior_angles","Supplementary: 180−117=63","Same-side interior angles on parallel lines: one is117°. Find the other.","[\"\",[]]","63"],
+  "PV2-DR-GEO-lines_angles_triangles-2-08": ["similar_triangle_corresponding_side","Scale 14/4=3.5; 6×3.5=21","Similar triangles have small sides 4,6,8 and the larger side corresponding to 4 equals 14. Find the larger side corresponding to 6.","[\"\",[]]","21"],
+  "PV2-DR-GEO-lines_angles_triangles-2-09": ["parallel_line_slope_equality","Nonvertical parallel lines have equal slopes","Nonvertical parallel lines in the coordinate plane have:","[\"\",[\"equal slopes\",\"negative reciprocal slopes\",\"equal intercepts always\",\"slopes product -1\"]]","equal slopes"],
+  "PV2-DR-GEO-lines_angles_triangles-2-10": ["length_scale_from_area_ratio","√25=5; 7×5=35","Similar triangles have area ratio25:1. A corresponding small side is7. Find large corresponding side.","[\"\",[]]","35"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-01": ["identify_hypotenuse","Hypotenuse lies opposite right angle","Hypotenuse is always:","[\"\",[\"opposite90°\",\"shortest side\",\"adjacent to every angle\",\"vertical\"]]","opposite90°"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-02": ["pythagorean_hypotenuse","√(3²+4²)=5","Right triangle legs3 and4. Find hypotenuse.","[\"\",[]]","5"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-03": ["sine_opposite_hypotenuse","Opposite/hypotenuse=5/13","Opposite=5,hypotenuse=13. sinθ?","[\"\",[\"5/12\",\"5/13\",\"12/13\",\"13/5\"]]","5/13"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-04": ["special_triangle_45_45_90","Hypotenuse=7√2; coefficient 7","45-45-90 triangle legs7. Hypotenuse=a√2; find a.","[\"\",[]]","7"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-05": ["special_triangle_30_60_90","Hypotenuse=2×4=8","30-60-90 shortest side4. Find hypotenuse.","[\"\",[]]","8"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-06": ["tangent_opposite_adjacent","6/8=0.75","Opposite6, adjacent8. Find tanθ as decimal.","[\"\",[]]","0.75"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-07": ["complementary_trig_identity","sin32°=cos(90−32)°=cos58°","If sin32°=k, which equals k?","[\"\",[\"cos32\",\"cos58\",\"sin58\",\"tan58\"]]","cos58"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-08": ["pythagorean_missing_leg","√(13²−5²)=12","A 13-ft ladder stands5 ft from wall. Find height reached.","[\"\",[]]","12"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-09": ["identify_adjacent_leg","Adjacent leg touches angle but excludes hypotenuse","Adjacent side relative to θ is:","[\"\",[\"side next to θ excluding hypotenuse\",\"hypotenuse always\",\"opposite side\",\"longest leg always\"]]","side next to θ excluding hypotenuse"],
+  "PV2-DR-GEO-right_triangles_trigonometry-1-10": ["sine_from_two_legs","Hypotenuse √(6²+8²)=10; sine=6/10=0.6","Right triangle legs6,8; θ opposite side6. Find sinθ as decimal.","[\"\",[]]","0.6"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-01": ["select_pythagorean_method","Right triangle with two known sides: use a²+b²=c²","Right triangle with two sides known, third side needed. First test?","[\"\",[\"Pythagorean\",\"percent change\",\"discriminant\",\"sampling\"]]","Pythagorean"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-02": ["pythagorean_missing_leg","√(10²−6²)=8","Hypotenuse10, one leg6. Find other leg.","[\"\",[]]","8"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-03": ["cosine_adjacent_hypotenuse","Adjacent/hypotenuse=12/13","Adjacent12,hypotenuse13. cosθ?","[\"\",[\"5/13\",\"12/13\",\"12/5\",\"13/12\"]]","12/13"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-04": ["tangent_to_side_ratio","Opposite and adjacent 3 and 4 give hypotenuse √25=5","If tanθ=3/4, use a 3-4-5 triangle. Find hypotenuse ratio number.","[\"\",[]]","5"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-05": ["special_triangle_30_60_90","Hypotenuse=2×6=12","In 30-60-90 triangle shortest side6. Find hypotenuse.","[\"\",[]]","12"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-06": ["pythagorean_right_triangle_condition","Pythagorean theorem applies to right triangles","Pythagorean theorem applies to:","[\"\",[\"every triangle\",\"right triangles\",\"only equilateral\",\"circles\"]]","right triangles"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-07": ["similar_triangles_trig_ratio_invariance","Corresponding sides scale equally, so ratios are unchanged","Similar right triangles have corresponding trig ratios:","[\"\",[\"different\",\"equal\",\"reciprocal only\",\"zero\"]]","equal"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-08": ["tangent_height_from_horizontal_distance","Height=20×0.75=15","Angle of elevation θ has tanθ=.75; horizontal distance20. Find height.","[\"\",[]]","15"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-09": ["complementary_trig_identity","sin(90°−θ)=cosθ","If φ=90°-θ, then sinφ equals:","[\"\",[\"sinθ\",\"cosθ\",\"tanθ\",\"1\"]]","cosθ"],
+  "PV2-DR-GEO-right_triangles_trigonometry-2-10": ["complementary_sine_from_side_ratios","Other leg √(13²−5²)=12; sinφ=12/13","In a right triangle sinθ=5/13. Let φ be the other acute angle. Write sinφ as a fraction; enter numerator.","[\"\",[]]","12"],
   "PV2-DR-PSD-observational_studies_experiments-1-01": ["identify_observational_study","No behavior assigned; researchers only observe","Researchers record sleep and grades without assigning behavior.","[\"\",[\"experiment\",\"observational study\",\"random assignment\",\"control treatment\"]]","observational study"],
   "PV2-DR-PSD-observational_studies_experiments-1-02": ["random_assignment_causal_inference","Random assignment helps balance confounders across treatments","Feature most directly supporting causation?","[\"\",[\"random assignment\",\"large graph\",\"high correlation\",\"volunteer survey\"]]","random assignment"],
   "PV2-DR-PSD-observational_studies_experiments-1-03": ["random_sample_association_generalization","Random selection supports population inference, not causal proof","Random sample of city residents shows exercise associated with health. Best claim?","[\"\",[\"exercise definitely causes health\",\"association can be generalized more reasonably\",\"all exercisers healthy\",\"experiment\"]]","association can be generalized more reasonably"],
@@ -2049,7 +2129,7 @@ def build():
                               q.get("answer", q.get("answer_en", ""))]
                     if options and (options.count(actual[2]) != 1 or q["key"] not in ("A", "B", "C", "D") or options[ord(q["key"]) - ord("A")] != actual[2]):
                         raise ValueError("Invalid CS answer key: " + qid)
-                if qid.startswith(("PV2-DR-ALG-", "PV2-DR-ADV-", "PV2-DR-PSD-")):
+                if qid.startswith(("PV2-DR-ALG-", "PV2-DR-ADV-", "PV2-DR-PSD-", "PV2-DR-GEO-")):
                     options = q.get("options_en", [])
                     actual = [q["stem_en"], json.dumps([q.get("given") or "", options], ensure_ascii=False, separators=(",", ":")),
                               q.get("answer", q.get("answer_en", ""))]
@@ -2250,7 +2330,10 @@ def self_test():
     assert topic_candidate("sm", "inequality_count") is None
     assert topic_candidate("sm", "simplify") is None
     assert topic_candidate("fm", "fractions") == "math.foundation.fractions"
-    assert len(MICROSKILL_PILOT) == 872
+    assert len(MICROSKILL_PILOT) == 952
+    assert sum(qid.startswith('PV2-DR-GEO-') for qid in MICROSKILL_PILOT) == 80
+    assert MICROSKILL_PILOT['PV2-DR-GEO-area_volume-1-09'][0] == MICROSKILL_PILOT['PV2-DR-GEO-area_volume-2-06'][0]
+    assert MICROSKILL_PILOT['PV2-DR-GEO-area_volume-2-05'][0] != MICROSKILL_PILOT['PV2-DR-GEO-area_volume-1-10'][0]
     assert sum(qid.startswith('PV2-DR-PSD-') for qid in MICROSKILL_PILOT) == 140
     assert MICROSKILL_PILOT['PV2-DR-PSD-observational_studies_experiments-1-05'][0] != MICROSKILL_PILOT['PV2-DR-PSD-observational_studies_experiments-1-06'][0]
     assert MICROSKILL_PILOT['PV2-DR-PSD-two_variable_data_scatterplots-1-05'][0] == MICROSKILL_PILOT['PV2-DR-PSD-two_variable_data_scatterplots-2-02'][0]
