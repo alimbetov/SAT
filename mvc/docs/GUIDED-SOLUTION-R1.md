@@ -36,3 +36,6 @@ MVC predecessor e5f8956 failed only ExtraLessonTest EF-033: test mistakenly used
 
 ## R6.3C Expression of Ideas
 12 additional authored EXTRA and H1–H3; Reading & Writing 45/60. Global EXTRA 962. Original question data preserved. Independent review and exact CI pending.
+
+## R6.3D Standard English Conventions
+15 additional authored EXTRA and H1–H3; Reading & Writing 60/60, English 200/200. Global EXTRA 977. Original question data preserved. Independent review and exact CI pending.

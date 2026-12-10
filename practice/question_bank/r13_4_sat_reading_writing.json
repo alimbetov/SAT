@@ -5435,6 +5435,104 @@
         "en": "A semicolon joins two independent clauses.",
         "ru": "Точка с запятой соединяет два самостоятельных предложения.",
         "kk": "Нүктелі үтір екі дербес сөйлемді байланыстырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Два независимых предложения можно соединить точкой с запятой; одной запятой недостаточно.",
+          "kk": "Екі дербес сөйлемді нүктелі үтірмен байланыстыруға болады; жалғыз үтір жеткіліксіз.",
+          "en": "Two independent clauses can be joined by a semicolon; a comma alone is insufficient."
+        },
+        "hint": {
+          "ru": "Два фрагмента содержат собственные подлежащие и сказуемые.",
+          "kk": "Екі бөлікте де жеке бастауыш пен баяндауыш бар.",
+          "en": "Both parts contain their own subjects and finite verbs."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Два фрагмента содержат собственные подлежащие и сказуемые.",
+            "kk": "Екі бөлікте де жеке бастауыш пен баяндауыш бар.",
+            "en": "Both parts contain their own subjects and finite verbs."
+          },
+          {
+            "ru": "Два независимых предложения можно соединить точкой с запятой; одной запятой недостаточно.",
+            "kk": "Екі дербес сөйлемді нүктелі үтірмен байланыстыруға болады; жалғыз үтір жеткіліксіз.",
+            "en": "Two independent clauses can be joined by a semicolon; a comma alone is insufficient."
+          },
+          {
+            "ru": "Проверь, могут ли The samples were stored ... и each container was labeled ... быть отдельными предложениями.",
+            "kk": "The samples were stored ... және each container was labeled ... бөлек сөйлем бола ала ма, тексер.",
+            "en": "Test whether each part can stand as a sentence."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Два фрагмента содержат собственные подлежащие и сказуемые.",
+            "kk": "Екі бөлікте де жеке бастауыш пен баяндауыш бар.",
+            "en": "Both parts contain their own subjects and finite verbs."
+          },
+          {
+            "ru": "Проверь, могут ли The samples were stored ... и each container was labeled ... быть отдельными предложениями.",
+            "kk": "The samples were stored ... және each container was labeled ... бөлек сөйлем бола ала ма, тексер.",
+            "en": "Test whether each part can stand as a sentence."
+          },
+          {
+            "en": "A semicolon joins two independent clauses.",
+            "ru": "Точка с запятой соединяет два самостоятельных предложения.",
+            "kk": "Нүктелі үтір екі дербес сөйлемді байланыстырады."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The samples were stored in separate containers; each container was labeled with a unique code.",
+          "kk": "Толық сөйлемді оқы: The samples were stored in separate containers; each container was labeled with a unique code.",
+          "en": "Read the complete sentence: The samples were stored in separate containers; each container was labeled with a unique code."
+        },
+        "trap": {
+          "ru": "Запятая создаёт comma splice.",
+          "kk": "Үтір comma splice қатесін жасайды.",
+          "en": "A comma creates a comma splice."
+        },
+        "alternative": {
+          "ru": "Проверь, могут ли The samples were stored ... и each container was labeled ... быть отдельными предложениями.",
+          "kk": "The samples were stored ... және each container was labeled ... бөлек сөйлем бола ала ма, тексер.",
+          "en": "Test whether each part can stand as a sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The door closed ___ the alarm sounded. A) ; B) , Ответь A или B.",
+            "kk": "The door closed ___ the alarm sounded. A) ; B) , A не B деп жауап бер.",
+            "en": "The door closed ___ the alarm sounded. A) ; B) , Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Обе части самостоятельны; точка с запятой допустима.",
+            "kk": "Екі бөлік дербес; нүктелі үтір жарайды.",
+            "en": "Both clauses are independent."
+          }
+        },
+        "option_rationales": {
+          ",": {
+            "ru": "Запятая создаёт comma splice.",
+            "kk": "Үтір comma splice қатесін жасайды.",
+            "en": "A comma creates a comma splice."
+          },
+          "no punctuation": {
+            "ru": "Без знака возникает run-on.",
+            "kk": "Тыныс белгісіз run-on қатесі болады.",
+            "en": "No punctuation creates a run-on."
+          },
+          "and,": {
+            "ru": "Перед and нужна запятая, не после него.",
+            "kk": "Үтір and-тан кейін емес, алдында керек.",
+            "en": "The comma belongs before coordinating and, not after."
+          },
+          ";": {
+            "ru": "Точка с запятой соединяет независимые части.",
+            "kk": "Нүктелі үтір дербес бөліктерді байланыстырады.",
+            "en": "A semicolon joins independent clauses."
+          }
+        }
       }
     },
     {
@@ -5457,6 +5555,104 @@
         "en": "A colon after a complete clause introduces a list.",
         "ru": "Двоеточие после законченной части вводит перечень.",
         "kk": "Аяқталған сөйлемнен кейін қос нүкте тізімді енгізеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Двоеточие вводит перечень после грамматически полного утверждения.",
+          "kk": "Қос нүкте грамматикалық толық тұжырымнан кейін тізімді енгізеді.",
+          "en": "A colon introduces a list after a complete statement."
+        },
+        "hint": {
+          "ru": "После пропуска начинается список трёх категорий.",
+          "kk": "Бос орыннан кейін үш санат тізімі басталады.",
+          "en": "A list of three categories follows the blank."
+        },
+        "progressive_hints": [
+          {
+            "ru": "После пропуска начинается список трёх категорий.",
+            "kk": "Бос орыннан кейін үш санат тізімі басталады.",
+            "en": "A list of three categories follows the blank."
+          },
+          {
+            "ru": "Двоеточие вводит перечень после грамматически полного утверждения.",
+            "kk": "Қос нүкте грамматикалық толық тұжырымнан кейін тізімді енгізеді.",
+            "en": "A colon introduces a list after a complete statement."
+          },
+          {
+            "ru": "Прочитай The survey included three categories как отдельное предложение. Что делает последующий список?",
+            "kk": "The survey included three categories бөлігін бөлек сөйлем ретінде оқы. Кейінгі тізімнің қызметі қандай?",
+            "en": "Read the opening as a complete sentence. What does the list do?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "После пропуска начинается список трёх категорий.",
+            "kk": "Бос орыннан кейін үш санат тізімі басталады.",
+            "en": "A list of three categories follows the blank."
+          },
+          {
+            "ru": "Прочитай The survey included three categories как отдельное предложение. Что делает последующий список?",
+            "kk": "The survey included three categories бөлігін бөлек сөйлем ретінде оқы. Кейінгі тізімнің қызметі қандай?",
+            "en": "Read the opening as a complete sentence. What does the list do?"
+          },
+          {
+            "en": "A colon after a complete clause introduces a list.",
+            "ru": "Двоеточие после законченной части вводит перечень.",
+            "kk": "Аяқталған сөйлемнен кейін қос нүкте тізімді енгізеді."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The survey included three categories: transportation, housing, and education.",
+          "kk": "Толық сөйлемді оқы: The survey included three categories: transportation, housing, and education.",
+          "en": "Read the complete sentence: The survey included three categories: transportation, housing, and education."
+        },
+        "trap": {
+          "ru": "После точки с запятой здесь нет самостоятельного предложения.",
+          "kk": "Нүктелі үтірден кейін дербес сөйлем жоқ.",
+          "en": "The list is not an independent clause."
+        },
+        "alternative": {
+          "ru": "Прочитай The survey included three categories как отдельное предложение. Что делает последующий список?",
+          "kk": "The survey included three categories бөлігін бөлек сөйлем ретінде оқы. Кейінгі тізімнің қызметі қандай?",
+          "en": "Read the opening as a complete sentence. What does the list do?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The kit contains two tools ___ a hammer and a wrench. A) ; B) : Ответь A или B.",
+            "kk": "The kit contains two tools ___ a hammer and a wrench. A) ; B) : A не B деп жауап бер.",
+            "en": "The kit contains two tools ___ a hammer and a wrench. A) ; B) : Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Полное утверждение вводит перечень.",
+            "kk": "Толық тұжырым тізімді енгізеді.",
+            "en": "A complete statement introduces a list."
+          }
+        },
+        "option_rationales": {
+          ":": {
+            "ru": "Двоеточие вводит раскрытие categories.",
+            "kk": "Қос нүкте categories мазмұнын ашады.",
+            "en": "A colon introduces the list."
+          },
+          ";": {
+            "ru": "После точки с запятой здесь нет самостоятельного предложения.",
+            "kk": "Нүктелі үтірден кейін дербес сөйлем жоқ.",
+            "en": "The list is not an independent clause."
+          },
+          ", and": {
+            "ru": "And не связывает здесь согласованные элементы одного ряда.",
+            "kk": "And мұнда бір қатардың тең элементтерін байланыстырмайды.",
+            "en": "And does not coordinate matching elements here."
+          },
+          "no punctuation": {
+            "ru": "Без знака связь между утверждением и списком не обозначена.",
+            "kk": "Белгісіз тұжырым мен тізім байланысы белгіленбейді.",
+            "en": "No punctuation fails to mark the list boundary."
+          }
+        }
       }
     },
     {
@@ -5479,6 +5675,104 @@
         "en": "The nonrestrictive relative clause needs a closing comma.",
         "ru": "Необязательное придаточное выделяется парными запятыми.",
         "kk": "Қосымша анықтауыш бағыныңқы сөйлем екі жағынан үтірмен бөлінеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Вставное неограничительное придаточное внутри предложения выделяется парой запятых.",
+          "kk": "Сөйлем ортасындағы қосымша қатыстық бағыныңқы сөйлем екі үтірмен бөлінеді.",
+          "en": "An embedded nonrestrictive relative clause takes paired commas."
+        },
+        "hint": {
+          "ru": "Which arrived in May — дополнительное пояснение к telescope.",
+          "kk": "Which arrived in May — telescope сөзіне қосымша түсіндірме.",
+          "en": "Which arrived in May is supplementary information about the telescope."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Which arrived in May — дополнительное пояснение к telescope.",
+            "kk": "Which arrived in May — telescope сөзіне қосымша түсіндірме.",
+            "en": "Which arrived in May is supplementary information about the telescope."
+          },
+          {
+            "ru": "Вставное неограничительное придаточное внутри предложения выделяется парой запятых.",
+            "kk": "Сөйлем ортасындағы қосымша қатыстық бағыныңқы сөйлем екі үтірмен бөлінеді.",
+            "en": "An embedded nonrestrictive relative clause takes paired commas."
+          },
+          {
+            "ru": "Убери пояснение и прочитай The new telescope is now operational. Где закрывается вставка?",
+            "kk": "Түсіндірмені алып, The new telescope is now operational деп оқы. Қосымша бөлік қай жерде аяқталады?",
+            "en": "Remove the aside and read the main clause. Where does the aside end?"
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Which arrived in May — дополнительное пояснение к telescope.",
+            "kk": "Which arrived in May — telescope сөзіне қосымша түсіндірме.",
+            "en": "Which arrived in May is supplementary information about the telescope."
+          },
+          {
+            "ru": "Убери пояснение и прочитай The new telescope is now operational. Где закрывается вставка?",
+            "kk": "Түсіндірмені алып, The new telescope is now operational деп оқы. Қосымша бөлік қай жерде аяқталады?",
+            "en": "Remove the aside and read the main clause. Where does the aside end?"
+          },
+          {
+            "en": "The nonrestrictive relative clause needs a closing comma.",
+            "ru": "Необязательное придаточное выделяется парными запятыми.",
+            "kk": "Қосымша анықтауыш бағыныңқы сөйлем екі жағынан үтірмен бөлінеді."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The new telescope, which arrived in May, is now operational.",
+          "kk": "Толық сөйлемді оқы: The new telescope, which arrived in May, is now operational.",
+          "en": "Read the complete sentence: The new telescope, which arrived in May, is now operational."
+        },
+        "trap": {
+          "ru": "Точка с запятой разрывает подлежащее и сказуемое.",
+          "kk": "Нүктелі үтір бастауыш пен баяндауышты бөледі.",
+          "en": "A semicolon splits subject and predicate."
+        },
+        "alternative": {
+          "ru": "Убери пояснение и прочитай The new telescope is now operational. Где закрывается вставка?",
+          "kk": "Түсіндірмені алып, The new telescope is now operational деп оқы. Қосымша бөлік қай жерде аяқталады?",
+          "en": "Remove the aside and read the main clause. Where does the aside end?"
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The painting, which was restored last year ___ hangs in the hall. A) , B) ; Ответь A или B.",
+            "kk": "The painting, which was restored last year ___ hangs in the hall. A) , B) ; A не B деп жауап бер.",
+            "en": "The painting, which was restored last year ___ hangs in the hall. A) , B) ; Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Парная запятая закрывает which-clause.",
+            "kk": "Жұп үтір which-clause бөлігін жабады.",
+            "en": "The second comma closes the relative clause."
+          }
+        },
+        "option_rationales": {
+          ";": {
+            "ru": "Точка с запятой разрывает подлежащее и сказуемое.",
+            "kk": "Нүктелі үтір бастауыш пен баяндауышты бөледі.",
+            "en": "A semicolon splits subject and predicate."
+          },
+          ":": {
+            "ru": "Двоеточие не закрывает вставное придаточное.",
+            "kk": "Қос нүкте қосымша бағыныңқы бөлікті жаппайды.",
+            "en": "A colon does not close the aside."
+          },
+          "no punctuation": {
+            "ru": "Открывающая запятая осталась бы без пары.",
+            "kk": "Ашылған үтір жұпсыз қалар еді.",
+            "en": "The opening comma would remain unmatched."
+          },
+          ",": {
+            "ru": "Запятая закрывает вставное пояснение.",
+            "kk": "Үтір қосымша түсіндірмені жабады.",
+            "en": "A comma closes the aside."
+          }
+        }
       }
     },
     {
@@ -5501,6 +5795,104 @@
         "en": "An introductory dependent clause is followed by a comma.",
         "ru": "После вводного придаточного предложения ставится запятая.",
         "kk": "Басыңқы сөйлемнің алдында тұрған бағыныңқы сөйлемнен кейін үтір қойылады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После длинного вводного придаточного перед главным предложением ставится запятая.",
+          "kk": "Ұзақ кіріспе бағыныңқыдан кейін негізгі сөйлем алдында үтір қойылады.",
+          "en": "A long introductory dependent clause takes a comma before the main clause."
+        },
+        "hint": {
+          "ru": "After вводит придаточное времени перед главным предложением.",
+          "kk": "After негізгі сөйлем алдындағы мезгіл бағыныңқысын енгізеді.",
+          "en": "After introduces a time clause before the main clause."
+        },
+        "progressive_hints": [
+          {
+            "ru": "After вводит придаточное времени перед главным предложением.",
+            "kk": "After негізгі сөйлем алдындағы мезгіл бағыныңқысын енгізеді.",
+            "en": "After introduces a time clause before the main clause."
+          },
+          {
+            "ru": "После длинного вводного придаточного перед главным предложением ставится запятая.",
+            "kk": "Ұзақ кіріспе бағыныңқыдан кейін негізгі сөйлем алдында үтір қойылады.",
+            "en": "A long introductory dependent clause takes a comma before the main clause."
+          },
+          {
+            "ru": "Найди границу между completed the inspection и they restarted.",
+            "kk": "Completed the inspection мен they restarted арасындағы шекараны тап.",
+            "en": "Find the boundary between the introductory clause and they restarted."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "After вводит придаточное времени перед главным предложением.",
+            "kk": "After негізгі сөйлем алдындағы мезгіл бағыныңқысын енгізеді.",
+            "en": "After introduces a time clause before the main clause."
+          },
+          {
+            "ru": "Найди границу между completed the inspection и they restarted.",
+            "kk": "Completed the inspection мен they restarted арасындағы шекараны тап.",
+            "en": "Find the boundary between the introductory clause and they restarted."
+          },
+          {
+            "en": "An introductory dependent clause is followed by a comma.",
+            "ru": "После вводного придаточного предложения ставится запятая.",
+            "kk": "Басыңқы сөйлемнің алдында тұрған бағыныңқы сөйлемнен кейін үтір қойылады."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: After the technicians completed the detailed inspection of every component in the equipment, they restarted the system.",
+          "kk": "Толық сөйлемді оқы: After the technicians completed the detailed inspection of every component in the equipment, they restarted the system.",
+          "en": "Read the complete sentence: After the technicians completed the detailed inspection of every component in the equipment, they restarted the system."
+        },
+        "trap": {
+          "ru": "Вводная часть не самостоятельна, поэтому точка с запятой не подходит.",
+          "kk": "Кіріспе бөлік дербес емес, сондықтан нүктелі үтір жарамайды.",
+          "en": "A semicolon cannot join this dependent clause."
+        },
+        "alternative": {
+          "ru": "Найди границу между completed the inspection и they restarted.",
+          "kk": "Completed the inspection мен they restarted арасындағы шекараны тап.",
+          "en": "Find the boundary between the introductory clause and they restarted."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "After the team checked every wire in the machine ___ it switched on the power. A) ; B) , Ответь A или B.",
+            "kk": "After the team checked every wire in the machine ___ it switched on the power. A) ; B) , A не B деп жауап бер.",
+            "en": "After the team checked every wire in the machine ___ it switched on the power. A) ; B) , Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Длинная вводная часть отделяется запятой.",
+            "kk": "Ұзақ кіріспе бөлік үтірмен бөлінеді.",
+            "en": "The long introductory clause takes a comma."
+          }
+        },
+        "option_rationales": {
+          ";": {
+            "ru": "Вводная часть не самостоятельна, поэтому точка с запятой не подходит.",
+            "kk": "Кіріспе бөлік дербес емес, сондықтан нүктелі үтір жарамайды.",
+            "en": "A semicolon cannot join this dependent clause."
+          },
+          ",": {
+            "ru": "Запятая отделяет вводную часть.",
+            "kk": "Үтір кіріспе бөлікті ажыратады.",
+            "en": "A comma separates the introductory clause."
+          },
+          ":": {
+            "ru": "Двоеточие требует иной конструкции.",
+            "kk": "Қос нүкте басқа құрылымды қажет етеді.",
+            "en": "A colon requires a different construction."
+          },
+          "no punctuation": {
+            "ru": "Отсутствие знака затрудняет распознавание длинной границы.",
+            "kk": "Белгінің болмауы ұзақ бөліктің шекарасын түсінуді қиындатады.",
+            "en": "No punctuation obscures the boundary."
+          }
+        }
       }
     },
     {
@@ -5523,6 +5915,104 @@
         "en": "Because introduces the reason in a dependent clause.",
         "ru": "Because вводит придаточное причины без лишней запятой.",
         "kk": "Because себеп бағыныңқысын енгізеді; одан кейін артық үтір қойылмайды."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Because вводит придаточное причины; перед его подлежащим запятая не ставится.",
+          "kk": "Because себеп бағыныңқысын енгізеді; одан кейін бастауыш алдында үтір қойылмайды.",
+          "en": "Because introduces a reason clause; no comma separates it from its subject."
+        },
+        "hint": {
+          "ru": "Второе событие объясняет, почему пруд замёрз.",
+          "kk": "Екінші оқиға тоғанның неге қатқанын түсіндіреді.",
+          "en": "The second event explains why the pond froze."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Второе событие объясняет, почему пруд замёрз.",
+            "kk": "Екінші оқиға тоғанның неге қатқанын түсіндіреді.",
+            "en": "The second event explains why the pond froze."
+          },
+          {
+            "ru": "Because вводит придаточное причины; перед его подлежащим запятая не ставится.",
+            "kk": "Because себеп бағыныңқысын енгізеді; одан кейін бастауыш алдында үтір қойылмайды.",
+            "en": "Because introduces a reason clause; no comma separates it from its subject."
+          },
+          {
+            "ru": "Спроси: почему пруд замёрз? Соедини причину с результатом.",
+            "kk": "Тоған неге қатты? Себепті нәтижемен байланыстыр.",
+            "en": "Ask why the pond froze and connect reason to result."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Второе событие объясняет, почему пруд замёрз.",
+            "kk": "Екінші оқиға тоғанның неге қатқанын түсіндіреді.",
+            "en": "The second event explains why the pond froze."
+          },
+          {
+            "ru": "Спроси: почему пруд замёрз? Соедини причину с результатом.",
+            "kk": "Тоған неге қатты? Себепті нәтижемен байланыстыр.",
+            "en": "Ask why the pond froze and connect reason to result."
+          },
+          {
+            "en": "Because introduces the reason in a dependent clause.",
+            "ru": "Because вводит придаточное причины без лишней запятой.",
+            "kk": "Because себеп бағыныңқысын енгізеді; одан кейін артық үтір қойылмайды."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The pond froze overnight because the temperature had fallen well below zero.",
+          "kk": "Толық сөйлемді оқы: The pond froze overnight because the temperature had fallen well below zero.",
+          "en": "Read the complete sentence: The pond froze overnight because the temperature had fallen well below zero."
+        },
+        "trap": {
+          "ru": "Запятая соединяет независимые части без союза.",
+          "kk": "Үтір дербес бөліктерді жалғаулықсыз қосады.",
+          "en": "A comma alone creates a splice."
+        },
+        "alternative": {
+          "ru": "Спроси: почему пруд замёрз? Соедини причину с результатом.",
+          "kk": "Тоған неге қатты? Себепті нәтижемен байланыстыр.",
+          "en": "Ask why the pond froze and connect reason to result."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The match ended early ___ the field flooded. A) because B) because, Ответь A или B.",
+            "kk": "The match ended early ___ the field flooded. A) because B) because, A не B деп жауап бер.",
+            "en": "The match ended early ___ the field flooded. A) because B) because, Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Because непосредственно вводит причину.",
+            "kk": "Because себепті тікелей енгізеді.",
+            "en": "Because directly introduces the reason."
+          }
+        },
+        "option_rationales": {
+          ",": {
+            "ru": "Запятая соединяет независимые части без союза.",
+            "kk": "Үтір дербес бөліктерді жалғаулықсыз қосады.",
+            "en": "A comma alone creates a splice."
+          },
+          "because": {
+            "ru": "Because превращает вторую часть в придаточное причины.",
+            "kk": "Because екінші бөлікті себеп бағыныңқысына айналдырады.",
+            "en": "Because makes the second clause causal."
+          },
+          "no punctuation": {
+            "ru": "Без союза или знака возникает run-on.",
+            "kk": "Жалғаулықсыз не белгісіз run-on болады.",
+            "en": "No connector creates a run-on."
+          },
+          "because,": {
+            "ru": "Запятая после because необоснованно отделяет союз от придаточного.",
+            "kk": "Because-тен кейінгі үтір жалғаулықты бағыныңқыдан орынсыз бөледі.",
+            "en": "A comma after because wrongly separates the conjunction."
+          }
+        }
       }
     },
     {
@@ -5545,6 +6035,104 @@
         "en": "A semicolon separates independent clauses before nevertheless.",
         "ru": "Перед nevertheless между самостоятельными предложениями нужна точка с запятой.",
         "kk": "Nevertheless алдында екі дербес сөйлемді нүктелі үтір бөледі."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Между независимыми предложениями перед nevertheless допустима точка с запятой; после наречия ставится запятая.",
+          "kk": "Дербес сөйлемдер арасында nevertheless алдында нүктелі үтір, одан кейін үтір қойылады.",
+          "en": "Use a semicolon before nevertheless and a comma after it when joining independent clauses."
+        },
+        "hint": {
+          "ru": "Nevertheless — переходное наречие, а обе части грамматически независимы.",
+          "kk": "Nevertheless — өтпелі үстеу, екі бөлік те грамматикалық дербес.",
+          "en": "Nevertheless is a conjunctive adverb; both clauses are independent."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Nevertheless — переходное наречие, а обе части грамматически независимы.",
+            "kk": "Nevertheless — өтпелі үстеу, екі бөлік те грамматикалық дербес.",
+            "en": "Nevertheless is a conjunctive adverb; both clauses are independent."
+          },
+          {
+            "ru": "Между независимыми предложениями перед nevertheless допустима точка с запятой; после наречия ставится запятая.",
+            "kk": "Дербес сөйлемдер арасында nevertheless алдында нүктелі үтір, одан кейін үтір қойылады.",
+            "en": "Use a semicolon before nevertheless and a comma after it when joining independent clauses."
+          },
+          {
+            "ru": "Запятая после nevertheless уже дана. Выбери знак перед ним.",
+            "kk": "Nevertheless-тен кейін үтір берілген. Оның алдындағы белгіні таңда.",
+            "en": "The comma after nevertheless is supplied. Choose the boundary before it."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Nevertheless — переходное наречие, а обе части грамматически независимы.",
+            "kk": "Nevertheless — өтпелі үстеу, екі бөлік те грамматикалық дербес.",
+            "en": "Nevertheless is a conjunctive adverb; both clauses are independent."
+          },
+          {
+            "ru": "Запятая после nevertheless уже дана. Выбери знак перед ним.",
+            "kk": "Nevertheless-тен кейін үтір берілген. Оның алдындағы белгіні таңда.",
+            "en": "The comma after nevertheless is supplied. Choose the boundary before it."
+          },
+          {
+            "en": "A semicolon separates independent clauses before nevertheless.",
+            "ru": "Перед nevertheless между самостоятельными предложениями нужна точка с запятой.",
+            "kk": "Nevertheless алдында екі дербес сөйлемді нүктелі үтір бөледі."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The exhibit was small; nevertheless, it attracted many visitors.",
+          "kk": "Толық сөйлемді оқы: The exhibit was small; nevertheless, it attracted many visitors.",
+          "en": "Read the complete sentence: The exhibit was small; nevertheless, it attracted many visitors."
+        },
+        "trap": {
+          "ru": "Одна запятая создаёт comma splice.",
+          "kk": "Жалғыз үтір comma splice жасайды.",
+          "en": "A comma alone creates a splice."
+        },
+        "alternative": {
+          "ru": "Запятая после nevertheless уже дана. Выбери знак перед ним.",
+          "kk": "Nevertheless-тен кейін үтір берілген. Оның алдындағы белгіні таңда.",
+          "en": "The comma after nevertheless is supplied. Choose the boundary before it."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The path was steep ___ nevertheless, we continued. A) , B) ; Ответь A или B.",
+            "kk": "The path was steep ___ nevertheless, we continued. A) , B) ; A не B деп жауап бер.",
+            "en": "The path was steep ___ nevertheless, we continued. A) , B) ; Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Nevertheless не является сочинительным союзом.",
+            "kk": "Nevertheless салалас жалғаулық емес.",
+            "en": "Nevertheless is not a coordinating conjunction."
+          }
+        },
+        "option_rationales": {
+          ",": {
+            "ru": "Одна запятая создаёт comma splice.",
+            "kk": "Жалғыз үтір comma splice жасайды.",
+            "en": "A comma alone creates a splice."
+          },
+          "no punctuation": {
+            "ru": "Без знака части сливаются.",
+            "kk": "Белгісіз бөліктер бірігіп кетеді.",
+            "en": "No punctuation fuses the clauses."
+          },
+          "and;": {
+            "ru": "And; нарушает порядок координации и пунктуации.",
+            "kk": "And; үйлестіру мен тыныс белгі ретін бұзады.",
+            "en": "And; is not a valid coordination pattern here."
+          },
+          ";": {
+            "ru": "Точка с запятой отделяет независимые части.",
+            "kk": "Нүктелі үтір дербес бөліктерді ажыратады.",
+            "en": "A semicolon separates independent clauses."
+          }
+        }
       }
     },
     {
@@ -5567,6 +6155,104 @@
         "en": "A comma separates the first two items in the three-part series.",
         "ru": "Запятая разделяет первые два элемента ряда из трёх действий.",
         "kk": "Үтір үш бірыңғай әрекеттің алғашқы екеуін бөледі."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Однородные элементы ряда разделяются запятыми.",
+          "kk": "Бірыңғай тізім элементтері үтірмен бөлінеді.",
+          "en": "Separate coordinated items in a series with commas."
+        },
+        "hint": {
+          "ru": "У одного подлежащего три параллельных действия: revised, clarified, shortened.",
+          "kk": "Бір бастауыштың үш параллель әрекеті бар: revised, clarified, shortened.",
+          "en": "One subject has three parallel actions: revised, clarified, shortened."
+        },
+        "progressive_hints": [
+          {
+            "ru": "У одного подлежащего три параллельных действия: revised, clarified, shortened.",
+            "kk": "Бір бастауыштың үш параллель әрекеті бар: revised, clarified, shortened.",
+            "en": "One subject has three parallel actions: revised, clarified, shortened."
+          },
+          {
+            "ru": "Однородные элементы ряда разделяются запятыми.",
+            "kk": "Бірыңғай тізім элементтері үтірмен бөлінеді.",
+            "en": "Separate coordinated items in a series with commas."
+          },
+          {
+            "ru": "Выдели три глагольные группы; and уже стоит перед последней.",
+            "kk": "Үш етістік тобын белгіле; соңғысының алдында and бар.",
+            "en": "Identify the three verb phrases; and already introduces the last."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "У одного подлежащего три параллельных действия: revised, clarified, shortened.",
+            "kk": "Бір бастауыштың үш параллель әрекеті бар: revised, clarified, shortened.",
+            "en": "One subject has three parallel actions: revised, clarified, shortened."
+          },
+          {
+            "ru": "Выдели три глагольные группы; and уже стоит перед последней.",
+            "kk": "Үш етістік тобын белгіле; соңғысының алдында and бар.",
+            "en": "Identify the three verb phrases; and already introduces the last."
+          },
+          {
+            "en": "A comma separates the first two items in the three-part series.",
+            "ru": "Запятая разделяет первые два элемента ряда из трёх действий.",
+            "kk": "Үтір үш бірыңғай әрекеттің алғашқы екеуін бөледі."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The writer revised the introduction, clarified the argument, and shortened the conclusion.",
+          "kk": "Толық сөйлемді оқы: The writer revised the introduction, clarified the argument, and shortened the conclusion.",
+          "en": "Read the complete sentence: The writer revised the introduction, clarified the argument, and shortened the conclusion."
+        },
+        "trap": {
+          "ru": "Точка с запятой отделила бы неполную вторую часть.",
+          "kk": "Нүктелі үтір толық емес екінші бөлікті ажыратар еді.",
+          "en": "A semicolon would separate a nonindependent phrase."
+        },
+        "alternative": {
+          "ru": "Выдели три глагольные группы; and уже стоит перед последней.",
+          "kk": "Үш етістік тобын белгіле; соңғысының алдында and бар.",
+          "en": "Identify the three verb phrases; and already introduces the last."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "She checked the data ___ corrected the chart, and wrote a summary. A) , B) ; Ответь A или B.",
+            "kk": "She checked the data ___ corrected the chart, and wrote a summary. A) , B) ; A не B деп жауап бер.",
+            "en": "She checked the data ___ corrected the chart, and wrote a summary. A) , B) ; Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Это перечень трёх действий одного субъекта.",
+            "kk": "Бұл бір субъектінің үш әрекет тізімі.",
+            "en": "This is a series of three actions."
+          }
+        },
+        "option_rationales": {
+          ";": {
+            "ru": "Точка с запятой отделила бы неполную вторую часть.",
+            "kk": "Нүктелі үтір толық емес екінші бөлікті ажыратар еді.",
+            "en": "A semicolon would separate a nonindependent phrase."
+          },
+          ",": {
+            "ru": "Запятая разделяет первый и второй элементы ряда.",
+            "kk": "Үтір бірінші және екінші элементті ажыратады.",
+            "en": "A comma separates the first and second items."
+          },
+          ":": {
+            "ru": "Двоеточие не подходит между однородными действиями.",
+            "kk": "Қос нүкте бірыңғай әрекеттер арасында жарамайды.",
+            "en": "A colon does not belong between coordinated actions."
+          },
+          "no punctuation": {
+            "ru": "Без запятой граница первых двух действий теряется.",
+            "kk": "Үтірсіз алғашқы екі әрекеттің шекарасы жоғалады.",
+            "en": "No punctuation obscures the first item boundary."
+          }
+        }
       }
     },
     {
@@ -5589,6 +6275,104 @@
         "en": "The singular head noun collection controls agreement.",
         "ru": "Согласование определяется единственным числом collection.",
         "kk": "Қиысу collection сөзінің жекеше түріне байланысты."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Личная форма глагола согласуется с главным словом подлежащего, не с ближайшим существительным.",
+          "kk": "Жіктелген етістік ең жақын зат есіммен емес, бастауыштың бас сөзімен қиысады.",
+          "en": "The finite verb agrees with the subject head, not the nearest noun."
+        },
+        "hint": {
+          "ru": "Подлежащее — collection, а of rare manuscripts лишь уточняет состав.",
+          "kk": "Бастауыш — collection, of rare manuscripts құрамын ғана нақтылайды.",
+          "en": "The subject is collection; of rare manuscripts modifies it."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Подлежащее — collection, а of rare manuscripts лишь уточняет состав.",
+            "kk": "Бастауыш — collection, of rare manuscripts құрамын ғана нақтылайды.",
+            "en": "The subject is collection; of rare manuscripts modifies it."
+          },
+          {
+            "ru": "Личная форма глагола согласуется с главным словом подлежащего, не с ближайшим существительным.",
+            "kk": "Жіктелген етістік ең жақын зат есіммен емес, бастауыштың бас сөзімен қиысады.",
+            "en": "The finite verb agrees with the subject head, not the nearest noun."
+          },
+          {
+            "ru": "Убери of rare manuscripts; учти At present и пассив stored.",
+            "kk": "Of rare manuscripts бөлігін алып таста; At present және stored ырықсыз формасын ескер.",
+            "en": "Remove the of-phrase; consider At present and passive stored."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Подлежащее — collection, а of rare manuscripts лишь уточняет состав.",
+            "kk": "Бастауыш — collection, of rare manuscripts құрамын ғана нақтылайды.",
+            "en": "The subject is collection; of rare manuscripts modifies it."
+          },
+          {
+            "ru": "Убери of rare manuscripts; учти At present и пассив stored.",
+            "kk": "Of rare manuscripts бөлігін алып таста; At present және stored ырықсыз формасын ескер.",
+            "en": "Remove the of-phrase; consider At present and passive stored."
+          },
+          {
+            "en": "The singular head noun collection controls agreement.",
+            "ru": "Согласование определяется единственным числом collection.",
+            "kk": "Қиысу collection сөзінің жекеше түріне байланысты."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: At present, the collection of rare manuscripts is stored in a temperature-controlled room.",
+          "kk": "Толық сөйлемді оқы: At present, the collection of rare manuscripts is stored in a temperature-controlled room.",
+          "en": "Read the complete sentence: At present, the collection of rare manuscripts is stored in a temperature-controlled room."
+        },
+        "trap": {
+          "ru": "Are согласуется с множественным числом, но collection здесь единственное.",
+          "kk": "Are көпшеге сай, бірақ collection жекеше.",
+          "en": "Are mismatches singular collection."
+        },
+        "alternative": {
+          "ru": "Убери of rare manuscripts; учти At present и пассив stored.",
+          "kk": "Of rare manuscripts бөлігін алып таста; At present және stored ырықсыз формасын ескер.",
+          "en": "Remove the of-phrase; consider At present and passive stored."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The box of old letters ___ kept in the archive. A) are B) is Ответь A или B.",
+            "kk": "The box of old letters ___ kept in the archive. A) are B) is A не B деп жауап бер.",
+            "en": "The box of old letters ___ kept in the archive. A) are B) is Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Главное слово box — единственное число.",
+            "kk": "Бас сөз box — жекеше.",
+            "en": "The subject head box is singular."
+          }
+        },
+        "option_rationales": {
+          "are": {
+            "ru": "Are согласуется с множественным числом, но collection здесь единственное.",
+            "kk": "Are көпшеге сай, бірақ collection жекеше.",
+            "en": "Are mismatches singular collection."
+          },
+          "is": {
+            "ru": "Is даёт единственное число и настоящее время.",
+            "kk": "Is жекеше түр мен осы шақты береді.",
+            "en": "Is supplies singular present agreement."
+          },
+          "have been": {
+            "ru": "Have been не согласуется с collection.",
+            "kk": "Have been collection-пен қиыспайды.",
+            "en": "Have been mismatches the subject."
+          },
+          "were": {
+            "ru": "Were — прошедшее и неверное число здесь.",
+            "kk": "Were өткен шақ және мұнда сан жағынан қате.",
+            "en": "Were mismatches present time and number."
+          }
+        }
       }
     },
     {
@@ -5611,6 +6395,104 @@
         "en": "Past perfect marks the earlier completed past action.",
         "ru": "Past Perfect обозначает более раннее завершённое действие в прошлом.",
         "kk": "Past Perfect өткен шақтағы ертерек аяқталған әрекетті білдіреді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Past Perfect: had + V3 для завершённого действия до прошлой точки отсчёта.",
+          "kk": "Past Perfect: had + V3 өткен межеге дейін аяқталған әрекет үшін.",
+          "en": "Past perfect: had + participle for completion before a past reference."
+        },
+        "hint": {
+          "ru": "Стулья подготовлены до прихода гостей — двух прошлых событий.",
+          "kk": "Орындықтар қонақтар келмей тұрып дайындалды — екі өткен оқиға.",
+          "en": "Chair arrangement precedes the guests' arrival."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Стулья подготовлены до прихода гостей — двух прошлых событий.",
+            "kk": "Орындықтар қонақтар келмей тұрып дайындалды — екі өткен оқиға.",
+            "en": "Chair arrangement precedes the guests' arrival."
+          },
+          {
+            "ru": "Past Perfect: had + V3 для завершённого действия до прошлой точки отсчёта.",
+            "kk": "Past Perfect: had + V3 өткен межеге дейін аяқталған әрекет үшін.",
+            "en": "Past perfect: had + participle for completion before a past reference."
+          },
+          {
+            "ru": "Построй линию времени: расстановка стульев → прибытие гостей.",
+            "kk": "Уақыт сызығын құр: орындықтарды қою → қонақтардың келуі.",
+            "en": "Draw the timeline: arrangement → arrival."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Стулья подготовлены до прихода гостей — двух прошлых событий.",
+            "kk": "Орындықтар қонақтар келмей тұрып дайындалды — екі өткен оқиға.",
+            "en": "Chair arrangement precedes the guests' arrival."
+          },
+          {
+            "ru": "Построй линию времени: расстановка стульев → прибытие гостей.",
+            "kk": "Уақыт сызығын құр: орындықтарды қою → қонақтардың келуі.",
+            "en": "Draw the timeline: arrangement → arrival."
+          },
+          {
+            "en": "Past perfect marks the earlier completed past action.",
+            "ru": "Past Perfect обозначает более раннее завершённое действие в прошлом.",
+            "kk": "Past Perfect өткен шақтағы ертерек аяқталған әрекетті білдіреді."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: By the time the guests arrived, the organizers had arranged all the chairs.",
+          "kk": "Толық сөйлемді оқы: By the time the guests arrived, the organizers had arranged all the chairs.",
+          "en": "Read the complete sentence: By the time the guests arrived, the organizers had arranged all the chairs."
+        },
+        "trap": {
+          "ru": "Will arrange переносит действие в будущее.",
+          "kk": "Will arrange әрекетті болашаққа ауыстырады.",
+          "en": "Will arrange shifts the action into the future."
+        },
+        "alternative": {
+          "ru": "Построй линию времени: расстановка стульев → прибытие гостей.",
+          "kk": "Уақыт сызығын құр: орындықтарды қою → қонақтардың келуі.",
+          "en": "Draw the timeline: arrangement → arrival."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "By the time the train arrived, we ___ our tickets. A) had bought B) will buy Ответь A или B.",
+            "kk": "By the time the train arrived, we ___ our tickets. A) had bought B) will buy A не B деп жауап бер.",
+            "en": "By the time the train arrived, we ___ our tickets. A) had bought B) will buy Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Покупка раньше прошлого прибытия.",
+            "kk": "Сатып алу өткен келуден бұрын.",
+            "en": "Buying precedes a past arrival."
+          }
+        },
+        "option_rationales": {
+          "will arrange": {
+            "ru": "Will arrange переносит действие в будущее.",
+            "kk": "Will arrange әрекетті болашаққа ауыстырады.",
+            "en": "Will arrange shifts the action into the future."
+          },
+          "arranges": {
+            "ru": "Arranges не согласуется с organizers и не выражает прошлое.",
+            "kk": "Arranges organizers-пен қиыспайды әрі өткенді білдірмейді.",
+            "en": "Arranges mismatches agreement and time."
+          },
+          "are arranging": {
+            "ru": "Are arranging означает текущий процесс.",
+            "kk": "Are arranging қазіргі үдерісті білдіреді.",
+            "en": "Are arranging is present progressive."
+          },
+          "had arranged": {
+            "ru": "Had arranged передаёт завершение до прихода.",
+            "kk": "Had arranged келуге дейінгі аяқталуды білдіреді.",
+            "en": "Had arranged marks prior completion."
+          }
+        }
       }
     },
     {
@@ -5633,6 +6515,104 @@
         "en": "Plural possessive scientists' places the apostrophe after s.",
         "ru": "В притяжательной форме множественного числа апостроф стоит после s.",
         "kk": "Көпше түрдің тәуелдік формасында апостроф s әрпінен кейін қойылады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "У регулярного множественного числа на -s притяжательная форма получает апостроф после s.",
+          "kk": "-s-ке аяқталатын қалыпты көпше түрдің тәуелдік формасында апостроф s-тен кейін қойылады.",
+          "en": "Regular plurals ending in -s form the possessive with an apostrophe after s."
+        },
+        "hint": {
+          "ru": "Лаборатория принадлежит двум учёным, а workspace следует за пропуском.",
+          "kk": "Зертхана екі ғалымға тиесілі, workspace бос орыннан кейін тұр.",
+          "en": "Two scientists own the workspace."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Лаборатория принадлежит двум учёным, а workspace следует за пропуском.",
+            "kk": "Зертхана екі ғалымға тиесілі, workspace бос орыннан кейін тұр.",
+            "en": "Two scientists own the workspace."
+          },
+          {
+            "ru": "У регулярного множественного числа на -s притяжательная форма получает апостроф после s.",
+            "kk": "-s-ке аяқталатын қалыпты көпше түрдің тәуелдік формасында апостроф s-тен кейін қойылады.",
+            "en": "Regular plurals ending in -s form the possessive with an apostrophe after s."
+          },
+          {
+            "ru": "Сначала образуй множественное scientists, затем обозначь принадлежность.",
+            "kk": "Алдымен scientists көпше түрін жаса, кейін тиесілікті белгіле.",
+            "en": "Form the plural scientists first, then mark possession."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Лаборатория принадлежит двум учёным, а workspace следует за пропуском.",
+            "kk": "Зертхана екі ғалымға тиесілі, workspace бос орыннан кейін тұр.",
+            "en": "Two scientists own the workspace."
+          },
+          {
+            "ru": "Сначала образуй множественное scientists, затем обозначь принадлежность.",
+            "kk": "Алдымен scientists көпше түрін жаса, кейін тиесілікті белгіле.",
+            "en": "Form the plural scientists first, then mark possession."
+          },
+          {
+            "en": "Plural possessive scientists' places the apostrophe after s.",
+            "ru": "В притяжательной форме множественного числа апостроф стоит после s.",
+            "kk": "Көпше түрдің тәуелдік формасында апостроф s әрпінен кейін қойылады."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The laboratory belongs to two scientists. The scientists' shared workspace contains several microscopes.",
+          "kk": "Толық сөйлемді оқы: The laboratory belongs to two scientists. The scientists' shared workspace contains several microscopes.",
+          "en": "Read the complete sentence: The laboratory belongs to two scientists. The scientists' shared workspace contains several microscopes."
+        },
+        "trap": {
+          "ru": "Scientist's обозначает одного владельца.",
+          "kk": "Scientist's бір иені білдіреді.",
+          "en": "Scientist's is singular possessive."
+        },
+        "alternative": {
+          "ru": "Сначала образуй множественное scientists, затем обозначь принадлежность.",
+          "kk": "Алдымен scientists көпше түрін жаса, кейін тиесілікті белгіле.",
+          "en": "Form the plural scientists first, then mark possession."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Two teachers share an office. It is the ___ office. A) teacher's B) teachers' Ответь A или B.",
+            "kk": "Two teachers share an office. It is the ___ office. A) teacher's B) teachers' A не B деп жауап бер.",
+            "en": "Two teachers share an office. It is the ___ office. A) teacher's B) teachers' Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Два владельца требуют апострофа после plural s.",
+            "kk": "Екі ие plural s-тен кейін апострофты қажет етеді.",
+            "en": "Two regular plural owners take the apostrophe after s."
+          }
+        },
+        "option_rationales": {
+          "scientist's": {
+            "ru": "Scientist's обозначает одного владельца.",
+            "kk": "Scientist's бір иені білдіреді.",
+            "en": "Scientist's is singular possessive."
+          },
+          "scientists": {
+            "ru": "Scientists — множественное число без обозначения принадлежности.",
+            "kk": "Scientists тиесілікті белгілемеген көпше түр.",
+            "en": "Scientists is plural without possessive marking."
+          },
+          "scientists'": {
+            "ru": "Scientists' обозначает двух владельцев.",
+            "kk": "Scientists' екі иені білдіреді.",
+            "en": "Scientists' is plural possessive."
+          },
+          "scientist": {
+            "ru": "Scientist не выражает ни множественности, ни принадлежности.",
+            "kk": "Scientist көпшені де, тиесілікті де білдірмейді.",
+            "en": "Scientist marks neither plural nor possession."
+          }
+        }
       }
     },
     {
@@ -5655,6 +6635,104 @@
         "en": "Parallel verbs after must use the base form.",
         "ru": "Однородные глаголы после must стоят в начальной форме.",
         "kk": "Must сөзінен кейін бірыңғай етістіктер негізгі түрде қолданылады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После модального must употребляется базовая форма глагола; параллельные действия сохраняют форму.",
+          "kk": "Must модалінен кейін негізгі етістік формасы қолданылады; параллель әрекеттер формасын сақтайды.",
+          "en": "A modal takes the base form; coordinated verbs maintain parallel structure."
+        },
+        "hint": {
+          "ru": "Must относится к обоим действиям: add и второму глаголу.",
+          "kk": "Must екі әрекетке де қатысты: add және екінші етістік.",
+          "en": "Must governs both coordinated actions."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Must относится к обоим действиям: add и второму глаголу.",
+            "kk": "Must екі әрекетке де қатысты: add және екінші етістік.",
+            "en": "Must governs both coordinated actions."
+          },
+          {
+            "ru": "После модального must употребляется базовая форма глагола; параллельные действия сохраняют форму.",
+            "kk": "Must модалінен кейін негізгі етістік формасы қолданылады; параллель әрекеттер формасын сақтайды.",
+            "en": "A modal takes the base form; coordinated verbs maintain parallel structure."
+          },
+          {
+            "ru": "Сравни must read and write; перенеси тот же принцип на вычисление среднего.",
+            "kk": "Must read and write салыстыр; сол қағиданы орташа есептеуге қолдан.",
+            "en": "Compare must read and write, then apply the pattern."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Must относится к обоим действиям: add и второму глаголу.",
+            "kk": "Must екі әрекетке де қатысты: add және екінші етістік.",
+            "en": "Must governs both coordinated actions."
+          },
+          {
+            "ru": "Сравни must read and write; перенеси тот же принцип на вычисление среднего.",
+            "kk": "Must read and write салыстыр; сол қағиданы орташа есептеуге қолдан.",
+            "en": "Compare must read and write, then apply the pattern."
+          },
+          {
+            "en": "Parallel verbs after must use the base form.",
+            "ru": "Однородные глаголы после must стоят в начальной форме.",
+            "kk": "Must сөзінен кейін бірыңғай етістіктер негізгі түрде қолданылады."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: To calculate the average, students must add the values and divide the sum by the number of values.",
+          "kk": "Толық сөйлемді оқы: To calculate the average, students must add the values and divide the sum by the number of values.",
+          "en": "Read the complete sentence: To calculate the average, students must add the values and divide the sum by the number of values."
+        },
+        "trap": {
+          "ru": "Dividing нарушает параллелизм с add.",
+          "kk": "Dividing add-пен параллельдікті бұзады.",
+          "en": "Dividing breaks parallelism with add."
+        },
+        "alternative": {
+          "ru": "Сравни must read and write; перенеси тот же принцип на вычисление среднего.",
+          "kk": "Must read and write салыстыр; сол қағиданы орташа есептеуге қолдан.",
+          "en": "Compare must read and write, then apply the pattern."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "You must read the instructions and ___ the form. A) complete B) completing Ответь A или B.",
+            "kk": "You must read the instructions and ___ the form. A) complete B) completing A не B деп жауап бер.",
+            "en": "You must read the instructions and ___ the form. A) complete B) completing Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Must управляет двумя базовыми формами.",
+            "kk": "Must екі негізгі форманы басқарады.",
+            "en": "Must governs two base verbs."
+          }
+        },
+        "option_rationales": {
+          "dividing": {
+            "ru": "Dividing нарушает параллелизм с add.",
+            "kk": "Dividing add-пен параллельдікті бұзады.",
+            "en": "Dividing breaks parallelism with add."
+          },
+          "divided": {
+            "ru": "Divided — прошедшая форма или причастие.",
+            "kk": "Divided өткен шақ не есімше.",
+            "en": "Divided is past/participle."
+          },
+          "divides": {
+            "ru": "Divides — форма третьего лица, недопустимая после must.",
+            "kk": "Divides үшінші жақ формасы, must-тен кейін жарамайды.",
+            "en": "Divides is a finite third-person form."
+          },
+          "divide": {
+            "ru": "Divide — базовая форма, параллельная add.",
+            "kk": "Divide add-пен параллель негізгі форма.",
+            "en": "Divide is the parallel base form."
+          }
+        }
       }
     },
     {
@@ -5677,6 +6755,104 @@
         "en": "The botanist logically performs the introductory action.",
         "ru": "Именно ботаник может выполнять действие walking.",
         "kk": "Walking әрекетін мағыналық тұрғыдан ботаник орындай алады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Подлежащее сразу после вводного причастного оборота должно быть исполнителем этого действия.",
+          "kk": "Кіріспе есімше оралымынан кейінгі бастауыш сол әрекетті орындаушы болуы керек.",
+          "en": "The subject after an introductory participial phrase must perform that action."
+        },
+        "hint": {
+          "ru": "Walking through the greenhouse описывает того, кто шёл.",
+          "kk": "Walking through the greenhouse жүрген адамды сипаттайды.",
+          "en": "Walking through the greenhouse describes the walker."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Walking through the greenhouse описывает того, кто шёл.",
+            "kk": "Walking through the greenhouse жүрген адамды сипаттайды.",
+            "en": "Walking through the greenhouse describes the walker."
+          },
+          {
+            "ru": "Подлежащее сразу после вводного причастного оборота должно быть исполнителем этого действия.",
+            "kk": "Кіріспе есімше оралымынан кейінгі бастауыш сол әрекетті орындаушы болуы керек.",
+            "en": "The subject after an introductory participial phrase must perform that action."
+          },
+          {
+            "ru": "Спроси: кто способен идти и замечать повреждённые листья?",
+            "kk": "Кім жүріп, зақымданған жапырақтарды байқай алады, сұра.",
+            "en": "Ask who can walk and notice damaged leaves."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Walking through the greenhouse описывает того, кто шёл.",
+            "kk": "Walking through the greenhouse жүрген адамды сипаттайды.",
+            "en": "Walking through the greenhouse describes the walker."
+          },
+          {
+            "ru": "Спроси: кто способен идти и замечать повреждённые листья?",
+            "kk": "Кім жүріп, зақымданған жапырақтарды байқай алады, сұра.",
+            "en": "Ask who can walk and notice damaged leaves."
+          },
+          {
+            "en": "The botanist logically performs the introductory action.",
+            "ru": "Именно ботаник может выполнять действие walking.",
+            "kk": "Walking әрекетін мағыналық тұрғыдан ботаник орындай алады."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: Walking through the greenhouse, the botanist noticed several damaged leaves.",
+          "kk": "Толық сөйлемді оқы: Walking through the greenhouse, the botanist noticed several damaged leaves.",
+          "en": "Read the complete sentence: Walking through the greenhouse, the botanist noticed several damaged leaves."
+        },
+        "trap": {
+          "ru": "Листья не могут идти или замечать.",
+          "kk": "Жапырақ жүре де, байқай да алмайды.",
+          "en": "Leaves cannot walk or notice."
+        },
+        "alternative": {
+          "ru": "Спроси: кто способен идти и замечать повреждённые листья?",
+          "kk": "Кім жүріп, зақымданған жапырақтарды байқай алады, сұра.",
+          "en": "Ask who can walk and notice damaged leaves."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Walking into the lab, ___ noticed a broken beaker. A) the shelf B) the technician Ответь A или B.",
+            "kk": "Walking into the lab, ___ noticed a broken beaker. A) the shelf B) the technician A не B деп жауап бер.",
+            "en": "Walking into the lab, ___ noticed a broken beaker. A) the shelf B) the technician Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Technician — исполнитель обоих действий.",
+            "kk": "Technician екі әрекеттің орындаушысы.",
+            "en": "The technician performs both actions."
+          }
+        },
+        "option_rationales": {
+          "several leaves": {
+            "ru": "Листья не могут идти или замечать.",
+            "kk": "Жапырақ жүре де, байқай да алмайды.",
+            "en": "Leaves cannot walk or notice."
+          },
+          "the temperature": {
+            "ru": "Температура не является исполнителем действия.",
+            "kk": "Температура әрекет орындаушысы емес.",
+            "en": "Temperature cannot perform the action."
+          },
+          "the botanist": {
+            "ru": "Ботаник может идти и наблюдать.",
+            "kk": "Ботаник жүріп, бақылай алады.",
+            "en": "The botanist can walk and observe."
+          },
+          "a watering schedule": {
+            "ru": "График полива не может ходить и наблюдать.",
+            "kk": "Суару кестесі жүре де, бақылай да алмайды.",
+            "en": "A schedule cannot walk or notice."
+          }
+        }
       }
     },
     {
@@ -5699,6 +6875,104 @@
         "en": "Each is singular and takes has.",
         "ru": "Each требует согласования в единственном числе: has.",
         "kk": "Each жекеше түрде болғандықтан has қолданылады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Each of + множественное существительное требует глагола в единственном числе в стандартном английском.",
+          "kk": "Each of + көпше зат есім стандартты ағылшын тілінде жекеше етістікті қажет етеді.",
+          "en": "Each of + plural noun takes singular verb agreement in Standard English."
+        },
+        "hint": {
+          "ru": "Each выделяет каждый инструмент по отдельности.",
+          "kk": "Each әр құралды жеке бөліп көрсетеді.",
+          "en": "Each refers to one instrument at a time."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Each выделяет каждый инструмент по отдельности.",
+            "kk": "Each әр құралды жеке бөліп көрсетеді.",
+            "en": "Each refers to one instrument at a time."
+          },
+          {
+            "ru": "Each of + множественное существительное требует глагола в единственном числе в стандартном английском.",
+            "kk": "Each of + көпше зат есім стандартты ағылшын тілінде жекеше етістікті қажет етеді.",
+            "en": "Each of + plural noun takes singular verb agreement in Standard English."
+          },
+          {
+            "ru": "Убери of the three instruments и проверь Each ___ a certificate.",
+            "kk": "Of the three instruments бөлігін алып, Each ___ a certificate құрылымын тексер.",
+            "en": "Remove the of-phrase and test Each ___ a certificate."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Each выделяет каждый инструмент по отдельности.",
+            "kk": "Each әр құралды жеке бөліп көрсетеді.",
+            "en": "Each refers to one instrument at a time."
+          },
+          {
+            "ru": "Убери of the three instruments и проверь Each ___ a certificate.",
+            "kk": "Of the three instruments бөлігін алып, Each ___ a certificate құрылымын тексер.",
+            "en": "Remove the of-phrase and test Each ___ a certificate."
+          },
+          {
+            "en": "Each is singular and takes has.",
+            "ru": "Each требует согласования в единственном числе: has.",
+            "kk": "Each жекеше түрде болғандықтан has қолданылады."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: Each of the three instruments has a separate calibration certificate.",
+          "kk": "Толық сөйлемді оқы: Each of the three instruments has a separate calibration certificate.",
+          "en": "Read the complete sentence: Each of the three instruments has a separate calibration certificate."
+        },
+        "trap": {
+          "ru": "Have не согласуется с singular each.",
+          "kk": "Have жекеше each-пен қиыспайды.",
+          "en": "Have mismatches singular each."
+        },
+        "alternative": {
+          "ru": "Убери of the three instruments и проверь Each ___ a certificate.",
+          "kk": "Of the three instruments бөлігін алып, Each ___ a certificate құрылымын тексер.",
+          "en": "Remove the of-phrase and test Each ___ a certificate."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Each of the five students ___ a book. A) has B) have Ответь A или B.",
+            "kk": "Each of the five students ___ a book. A) has B) have A не B деп жауап бер.",
+            "en": "Each of the five students ___ a book. A) has B) have Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Each требует единственного числа.",
+            "kk": "Each жекеше түрді қажет етеді.",
+            "en": "Each takes singular agreement."
+          }
+        },
+        "option_rationales": {
+          "have": {
+            "ru": "Have не согласуется с singular each.",
+            "kk": "Have жекеше each-пен қиыспайды.",
+            "en": "Have mismatches singular each."
+          },
+          "having": {
+            "ru": "Having не личный глагол.",
+            "kk": "Having жіктелген етістік емес.",
+            "en": "Having is nonfinite."
+          },
+          "are having": {
+            "ru": "Are having нарушает число и аспект владения.",
+            "kk": "Are having сан мен иелік аспектін бұзады.",
+            "en": "Are having mismatches agreement and possession."
+          },
+          "has": {
+            "ru": "Has — форма третьего лица единственного числа.",
+            "kk": "Has үшінші жақ жекеше формасы.",
+            "en": "Has is singular third-person agreement."
+          }
+        }
       }
     },
     {
@@ -5721,6 +6995,104 @@
         "en": "That substitutes for the singular noun accuracy.",
         "ru": "That заменяет существительное accuracy в единственном числе.",
         "kk": "That accuracy деген жекеше зат есімді алмастырады."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "That of заменяет существительное в единственном числе или неисчисляемое; those of — множественное.",
+          "kk": "That of жекеше не саналмайтын зат есімді алмастырады; those of — көпше.",
+          "en": "That of substitutes for a singular or mass noun; those of for plural nouns."
+        },
+        "hint": {
+          "ru": "Сравниваются две характеристики accuracy, а не характеристика с устройством.",
+          "kk": "Екі accuracy сипаттамасы салыстырылады, сипаттама мен құрылғы емес.",
+          "en": "The comparison is between two accuracy measures, not accuracy and a device."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Сравниваются две характеристики accuracy, а не характеристика с устройством.",
+            "kk": "Екі accuracy сипаттамасы салыстырылады, сипаттама мен құрылғы емес.",
+            "en": "The comparison is between two accuracy measures, not accuracy and a device."
+          },
+          {
+            "ru": "That of заменяет существительное в единственном числе или неисчисляемое; those of — множественное.",
+            "kk": "That of жекеше не саналмайтын зат есімді алмастырады; those of — көпше.",
+            "en": "That of substitutes for a singular or mass noun; those of for plural nouns."
+          },
+          {
+            "ru": "Разверни вторую часть: with the accuracy of the earlier model. Чем заменить повтор accuracy?",
+            "kk": "Екінші бөлікті толықтыр: with the accuracy of the earlier model. Қай сөз accuracy қайталауын алмастырады?",
+            "en": "Expand the comparison and identify the word replacing accuracy."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Сравниваются две характеристики accuracy, а не характеристика с устройством.",
+            "kk": "Екі accuracy сипаттамасы салыстырылады, сипаттама мен құрылғы емес.",
+            "en": "The comparison is between two accuracy measures, not accuracy and a device."
+          },
+          {
+            "ru": "Разверни вторую часть: with the accuracy of the earlier model. Чем заменить повтор accuracy?",
+            "kk": "Екінші бөлікті толықтыр: with the accuracy of the earlier model. Қай сөз accuracy қайталауын алмастырады?",
+            "en": "Expand the comparison and identify the word replacing accuracy."
+          },
+          {
+            "en": "That substitutes for the singular noun accuracy.",
+            "ru": "That заменяет существительное accuracy в единственном числе.",
+            "kk": "That accuracy деген жекеше зат есімді алмастырады."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The researchers compared the accuracy of the new device with that of the earlier model.",
+          "kk": "Толық сөйлемді оқы: The researchers compared the accuracy of the new device with that of the earlier model.",
+          "en": "Read the complete sentence: The researchers compared the accuracy of the new device with that of the earlier model."
+        },
+        "trap": {
+          "ru": "Those предполагает множественный референт.",
+          "kk": "Those көпше сілтемені қажет етеді.",
+          "en": "Those needs a plural referent."
+        },
+        "alternative": {
+          "ru": "Разверни вторую часть: with the accuracy of the earlier model. Чем заменить повтор accuracy?",
+          "kk": "Екінші бөлікті толықтыр: with the accuracy of the earlier model. Қай сөз accuracy қайталауын алмастырады?",
+          "en": "Expand the comparison and identify the word replacing accuracy."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The speed of the new train exceeds ___ of the old one. A) those B) that Ответь A или B.",
+            "kk": "The speed of the new train exceeds ___ of the old one. A) those B) that A не B деп жауап бер.",
+            "en": "The speed of the new train exceeds ___ of the old one. A) those B) that Answer A or B."
+          },
+          "answer": "B",
+          "solution": {
+            "ru": "Speed — единственная сравниваемая характеристика.",
+            "kk": "Speed — бір салыстырылатын сипаттама.",
+            "en": "Speed is a singular comparison property."
+          }
+        },
+        "option_rationales": {
+          "those": {
+            "ru": "Those предполагает множественный референт.",
+            "kk": "Those көпше сілтемені қажет етеді.",
+            "en": "Those needs a plural referent."
+          },
+          "that": {
+            "ru": "That заменяет accuracy, сохраняя сравнение одинаковых величин.",
+            "kk": "That accuracy сөзін алмастырып, бірдей шамаларды салыстырады.",
+            "en": "That substitutes for accuracy."
+          },
+          "they": {
+            "ru": "They — личное подлежащее, не заменитель в конструкции of.",
+            "kk": "They жеке бастауыш, of құрылымындағы алмастырғыш емес.",
+            "en": "They is a subject pronoun, not this substitute."
+          },
+          "itself": {
+            "ru": "Itself — возвратное местоимение, не сравнительная замена.",
+            "kk": "Itself өздік есімдігі, салыстырмалы алмастыру емес.",
+            "en": "Itself is reflexive, not a comparison substitute."
+          }
+        }
       }
     },
     {
@@ -5743,6 +7115,104 @@
         "en": "Both of which introduces a relative clause referring to methods.",
         "ru": "Both of which вводит относительное придаточное о методах.",
         "kk": "Both of which әдістерге қатысты анықтауыш бағыныңқы сөйлемді енгізеді."
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "После of в дополнительном относительном придаточном о предметах используется which.",
+          "kk": "Of-тан кейін заттарға қатысты қосымша қатыстық бағыныңқыда which қолданылады.",
+          "en": "After of in a supplementary relative clause about things, use which."
+        },
+        "hint": {
+          "ru": "Both of ... refers to two methods, and the phrase continues the same sentence.",
+          "kk": "Both of ... екі әдіске қатысты және сол сөйлемді жалғастырады.",
+          "en": "Both of ... refers to two methods in a continuing sentence."
+        },
+        "progressive_hints": [
+          {
+            "ru": "Both of ... refers to two methods, and the phrase continues the same sentence.",
+            "kk": "Both of ... екі әдіске қатысты және сол сөйлемді жалғастырады.",
+            "en": "Both of ... refers to two methods in a continuing sentence."
+          },
+          {
+            "ru": "После of в дополнительном относительном придаточном о предметах используется which.",
+            "kk": "Of-тан кейін заттарға қатысты қосымша қатыстық бағыныңқыда which қолданылады.",
+            "en": "After of in a supplementary relative clause about things, use which."
+          },
+          {
+            "ru": "Проверь, что после запятой требуется относительная связь с methods, а не самостоятельное предложение.",
+            "kk": "Үтірден кейін дербес сөйлем емес, methods-пен қатыстық байланыс қажет екенін тексер.",
+            "en": "Check that the phrase needs a relative link to methods, not a new independent sentence."
+          }
+        ],
+        "steps": [
+          {
+            "ru": "Both of ... refers to two methods, and the phrase continues the same sentence.",
+            "kk": "Both of ... екі әдіске қатысты және сол сөйлемді жалғастырады.",
+            "en": "Both of ... refers to two methods in a continuing sentence."
+          },
+          {
+            "ru": "Проверь, что после запятой требуется относительная связь с methods, а не самостоятельное предложение.",
+            "kk": "Үтірден кейін дербес сөйлем емес, methods-пен қатыстық байланыс қажет екенін тексер.",
+            "en": "Check that the phrase needs a relative link to methods, not a new independent sentence."
+          },
+          {
+            "en": "Both of which introduces a relative clause referring to methods.",
+            "ru": "Both of which вводит относительное придаточное о методах.",
+            "kk": "Both of which әдістерге қатысты анықтауыш бағыныңқы сөйлемді енгізеді."
+          }
+        ],
+        "check": {
+          "ru": "Прочитай полное предложение: The report describes two methods, both of which require careful temperature control.",
+          "kk": "Толық сөйлемді оқы: The report describes two methods, both of which require careful temperature control.",
+          "en": "Read the complete sentence: The report describes two methods, both of which require careful temperature control."
+        },
+        "trap": {
+          "ru": "Both of them создало бы второе независимое предложение, соединённое одной запятой.",
+          "kk": "Both of them жалғыз үтірмен қосылған екінші дербес сөйлем жасар еді.",
+          "en": "Both of them would create a comma splice."
+        },
+        "alternative": {
+          "ru": "Проверь, что после запятой требуется относительная связь с methods, а не самостоятельное предложение.",
+          "kk": "Үтірден кейін дербес сөйлем емес, methods-пен қатыстық байланыс қажет екенін тексер.",
+          "en": "Check that the phrase needs a relative link to methods, not a new independent sentence."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "The article lists two devices, both of ___ require batteries. A) which B) them Ответь A или B.",
+            "kk": "The article lists two devices, both of ___ require batteries. A) which B) them A не B деп жауап бер.",
+            "en": "The article lists two devices, both of ___ require batteries. A) which B) them Answer A or B."
+          },
+          "answer": "A",
+          "solution": {
+            "ru": "Which вводит дополнительное относительное придаточное.",
+            "kk": "Which қосымша қатыстық бағыныңқыны енгізеді.",
+            "en": "Which introduces the supplementary relative clause."
+          }
+        },
+        "option_rationales": {
+          "them": {
+            "ru": "Both of them создало бы второе независимое предложение, соединённое одной запятой.",
+            "kk": "Both of them жалғыз үтірмен қосылған екінші дербес сөйлем жасар еді.",
+            "en": "Both of them would create a comma splice."
+          },
+          "that": {
+            "ru": "That не употребляется после предлога в таком дополнительном придаточном.",
+            "kk": "That мұндай қосымша бағыныңқыда предлогтан кейін қолданылмайды.",
+            "en": "That is not used after a preposition in this supplementary clause."
+          },
+          "who": {
+            "ru": "Who относится к людям, не методам.",
+            "kk": "Who әдістерге емес, адамдарға қатысты.",
+            "en": "Who refers to people, not methods."
+          },
+          "which": {
+            "ru": "Which связывает both of с methods.",
+            "kk": "Which both of құрылымын methods-пен байланыстырады.",
+            "en": "Which links both of to methods."
+          }
+        }
       }
     }
   ]
