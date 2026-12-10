@@ -1,7 +1,7 @@
 {
   "schema_version": "canonical-import/1",
   "status": "candidate",
-  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending. R5.5A: 40 absolute-value and equivalent-expression drills localized; English explanations rewritten. Repeated stem absolute_value-1-10 / 2-02 remains for later deduplication.",
+  "notes": "Original source questions and key explanations; source two-choice exercise preserved. Mixed English/Russian wording possible. Independent review and translation pending. R5.5A: 40 absolute-value and equivalent-expression drills localized; English explanations rewritten. Repeated stem absolute_value-1-10 / 2-02 remains for later deduplication. R5.5B: exponential and nonlinear systems, 80/180 trilingual drills. Independent review pending.",
   "questions": [
     {
       "id": "PV2-DR-ADV-absolute_value-1-01",
@@ -1426,7 +1426,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1+.06."
+        "ru": "1+6/100=1,06. Каждый год умножаем текущую величину на 1,06.",
+        "kk": "1+6/100=1,06. Жыл сайын ағымдағы шаманы 1,06-ға көбейтеміз.",
+        "en": "1+6/100=1.06; multiply the current value by this factor each year."
       },
       "stem_en": "A quantity increases by 6% each year. Growth factor?",
       "options_en": [
@@ -1436,7 +1438,35 @@
         "1.6"
       ],
       "key": "C",
-      "answer_en": "1.06"
+      "answer_en": "1.06",
+      "stem": {
+        "en": "A quantity increases by 6% each year. Growth factor?",
+        "ru": "Величина ежегодно растёт на 6%. Найдите множитель роста.",
+        "kk": "Шама жыл сайын 6%-ға өседі. Өсу көбейткішін табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": ".06",
+          "ru": ".06",
+          "kk": ".06"
+        },
+        {
+          "en": ".94",
+          "ru": ".94",
+          "kk": ".94"
+        },
+        {
+          "en": "1.06",
+          "ru": "1.06",
+          "kk": "1.06"
+        },
+        {
+          "en": "1.6",
+          "ru": "1.6",
+          "kk": "1.6"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-02",
@@ -1448,7 +1478,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1-.20."
+        "ru": "Остаётся 80%: 1−0,20=0,8.",
+        "kk": "80% қалады: 1−0,20=0,8.",
+        "en": "80% remains: 1−0.20=0.8."
       },
       "stem_en": "A quantity decreases by 20% each period. Factor?",
       "options_en": [
@@ -1458,7 +1490,35 @@
         "20"
       ],
       "key": "B",
-      "answer_en": ".8"
+      "answer_en": ".8",
+      "stem": {
+        "en": "A quantity decreases by 20% each period. Factor?",
+        "ru": "Величина уменьшается на 20% за период. Найдите множитель.",
+        "kk": "Шама әр кезеңде 20%-ға азаяды. Көбейткішті табыңыз."
+      },
+      "options_localized": [
+        {
+          "en": ".2",
+          "ru": ".2",
+          "kk": ".2"
+        },
+        {
+          "en": ".8",
+          "ru": ".8",
+          "kk": ".8"
+        },
+        {
+          "en": "1.2",
+          "ru": "1.2",
+          "kk": "1.2"
+        },
+        {
+          "en": "20",
+          "ru": "20",
+          "kk": "20"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-03",
@@ -1470,10 +1530,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "initial value at exponent 0."
+        "ru": "Ненулевое основание в нулевой степени равно 1. P(0)=300.",
+        "kk": "Нөлден өзге негіздің нөлінші дәрежесі 1. P(0)=300.",
+        "en": "A nonzero base to power zero equals 1, so P(0)=300."
       },
       "stem_en": "For P(t)=300(1.08)^t, find P(0).",
-      "answer": "300"
+      "answer": "300",
+      "stem": {
+        "en": "For P(t)=300(1.08)^t, find P(0).",
+        "ru": "Для P(t)=300(1,08)^t найдите P(0).",
+        "kk": "P(t)=300(1,08)^t үшін P(0) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-04",
@@ -1485,10 +1553,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor minus 1."
+        "ru": "(1,08−1)·100=8. Вводим 8.",
+        "kk": "(1,08−1)·100=8. 8 енгіземіз.",
+        "en": "(1.08−1)·100=8. Enter 8."
       },
       "stem_en": "What percent growth rate is represented by factor 1.08?",
-      "answer": "8"
+      "answer": "8",
+      "stem": {
+        "en": "What percent growth rate is represented by factor 1.08?",
+        "ru": "Какому проценту роста соответствует множитель 1,08?",
+        "kk": "1,08 көбейткіші неше пайыз өсімге сәйкес?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-05",
@@ -1500,7 +1576,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "constant percentage change."
+        "ru": "Потеря 15% стоимости за год означает умножение на 0,85 каждый год. Остальные варианты описывают постоянную прибавку.",
+        "kk": "Жылына құнның 15%-ын жоғалту жыл сайын 0,85-ке көбейтуді білдіреді. Қалғандары тұрақты қосылуды сипаттайды.",
+        "en": "Losing 15% of value per year multiplies it by 0.85 each year; the other options involve constant additive change."
       },
       "stem_en": "Which is exponential?",
       "options_en": [
@@ -1510,7 +1588,35 @@
         "$4 + $2/mile"
       ],
       "key": "C",
-      "answer_en": "loses 15% value/year"
+      "answer_en": "loses 15% value/year",
+      "stem": {
+        "en": "Which is exponential?",
+        "ru": "Какой процесс экспоненциальный?",
+        "kk": "Қай үдеріс экспоненциалдық?"
+      },
+      "options_localized": [
+        {
+          "en": "+5 liters/min",
+          "ru": "+5 литров/мин",
+          "kk": "+5 литр/мин"
+        },
+        {
+          "en": "+$20/hour",
+          "ru": "+$20/час",
+          "kk": "+$20/сағ"
+        },
+        {
+          "en": "loses 15% value/year",
+          "ru": "Теряет 15% стоимости в год",
+          "kk": "Жылына құнының 15%-ын жоғалтады"
+        },
+        {
+          "en": "$4 + $2/mile",
+          "ru": "$4 + $2 за милю",
+          "kk": "$4 + мильге $2"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-06",
@@ -1522,10 +1628,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiply by 1.10."
+        "ru": "1000·1,1=1100. Прибавка 100.",
+        "kk": "1000·1,1=1100. Өсім 100.",
+        "en": "1000·1.1=1100, an increase of 100."
       },
       "stem_en": "$1000 grows by 10% for one period. Find the new value.",
-      "answer": "1100"
+      "answer": "1100",
+      "stem": {
+        "en": "$1000 grows by 10% for one period. Find the new value.",
+        "ru": "$1000 растут на 10% за один период. Найдите новую сумму.",
+        "kk": "$1000 бір кезеңде 10%-ға өседі. Жаңа соманы табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-07",
@@ -1537,10 +1651,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "800(1.25)^2."
+        "ru": "800·1,25=1000, затем 1000·1,25=1250.",
+        "kk": "800·1,25=1000, кейін 1000·1,25=1250.",
+        "en": "800·1.25=1000, then 1000·1.25=1250."
       },
       "stem_en": "800 bacteria grow by 25% each hour. Find the population after 2 hours.",
-      "answer": "1250"
+      "answer": "1250",
+      "stem": {
+        "en": "800 bacteria grow by 25% each hour. Find the population after 2 hours.",
+        "ru": "800 бактерий увеличиваются на 25% каждый час. Найдите количество через 2 часа.",
+        "kk": "800 бактерия саны сағат сайын 25%-ға өседі. 2 сағаттан кейінгі санын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-08",
@@ -1552,10 +1674,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "repeated decay."
+        "ru": "0,9²=0,81; 500·0,81=405.",
+        "kk": "0,9²=0,81; 500·0,81=405.",
+        "en": "0.9²=0.81; 500·0.81=405."
       },
       "stem_en": "Find 500(0.9)^2.",
-      "answer": "405"
+      "answer": "405",
+      "stem": {
+        "en": "Find 500(0.9)^2.",
+        "ru": "Вычислите 500(0,9)².",
+        "kk": "500(0,9)² мәнін есептеңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-09",
@@ -1567,7 +1697,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "trap: factor vs percent."
+        "ru": "Исходные 100% плюс 12%: (1,12−1)·100%=12%.",
+        "kk": "+100% бастапқы мәннен тыс 12% өсім: (1,12−1)·100%=12%.",
+        "en": "Original 100% plus 12%: (1.12−1)·100%=12%."
       },
       "stem_en": "Factor 1.12 means:",
       "options_en": [
@@ -1577,7 +1709,35 @@
         "+1.2%"
       ],
       "key": "B",
-      "answer_en": "+12%"
+      "answer_en": "+12%",
+      "stem": {
+        "en": "Factor 1.12 means:",
+        "ru": "Что означает множитель 1,12?",
+        "kk": "1,12 көбейткіші нені білдіреді?"
+      },
+      "options_localized": [
+        {
+          "en": "+112%",
+          "ru": "+112%",
+          "kk": "+112%"
+        },
+        {
+          "en": "+12%",
+          "ru": "+12%",
+          "kk": "+12%"
+        },
+        {
+          "en": "-12%",
+          "ru": "-12%",
+          "kk": "-12%"
+        },
+        {
+          "en": "+1.2%",
+          "ru": "+1.2%",
+          "kk": "+1.2%"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-1-10",
@@ -1589,10 +1749,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "exponent increases by 1 when t increases by 3."
+        "ru": "При t→t+3 показатель растёт на 1, множитель 1,5. Рост 50%.",
+        "kk": "t→t+3 кезінде көрсеткіш 1-ге өседі, көбейткіш 1,5. Өсім 50%.",
+        "en": "Increasing t by 3 increases the exponent by 1, giving factor 1.5 and 50% growth."
       },
       "stem_en": "P(t)=1200(1.5)^(t/3). By what percent does P increase every 3 time units?",
-      "answer": "50"
+      "answer": "50",
+      "stem": {
+        "en": "P(t)=1200(1.5)^(t/3). By what percent does P increase every 3 time units?",
+        "ru": "P(t)=1200(1,5)^(t/3). На сколько процентов растёт P за каждые 3 единицы времени?",
+        "kk": "P(t)=1200(1,5)^(t/3). Әр 3 уақыт бірлігінде P неше пайызға өседі?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-01",
@@ -1604,7 +1772,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "constant multiplicative change."
+        "ru": "При равных шагах входной переменной и ненулевых значениях постоянное положительное отношение указывает на экспоненциальную модель.",
+        "kk": "Кіріс айнымалысының қадамдары бірдей және мәндер нөлден өзге болса, тұрақты оң қатынас экспоненциалдық модельді көрсетеді.",
+        "en": "With equal input steps and nonzero values, a constant positive ratio suggests an exponential model."
       },
       "stem_en": "A table has constant ratio between outputs. Test first:",
       "options_en": [
@@ -1614,7 +1784,35 @@
         "absolute"
       ],
       "key": "B",
-      "answer_en": "exponential"
+      "answer_en": "exponential",
+      "stem": {
+        "en": "A table has constant ratio between outputs. Test first:",
+        "ru": "В таблице отношение последовательных выходных значений постоянно. Какую модель проверить первой?",
+        "kk": "Кестеде қатар тұрған шығыс мәндерінің қатынасы тұрақты. Алдымен қай модельді тексеру керек?"
+      },
+      "options_localized": [
+        {
+          "en": "linear",
+          "ru": "Линейная",
+          "kk": "Сызықтық"
+        },
+        {
+          "en": "exponential",
+          "ru": "Экспоненциальная",
+          "kk": "Экспоненциалдық"
+        },
+        {
+          "en": "quadratic",
+          "ru": "Квадратичная",
+          "kk": "Квадраттық"
+        },
+        {
+          "en": "absolute",
+          "ru": "С модулем",
+          "kk": "Модульді"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-02",
@@ -1626,10 +1824,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "120/100."
+        "ru": "120/100=144/120=1,2.",
+        "kk": "120/100=144/120=1,2.",
+        "en": "120/100=144/120=1.2."
       },
       "stem_en": "Outputs 100,120,144 correspond to consecutive inputs. Find the common growth factor.",
-      "answer": "1.2"
+      "answer": "1.2",
+      "stem": {
+        "en": "Outputs 100,120,144 correspond to consecutive inputs. Find the common growth factor.",
+        "ru": "Последовательным входам соответствуют 100,120,144. Найдите общий множитель роста.",
+        "kk": "Қатар тұрған кірістерге 100,120,144 сәйкес. Ортақ өсу көбейткішін табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-03",
@@ -1641,10 +1847,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "400(1.05)^2."
+        "ru": "400·1,05²=400·1,1025=441.",
+        "kk": "400·1,05²=400·1,1025=441.",
+        "en": "400·1.05²=400·1.1025=441."
       },
       "stem_en": "400 grows 5% per period for 2 periods. Find the final value.",
-      "answer": "441"
+      "answer": "441",
+      "stem": {
+        "en": "400 grows 5% per period for 2 periods. Find the final value.",
+        "ru": "400 растёт на 5% за период в течение двух периодов. Найдите итог.",
+        "kk": "400 екі кезең бойы әр кезеңде 5%-ға өседі. Соңғы мәнді табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-04",
@@ -1656,10 +1870,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "reverse percent: divide by 1.2."
+        "ru": "1,2P=240 ⇒ P=200. Нельзя вычитать 20% от конечного значения.",
+        "kk": "1,2P=240 ⇒ P=200. Соңғы мәннің 20%-ын азайтуға болмайды.",
+        "en": "1.2P=240 gives P=200; do not subtract 20% of the final value."
       },
       "stem_en": "After a 20% increase, a value is 240. Find the original value.",
-      "answer": "200"
+      "answer": "200",
+      "stem": {
+        "en": "After a 20% increase, a value is 240. Find the original value.",
+        "ru": "После роста на 20% величина равна 240. Найдите первоначальное значение.",
+        "kk": "20% өсімнен кейін шама 240. Бастапқы мәнді табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-05",
@@ -1671,10 +1893,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "two half-life intervals."
+        "ru": "8/4=2; 1600·0,5²=400.",
+        "kk": "8/4=2; 1600·0,5²=400.",
+        "en": "8/4=2; 1600·0.5²=400."
       },
       "stem_en": "P(t)=1600(0.5)^(t/4). Find P(8).",
-      "answer": "400"
+      "answer": "400",
+      "stem": {
+        "en": "P(t)=1600(0.5)^(t/4). Find P(8).",
+        "ru": "P(t)=1600(0,5)^(t/4). Найдите P(8).",
+        "kk": "P(t)=1600(0,5)^(t/4). P(8) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-06",
@@ -1686,10 +1916,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "multiplier .99; equal opposite percentages do not cancel."
+        "ru": "1,1·0,9=0,99. Осталось 99%, итоговое изменение −1%.",
+        "kk": "1,1·0,9=0,99. 99% қалды, жалпы өзгеріс −1%.",
+        "en": "1.1·0.9=0.99; 99% remains, a net change of −1%."
       },
       "stem_en": "A value increases 10% then decreases 10%. What percent net change occurs?",
-      "answer": "-1%"
+      "answer": "-1%",
+      "stem": {
+        "en": "A value increases 10% then decreases 10%. What percent net change occurs?",
+        "ru": "Величина увеличивается на 10%, затем уменьшается на 10%. Каково итоговое процентное изменение?",
+        "kk": "Шама 10%-ға өсіп, кейін 10%-ға азаяды. Жалпы пайыздық өзгеріс қандай?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-07",
@@ -1701,10 +1939,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "144-140."
+        "ru": "E(2)=144, L(2)=140. Разность 4.",
+        "kk": "E(2)=144, L(2)=140. Айырмасы 4.",
+        "en": "E(2)=144, L(2)=140; difference 4."
       },
       "stem_en": "Compare L(x)=100+20x and E(x)=100(1.2)^x at x=2. Find E(2)-L(2).",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Compare L(x)=100+20x and E(x)=100(1.2)^x at x=2. Find E(2)-L(2).",
+        "ru": "Сравните L(x)=100+20x и E(x)=100(1,2)^x при x=2. Найдите E(2)−L(2).",
+        "kk": "L(x)=100+20x және E(x)=100(1,2)^x функцияларын x=2 кезінде салыстырыңыз. E(2)−L(2) табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-08",
@@ -1716,10 +1962,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "common base."
+        "ru": "32=2⁵. Показательная функция с основанием 2 строго возрастает, поэтому x=5.",
+        "kk": "32=2⁵. Негізі 2 болатын көрсеткіштік функция қатаң өседі, сондықтан x=5.",
+        "en": "32=2⁵; base-2 exponentiation is strictly increasing, so x=5."
       },
       "stem_en": "Solve 2^x=32.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Solve 2^x=32.",
+        "ru": "Решите 2^x=32.",
+        "kk": "2^x=32 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-09",
@@ -1731,7 +1985,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "1-.15."
+        "ru": "1−0,15=0,85.",
+        "kk": "1−0,15=0,85.",
+        "en": "1−0.15=0.85."
       },
       "stem_en": "Annual depreciation 15% uses factor:",
       "options_en": [
@@ -1741,7 +1997,35 @@
         "15"
       ],
       "key": "B",
-      "answer_en": ".85"
+      "answer_en": ".85",
+      "stem": {
+        "en": "Annual depreciation 15% uses factor:",
+        "ru": "Какой множитель соответствует ежегодному обесценению на 15%?",
+        "kk": "Жыл сайынғы 15% құнсыздануға қай көбейткіш сәйкес?"
+      },
+      "options_localized": [
+        {
+          "en": ".15",
+          "ru": ".15",
+          "kk": ".15"
+        },
+        {
+          "en": ".85",
+          "ru": ".85",
+          "kk": ".85"
+        },
+        {
+          "en": "1.15",
+          "ru": "1.15",
+          "kk": "1.15"
+        },
+        {
+          "en": "15",
+          "ru": "15",
+          "kk": "15"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-exponential_functions-2-10",
@@ -1753,10 +2037,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "per-unit factor sqrt(1.44)=1.2."
+        "ru": "Множитель за одну единицу равен √1,44=1,2. Рост 20%.",
+        "kk": "Бір уақыт бірлігінің көбейткіші √1,44=1,2. Өсім 20%.",
+        "en": "One-unit factor is √1.44=1.2, or 20% growth."
       },
       "stem_en": "P(t)=500(1.44)^(t/2). By what percent does P increase per 1 time unit?",
-      "answer": "20"
+      "answer": "20",
+      "stem": {
+        "en": "P(t)=500(1.44)^(t/2). By what percent does P increase per 1 time unit?",
+        "ru": "P(t)=500(1,44)^(t/2). На сколько процентов увеличивается P за одну единицу времени?",
+        "kk": "P(t)=500(1,44)^(t/2). Бір уақыт бірлігінде P неше пайызға өседі?"
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-01",
@@ -1768,7 +2060,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "±3."
+        "ru": "x=−3 и x=3. Два различных решения.",
+        "kk": "x=−3 және x=3. Екі түрлі шешім.",
+        "en": "x=−3 and x=3, two distinct solutions."
       },
       "stem_en": "How many real solutions does x²=9 have?",
       "options_en": [
@@ -1778,7 +2072,35 @@
         "3"
       ],
       "key": "C",
-      "answer_en": "2"
+      "answer_en": "2",
+      "stem": {
+        "en": "How many real solutions does x²=9 have?",
+        "ru": "Сколько действительных решений имеет x²=9?",
+        "kk": "x²=9 теңдеуінің неше нақты шешімі бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "3",
+          "ru": "3",
+          "kk": "3"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-02",
@@ -1790,10 +2112,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "common base."
+        "ru": "27=3³, значит x=3.",
+        "kk": "27=3³, демек x=3.",
+        "en": "27=3³, so x=3."
       },
       "stem_en": "Solve 3^x=27.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve 3^x=27.",
+        "ru": "Решите 3^x=27.",
+        "kk": "3^x=27 теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-03",
@@ -1805,7 +2135,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x²=4."
+        "ru": "x²=4 ⇒ x=±2. Оба корня действительны.",
+        "kk": "x²=4 ⇒ x=±2. Екі түбір де нақты.",
+        "en": "x²=4 gives x=±2."
       },
       "stem_en": "Graphs y=x² and y=4 intersect at x-values:",
       "options_en": [
@@ -1815,7 +2147,35 @@
         "±4"
       ],
       "key": "C",
-      "answer_en": "±2"
+      "answer_en": "±2",
+      "stem": {
+        "en": "Graphs y=x² and y=4 intersect at x-values:",
+        "ru": "При каких x пересекаются y=x² и y=4?",
+        "kk": "y=x² және y=4 қандай x мәндерінде қиылысады?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "2 only",
+          "ru": "Только 2",
+          "kk": "Тек 2"
+        },
+        {
+          "en": "±2",
+          "ru": "±2",
+          "kk": "±2"
+        },
+        {
+          "en": "±4",
+          "ru": "±4",
+          "kk": "±4"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-04",
@@ -1827,10 +2187,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "solve x+1=x²-1."
+        "ru": "x²−x−2=0 ⇒ (x−2)(x+1)=0. Положительный корень 2.",
+        "kk": "x²−x−2=0 ⇒ (x−2)(x+1)=0. Оң түбір 2.",
+        "en": "x²−x−2=0 factors as (x−2)(x+1)=0; positive root 2."
       },
       "stem_en": "For y=x+1 and y=x²-1, find the positive x-coordinate of an intersection.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "For y=x+1 and y=x²-1, find the positive x-coordinate of an intersection.",
+        "ru": "Для y=x+1 и y=x²−1 найдите положительную абсциссу пересечения.",
+        "kk": "y=x+1 және y=x²−1 үшін қиылысудың оң абсциссасын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-05",
@@ -1842,7 +2210,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "tangent/one root."
+        "ru": "У квадратного уравнения один различный действительный корень при D=0.",
+        "kk": "Квадрат теңдеудің бір нақты түбірі D=0 кезінде болады.",
+        "en": "A genuine quadratic has one distinct real root when D=0."
       },
       "stem_en": "A line and parabola intersect exactly once. The resulting quadratic must have:",
       "options_en": [
@@ -1852,7 +2222,35 @@
         "a=0"
       ],
       "key": "B",
-      "answer_en": "D=0"
+      "answer_en": "D=0",
+      "stem": {
+        "en": "A line and parabola intersect exactly once. The resulting quadratic must have:",
+        "ru": "Прямая и парабола пересекаются ровно один раз. Что верно о полученном квадратном уравнении?",
+        "kk": "Түзу мен парабола дәл бір нүктеде қиылысады. Алынған квадрат теңдеу туралы не дұрыс?"
+      },
+      "options_localized": [
+        {
+          "en": "D<0",
+          "ru": "D<0",
+          "kk": "D<0"
+        },
+        {
+          "en": "D=0",
+          "ru": "D=0",
+          "kk": "D=0"
+        },
+        {
+          "en": "D>0",
+          "ru": "D>0",
+          "kk": "D>0"
+        },
+        {
+          "en": "a=0",
+          "ru": "a=0",
+          "kk": "a=0"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-06",
@@ -1864,7 +2262,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "then verify candidates."
+        "ru": "Изолируем корень, возводим в квадрат и проверяем кандидатов в исходном уравнении; учитываем область определения.",
+        "kk": "Түбірді жеке қалдырамыз, квадраттаймыз және үміткерлерді бастапқы теңдеуде тексереміз; анықталу облысын ескереміз.",
+        "en": "Isolate the radical, square, and check candidates in the original equation; respect the domain."
       },
       "stem_en": "Radical equation best workflow?",
       "options_en": [
@@ -1874,7 +2274,35 @@
         "ignore domain"
       ],
       "key": "A",
-      "answer_en": "isolate→square→check"
+      "answer_en": "isolate→square→check",
+      "stem": {
+        "en": "Radical equation best workflow?",
+        "ru": "Каков правильный порядок решения уравнения с квадратным корнем?",
+        "kk": "Квадрат түбірі бар теңдеуді шешудің дұрыс реті қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "isolate→square→check",
+          "ru": "Изолировать → возвести в квадрат → проверить",
+          "kk": "Жеке қалдыру → квадраттау → тексеру"
+        },
+        {
+          "en": "divide by x always",
+          "ru": "Всегда делить на x",
+          "kk": "Әрқашан x-ке бөлу"
+        },
+        {
+          "en": "factor first always",
+          "ru": "Всегда сначала раскладывать",
+          "kk": "Әрқашан алдымен жіктеу"
+        },
+        {
+          "en": "ignore domain",
+          "ru": "Игнорировать область определения",
+          "kk": "Анықталу облысын елемеу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-07",
@@ -1886,7 +2314,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "denominator domain first."
+        "ru": "Исключаем значения, обнуляющие исходные знаменатели. Сокращение не отменяет ограничения.",
+        "kk": "Бастапқы бөлімдерді нөлге айналдыратын мәндерді алып тастаймыз. Қысқарту шектеуді жоймайды.",
+        "en": "Exclude values that make original denominators zero. Cancellation does not remove restrictions."
       },
       "stem_en": "Rational equation first requires:",
       "options_en": [
@@ -1896,7 +2326,35 @@
         "unit conversion"
       ],
       "key": "A",
-      "answer_en": "restrictions"
+      "answer_en": "restrictions",
+      "stem": {
+        "en": "Rational equation first requires:",
+        "ru": "Что сначала необходимо определить в рациональном уравнении?",
+        "kk": "Рационал теңдеуде алдымен нені анықтау керек?"
+      },
+      "options_localized": [
+        {
+          "en": "restrictions",
+          "ru": "Ограничения",
+          "kk": "Шектеулер"
+        },
+        {
+          "en": "square root",
+          "ru": "Квадратный корень",
+          "kk": "Квадрат түбір"
+        },
+        {
+          "en": "vertex",
+          "ru": "Вершина",
+          "kk": "Төбе"
+        },
+        {
+          "en": "unit conversion",
+          "ru": "Преобразование единиц",
+          "kk": "Өлшем бірліктерін түрлендіру"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-08",
@@ -1908,7 +2366,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "32=2^5."
+        "ru": "Приводим к одному основанию: 32=2⁵, поэтому x=5.",
+        "kk": "Бір негізге келтіреміз: 32=2⁵, сондықтан x=5.",
+        "en": "Use a common base: 32=2⁵, so x=5."
       },
       "stem_en": "For 2^x=32, fastest manual method is:",
       "options_en": [
@@ -1918,7 +2378,35 @@
         "slope"
       ],
       "key": "A",
-      "answer_en": "common base"
+      "answer_en": "common base",
+      "stem": {
+        "en": "For 2^x=32, fastest manual method is:",
+        "ru": "Какой ручной метод быстрее для 2^x=32?",
+        "kk": "2^x=32 үшін қай қолмен шешу әдісі жылдам?"
+      },
+      "options_localized": [
+        {
+          "en": "common base",
+          "ru": "Общее основание",
+          "kk": "Ортақ негіз"
+        },
+        {
+          "en": "quadratic formula",
+          "ru": "Формула квадратного уравнения",
+          "kk": "Квадрат теңдеу формуласы"
+        },
+        {
+          "en": "elimination",
+          "ru": "Исключение",
+          "kk": "Жою"
+        },
+        {
+          "en": "slope",
+          "ru": "Наклон",
+          "kk": "Бұрыштық коэффициент"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-09",
@@ -1930,7 +2418,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "system means simultaneous."
+        "ru": "Координаты должны удовлетворять обоим уравнениям одновременно.",
+        "kk": "Координаталар екі теңдеуді де бір мезгілде қанағаттандыруы тиіс.",
+        "en": "The coordinates must satisfy both equations simultaneously."
       },
       "stem_en": "A point solving a nonlinear system must:",
       "options_en": [
@@ -1940,7 +2430,35 @@
         "lie on x-axis"
       ],
       "key": "B",
-      "answer_en": "satisfy both equations"
+      "answer_en": "satisfy both equations",
+      "stem": {
+        "en": "A point solving a nonlinear system must:",
+        "ru": "Какое условие обязательно для точки, решающей нелинейную систему?",
+        "kk": "Сызықтық емес жүйенің шешім нүктесі үшін қандай шарт міндетті?"
+      },
+      "options_localized": [
+        {
+          "en": "satisfy one equation",
+          "ru": "Удовлетворять одному уравнению",
+          "kk": "Бір теңдеуді қанағаттандыру"
+        },
+        {
+          "en": "satisfy both equations",
+          "ru": "Удовлетворять обоим уравнениям",
+          "kk": "Екі теңдеуді де қанағаттандыру"
+        },
+        {
+          "en": "have positive x",
+          "ru": "Иметь положительное x",
+          "kk": "Оң x мәні болу"
+        },
+        {
+          "en": "lie on x-axis",
+          "ru": "Лежать на оси x",
+          "kk": "x осінде жату"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-1-10",
@@ -1952,10 +2470,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "roots of x²-2x-3=0 are 3,-1."
+        "ru": "x²−2x−3=(x−3)(x+1)=0. Корни 3 и −1, сумма 2.",
+        "kk": "x²−2x−3=(x−3)(x+1)=0. Түбірлер 3 және −1, қосынды 2.",
+        "en": "x²−2x−3=(x−3)(x+1)=0; roots 3 and −1 sum to 2."
       },
       "stem_en": "For y=x² and y=2x+3, find the sum of the x-coordinates of intersections.",
-      "answer": "2"
+      "answer": "2",
+      "stem": {
+        "en": "For y=x² and y=2x+3, find the sum of the x-coordinates of intersections.",
+        "ru": "Для y=x² и y=2x+3 найдите сумму абсцисс пересечений.",
+        "kk": "y=x² және y=2x+3 үшін қиылысу абсциссаларының қосындысын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-01",
@@ -1967,7 +2493,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "tool choice is part of method selection."
+        "ru": "Графическое пересечение в Desmos позволяет найти кандидатов. При необходимости проверяем их подстановкой и уточняем точность.",
+        "kk": "Desmos-та графиктердің қиылысуы үміткерлерді табуға мүмкіндік береді. Қажет болса орнына қойып, дәлдігін тексереміз.",
+        "en": "Desmos intersections can identify candidates; verify by substitution and refine precision if needed."
       },
       "stem_en": "For an ugly nonlinear system with both equations easily graphed, fastest valid SAT tool may be:",
       "options_en": [
@@ -1977,7 +2505,35 @@
         "mean"
       ],
       "key": "A",
-      "answer_en": "Desmos intersections"
+      "answer_en": "Desmos intersections",
+      "stem": {
+        "en": "For an ugly nonlinear system with both equations easily graphed, fastest valid SAT tool may be:",
+        "ru": "Для сложной нелинейной системы с легко строящимися графиками какой инструмент SAT может быть самым быстрым?",
+        "kk": "Графиктері оңай салынатын күрделі сызықтық емес жүйеде SAT-тың қай құралы жылдам болуы мүмкін?"
+      },
+      "options_localized": [
+        {
+          "en": "Desmos intersections",
+          "ru": "Пересечения в Desmos",
+          "kk": "Desmos-та қиылысулар"
+        },
+        {
+          "en": "long division",
+          "ru": "Деление столбиком",
+          "kk": "Баған түрінде бөлу"
+        },
+        {
+          "en": "unit conversion",
+          "ru": "Преобразование единиц",
+          "kk": "Өлшем бірліктерін түрлендіру"
+        },
+        {
+          "en": "mean",
+          "ru": "Среднее",
+          "kk": "Орташа мән"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-02",
@@ -1989,10 +2545,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "factor x²-2x-8."
+        "ru": "x²−2x−8=(x−4)(x+2)=0. Корни 4 и −2; большее 4.",
+        "kk": "x²−2x−8=(x−4)(x+2)=0. Түбірлер 4 және −2; үлкені 4.",
+        "en": "x²−2x−8=(x−4)(x+2)=0; roots 4 and −2. Larger: 4."
       },
       "stem_en": "Solve x²=2x+8. Enter the larger solution.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "Solve x²=2x+8. Enter the larger solution.",
+        "ru": "Решите x²=2x+8. Введите большее решение.",
+        "kk": "x²=2x+8 теңдеуін шешіңіз. Үлкен шешімді енгізіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-03",
@@ -2004,10 +2568,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x²-2x-k=0, discriminant 0."
+        "ru": "x²−2x−k=0. D=4+4k=0 ⇒ k=−1. Касание (1,1).",
+        "kk": "x²−2x−k=0. D=4+4k=0 ⇒ k=−1. Жанасу (1,1).",
+        "en": "x²−2x−k=0. D=4+4k=0 gives k=−1. Tangency at (1,1)."
       },
       "stem_en": "Line y=2x+k is tangent to y=x². Find k.",
-      "answer": "-1"
+      "answer": "-1",
+      "stem": {
+        "en": "Line y=2x+k is tangent to y=x². Find k.",
+        "ru": "Прямая y=2x+k касается y=x². Найдите k.",
+        "kk": "y=2x+k түзуі y=x² параболасына жанасады. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-04",
@@ -2019,10 +2591,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "check candidate."
+        "ru": "x≥0. x+6=x² ⇒ (x−3)(x+2)=0. −2 исключён, 3 проходит проверку √9=3.",
+        "kk": "x≥0. x+6=x² ⇒ (x−3)(x+2)=0. −2 жарамсыз, 3 тексеруден өтеді: √9=3.",
+        "en": "x≥0. Squaring gives (x−3)(x+2)=0. Reject −2; verify √9=3."
       },
       "stem_en": "Solve √(x+6)=x.",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve √(x+6)=x.",
+        "ru": "Решите √(x+6)=x.",
+        "kk": "√(x+6)=x теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-05",
@@ -2034,10 +2614,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "cross multiply; x≠0,-3."
+        "ru": "x≠0,−3. Умножаем на x(x+3): x+3=2x ⇒ x=3. Проверка 1/3=2/6.",
+        "kk": "x≠0,−3. x(x+3)-ке көбейтеміз: x+3=2x ⇒ x=3. Тексеру 1/3=2/6.",
+        "en": "x≠0,−3. Multiply by x(x+3): x+3=2x, so x=3. Check 1/3=2/6."
       },
       "stem_en": "Solve 1/x=2/(x+3).",
-      "answer": "3"
+      "answer": "3",
+      "stem": {
+        "en": "Solve 1/x=2/(x+3).",
+        "ru": "Решите 1/x=2/(x+3).",
+        "kk": "1/x=2/(x+3) теңдеуін шешіңіз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-06",
@@ -2049,7 +2637,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "extraneous-solution control."
+        "ru": "Подставляем каждого кандидата в исходное уравнение, так как квадрат может добавить посторонние корни.",
+        "kk": "Әр үміткерді бастапқы теңдеуге қоямыз, себебі квадраттау бөгде түбірлер қосуы мүмкін.",
+        "en": "Check each candidate in the original equation because squaring can introduce extraneous roots."
       },
       "stem_en": "After solving a radical equation by squaring, final step?",
       "options_en": [
@@ -2059,7 +2649,35 @@
         "add roots"
       ],
       "key": "B",
-      "answer_en": "check candidates in original"
+      "answer_en": "check candidates in original",
+      "stem": {
+        "en": "After solving a radical equation by squaring, final step?",
+        "ru": "Каков последний шаг после возведения уравнения с корнем в квадрат?",
+        "kk": "Түбірлі теңдеуді квадраттағаннан кейін соңғы қадам қандай?"
+      },
+      "options_localized": [
+        {
+          "en": "graph only",
+          "ru": "Только график",
+          "kk": "Тек график"
+        },
+        {
+          "en": "check candidates in original",
+          "ru": "Проверить кандидатов в исходном уравнении",
+          "kk": "Үміткерлерді бастапқы теңдеуде тексеру"
+        },
+        {
+          "en": "round all answers",
+          "ru": "Округлить все ответы",
+          "kk": "Барлық жауапты дөңгелектеу"
+        },
+        {
+          "en": "add roots",
+          "ru": "Сложить корни",
+          "kk": "Түбірлерді қосу"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-07",
@@ -2071,7 +2689,9 @@
       "type": "multiple_choice",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "x² cannot be negative over reals."
+        "ru": "x²≥0 для действительных x, поэтому x²=−1 невозможно.",
+        "kk": "Нақты x үшін x²≥0, сондықтан x²=−1 мүмкін емес.",
+        "en": "x²≥0 for real x, so x²=−1 is impossible."
       },
       "stem_en": "How many real intersections do y=x² and y=-1 have?",
       "options_en": [
@@ -2081,7 +2701,35 @@
         "∞"
       ],
       "key": "A",
-      "answer_en": "0"
+      "answer_en": "0",
+      "stem": {
+        "en": "How many real intersections do y=x² and y=-1 have?",
+        "ru": "Сколько действительных пересечений у y=x² и y=−1?",
+        "kk": "y=x² және y=−1 графиктерінің неше нақты қиылысуы бар?"
+      },
+      "options_localized": [
+        {
+          "en": "0",
+          "ru": "0",
+          "kk": "0"
+        },
+        {
+          "en": "1",
+          "ru": "1",
+          "kk": "1"
+        },
+        {
+          "en": "2",
+          "ru": "2",
+          "kk": "2"
+        },
+        {
+          "en": "∞",
+          "ru": "∞",
+          "kk": "∞"
+        }
+      ],
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-08",
@@ -2093,10 +2741,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "intersections (3,5) and (-2,0)."
+        "ru": "x²−x−6=(x−3)(x+2)=0. При x=3 и −2 получаем y=5 и 0, сумма 5.",
+        "kk": "x²−x−6=(x−3)(x+2)=0. x=3 және −2 кезінде y=5 және 0, қосынды 5.",
+        "en": "x²−x−6=(x−3)(x+2)=0. The corresponding y-values are 5 and 0, sum 5."
       },
       "stem_en": "Systems y=x+2 and y=x²-4 have two intersections. Find the sum of their y-coordinates.",
-      "answer": "5"
+      "answer": "5",
+      "stem": {
+        "en": "Systems y=x+2 and y=x²-4 have two intersections. Find the sum of their y-coordinates.",
+        "ru": "Система y=x+2 и y=x²−4 имеет два пересечения. Найдите сумму их ординат.",
+        "kk": "y=x+2 және y=x²−4 жүйесінің екі қиылысуы бар. Ординаталарының қосындысын табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-09",
@@ -2108,10 +2764,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "discriminant 16+4k=0."
+        "ru": "x²−4x−k=0. D=16+4k=0 ⇒ k=−4.",
+        "kk": "x²−4x−k=0. D=16+4k=0 ⇒ k=−4.",
+        "en": "x²−4x−k=0. D=16+4k=0 gives k=−4."
       },
       "stem_en": "y=x² and y=4x+k intersect exactly once. Find k.",
-      "answer": "-4"
+      "answer": "-4",
+      "stem": {
+        "en": "y=x² and y=4x+k intersect exactly once. Find k.",
+        "ru": "y=x² и y=4x+k пересекаются ровно один раз. Найдите k.",
+        "kk": "y=x² және y=4x+k дәл бір нүктеде қиылысады. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_equations_systems-2-10",
@@ -2123,10 +2787,18 @@
       "type": "constructed_response",
       "quality": "legacy_import_candidate",
       "explanation": {
-        "en": "horizontal tangent at vertex/minimum."
+        "ru": "y=(x−3)²+4. Горизонтальная прямая касается вершины при k=4.",
+        "kk": "y=(x−3)²+4. Көлденең түзу төбеге k=4 кезінде жанасады.",
+        "en": "y=(x−3)²+4. A horizontal tangent meets the vertex when k=4."
       },
       "stem_en": "y=x²-6x+13 and y=k intersect exactly once. Find k.",
-      "answer": "4"
+      "answer": "4",
+      "stem": {
+        "en": "y=x²-6x+13 and y=k intersect exactly once. Find k.",
+        "ru": "y=x²−6x+13 и y=k пересекаются ровно один раз. Найдите k.",
+        "kk": "y=x²−6x+13 және y=k дәл бір нүктеде қиылысады. k табыңыз."
+      },
+      "localization_status": "author_reviewed_candidate"
     },
     {
       "id": "PV2-DR-ADV-nonlinear_functions-1-01",
