@@ -1,0 +1,1023 @@
+{
+  "schema_version": "gaz-supplement/1",
+  "status": "candidate",
+  "notes": "R7.1 author draft; intentionally outside canonical registry and production counts. Draft IDs must be mapped only after latest HEAD inventory reconciliation. Eight original candidate exercises; provisional CEFR labels; no independent language review, cross-bank semantic deduplication, CI acceptance or admission claimed. Review H1–H3 for answer leakage and transfer uniqueness; English target wording intentionally retained. Structural author assertions: unique IDs/stems, four distinct options, consistent key, localized fields and option rationales, three hints per item.",
+  "questions": [
+    {
+      "id": "R7-DRAFT-EF-001",
+      "level": "A1",
+      "skill": "demonstratives",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "Pointing to one pencil beside her, Aida says: '___ pencil is mine.'",
+      "options_en": [
+        "Those",
+        "This",
+        "These",
+        "They"
+      ],
+      "key": "B",
+      "answer_en": "This",
+      "explanation": {
+        "en": "The pencil is singular and nearby, so This is correct.",
+        "ru": "Карандаш один и находится рядом, поэтому правильно This.",
+        "kk": "Қарындаш біреу және жақын жерде, сондықтан This дұрыс."
+      },
+      "transfer": {
+        "stem_en": "Pointing to two books next to him, Amir says: '___ books are mine.' (These/That)",
+        "answer_en": "These"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "This refers to one nearby object; these refers to nearby plural objects.",
+          "ru": "This указывает на один близкий предмет; these — на несколько близких предметов.",
+          "kk": "This жақындағы бір затты, these жақындағы бірнеше затты білдіреді."
+        },
+        "hint": {
+          "en": "How many pencils is Aida pointing to?",
+          "ru": "На сколько карандашей указывает Аида?",
+          "kk": "Айда неше қарындашты көрсетіп тұр?"
+        },
+        "progressive_hints": [
+          {
+            "en": "How many pencils is Aida pointing to?",
+            "ru": "На сколько карандашей указывает Аида?",
+            "kk": "Айда неше қарындашты көрсетіп тұр?"
+          },
+          {
+            "en": "Is the object near or far from the speaker?",
+            "ru": "Предмет рядом с говорящей или далеко?",
+            "kk": "Зат сөйлеушіге жақын ба, әлде алыс па?"
+          },
+          {
+            "en": "Compare the patterns '___ book' and '___ books' for nearby things.",
+            "ru": "Сравни конструкции для близких предметов: «___ book» и «___ books».",
+            "kk": "Жақындағы заттарға арналған «___ book» және «___ books» үлгілерін салыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "How many pencils is Aida pointing to?",
+            "ru": "На сколько карандашей указывает Аида?",
+            "kk": "Айда неше қарындашты көрсетіп тұр?"
+          },
+          {
+            "en": "Is the object near or far from the speaker?",
+            "ru": "Предмет рядом с говорящей или далеко?",
+            "kk": "Зат сөйлеушіге жақын ба, әлде алыс па?"
+          },
+          {
+            "en": "The pencil is singular and nearby, so This is correct.",
+            "ru": "Карандаш один и находится рядом, поэтому правильно This.",
+            "kk": "Қарындаш біреу және жақын жерде, сондықтан This дұрыс."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “This”.",
+          "ru": "Проверь полное предложение с «This».",
+          "kk": "«This» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "Do not choose a plural demonstrative for a singular noun.",
+          "ru": "Не ставь указательное слово множественного числа перед существительным в единственном числе.",
+          "kk": "Жекеше зат есімнің алдында көпше сілтеу сөзін қолданба."
+        },
+        "alternative": {
+          "en": "Use a two-by-two near/far and singular/plural table.",
+          "ru": "Используй таблицу из четырёх ячеек: близко/далеко, один/много.",
+          "kk": "Жақын/алыс және бір/көп деген төрт ұяшықты кестені қолдан."
+        },
+        "option_rationales": {
+          "Those": {
+            "en": "Those is plural and refers to distant objects.",
+            "ru": "Those — множественное число, удалённые предметы.",
+            "kk": "Those алыстағы бірнеше затты білдіреді."
+          },
+          "This": {
+            "en": "This agrees with one nearby pencil.",
+            "ru": "This соответствует одному близкому карандашу.",
+            "kk": "This жақындағы бір қарындашқа сәйкес."
+          },
+          "These": {
+            "en": "These requires a plural noun.",
+            "ru": "These требует существительного во множественном числе.",
+            "kk": "These көпше зат есімді қажет етеді."
+          },
+          "They": {
+            "en": "They is a subject pronoun, not a determiner before pencil.",
+            "ru": "They — подлежащее, а не определитель перед pencil.",
+            "kk": "They — бастауыш есімдігі, pencil алдындағы анықтауыш емес."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "Pointing to two books next to him, Amir says: '___ books are mine.' (These/That)",
+            "ru": "Выполни упражнение: Pointing to two books next to him, Amir says: '___ books are mine.' (These/That)",
+            "kk": "Жаттығуды орында: Pointing to two books next to him, Amir says: '___ books are mine.' (These/That)"
+          },
+          "answer": "These",
+          "solution": {
+            "en": "Books is plural and nearby; choose These.",
+            "ru": "Books во множественном числе, книги рядом; выбираем These.",
+            "kk": "Books көпше түрде және кітаптар жақын; These таңдалады."
+          }
+        }
+      }
+    },
+    {
+      "id": "R7-DRAFT-EF-002",
+      "level": "A1",
+      "skill": "there_is_are",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "___ three empty cups on the kitchen shelf.",
+      "options_en": [
+        "There is",
+        "It is",
+        "There are",
+        "They is"
+      ],
+      "key": "C",
+      "answer_en": "There are",
+      "explanation": {
+        "en": "Three cups is plural, so the existential construction is There are.",
+        "ru": "Three cups — множественное число, поэтому употребляем There are.",
+        "kk": "Three cups көпше түрде, сондықтан There are қолданылады."
+      },
+      "transfer": {
+        "stem_en": "___ a small mirror near the door. (There is/There are)",
+        "answer_en": "There is"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Use there is/there are to introduce the existence of something; agreement follows the noun phrase.",
+          "ru": "There is/there are сообщает о наличии чего-либо; форма be согласуется с именной группой.",
+          "kk": "There is/there are бір нәрсенің бар екенін білдіреді; be формасы есім тобымен қиысады."
+        },
+        "hint": {
+          "en": "Is the sentence introducing objects or describing a previously named thing?",
+          "ru": "Предложение сообщает о наличии предметов или описывает уже названный предмет?",
+          "kk": "Сөйлем заттардың бар екенін хабарлай ма, әлде бұрын аталған затты сипаттай ма?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Is the sentence introducing objects or describing a previously named thing?",
+            "ru": "Предложение сообщает о наличии предметов или описывает уже названный предмет?",
+            "kk": "Сөйлем заттардың бар екенін хабарлай ма, әлде бұрын аталған затты сипаттай ма?"
+          },
+          {
+            "en": "Identify the number in the noun phrase after the blank.",
+            "ru": "Определи число именной группы после пропуска.",
+            "kk": "Бос орыннан кейінгі есім тобының санын анықта."
+          },
+          {
+            "en": "Match the form of be to the noun phrase, as in 'one plate' versus 'two plates'.",
+            "ru": "Согласуй be с именной группой: one plate или two plates.",
+            "kk": "Be формасын one plate және two plates сияқты есім тобымен қиыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Is the sentence introducing objects or describing a previously named thing?",
+            "ru": "Предложение сообщает о наличии предметов или описывает уже названный предмет?",
+            "kk": "Сөйлем заттардың бар екенін хабарлай ма, әлде бұрын аталған затты сипаттай ма?"
+          },
+          {
+            "en": "Identify the number in the noun phrase after the blank.",
+            "ru": "Определи число именной группы после пропуска.",
+            "kk": "Бос орыннан кейінгі есім тобының санын анықта."
+          },
+          {
+            "en": "Three cups is plural, so the existential construction is There are.",
+            "ru": "Three cups — множественное число, поэтому употребляем There are.",
+            "kk": "Three cups көпше түрде, сондықтан There are қолданылады."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “There are”.",
+          "ru": "Проверь полное предложение с «There are».",
+          "kk": "«There are» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "The location phrase does not determine agreement.",
+          "ru": "Оборот места не определяет согласование.",
+          "kk": "Мекен тіркесі қиысуды анықтамайды."
+        },
+        "alternative": {
+          "en": "Ask 'What exists on the shelf?' and count those objects.",
+          "ru": "Спроси «Что находится на полке?» и посчитай эти предметы.",
+          "kk": "«Сөреде не бар?» деп сұрап, сол заттарды сана."
+        },
+        "option_rationales": {
+          "There is": {
+            "en": "There is is singular in standard written English.",
+            "ru": "There is в стандартном письменном английском употребляется с единственным числом.",
+            "kk": "There is стандартты жазба ағылшын тілінде жекеше түрде қолданылады."
+          },
+          "It is": {
+            "en": "It is does not introduce three cups.",
+            "ru": "It is не вводит три чашки как новые объекты.",
+            "kk": "It is үш кесенің бар екенін хабарламайды."
+          },
+          "There are": {
+            "en": "There are introduces plural cups.",
+            "ru": "There are сообщает о наличии нескольких чашек.",
+            "kk": "There are бірнеше кесенің бар екенін білдіреді."
+          },
+          "They is": {
+            "en": "They is has incorrect subject–verb agreement.",
+            "ru": "They is нарушает согласование подлежащего и глагола.",
+            "kk": "They is бастауыш пен баяндауыштың қиысуын бұзады."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "___ a small mirror near the door. (There is/There are)",
+            "ru": "Выполни упражнение: ___ a small mirror near the door. (There is/There are)",
+            "kk": "Жаттығуды орында: ___ a small mirror near the door. (There is/There are)"
+          },
+          "answer": "There is",
+          "solution": {
+            "en": "A small mirror is singular.",
+            "ru": "A small mirror — единственное число.",
+            "kk": "A small mirror жекеше түрде."
+          }
+        }
+      }
+    },
+    {
+      "id": "R7-DRAFT-EF-003",
+      "level": "A2",
+      "skill": "quantifiers_uncountable",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "How ___ rice do we need for four people?",
+      "options_en": [
+        "many",
+        "a few",
+        "much",
+        "several"
+      ],
+      "key": "C",
+      "answer_en": "much",
+      "explanation": {
+        "en": "Rice is uncountable in this use; How much rice is the correct question.",
+        "ru": "Rice здесь неисчисляемое; правильно How much rice.",
+        "kk": "Rice бұл жерде саналмайтын зат; How much rice дұрыс."
+      },
+      "transfer": {
+        "stem_en": "How ___ flour is left in the bag? (much/many)",
+        "answer_en": "much"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "How much asks about an amount of an uncountable noun; how many asks about a count of plural items.",
+          "ru": "How much спрашивает о количестве неисчисляемого вещества; how many — о числе исчисляемых предметов.",
+          "kk": "How much саналмайтын заттың мөлшерін, how many саналатын заттардың санын сұрайды."
+        },
+        "hint": {
+          "en": "Is rice counted directly as individual items in this sentence?",
+          "ru": "Считается ли rice здесь непосредственно отдельными предметами?",
+          "kk": "Rice бұл сөйлемде жеке заттар ретінде санала ма?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Is rice counted directly as individual items in this sentence?",
+            "ru": "Считается ли rice здесь непосредственно отдельными предметами?",
+            "kk": "Rice бұл сөйлемде жеке заттар ретінде санала ма?"
+          },
+          {
+            "en": "Compare rice with bowls of rice.",
+            "ru": "Сравни rice и bowls of rice.",
+            "kk": "Rice пен bowls of rice тіркестерін салыстыр."
+          },
+          {
+            "en": "Choose the question quantifier for an amount rather than a number of items.",
+            "ru": "Выбери вопросительное слово для количества вещества, а не числа предметов.",
+            "kk": "Заттардың саны емес, заттың мөлшерін сұрайтын сөзді таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Is rice counted directly as individual items in this sentence?",
+            "ru": "Считается ли rice здесь непосредственно отдельными предметами?",
+            "kk": "Rice бұл сөйлемде жеке заттар ретінде санала ма?"
+          },
+          {
+            "en": "Compare rice with bowls of rice.",
+            "ru": "Сравни rice и bowls of rice.",
+            "kk": "Rice пен bowls of rice тіркестерін салыстыр."
+          },
+          {
+            "en": "Rice is uncountable in this use; How much rice is the correct question.",
+            "ru": "Rice здесь неисчисляемое; правильно How much rice.",
+            "kk": "Rice бұл жерде саналмайтын зат; How much rice дұрыс."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “much”.",
+          "ru": "Проверь полное предложение с «much».",
+          "kk": "«much» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "A plural countable unit changes the construction: how many bags of rice?",
+          "ru": "Исчисляемая единица меняет конструкцию: how many bags of rice?",
+          "kk": "Саналатын өлшем бірлігі құрылымды өзгертеді: how many bags of rice?"
+        },
+        "alternative": {
+          "en": "Try answering with a weight versus a count: 500 grams versus five bags.",
+          "ru": "Попробуй ответить весом или числом: 500 граммов или пять пакетов.",
+          "kk": "Салмақпен немесе санмен жауап беріп көр: 500 грамм немесе бес қап."
+        },
+        "option_rationales": {
+          "many": {
+            "en": "Many requires a plural countable noun.",
+            "ru": "Many требует исчисляемого существительного во множественном числе.",
+            "kk": "Many көпше саналатын зат есімді қажет етеді."
+          },
+          "a few": {
+            "en": "How a few is not the quantity question pattern.",
+            "ru": "How a few — неправильная вопросительная конструкция.",
+            "kk": "How a few мөлшерді сұрайтын дұрыс құрылым емес."
+          },
+          "much": {
+            "en": "Much works with uncountable rice.",
+            "ru": "Much подходит для неисчисляемого rice.",
+            "kk": "Much саналмайтын rice сөзімен қолданылады."
+          },
+          "several": {
+            "en": "How several is not grammatical here.",
+            "ru": "How several здесь грамматически неверно.",
+            "kk": "How several мұнда грамматикалық тұрғыдан қате."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "How ___ flour is left in the bag? (much/many)",
+            "ru": "Выполни упражнение: How ___ flour is left in the bag? (much/many)",
+            "kk": "Жаттығуды орында: How ___ flour is left in the bag? (much/many)"
+          },
+          "answer": "much",
+          "solution": {
+            "en": "Flour is uncountable here.",
+            "ru": "Flour здесь неисчисляемое.",
+            "kk": "Flour мұнда саналмайды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R7-DRAFT-EF-004",
+      "level": "A2",
+      "skill": "future_time_clause",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "As soon as the bus ___, we will get on.",
+      "options_en": [
+        "will arrive",
+        "arrives",
+        "arrived",
+        "arriving"
+      ],
+      "key": "B",
+      "answer_en": "arrives",
+      "explanation": {
+        "en": "The future main clause is will get on; the time clause takes arrives.",
+        "ru": "Будущее выражено will get on; в придаточном правильно arrives.",
+        "kk": "Болашақ шақ will get on арқылы берілген; бағыныңқыда arrives дұрыс."
+      },
+      "transfer": {
+        "stem_en": "When the lesson ___, I will call you. (ends/will end)",
+        "answer_en": "ends"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "In a future time clause introduced by as soon as, standard English normally uses the present simple for a future event.",
+          "ru": "В придаточном времени с as soon as для будущего события обычно используется Present Simple.",
+          "kk": "As soon as арқылы басталған мезгіл бағыныңқысында болашақ оқиға үшін әдетте Present Simple қолданылады."
+        },
+        "hint": {
+          "en": "Which part already expresses the future?",
+          "ru": "Какая часть уже выражает будущее?",
+          "kk": "Қай бөлік болашақ шақты білдіріп тұр?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Which part already expresses the future?",
+            "ru": "Какая часть уже выражает будущее?",
+            "kk": "Қай бөлік болашақ шақты білдіріп тұр?"
+          },
+          {
+            "en": "As soon as introduces a time clause, not a separate main clause.",
+            "ru": "As soon as вводит придаточное времени, а не самостоятельную главную часть.",
+            "kk": "As soon as дербес бас сөйлем емес, мезгіл бағыныңқысын енгізеді."
+          },
+          {
+            "en": "Use the normal time-clause tense and agree the verb with the singular subject.",
+            "ru": "Используй обычное время придаточного и согласуй глагол с единственным числом.",
+            "kk": "Бағыныңқының қалыпты шағын қолданып, етістікті жекеше бастауышпен қиыстыр."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Which part already expresses the future?",
+            "ru": "Какая часть уже выражает будущее?",
+            "kk": "Қай бөлік болашақ шақты білдіріп тұр?"
+          },
+          {
+            "en": "As soon as introduces a time clause, not a separate main clause.",
+            "ru": "As soon as вводит придаточное времени, а не самостоятельную главную часть.",
+            "kk": "As soon as дербес бас сөйлем емес, мезгіл бағыныңқысын енгізеді."
+          },
+          {
+            "en": "The future main clause is will get on; the time clause takes arrives.",
+            "ru": "Будущее выражено will get on; в придаточном правильно arrives.",
+            "kk": "Болашақ шақ will get on арқылы берілген; бағыныңқыда arrives дұрыс."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “arrives”.",
+          "ru": "Проверь полное предложение с «arrives».",
+          "kk": "«arrives» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "Future meaning does not always require will in every clause.",
+          "ru": "Будущее значение не требует will в каждой части предложения.",
+          "kk": "Болашақ мағына әр сөйлем бөлігінде will қолдануды талап етпейді."
+        },
+        "alternative": {
+          "en": "Draw a timeline: bus arrival first, boarding immediately afterward.",
+          "ru": "Нарисуй временную линию: сначала прибытие автобуса, затем посадка.",
+          "kk": "Уақыт сызығын сыз: алдымен автобус келеді, содан кейін мінеміз."
+        },
+        "option_rationales": {
+          "will arrive": {
+            "en": "Will arrive is not the normal future time-clause form here.",
+            "ru": "Will arrive здесь не обычная форма придаточного времени.",
+            "kk": "Will arrive мұнда мезгіл бағыныңқысының қалыпты формасы емес."
+          },
+          "arrives": {
+            "en": "Arrives is present simple with singular bus.",
+            "ru": "Arrives — Present Simple с подлежащим bus в единственном числе.",
+            "kk": "Arrives — жекеше bus бастауышымен Present Simple."
+          },
+          "arrived": {
+            "en": "Arrived places the event in the past.",
+            "ru": "Arrived относит событие к прошлому.",
+            "kk": "Arrived оқиғаны өткен шаққа жатқызады."
+          },
+          "arriving": {
+            "en": "Arriving alone is not a finite verb for this clause.",
+            "ru": "Arriving само по себе не является личной формой глагола в этой части.",
+            "kk": "Arriving өздігінен бұл бағыныңқының жіктелген етістігі емес."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "When the lesson ___, I will call you. (ends/will end)",
+            "ru": "Выполни упражнение: When the lesson ___, I will call you. (ends/will end)",
+            "kk": "Жаттығуды орында: When the lesson ___, I will call you. (ends/will end)"
+          },
+          "answer": "ends",
+          "solution": {
+            "en": "Use present simple in the future time clause.",
+            "ru": "Используй Present Simple в придаточном времени.",
+            "kk": "Болашақ мезгіл бағыныңқысында Present Simple қолдан."
+          }
+        }
+      }
+    },
+    {
+      "id": "R7-DRAFT-EF-005",
+      "level": "B1",
+      "skill": "reflexive_pronouns",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "Each student must introduce ___ to the group. Use a gender-neutral reflexive pronoun.",
+      "options_en": [
+        "themselves",
+        "them",
+        "their",
+        "they"
+      ],
+      "key": "A",
+      "answer_en": "themselves",
+      "explanation": {
+        "en": "The student introduces the same person, so themselves is a valid gender-neutral reflexive.",
+        "ru": "Ученик представляет самого себя, поэтому themselves — допустимая нейтральная возвратная форма.",
+        "kk": "Оқушы өзін таныстырады, сондықтан themselves — жарамды бейтарап өздік форма."
+      },
+      "transfer": {
+        "stem_en": "The two musicians recorded ___ for the audition. (themselves/their)",
+        "answer_en": "themselves"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A reflexive pronoun refers back to the subject; singular they can use themselves when gender is unspecified.",
+          "ru": "Возвратное местоимение отсылает к подлежащему; при гендерно-нейтральном singular they допустимо themselves.",
+          "kk": "Өздік есімдік бастауышқа қайта сілтейді; жынысы белгісіз singular they үшін themselves қолданыла алады."
+        },
+        "hint": {
+          "en": "Who is introducing whom?",
+          "ru": "Кто кого представляет?",
+          "kk": "Кім кімді таныстырады?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Who is introducing whom?",
+            "ru": "Кто кого представляет?",
+            "kk": "Кім кімді таныстырады?"
+          },
+          {
+            "en": "The subject and object refer to the same person.",
+            "ru": "Подлежащее и дополнение обозначают одного человека.",
+            "kk": "Бастауыш пен толықтауыш бір адамды білдіреді."
+          },
+          {
+            "en": "Choose the reflexive form of gender-neutral they.",
+            "ru": "Выбери возвратную форму гендерно-нейтрального they.",
+            "kk": "Гендерлік бейтарап they есімдігінің өздік формасын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Who is introducing whom?",
+            "ru": "Кто кого представляет?",
+            "kk": "Кім кімді таныстырады?"
+          },
+          {
+            "en": "The subject and object refer to the same person.",
+            "ru": "Подлежащее и дополнение обозначают одного человека.",
+            "kk": "Бастауыш пен толықтауыш бір адамды білдіреді."
+          },
+          {
+            "en": "The student introduces the same person, so themselves is a valid gender-neutral reflexive.",
+            "ru": "Ученик представляет самого себя, поэтому themselves — допустимая нейтральная возвратная форма.",
+            "kk": "Оқушы өзін таныстырады, сондықтан themselves — жарамды бейтарап өздік форма."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “themselves”.",
+          "ru": "Проверь полное предложение с «themselves».",
+          "kk": "«themselves» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "Them is an object pronoun but does not express the required reflexive meaning here.",
+          "ru": "Them — объектное местоимение, но не выражает требуемое возвратное значение.",
+          "kk": "Them — объектілік есімдік, бірақ мұнда қажетті өздік мағынаны білдірмейді."
+        },
+        "alternative": {
+          "en": "Rewrite in the plural: Students must introduce ... to the group.",
+          "ru": "Перепиши во множественном числе: Students must introduce ... to the group.",
+          "kk": "Көпше түрде қайта жаз: Students must introduce ... to the group."
+        },
+        "option_rationales": {
+          "themselves": {
+            "en": "Themselves is a gender-neutral reflexive.",
+            "ru": "Themselves — нейтральное возвратное местоимение.",
+            "kk": "Themselves — бейтарап өздік есімдік."
+          },
+          "them": {
+            "en": "Them is not reflexive.",
+            "ru": "Them не является возвратным.",
+            "kk": "Them өздік есімдік емес."
+          },
+          "their": {
+            "en": "Their is a possessive determiner.",
+            "ru": "Their — притяжательный определитель.",
+            "kk": "Their — тәуелдік анықтауыш."
+          },
+          "they": {
+            "en": "They is a subject pronoun.",
+            "ru": "They — местоимение в функции подлежащего.",
+            "kk": "They — бастауыш қызметіндегі есімдік."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "The two musicians recorded ___ for the audition. (themselves/their)",
+            "ru": "Выполни упражнение: The two musicians recorded ___ for the audition. (themselves/their)",
+            "kk": "Жаттығуды орында: The two musicians recorded ___ for the audition. (themselves/their)"
+          },
+          "answer": "themselves",
+          "solution": {
+            "en": "The musicians are both the subject and the recorded people.",
+            "ru": "Музыканты записали самих себя.",
+            "kk": "Музыканттар өздерін жазып алды."
+          }
+        }
+      }
+    },
+    {
+      "id": "R7-DRAFT-EF-006",
+      "level": "B1",
+      "skill": "causative_have",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "A technician repaired my laptop yesterday; I did not repair it myself. I had my laptop ___ yesterday.",
+      "options_en": [
+        "repair",
+        "repairing",
+        "to repair",
+        "repaired"
+      ],
+      "key": "D",
+      "answer_en": "repaired",
+      "explanation": {
+        "en": "The laptop was repaired by a technician, so had my laptop repaired is correct.",
+        "ru": "Ноутбук отремонтировал техник; правильно had my laptop repaired.",
+        "kk": "Ноутбукті маман жөндеді, сондықтан had my laptop repaired дұрыс."
+      },
+      "transfer": {
+        "stem_en": "A tailor shortened my trousers. I had my trousers ___ . (shortened/shorten)",
+        "answer_en": "shortened"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Have + object + past participle describes arranging for something to be done, typically by another person.",
+          "ru": "Have + объект + Past Participle описывает организованное действие, обычно выполненное другим человеком.",
+          "kk": "Have + объект + Past Participle әдетте басқа адам орындаған, ұйымдастырылған әрекетті білдіреді."
+        },
+        "hint": {
+          "en": "Who did the repair?",
+          "ru": "Кто выполнил ремонт?",
+          "kk": "Жөндеуді кім орындады?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Who did the repair?",
+            "ru": "Кто выполнил ремонт?",
+            "kk": "Жөндеуді кім орындады?"
+          },
+          {
+            "en": "The laptop receives the action, rather than doing it.",
+            "ru": "Ноутбук подвергается действию, а не выполняет его.",
+            "kk": "Ноутбук әрекетті орындамайды, оған әрекет жасалады."
+          },
+          {
+            "en": "Choose the verb form used in a causative construction with an object receiving an action.",
+            "ru": "Выбери форму глагола для causative-конструкции, где объект подвергается действию.",
+            "kk": "Объектіге әрекет жасалатын causative құрылымындағы етістік формасын таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Who did the repair?",
+            "ru": "Кто выполнил ремонт?",
+            "kk": "Жөндеуді кім орындады?"
+          },
+          {
+            "en": "The laptop receives the action, rather than doing it.",
+            "ru": "Ноутбук подвергается действию, а не выполняет его.",
+            "kk": "Ноутбук әрекетті орындамайды, оған әрекет жасалады."
+          },
+          {
+            "en": "The laptop was repaired by a technician, so had my laptop repaired is correct.",
+            "ru": "Ноутбук отремонтировал техник; правильно had my laptop repaired.",
+            "kk": "Ноутбукті маман жөндеді, сондықтан had my laptop repaired дұрыс."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “repaired”.",
+          "ru": "Проверь полное предложение с «repaired».",
+          "kk": "«repaired» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "Have someone repair something uses a different structure: the person performs the action.",
+          "ru": "Have someone repair something — другая конструкция: человек выполняет действие.",
+          "kk": "Have someone repair something — басқа құрылым: адам әрекетті орындайды."
+        },
+        "alternative": {
+          "en": "Rewrite the situation as a passive sentence: My laptop was ... by a technician.",
+          "ru": "Перепиши ситуацию пассивом: My laptop was ... by a technician.",
+          "kk": "Жағдайды ырықсыз етіспен қайта жаз: My laptop was ... by a technician."
+        },
+        "option_rationales": {
+          "repair": {
+            "en": "Repair is the base form for an agent after causative have, not this receiving object.",
+            "ru": "Repair — базовая форма после have с исполнителем, а здесь объект получает действие.",
+            "kk": "Repair — have кейін әрекетті орындаушы тұрғанда қолданылатын негізгі форма; мұнда объектіге әрекет жасалады."
+          },
+          "repairing": {
+            "en": "Repairing would imply the laptop is performing the repair.",
+            "ru": "Repairing подразумевало бы, что ноутбук сам ремонтирует.",
+            "kk": "Repairing ноутбук жөндеуді өзі орындайтынын білдірер еді."
+          },
+          "to repair": {
+            "en": "To repair is not the form in this causative pattern.",
+            "ru": "To repair не соответствует данной causative-конструкции.",
+            "kk": "To repair бұл causative құрылымына сәйкес емес."
+          },
+          "repaired": {
+            "en": "Repaired is the past participle required here.",
+            "ru": "Repaired — требуемое причастие прошедшего времени.",
+            "kk": "Repaired — мұнда қажетті өткен шақ есімшесі."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "A tailor shortened my trousers. I had my trousers ___ . (shortened/shorten)",
+            "ru": "Выполни упражнение: A tailor shortened my trousers. I had my trousers ___ . (shortened/shorten)",
+            "kk": "Жаттығуды орында: A tailor shortened my trousers. I had my trousers ___ . (shortened/shorten)"
+          },
+          "answer": "shortened",
+          "solution": {
+            "en": "The trousers receive the action; use the past participle.",
+            "ru": "Действие выполнено над брюками; нужно причастие.",
+            "kk": "Шалбарға әрекет жасалды; өткен шақ есімшесін қолдан."
+          }
+        }
+      }
+    },
+    {
+      "id": "R7-DRAFT-EF-007",
+      "level": "B2",
+      "skill": "mixed_conditional",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "If I had accepted that job last year, I ___ in Berlin now.",
+      "options_en": [
+        "would have lived",
+        "would be living",
+        "will live",
+        "had lived"
+      ],
+      "key": "B",
+      "answer_en": "would be living",
+      "explanation": {
+        "en": "Would be living describes the imagined current situation caused by an unreal past choice.",
+        "ru": "Would be living описывает воображаемую текущую ситуацию вследствие нереализованного прошлого выбора.",
+        "kk": "Would be living өткенде жасалмаған таңдаудың қазіргі қиялдағы нәтижесін сипаттайды."
+      },
+      "transfer": {
+        "stem_en": "If she had studied medicine, she ___ a doctor now. (would be/would have been)",
+        "answer_en": "would be"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "A mixed conditional may connect an unreal past condition with an unreal present result: if + past perfect, would + base verb or progressive form.",
+          "ru": "Смешанное условное связывает нереальное прошлое условие с нереальным настоящим результатом: if + Past Perfect, would + базовая или длительная форма.",
+          "kk": "Аралас шартты сөйлем орындалмаған өткен шартты қазіргі қиялдағы нәтижемен байланыстырады: if + Past Perfect, would + негізгі не созылыңқы форма."
+        },
+        "hint": {
+          "en": "Locate the two time markers in the sentence.",
+          "ru": "Найди два указателя времени.",
+          "kk": "Сөйлемдегі екі уақыт көрсеткішін тап."
+        },
+        "progressive_hints": [
+          {
+            "en": "Locate the two time markers in the sentence.",
+            "ru": "Найди два указателя времени.",
+            "kk": "Сөйлемдегі екі уақыт көрсеткішін тап."
+          },
+          {
+            "en": "The condition is in the past, but the imagined result is ongoing now.",
+            "ru": "Условие относится к прошлому, а воображаемый результат продолжается сейчас.",
+            "kk": "Шарт өткен шақта, ал қиялдағы нәтиже қазір жалғасып жатыр."
+          },
+          {
+            "en": "Choose the unreal result form that describes an ongoing present situation, not a finished past event.",
+            "ru": "Выбери форму нереального результата, описывающую текущую ситуацию, а не завершённое прошлое.",
+            "kk": "Аяқталған өткен оқиға емес, қазіргі жалғасып жатқан қиялдағы жағдайды білдіретін форманы таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Locate the two time markers in the sentence.",
+            "ru": "Найди два указателя времени.",
+            "kk": "Сөйлемдегі екі уақыт көрсеткішін тап."
+          },
+          {
+            "en": "The condition is in the past, but the imagined result is ongoing now.",
+            "ru": "Условие относится к прошлому, а воображаемый результат продолжается сейчас.",
+            "kk": "Шарт өткен шақта, ал қиялдағы нәтиже қазір жалғасып жатыр."
+          },
+          {
+            "en": "Would be living describes the imagined current situation caused by an unreal past choice.",
+            "ru": "Would be living описывает воображаемую текущую ситуацию вследствие нереализованного прошлого выбора.",
+            "kk": "Would be living өткенде жасалмаған таңдаудың қазіргі қиялдағы нәтижесін сипаттайды."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “would be living”.",
+          "ru": "Проверь полное предложение с «would be living».",
+          "kk": "«would be living» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "Do not automatically choose would have + participle merely because the if-clause uses past perfect.",
+          "ru": "Не выбирай автоматически would have + причастие только из-за Past Perfect в if-части.",
+          "kk": "If бөлігінде Past Perfect болғаны үшін автоматты түрде would have + есімше таңдама."
+        },
+        "alternative": {
+          "en": "Draw two points on a timeline: unreal choice last year, hypothetical residence now.",
+          "ru": "Отметь на временной линии нереализованный выбор в прошлом году и гипотетическое проживание сейчас.",
+          "kk": "Уақыт сызығына өткен жылғы жасалмаған таңдау мен қазіргі болжалды тұратын жерді белгіле."
+        },
+        "option_rationales": {
+          "would have lived": {
+            "en": "Would have lived normally places the hypothetical result in the past, not the ongoing situation now.",
+            "ru": "Would have lived обычно относит гипотетический результат к прошлому, а не к текущей ситуации.",
+            "kk": "Would have lived әдетте болжалды нәтижені қазір емес, өткен шаққа жатқызады."
+          },
+          "would be living": {
+            "en": "Would be living expresses the ongoing unreal present result.",
+            "ru": "Would be living выражает продолжающийся нереальный результат в настоящем.",
+            "kk": "Would be living қазіргі жалғасып жатқан қиялдағы нәтижені білдіреді."
+          },
+          "will live": {
+            "en": "Will live expresses a future prediction, not this unreal conditional result.",
+            "ru": "Will live выражает будущее предсказание, а не этот нереальный результат.",
+            "kk": "Will live осы қиялдағы нәтиже емес, болашақ болжамды білдіреді."
+          },
+          "had lived": {
+            "en": "Had lived is past perfect, not the required modal result clause.",
+            "ru": "Had lived — Past Perfect, а не требуемая модальная форма результата.",
+            "kk": "Had lived — Past Perfect, қажетті модальды нәтиже формасы емес."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "If she had studied medicine, she ___ a doctor now. (would be/would have been)",
+            "ru": "Выполни упражнение: If she had studied medicine, she ___ a doctor now. (would be/would have been)",
+            "kk": "Жаттығуды орында: If she had studied medicine, she ___ a doctor now. (would be/would have been)"
+          },
+          "answer": "would be",
+          "solution": {
+            "en": "The imagined result concerns her present identity.",
+            "ru": "Воображаемый результат относится к её профессии сейчас.",
+            "kk": "Қиялдағы нәтиже оның қазіргі мамандығына қатысты."
+          }
+        }
+      }
+    },
+    {
+      "id": "R7-DRAFT-EF-008",
+      "level": "B2",
+      "skill": "nominal_clause",
+      "type": "multiple_choice",
+      "instruction": {
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "kk": "Дұрыс нұсқаны таңдаңыз."
+      },
+      "stem_en": "The committee has not yet decided ___ the funding should be renewed or withdrawn.",
+      "options_en": [
+        "that",
+        "whose",
+        "whether",
+        "what"
+      ],
+      "key": "C",
+      "answer_en": "whether",
+      "explanation": {
+        "en": "Whether introduces the unresolved choice between renewing and withdrawing the funding.",
+        "ru": "Whether вводит нерешённый выбор между продлением и прекращением финансирования.",
+        "kk": "Whether қаржыландыруды ұзарту мен тоқтату арасындағы шешілмеген таңдауды енгізеді."
+      },
+      "transfer": {
+        "stem_en": "We need to determine ___ the experiment should continue or stop. (whether/whose)",
+        "answer_en": "whether"
+      },
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "en": "Whether introduces an embedded choice between alternatives, often explicitly marked by or.",
+          "ru": "Whether вводит косвенный вопрос о выборе между альтернативами, часто с or.",
+          "kk": "Whether баламалардың арасындағы таңдауды білдіретін жанама сұрақты енгізеді, көбіне or арқылы."
+        },
+        "hint": {
+          "en": "Is the committee deciding a fact or choosing between alternatives?",
+          "ru": "Комитет устанавливает факт или выбирает между альтернативами?",
+          "kk": "Комитет фактіні анықтай ма, әлде баламалар арасынан таңдай ма?"
+        },
+        "progressive_hints": [
+          {
+            "en": "Is the committee deciding a fact or choosing between alternatives?",
+            "ru": "Комитет устанавливает факт или выбирает между альтернативами?",
+            "kk": "Комитет фактіні анықтай ма, әлде баламалар арасынан таңдай ма?"
+          },
+          {
+            "en": "Find the two coordinated alternatives at the end.",
+            "ru": "Найди две альтернативы в конце предложения.",
+            "kk": "Сөйлем соңындағы екі баламаны тап."
+          },
+          {
+            "en": "Choose a conjunction that introduces an embedded alternative question.",
+            "ru": "Выбери союз, вводящий косвенный вопрос с альтернативами.",
+            "kk": "Баламалы жанама сұрақты енгізетін жалғаулықты таңда."
+          }
+        ],
+        "steps": [
+          {
+            "en": "Is the committee deciding a fact or choosing between alternatives?",
+            "ru": "Комитет устанавливает факт или выбирает между альтернативами?",
+            "kk": "Комитет фактіні анықтай ма, әлде баламалар арасынан таңдай ма?"
+          },
+          {
+            "en": "Find the two coordinated alternatives at the end.",
+            "ru": "Найди две альтернативы в конце предложения.",
+            "kk": "Сөйлем соңындағы екі баламаны тап."
+          },
+          {
+            "en": "Whether introduces the unresolved choice between renewing and withdrawing the funding.",
+            "ru": "Whether вводит нерешённый выбор между продлением и прекращением финансирования.",
+            "kk": "Whether қаржыландыруды ұзарту мен тоқтату арасындағы шешілмеген таңдауды енгізеді."
+          }
+        ],
+        "check": {
+          "en": "Check the completed sentence with “whether”.",
+          "ru": "Проверь полное предложение с «whether».",
+          "kk": "«whether» нұсқасымен толық сөйлемді тексер."
+        },
+        "trap": {
+          "en": "That introduces a content statement, not the intended explicit alternative question here.",
+          "ru": "That вводит утверждение, а не подразумеваемый альтернативный вопрос.",
+          "kk": "That мұнда көзделген баламалы сұрақ емес, хабарлы мазмұнды енгізеді."
+        },
+        "alternative": {
+          "en": "Recover the direct question: Should the funding be renewed or withdrawn? Then embed it after decided.",
+          "ru": "Восстанови прямой вопрос: Should the funding be renewed or withdrawn? Затем встрои его после decided.",
+          "kk": "Тура сұрақты қалпына келтір: Should the funding be renewed or withdrawn? Сосын decided сөзінен кейін кірістір."
+        },
+        "option_rationales": {
+          "that": {
+            "en": "That would introduce a statement rather than the unresolved question.",
+            "ru": "That вводило бы утверждение, а не нерешённый вопрос.",
+            "kk": "That шешілмеген сұрақ емес, хабарлы сөйлемді енгізер еді."
+          },
+          "whose": {
+            "en": "Whose asks about possession.",
+            "ru": "Whose спрашивает о принадлежности.",
+            "kk": "Whose тиесілілікті сұрайды."
+          },
+          "whether": {
+            "en": "Whether introduces the explicit alternatives.",
+            "ru": "Whether вводит явные альтернативы.",
+            "kk": "Whether айқын баламаларды енгізеді."
+          },
+          "what": {
+            "en": "What cannot introduce this complete clause with the intended choice.",
+            "ru": "What не вводит эту полную часть с требуемым выбором.",
+            "kk": "What бұл толық бағыныңқыны көзделген таңдау мағынасымен енгізе алмайды."
+          }
+        },
+        "transfer": {
+          "prompt": {
+            "en": "We need to determine ___ the experiment should continue or stop. (whether/whose)",
+            "ru": "Выполни упражнение: We need to determine ___ the experiment should continue or stop. (whether/whose)",
+            "kk": "Жаттығуды орында: We need to determine ___ the experiment should continue or stop. (whether/whose)"
+          },
+          "answer": "whether",
+          "solution": {
+            "en": "The clause presents two alternatives.",
+            "ru": "В придаточном представлены две альтернативы.",
+            "kk": "Бағыныңқыда екі балама берілген."
+          }
+        }
+      }
+    }
+  ]
+}
