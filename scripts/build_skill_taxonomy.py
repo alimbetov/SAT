@@ -2540,6 +2540,94 @@ def knowledge_coverage_matrix(micro_rows, micro_evidence, flags, roles, fingerpr
     }
 
 
+# R3B.4: explicit author-reviewed proposals, never runtime or independent acceptance.
+# Membership snapshots prevent accidental expansion when candidate topics or objectives change.
+NORMALIZATION_AUTHOR_GROUPS = [
+    ["math.geo.circles.circle_area_radius","circle_area_radius",["D1-GEO-02-Q3","PV2-TIMED-1-18","PV2-DR-GEO-area_volume-1-05","PV2-DR-GEO-circles-1-03"],"Compute circle area from given radius using pi times radius squared; reporting a coefficient versus full expression does not change the core operation."],
+    ["math.alg.linear_functions.parallel_line_slope_equality","parallel_line_slope_equality",["PV2-MIX-ALG-09","PV2-DR-GEO-lines_angles_triangles-2-09"],"Identify or apply equal slopes of nonvertical parallel lines; do not merge with perpendicular slope or distinct-line classification."],
+    ["math.alg.linear_equations_two_variables.classify_parallel_distinct","classify_parallel_distinct",["D1-ALG-03-Q4","PV2-DR-ALG-linear_equations_two_variables-2-06"],"Compare slopes and intercepts to distinguish parallel distinct lines from coincident lines."],
+    ["english.grammar.verbs.past_perfect.past_perfect_prior_event","past_perfect_prior_event",["D1-EN-B2-01-Q1","D1-EN-B2-01-Q4","D1-EN-B2-01-Q5","R13-RW-054","R13-RW-102","R13-EF-023"],"Select past perfect for completion preceding a past reference event; SAT writing context and grammar exercises remain separate source roles."],
+    ["math.adv.exponential_functions.recognize_constant_ratio_model","recognize_constant_ratio_model",["PV2-DR-ADV-exponential_functions-2-01","PV2-DR-ADV-nonlinear_functions-2-01"],"Recognize an exponential model from constant positive ratios at equal input steps; assumptions must remain explicit in instruction."],
+    ["math.adv.rational_expressions_equations.cancel_common_factor_preserve_domain","cancel_common_factor_preserve_domain",["D1-ADV-05-Q2","PV2-MIX-ADV-05","PV2-DR-ADV-equivalent_expressions-2-04","PV2-DR-ADV-rational_expressions_equations-1-03"],"Factor and cancel a common nonzero factor while preserving the original excluded values."],
+    ["math.adv.exponential_functions.solve_exponential_common_base","solve_exponential_common_base",["D1-ADV-04-Q3","PV2-MIX-ADV-10","PV2-TIMED-1-09","PV2-DR-ADV-exponential_functions-2-08","PV2-DR-ADV-nonlinear_equations_systems-1-02"],"Express both sides using a common positive base different from one, then equate exponents."],
+    ["math.adv.radicals_and_radical_equations.radical_equation_check_extraneous","radical_equation_check_extraneous",["PV2-MIX-ADV-14","PV2-TIMED-2-13","PV2-DR-ADV-nonlinear_equations_systems-2-04","PV2-DR-ADV-radicals_and_radical_equations-1-05","PV2-DR-ADV-radicals_and_radical_equations-1-10","PV2-DR-ADV-radicals_and_radical_equations-2-03","PV2-DR-ADV-radicals_and_radical_equations-2-09","PV2-DR-ADV-radicals_and_radical_equations-2-10"],"Solve by squaring with domain and sign constraints and reject extraneous candidates using the original equation."],
+]
+
+
+def normalized_knowledge_projection(micro_rows, evidence, flags, roles, fingerprints, groups=NORMALIZATION_AUTHOR_GROUPS):
+    aliases = {}
+    accepted_sources = set()
+    proposals = []
+    for target, objective, expected_ids, rationale in groups:
+        if target not in micro_rows or not rationale.strip() or len(expected_ids) != len(set(expected_ids)):
+            raise ValueError("Invalid author normalization target: " + target)
+        expected = set(expected_ids)
+        actual = {qid for qid, review in evidence.items() if review["objective"] == objective}
+        if expected != actual:
+            raise ValueError("Normalization review membership changed: " + target)
+        source_ids = {evidence[qid]["microSkillId"] for qid in expected}
+        if target not in source_ids or len(source_ids) < 2 or source_ids.intersection(accepted_sources):
+            raise ValueError("Invalid or overlapping normalization proposal: " + target)
+        if {qid for mid in source_ids for qid in micro_rows[mid]} != expected:
+            raise ValueError("Partial candidate merge forbidden: " + target)
+        accepted_sources.update(source_ids)
+        for mid in sorted(source_ids - {target}):
+            aliases[mid] = target
+        proposals.append({"canonicalCandidateId": target, "objective": objective,
+                          "sourceCandidateIds": sorted(source_ids), "questionIds": sorted(expected),
+                          "rationale": rationale, "status": "AUTHOR_PROPOSED_PENDING_INDEPENDENT"})
+    if set(aliases).intersection(aliases.values()):
+        raise ValueError("Chained aliases forbidden")
+    projected = defaultdict(list)
+    projected_evidence = {}
+    registry = defaultdict(set)
+    for mid, ids in sorted(micro_rows.items()):
+        target = aliases.get(mid, mid)
+        registry[target].add(mid)
+        for qid in ids:
+            projected[target].append(qid)
+            review = evidence[qid]
+            projected_evidence[qid] = {**review, "microSkillId": target,
+                "topicId": evidence[micro_rows[target][0]]["topicId"]}
+    matrix = knowledge_coverage_matrix(projected, projected_evidence, flags, roles, fingerprints)
+    if len(projected) != len(micro_rows) - len(aliases):
+        raise ValueError("Normalization candidate conservation failed")
+    return {"schemaVersion": "micro-skill-normalization-proposal-v1",
+            "status": "AUTHOR_PROPOSED_PENDING_INDEPENDENT_NO_RUNTIME_MIGRATION",
+            "summary": {"sourceCandidates": len(micro_rows), "projectedCandidates": len(projected),
+                        "authorProposedGroups": len(proposals), "proposedAliases": len(aliases),
+                        "conservedQuestions": sum(len(ids) for ids in projected.values()),
+                        "independentlyApprovedAliases": 0},
+            "authorProposals": proposals,
+            "candidateAliases": dict(sorted(aliases.items())),
+            "candidateRegistry": [{"canonicalCandidateId": target, "sourceCandidateIds": sorted(sources),
+                                    "questionIds": sorted(projected[target])}
+                                   for target, sources in sorted(registry.items())],
+            "projectedKnowledgeCoverageMatrix": matrix}
+
+
+def normalization_self_test():
+    evidence = {"a": {"microSkillId": "t.same", "objective": "same", "topicId": "t"},
+                "b": {"microSkillId": "u.same", "objective": "same", "topicId": "u"}}
+    rows = {"t.same": ["a"], "u.same": ["b"]}
+    flags = {q: teaching_flags({}) for q in evidence}
+    roles = {"a": "guided_learning", "b": "diagnostic"}
+    fingerprints = {"a": "same-exact", "b": "same-exact"}
+    group = [("t.same", "same", ["a", "b"], "reviewed test equivalence")]
+    result = normalized_knowledge_projection(rows, evidence, flags, roles, fingerprints, group)
+    assert result["candidateAliases"] == {"u.same": "t.same"}
+    assert result["summary"]["conservedQuestions"] == 2
+    assert result["summary"]["independentlyApprovedAliases"] == 0
+    assert result["projectedKnowledgeCoverageMatrix"]["rows"][0]["guidedDistinctExactTasks"] == 1
+    for invalid in ([("t.same", "same", ["a"], "partial")], group + group):
+        try:
+            normalized_knowledge_projection(rows, evidence, flags, roles, fingerprints, invalid)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Unsafe normalization proposal must fail closed")
+
+
 def knowledge_coverage_self_test():
     p = {"en": "example", "ru": "пример", "kk": "мысал"}
     flags = teaching_flags({"pedagogy": {"concept": p, "steps": [p, p], "progressive_hints": [p, p, p],
@@ -2762,6 +2850,8 @@ def build():
         raise ValueError("Micro-skill pilot inventory mismatch")
     knowledge_matrix = knowledge_coverage_matrix(micro_rows, micro_evidence, teaching_metrics,
         {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints)
+    normalization = normalized_knowledge_projection(micro_rows, micro_evidence, teaching_metrics,
+        {qid: roles.get(bank, "guided_learning") for qid, bank in question_banks.items()}, fingerprints)
     micro_coverage = []
     for micro_id, ids in sorted(micro_rows.items()):
         metrics = Counter()
@@ -2823,6 +2913,7 @@ def build():
         "microSkillAuthorEvidence": [micro_evidence[qid] for qid in sorted(micro_evidence)],
         "microSkillCoveragePilot": micro_coverage,
         "canonicalKnowledgeCoverageMatrix": knowledge_matrix,
+        "normalizationProposal": normalization,
         "independentReviewManifest": {"schemaVersion": "micro-skill-review-input-v1",
             "status": "PENDING_INDEPENDENT_REVIEW", "items": independent_review_items},
         "masteryInventoryAudit": {"status": "CAPACITY_ONLY_NO_RUNTIME_MIGRATION",
@@ -2847,6 +2938,7 @@ def build():
 
 def self_test():
     knowledge_coverage_self_test()
+    normalization_self_test()
     assert topic_candidate("pi", "ALG-01") == topic_candidate("da", "linear_equations")
     assert topic_candidate("dm", "ADV-02") == topic_candidate("dv", "quadratics")
     assert topic_candidate("rw", "transition") == topic_candidate("rw", "transitions")
