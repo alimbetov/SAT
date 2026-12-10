@@ -1742,7 +1742,88 @@
           "kk": "30-ға көбейту"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Процент — сотая доля исходной величины; p% = p/100.",
+          "kk": "Пайыз — бастапқы шаманың жүзден бір үлесі; p% = p/100.",
+          "en": "A percent is a hundredth of a base quantity; p%=p/100."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "30%=30/100",
+            "kk": "30%=30/100",
+            "en": "30%=30/100"
+          },
+          {
+            "ru": "30%=0.30",
+            "kk": "30%=0.30",
+            "en": "30%=0.30"
+          },
+          {
+            "ru": "90×0.30",
+            "kk": "90×0.30",
+            "en": "90×0.30"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 90×0.30",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 90×0.30",
+          "en": "Check the calculation and units: 90×0.30"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди 35% от 80.",
+            "kk": "80 санының 35%-ын тап.",
+            "en": "Find 35% of 80."
+          },
+          "answer": "28",
+          "solution": {
+            "ru": "80×0.35=28",
+            "kk": "80×0.35=28",
+            "en": "80×0.35=28"
+          }
+        },
+        "option_rationales": {
+          "add .30": {
+            "ru": "90+0.30≠90×0.30",
+            "kk": "90+0.30≠90×0.30",
+            "en": "90+0.30≠90×0.30"
+          },
+          "multiply by .30": {
+            "ru": "90×0.30",
+            "kk": "90×0.30",
+            "en": "90×0.30"
+          },
+          "divide by 30": {
+            "ru": "90/30=3",
+            "kk": "90/30=3",
+            "en": "90/30=3"
+          },
+          "multiply by 30": {
+            "ru": "90×30=2700",
+            "kk": "90×30=2700",
+            "en": "90×30=2700"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-02",
@@ -1794,7 +1875,88 @@
           "kk": "15"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При изменении на p% новый результат равен исходному, умноженному на 1±p/100.",
+          "kk": "p% өзгергенде жаңа шама бастапқы шаманы 1±p/100 коэффициентіне көбейту арқылы табылады.",
+          "en": "A p% change multiplies the original quantity by 1±p/100."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "15%=0.15",
+            "kk": "15%=0.15",
+            "en": "15%=0.15"
+          },
+          {
+            "ru": "1+0.15",
+            "kk": "1+0.15",
+            "en": "1+0.15"
+          },
+          {
+            "ru": "1.15",
+            "kk": "1.15",
+            "en": "1.15"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 1.15",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 1.15",
+          "en": "Check the calculation and units: 1.15"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди множитель увеличения на 22%.",
+            "kk": "22% өсім коэффициентін тап.",
+            "en": "Find the multiplier for a 22% increase."
+          },
+          "answer": "1.22",
+          "solution": {
+            "ru": "1+0.22=1.22",
+            "kk": "1+0.22=1.22",
+            "en": "1+0.22=1.22"
+          }
+        },
+        "option_rationales": {
+          "15": {
+            "ru": "15≠1.15",
+            "kk": "15≠1.15",
+            "en": "15≠1.15"
+          },
+          ".15": {
+            "ru": "0.15=15/100",
+            "kk": "0.15=15/100",
+            "en": "0.15=15/100"
+          },
+          ".85": {
+            "ru": "0.85=1−0.15",
+            "kk": "0.85=1−0.15",
+            "en": "0.85=1−0.15"
+          },
+          "1.15": {
+            "ru": "1.15=1+0.15",
+            "kk": "1.15=1+0.15",
+            "en": "1.15=1+0.15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-03",
@@ -1817,7 +1979,66 @@
         "ru": "Найдите 30% от 90.",
         "kk": "90 санының 30%-ын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Процент — сотая доля исходной величины; p% = p/100.",
+          "kk": "Пайыз — бастапқы шаманың жүзден бір үлесі; p% = p/100.",
+          "en": "A percent is a hundredth of a base quantity; p%=p/100."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "30%=0.30",
+            "kk": "30%=0.30",
+            "en": "30%=0.30"
+          },
+          {
+            "ru": "90×0.30",
+            "kk": "90×0.30",
+            "en": "90×0.30"
+          },
+          {
+            "ru": "27",
+            "kk": "27",
+            "en": "27"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 27",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 27",
+          "en": "Check the calculation and units: 27"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Найди 18% от 150.",
+            "kk": "150 санының 18%-ын тап.",
+            "en": "Find 18% of 150."
+          },
+          "answer": "27",
+          "solution": {
+            "ru": "150×0.18=27",
+            "kk": "150×0.18=27",
+            "en": "150×0.18=27"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-04",
@@ -1840,7 +2061,66 @@
         "ru": "Товар за $50 продаётся со скидкой 10%. Найдите новую цену.",
         "kk": "$50 тұратын тауар 10% жеңілдікпен сатылады. Жаңа бағасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При изменении на p% новый результат равен исходному, умноженному на 1±p/100.",
+          "kk": "p% өзгергенде жаңа шама бастапқы шаманы 1±p/100 коэффициентіне көбейту арқылы табылады.",
+          "en": "A p% change multiplies the original quantity by 1±p/100."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "10%=0.10",
+            "kk": "10%=0.10",
+            "en": "10%=0.10"
+          },
+          {
+            "ru": "50×(1−0.10)",
+            "kk": "50×(1−0.10)",
+            "en": "50×(1−0.10)"
+          },
+          {
+            "ru": "45",
+            "kk": "45",
+            "en": "45"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 45",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 45",
+          "en": "Check the calculation and units: 45"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Цена 80, скидка 15%. Найди новую цену.",
+            "kk": "Баға 80, жеңілдік 15%. Жаңа бағаны тап.",
+            "en": "Price 80, discount 15%. Find sale price."
+          },
+          "answer": "68",
+          "solution": {
+            "ru": "80×0.85=68",
+            "kk": "80×0.85=68",
+            "en": "80×0.85=68"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-05",
@@ -1863,7 +2143,66 @@
         "ru": "Величина выросла с 400 до 460. Найдите процент роста.",
         "kk": "Шама 400-ден 460-қа өсті. Өсу пайызын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Относительное изменение равно разности нового и исходного значений, делённой на исходное.",
+          "kk": "Салыстырмалы өзгеріс жаңа және бастапқы мәндер айырмасының бастапқы мәнге қатынасына тең.",
+          "en": "Relative change is the difference between new and original values divided by the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "460−400=60",
+            "kk": "460−400=60",
+            "en": "460−400=60"
+          },
+          {
+            "ru": "60/400=0.15",
+            "kk": "60/400=0.15",
+            "en": "60/400=0.15"
+          },
+          {
+            "ru": "0.15×100=15%",
+            "kk": "0.15×100=15%",
+            "en": "0.15×100=15%"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 0.15×100=15%",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 0.15×100=15%",
+          "en": "Check the calculation and units: 0.15×100=15%"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Рост с 250 до 310. Найди процент роста.",
+            "kk": "250-ден 310-ға өсті. Өсу пайызын тап.",
+            "en": "Increase from 250 to 310. Find percent increase."
+          },
+          "answer": "24",
+          "solution": {
+            "ru": "60/250×100=24",
+            "kk": "60/250×100=24",
+            "en": "60/250×100=24"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-06",
@@ -1886,7 +2225,66 @@
         "ru": "После скидки 20% товар стоит $96. Найдите исходную цену.",
         "kk": "20% жеңілдіктен кейін тауар $96 тұрады. Бастапқы бағасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если известен результат процентного изменения, исходную величину находим делением на коэффициент изменения.",
+          "kk": "Пайыздық өзгерістің нәтижесі белгілі болса, бастапқы шаманы өзгеріс коэффициентіне бөлу арқылы табамыз.",
+          "en": "If the changed value is known, divide by the change factor to recover the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "1−0.20=0.80",
+            "kk": "1−0.20=0.80",
+            "en": "1−0.20=0.80"
+          },
+          {
+            "ru": "0.80x=96",
+            "kk": "0.80x=96",
+            "en": "0.80x=96"
+          },
+          {
+            "ru": "x=120",
+            "kk": "x=120",
+            "en": "x=120"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: x=120",
+          "kk": "Есептеу мен өлшем бірлігін тексер: x=120",
+          "en": "Check the calculation and units: x=120"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После скидки 25% цена 90. Найди исходную.",
+            "kk": "25% жеңілдіктен кейін баға 90. Бастапқы бағаны тап.",
+            "en": "After 25% discount, price is 90. Find original."
+          },
+          "answer": "120",
+          "solution": {
+            "ru": "90/0.75=120",
+            "kk": "90/0.75=120",
+            "en": "90/0.75=120"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-07",
@@ -1909,7 +2307,66 @@
         "ru": "Величина 250 увеличивается на 8%. Найдите новое значение.",
         "kk": "250 шамасы 8%-ға өседі. Жаңа мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При изменении на p% новый результат равен исходному, умноженному на 1±p/100.",
+          "kk": "p% өзгергенде жаңа шама бастапқы шаманы 1±p/100 коэффициентіне көбейту арқылы табылады.",
+          "en": "A p% change multiplies the original quantity by 1±p/100."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "8%=0.08",
+            "kk": "8%=0.08",
+            "en": "8%=0.08"
+          },
+          {
+            "ru": "250×1.08",
+            "kk": "250×1.08",
+            "en": "250×1.08"
+          },
+          {
+            "ru": "270",
+            "kk": "270",
+            "en": "270"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 270",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 270",
+          "en": "Check the calculation and units: 270"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Увеличь 320 на 12%.",
+            "kk": "320 санын 12%-ға арттыр.",
+            "en": "Increase 320 by 12%."
+          },
+          "answer": "358.4",
+          "solution": {
+            "ru": "320×1.12=358.4",
+            "kk": "320×1.12=358.4",
+            "en": "320×1.12=358.4"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-08",
@@ -1932,7 +2389,66 @@
         "ru": "Счёт $80 до налога 7,5%. Найдите сумму налога.",
         "kk": "7,5% салыққа дейін шот $80. Салық сомасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Процент — сотая доля исходной величины; p% = p/100.",
+          "kk": "Пайыз — бастапқы шаманың жүзден бір үлесі; p% = p/100.",
+          "en": "A percent is a hundredth of a base quantity; p%=p/100."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "7.5%=0.075",
+            "kk": "7.5%=0.075",
+            "en": "7.5%=0.075"
+          },
+          {
+            "ru": "80×0.075",
+            "kk": "80×0.075",
+            "en": "80×0.075"
+          },
+          {
+            "ru": "6",
+            "kk": "6",
+            "en": "6"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 6",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 6",
+          "en": "Check the calculation and units: 6"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Счёт 120, налог 6%. Найди сумму налога.",
+            "kk": "Шот 120, салық 6%. Салық сомасын тап.",
+            "en": "Bill 120, tax 6%. Find tax amount."
+          },
+          "answer": "7.2",
+          "solution": {
+            "ru": "120×0.06=7.2",
+            "kk": "120×0.06=7.2",
+            "en": "120×0.06=7.2"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-09",
@@ -1984,7 +2500,88 @@
           "kk": "100"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Относительное изменение равно разности нового и исходного значений, делённой на исходное.",
+          "kk": "Салыстырмалы өзгеріс жаңа және бастапқы мәндер айырмасының бастапқы мәнге қатынасына тең.",
+          "en": "Relative change is the difference between new and original values divided by the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "Δ=new−old",
+            "kk": "Δ=new−old",
+            "en": "Δ=new−old"
+          },
+          {
+            "ru": "Δ/old",
+            "kk": "Δ/old",
+            "en": "Δ/old"
+          },
+          {
+            "ru": "100×Δ/old",
+            "kk": "100×Δ/old",
+            "en": "100×Δ/old"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 100×Δ/old",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 100×Δ/old",
+          "en": "Check the calculation and units: 100×Δ/old"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Рост с 50 до 65. Найди процент роста.",
+            "kk": "50-ден 65-ке өсті. Өсу пайызын тап.",
+            "en": "Increase from 50 to 65. Find percent increase."
+          },
+          "answer": "30",
+          "solution": {
+            "ru": "15/50×100=30",
+            "kk": "15/50×100=30",
+            "en": "15/50×100=30"
+          }
+        },
+        "option_rationales": {
+          "100": {
+            "ru": "100 переводит долю в проценты.",
+            "kk": "100 үлесті пайызға айналдырады.",
+            "en": "100 converts a fraction to percent."
+          },
+          "new value": {
+            "ru": "Новое значение не является исходной базой изменения.",
+            "kk": "Жаңа мән өзгерістің бастапқы базасы емес.",
+            "en": "The new value is not the original base."
+          },
+          "old/original value": {
+            "ru": "100×(new−old)/old",
+            "kk": "100×(new−old)/old",
+            "en": "100×(new−old)/old"
+          },
+          "difference": {
+            "ru": "Разность — числитель, не знаменатель.",
+            "kk": "Айырма алым, бөлім емес.",
+            "en": "Difference is the numerator, not denominator."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-1-10",
@@ -2007,7 +2604,66 @@
         "ru": "Величина дважды увеличивается на 10%. Найдите общий процент роста.",
         "kk": "Шама екі рет 10%-ға өседі. Жалпы өсу пайызын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база меняется.",
+          "kk": "Кезекті пайыздық өзгерістерде база өзгеретіндіктен коэффициенттер көбейтіледі.",
+          "en": "Successive percentage changes multiply factors because the base changes."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "1.10×1.10",
+            "kk": "1.10×1.10",
+            "en": "1.10×1.10"
+          },
+          {
+            "ru": "1.21",
+            "kk": "1.21",
+            "en": "1.21"
+          },
+          {
+            "ru": "(1.21−1)×100=21%",
+            "kk": "(1.21−1)×100=21%",
+            "en": "(1.21−1)×100=21%"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: (1.21−1)×100=21%",
+          "kk": "Есептеу мен өлшем бірлігін тексер: (1.21−1)×100=21%",
+          "en": "Check the calculation and units: (1.21−1)×100=21%"
+        },
+        "trap": {
+          "ru": "Не складывай проценты с разных баз.",
+          "kk": "Әртүрлі базадағы пайыздарды қоспа.",
+          "en": "Do not add percentages of different bases."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Два последовательных увеличения по 20%. Найди общий процент роста.",
+            "kk": "Екі рет 20%-ға артты. Жалпы өсу пайызын тап.",
+            "en": "Two successive 20% increases. Find total percent increase."
+          },
+          "answer": "44",
+          "solution": {
+            "ru": "(1.2²−1)×100=44",
+            "kk": "(1.2²−1)×100=44",
+            "en": "(1.2²−1)×100=44"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-01",
@@ -2030,7 +2686,66 @@
         "ru": "После увеличения на 25% величина равна 125. Найдите исходное значение.",
         "kk": "25% өсімнен кейін шама 125. Бастапқы мәнін табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если известен результат процентного изменения, исходную величину находим делением на коэффициент изменения.",
+          "kk": "Пайыздық өзгерістің нәтижесі белгілі болса, бастапқы шаманы өзгеріс коэффициентіне бөлу арқылы табамыз.",
+          "en": "If the changed value is known, divide by the change factor to recover the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "1.25x=125",
+            "kk": "1.25x=125",
+            "en": "1.25x=125"
+          },
+          {
+            "ru": "x=125/1.25",
+            "kk": "x=125/1.25",
+            "en": "x=125/1.25"
+          },
+          {
+            "ru": "x=100",
+            "kk": "x=100",
+            "en": "x=100"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: x=100",
+          "kk": "Есептеу мен өлшем бірлігін тексер: x=100",
+          "en": "Check the calculation and units: x=100"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После роста 40% значение 210. Найди исходное.",
+            "kk": "40% өсімнен кейін мән 210. Бастапқы мәнді тап.",
+            "en": "After 40% increase, value is 210. Find original."
+          },
+          "answer": "150",
+          "solution": {
+            "ru": "210/1.4=150",
+            "kk": "210/1.4=150",
+            "en": "210/1.4=150"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-02",
@@ -2053,7 +2768,66 @@
         "ru": "Начните со 100, увеличьте на 20%, затем уменьшите на 20%. Найдите итог.",
         "kk": "100-ден бастаңыз, 20%-ға арттырып, кейін 20%-ға азайтыңыз. Соңғы мәнді табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база меняется.",
+          "kk": "Кезекті пайыздық өзгерістерде база өзгеретіндіктен коэффициенттер көбейтіледі.",
+          "en": "Successive percentage changes multiply factors because the base changes."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "100×1.20=120",
+            "kk": "100×1.20=120",
+            "en": "100×1.20=120"
+          },
+          {
+            "ru": "120×0.80",
+            "kk": "120×0.80",
+            "en": "120×0.80"
+          },
+          {
+            "ru": "96",
+            "kk": "96",
+            "en": "96"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 96",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 96",
+          "en": "Check the calculation and units: 96"
+        },
+        "trap": {
+          "ru": "Не складывай проценты с разных баз.",
+          "kk": "Әртүрлі базадағы пайыздарды қоспа.",
+          "en": "Do not add percentages of different bases."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Начни с 200, увеличь на 10%, затем уменьши на 10%. Найди итог.",
+            "kk": "200-ді 10%-ға арттырып, кейін 10%-ға азайт. Соңғы мәнді тап.",
+            "en": "Start at 200, increase 10%, then decrease 10%. Find final."
+          },
+          "answer": "198",
+          "solution": {
+            "ru": "200×1.1×0.9=198",
+            "kk": "200×1.1×0.9=198",
+            "en": "200×1.1×0.9=198"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-03",
@@ -2076,7 +2850,66 @@
         "ru": "Население выросло с 800 до 920. Найдите процент роста.",
         "kk": "Халық саны 800-ден 920-ға өсті. Өсу пайызын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Относительное изменение равно разности нового и исходного значений, делённой на исходное.",
+          "kk": "Салыстырмалы өзгеріс жаңа және бастапқы мәндер айырмасының бастапқы мәнге қатынасына тең.",
+          "en": "Relative change is the difference between new and original values divided by the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "920−800=120",
+            "kk": "920−800=120",
+            "en": "920−800=120"
+          },
+          {
+            "ru": "120/800=0.15",
+            "kk": "120/800=0.15",
+            "en": "120/800=0.15"
+          },
+          {
+            "ru": "15%",
+            "kk": "15%",
+            "en": "15%"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 15%",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 15%",
+          "en": "Check the calculation and units: 15%"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Рост с 600 до 690. Найди процент роста.",
+            "kk": "600-ден 690-ға өсті. Өсу пайызын тап.",
+            "en": "Increase from 600 to 690. Find percent increase."
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "90/600×100=15",
+            "kk": "90/600×100=15",
+            "en": "90/600×100=15"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-04",
@@ -2099,7 +2932,66 @@
         "ru": "Цену $80 увеличили на 25%, затем снизили на 20%. Найдите итоговую цену.",
         "kk": "$80 бағаны 25%-ға арттырып, кейін 20%-ға төмендетті. Соңғы бағасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база меняется.",
+          "kk": "Кезекті пайыздық өзгерістерде база өзгеретіндіктен коэффициенттер көбейтіледі.",
+          "en": "Successive percentage changes multiply factors because the base changes."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "80×1.25=100",
+            "kk": "80×1.25=100",
+            "en": "80×1.25=100"
+          },
+          {
+            "ru": "100×0.80",
+            "kk": "100×0.80",
+            "en": "100×0.80"
+          },
+          {
+            "ru": "80",
+            "kk": "80",
+            "en": "80"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 80",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 80",
+          "en": "Check the calculation and units: 80"
+        },
+        "trap": {
+          "ru": "Не складывай проценты с разных баз.",
+          "kk": "Әртүрлі базадағы пайыздарды қоспа.",
+          "en": "Do not add percentages of different bases."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Цена 120 выросла на 50%, затем снизилась на 20%. Найди итог.",
+            "kk": "120 баға 50%-ға өсіп, кейін 20%-ға төмендеді. Соңғы бағаны тап.",
+            "en": "Price 120 increases 50%, then decreases 20%. Find final."
+          },
+          "answer": "144",
+          "solution": {
+            "ru": "120×1.5×0.8=144",
+            "kk": "120×1.5×0.8=144",
+            "en": "120×1.5×0.8=144"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-05",
@@ -2122,7 +3014,66 @@
         "ru": "Показатель вырос с 40% до 50%. Найдите относительный процент роста, не процентные пункты.",
         "kk": "Көрсеткіш 40%-дан 50%-ға өсті. Пайыздық тармақты емес, салыстырмалы өсу пайызын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Относительное изменение равно разности нового и исходного значений, делённой на исходное.",
+          "kk": "Салыстырмалы өзгеріс жаңа және бастапқы мәндер айырмасының бастапқы мәнге қатынасына тең.",
+          "en": "Relative change is the difference between new and original values divided by the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "50−40=10 pp",
+            "kk": "50−40=10 pp",
+            "en": "50−40=10 pp"
+          },
+          {
+            "ru": "10/40=0.25",
+            "kk": "10/40=0.25",
+            "en": "10/40=0.25"
+          },
+          {
+            "ru": "25%",
+            "kk": "25%",
+            "en": "25%"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 25%",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 25%",
+          "en": "Check the calculation and units: 25%"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Доля выросла с 20% до 30%. Найди относительный процент роста.",
+            "kk": "Үлес 20%-дан 30%-ға өсті. Салыстырмалы өсу пайызын тап.",
+            "en": "Share rises from 20% to 30%. Find relative percent increase."
+          },
+          "answer": "50",
+          "solution": {
+            "ru": "10/20×100=50",
+            "kk": "10/20×100=50",
+            "en": "10/20×100=50"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-06",
@@ -2145,7 +3096,66 @@
         "ru": "После скидки 30% начислили налог 10%. На сколько процентов итог ниже исходной цены?",
         "kk": "30% жеңілдіктен кейін 10% салық қосылды. Соңғы баға бастапқыдан неше пайызға төмен?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база меняется.",
+          "kk": "Кезекті пайыздық өзгерістерде база өзгеретіндіктен коэффициенттер көбейтіледі.",
+          "en": "Successive percentage changes multiply factors because the base changes."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "0.70×1.10=0.77",
+            "kk": "0.70×1.10=0.77",
+            "en": "0.70×1.10=0.77"
+          },
+          {
+            "ru": "1−0.77=0.23",
+            "kk": "1−0.77=0.23",
+            "en": "1−0.77=0.23"
+          },
+          {
+            "ru": "23%",
+            "kk": "23%",
+            "en": "23%"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 23%",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 23%",
+          "en": "Check the calculation and units: 23%"
+        },
+        "trap": {
+          "ru": "Не складывай проценты с разных баз.",
+          "kk": "Әртүрлі базадағы пайыздарды қоспа.",
+          "en": "Do not add percentages of different bases."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Скидка 40%, затем налог 10%. На сколько процентов итог ниже исходного?",
+            "kk": "40% жеңілдік, кейін 10% салық. Соңғы баға бастапқыдан неше пайыз төмен?",
+            "en": "40% discount, then 10% tax. By what percent is final below original?"
+          },
+          "answer": "34",
+          "solution": {
+            "ru": "(1−0.6×1.1)×100=34",
+            "kk": "(1−0.6×1.1)×100=34",
+            "en": "(1−0.6×1.1)×100=34"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-07",
@@ -2168,7 +3178,66 @@
         "ru": "Величина растёт на 5% три периода. Найдите общий процент роста с четырьмя десятичными знаками.",
         "kk": "Шама үш кезеңде 5%-дан өседі. Жалпы өсімді үтірден кейін төрт таңбамен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база меняется.",
+          "kk": "Кезекті пайыздық өзгерістерде база өзгеретіндіктен коэффициенттер көбейтіледі.",
+          "en": "Successive percentage changes multiply factors because the base changes."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "1.05³=1.157625",
+            "kk": "1.05³=1.157625",
+            "en": "1.05³=1.157625"
+          },
+          {
+            "ru": "1.157625−1",
+            "kk": "1.157625−1",
+            "en": "1.157625−1"
+          },
+          {
+            "ru": "15.7625%",
+            "kk": "15.7625%",
+            "en": "15.7625%"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 15.7625%",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 15.7625%",
+          "en": "Check the calculation and units: 15.7625%"
+        },
+        "trap": {
+          "ru": "Не складывай проценты с разных баз.",
+          "kk": "Әртүрлі базадағы пайыздарды қоспа.",
+          "en": "Do not add percentages of different bases."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Рост 10% за каждый из трёх периодов. Найди суммарный процент роста.",
+            "kk": "Үш кезеңнің әрқайсысында 10% өсім. Жалпы өсу пайызын тап.",
+            "en": "10% growth in each of three periods. Find total percent increase."
+          },
+          "answer": "33.1",
+          "solution": {
+            "ru": "(1.1³−1)×100=33.1",
+            "kk": "(1.1³−1)×100=33.1",
+            "en": "(1.1³−1)×100=33.1"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-08",
@@ -2191,7 +3260,66 @@
         "ru": "После уменьшения на 15% величина равна 170. Найдите исходное значение.",
         "kk": "15%-ға азайғаннан кейін шама 170. Бастапқы мәнді табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если известен результат процентного изменения, исходную величину находим делением на коэффициент изменения.",
+          "kk": "Пайыздық өзгерістің нәтижесі белгілі болса, бастапқы шаманы өзгеріс коэффициентіне бөлу арқылы табамыз.",
+          "en": "If the changed value is known, divide by the change factor to recover the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "0.85x=170",
+            "kk": "0.85x=170",
+            "en": "0.85x=170"
+          },
+          {
+            "ru": "x=170/0.85",
+            "kk": "x=170/0.85",
+            "en": "x=170/0.85"
+          },
+          {
+            "ru": "x=200",
+            "kk": "x=200",
+            "en": "x=200"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: x=200",
+          "kk": "Есептеу мен өлшем бірлігін тексер: x=200",
+          "en": "Check the calculation and units: x=200"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После снижения на 30% значение 140. Найди исходное.",
+            "kk": "30% төмендегеннен кейін мән 140. Бастапқы мәнді тап.",
+            "en": "After 30% decrease, value is 140. Find original."
+          },
+          "answer": "200",
+          "solution": {
+            "ru": "140/0.7=200",
+            "kk": "140/0.7=200",
+            "en": "140/0.7=200"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-09",
@@ -2214,7 +3342,66 @@
         "ru": "A на 25% больше B. Если A=100, найдите B.",
         "kk": "A шамасы B-дан 25%-ға үлкен. A=100 болса, B табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Если известен результат процентного изменения, исходную величину находим делением на коэффициент изменения.",
+          "kk": "Пайыздық өзгерістің нәтижесі белгілі болса, бастапқы шаманы өзгеріс коэффициентіне бөлу арқылы табамыз.",
+          "en": "If the changed value is known, divide by the change factor to recover the original."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "A=1.25B",
+            "kk": "A=1.25B",
+            "en": "A=1.25B"
+          },
+          {
+            "ru": "100=1.25B",
+            "kk": "100=1.25B",
+            "en": "100=1.25B"
+          },
+          {
+            "ru": "B=80",
+            "kk": "B=80",
+            "en": "B=80"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: B=80",
+          "kk": "Есептеу мен өлшем бірлігін тексер: B=80",
+          "en": "Check the calculation and units: B=80"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A на 40% больше B. A=98. Найди B.",
+            "kk": "A шамасы B-дан 40% артық. A=98. B тап.",
+            "en": "A is 40% greater than B. A=98. Find B."
+          },
+          "answer": "70",
+          "solution": {
+            "ru": "98/1.4=70",
+            "kk": "98/1.4=70",
+            "en": "98/1.4=70"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-percentages-2-10",
@@ -2237,7 +3424,66 @@
         "ru": "Цену увеличили на p%, затем снизили на 20%, вернувшись точно к исходной. Найдите p.",
         "kk": "Бағаны p%-ға арттырып, кейін 20%-ға азайтқанда бастапқы баға шықты. p табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база меняется.",
+          "kk": "Кезекті пайыздық өзгерістерде база өзгеретіндіктен коэффициенттер көбейтіледі.",
+          "en": "Successive percentage changes multiply factors because the base changes."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "(1+p/100)×0.80=1",
+            "kk": "(1+p/100)×0.80=1",
+            "en": "(1+p/100)×0.80=1"
+          },
+          {
+            "ru": "1+p/100=1.25",
+            "kk": "1+p/100=1.25",
+            "en": "1+p/100=1.25"
+          },
+          {
+            "ru": "p=25",
+            "kk": "p=25",
+            "en": "p=25"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: p=25",
+          "kk": "Есептеу мен өлшем бірлігін тексер: p=25",
+          "en": "Check the calculation and units: p=25"
+        },
+        "trap": {
+          "ru": "Не складывай проценты с разных баз.",
+          "kk": "Әртүрлі базадағы пайыздарды қоспа.",
+          "en": "Do not add percentages of different bases."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "После роста на p% и скидки 25% цена вернулась к исходной. Найди p как точную дробь.",
+            "kk": "p% өсім мен 25% жеңілдіктен кейін баға бастапқы мәнге оралды. p-ны дәл бөлшекпен тап.",
+            "en": "After p% increase and 25% discount, price returns to original. Find p as an exact fraction."
+          },
+          "answer": "100/3",
+          "solution": {
+            "ru": "(1/0.75−1)×100=100/3",
+            "kk": "(1/0.75−1)×100=100/3",
+            "en": "(1/0.75−1)×100=100/3"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-probability_conditional_probability-1-01",
@@ -2904,7 +4150,88 @@
           "kk": "Медиана"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Единичная норма показывает количество на одну единицу другой величины.",
+          "kk": "Бірлік мөлшер басқа шаманың бір бірлігіне келетін мөлшерді көрсетеді.",
+          "en": "A unit rate gives the amount per one unit of another quantity."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "Q/n",
+            "kk": "Q/n",
+            "en": "Q/n"
+          },
+          {
+            "ru": "15/5=3",
+            "kk": "15/5=3",
+            "en": "15/5=3"
+          },
+          {
+            "ru": "3 per 1",
+            "kk": "3 per 1",
+            "en": "3 per 1"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 3 per 1",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 3 per 1",
+          "en": "Check the calculation and units: 3 per 1"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "12 тетрадей стоят 48. Найди цену одной.",
+            "kk": "12 дәптер 48 тұрады. Біреуінің бағасын тап.",
+            "en": "12 notebooks cost 48. Find the cost of one."
+          },
+          "answer": "4",
+          "solution": {
+            "ru": "48/12=4",
+            "kk": "48/12=4",
+            "en": "48/12=4"
+          }
+        },
+        "option_rationales": {
+          "total only": {
+            "ru": "Итог не нормирован на одну единицу.",
+            "kk": "Жиынтық бір бірлікке келтірілмеген.",
+            "en": "A total is not normalized per unit."
+          },
+          "how much per 1 unit": {
+            "ru": "Это определение единичной нормы.",
+            "kk": "Бұл бірлік мөлшердің анықтамасы.",
+            "en": "This is the definition of a unit rate."
+          },
+          "percent only": {
+            "ru": "Процент — доля от ста, не всякая норма.",
+            "kk": "Пайыз жүзден бір үлес, кез келген мөлшер емес.",
+            "en": "Percent is a share per hundred, not every rate."
+          },
+          "median": {
+            "ru": "Медиана — середина упорядоченных данных.",
+            "kk": "Медиана реттелген деректердің ортасы.",
+            "en": "Median is the middle of ordered data."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-02",
@@ -2956,7 +4283,88 @@
           "kk": "7:7"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Скорость или удельная величина связывает величины разных единиц.",
+          "kk": "Жылдамдық немесе меншікті шама әртүрлі бірліктегі шамаларды байланыстырады.",
+          "en": "A rate relates quantities measured in different units."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "km/h",
+            "kk": "km/h",
+            "en": "km/h"
+          },
+          {
+            "ru": "60 km / 1 h",
+            "kk": "60 km / 1 h",
+            "en": "60 km / 1 h"
+          },
+          {
+            "ru": "60 km/h",
+            "kk": "60 km/h",
+            "en": "60 km/h"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 60 km/h",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 60 km/h",
+          "en": "Check the calculation and units: 60 km/h"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "За 4 часа пройдено 84 км. Найди км/ч.",
+            "kk": "4 сағатта 84 км жүрілді. км/сағ тап.",
+            "en": "84 km in 4 hours. Find km/h."
+          },
+          "answer": "21",
+          "solution": {
+            "ru": "84/4=21",
+            "kk": "84/4=21",
+            "en": "84/4=21"
+          }
+        },
+        "option_rationales": {
+          "3:2 red:blue": {
+            "ru": "Это отношение чисел предметов одной размерности.",
+            "kk": "Бұл бір өлшемдегі заттар санының қатынасы.",
+            "en": "This compares counts of objects."
+          },
+          "60 km/h": {
+            "ru": "60 km/h",
+            "kk": "60 km/h",
+            "en": "60 km/h"
+          },
+          "4/5 students": {
+            "ru": "Это доля учащихся.",
+            "kk": "Бұл оқушылардың үлесі.",
+            "en": "This is a fraction of students."
+          },
+          "7:7": {
+            "ru": "Без разных единиц это обычное отношение.",
+            "kk": "Әртүрлі бірліксіз бұл жай қатынас.",
+            "en": "Without different units this is a simple ratio."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-03",
@@ -2979,7 +4387,66 @@
         "ru": "5 тетрадей стоят $15. Найдите цену одной тетради в долларах.",
         "kk": "5 дәптер $15 тұрады. Бір дәптердің доллармен бағасын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Единичная норма показывает количество на одну единицу другой величины.",
+          "kk": "Бірлік мөлшер басқа шаманың бір бірлігіне келетін мөлшерді көрсетеді.",
+          "en": "A unit rate gives the amount per one unit of another quantity."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "15 dollars / 5 notebooks",
+            "kk": "15 dollars / 5 notebooks",
+            "en": "15 dollars / 5 notebooks"
+          },
+          {
+            "ru": "15÷5",
+            "kk": "15÷5",
+            "en": "15÷5"
+          },
+          {
+            "ru": "3 dollars/notebook",
+            "kk": "3 dollars/notebook",
+            "en": "3 dollars/notebook"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 3 dollars/notebook",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 3 dollars/notebook",
+          "en": "Check the calculation and units: 3 dollars/notebook"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "7 тетрадей стоят 42 доллара. Найди цену одной.",
+            "kk": "7 дәптер 42 доллар тұрады. Біреуінің бағасын тап.",
+            "en": "7 notebooks cost $42. Find cost per notebook."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "42/7=6",
+            "kk": "42/7=6",
+            "en": "42/7=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-04",
@@ -3002,7 +4469,66 @@
         "ru": "Бегун преодолевает 24 км за 3 часа. Найдите скорость в км/ч.",
         "kk": "Жүгіруші 3 сағатта 24 км жүреді. Жылдамдығын км/сағ-пен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Единичная норма показывает количество на одну единицу другой величины.",
+          "kk": "Бірлік мөлшер басқа шаманың бір бірлігіне келетін мөлшерді көрсетеді.",
+          "en": "A unit rate gives the amount per one unit of another quantity."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "v=d/t",
+            "kk": "v=d/t",
+            "en": "v=d/t"
+          },
+          {
+            "ru": "24/3",
+            "kk": "24/3",
+            "en": "24/3"
+          },
+          {
+            "ru": "8 km/h",
+            "kk": "8 km/h",
+            "en": "8 km/h"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 8 km/h",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 8 km/h",
+          "en": "Check the calculation and units: 8 km/h"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "За 5 часов пройдено 45 км. Найди скорость.",
+            "kk": "5 сағатта 45 км жүрілді. Жылдамдықты тап.",
+            "en": "45 km in 5 hours. Find speed."
+          },
+          "answer": "9",
+          "solution": {
+            "ru": "45/5=9",
+            "kk": "45/5=9",
+            "en": "45/5=9"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-05",
@@ -3025,7 +4551,66 @@
         "ru": "Мука и сахар в отношении 3:2. Муки 12 чашек. Сколько чашек сахара?",
         "kk": "Ұн мен қант қатынасы 3:2. Ұн 12 кесе. Қант неше кесе?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В пропорции обе части отношения умножаются на одинаковый коэффициент.",
+          "kk": "Пропорцияда қатынастың екі мүшесі бірдей коэффициентке көбейтіледі.",
+          "en": "Both terms of a proportional ratio scale by the same factor."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "12/3=4",
+            "kk": "12/3=4",
+            "en": "12/3=4"
+          },
+          {
+            "ru": "s=2×4",
+            "kk": "s=2×4",
+            "en": "s=2×4"
+          },
+          {
+            "ru": "s=8 cups",
+            "kk": "s=8 cups",
+            "en": "s=8 cups"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: s=8 cups",
+          "kk": "Есептеу мен өлшем бірлігін тексер: s=8 cups",
+          "en": "Check the calculation and units: s=8 cups"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Мука:сахар=5:2. Муки 15 чашек. Сколько сахара?",
+            "kk": "Ұн:қант=5:2. Ұн 15 кесе. Қант қанша?",
+            "en": "Flour:sugar=5:2. Flour is 15 cups. Find sugar."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "15/5×2=6",
+            "kk": "15/5×2=6",
+            "en": "15/5×2=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-06",
@@ -3048,7 +4633,66 @@
         "ru": "Переведите 2,5 часа в минуты.",
         "kk": "2,5 сағатты минутқа айналдырыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При переводе единиц умножаем на отношение равных величин так, чтобы ненужные единицы сократились.",
+          "kk": "Бірліктерді ауыстырғанда қажетсіз бірліктер қысқаратындай тең шамалардың қатынасына көбейтеміз.",
+          "en": "Convert units by multiplying by ratios of equal quantities so unwanted units cancel."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "1 h=60 min",
+            "kk": "1 h=60 min",
+            "en": "1 h=60 min"
+          },
+          {
+            "ru": "2.5×60",
+            "kk": "2.5×60",
+            "en": "2.5×60"
+          },
+          {
+            "ru": "150 min",
+            "kk": "150 min",
+            "en": "150 min"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 150 min",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 150 min",
+          "en": "Check the calculation and units: 150 min"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Переведи 3.25 часа в минуты.",
+            "kk": "3.25 сағатты минутқа айналдыр.",
+            "en": "Convert 3.25 hours to minutes."
+          },
+          "answer": "195",
+          "solution": {
+            "ru": "3.25×60=195",
+            "kk": "3.25×60=195",
+            "en": "3.25×60=195"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-07",
@@ -3071,7 +4715,66 @@
         "ru": "y прямо пропорционально x, y=18 при x=4. Найдите k в y=kx.",
         "kk": "y шамасы x-ке тура пропорционал, x=4 кезінде y=18. y=kx теңдеуіндегі k табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Прямая пропорциональность имеет вид y=kx и проходит через начало координат.",
+          "kk": "Тура пропорционалдық y=kx түрінде болады және координаталар басынан өтеді.",
+          "en": "Direct proportionality has form y=kx and passes through the origin."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "18=4k",
+            "kk": "18=4k",
+            "en": "18=4k"
+          },
+          {
+            "ru": "k=18/4",
+            "kk": "k=18/4",
+            "en": "k=18/4"
+          },
+          {
+            "ru": "k=4.5",
+            "kk": "k=4.5",
+            "en": "k=4.5"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: k=4.5",
+          "kk": "Есептеу мен өлшем бірлігін тексер: k=4.5",
+          "en": "Check the calculation and units: k=4.5"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "y=kx, y=28 при x=8. Найди k.",
+            "kk": "y=kx, x=8 кезінде y=28. k тап.",
+            "en": "y=kx, y=28 at x=8. Find k."
+          },
+          "answer": "3.5",
+          "solution": {
+            "ru": "28/8=3.5",
+            "kk": "28/8=3.5",
+            "en": "28/8=3.5"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-08",
@@ -3123,7 +4826,88 @@
           "kk": "Пайыз"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Скорость или удельная величина связывает величины разных единиц.",
+          "kk": "Жылдамдық немесе меншікті шама әртүрлі бірліктегі шамаларды байланыстырады.",
+          "en": "A rate relates quantities measured in different units."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "d/t",
+            "kk": "d/t",
+            "en": "d/t"
+          },
+          {
+            "ru": "km/h",
+            "kk": "km/h",
+            "en": "km/h"
+          },
+          {
+            "ru": "v",
+            "kk": "v",
+            "en": "v"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: v",
+          "kk": "Есептеу мен өлшем бірлігін тексер: v",
+          "en": "Check the calculation and units: v"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "За 6 часов пройдено 90 км. Найди скорость.",
+            "kk": "6 сағатта 90 км жүрілді. Жылдамдықты тап.",
+            "en": "90 km in 6 hours. Find speed."
+          },
+          "answer": "15",
+          "solution": {
+            "ru": "90/6=15",
+            "kk": "90/6=15",
+            "en": "90/6=15"
+          }
+        },
+        "option_rationales": {
+          "area": {
+            "ru": "km×km=km²",
+            "kk": "km×km=km²",
+            "en": "km×km=km²"
+          },
+          "speed": {
+            "ru": "km/h",
+            "kk": "km/h",
+            "en": "km/h"
+          },
+          "volume": {
+            "ru": "m×m×m=m³",
+            "kk": "m×m×m=m³",
+            "en": "m×m×m=m³"
+          },
+          "percent": {
+            "ru": "100×part/whole",
+            "kk": "100×part/whole",
+            "en": "100×part/whole"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-09",
@@ -3175,7 +4959,88 @@
           "kk": "y=x/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Прямая пропорциональность имеет вид y=kx и проходит через начало координат.",
+          "kk": "Тура пропорционалдық y=kx түрінде болады және координаталар басынан өтеді.",
+          "en": "Direct proportionality has form y=kx and passes through the origin."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "y=kx ⇒ y(0)=0",
+            "kk": "y=kx ⇒ y(0)=0",
+            "en": "y=kx ⇒ y(0)=0"
+          },
+          {
+            "ru": "y=5x+8 ⇒ y(0)=8",
+            "kk": "y=5x+8 ⇒ y(0)=8",
+            "en": "y=5x+8 ⇒ y(0)=8"
+          },
+          {
+            "ru": "8≠0",
+            "kk": "8≠0",
+            "en": "8≠0"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 8≠0",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 8≠0",
+          "en": "Check the calculation and units: 8≠0"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "y=3x+7. Найди y при x=0.",
+            "kk": "y=3x+7. x=0 кезінде y тап.",
+            "en": "y=3x+7. Find y at x=0."
+          },
+          "answer": "7",
+          "solution": {
+            "ru": "3×0+7=7",
+            "kk": "3×0+7=7",
+            "en": "3×0+7=7"
+          }
+        },
+        "option_rationales": {
+          "y=5x": {
+            "ru": "y(0)=0",
+            "kk": "y(0)=0",
+            "en": "y(0)=0"
+          },
+          "y=0.2x": {
+            "ru": "y(0)=0",
+            "kk": "y(0)=0",
+            "en": "y(0)=0"
+          },
+          "y=5x+8": {
+            "ru": "y(0)=8",
+            "kk": "y(0)=8",
+            "en": "y(0)=8"
+          },
+          "y=x/3": {
+            "ru": "y(0)=0",
+            "kk": "y(0)=0",
+            "en": "y(0)=0"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-1-10",
@@ -3198,7 +5063,66 @@
         "ru": "Масштаб карты 1 см : 8 км. На карте 6,5 см. Найдите действительное расстояние в км.",
         "kk": "Карта масштабы 1 см : 8 км. Картада 6,5 см. Нақты қашықтықты км-мен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "В пропорции обе части отношения умножаются на одинаковый коэффициент.",
+          "kk": "Пропорцияда қатынастың екі мүшесі бірдей коэффициентке көбейтіледі.",
+          "en": "Both terms of a proportional ratio scale by the same factor."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "1 cm ↔ 8 km",
+            "kk": "1 cm ↔ 8 km",
+            "en": "1 cm ↔ 8 km"
+          },
+          {
+            "ru": "6.5×8",
+            "kk": "6.5×8",
+            "en": "6.5×8"
+          },
+          {
+            "ru": "52 km",
+            "kk": "52 km",
+            "en": "52 km"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 52 km",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 52 km",
+          "en": "Check the calculation and units: 52 km"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Масштаб 1 см : 12 км. На карте 3.5 см. Найди км.",
+            "kk": "Масштаб 1 см : 12 км. Картада 3.5 см. км тап.",
+            "en": "Scale 1 cm:12 km. Map distance 3.5 cm. Find km."
+          },
+          "answer": "42",
+          "solution": {
+            "ru": "3.5×12=42",
+            "kk": "3.5×12=42",
+            "en": "3.5×12=42"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-01",
@@ -3221,7 +5145,66 @@
         "ru": "Автомобиль едет 60 км/ч в течение 2,5 часа. Найдите расстояние в км.",
         "kk": "Автокөлік 2,5 сағат бойы 60 км/сағ жылдамдықпен жүреді. Қашықтықты км-мен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Скорость или удельная величина связывает величины разных единиц.",
+          "kk": "Жылдамдық немесе меншікті шама әртүрлі бірліктегі шамаларды байланыстырады.",
+          "en": "A rate relates quantities measured in different units."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "d=vt",
+            "kk": "d=vt",
+            "en": "d=vt"
+          },
+          {
+            "ru": "60×2.5",
+            "kk": "60×2.5",
+            "en": "60×2.5"
+          },
+          {
+            "ru": "150 km",
+            "kk": "150 km",
+            "en": "150 km"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 150 km",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 150 km",
+          "en": "Check the calculation and units: 150 km"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Скорость 72 км/ч, время 1.5 ч. Найди расстояние.",
+            "kk": "Жылдамдық 72 км/сағ, уақыт 1.5 сағ. Қашықтықты тап.",
+            "en": "Speed 72 km/h, time 1.5 h. Find distance."
+          },
+          "answer": "108",
+          "solution": {
+            "ru": "72×1.5=108",
+            "kk": "72×1.5=108",
+            "en": "72×1.5=108"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-02",
@@ -3244,7 +5227,66 @@
         "ru": "Переведите 72 км/ч в м/с.",
         "kk": "72 км/сағ шамасын м/с-қа айналдырыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При переводе единиц умножаем на отношение равных величин так, чтобы ненужные единицы сократились.",
+          "kk": "Бірліктерді ауыстырғанда қажетсіз бірліктер қысқаратындай тең шамалардың қатынасына көбейтеміз.",
+          "en": "Convert units by multiplying by ratios of equal quantities so unwanted units cancel."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "72 km/h×1000 m/km×1 h/3600 s",
+            "kk": "72 km/h×1000 m/km×1 h/3600 s",
+            "en": "72 km/h×1000 m/km×1 h/3600 s"
+          },
+          {
+            "ru": "72000/3600",
+            "kk": "72000/3600",
+            "en": "72000/3600"
+          },
+          {
+            "ru": "20 m/s",
+            "kk": "20 m/s",
+            "en": "20 m/s"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 20 m/s",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 20 m/s",
+          "en": "Check the calculation and units: 20 m/s"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Переведи 90 км/ч в м/с.",
+            "kk": "90 км/сағ-ты м/с-қа айналдыр.",
+            "en": "Convert 90 km/h to m/s."
+          },
+          "answer": "25",
+          "solution": {
+            "ru": "90/3.6=25",
+            "kk": "90/3.6=25",
+            "en": "90/3.6=25"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-03",
@@ -3267,7 +5309,66 @@
         "ru": "Коэффициент подобия равен 3. Во сколько раз изменится площадь?",
         "kk": "Ұқсастық коэффициенті 3. Аудан неше есе өзгереді?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Площадь подобных фигур изменяется в квадрат линейного масштаба.",
+          "kk": "Ұқсас фигуралардың ауданы сызықтық масштабтың квадратына сай өзгереді.",
+          "en": "Area scales by the square of the linear factor."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "k=3",
+            "kk": "k=3",
+            "en": "k=3"
+          },
+          {
+            "ru": "A₂/A₁=k²",
+            "kk": "A₂/A₁=k²",
+            "en": "A₂/A₁=k²"
+          },
+          {
+            "ru": "3²=9",
+            "kk": "3²=9",
+            "en": "3²=9"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 3²=9",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 3²=9",
+          "en": "Check the calculation and units: 3²=9"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Линейный масштаб 4. Найди масштаб площади.",
+            "kk": "Сызықтық масштаб 4. Аудан масштабын тап.",
+            "en": "Linear scale 4. Find area factor."
+          },
+          "answer": "16",
+          "solution": {
+            "ru": "4²=16",
+            "kk": "4²=16",
+            "en": "4²=16"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-04",
@@ -3290,7 +5391,66 @@
         "ru": "Для 5 порций нужно 300 г. При той же пропорции сколько граммов для 8 порций?",
         "kk": "5 үлеске 300 г қажет. Сол қатынаста 8 үлеске неше грамм қажет?"
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Единичная норма показывает количество на одну единицу другой величины.",
+          "kk": "Бірлік мөлшер басқа шаманың бір бірлігіне келетін мөлшерді көрсетеді.",
+          "en": "A unit rate gives the amount per one unit of another quantity."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "300/5=60 g",
+            "kk": "300/5=60 g",
+            "en": "300/5=60 g"
+          },
+          {
+            "ru": "60×8",
+            "kk": "60×8",
+            "en": "60×8"
+          },
+          {
+            "ru": "480 g",
+            "kk": "480 g",
+            "en": "480 g"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 480 g",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 480 g",
+          "en": "Check the calculation and units: 480 g"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "420 г на 7 порций. Сколько граммов на 9?",
+            "kk": "7 үлеске 420 г. 9 үлеске қанша грамм?",
+            "en": "420 g for 7 servings. Grams for 9?"
+          },
+          "answer": "540",
+          "solution": {
+            "ru": "420/7×9=540",
+            "kk": "420/7×9=540",
+            "en": "420/7×9=540"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-05",
@@ -3342,7 +5502,88 @@
           "kk": "Анықтау мүмкін емес"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Единичная норма показывает количество на одну единицу другой величины.",
+          "kk": "Бірлік мөлшер басқа шаманың бір бірлігіне келетін мөлшерді көрсетеді.",
+          "en": "A unit rate gives the amount per one unit of another quantity."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "A:12/3=4",
+            "kk": "A:12/3=4",
+            "en": "A:12/3=4"
+          },
+          {
+            "ru": "B:18/5=3.6",
+            "kk": "B:18/5=3.6",
+            "en": "B:18/5=3.6"
+          },
+          {
+            "ru": "3.6<4",
+            "kk": "3.6<4",
+            "en": "3.6<4"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 3.6<4",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 3.6<4",
+          "en": "Check the calculation and units: 3.6<4"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "A: 18 за 3, B: 25 за 5. Найди меньшую цену за единицу.",
+            "kk": "A: 3 дана 18, B: 5 дана 25. Ең аз бірлік бағаны тап.",
+            "en": "A: 18 for 3, B: 25 for 5. Find the lower unit price."
+          },
+          "answer": "5",
+          "solution": {
+            "ru": "min(18/3,25/5)=5",
+            "kk": "min(18/3,25/5)=5",
+            "en": "min(18/3,25/5)=5"
+          }
+        },
+        "option_rationales": {
+          "A": {
+            "ru": "12/3=4",
+            "kk": "12/3=4",
+            "en": "12/3=4"
+          },
+          "B": {
+            "ru": "18/5=3.6<4",
+            "kk": "18/5=3.6<4",
+            "en": "18/5=3.6<4"
+          },
+          "equal": {
+            "ru": "4≠3.6",
+            "kk": "4≠3.6",
+            "en": "4≠3.6"
+          },
+          "cannot tell": {
+            "ru": "Данных достаточно для сравнения.",
+            "kk": "Салыстыруға дерек жеткілікті.",
+            "en": "There is enough information."
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-06",
@@ -3394,7 +5635,88 @@
           "kk": "1/3"
         }
       ],
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При обращении отношения числитель и знаменатель меняются местами вместе с единицами.",
+          "kk": "Қатынасты кері айналдырғанда алым мен бөлім бірліктерімен бірге орын ауыстырады.",
+          "en": "Taking the reciprocal swaps numerator and denominator along with their units."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "30 mi/gal",
+            "kk": "30 mi/gal",
+            "en": "30 mi/gal"
+          },
+          {
+            "ru": "1 gal/30 mi",
+            "kk": "1 gal/30 mi",
+            "en": "1 gal/30 mi"
+          },
+          {
+            "ru": "1/30 gal/mi",
+            "kk": "1/30 gal/mi",
+            "en": "1/30 gal/mi"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 1/30 gal/mi",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 1/30 gal/mi",
+          "en": "Check the calculation and units: 1/30 gal/mi"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Расход 40 миль/галлон. Найди галлон/милю.",
+            "kk": "40 миль/галлон. Галлон/миль мәнін тап.",
+            "en": "Efficiency 40 miles/gallon. Find gallons/mile."
+          },
+          "answer": "1/40",
+          "solution": {
+            "ru": "1÷40=1/40",
+            "kk": "1÷40=1/40",
+            "en": "1÷40=1/40"
+          }
+        },
+        "option_rationales": {
+          "3": {
+            "ru": "3≠1/30",
+            "kk": "3≠1/30",
+            "en": "3≠1/30"
+          },
+          "30": {
+            "ru": "30 mi/gal",
+            "kk": "30 mi/gal",
+            "en": "30 mi/gal"
+          },
+          "1/30": {
+            "ru": "1/30 gal/mi",
+            "kk": "1/30 gal/mi",
+            "en": "1/30 gal/mi"
+          },
+          "1/3": {
+            "ru": "1/3≠1/30",
+            "kk": "1/3≠1/30",
+            "en": "1/3≠1/30"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-07",
@@ -3417,7 +5739,66 @@
         "ru": "y=7,5x. Найдите y при x=12.",
         "kk": "y=7,5x. x=12 кезінде y табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Прямая пропорциональность имеет вид y=kx и проходит через начало координат.",
+          "kk": "Тура пропорционалдық y=kx түрінде болады және координаталар басынан өтеді.",
+          "en": "Direct proportionality has form y=kx and passes through the origin."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "y=7.5x",
+            "kk": "y=7.5x",
+            "en": "y=7.5x"
+          },
+          {
+            "ru": "y=7.5×12",
+            "kk": "y=7.5×12",
+            "en": "y=7.5×12"
+          },
+          {
+            "ru": "y=90",
+            "kk": "y=90",
+            "en": "y=90"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: y=90",
+          "kk": "Есептеу мен өлшем бірлігін тексер: y=90",
+          "en": "Check the calculation and units: y=90"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "y=6.5x. Найди y при x=8.",
+            "kk": "y=6.5x. x=8 кезінде y тап.",
+            "en": "y=6.5x. Find y at x=8."
+          },
+          "answer": "52",
+          "solution": {
+            "ru": "6.5×8=52",
+            "kk": "6.5×8=52",
+            "en": "6.5×8=52"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-08",
@@ -3440,7 +5821,66 @@
         "ru": "Переведите 2,5 суток в часы.",
         "kk": "2,5 тәулікті сағатқа айналдырыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "При переводе единиц умножаем на отношение равных величин так, чтобы ненужные единицы сократились.",
+          "kk": "Бірліктерді ауыстырғанда қажетсіз бірліктер қысқаратындай тең шамалардың қатынасына көбейтеміз.",
+          "en": "Convert units by multiplying by ratios of equal quantities so unwanted units cancel."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "1 day=24 h",
+            "kk": "1 day=24 h",
+            "en": "1 day=24 h"
+          },
+          {
+            "ru": "2.5×24",
+            "kk": "2.5×24",
+            "en": "2.5×24"
+          },
+          {
+            "ru": "60 h",
+            "kk": "60 h",
+            "en": "60 h"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 60 h",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 60 h",
+          "en": "Check the calculation and units: 60 h"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Переведи 3.5 суток в часы.",
+            "kk": "3.5 тәулікті сағатқа айналдыр.",
+            "en": "Convert 3.5 days to hours."
+          },
+          "answer": "84",
+          "solution": {
+            "ru": "3.5×24=84",
+            "kk": "3.5×24=84",
+            "en": "3.5×24=84"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-09",
@@ -3463,7 +5903,66 @@
         "ru": "Плотность равна массе, делённой на объём. Масса 540 г, объём 60 см³. Найдите плотность в г/см³.",
         "kk": "Тығыздық масса мен көлемнің қатынасына тең. Масса 540 г, көлем 60 см³. Тығыздықты г/см³-пен табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Скорость или удельная величина связывает величины разных единиц.",
+          "kk": "Жылдамдық немесе меншікті шама әртүрлі бірліктегі шамаларды байланыстырады.",
+          "en": "A rate relates quantities measured in different units."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "ρ=m/V",
+            "kk": "ρ=m/V",
+            "en": "ρ=m/V"
+          },
+          {
+            "ru": "ρ=540/60",
+            "kk": "ρ=540/60",
+            "en": "ρ=540/60"
+          },
+          {
+            "ru": "ρ=9 g/cm³",
+            "kk": "ρ=9 g/cm³",
+            "en": "ρ=9 g/cm³"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: ρ=9 g/cm³",
+          "kk": "Есептеу мен өлшем бірлігін тексер: ρ=9 g/cm³",
+          "en": "Check the calculation and units: ρ=9 g/cm³"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Масса 420 г, объём 70 см³. Найди плотность.",
+            "kk": "Масса 420 г, көлем 70 см³. Тығыздықты тап.",
+            "en": "Mass 420 g, volume 70 cm³. Find density."
+          },
+          "answer": "6",
+          "solution": {
+            "ru": "420/70=6",
+            "kk": "420/70=6",
+            "en": "420/70=6"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-ratios_rates_units-2-10",
@@ -3486,7 +5985,66 @@
         "ru": "Автомобиль проезжает 180 миль на 6 галлонах. При том же расходе и цене $3,80 за галлон найдите стоимость топлива на 300 миль.",
         "kk": "Автокөлік 6 галлонмен 180 миль жүреді. Сол тиімділікте және галлоны $3,80 болса, 300 мильге жанармай құнын табыңыз."
       },
-      "localization_status": "author_reviewed_candidate"
+      "localization_status": "author_reviewed_candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Единичная норма показывает количество на одну единицу другой величины.",
+          "kk": "Бірлік мөлшер басқа шаманың бір бірлігіне келетін мөлшерді көрсетеді.",
+          "en": "A unit rate gives the amount per one unit of another quantity."
+        },
+        "hint": {
+          "ru": "Определи исходную величину и единицы, затем выбери соотношение.",
+          "kk": "Бастапқы шаманы және бірліктерді анықта, кейін қатынасты таңда.",
+          "en": "Identify the base quantity and units, then choose the relation."
+        },
+        "steps": [
+          {
+            "ru": "180/6=30 mi/gal",
+            "kk": "180/6=30 mi/gal",
+            "en": "180/6=30 mi/gal"
+          },
+          {
+            "ru": "300/30=10 gal",
+            "kk": "300/30=10 gal",
+            "en": "300/30=10 gal"
+          },
+          {
+            "ru": "10×3.80=38",
+            "kk": "10×3.80=38",
+            "en": "10×3.80=38"
+          }
+        ],
+        "check": {
+          "ru": "Проверь вычисление и размерность: 10×3.80=38",
+          "kk": "Есептеу мен өлшем бірлігін тексер: 10×3.80=38",
+          "en": "Check the calculation and units: 10×3.80=38"
+        },
+        "trap": {
+          "ru": "Не меняй местами исходную величину и результат; следи за единицами.",
+          "kk": "Бастапқы шама мен нәтижені алмастырма; бірліктерді тексер.",
+          "en": "Do not interchange the base and result; track units."
+        },
+        "alternative": {
+          "ru": "Запиши пропорцию или таблицу исходных и новых значений.",
+          "kk": "Пропорцияны немесе бастапқы және жаңа мәндер кестесін жаз.",
+          "en": "Write a proportion or a table of original and new values."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "240 миль на 8 галлонах. Цена 4 доллара/галлон. Стоимость 360 миль?",
+            "kk": "240 мильге 8 галлон. Баға 4 доллар/галлон. 360 миль құны?",
+            "en": "240 miles on 8 gallons. $4/gallon. Cost for 360 miles?"
+          },
+          "answer": "48",
+          "solution": {
+            "ru": "360/(240/8)×4=48",
+            "kk": "360/(240/8)×4=48",
+            "en": "360/(240/8)×4=48"
+          }
+        }
+      }
     },
     {
       "id": "PV2-DR-PSD-sampling_margin_of_error-1-01",
