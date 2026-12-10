@@ -44,6 +44,66 @@ class SimulatorTests(unittest.TestCase):
         self.page.locator("#bank").select_option(bank)
         expect(self.page.locator("#meta")).to_contain_text(prefix)
 
+    def test_coach_hint_retry_and_no_xp_side_effect(self):
+        self.select_hero("Iron Man")
+        expect(self.page.locator("#coachDetails")).to_be_hidden()
+        self.page.locator("#coachHint").click()
+        expect(self.page.locator("#coachDetails")).to_contain_text("шоколадку")
+        expect(self.page.locator("#coachHint")).to_have_attribute("aria-expanded", "true")
+        expect(self.page.locator("#xpValue")).to_have_text("0 XP")
+        expect(self.page.locator("#missionCount")).to_have_text("0/5")
+        expect(self.page.locator("#feedback")).to_be_hidden()
+        self.page.locator("#coachHint").click()
+        expect(self.page.locator("#coachDetails")).to_be_hidden()
+        self.answer_math("0")
+        expect(self.page.locator("#coachMessage")).to_contain_text("не совпал")
+        self.page.locator("#coachReview").click()
+        expect(self.page.locator("#result")).to_be_focused()
+        self.page.locator("#coachRecommend").click()
+        expect(self.page.locator("#feedback")).to_be_hidden()
+        expect(self.page.locator("#coachMessage")).to_contain_text("ещё раз")
+        self.answer_math("7/8")
+        expect(self.page.locator("#xpValue")).to_have_text("5 XP")
+        expect(self.page.locator("#firstStats")).to_contain_text("0/1")
+        self.page.locator("#coachRecommend").click()
+        expect(self.page.locator("#meta")).to_contain_text("R13-FM-002")
+        expect(self.page.locator("#coachDetails")).to_be_hidden()
+
+    def test_coach_fallback_localization_and_profile_isolation(self):
+        self.select_hero("Iron Man")
+        self.change_bank("da", "PV2-DR-ALG-linear_equations-1-01")
+        self.page.locator("#lang").select_option("kk")
+        self.page.locator("#coachHint").click()
+        expect(self.page.locator("#coachDetails")).to_contain_text("авторлық EXTRA")
+        self.page.locator("#lang").select_option("en")
+        expect(self.page.locator("#coachDetails")).to_be_hidden()
+        self.page.locator("#coachHint").click()
+        expect(self.page.locator("#coachDetails")).to_contain_text("no authored EXTRA hint")
+        expect(self.page.locator("#feedback")).to_be_hidden()
+        self.page.locator("#logout").click()
+        self.select_hero("Black Widow")
+        expect(self.page.locator("#coachDetails")).to_be_hidden()
+        expect(self.page.locator("#coachTitle")).to_contain_text("Учебный помощник")
+        expect(self.page.locator("#coachRecommend")).to_be_hidden()
+
+    def test_coach_recommendation_prioritizes_unresolved_same_skill(self):
+        self.select_hero("Iron Man")
+        result = self.page.evaluate("""() => {
+            const questions = [{id:'A',skill:'fractions'},{id:'B',skill:'fractions'},
+              {id:'C',skill:'fractions'},{id:'D',skill:'algebra'}];
+            const st={answers:{A:{correct:true},B:{correct:false},D:{correct:false}}};
+            const first=coachTarget(questions,st,'A');
+            st.answers.B.self=true;
+            const second=coachTarget(questions,st,'A');
+            st.answers.C={correct:true};
+            const third=coachTarget(questions,st,'A');
+            st.answers.D.correct=true;
+            return [first,second,third,coachTarget(questions,st,'A')];
+        }""")
+        self.assertEqual(result, [{"index":1,"kind":"weak","retry":True},
+                                  {"index":2,"kind":"related","retry":False},
+                                  {"index":3,"kind":"weak","retry":True}, None])
+
     def test_school_ui_mission_xp_recovery_and_isolation(self):
         self.select_hero("Iron Man")
         expect(self.page.locator("#missionCount")).to_have_text("0/5")
