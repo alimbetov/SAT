@@ -1,7 +1,7 @@
 {
   "schema_version": "cs-foundation/1",
   "status": "candidate",
-  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending.",
+  "notes": "Original school informatics enrichment, not an official SAT subject or official Kazakhstan curriculum alignment. Grade labels are suggested; independent review and EXTRA pedagogy pending. Python code examples use Python 3. R4.1 adds 12 original structured EXTRA lessons (six per suggested grade); independent review pending. R4.2: six additional original trilingual EXTRA lessons, grades 6/9 balanced, independent review pending. R4.3A: six original EXTRA lessons; independent review pending.",
   "questions": [
     {
       "id": "CS-001",
@@ -2303,6 +2303,474 @@
             "ru": "[2,7,9,1]→[2,7,9,1]→[2,7,1,9].",
             "kk": "[2,7,9,1]→[2,7,9,1]→[2,7,1,9].",
             "en": "[2,7,9,1]→[2,7,9,1]→[2,7,1,9]."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-043",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "color_depth",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Пиксель кодируется 4 битами. Сколько различных цветов можно закодировать?",
+        "kk": "Пиксель 4 битпен кодталады. Неше түрлі түсті кодтауға болады?",
+        "en": "A pixel uses 4 bits. How many distinct colors can be encoded?"
+      },
+      "answer": "16",
+      "explanation": {
+        "ru": "Каждый бит имеет два состояния. Для n независимых бит существует 2ⁿ комбинаций.",
+        "kk": "Әр биттің екі күйі бар. n тәуелсіз бит үшін 2ⁿ комбинация болады.",
+        "en": "Each bit has two states. There are 2ⁿ combinations of n independent bits."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Каждый бит имеет два состояния. Для n независимых бит существует 2ⁿ комбинаций.",
+          "kk": "Әр биттің екі күйі бар. n тәуелсіз бит үшін 2ⁿ комбинация болады.",
+          "en": "Each bit has two states. There are 2ⁿ combinations of n independent bits."
+        },
+        "hint": {
+          "ru": "Начни с двух вариантов для одного бита. Каждый новый бит удваивает число вариантов.",
+          "kk": "Бір биттің екі нұсқасынан баста. Әр жаңа бит нұсқалар санын екі еселейді.",
+          "en": "Start with two choices for one bit. Each additional bit doubles the number of choices."
+        },
+        "steps": [
+          {
+            "ru": "1 бит: 0 или 1 — два варианта.",
+            "kk": "1 бит: 0 немесе 1 — екі нұсқа.",
+            "en": "1 bit: 0 or 1, two choices."
+          },
+          {
+            "ru": "2 бита дают 4 комбинации, 3 бита — 8.",
+            "kk": "2 бит 4, 3 бит 8 комбинация береді.",
+            "en": "2 bits give 4 combinations; 3 bits give 8."
+          },
+          {
+            "ru": "4 бита дают 2⁴=16 комбинаций.",
+            "kk": "4 бит 2⁴=16 комбинация береді.",
+            "en": "4 bits give 2⁴=16 combinations."
+          }
+        ],
+        "check": {
+          "ru": "Коды от 0000 до 1111 соответствуют числам 0–15, всего 16.",
+          "kk": "0000-ден 1111-ге дейінгі кодтар 0–15 сандарына сәйкес, барлығы 16.",
+          "en": "Codes 0000 through 1111 correspond to 0–15, sixteen in total."
+        },
+        "trap": {
+          "ru": "15 — максимальный код, а не число кодов: ноль тоже учитывается.",
+          "kk": "15 — ең үлкен код, кодтар саны емес: нөл де саналады.",
+          "en": "15 is the largest code, not the count; zero is included."
+        },
+        "alternative": {
+          "ru": "Используй правило произведения: 2·2·2·2=16.",
+          "kk": "Көбейтінді ережесін қолдан: 2·2·2·2=16.",
+          "en": "Use the product rule: 2·2·2·2=16."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько цветов можно закодировать 5 битами?",
+            "kk": "5 битпен неше түсті кодтауға болады?",
+            "en": "How many colors can 5 bits encode?"
+          },
+          "answer": "32",
+          "solution": {
+            "ru": "2⁵=32.",
+            "kk": "2⁵=32.",
+            "en": "2⁵=32."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-044",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "spreadsheet_sum",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "В A1:A4 записаны 3, 7, 2, 8. Что вернёт =SUM(A2:A4)?",
+        "kk": "A1:A4 ұяшықтарында 3, 7, 2, 8 жазылған. =SUM(A2:A4) не қайтарады?",
+        "en": "A1:A4 contain 3, 7, 2, 8. What does =SUM(A2:A4) return?"
+      },
+      "answer": "17",
+      "explanation": {
+        "ru": "SUM складывает числовые значения указанного диапазона. Обе границы диапазона включены.",
+        "kk": "SUM көрсетілген ауқымдағы сандық мәндерді қосады. Ауқымның екі шекарасы да кіреді.",
+        "en": "SUM adds numeric values in the specified range, including both endpoints."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "SUM складывает числовые значения указанного диапазона. Обе границы диапазона включены.",
+          "kk": "SUM көрсетілген ауқымдағы сандық мәндерді қосады. Ауқымның екі шекарасы да кіреді.",
+          "en": "SUM adds numeric values in the specified range, including both endpoints."
+        },
+        "hint": {
+          "ru": "Отметь только строки с номерами 2, 3 и 4.",
+          "kk": "Тек 2, 3 және 4 жолдарын белгіле.",
+          "en": "Mark only rows 2, 3 and 4."
+        },
+        "steps": [
+          {
+            "ru": "A2=7, A3=2, A4=8.",
+            "kk": "A2=7, A3=2, A4=8.",
+            "en": "A2=7, A3=2, A4=8."
+          },
+          {
+            "ru": "7+2=9.",
+            "kk": "7+2=9.",
+            "en": "7+2=9."
+          },
+          {
+            "ru": "9+8=17.",
+            "kk": "9+8=17.",
+            "en": "9+8=17."
+          }
+        ],
+        "check": {
+          "ru": "Сумма всех четырёх чисел 20; без A1 получается 20−3=17.",
+          "kk": "Төрт санның қосындысы 20; A1-ді алып тастасақ, 20−3=17.",
+          "en": "All four values sum to 20; excluding A1 gives 20−3=17."
+        },
+        "trap": {
+          "ru": "Не включай A1 и не дели сумму на количество: это SUM, не AVERAGE.",
+          "kk": "A1-ді қоспа және қосындыны санға бөлме: бұл AVERAGE емес, SUM.",
+          "en": "Do not include A1 or divide by the count: this is SUM, not AVERAGE."
+        },
+        "alternative": {
+          "ru": "Эквивалентная формула: =A2+A3+A4.",
+          "kk": "Теңмәнді формула: =A2+A3+A4.",
+          "en": "Equivalent formula: =A2+A3+A4."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Для тех же значений найди SUM(A1:A3).",
+            "kk": "Сол мәндер үшін SUM(A1:A3) тап.",
+            "en": "For the same values, find SUM(A1:A3)."
+          },
+          "answer": "12",
+          "solution": {
+            "ru": "3+7+2=12.",
+            "kk": "3+7+2=12.",
+            "en": "3+7+2=12."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-045",
+      "subject": "Computer Science",
+      "grade": 6,
+      "skill": "boolean_not",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Сколько из четырёх пар A,B делают выражение not (A and B) истинным?",
+        "kk": "A,B төрт жұбының нешесі not (A and B) өрнегін ақиқат етеді?",
+        "en": "For how many of the four Boolean input pairs A,B is not (A and B) true?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "NOT меняет True на False и обратно. AND истинно только при двух истинных входах.",
+        "kk": "NOT True мәнін False-қа және керісінше ауыстырады. AND екі кіріс те ақиқат болғанда ғана ақиқат.",
+        "en": "NOT reverses True and False. AND is true only when both inputs are true."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "NOT меняет True на False и обратно. AND истинно только при двух истинных входах.",
+          "kk": "NOT True мәнін False-қа және керісінше ауыстырады. AND екі кіріс те ақиқат болғанда ғана ақиқат.",
+          "en": "NOT reverses True and False. AND is true only when both inputs are true."
+        },
+        "hint": {
+          "ru": "Сначала посчитай истинные случаи AND, затем возьми дополнение.",
+          "kk": "Алдымен AND ақиқат болатын жағдайларды сана, кейін толықтауышын тап.",
+          "en": "Count true AND cases first, then take their complement."
+        },
+        "steps": [
+          {
+            "ru": "FF, FT, TF дают False для AND.",
+            "kk": "FF, FT, TF үшін AND нәтижесі False.",
+            "en": "FF, FT, TF yield False for AND."
+          },
+          {
+            "ru": "TT даёт True для AND.",
+            "kk": "TT үшін AND нәтижесі True.",
+            "en": "TT yields True for AND."
+          },
+          {
+            "ru": "NOT меняет все четыре результата: True, True, True, False. Итого 3.",
+            "kk": "NOT төрт нәтижені өзгертеді: True, True, True, False. Барлығы 3.",
+            "en": "NOT flips the four outputs to True, True, True, False. Total: 3."
+          }
+        ],
+        "check": {
+          "ru": "4−1=3, так как у AND ровно один истинный случай.",
+          "kk": "AND үшін бір ғана ақиқат жағдай бар, сондықтан 4−1=3.",
+          "en": "4−1=3 because AND has exactly one true case."
+        },
+        "trap": {
+          "ru": "Не путай not(A and B) с (not A) and B. Скобки определяют область отрицания.",
+          "kk": "not(A and B) мен (not A) and B-ні шатастырма. Жақша терістеу ауқымын анықтайды.",
+          "en": "Do not confuse not(A and B) with (not A) and B. Parentheses define the scope of negation."
+        },
+        "alternative": {
+          "ru": "Закон де Моргана: not(A and B) = (not A) or (not B).",
+          "kk": "Де Морган заңы: not(A and B) = (not A) or (not B).",
+          "en": "De Morgan's law: not(A and B) = (not A) or (not B)."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Сколько пар делают not (A or B) истинным?",
+            "kk": "Неше жұп not (A or B) өрнегін ақиқат етеді?",
+            "en": "How many pairs make not (A or B) true?"
+          },
+          "answer": "1",
+          "solution": {
+            "ru": "Только FF.",
+            "kk": "Тек FF.",
+            "en": "Only FF."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-046",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "while_trace",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\nx = 1\nwhile x < 10:\n    x *= 2\nprint(x)",
+        "kk": "Python не шығарады?\nx = 1\nwhile x < 10:\n    x *= 2\nprint(x)",
+        "en": "What does Python print?\nx = 1\nwhile x < 10:\n    x *= 2\nprint(x)"
+      },
+      "answer": "16",
+      "explanation": {
+        "ru": "while проверяет условие до каждой итерации. После выполнения тела новое значение может превысить границу.",
+        "kk": "while әр итерация алдында шартты тексереді. Дене орындалғаннан кейін жаңа мән шекарадан асуы мүмкін.",
+        "en": "while checks its condition before each iteration. The updated value may exceed the boundary."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "while проверяет условие до каждой итерации. После выполнения тела новое значение может превысить границу.",
+          "kk": "while әр итерация алдында шартты тексереді. Дене орындалғаннан кейін жаңа мән шекарадан асуы мүмкін.",
+          "en": "while checks its condition before each iteration. The updated value may exceed the boundary."
+        },
+        "hint": {
+          "ru": "Записывай x до проверки и после умножения.",
+          "kk": "Тексеруге дейінгі және көбейтуден кейінгі x мәнін жаз.",
+          "en": "Record x before the condition and after multiplication."
+        },
+        "steps": [
+          {
+            "ru": "1<10: x=2; 2<10: x=4.",
+            "kk": "1<10: x=2; 2<10: x=4.",
+            "en": "1<10: x=2; 2<10: x=4."
+          },
+          {
+            "ru": "4<10: x=8; 8<10: x=16.",
+            "kk": "4<10: x=8; 8<10: x=16.",
+            "en": "4<10: x=8; 8<10: x=16."
+          },
+          {
+            "ru": "16<10 ложно. Цикл завершён, print выводит 16.",
+            "kk": "16<10 жалған. Цикл аяқталды, print 16 шығарады.",
+            "en": "16<10 is false. The loop ends and print outputs 16."
+          }
+        ],
+        "check": {
+          "ru": "Последнее выполненное умножение — 8×2. Следующая проверка останавливает цикл.",
+          "kk": "Соңғы орындалған көбейту — 8×2. Келесі тексеру циклді тоқтатады.",
+          "en": "The final executed multiplication is 8×2. The next check stops the loop."
+        },
+        "trap": {
+          "ru": "Ответ 8 — последнее значение, удовлетворяющее условию, но не значение после цикла.",
+          "kk": "8 — шартқа сай соңғы мән, бірақ циклден кейінгі мән емес.",
+          "en": "8 is the last value satisfying the condition, not the value after the loop."
+        },
+        "alternative": {
+          "ru": "Последовательность степеней двойки: ищем первую степень, не меньшую 10.",
+          "kk": "Екінің дәрежелер тізбегі: 10-нан кем емес алғашқы дәрежені іздейміз.",
+          "en": "Use powers of two: find the first power at least 10."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что выведет этот код, если условие заменить на x < 20?",
+            "kk": "Шарт x < 20 болып өзгерсе, код не шығарады?",
+            "en": "What is printed if the condition changes to x < 20?"
+          },
+          "answer": "32",
+          "solution": {
+            "ru": "1→2→4→8→16→32; 32<20 ложно.",
+            "kk": "1→2→4→8→16→32; 32<20 жалған.",
+            "en": "1→2→4→8→16→32; 32<20 is false."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-047",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "sql_grouping",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Таблица orders содержит city: A, A, B, A, B. Сколько строк вернёт SELECT city, COUNT(*) FROM orders GROUP BY city?",
+        "kk": "orders кестесінде city: A, A, B, A, B. SELECT city, COUNT(*) FROM orders GROUP BY city неше жол қайтарады?",
+        "en": "Table orders contains city values A, A, B, A, B. How many rows does SELECT city, COUNT(*) FROM orders GROUP BY city return?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "GROUP BY объединяет строки с одинаковым ключом группы. Агрегат COUNT(*) считает строки внутри каждой группы.",
+        "kk": "GROUP BY бірдей топ кілті бар жолдарды біріктіреді. COUNT(*) әр топтағы жолдарды санайды.",
+        "en": "GROUP BY combines rows sharing a group key. COUNT(*) counts rows within each group."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "GROUP BY объединяет строки с одинаковым ключом группы. Агрегат COUNT(*) считает строки внутри каждой группы.",
+          "kk": "GROUP BY бірдей топ кілті бар жолдарды біріктіреді. COUNT(*) әр топтағы жолдарды санайды.",
+          "en": "GROUP BY combines rows sharing a group key. COUNT(*) counts rows within each group."
+        },
+        "hint": {
+          "ru": "Найди все различные значения city.",
+          "kk": "City бағанының барлық бірегей мәндерін тап.",
+          "en": "Identify the distinct city values."
+        },
+        "steps": [
+          {
+            "ru": "Группа A содержит три строки.",
+            "kk": "A тобында үш жол бар.",
+            "en": "Group A contains three rows."
+          },
+          {
+            "ru": "Группа B содержит две строки.",
+            "kk": "B тобында екі жол бар.",
+            "en": "Group B contains two rows."
+          },
+          {
+            "ru": "Результат содержит (A,3) и (B,2), то есть 2 строки.",
+            "kk": "Нәтижеде (A,3) және (B,2), яғни 2 жол бар.",
+            "en": "The result has (A,3) and (B,2), two rows."
+          }
+        ],
+        "check": {
+          "ru": "Сумма групповых счётчиков 3+2=5, что соответствует входным строкам.",
+          "kk": "Топтар санының қосындысы 3+2=5, бастапқы жолдар санына сәйкес.",
+          "en": "Group counts sum to 3+2=5, matching the input row count."
+        },
+        "trap": {
+          "ru": "5 — число входных строк, а не строк результата. Без ORDER BY порядок групп не гарантирован.",
+          "kk": "5 — бастапқы жолдар саны, нәтиже жолдарының саны емес. ORDER BY болмаса, топтар ретіне кепілдік жоқ.",
+          "en": "5 is the input row count, not the output row count. Without ORDER BY, group order is not guaranteed."
+        },
+        "alternative": {
+          "ru": "Число групп можно вычислить через COUNT(DISTINCT city), поскольку в примере NULL отсутствует.",
+          "kk": "Мысалда NULL жоқ болғандықтан, топ санын COUNT(DISTINCT city) арқылы табуға болады.",
+          "en": "COUNT(DISTINCT city) also gives the group count here because no city is NULL."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Если добавить одну строку city=C, сколько групп получится?",
+            "kk": "city=C бір жолын қоссақ, неше топ шығады?",
+            "en": "If one city=C row is added, how many groups result?"
+          },
+          "answer": "3",
+          "solution": {
+            "ru": "A, B, C — три различных ключа.",
+            "kk": "A, B, C — үш түрлі кілт.",
+            "en": "A, B, C are three distinct keys."
+          }
+        }
+      }
+    },
+    {
+      "id": "CS-048",
+      "subject": "Computer Science",
+      "grade": 9,
+      "skill": "function_scope",
+      "type": "constructed_response",
+      "stem": {
+        "ru": "Что выведет Python?\nx = 10\ndef f():\n    x = 3\n    return x + 2\nprint(x + f())",
+        "kk": "Python не шығарады?\nx = 10\ndef f():\n    x = 3\n    return x + 2\nprint(x + f())",
+        "en": "What does Python print?\nx = 10\ndef f():\n    x = 3\n    return x + 2\nprint(x + f())"
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "Присваивание внутри функции обычно создаёт локальную переменную. Она не заменяет одноимённую глобальную переменную без специального объявления.",
+        "kk": "Функция ішіндегі меншіктеу әдетте жергілікті айнымалы жасайды. Арнайы жариялаусыз ол аттас жаһандық айнымалыны өзгертпейді.",
+        "en": "Assignment inside a function normally creates a local variable. It does not replace a same-named global without a special declaration."
+      },
+      "quality": "candidate",
+      "pedagogy": {
+        "version": "extra/1",
+        "status": "author_reviewed_candidate",
+        "concept": {
+          "ru": "Присваивание внутри функции обычно создаёт локальную переменную. Она не заменяет одноимённую глобальную переменную без специального объявления.",
+          "kk": "Функция ішіндегі меншіктеу әдетте жергілікті айнымалы жасайды. Арнайы жариялаусыз ол аттас жаһандық айнымалыны өзгертпейді.",
+          "en": "Assignment inside a function normally creates a local variable. It does not replace a same-named global without a special declaration."
+        },
+        "hint": {
+          "ru": "Раздели глобальный x и локальный x внутри f.",
+          "kk": "Жаһандық x пен f ішіндегі жергілікті x-ті ажырат.",
+          "en": "Separate global x from local x inside f."
+        },
+        "steps": [
+          {
+            "ru": "В глобальной области x=10.",
+            "kk": "Жаһандық ауқымда x=10.",
+            "en": "In global scope, x=10."
+          },
+          {
+            "ru": "Внутри f локальный x=3, возвращаем 3+2=5.",
+            "kk": "f ішінде жергілікті x=3, 3+2=5 қайтарылады.",
+            "en": "Inside f, local x=3 and the function returns 3+2=5."
+          },
+          {
+            "ru": "Внешний x остался 10. print(10+5) выводит 15.",
+            "kk": "Сыртқы x 10 болып қалды. print(10+5) 15 шығарады.",
+            "en": "Outer x stays 10. print(10+5) outputs 15."
+          }
+        ],
+        "check": {
+          "ru": "После вызова f глобальный x всё ещё 10.",
+          "kk": "f шақырылғаннан кейін жаһандық x әлі 10.",
+          "en": "After calling f, global x is still 10."
+        },
+        "trap": {
+          "ru": "Не заменяй внешний x на 3: область видимости функции отдельная.",
+          "kk": "Сыртқы x-ті 3-пен ауыстырма: функцияның ауқымы бөлек.",
+          "en": "Do not replace outer x with 3; function scope is separate."
+        },
+        "alternative": {
+          "ru": "Переименуй локальный x в y во всей функции: результат не изменится.",
+          "kk": "Функциядағы жергілікті x-ті y деп өзгерт: нәтиже өзгермейді.",
+          "en": "Rename local x to y throughout the function; the result stays the same."
+        },
+        "transfer": {
+          "prompt": {
+            "ru": "Что выведет код, если глобальный x=20, а функция не изменена?",
+            "kk": "Жаһандық x=20 болып, функция өзгермесе, код не шығарады?",
+            "en": "What is printed if global x=20 and the function is unchanged?"
+          },
+          "answer": "25",
+          "solution": {
+            "ru": "20+5=25.",
+            "kk": "20+5=25.",
+            "en": "20+5=25."
           }
         }
       }
