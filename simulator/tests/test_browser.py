@@ -151,7 +151,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1085")
+        expect(self.page.locator("#summary")).to_contain_text("/1091")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -201,6 +201,26 @@ class SimulatorTests(unittest.TestCase):
         expect(self.page.locator("#result")).to_have_text("Правильно")
         expect(self.page.locator("#extraLesson")).to_be_visible()
         expect(self.page.locator("#extraBody")).to_contain_text("Контрольное упражнение")
+
+    def test_cs_case_sensitive_output_and_localized_pilot(self):
+        self.select_hero("Iron Man")
+        self.change_bank("cs", "CS-001")
+        for _ in range(39):
+            self.page.locator("#next").click()
+        expect(self.page.locator("#meta")).to_contain_text("CS-040")
+        self.answer_math("lma")
+        expect(self.page.locator("#result")).not_to_have_text("Правильно")
+        self.page.locator("#retry").click()
+        self.answer_math("LMA")
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        self.change_bank("pi", "D1-ALG-01-Q1")
+        self.page.locator("#lang").select_option("kk")
+        expect(self.page.locator("#stem")).to_contain_text("теңдеуін")
+        self.page.locator("#options button").nth(1).click()
+        self.page.locator("#check").click()
+        expect(self.page.locator("#result")).to_have_text("Правильно")
+        expect(self.page.locator("#extraLesson")).to_be_visible()
+        expect(self.page.locator("#extraBody")).to_contain_text("Қадамдық шешім")
 
     def test_mobile_layout(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
