@@ -749,6 +749,78 @@ def verify_numeric_drills(qs, references, label):
     print(f"{label}: {len(references)} constructed responses PASS (author reference checks)")
 
 
+REFERENCE_MM = [
+    ("PV2-MIX-ALG-02", {"en":"Solve:\n\n5x-9=2x+12","ru":"Решите 5x−9=2x+12.","kk":"5x−9=2x+12 теңдеуін шешіңіз."}, F(12+9,5-2)),
+    ("PV2-MIX-ALG-05", {"en":"A line passes through (2,3) and (6,11). What is its slope?","ru":"Прямая проходит через (2,3) и (6,11). Найдите угловой коэффициент.","kk":"Түзу (2,3) және (6,11) арқылы өтеді. Бұрыштық коэффициентін табыңыз."}, F(11-3,6-2)),
+    ("PV2-MIX-ALG-08", {"en":"For the line\n\n2x+3y=12\nwhat is the x-intercept?","ru":"Найдите абсциссу пересечения 2x+3y=12 с осью x.","kk":"2x+3y=12 түзуінің x осімен қиылысу абсциссасын табыңыз."}, F(12,2)),
+    ("PV2-MIX-ALG-11", {"en":"Solve for x:\n\n\\begin{cases}\nx+y=9\\\\\nx-y=1\n\\end{cases}","ru":"Найдите x в системе: x+y=9; x−y=1.","kk":"x+y=9; x−y=1 жүйесіндегі x-ті табыңыз."}, F(9+1,2)),
+    ("PV2-MIX-ALG-12", {"en":"For the system\n\n\\begin{cases}\n2x+3y=13\\\\\nx+y=5\n\\end{cases}\nwhat is the value of y?","ru":"Найдите y в системе: 2x+3y=13; x+y=5.","kk":"2x+3y=13; x+y=5 жүйесіндегі y-ті табыңыз."}, 13-2*5),
+    ("PV2-MIX-ALG-15", {"en":"A student has $119. A calculator costs $35, and each notebook costs $12. What is the greatest number of notebooks the student can buy if the total cost cannot exceed $119?","ru":"У ученика $119. Калькулятор стоит $35, тетрадь $12. Сколько тетрадей максимум можно купить?","kk":"Оқушыда $119 бар. Калькулятор $35, дәптер $12 тұрады. Ең көп неше дәптер алуға болады?"}, (119-35)//12),
+    ("PV2-MIX-ALG-17", {"en":"If\n\nf(x)=4x-7,\nwhat is f(6)?","ru":"Если f(x)=4x−7, найдите f(6).","kk":"f(x)=4x−7 болса, f(6) табыңыз."}, 4*6-7),
+    ("PV2-MIX-ALG-19", {"en":"For what value of k does\n\n(k-1)x+4=3x+4\nhave infinitely many solutions?","ru":"При каком k у (k−1)x+4=3x+4 бесконечно много решений?","kk":"Қандай k кезінде (k−1)x+4=3x+4 теңдеуінің шешімдері шексіз көп?"}, 3+1),
+    ("PV2-MIX-ALG-20", {"en":"A subscription charges a one-time fee of $18 plus $5 per month. The total cost was $63. How many months was the subscription active?","ru":"Подписка стоит $18 единовременно и $5 в месяц. Всего заплатили $63. Сколько месяцев действовала подписка?","kk":"Жазылымға бір рет $18 және айына $5 төленеді. Барлығы $63. Жазылым неше ай қолданылды?"}, F(63-18,5)),
+    ("PV2-MIX-ADV-01", {"en":"What is the larger solution of\nx^2-5x+6=0?","ru":"Найдите больший корень x²−5x+6=0.","kk":"x²−5x+6=0 теңдеуінің үлкен түбірін табыңыз."}, F(5+isqrt(25-24),2)),
+    ("PV2-MIX-ADV-03", {"en":"For what value of k does\nx^2+4x+k=0\nhave exactly one real solution?","ru":"При каком k у x²+4x+k=0 ровно один действительный корень?","kk":"Қандай k кезінде x²+4x+k=0 теңдеуінің дәл бір нақты түбірі бар?"}, F(4**2,4)),
+    ("PV2-MIX-ADV-06", {"en":"If (x-2) is a factor of\nP(x)=x^2+kx-6,\nwhat is k?","ru":"Если (x−2) — множитель P(x)=x²+kx−6, найдите k.","kk":"(x−2) P(x)=x²+kx−6 көпмүшесінің көбейткіші болса, k табыңыз."}, F(6-4,2)),
+    ("PV2-MIX-ADV-07", {"en":"What is the remainder when\nP(x)=x^3-4x+5\nis divided by (x-2)?","ru":"Найдите остаток от деления P(x)=x³−4x+5 на (x−2).","kk":"P(x)=x³−4x+5 көпмүшесін (x−2)-ге бөлгендегі қалдықты табыңыз."}, 2**3-4*2+5),
+    ("PV2-MIX-ADV-10", {"en":"Solve:\n2^{x+1}=16","ru":"Решите 2^(x+1)=16.","kk":"2^(x+1)=16 теңдеуін шешіңіз."}, 4-1),
+    ("PV2-MIX-ADV-11", {"en":"Solve:\n\\frac{3}{x-1}=6","ru":"Решите 3/(x−1)=6.","kk":"3/(x−1)=6 теңдеуін шешіңіз."}, 1+F(3,6)),
+    ("PV2-MIX-ADV-13", {"en":"Solve:\n\\sqrt{x+5}=4","ru":"Решите √(x+5)=4.","kk":"√(x+5)=4 теңдеуін шешіңіз."}, 4**2-5),
+    ("PV2-MIX-ADV-14", {"en":"Solve:\n\\sqrt{x}=x-2","ru":"Решите √x=x−2.","kk":"√x=x−2 теңдеуін шешіңіз."}, 4),
+    ("PV2-MIX-ADV-15", {"en":"The equation\n|2x-3|=7\nhas two solutions. What is the sum of the solutions?","ru":"У |2x−3|=7 два решения. Найдите их сумму.","kk":"|2x−3|=7 теңдеуінің екі шешімі бар. Қосындысын табыңыз."}, F(3+7,2)+F(3-7,2)),
+    ("PV2-MIX-ADV-17", {"en":"One intersection of\ny=x^2\nand\ny=2x+3\nhas positive x-coordinate. What is that x-coordinate?","ru":"Найдите положительную абсциссу пересечения y=x² и y=2x+3.","kk":"y=x² және y=2x+3 графиктерінің қиылысуының оң абсциссасын табыңыз."}, F(2+isqrt(4+12),2)),
+    ("PV2-MIX-ADV-19", {"en":"The quadratic\nx^2-6x+k=0\nhas roots that differ by 4. What is k?","ru":"Корни x²−6x+k=0 различаются на 4. Найдите k.","kk":"x²−6x+k=0 түбірлерінің айырмасы 4. k табыңыз."}, F(6-4,2)*F(6+4,2)),
+    ("PV2-MIX-ADV-20", {"en":"For x\\ne2, solve\n\\frac{x^2-4}{x-2}=7.","ru":"При x≠2 решите (x²−4)/(x−2)=7.","kk":"x≠2 кезінде (x²−4)/(x−2)=7 теңдеуін шешіңіз."}, 7-2),
+    ("PV2-MIX-PSD-01", {"en":"The ratio of boys to girls in a club is 3:5. There are 40 students total. How many are boys?","ru":"В кружке отношение мальчиков к девочкам 3:5, всего 40 учеников. Сколько мальчиков?","kk":"Үйірмеде ұлдар мен қыздар қатынасы 3:5, барлығы 40 оқушы. Ұлдар нешеу?"}, F(40*3,3+5)),
+    ("PV2-MIX-PSD-02", {"en":"A car travels 180 miles in 3 hours at a constant speed. What is the speed in miles per hour?","ru":"Автомобиль проезжает 180 миль за 3 часа с постоянной скоростью. Найдите скорость в милях в час.","kk":"Автокөлік тұрақты жылдамдықпен 3 сағатта 180 миль жүреді. Жылдамдығын миль/сағ-пен табыңыз."}, F(180,3)),
+    ("PV2-MIX-PSD-03", {"en":"How many minutes are in 2.5 hours?","ru":"Сколько минут в 2,5 часа?","kk":"2,5 сағатта неше минут бар?"}, F(25,10)*60),
+    ("PV2-MIX-PSD-04", {"en":"An item costs $80. Its price increases by 15%. What is the new price, in dollars?","ru":"Товар стоит $80. Цена увеличивается на 15%. Найдите новую цену в долларах.","kk":"Тауар $80 тұрады. Бағасы 15%-ға өседі. Жаңа бағасын доллармен табыңыз."}, 80*F(115,100)),
+    ("PV2-MIX-PSD-05", {"en":"After a 20% increase, a price is $120. What was the original price?","ru":"После повышения цены на 20% она составила $120. Какова исходная цена?","kk":"Баға 20%-ға өскеннен кейін $120 болды. Бастапқы баға қандай?"}, F(120)/F(120,100)),
+    ("PV2-MIX-PSD-06", {"en":"A quantity increases from 50 to 65. What is the percent increase?","ru":"Величина выросла с 50 до 65. На сколько процентов она увеличилась?","kk":"Шама 50-ден 65-ке өсті. Неше пайызға артты?"}, f"{F(65-50,50)*100}%"),
+    ("PV2-MIX-PSD-07", {"en":"What is the mean of 4, 7, 9, 10?","ru":"Найдите среднее арифметическое 4,7,9,10.","kk":"4,7,9,10 сандарының арифметикалық ортасын табыңыз."}, mean([4,7,9,10])),
+    ("PV2-MIX-PSD-08", {"en":"Five numbers have a mean of 12. Four of the numbers have a sum of 50. What is the fifth number?","ru":"Среднее пяти чисел 12. Сумма четырёх из них 50. Найдите пятое.","kk":"Бес санның ортасы 12. Төртеуінің қосындысы 50. Бесіншісін табыңыз."}, 5*12-50),
+    ("PV2-MIX-PSD-10", {"en":"For the data set\n2, 4, 6, 8, 10, 12, 14, 16\nwhat is the interquartile range (IQR)? Use the median of each half to calculate Q1 and Q3.","ru":"Найдите IQR для 2,4,6,8,10,12,14,16, используя медианы нижней и верхней половин.","kk":"Төменгі және жоғарғы жартының медианаларын қолданып, 2,4,6,8,10,12,14,16 үшін IQR табыңыз."}, F(12+14,2)-F(4+6,2)),
+    ("PV2-MIX-PSD-13", {"en":"A line of best fit is\n\ny=2.5x+4.\nWhat value does the model predict when x=8?","ru":"Модель y=2,5x+4. Каков прогноз при x=8?","kk":"y=2,5x+4 моделі. x=8 кезінде болжам қандай?"}, F(25,10)*8+4),
+    ("PV2-MIX-PSD-14", {"en":"For x=8, a model predicts 24, but the observed value is 22. What is the residual observed - predicted?","ru":"При x=8 прогноз 24, наблюдаемое значение 22. Найдите остаток: наблюдаемое минус прогноз.","kk":"x=8 кезінде болжам 24, бақыланған мән 22. Қалдықты табыңыз: бақыланған мән минус болжам."}, 22-24),
+    ("PV2-MIX-PSD-15", {"en":"A bag contains 3 red balls and 7 blue balls. One ball is selected at random. What is the probability of selecting a red ball? Enter a decimal or fraction.","ru":"В мешке 3 красных и 7 синих шаров. Один выбирается случайно. Вероятность красного? Введите дробь или десятичное число.","kk":"Қапта 3 қызыл және 7 көк шар бар. Біреуі кездейсоқ алынады. Қызылдың ықтималдығы қандай? Бөлшек не ондық сан енгізіңіз."}, F(3,3+7)),
+    ("PV2-MIX-PSD-16", {"en":"In a group of 40 students, 24 are female. Of the female students, 10 play soccer. What is P(soccer | female)?","ru":"В группе 40 учеников, 24 девушки. Из девушек 10 играют в футбол. Найдите P(футбол | девушка).","kk":"Топта 40 оқушы, 24-і қыз. Қыздардың 10-ы футбол ойнайды. P(футбол | қыз) табыңыз."}, F(10,24)),
+    ("PV2-MIX-GEO-01", {"en":"A rectangle has length 12 and width 7. What is its area?","ru":"Прямоугольник длиной 12 и шириной 7. Найдите площадь.","kk":"Ұзындығы 12, ені 7 тіктөртбұрыштың ауданын табыңыз."}, 12*7),
+    ("PV2-MIX-GEO-02", {"en":"A rectangle has side lengths 5 and 9. What is its perimeter?","ru":"Стороны прямоугольника 5 и 9. Найдите периметр.","kk":"Тіктөртбұрыш қабырғалары 5 және 9. Периметрін табыңыз."}, 2*(5+9)),
+    ("PV2-MIX-GEO-03", {"en":"A triangle has base 10 and height 7. What is its area?","ru":"Основание треугольника 10, высота к нему 7. Найдите площадь.","kk":"Үшбұрыш табаны 10, оған түсірілген биіктік 7. Ауданын табыңыз."}, F(10*7,2)),
+    ("PV2-MIX-GEO-04", {"en":"A cube has side length 4. What is its total surface area?","ru":"Ребро куба 4. Найдите полную площадь поверхности.","kk":"Текшенің қыры 4. Толық бет ауданын табыңыз."}, 6*4**2),
+    ("PV2-MIX-GEO-11", {"en":"The equation\n\nx^2+y^2-6x+4y-12=0\nrepresents a circle. What is its radius?","ru":"Уравнение x²+y²−6x+4y−12=0 задаёт окружность. Найдите радиус.","kk":"x²+y²−6x+4y−12=0 теңдеуі шеңберді береді. Радиусын табыңыз."}, isqrt(12+3**2+2**2)),
+    ("PV2-MIX-GEO-12", {"en":"Two angles of a triangle are 50° and 60°. What is the third angle?","ru":"Два угла треугольника 50° и 60°. Найдите третий.","kk":"Үшбұрыштың екі бұрышы 50° және 60°. Үшіншісін табыңыз."}, f"{180-50-60}°"),
+    ("PV2-MIX-GEO-13", {"en":"The two remote interior angles of a triangle are 35° and 65°. What is the corresponding exterior angle?","ru":"Два внутренних угла, не смежных с внешним углом треугольника, равны 35° и 65°. Найдите внешний угол.","kk":"Үшбұрыштың сыртқы бұрышымен сыбайлас емес екі ішкі бұрышы 35° және 65°. Сыртқы бұрышты табыңыз."}, f"{35+65}°"),
+    ("PV2-MIX-GEO-14", {"en":"Two similar triangles have a scale factor of 3/2 from the smaller triangle to the larger triangle. A side of the smaller triangle has length 8. What is the corresponding side length of the larger triangle?","ru":"Коэффициент подобия от меньшего треугольника к большему равен 3/2. Сторона меньшего 8. Найдите соответствующую большую сторону.","kk":"Кіші үшбұрыштан үлкеніне ұқсастық коэффициенті 3/2. Кішінің қабырғасы 8. Сәйкес үлкен қабырғаны табыңыз."}, 8*F(3,2)),
+    ("PV2-MIX-GEO-15", {"en":"A right triangle has legs 6 and 8. What is the hypotenuse?","ru":"Катеты прямоугольного треугольника 6 и 8. Найдите гипотенузу.","kk":"Тікбұрышты үшбұрыштың катеттері 6 және 8. Гипотенузасын табыңыз."}, isqrt(6**2+8**2)),
+    ("PV2-MIX-GEO-17", {"en":"In a 30°-60°-90° triangle, the shortest side has length 5. What is the hypotenuse?","ru":"В треугольнике 30°–60°–90° короткий катет 5. Найдите гипотенузу.","kk":"30°–60°–90° үшбұрышының қысқа катеті 5. Гипотенузасын табыңыз."}, 2*5),
+    ("PV2-MIX-GEO-18", {"en":"In a right triangle, relative to angle θ, the opposite side has length 6 and the hypotenuse has length 10. What is sin θ? Enter a fraction or decimal.","ru":"В прямоугольном треугольнике противолежащий θ катет 6, гипотенуза 10. Найдите sin θ. Введите дробь или десятичное число.","kk":"Тікбұрышты үшбұрышта θ-ға қарсы катет 6, гипотенуза 10. sin θ табыңыз. Бөлшек не ондық сан енгізіңіз."}, F(6,10)),
+]
+
+REFERENCE_TM = [
+    ("PV2-TIMED-1-02", {"en":"A line passes through (1,4) and (5,12). What is the slope of the line?","ru":"Прямая проходит через (1,4) и (5,12). Найдите наклон.","kk":"Түзу (1,4) және (5,12) арқылы өтеді. Бұрыштық коэффициентін табыңыз."}, F(12-4,5-1)),
+    ("PV2-TIMED-1-04", {"en":"Solve for x:\n\n\\begin{cases}\nx+y=11\\\\\nx-y=3\n\\end{cases}","ru":"Найдите x в системе x+y=11; x−y=3.","kk":"x+y=11; x−y=3 жүйесінде x табыңыз."}, F(11+3,2)),
+    ("PV2-TIMED-1-07", {"en":"What is the larger solution of\n\nx^2-8x+15=0?","ru":"Найдите больший корень x²−8x+15=0.","kk":"x²−8x+15=0 теңдеуінің үлкен түбірін табыңыз."}, F(8+isqrt(64-60),2)),
+    ("PV2-TIMED-1-09", {"en":"If\n\n3^{x}=27,\n\nwhat is x?","ru":"Если 3^x=27, найдите x.","kk":"3^x=27 болса, x табыңыз."}, 3),
+    ("PV2-TIMED-1-11", {"en":"Solve:\n\n\\sqrt{x+1}=5","ru":"Решите √(x+1)=5.","kk":"√(x+1)=5 теңдеуін шешіңіз."}, 5**2-1),
+    ("PV2-TIMED-1-13", {"en":"A jacket originally costs $150 and is discounted by 20%. What is the sale price, in dollars?","ru":"Куртка стоила $150. Скидка 20%. Найдите цену в долларах.","kk":"Күрте $150 тұрды. Жеңілдік 20%. Бағасын доллармен табыңыз."}, 150*F(80,100)),
+    ("PV2-TIMED-1-16", {"en":"A right triangle has legs of lengths 9 and 12. What is the length of the hypotenuse?","ru":"Катеты прямоугольного треугольника 9 и 12. Найдите гипотенузу.","kk":"Тікбұрышты үшбұрыш катеттері 9 және 12. Гипотенузасын табыңыз."}, isqrt(9**2+12**2)),
+    ("PV2-TIMED-1-19", {"en":"A circle is represented by\n\n(x-4)^2+(y+1)^2=49.\n\nWhat is its radius?","ru":"Окружность (x−4)²+(y+1)²=49. Найдите радиус.","kk":"(x−4)²+(y+1)²=49 шеңберінің радиусын табыңыз."}, isqrt(49)),
+    ("PV2-TIMED-1-21", {"en":"For what value of k does\n\nx^2-10x+k=0\n\nhave exactly one real solution?","ru":"При каком k у x²−10x+k=0 ровно один действительный корень?","kk":"Қандай k кезінде x²−10x+k=0 теңдеуінің дәл бір нақты түбірі бар?"}, F(10**2,4)),
+    ("PV2-TIMED-2-01", {"en":"For what value of a does\n\n(a-2)x+5=4x+5\n\nhave infinitely many solutions?","ru":"При каком a у (a−2)x+5=4x+5 бесконечно много решений?","kk":"Қандай a кезінде (a−2)x+5=4x+5 теңдеуінің шешімдері шексіз көп?"}, 4+2),
+    ("PV2-TIMED-2-03", {"en":"For the system\n\n\\begin{cases}\n3x+2y=16\\\\\ny=x+2\n\\end{cases}\n\nwhat is the value of x?","ru":"В системе 3x+2y=16; y=x+2 найдите x.","kk":"3x+2y=16; y=x+2 жүйесінде x табыңыз."}, F(16-2*2,3+2)),
+    ("PV2-TIMED-2-04", {"en":"A repair service charges a fixed fee of $65 plus $30 per hour. A customer can spend at most $245. What is the greatest whole number of hours the customer can purchase?","ru":"Ремонт стоит $65 фиксированно и $30 в час. Бюджет не более $245. Найдите максимальное целое число часов.","kk":"Жөндеу тұрақты $65 және сағатына $30 тұрады. Бюджет $245-тен аспайды. Ең үлкен бүтін сағат санын табыңыз."}, (245-65)//30),
+    ("PV2-TIMED-2-05", {"en":"A linear function satisfies\n\nf(2)=7\n\nand\n\nf(5)=16.\n\nWhat is f(8)?","ru":"Линейная функция удовлетворяет f(2)=7 и f(5)=16. Найдите f(8).","kk":"Сызықтық функция f(2)=7 және f(5)=16 шарттарын қанағаттандырады. f(8) табыңыз."}, 16+F(16-7,5-2)*(8-5)),
+    ("PV2-TIMED-2-08", {"en":"The roots of\n\nx^2-9x+14=0\n\nare 2 and r. What is r?","ru":"Корни x²−9x+14=0 равны 2 и r. Найдите r.","kk":"x²−9x+14=0 түбірлері 2 және r. r табыңыз."}, 9-2),
+    ("PV2-TIMED-2-09", {"en":"If (x-2) is a factor of\n\nP(x)=x^3+kx^2-4x-8,\n\nwhat is the value of k?","ru":"Если (x−2) — множитель P(x)=x³+kx²−4x−8, найдите k.","kk":"(x−2) P(x)=x³+kx²−4x−8 көбейткіші болса, k табыңыз."}, F(8+4*2-2**3,2**2)),
+    ("PV2-TIMED-2-12", {"en":"Solve:\n\n\\frac{x+1}{x-2}=2","ru":"Решите (x+1)/(x−2)=2.","kk":"(x+1)/(x−2)=2 теңдеуін шешіңіз."}, 5),
+    ("PV2-TIMED-2-13", {"en":"Solve:\n\n\\sqrt{2x+3}=x","ru":"Решите √(2x+3)=x.","kk":"√(2x+3)=x теңдеуін шешіңіз."}, 3),
+    ("PV2-TIMED-2-15", {"en":"A class of 20 students has an average score of 70. Another class of 30 students has an average score of 80. What is the average score of all 50 students combined?","ru":"В классе 20 учеников со средним баллом 70, в другом 30 со средним 80. Найдите средний балл всех 50 учеников.","kk":"20 оқушының орташа балы 70, басқа 30 оқушыныкі 80. Барлық 50 оқушының орташа балын табыңыз."}, F(20*70+30*80,50)),
+    ("PV2-TIMED-2-16", {"en":"A bag contains 4 red balls and 6 blue balls. Two balls are drawn without replacement. What is the probability that both balls are red? Enter a fraction or decimal.","ru":"В мешке 4 красных и 6 синих шаров. Два выбирают без возвращения. Вероятность двух красных? Введите дробь или десятичное число.","kk":"Қапта 4 қызыл және 6 көк шар бар. Екеуі қайтарусыз алынады. Екі қызылдың ықтималдығы қандай? Бөлшек не ондық сан енгізіңіз."}, F(4,10)*F(3,9)),
+    ("PV2-TIMED-2-18", {"en":"A quadratic model predicts a value of 27, while the observed value is 30. What is the residual observed - predicted?","ru":"Квадратичная модель предсказывает 27, наблюдаемое значение 30. Найдите остаток: наблюдаемое минус прогноз.","kk":"Квадраттық модель 27 болжайды, бақыланған мән 30. Қалдықты табыңыз: бақыланған минус болжам."}, 30-27),
+    ("PV2-TIMED-2-19", {"en":"A right triangle with side lengths 6, 8, 10 is similar to a larger triangle whose hypotenuse is 15. What is the length corresponding to the side of length 8?","ru":"Прямоугольный треугольник со сторонами 6,8,10 подобен большему с гипотенузой 15. Найдите сторону, соответствующую 8.","kk":"6,8,10 қабырғалы тікбұрышты үшбұрыш гипотенузасы 15 болатын үлкен үшбұрышқа ұқсас. 8-ге сәйкес қабырғаны табыңыз."}, 8*F(15,10)),
+]
+
 def main():
     html = (ROOT / "simulator/index.html").read_text(encoding="utf-8")
     docker = (ROOT / "simulator/Dockerfile").read_text(encoding="utf-8")
@@ -845,6 +917,9 @@ def main():
         if bank_id == "dg":
             require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "Geometry localization regression")
             verify_numeric_drills(qs, REFERENCE_DG, "Geometry")
+        if bank_id in ("mm", "tm"):
+            require(all(localized(q["explanation"]) and localized(q["stem"]) and (q.get("options_en") is None or all(localized(o) for o in q["options_localized"])) for q in qs), "Mixed/Timed localization regression")
+            verify_numeric_drills(qs, REFERENCE_MM if bank_id == "mm" else REFERENCE_TM, bank_id)
         if bank_id == "de":
             require(all(localized(q["explanation"]) for q in qs), "English diagnostic localization regression")
         if bank_id == "pi":
@@ -852,7 +927,7 @@ def main():
         print(f"{bank_id}: {len(qs)} candidate items")
     require(len(ids) >= 1109, "inventory regression")
     audit_duplicates(all_items)
-    require(metrics["trilingual"] >= 985, "trilingual coverage regression")
+    require(metrics["trilingual"] == len(ids), "trilingual coverage regression")
     require(metrics["extra"] >= 93, "EXTRA coverage regression")
     require(metrics["trace"] >= 9, "trace coverage regression")
     require(metrics["graph"] >= 4, "graph coverage regression")
