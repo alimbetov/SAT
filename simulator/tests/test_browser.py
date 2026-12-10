@@ -498,7 +498,7 @@ class SimulatorTests(unittest.TestCase):
 
     def test_computer_science_and_historical_banks(self):
         self.select_hero("Iron Man")
-        expect(self.page.locator("#summary")).to_contain_text("/1277")
+        expect(self.page.locator("#summary")).to_contain_text("/1301")
         self.change_bank("cs", "CS-001")
         self.answer_math("24")
         expect(self.page.locator("#result")).to_have_text("Правильно")
@@ -539,7 +539,7 @@ class SimulatorTests(unittest.TestCase):
         trace = self.page.locator(".trace-table")
         expect(trace.locator("tbody tr")).to_have_count(1)
         for _ in range(2):
-            self.page.get_by_role("button", name="Следующий шаг", exact=True).click()
+            self.page.locator(".trace-scroll + .row").get_by_role("button", name="Следующий шаг", exact=True).click()
         expect(trace.locator("tbody tr.active")).to_contain_text("14")
         self.page.locator("#extraTransferLabel").click()
         expect(self.page.locator("#extraTransferSolution")).to_contain_text("12")
@@ -749,11 +749,11 @@ class SimulatorTests(unittest.TestCase):
         trace = self.page.locator(".trace-table")
         expect(trace.locator("tbody tr")).to_have_count(1)
         for _ in range(4):
-            self.page.get_by_role("button", name="Следующий шаг", exact=True).click()
+            self.page.locator(".trace-scroll + .row").get_by_role("button", name="Следующий шаг", exact=True).click()
         expect(trace.locator("tbody tr")).to_have_count(5)
         expect(trace.locator("tbody tr.active")).to_contain_text("False")
-        expect(self.page.get_by_role("button", name="Следующий шаг", exact=True)).to_be_disabled()
-        self.page.get_by_role("button", name="Сначала", exact=True).click()
+        expect(self.page.locator(".trace-scroll + .row").get_by_role("button", name="Следующий шаг", exact=True)).to_be_disabled()
+        self.page.locator(".trace-scroll + .row").get_by_role("button", name="Сначала", exact=True).click()
         expect(trace.locator("tbody tr")).to_have_count(1)
         self.page.locator("#lang").select_option("en")
         expect(trace.locator("thead")).to_contain_text("x before check")
@@ -858,7 +858,7 @@ class SimulatorTests(unittest.TestCase):
         trace = self.page.locator(".trace-table")
         expect(trace.locator("tbody tr")).to_have_count(1)
         for _ in range(3):
-            self.page.get_by_role("button", name="Следующий шаг", exact=True).click()
+            self.page.locator(".trace-scroll + .row").get_by_role("button", name="Следующий шаг", exact=True).click()
         expect(trace.locator("tbody tr")).to_have_count(4)
         expect(trace.locator("tbody tr.active")).to_contain_text("11")
 
